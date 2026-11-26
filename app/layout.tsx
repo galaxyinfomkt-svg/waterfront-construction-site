@@ -7,6 +7,7 @@ import { SITE_URL, SITE_NAME } from "@/lib/seo";
 import Analytics from "@/components/Analytics";
 import ChatWidget from "@/components/ChatWidget";
 
+import Script from "next/script";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 // Newsreader: one static 400 roman (no opsz axis, no italic) for h1–h3, stat numerals and quotes (design spec §1.2).
 const newsreader = Newsreader({ subsets: ["latin"], weight: "400", style: "normal", variable: "--font-newsreader", display: "swap" });
@@ -55,6 +56,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <FloatingCTA />
         <Analytics />
         <ChatWidget />
+              {/* GHL External Tracking (Settings > External Tracking) */}
+        <Script
+          id="ghl-external-tracking"
+          src="https://link.msgsndr.com/js/external-tracking.js"
+          data-tracking-id="tk_3ec0d6a33dfa49789b3b91244b8ea186"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
