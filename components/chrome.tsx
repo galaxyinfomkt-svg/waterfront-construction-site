@@ -6,10 +6,10 @@ import { site, nav, services, serviceArea } from "@/lib/site";
 import { SERVICE_GROUPS } from "@/lib/services";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
 import { displayAddress } from "@/lib/address";
-import { HeaderClient, EstimateJumps } from "./chrome-client";
+import { HeaderClient, EstimateJumps, EstimateLink } from "./chrome-client";
 import { PhoneIcon, MailIcon, FacebookIcon, InstagramIcon, ArrowLabel } from "./chrome-icons";
 
-// Registration/license numbers render only once the owner supplies them â€” never a placeholder.
+// Registration/license numbers render only once the owner supplies them — never a placeholder.
 const credentials = hasHic || hasCsl ? credentialLine({ insured: false }) : "";
 
 export function TopBar() {
@@ -31,7 +31,7 @@ export function TopBar() {
           </a>
         </div>
         <p className="hidden md:block text-white/80 truncate">
-          {credentials ? `${credentials} Â· ` : ""}Owner-led Â· Free estimates Â· {site.hours}
+          {credentials ? `${credentials} · ` : ""}Owner-led · Free estimates · {site.hours}
         </p>
       </div>
     </div>
@@ -56,13 +56,21 @@ export function SiteHeader() {
 export function FloatingCTA() {
   return (
     <>
-      {/* Floating call button, bottom-LEFT at every width and always visible (hidden only while the mobile menu or a
-          dialog is open, see html.menu-open in globals.css). The bottom-right corner belongs to the LeadConnector chat
-          bubble (ChatWidget), so nothing of ours goes there. data-float-call is read by jumpToEstimate (chrome-client). */}
-      {/* A landmark (nav "Quick contact"), so axe "region" is satisfied; the 2px paper halo keeps the circle reading as a
-          floating layer where it passes over running text (1024-1279, phones). */}
-      <nav aria-label="Quick contact" data-float-call className="fixed z-50 left-4 bottom-[max(1rem,env(safe-area-inset-bottom))] lg:left-6 lg:bottom-6">
-        <a href={site.phoneHref} aria-label={`Call ${site.phone}`} className="grid place-items-center w-14 h-14 rounded-full bg-navy text-white shadow-pop ring-2 ring-paper hover:bg-navy-deep">
+      {/* Below lg: a fixed bottom bar with two equal buttons, "Call" (navy) and "Free estimate" (green), in place of the old
+          round call button (conversion audit 10 Dec 2026, C4: 91% of leads are phone calls). It stops 84px short of the
+          right edge, because the bottom-right corner belongs to the LeadConnector chat bubble (ChatWidget, ~58px at 20px
+          from the edge), so neither covers the other. From lg: the round call button, bottom-left, as before (the header
+          already carries phone + "Free estimate" there). Hidden while the mobile menu or a dialog is open (html.menu-open
+          in globals.css). data-float-call is read by jumpToEstimate (chrome-client), which lines the whole form, SEND
+          button included, up above this bar. The footer's pb-28 keeps the legal row clear of it. */}
+      <nav aria-label="Quick contact" data-float-call
+        className="fixed z-50 left-3 right-[84px] bottom-[max(0.75rem,env(safe-area-inset-bottom))] flex gap-2 lg:right-auto lg:left-6 lg:bottom-6">
+        <a href={site.phoneHref} aria-label={`Call ${site.phone}`}
+          className="lg:hidden btn btn-navy flex-1 min-h-[52px] px-3 shadow-pop ring-2 ring-paper">
+          <PhoneIcon className="w-4 h-4" /><span>Call</span>
+        </a>
+        <EstimateLink className="lg:hidden btn btn-primary flex-1 min-h-[52px] px-3 whitespace-nowrap shadow-pop ring-2 ring-paper">Free estimate</EstimateLink>
+        <a href={site.phoneHref} aria-label={`Call ${site.phone}`} className="hidden lg:grid place-items-center w-14 h-14 rounded-full bg-navy text-white shadow-pop ring-2 ring-paper hover:bg-navy-deep">
           <PhoneIcon className="w-6 h-6" />
         </a>
       </nav>
@@ -93,7 +101,7 @@ export function SiteFooter() {
     // the legal row clear of the floating call button (bottom-left) and the chat bubble (bottom-right).
     <footer className="bg-stone text-ink text-center border-t border-line pt-[72px] pb-28">
       {/* Two columns until xl: at lg (1024) four columns leave the Contact column ~190px, which breaks the email
-          and wraps every service name. From xl each column is â‰¥230px. */}
+          and wraps every service name. From xl each column is ≥230px. */}
       <div className="container-x grid gap-12 md:grid-cols-2 xl:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
           <Link prefetch={false} href="/" aria-label={`${site.name}, home`} className="inline-block">
@@ -154,7 +162,7 @@ export function SiteFooter() {
 
       <div className="container-x">
         <div className="mt-6 pt-6 border-t border-line text-[13px] text-muted flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-x-8 gap-y-2">
-          <span>Â© {year} {site.name}. All rights reserved.</span>
+          <span>© {year} {site.name}. All rights reserved.</span>
           {credentials && <span>{credentials}</span>}
           <span>Website by <a href="https://galaxyinfo.us" target="_blank" rel="nofollow noopener" className="text-ink underline underline-offset-4">galaxyinfo.us</a></span>
         </div>

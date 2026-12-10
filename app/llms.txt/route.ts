@@ -49,7 +49,7 @@ export function GET() {
     `- ${link("About the company", "/about")}`,
     `- ${link(`${site.owner}, owner`, "/about/ernando-nunes")}`,
     `- ${link("Client testimonials", "/reviews")}: ${testimonialsLine()}`,
-    `- ${link("Google Business Profile", site.gbp)}: our public Google reviews`,
+    `- ${link("Google Business Profile", site.gbp)}${site.hasGoogleReviews ? ": our public Google reviews" : ""}`,
     `- ${link("Contact and free estimate", "/contact")}: ${site.phone}, ${site.email}, ${site.hours}`,
     `- ${link("Facebook", site.facebook)}`,
     `- ${link("Instagram", site.instagram)}`,

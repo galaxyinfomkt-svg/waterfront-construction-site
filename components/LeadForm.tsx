@@ -5,8 +5,9 @@ import Script from "next/script";
 // instance 1 (default): the hero form, loaded eagerly. Exactly one per page (inside <EstimateForm />). `lazy` makes it
 // load on approach instead, for a page whose estimate form sits below the hero (home): the form's ~3.6 MB of third-party
 // requests then no longer compete with the hero photo (LCP).
-// instance 2: the mid-page copy (<FormBand />). Its own id, so no duplicate ids, and loading="lazy" so it
-// never competes with the hero form; every other attribute is identical to GHL's embed.
+// instance 2: the mid-page copy (<FormBand />). Its own id, so no duplicate ids. NOT loading="lazy": form_embed.js parks
+// the iframe off-screen until it loads, so a lazy iframe never loaded (audit 10 Dec 2026, C3). <FormBand /> mounts it
+// only near the viewport (NearMount) instead; every other attribute is identical to GHL's embed.
 // next/script dedupes form_embed.js by src, so the script loads once per page.
 const FORM_ID = "FOO7PLSeOm8T3qpx0pE9";
 
@@ -30,7 +31,7 @@ export default function LeadForm({ instance = 1, lazy = false }: { instance?: 1 
         data-layout-iframe-id={iframeId}
         data-form-id={FORM_ID}
         title="Form 0"
-        {...(instance === 2 || lazy ? { loading: "lazy" as const } : {})}
+        {...(instance === 1 && lazy ? { loading: "lazy" as const } : {})}
       />
       <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="afterInteractive" />
     </>

@@ -3,7 +3,6 @@ import Link from "next/link";
 import { PhoneIcon, CheckIcon, ArrowLabel } from "@/components/chrome-icons";
 import { site, services } from "@/lib/site";
 import LeadConversion from "./LeadConversion";
-import EstimateForm from "@/components/EstimateForm";
 
 // /thank-you — where the GHL form redirects after a submission (set in GHL's form settings, not the
 // embed code). noindex, no canonical/og:url (none is set in the root layout either) and no JSON-LD
@@ -20,14 +19,15 @@ export default function ThankYouPage() {
   return (
     <section className="page-head" data-cta-zone>
       {GA && <LeadConversion />}
-      {/* The owner wants the bare GHL form beside the H1 on every page, this one included. The text column is centered. */}
-      <div className="container-x py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-12">
-        <div className="lg:col-span-7">
+      {/* No form here (conversion audit 10 Dec 2026, C2): a second form right after sending invited a duplicate request.
+          One centered column whose main action is the call button. */}
+      <div className="container-x py-16 md:py-24">
+        <div className="max-w-[44rem] mx-auto text-center">
           <span aria-hidden="true" className="mx-auto grid place-items-center w-14 h-14 rounded-full border border-navy text-navy"><CheckIcon className="w-6 h-6" /></span>
           <h1 className="mt-6 text-h1 text-navy">Thank you, we got your request</h1>
           <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">We&apos;ll be in touch to talk through your project and set up your free estimate. Want to talk sooner? Call us during business hours, <span className="whitespace-nowrap">{site.hours}</span>.</p>
           <div className="mt-8 flex flex-col items-center gap-3">
-            <a href={site.phoneHref} className="btn btn-navy tel"><PhoneIcon /> {site.phone}</a>
+            <a href={site.phoneHref} className="btn btn-navy w-full sm:w-auto"><PhoneIcon /><span>Call <span className="tel">{site.phone}</span></span></a>
             <div className="flex flex-wrap justify-center gap-x-6">
               <Link href="/gallery" className="link-arrow"><ArrowLabel text="See our projects" /></Link>
               <Link href="/" className="link-arrow"><ArrowLabel text="Back to home" /></Link>
@@ -36,12 +36,11 @@ export default function ThankYouPage() {
           <nav aria-label="Our services" className="mt-10">
             <ul className="flex flex-wrap justify-center gap-2.5">
               {services.map((s) => (
-                <li key={s.slug}><Link href={`/services/${s.slug}`} className="chip">{s.short}</Link></li>
+                <li key={s.slug}><Link prefetch={false} href={`/services/${s.slug}`} className="chip">{s.short}</Link></li>
               ))}
             </ul>
           </nav>
         </div>
-        <EstimateForm className="lg:col-span-5 self-start min-w-0" />
       </div>
     </section>
   );

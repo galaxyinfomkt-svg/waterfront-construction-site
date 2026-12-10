@@ -119,8 +119,14 @@ export default function Home() {
           </p>
           <div className="mt-8 md:mt-9 w-full flex flex-col sm:flex-row sm:justify-center gap-3">
             <a href="#estimate" className="btn btn-primary w-full sm:w-auto">Get a free estimate</a>
-            <Link href="/services" className="btn btn-on-dark w-full sm:w-auto">Our services</Link>
+            {/* Call, not "Our services": 50 of 55 leads in 90 days were phone calls (conversion audit 10 Dec 2026, C8). */}
+            <a href={site.phoneHref} className="btn btn-on-dark w-full sm:w-auto"><PhoneIcon className="w-4 h-4" /><span>Call <span className="tel">{site.phone}</span></span></a>
           </div>
+          {/* Proof line: only verified facts (MA HIC registration, founding year). No stars or review count until the
+              Google Business Profile has reviews (C6). */}
+          <p className="mt-5 text-[14px] md:text-[15px] font-medium text-white/90">
+            {hasHic ? `MA HIC #${site.hic} · ` : ""}Owner-led since {site.founded}
+          </p>
         </div>
         <WaveDivider className="absolute inset-x-0 -bottom-px h-14 md:h-20 lg:h-28" />
       </section>
@@ -255,7 +261,7 @@ export default function Home() {
             {[
               { t: "Owner-led", d: `${site.owner} founded the company in ${site.founded} and brings ${site.experience}+ years of hands-on construction experience.`, href: OWNER_PAGE, cta: `About ${site.owner}` },
               { t: "Documented work", d: `${projects.length} case studies on this site are documented with our own photos and site videos.`, href: "/gallery", cta: "See the projects" },
-              { t: "Client testimonials", d: "Read what clients wrote about their projects, shared with their permission, and see our public Google reviews.", href: "/reviews", cta: "Read reviews" },
+              { t: "Client testimonials", d: "Read what clients wrote about their projects, shared with their permission, and leave a review on Google.", href: "/reviews", cta: "Read reviews" },
               { t: "Free, itemized estimates", d: "Every estimate is free and itemized, so you can see what each part of the job costs.", href: "#estimate", cta: "Request one" },
               { t: hasHic ? "Registered in Massachusetts" : "Insured", d: hasHic ? `${credentialLine({ insured: true })}. Certificate of insurance on request.` : "We carry insurance and provide a certificate of insurance on request.", href: "/faq#registered-insured", cta: "Registration and insurance" },
               { t: "Clear answers first", d: "Costs, permits, timelines and lead-safe rules for older homes, answered before you hire anyone.", href: "/faq", cta: "Read the FAQ" },
@@ -380,7 +386,7 @@ export default function Home() {
           </ul>
           <div className="mt-12 flex flex-col sm:flex-row sm:justify-center gap-3">
             <Link href="/reviews" className="btn btn-white w-full sm:w-auto">Read all testimonials</Link>
-            <a href={site.gbp} target="_blank" rel="noopener" className="btn btn-on-dark w-full sm:w-auto">Our Google reviews<ArrowUpRightIcon /></a>
+            <a href={site.hasGoogleReviews ? site.gbp : site.googleReview} target="_blank" rel="noopener" className="btn btn-on-dark w-full sm:w-auto">{site.hasGoogleReviews ? "Our Google reviews" : "Leave a Google review"}<ArrowUpRightIcon /></a>
           </div>
         </div>
       </section>

@@ -466,7 +466,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
               </div>
             )}
             <p className={`mt-10 text-sm text-muted ${note} text-balance`}>
-              Shared with permission by our clients. <a href={site.gbp} className="link">Read our Google reviews</a> or <Link href="/reviews" className="link">see all client feedback</Link>.
+              Shared with permission by our clients. <Link href="/reviews" className="link">See all client feedback</Link>{site.hasGoogleReviews ? <> or <a href={site.gbp} className="link">read our Google reviews</a></> : <> or <a href={site.googleReview} className="link">leave a Google review</a></>}.
             </p>
           </div>
         </section>

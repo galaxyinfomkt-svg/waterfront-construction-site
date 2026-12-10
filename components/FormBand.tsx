@@ -1,6 +1,7 @@
 import { useId } from "react";
 import { site } from "@/lib/site";
 import LeadForm from "./LeadForm";
+import NearMount from "./NearMount";
 import { CheckIcon, PhoneIcon } from "./chrome-icons";
 
 /** Mid-page estimate band: a short pitch (centered text) on the left, the bare GHL form (second, lazy instance) on the right.
@@ -35,7 +36,7 @@ export default function FormBand({ tone = "stone", heading = "Tell us about your
           </a>
         </div>
         <div className="lg:col-span-7 min-w-0">
-          <LeadForm instance={2} />
+          <NearMount><LeadForm instance={2} /></NearMount>
         </div>
       </div>
     </section>

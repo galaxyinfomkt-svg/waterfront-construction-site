@@ -19,6 +19,9 @@ export const site = {
   facebook: "https://www.facebook.com/Waterfrontconst/",
   gbp: "https://g.page/r/CTGCYqkGHrecEBM", // Google Business Profile (same token as the review link)
   googleReview: "https://g.page/r/CTGCYqkGHrecEBM/review",
+  // The Google Business Profile had NO public reviews on 10 Dec 2026 ("Be the first to review"). While false, every
+  // review link invites a review ("Leave a Google review") instead of promising reviews to read. Never rendered as a number.
+  hasGoogleReviews: false,
   // Massachusetts law (M.G.L. c.142A §17 / 201 CMR 18.00) requires the HIC registration number on
   // every advertisement, including web pages. Fill these in from the owner's documents — every
   // credential line on the site renders only when its value is set (never a placeholder).

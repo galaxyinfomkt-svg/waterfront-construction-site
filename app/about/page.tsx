@@ -237,7 +237,7 @@ export default function AboutPage() {
           </ul>
           <div className="mt-12 flex flex-wrap justify-center gap-x-8 gap-y-2">
             <Link href="/reviews" className="link-arrow"><ArrowLabel text="All testimonials" /></Link>
-            <a href={site.gbp} target="_blank" rel="noopener" className="link-arrow"><ArrowLabel text="Our Google reviews" external /></a>
+            <a href={site.hasGoogleReviews ? site.gbp : site.googleReview} target="_blank" rel="noopener" className="link-arrow"><ArrowLabel text={site.hasGoogleReviews ? "Our Google reviews" : "Leave a Google review"} external /></a>
           </div>
         </div>
       </section>

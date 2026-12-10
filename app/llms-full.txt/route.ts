@@ -132,7 +132,7 @@ export function GET() {
     "",
     ...CATEGORIES.flatMap((cat) => posts.filter((p) => p.category === cat.name).flatMap(guideSection)),
     "## Client testimonials",
-    `Shared with permission by our clients and quoted as written (${abs("/reviews")}). Public Google reviews: ${site.gbp}`,
+    `Shared with permission by our clients and quoted as written (${abs("/reviews")}). ${site.hasGoogleReviews ? "Public Google reviews" : "Google Business Profile"}: ${site.gbp}`,
     "",
     ...testimonials.map((t) => `- "${t.text}" — ${t.name}, ${t.town} (${t.date})`),
     "",
