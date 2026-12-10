@@ -133,8 +133,8 @@ const CONTENT: ServiceContent[] = [
   // ===================== SIDING =====================
   {
     slug: "siding",
-    metaTitle: "Siding Contractor in Central & Eastern MA",
-    metaDescription: "Vinyl, fiber-cement and engineered-wood siding replacement, plus trim, soffit and fascia, for homes in Central & Eastern Massachusetts. Free estimates.",
+    metaTitle: "Siding Contractor in Massachusetts | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Vinyl, fiber cement and engineered-wood siding replaced with new trim, soffit and fascia. Owner-led crew from Northborough, MA. Free itemized estimate.",
     h1: "Siding Replacement & Installation in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, replaces and installs vinyl, fiber-cement and engineered-wood siding with trim, soffit and fascia. Most single-family re-siding jobs take about 1–2 weeks of work once materials arrive. We remove the old siding so the sheathing can be inspected and a proper weather barrier installed.",
     cardSummary: "Vinyl, fiber-cement and engineered-wood siding, with trim, soffit, fascia, house wrap and flashing.",
@@ -235,8 +235,8 @@ const CONTENT: ServiceContent[] = [
   // ===================== WINDOW REPLACEMENT =====================
   {
     slug: "window-replacement",
-    metaTitle: "Window Replacement in Central & Eastern MA",
-    metaDescription: "Replacement windows, insert or full-frame, flashed, insulated and sealed, with interior trim. See the arched windows on our Lynnfield, MA addition.",
+    metaTitle: "Window Replacement in Massachusetts | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Insert or full-frame replacement windows, flashed and insulated, about $2,200 per vinyl window in New England (Cost vs. Value 2025). Free itemized estimate.",
     h1: "Window Replacement in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, replaces windows, insert or full-frame, with flashing, sealing and interior trim. Most window replacements take 1–3 days of installation, depending on the number of openings. Replacement units must not shrink bedroom escape openings, and they must meet the energy code for our climate.",
     cardSummary: "Replacement windows, insert or full-frame, flashed, insulated and sealed, with interior trim and casing.",
@@ -352,8 +352,8 @@ const CONTENT: ServiceContent[] = [
   // No timeline numbers and no cost figure: neither is documented for doors.
   {
     slug: "door-installation",
-    metaTitle: "Door Installation in Central & Eastern MA",
-    metaDescription: "Entry and patio doors installed with sill flashing, weatherstripping and trim, by an owner-led Northborough, MA contractor. See a new entry door in Lynnfield.",
+    metaTitle: "Entry & Patio Door Replacement in MA | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "New entry and patio doors set with sill flashing and weatherstripping by an owner-led Northborough contractor. Call (508) 816-2726 for a free estimate.",
     h1: "Entry & Patio Door Installation in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, installs and replaces entry doors and sliding or hinged patio doors. Each door gets a sill pan or flashing under the threshold, weatherstripping that seals on all sides, and trim. Our Lynnfield case study shows the sill flashing under a new entry door before its step was built.",
     cardSummary: "Entry doors and sliding or hinged patio doors, with a sill pan, flashing, weatherstripping and trim.",
@@ -442,11 +442,8 @@ const CONTENT: ServiceContent[] = [
   // ===================== DECKS =====================
   {
     slug: "decks",
-    metaTitle: "Deck Builder in Central & Eastern MA and Southern NH",
-    metaDescription: weOr(
-      "Composite and pressure-treated wood decks, railings, stairs and pool decks, built to code with permits and inspections handled. Owner-led, Northborough, MA.",
-      "Composite and pressure-treated wood decks, railings, stairs and pool decks, built to code on footings below the frost line. Owner-led, Northborough, MA.",
-    ),
+    metaTitle: "Deck Builder in Massachusetts & NH | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Composite and pressure-treated decks on footings below the frost line, railings and stairs included. A 16x20 composite deck averaged $25,817 in New England.",
     h1: "Deck Design & Construction in Central & Eastern MA and Southern NH",
     summary: weOr(
       "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, designs and builds composite and pressure-treated wood decks, railings, stairs and pool decks, with the building permit and inspections handled. Most decks take about 1–2 weeks to build. Our case studies include a pool deck in Salem, New Hampshire.",
@@ -564,8 +561,8 @@ const CONTENT: ServiceContent[] = [
   // Holds the ONE canonical lead-safe section (LEAD_SAFE_HREF). No photo (owner item O4): text-only hero, typographic OG card.
   {
     slug: "exterior-painting",
-    metaTitle: "Exterior House Painting in Central & Eastern MA",
-    metaDescription: "Exterior house painting with the prep that makes it last: washing, scraping, wood repair, caulking and priming. Lead-safe rules for pre-1978 homes explained.",
+    metaTitle: "Exterior House Painting in MA | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Washing, scraping, wood repair, caulking and priming before paint. Lead-safe rules for pre-1978 homes. Free itemized estimate from Northborough, MA.",
     h1: "Exterior House Painting in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, paints house siding and trim, with the prep that makes exterior paint last: washing, scraping, sanding, rotted-trim repair, caulking and priming bare wood. Painting rarely needs a building permit, but homes built before 1978 fall under lead-safe renovation rules.",
     cardSummary: "Siding and trim painted after washing, scraping, sanding, rotted-trim repair, caulking and priming.",
@@ -656,8 +653,8 @@ const CONTENT: ServiceContent[] = [
   // ===================== KITCHEN REMODELING =====================
   {
     slug: "kitchen-remodeling",
-    metaTitle: "Kitchen Remodeling in Central & Eastern MA",
-    metaDescription: "Kitchen remodels managed start to finish: cabinets, islands, counters, backsplash and lighting, with licensed trades coordinated. See our Mansfield kitchen.",
+    metaTitle: "Kitchen Remodeling in Massachusetts | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Cabinets, islands, counters and lighting managed start to finish with licensed trades. A midrange minor kitchen averaged $28,936 in New England.",
     h1: "Kitchen Remodeling in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, remodels kitchens from demolition to final finish: cabinets, islands, countertops, backsplash and lighting. Plumbing, gas and electrical work goes to trades who hold the required licenses. Kitchens typically take about 3–6 weeks once materials are in.",
     cardSummary: "Cabinets, islands, countertops, backsplash and lighting, with plumbing and electrical trades coordinated.",
@@ -745,8 +742,8 @@ const CONTENT: ServiceContent[] = [
   // The bathroom photos come from several jobs whose towns were not recorded: never name a town for them.
   {
     slug: "bathroom-remodeling",
-    metaTitle: "Bathroom Remodeling in Central & Eastern MA",
-    metaDescription: "Bathroom remodels with waterproofed tile showers, frameless glass, vanities and fixtures; plumbing and electrical by licensed trades. See our bathroom photos.",
+    metaTitle: "Bathroom Remodeling in Massachusetts | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Waterproofed tile showers, glass, vanities and fixtures, plumbing and electrical by licensed trades. Owner-led from Northborough, MA. Free estimate.",
     h1: "Bathroom Remodeling in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, remodels bathrooms from demolition to final finish: tile and walk-in showers with waterproofing behind the tile, vanities, fixtures and frameless glass. Plumbing and electrical work goes to trades who hold the required licenses. Bathrooms typically take about 2–3 weeks once materials are in.",
     cardSummary: "Tile and walk-in showers, waterproofing, vanities, fixtures and glass, with plumbing and electrical trades coordinated.",
@@ -831,8 +828,8 @@ const CONTENT: ServiceContent[] = [
   // Basement finishing and whole-home remodels moved to home-remodeling (D3). No dollar figure anywhere (NO_CVV).
   {
     slug: "home-additions",
-    metaTitle: "Home Addition Contractor in Central & Eastern MA",
-    metaDescription: "Room and second-story additions, in-law suites, sunrooms and porches, from foundation to finish. See our Needham and Lynnfield additions. Free estimates.",
+    metaTitle: "Home Additions in Massachusetts | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Room and second-story additions, in-law suites and sunrooms, from permit and foundation to finish. See our Needham and Lynnfield additions. Free estimate.",
     h1: "Home Additions in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, builds room and second-story additions, in-law suites, sunrooms and porches, from the foundation to the finish. Larger additions typically take 2–4 months of construction after design and permits. See our Needham and Lynnfield additions below.",
     cardSummary: "Room and second-story additions, in-law suites, sunrooms and porches, from foundation to finish.",
@@ -957,8 +954,8 @@ const CONTENT: ServiceContent[] = [
   // No published case study and no photo (owner items O5, O14): text-only hero, typographic OG card. No dollar figure.
   {
     slug: "home-remodeling",
-    metaTitle: "Whole-Home Remodeling in Central & Eastern MA",
-    metaDescription: "First-floor and whole-home remodels, layout changes and basement finishing, with licensed trades coordinated. Owner-led, Northborough, MA. Free estimates.",
+    metaTitle: "Home Remodeling Contractor in MA | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Whole-floor remodels, layout changes and basement finishing with licensed trades coordinated by one owner-led team in Northborough, MA. Free estimate.",
     h1: "Whole-Home & Interior Remodeling in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, remodels whole homes and whole floors: first-floor remodels, layout and wall changes, and basement finishing, with the licensed trades coordinated. Whole-home remodels typically take 2–4 months of construction after design and permits.",
     cardSummary: "First-floor and whole-home remodels, layout and wall changes and basement finishing, with licensed trades coordinated.",
@@ -1063,8 +1060,8 @@ const CONTENT: ServiceContent[] = [
   // No photo (owner items O3, O14): text-only hero, typographic OG card. "Ceilings" stays only while the owner confirms it (O3).
   {
     slug: "interior-painting",
-    metaTitle: "Interior Painting in Central & Eastern MA",
-    metaDescription: "Interior walls, ceilings, trim and cabinets painted after patching, sanding, caulking and priming. Lead-safe rules for pre-1978 homes explained.",
+    metaTitle: "Interior Painting in MA | Waterfront Construction", // brand included: rendered with absoluteTitle (serp audit 10 Dec 2026 §2)
+    metaDescription: "Walls, ceilings, trim and cabinets painted after patching, sanding, caulking and priming. Lead-safe rules for pre-1978 homes. Owner-led, Northborough.",
     h1: "Interior Painting in Central & Eastern Massachusetts",
     summary: "Waterfront Construction Inc, an owner-led general contractor based in Northborough, MA, paints interior walls, ceilings, trim, doors and cabinets, after the prep that makes paint last: patching, sanding, caulking and priming. Interior painting normally needs no building permit, but homes built before 1978 fall under lead-safe renovation rules.",
     cardSummary: "Walls, ceilings, trim, doors and cabinets, painted after patching, sanding, caulking and priming.",

@@ -35,6 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!c) return {};
   return pageMeta({
     title: c.metaTitle, // region-level: never duplicates the /services/{slug}/northborough titles
+    absoluteTitle: true, // metaTitle already carries the brand (serp audit 10 Dec 2026 §2)
     description: c.metaDescription,
     path: `/services/${slug}`,
     image: c.og ? ogFor(c.og.slug, c.og.alt) : OG_IMAGE,

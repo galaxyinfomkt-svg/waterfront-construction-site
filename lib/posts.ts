@@ -922,8 +922,8 @@ export const posts: Post[] = [
   {
     slug: "vinyl-vs-fiber-cement-siding",
     title: "Vinyl vs. Fiber-Cement Siding: Which Is Better for a New England Home?",
-    seoTitle: "Vinyl vs. Fiber-Cement Siding in New England: Cost & ROI",
-    description: "Fiber cement averaged $20,678 and recouped 144.9% in New England vs. $17,590 and 92.7% for vinyl (Cost vs. Value 2025). Durability, upkeep and fire compared.",
+    seoTitle: "Vinyl vs. Fiber Cement Siding: $17,590 vs. $20,678 in NE",
+    description: "Fiber cement recouped 144.9% at resale in New England vs. 92.7% for vinyl (Cost vs. Value 2025). Durability, upkeep and fire rating compared.",
     excerpt: "A side-by-side comparison of vinyl and fiber-cement siding for New England homes: cost, resale, cold weather, upkeep, fire, installation and looks.",
     answer: `For most New England homes, fiber cement is the more durable, fire-resistant and better-resale choice, and vinyl is the lower-cost, lower-maintenance one. In Remodeling magazine's 2025 Cost vs. Value report, replacing about 1,250 square feet of siding in New England cost ${$("fiberCement")} in fiber cement (${pct("fiberCement")} recouped) versus ${$("vinylSiding")} in vinyl (${pct("vinylSiding")}).`,
     category: "Exteriors: siding & windows",
@@ -1148,8 +1148,8 @@ export const posts: Post[] = [
   {
     slug: "window-replacement-cost-massachusetts",
     title: "How Much Does Window Replacement Cost in Massachusetts?",
-    seoTitle: "Window Replacement Cost in Massachusetts (2026 Guide)",
-    description: "Replacing ten double-hung windows averaged $21,922 in vinyl and $27,226 in wood in New England (Cost vs. Value 2025). What changes the price in Massachusetts.",
+    seoTitle: "MA Window Replacement Cost: ~$2,200 per Window (2026)",
+    description: "Ten vinyl double-hung windows averaged $21,922 in New England, wood $27,226 (Cost vs. Value 2025). Price by frame, style and full-frame vs. insert in MA.",
     excerpt: "New England benchmarks for vinyl and wood replacement windows, what drives the price per window, permits, lead-safe rules and the end of the federal tax credit.",
     answer: `In Remodeling magazine's 2025 Cost vs. Value report, replacing ten 3-by-5-foot double-hung windows in New England averaged ${$("vinylWindows")} with vinyl windows and ${$("woodWindows")} with wood windows, roughly ${perEach("vinylWindows", 10, 100)} to ${perEach("woodWindows", 10, 100)} per window. Frame material, size and shape, insert or full-frame installation and rot around the openings move the price most.`,
     category: "Cost guides",
