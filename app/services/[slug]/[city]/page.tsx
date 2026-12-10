@@ -16,6 +16,9 @@ import { townCopy } from "@/lib/town-copy";
 import { townPageIndexed } from "@/lib/index-policy";
 import HeroPhoto from "@/components/HeroPhoto";
 import { SERVICE_HERO } from "@/lib/hero-photos";
+import LocalBody from "@/components/LocalBody";
+import LocalText from "@/components/LocalText";
+import { localPage, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
 
 // Service x town pages: 10 services x 201 places (2,010 pages), all prerendered. Every string comes from
 // townCopy() (lib/town-copy.ts), which builds the page only from verifiable data; keep the
@@ -40,7 +43,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!s || !c) return {};
   const k = townCopy(s, c);
   // Outside the indexing policy (lib/index-policy.ts): noindex,follow, still canonical to itself.
-  return pageMeta({ title: k.title, absoluteTitle: k.titleIsAbsolute, description: k.description, path: k.path, image: k.og, noindex: !townPageIndexed(s.slug, c) });
+  // Authored text (lib/local-pages.ts) brings its own meta description; title, H1 and URL never change.
+  const lp = localPage(s.slug, city);
+  return pageMeta({ title: k.title, absoluteTitle: k.titleIsAbsolute, description: lp?.meta ?? k.description, path: k.path, image: k.og, noindex: !townPageIndexed(s.slug, c) });
 }
 
 const block = "mt-12 border-t border-line pt-12"; // body blocks are separated by a hairline
@@ -51,20 +56,56 @@ export default async function ServiceTownPage({ params }: Props) {
   if (!s || !c) notFound();
   const k = townCopy(s, c);
   const url = pageUrl(k.path);
+  // Authored page? Then the hero summary, the body and the questions come from data/local/<service>/<town>.json
+  // (components/LocalBody.tsx); otherwise the page renders exactly as before.
+  const lp = localPage(s.slug, city);
+  const showQuote = Boolean(k.quote) && (!lp || SHOW_TESTIMONIALS);
 
   // No FAQPage here (V4.1): the one service×town question stays visible text only (the town-level Q&As are on the
   // city hub, which carries no FAQPage either, D7).
   const ld = pageGraph([
     webPageNode({
-      path: k.path, name: k.h1, description: k.description,
+      path: k.path, name: k.h1, description: lp?.meta ?? k.description,
       about: { "@id": `${url}#service` }, mainEntity: { "@id": `${url}#service` },
-      primaryImage: k.heroImage?.src, dateModified: k.updated.iso,
+      primaryImage: k.heroImage?.src, dateModified: lp ? LOCAL_PAGES_UPDATED : k.updated.iso,
       relatedLink: k.relatedLinks.map(pageUrl),
     }),
     townServiceNode(s, c, { h1: k.h1, summary: k.schemaSummary }),
     k.heroImage ? imageNode(k.heroImage.src, { caption: k.heroImage.caption, own: true, place: placeNode(c) }) : null,
     breadcrumbNode(k.crumbs),
   ]);
+
+  // The <nav> link lists (nearby places, other services, the one up-link to the city hub): the same in both layouts.
+  const navs = (first: boolean) => (
+    <>
+            {/* NEARBY — the 8 true nearest places, same service ("{Service} in Town, ST" anchors + distance from this place) */}
+            <nav aria-labelledby="nearby-h" className={first ? block : undefined}>
+              <h2 id="nearby-h" className="text-h2-doc text-navy">{k.nearbyHeading}</h2>
+              <ul className="mt-6 rule-list grid sm:grid-cols-2 gap-x-8 sm:border-t-0 sm:[&>li:nth-child(-n+2)]:border-t sm:[&>li:nth-child(-n+2)]:border-line">
+                {k.nearby.map((n) => (
+                  // Centered row: the town link and its distance side by side (wrapping under it if the cell is narrow).
+                  <li key={n.href} className="flex flex-wrap min-h-11 items-center justify-center gap-x-3 py-2">
+                    <Link prefetch={false} href={n.href} className="link-nav">{n.label}</Link>{" "}
+                    <span className="text-sm text-muted tnum whitespace-nowrap">{n.meta}</span>{" "}
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            {/* OTHER SERVICES IN THIS PLACE */}
+            <nav aria-labelledby="other-h" className={block}>
+              <h2 id="other-h" className="text-h2-doc text-navy">{k.otherHeading}</h2>{" "}
+              <ul className="mt-6 flex flex-wrap justify-center gap-2.5">
+                {k.otherServices.map((o) => (
+                  <li key={o.href}><Link prefetch={false} href={o.href} className="chip">{o.label}</Link>{" "}</li>
+                ))}
+              </ul>
+              {/* The ONE link up to this place's city hub (all ten services there); never in the hero (spec §4.3). */}
+              <p className="mt-8"><Link prefetch={false} href={k.cityHub.href} className="link-arrow"><ArrowLabel text={k.cityHub.label} /></Link></p>
+            </nav>
+
+    </>
+  );
 
   return (
     <>
@@ -80,7 +121,7 @@ export default async function ServiceTownPage({ params }: Props) {
           <div className="min-w-0 lg:col-span-7 lg:col-start-1 lg:row-start-1">
             <Breadcrumbs items={k.crumbs} />
             <h1 className="mt-5 text-h1-long text-navy"><Typeset text={k.h1} /></h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{k.summary}</p>
+            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{lp ? <LocalText text={lp.answer} /> : k.summary}</p>
             {k.heroNote && (
               <p className="mt-4 text-ink/80 max-w-[34em] mx-auto">
                 {k.heroNote.text}{" "}
@@ -100,7 +141,7 @@ export default async function ServiceTownPage({ params }: Props) {
 
           <EstimateForm className="min-w-0 self-start lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2" />
 
-          {k.quote && (
+          {showQuote && k.quote && (
             <figure className="min-w-0 lg:col-span-7 lg:col-start-1 lg:row-start-2 border-t border-line pt-6">
               <blockquote className="font-display text-[1.375rem] leading-[1.4] text-navy max-w-[34em] mx-auto">“{k.quote.text}”</blockquote>
               <figcaption className="mt-3 mx-auto max-w-[40em] text-[13px] text-muted text-balance">
@@ -112,6 +153,10 @@ export default async function ServiceTownPage({ params }: Props) {
         </div>
       </section>
 
+      {lp ? (
+        <LocalBody page={lp} navs={navs(false)} />
+      ) : (
+        <>
       {/* BODY — one centered column (46rem, every text centered): facts, proof, rules (first half); the mid-page
           estimate band; then questions and the nearby / sibling-service link blocks (second half) */}
       <section className="section-doc bg-paper">
@@ -219,38 +264,15 @@ export default async function ServiceTownPage({ params }: Props) {
               </>
             )}
 
-            {/* NEARBY — the 8 true nearest places, same service ("{Service} in Town, ST" anchors + distance from this place) */}
-            <nav aria-labelledby="nearby-h" className={k.faqs.length > 0 ? block : undefined}>
-              <h2 id="nearby-h" className="text-h2-doc text-navy">{k.nearbyHeading}</h2>
-              <ul className="mt-6 rule-list grid sm:grid-cols-2 gap-x-8 sm:border-t-0 sm:[&>li:nth-child(-n+2)]:border-t sm:[&>li:nth-child(-n+2)]:border-line">
-                {k.nearby.map((n) => (
-                  // Centered row: the town link and its distance side by side (wrapping under it if the cell is narrow).
-                  <li key={n.href} className="flex flex-wrap min-h-11 items-center justify-center gap-x-3 py-2">
-                    <Link prefetch={false} href={n.href} className="link-nav">{n.label}</Link>{" "}
-                    <span className="text-sm text-muted tnum whitespace-nowrap">{n.meta}</span>{" "}
-                  </li>
-                ))}
-              </ul>
-            </nav>
-
-            {/* OTHER SERVICES IN THIS PLACE */}
-            <nav aria-labelledby="other-h" className={block}>
-              <h2 id="other-h" className="text-h2-doc text-navy">{k.otherHeading}</h2>{" "}
-              <ul className="mt-6 flex flex-wrap justify-center gap-2.5">
-                {k.otherServices.map((o) => (
-                  <li key={o.href}><Link prefetch={false} href={o.href} className="chip">{o.label}</Link>{" "}</li>
-                ))}
-              </ul>
-              {/* The ONE link up to this place's city hub (all ten services there); never in the hero (spec §4.3). */}
-              <p className="mt-8"><Link prefetch={false} href={k.cityHub.href} className="link-arrow"><ArrowLabel text={k.cityHub.label} /></Link></p>
-            </nav>
-
+            {navs(k.faqs.length > 0)}
             <p className="mt-12 mx-auto max-w-[40em] text-[13px] text-muted">
               {k.footnote} {k.updated.label} <time dateTime={k.updated.iso}>{k.updated.date}</time>.
             </p>
           </div>
         </div>
       </section>
+        </>
+      )}
     </>
   );
 }
