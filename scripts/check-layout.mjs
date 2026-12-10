@@ -1,6 +1,6 @@
 // Usage: node scripts/check-layout.mjs [.next/server/app]   (run after `next build`)
 // Layout and link rules on every built page (spec §10.6, §13.4). Exit 1 on failure.
-//   - Every page has exactly one hero estimate form: one element id="estimate", and it carries data-estimate-form.
+//   - Every page (except /thank-you, which has none) has exactly one hero estimate form: one element id="estimate", and it carries data-estimate-form.
 //   - One mid-page estimate band (data-form-band) on every page except /contact, the 404 and /thank-you (none there).
 //   - At most 3 CTA rows (data-cta-row) on any page; service hubs, service×town pages and city hubs have 1–3.
 //   - No href to a retired service slug, and every internal href resolves to a built page, a public file or a
@@ -14,6 +14,8 @@ const MANIFEST = path.resolve(APP, "../../routes-manifest.json");
 const PUBLIC = path.resolve(process.cwd(), "public");
 const SITE = "https://waterfrontconstructionma.com";
 const NO_BAND = new Set(["/contact", "/_not-found", "/thank-you"]);
+// /thank-you has no form at all since Dec 2026 (a second form right after sending invited a duplicate request).
+const NO_FORM = new Set(["/thank-you"]);
 
 const errors = [];
 const fail = (m) => errors.push(m);
@@ -71,9 +73,10 @@ for (const [url, file] of PAGES) {
   // forms and bands
   const est = [...h.matchAll(/<[a-zA-Z][^>]*\sid="estimate"[^>]*>/g)].map((x) => x[0]);
   const forms = tags(h, "data-estimate-form");
-  if (est.length !== 1) fail(`${url}: ${est.length} elements with id="estimate" (expected exactly 1)`);
-  else if (!/\sdata-estimate-form(=|[\s>/])/.test(est[0])) fail(`${url}: #estimate has no data-estimate-form`);
-  if (forms.length !== 1) fail(`${url}: ${forms.length} data-estimate-form elements (expected exactly 1)`);
+  const nForms = NO_FORM.has(url) ? 0 : 1;
+  if (est.length !== nForms) fail(`${url}: ${est.length} elements with id="estimate" (expected ${nForms})`);
+  else if (nForms && !/\sdata-estimate-form(=|[\s>/])/.test(est[0])) fail(`${url}: #estimate has no data-estimate-form`);
+  if (forms.length !== nForms) fail(`${url}: ${forms.length} data-estimate-form elements (expected ${nForms})`);
   const bands = tags(h, "data-form-band").length, ctas = tags(h, "data-cta-row").length;
   if (NO_BAND.has(url) ? bands !== 0 : bands !== 1) fail(`${url}: ${bands} data-form-band (expected ${NO_BAND.has(url) ? 0 : 1})`);
   const isScaled = /^\/services\/[a-z0-9-]+(\/[a-z0-9-]+)?$/.test(url) || /^\/service-areas\/[a-z0-9-]+$/.test(url);
