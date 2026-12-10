@@ -233,7 +233,7 @@ export default function Home() {
                 )}
                 <p className="meta"><Index n={i + 1} /></p>
                 <h3>
-                  <Link href={`/services/${s.slug}`}>{s.name}</Link>
+                  <Link prefetch={false} href={`/services/${s.slug}`}>{s.name}</Link>
                 </h3>
                 <p className="body">{s.blurb}</p>
               </li>

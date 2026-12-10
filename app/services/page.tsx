@@ -105,12 +105,12 @@ export default function ServicesPage() {
                 )}
                 <p className="meta" aria-hidden="true"><span className="[counter-increment:svc] before:content-[counter(svc,decimal-leading-zero)]" /></p>
                 <h2 className="mt-2.5 font-display text-h3 text-navy">
-                  <Link href={`/services/${s.slug}`} className="after:absolute after:inset-0 after:content-[''] underline-offset-[.18em] decoration-1 group-hover:underline focus-visible:underline">{s.short}</Link>
+                  <Link prefetch={false} href={`/services/${s.slug}`} className="after:absolute after:inset-0 after:content-[''] underline-offset-[.18em] decoration-1 group-hover:underline focus-visible:underline">{s.short}</Link>
                 </h2>
                 <p className="body">{c.cardSummary}</p>{" "}
                 <p className="mt-3 text-sm text-muted"><span className="font-semibold text-ink">Typical timeline:</span> {s.timeline}</p>{" "}
                 <ul role="list" className="pt-4 text-sm sm:grid sm:grid-rows-subgrid sm:row-span-3 sm:gap-y-0">
-                  <li><Link href={`/services/${s.slug}`} className="link-arrow lift text-sm"><ArrowLabel text={`${s.name}: costs, permits and FAQ`} /></Link>{" "}</li>
+                  <li><Link prefetch={false} href={`/services/${s.slug}`} className="link-arrow lift text-sm"><ArrowLabel text={`${s.name}: costs, permits and FAQ`} /></Link>{" "}</li>
                   {costGuide && <li><Link href={`/blog/${costGuide.slug}`} className="block py-2 border-t border-line text-sm text-ink/80 hover:underline underline-offset-4 lift">{costGuide.title}</Link>{" "}</li>}
                   {project && <li><Link href={`/projects/${project.slug}`} className="block py-2 border-t border-line text-sm text-ink/80 hover:underline underline-offset-4 lift">Case study: {project.title}</Link>{" "}</li>}
                 </ul>

@@ -518,7 +518,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
               {related.map((o) => (
                 <li key={o.slug}>
                   {/* Centered row: the icon sits right before the service name; the blurb is centered under them. */}
-                  <Link href={`/services/${o.slug}`} className="group block py-5">
+                  <Link prefetch={false} href={`/services/${o.slug}`} className="group block py-5">
                     <span className="inline-flex items-center gap-2.5 max-w-full">
                       <ServiceIcon slug={o.slug} className="w-5 h-5 text-navy" />
                       <span className="font-medium text-ink group-hover:underline underline-offset-4">{o.short}</span>

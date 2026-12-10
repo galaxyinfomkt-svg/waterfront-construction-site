@@ -9,7 +9,7 @@ import { displayAddress } from "@/lib/address";
 import { HeaderClient, EstimateJumps } from "./chrome-client";
 import { PhoneIcon, MailIcon, FacebookIcon, InstagramIcon, ArrowLabel } from "./chrome-icons";
 
-// Registration/license numbers render only once the owner supplies them — never a placeholder.
+// Registration/license numbers render only once the owner supplies them â€” never a placeholder.
 const credentials = hasHic || hasCsl ? credentialLine({ insured: false }) : "";
 
 export function TopBar() {
@@ -31,7 +31,7 @@ export function TopBar() {
           </a>
         </div>
         <p className="hidden md:block text-white/80 truncate">
-          {credentials ? `${credentials} · ` : ""}Owner-led · Free estimates · {site.hours}
+          {credentials ? `${credentials} Â· ` : ""}Owner-led Â· Free estimates Â· {site.hours}
         </p>
       </div>
     </div>
@@ -93,10 +93,10 @@ export function SiteFooter() {
     // the legal row clear of the floating call button (bottom-left) and the chat bubble (bottom-right).
     <footer className="bg-stone text-ink text-center border-t border-line pt-[72px] pb-28">
       {/* Two columns until xl: at lg (1024) four columns leave the Contact column ~190px, which breaks the email
-          and wraps every service name. From xl each column is ≥230px. */}
+          and wraps every service name. From xl each column is â‰¥230px. */}
       <div className="container-x grid gap-12 md:grid-cols-2 xl:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
-          <Link href="/" aria-label={`${site.name}, home`} className="inline-block">
+          <Link prefetch={false} href="/" aria-label={`${site.name}, home`} className="inline-block">
             <Image src="/logo-header.png" alt={site.name} width={497} height={349} sizes="92px" className="h-14 w-auto" />
           </Link>
           <p className="mt-5 mx-auto text-sm text-muted max-w-[34ch]">
@@ -117,9 +117,9 @@ export function SiteFooter() {
           <p className="eyebrow mb-4">Services</p>
           <ul className="-mt-1.5">
             {services.map((s) => (
-              <li key={s.slug}><Link href={`/services/${s.slug}`} className={link}>{s.name}</Link></li>
+              <li key={s.slug}><Link prefetch={false} href={`/services/${s.slug}`} className={link}>{s.name}</Link></li>
             ))}
-            <li><Link href="/services" className="link-arrow"><ArrowLabel text="All services" /></Link></li>
+            <li><Link prefetch={false} href="/services" className="link-arrow"><ArrowLabel text="All services" /></Link></li>
           </ul>
         </nav>
 
@@ -140,21 +140,21 @@ export function SiteFooter() {
             Based in {serviceArea.base}. We take projects across {serviceArea.short}.
           </p>
           {/* The only break allowed is after the colon: "every town we serve" + arrow stays on one line. */}
-          <Link href="/service-areas" className="link-arrow mt-2"><span>Service areas:{" "}<span className="whitespace-nowrap"><ArrowLabel text="every town we serve" /></span></span></Link>
+          <Link prefetch={false} href="/service-areas" className="link-arrow mt-2"><span>Service areas:{" "}<span className="whitespace-nowrap"><ArrowLabel text="every town we serve" /></span></span></Link>
         </div>
       </div>
 
       <nav aria-label="Site" className="container-x mt-14">
         <ul className="flex flex-wrap justify-center gap-x-6 gap-y-1 border-t border-line pt-6">
           {footerLinks.map((l) => (
-            <li key={l.href}><Link href={l.href} className="inline-block py-1.5 text-[14.5px] text-ink hover:underline underline-offset-4">{l.label}</Link></li>
+            <li key={l.href}><Link prefetch={false} href={l.href} className="inline-block py-1.5 text-[14.5px] text-ink hover:underline underline-offset-4">{l.label}</Link></li>
           ))}
         </ul>
       </nav>
 
       <div className="container-x">
         <div className="mt-6 pt-6 border-t border-line text-[13px] text-muted flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-x-8 gap-y-2">
-          <span>© {year} {site.name}. All rights reserved.</span>
+          <span>Â© {year} {site.name}. All rights reserved.</span>
           {credentials && <span>{credentials}</span>}
           <span>Website by <a href="https://galaxyinfo.us" target="_blank" rel="nofollow noopener" className="text-ink underline underline-offset-4">galaxyinfo.us</a></span>
         </div>

@@ -115,7 +115,7 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
   return (
     <header ref={headerRef} className="sticky top-0 z-50 bg-white border-b border-line">
       <div className="container-x flex h-[72px] md:h-20 items-center justify-between gap-5">
-        <Link href="/" className="flex items-center shrink-0" aria-label={`${brand}, home`}>
+        <Link prefetch={false} href="/" className="flex items-center shrink-0" aria-label={`${brand}, home`}>
           {/* Eager but low priority: React does not preload it, so it never competes with the page's hero image (07 T07). */}
           <Image src="/logo-header.png" alt={brand} width={497} height={349} sizes="96px" loading="eager" fetchPriority="low" className="h-12 lg:h-14 w-auto" />
         </Link>
@@ -128,7 +128,7 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
               <div key={n.href} ref={svcRef} className="relative group/svc"
                 onMouseLeave={() => setSvcDismissed(false)}
                 onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setSvcDismissed(false); }}>
-                <Link ref={svcLinkRef} href={n.href} aria-current={isCurrent(pathname, n.href) ? "page" : undefined} className="navlink -mx-1.5 px-1.5 rounded-control">
+                <Link ref={svcLinkRef} prefetch={false} href={n.href} aria-current={isCurrent(pathname, n.href) ? "page" : undefined} className="navlink -mx-1.5 px-1.5 rounded-control">
                   {n.label}<ChevronDownIcon className={`w-3 h-3 text-muted transition-transform duration-150 ${svcDismissed ? "" : "group-hover/svc:rotate-180 group-focus-within/svc:rotate-180"}`} />
                 </Link>
                 <div className={`absolute -left-5 top-full pt-4 opacity-0 invisible transition-[opacity,visibility] duration-150 ${svcDismissed ? "" : "group-hover/svc:opacity-100 group-hover/svc:visible group-focus-within/svc:opacity-100 group-focus-within/svc:visible"}`}>
@@ -142,7 +142,7 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
                           <ul>
                             {g.items.map((s) => (
                               <li key={s.slug}>
-                                <Link href={`/services/${s.slug}`} aria-current={isCurrent(pathname, `/services/${s.slug}`) ? "page" : undefined}
+                                <Link prefetch={false} href={`/services/${s.slug}`} aria-current={isCurrent(pathname, `/services/${s.slug}`) ? "page" : undefined}
                                   className="flex items-center gap-3 min-h-11 px-3 rounded-control text-[14.5px] text-start text-ink/80 hover:bg-stone hover:text-navy aria-[current=page]:text-navy">
                                   <ServiceIcon slug={s.slug} className="w-5 h-5 shrink-0 text-muted" /><span><Typeset text={s.name} /></span>
                                 </Link>
@@ -152,12 +152,12 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
                         </div>
                       ))}
                     </div>
-                    <div className="mt-2 pt-1 border-t border-line"><Link href="/services" className="link-arrow px-3 text-sm"><ArrowLabel text="All services" /></Link></div>
+                    <div className="mt-2 pt-1 border-t border-line"><Link prefetch={false} href="/services" className="link-arrow px-3 text-sm"><ArrowLabel text="All services" /></Link></div>
                   </div>
                 </div>
               </div>
             ) : (
-              <Link key={n.href} href={n.href} aria-current={isCurrent(pathname, n.href) ? "page" : undefined} className="navlink -mx-1.5 px-1.5 rounded-control">{n.label}</Link>
+              <Link key={n.href} prefetch={false} href={n.href} aria-current={isCurrent(pathname, n.href) ? "page" : undefined} className="navlink -mx-1.5 px-1.5 rounded-control">{n.label}</Link>
             )
           )}
         </nav>
@@ -184,13 +184,13 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
             {nav.map((n) =>
               n.href === "/services" ? (
                 <div key={n.href} className="border-b border-line">
-                  <Link href={n.href} onClick={close} aria-current={isCurrent(pathname, n.href) ? "page" : undefined} className="flex items-center min-h-12 text-[17px] font-medium text-ink aria-[current=page]:text-navy aria-[current=page]:underline aria-[current=page]:decoration-1 aria-[current=page]:underline-offset-[.55em]">Services</Link>
+                  <Link prefetch={false} href={n.href} onClick={close} aria-current={isCurrent(pathname, n.href) ? "page" : undefined} className="flex items-center min-h-12 text-[17px] font-medium text-ink aria-[current=page]:text-navy aria-[current=page]:underline aria-[current=page]:decoration-1 aria-[current=page]:underline-offset-[.55em]">Services</Link>
                   {/* One column on phones; from sm two columns filled top to bottom (outside, then inside), so the
                       groups stay together and the Tab order runs column by column. */}
                   <ul className="grid grid-cols-1 sm:grid-cols-2 sm:grid-rows-5 sm:grid-flow-col sm:gap-x-8 pb-3">
                     {services.map((s) => (
                       <li key={s.slug}>
-                        <Link href={`/services/${s.slug}`} onClick={close} aria-current={isCurrent(pathname, `/services/${s.slug}`) ? "page" : undefined}
+                        <Link prefetch={false} href={`/services/${s.slug}`} onClick={close} aria-current={isCurrent(pathname, `/services/${s.slug}`) ? "page" : undefined}
                           className="flex items-center gap-3 min-h-11 pl-1 text-[15px] text-ink/80 aria-[current=page]:text-navy aria-[current=page]:underline aria-[current=page]:decoration-1 aria-[current=page]:underline-offset-[.55em]">
                           <ServiceIcon slug={s.slug} className="w-5 h-5 shrink-0 text-muted" />{s.name}
                         </Link>
@@ -199,7 +199,7 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
                   </ul>
                 </div>
               ) : (
-                <Link key={n.href} href={n.href} onClick={close} aria-current={isCurrent(pathname, n.href) ? "page" : undefined}
+                <Link key={n.href} prefetch={false} href={n.href} onClick={close} aria-current={isCurrent(pathname, n.href) ? "page" : undefined}
                   className="flex items-center min-h-12 text-[17px] font-medium text-ink border-b border-line aria-[current=page]:text-navy aria-[current=page]:underline aria-[current=page]:decoration-1 aria-[current=page]:underline-offset-[.55em]">{n.label}</Link>
               )
             )}
@@ -217,6 +217,7 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
 export function EstimateLink({ className = "", children, onDone }: { className?: string; children: ReactNode; onDone?: () => void }) {
   return (
     <Link
+      prefetch={false}
       href="/contact#estimate"
       className={className}
       onNavigate={(e) => {
