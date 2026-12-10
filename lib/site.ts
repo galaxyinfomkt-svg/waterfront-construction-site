@@ -22,12 +22,12 @@ export const site = {
   // Massachusetts law (M.G.L. c.142A §17 / 201 CMR 18.00) requires the HIC registration number on
   // every advertisement, including web pages. Fill these in from the owner's documents — every
   // credential line on the site renders only when its value is set (never a placeholder).
-  hic: "", // MA Home Improvement Contractor registration #, e.g. "123456"
+  hic: "196540", // MA Home Improvement Contractor registration # (MA Contractor Hub, active, holder: the company)
   csl: "", // MA Construction Supervisor License # held by the owner, e.g. "CS-123456"
   // ---- added for structured data (08-schema.md §4). Empty / false = not rendered anywhere. ----
-  legalName: "", // exact name on the MA Corporations Division record, e.g. "Waterfront Construction Inc." ← OWNER
-  hicHolder: "company" as "company" | "owner", // whose name is on the HIC certificate ← OWNER
-  hicExpires: "", // ISO date on the HIC card, e.g. "2027-05-31" ← OWNER (optional)
+  legalName: "Waterfront Construction, Inc.", // name on the HIC registration record
+  hicHolder: "company" as "company" | "owner", // the HIC registration is held by the company (MA Contractor Hub)
+  hicExpires: "2028-06-08", // HIC registration expiry (MA Contractor Hub)
   cslExpires: "", // ISO date on the CSL card ← OWNER (optional)
   street: "44 Bearfoot Road", locality: "Northborough", region: "MA", postalCode: "01532",
   showStreet: true, // false if the GBP is a service-area business with the address hidden ← OWNER
