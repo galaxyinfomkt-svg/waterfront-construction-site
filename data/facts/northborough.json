@@ -1,0 +1,380 @@
+{
+ "town": "Northborough",
+ "state": "MA",
+ "slug": "northborough",
+ "label": "Northborough, MA",
+ "county": "Worcester County",
+ "isBase": true,
+ "fromNorthborough": null,
+ "nearestServedPlaces": [
+  {
+   "town": "Westborough",
+   "label": "Westborough, MA",
+   "slug": "westborough",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Shrewsbury",
+   "label": "Shrewsbury, MA",
+   "slug": "shrewsbury",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Berlin",
+   "label": "Berlin, MA",
+   "slug": "berlin",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Marlborough",
+   "label": "Marlborough, MA",
+   "slug": "marlborough",
+   "miles": 5,
+   "direction": "east"
+  },
+  {
+   "town": "Boylston",
+   "label": "Boylston, MA",
+   "slug": "boylston",
+   "miles": 6,
+   "direction": "northwest"
+  },
+  {
+   "town": "Southborough",
+   "label": "Southborough, MA",
+   "slug": "southborough",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Hudson",
+   "label": "Hudson, MA",
+   "slug": "hudson",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Clinton",
+   "label": "Clinton, MA",
+   "slug": "clinton",
+   "miles": 7,
+   "direction": "north"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 21,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 29,
+   "direction": "southeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 34,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 34,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 39,
+   "direction": "northeast",
+   "outOfState": true
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 301,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 6108,
+   "typicalYearBuilt": 1980,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 49,
+   "pctOwnerOccupied": 83,
+   "pctSingleFamily": 75,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 2,
+    "1950s": 13,
+    "1960s": 9,
+    "1970s": 14,
+    "1980s": 18,
+    "1990s": 13,
+    "2000s": 9,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4566,
+   "attached": 489,
+   "two": 147,
+   "threeFour": 322,
+   "fivePlus": 584,
+   "mobile": 0,
+   "total": 6108
+  },
+  "heating": {
+   "occupiedHomes": 5929,
+   "homes": {
+    "gas": 2095,
+    "bottled": 444,
+    "electric": 807,
+    "oil": 2459,
+    "wood": 52,
+    "solar": 11,
+    "other": 61
+   },
+   "pct": {
+    "gas": 35,
+    "bottled": 7,
+    "electric": 14,
+    "oil": 41,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 620000,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 306,
+   "datedBefore1800": 40,
+   "dated1800s": 210,
+   "dated1900to1949": 41,
+   "oldestDatedYear": 1711,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     67
+    ],
+    [
+     "Victorian Eclectic",
+     42
+    ],
+    [
+     "Federal",
+     27
+    ],
+    [
+     "Colonial Revival",
+     18
+    ],
+    [
+     "Queen Anne",
+     17
+    ],
+    [
+     "Georgian",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Meeting House Common Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Wachusett Aqueduct Linear District",
+    "Westborough State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    120,
+    160
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "researched": {
+  "permitOffice": "Northborough Building Department, Town Offices, 63 Main Street. Building, plumbing, gas, electrical and HVAC permits are pulled online through the town's online permit center. The department also enforces the town's zoning bylaw.",
+  "permitSource": "https://www.northboroughma.gov/building-department ; https://www.town.northborough.ma.us/node/915",
+  "demolitionDelay": "Town Code Part 2, Chapter 2-36 (demolition delay), adopted at the April 10, 1979 Annual Town Meeting: covers buildings 100 or more years old, in whole or in part, that the Historical Commission finds historically or architecturally significant.",
+  "demolitionSource": "https://ecode360.com/41978379",
+  "checked": "2026-12-10"
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "21",
+  "27",
+  "29",
+  "34",
+  "35",
+  "36",
+  "39",
+  "40",
+  "41",
+  "42",
+  "48",
+  "49",
+  "50",
+  "52",
+  "61",
+  "63",
+  "67",
+  "75",
+  "83",
+  "100",
+  "118",
+  "120",
+  "139",
+  "147",
+  "160",
+  "210",
+  "301",
+  "306",
+  "322",
+  "360",
+  "444",
+  "489",
+  "584",
+  "780",
+  "807",
+  "915",
+  "1711",
+  "1979",
+  "1980",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "2095",
+  "2459",
+  "4566",
+  "5929",
+  "6108",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "620000",
+  "41978379"
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "town": "Westford",
+ "state": "MA",
+ "slug": "westford",
+ "label": "Westford, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 21,
+  "direction": "northeast",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Littleton",
+   "label": "Littleton, MA",
+   "slug": "littleton",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Chelmsford",
+   "label": "Chelmsford, MA",
+   "slug": "chelmsford",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Carlisle",
+   "label": "Carlisle, MA",
+   "slug": "carlisle",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Acton",
+   "label": "Acton, MA",
+   "slug": "acton",
+   "miles": 7,
+   "direction": "south"
+  },
+  {
+   "town": "Groton",
+   "label": "Groton, MA",
+   "slug": "groton",
+   "miles": 7,
+   "direction": "west"
+  },
+  {
+   "town": "Boxborough",
+   "label": "Boxborough, MA",
+   "slug": "boxborough",
+   "miles": 8,
+   "direction": "southwest"
+  },
+  {
+   "town": "Ayer",
+   "label": "Ayer, MA",
+   "slug": "ayer",
+   "miles": 8,
+   "direction": "west"
+  },
+  {
+   "town": "Billerica",
+   "label": "Billerica, MA",
+   "slug": "billerica",
+   "miles": 9,
+   "direction": "east"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 19,
+   "direction": "northeast",
+   "outOfState": true
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 20,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 20,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 23,
+   "direction": "southeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 39,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 394,
+  "milesFromCoast": 28,
+  "housing": {
+   "homes": 9241,
+   "typicalYearBuilt": 1983,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 45,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 1,
+    "1950s": 8,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 15,
+    "1990s": 19,
+    "2000s": 11,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7317,
+   "attached": 728,
+   "two": 161,
+   "threeFour": 74,
+   "fivePlus": 956,
+   "mobile": 5,
+   "total": 9241
+  },
+  "heating": {
+   "occupiedHomes": 8795,
+   "homes": {
+    "gas": 6117,
+    "bottled": 349,
+    "electric": 810,
+    "oil": 1417,
+    "wood": 75,
+    "other": 19,
+    "none": 8
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 4,
+    "electric": 9,
+    "oil": 16,
+    "wood": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 748500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-07-01",
+   "specialized": "2028-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 726,
+   "datedBefore1800": 40,
+   "dated1800s": 302,
+   "dated1900to1949": 278,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     166
+    ],
+    [
+     "Colonial Revival",
+     96
+    ],
+    [
+     "Cape",
+     34
+    ],
+    [
+     "Federal",
+     29
+    ],
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Bungalow",
+     19
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Brookside Historic District",
+    "Forge Village Historic District",
+    "Graniteville Historic District",
+    "Parker Village Historic District",
+    "Westford Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    123,
+    165
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25",
+  "28",
+  "29",
+  "30",
+  "34",
+  "35",
+  "39",
+  "40",
+  "45",
+  "48",
+  "50",
+  "52",
+  "70",
+  "74",
+  "75",
+  "79",
+  "86",
+  "96",
+  "116",
+  "123",
+  "144",
+  "161",
+  "165",
+  "166",
+  "278",
+  "302",
+  "349",
+  "394",
+  "726",
+  "728",
+  "780",
+  "810",
+  "956",
+  "1417",
+  "1700",
+  "1983",
+  "1991",
+  "2014",
+  "2020",
+  "2024",
+  "2026",
+  "2028",
+  "6117",
+  "7317",
+  "8795",
+  "9241",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "748500"
+ ]
+}

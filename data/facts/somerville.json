@@ -1,0 +1,391 @@
+{
+ "town": "Somerville",
+ "state": "MA",
+ "slug": "somerville",
+ "label": "Somerville, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 28,
+  "direction": "east",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Cambridge",
+   "label": "Cambridge, MA",
+   "slug": "cambridge",
+   "miles": 1,
+   "direction": "south"
+  },
+  {
+   "town": "Medford",
+   "label": "Medford, MA",
+   "slug": "medford",
+   "miles": 2,
+   "direction": "north"
+  },
+  {
+   "town": "Everett",
+   "label": "Everett, MA",
+   "slug": "everett",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Boston",
+   "label": "Boston, MA",
+   "slug": "boston",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Malden",
+   "label": "Malden, MA",
+   "slug": "malden",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Chelsea",
+   "label": "Chelsea, MA",
+   "slug": "chelsea",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Arlington",
+   "label": "Arlington, MA",
+   "slug": "arlington",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Brookline",
+   "label": "Brookline, MA",
+   "slug": "brookline",
+   "miles": 4,
+   "direction": "south"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 10,
+   "direction": "southwest",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 11,
+   "direction": "north",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 11,
+   "direction": "north",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 25,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 28,
+   "direction": "north",
+   "outOfState": true
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 104,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 37756,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 59,
+   "pctBuiltBefore1960": 69,
+   "pctBuiltBefore1980": 80,
+   "pctOwnerOccupied": 34,
+   "pctSingleFamily": 10,
+   "pctIn2to4FamilyBuildings": 64,
+   "pctByDecade": {
+    "pre1940": 59,
+    "1940s": 4,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 6,
+    "1980s": 4,
+    "1990s": 3,
+    "2000s": 3,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3959,
+   "attached": 1608,
+   "two": 10654,
+   "threeFour": 10189,
+   "fivePlus": 11294,
+   "mobile": 50,
+   "total": 37756
+  },
+  "heating": {
+   "occupiedHomes": 35715,
+   "homes": {
+    "gas": 24824,
+    "bottled": 1108,
+    "electric": 6905,
+    "oil": 2202,
+    "coal": 12,
+    "wood": 51,
+    "solar": 79,
+    "other": 180,
+    "none": 354
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 3,
+    "electric": 19,
+    "oil": 6,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 911300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2023-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1152,
+   "datedBefore1800": 8,
+   "dated1800s": 805,
+   "dated1900to1949": 297,
+   "oldestDatedYear": 1704,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     168
+    ],
+    [
+     "Second Empire",
+     155
+    ],
+    [
+     "Italianate",
+     150
+    ],
+    [
+     "Colonial Revival",
+     137
+    ],
+    [
+     "Greek Revival",
+     64
+    ],
+    [
+     "Victorian Eclectic",
+     58
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Aldersey - Summit Historic District",
+    "Bow Street Historic District",
+    "Campbell Park - Meacham Road Historic District",
+    "Central - Atherton - Spring - Summer Streets",
+    "Chester Street Historic District",
+    "Columbus Avenue - Warren Avenue Historic District",
+    "Dane Street Local Historic District",
+    "East Somerville Local Historic District",
+    "Everett Street Local Historic District",
+    "Flint Street Local Historic District",
+    "Florence - Myrtle Streets Local Historic District",
+    "Harvard Hill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Alewife Brook Parkway",
+    "Bow Street Historic District",
+    "Central - Atherton - Spring - Summer Streets",
+    "Middlesex Canal Historic and Archaeological District",
+    "Mount Vernon Street Historic District",
+    "Mystic Valley Parkway",
+    "Spring Hill Historic District",
+    "Westwood Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 99,
+   "frostNightsRange": [
+    71,
+    118
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "19",
+  "24",
+  "25",
+  "28",
+  "30",
+  "34",
+  "40",
+  "49",
+  "50",
+  "51",
+  "52",
+  "58",
+  "59",
+  "64",
+  "69",
+  "70",
+  "71",
+  "79",
+  "80",
+  "99",
+  "104",
+  "118",
+  "119",
+  "137",
+  "150",
+  "155",
+  "168",
+  "180",
+  "297",
+  "354",
+  "780",
+  "805",
+  "1108",
+  "1152",
+  "1608",
+  "1704",
+  "1938",
+  "1991",
+  "2012",
+  "2020",
+  "2023",
+  "2024",
+  "2026",
+  "2202",
+  "3959",
+  "6905",
+  "10189",
+  "10654",
+  "11294",
+  "24824",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "35715",
+  "37756",
+  "911300"
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "town": "Lexington",
+ "state": "MA",
+ "slug": "lexington",
+ "label": "Lexington, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 23,
+  "direction": "northeast",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Bedford",
+   "label": "Bedford, MA",
+   "slug": "bedford",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Arlington",
+   "label": "Arlington, MA",
+   "slug": "arlington",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Burlington",
+   "label": "Burlington, MA",
+   "slug": "burlington",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Belmont",
+   "label": "Belmont, MA",
+   "slug": "belmont",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Woburn",
+   "label": "Woburn, MA",
+   "slug": "woburn",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Lincoln",
+   "label": "Lincoln, MA",
+   "slug": "lincoln",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Winchester",
+   "label": "Winchester, MA",
+   "slug": "winchester",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Waltham",
+   "label": "Waltham, MA",
+   "slug": "waltham",
+   "miles": 5,
+   "direction": "south"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 11,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 11,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 11,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 24,
+   "direction": "north",
+   "outOfState": true
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 29,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 210,
+  "milesFromCoast": 15,
+  "housing": {
+   "homes": 12754,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 80,
+   "pctSingleFamily": 74,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 5,
+    "1950s": 17,
+    "1960s": 14,
+    "1970s": 7,
+    "1980s": 6,
+    "1990s": 6,
+    "2000s": 10,
+    "2010s": 10,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9394,
+   "attached": 1138,
+   "two": 267,
+   "threeFour": 320,
+   "fivePlus": 1635,
+   "mobile": 0,
+   "total": 12754
+  },
+  "heating": {
+   "occupiedHomes": 12477,
+   "homes": {
+    "gas": 6025,
+    "bottled": 724,
+    "electric": 1762,
+    "oil": 3868,
+    "wood": 8,
+    "solar": 25,
+    "other": 65
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 6,
+    "electric": 14,
+    "oil": 31,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1203100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 2192,
+   "datedBefore1800": 51,
+   "dated1800s": 607,
+   "dated1900to1949": 964,
+   "oldestDatedYear": 1636,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     514
+    ],
+    [
+     "Contemporary",
+     390
+    ],
+    [
+     "Split-Level - Raised Ranch",
+     219
+    ],
+    [
+     "Queen Anne",
+     169
+    ],
+    [
+     "Craftsman",
+     133
+    ],
+    [
+     "Cape",
+     130
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Battle Green Historic District",
+    "Buckman Tavern",
+    "East Village Historic District",
+    "Hancock - Clarke Historic District",
+    "Lexington Green",
+    "Lexington Green Historic District",
+    "Munroe Tavern Historic District",
+    "Sanderson House - Munroe Tavern"
+   ],
+   "nationalRegisterDistricts": [
+    "Buckman Tavern",
+    "Lexington Green",
+    "Lexington Green Historic District",
+    "Metropolitan State Hospital",
+    "Minute Man National Historical Park",
+    "Peacock Farm Historic District",
+    "Sanderson House - Munroe Tavern",
+    "Six Moon Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    107,
+    150
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "14",
+  "15",
+  "17",
+  "21",
+  "23",
+  "24",
+  "25",
+  "27",
+  "29",
+  "30",
+  "31",
+  "40",
+  "43",
+  "48",
+  "51",
+  "52",
+  "65",
+  "74",
+  "80",
+  "107",
+  "118",
+  "130",
+  "131",
+  "133",
+  "150",
+  "169",
+  "210",
+  "219",
+  "267",
+  "320",
+  "390",
+  "514",
+  "607",
+  "724",
+  "780",
+  "964",
+  "1138",
+  "1635",
+  "1636",
+  "1762",
+  "1965",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2026",
+  "2192",
+  "3868",
+  "6025",
+  "9394",
+  "12477",
+  "12754",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "1203100"
+ ]
+}

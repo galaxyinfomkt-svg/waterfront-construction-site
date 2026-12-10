@@ -1,0 +1,371 @@
+{
+ "town": "Sutton",
+ "state": "MA",
+ "slug": "sutton",
+ "label": "Sutton, MA",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 13,
+  "direction": "southwest",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Millbury",
+   "label": "Millbury, MA",
+   "slug": "millbury",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Auburn",
+   "label": "Auburn, MA",
+   "slug": "auburn",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Grafton",
+   "label": "Grafton, MA",
+   "slug": "grafton",
+   "miles": 6,
+   "direction": "northeast"
+  },
+  {
+   "town": "Whitinsville",
+   "label": "Whitinsville, MA",
+   "slug": "whitinsville",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Oxford",
+   "label": "Oxford, MA",
+   "slug": "oxford",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Northbridge",
+   "label": "Northbridge, MA",
+   "slug": "northbridge",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Douglas",
+   "label": "Douglas, MA",
+   "slug": "douglas",
+   "miles": 7,
+   "direction": "south"
+  },
+  {
+   "town": "Worcester",
+   "label": "Worcester, MA",
+   "slug": "worcester",
+   "miles": 8,
+   "direction": "north"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 29,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 29,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 45,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 45,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 53,
+   "direction": "northeast",
+   "outOfState": true
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 668,
+  "milesFromCoast": 43,
+  "housing": {
+   "homes": 3600,
+   "typicalYearBuilt": 1981,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 47,
+   "pctOwnerOccupied": 90,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 3,
+    "1950s": 7,
+    "1960s": 10,
+    "1970s": 13,
+    "1980s": 22,
+    "1990s": 9,
+    "2000s": 17,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3017,
+   "attached": 253,
+   "two": 114,
+   "threeFour": 123,
+   "fivePlus": 93,
+   "mobile": 0,
+   "total": 3600
+  },
+  "heating": {
+   "occupiedHomes": 3411,
+   "homes": {
+    "gas": 370,
+    "bottled": 212,
+    "electric": 350,
+    "oil": 2230,
+    "wood": 202,
+    "other": 47
+   },
+   "pct": {
+    "gas": 11,
+    "bottled": 6,
+    "electric": 10,
+    "oil": 65,
+    "wood": 6,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 523100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 607,
+   "datedBefore1800": 67,
+   "dated1800s": 338,
+   "dated1900to1949": 98,
+   "oldestDatedYear": 1719,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     72
+    ],
+    [
+     "Federal",
+     31
+    ],
+    [
+     "Victorian Eclectic",
+     27
+    ],
+    [
+     "Ranch",
+     22
+    ],
+    [
+     "Postwar Traditional",
+     20
+    ],
+    [
+     "Colonial Revival",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District",
+    "Manchaug Village Historic District",
+    "Marble, Freegrace Farm Historic District",
+    "Sutton Center Historic District",
+    "West Sutton Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    116,
+    157
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "10",
+  "11",
+  "13",
+  "15",
+  "17",
+  "20",
+  "22",
+  "23",
+  "27",
+  "29",
+  "31",
+  "32",
+  "35",
+  "43",
+  "45",
+  "47",
+  "49",
+  "50",
+  "52",
+  "53",
+  "65",
+  "67",
+  "72",
+  "84",
+  "90",
+  "93",
+  "98",
+  "114",
+  "116",
+  "119",
+  "123",
+  "137",
+  "157",
+  "202",
+  "212",
+  "253",
+  "338",
+  "350",
+  "370",
+  "607",
+  "668",
+  "780",
+  "1719",
+  "1981",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "2230",
+  "3017",
+  "3411",
+  "3600",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "523100"
+ ]
+}

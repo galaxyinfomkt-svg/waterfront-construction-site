@@ -1,0 +1,391 @@
+{
+ "town": "Cambridge",
+ "state": "MA",
+ "slug": "cambridge",
+ "label": "Cambridge, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 28,
+  "direction": "east",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Somerville",
+   "label": "Somerville, MA",
+   "slug": "somerville",
+   "miles": 1,
+   "direction": "north"
+  },
+  {
+   "town": "Boston",
+   "label": "Boston, MA",
+   "slug": "boston",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Medford",
+   "label": "Medford, MA",
+   "slug": "medford",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Brookline",
+   "label": "Brookline, MA",
+   "slug": "brookline",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Everett",
+   "label": "Everett, MA",
+   "slug": "everett",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Arlington",
+   "label": "Arlington, MA",
+   "slug": "arlington",
+   "miles": 4,
+   "direction": "northwest"
+  },
+  {
+   "town": "Chelsea",
+   "label": "Chelsea, MA",
+   "slug": "chelsea",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Watertown",
+   "label": "Watertown, MA",
+   "slug": "watertown",
+   "miles": 4,
+   "direction": "west"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 9,
+   "direction": "southwest",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 12,
+   "direction": "north",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 12,
+   "direction": "north",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 24,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 29,
+   "direction": "north",
+   "outOfState": true
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 22,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 54840,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 47,
+   "pctBuiltBefore1960": 54,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 33,
+   "pctSingleFamily": 10,
+   "pctIn2to4FamilyBuildings": 40,
+   "pctByDecade": {
+    "pre1940": 47,
+    "1940s": 3,
+    "1950s": 4,
+    "1960s": 5,
+    "1970s": 9,
+    "1980s": 7,
+    "1990s": 5,
+    "2000s": 8,
+    "2010s": 10,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5416,
+   "attached": 3549,
+   "two": 6590,
+   "threeFour": 9347,
+   "fivePlus": 29910,
+   "mobile": 28,
+   "total": 54840
+  },
+  "heating": {
+   "occupiedHomes": 49444,
+   "homes": {
+    "gas": 31452,
+    "bottled": 1110,
+    "electric": 13765,
+    "oil": 1786,
+    "coal": 10,
+    "solar": 126,
+    "other": 289,
+    "none": 906
+   },
+   "pct": {
+    "gas": 64,
+    "bottled": 2,
+    "electric": 28,
+    "oil": 4,
+    "other": 1,
+    "none": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1092100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2010-07-01",
+   "specialized": "2023-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1325,
+   "datedBefore1800": 37,
+   "dated1800s": 677,
+   "dated1900to1949": 385,
+   "oldestDatedYear": 1630,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     257
+    ],
+    [
+     "Greek Revival",
+     152
+    ],
+    [
+     "Queen Anne",
+     123
+    ],
+    [
+     "Second Empire",
+     122
+    ],
+    [
+     "Italianate",
+     99
+    ],
+    [
+     "Row House",
+     56
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Berkeley Street Historic District",
+    "Cambridge Common Historic District",
+    "Christ Church",
+    "Elmwood (James Russell Lowell House)",
+    "Follen Street Historic District",
+    "Fort Washington Historic District",
+    "Harvard Yard Historic District",
+    "Longfellow House - Washington's Headquarters National Historic Site",
+    "Old Cambridge Historic District",
+    "Old Harvard Yard"
+   ],
+   "nationalRegisterDistricts": [
+    "Alewife Brook Parkway",
+    "Ash Street Historic District",
+    "Avon Hill Historic District",
+    "Bennink - Douglas Cottages",
+    "Berkeley Street Historic District",
+    "Bigelow Street Historic District",
+    "Blake and Knowles Steam Pump Company",
+    "Cambridge Common Historic District",
+    "Central Square Historic District",
+    "Charles River Basin Historic District",
+    "Christ Church",
+    "City Hall Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 109,
+   "frostNightsRange": [
+    84,
+    126
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "22",
+  "24",
+  "25",
+  "28",
+  "29",
+  "30",
+  "33",
+  "37",
+  "40",
+  "47",
+  "48",
+  "52",
+  "54",
+  "56",
+  "64",
+  "68",
+  "84",
+  "99",
+  "109",
+  "120",
+  "122",
+  "123",
+  "126",
+  "152",
+  "257",
+  "289",
+  "385",
+  "677",
+  "780",
+  "906",
+  "1110",
+  "1325",
+  "1630",
+  "1786",
+  "1950",
+  "1991",
+  "2010",
+  "2020",
+  "2023",
+  "2024",
+  "2026",
+  "3549",
+  "5416",
+  "6590",
+  "9347",
+  "13765",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "29910",
+  "301.2",
+  "31452",
+  "49444",
+  "54840",
+  "1092100"
+ ]
+}
