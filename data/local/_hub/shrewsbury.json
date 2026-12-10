@@ -1,0 +1,49 @@
+{
+ "service": "_hub",
+ "town": "shrewsbury",
+ "meta": "Shrewsbury, MA home projects from our Northborough office 4 miles away: online permits, the SELCO electric utility, housing data and a free estimate.",
+ "answer": "Shrewsbury's town centre is about 4 miles southwest of our shop at 44 Bearfoot Road, Northborough. Waterfront Construction offers ten services there, among them siding, windows, decks, kitchens, baths and additions, each priced on a free written estimate with every item spelled out.",
+ "sections": [
+  {
+   "heading": "A big suburb built in waves",
+   "paragraphs": [
+    "Shrewsbury counts 15,393 homes in the Census, and 72% of them are owner-occupied. Its housing came in waves rather than all at once. The 1990s are the largest single decade, with 21% of today's homes; the 1950s added 15% and the 1970s 14%. Only 11% of the houses predate 1940, and the typical one was built in 1979.",
+    "About 65% are detached single-family houses. The rest is a wide mix, from 1,213 attached units to 3,152 homes in buildings of five or more units, which is why a job here can mean a cape, a townhouse or a condominium. The Census estimate for the median value of an owned home is $592,300."
+   ]
+  },
+  {
+   "heading": "Permits, and a town that runs its own electric company",
+   "paragraphs": [
+    "Building permits come from the Town of Shrewsbury Building Inspector's Office and are applied for online through the town's ViewPoint portal, a system run by OpenGov. Since January 1, 2019, the same Building Department has also handled every electrical permit and inspection in town.",
+    "Electricity in Shrewsbury is supplied by SELCO, Shrewsbury Electric and Cable Operations, a municipal light plant. Certain electrical permits need a Work Request number from SELCO, requested through the town's online storefront, so an electrician working on a panel or a new service should start there. Natural gas comes from Eversource."
+   ]
+  },
+  {
+   "heading": "Old buildings and a local district",
+   "paragraphs": [
+    "The state's historic inventory holds 71 Shrewsbury buildings, the earliest dated 1720, and 35 of them were built in the first half of the 1900s. The Shrewsbury Historic District is both a local historic district and a National Register district. Inside the local district, exterior changes seen from a public way need the district commission's approval before work begins.",
+    "Westborough and Worcester are each about 5 miles from Shrewsbury, West Boylston and Grafton 6, and Boylston, Berlin and Millbury 7. We work in all of them."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Nearest job with photos",
+  "text": "There is no Shrewsbury project on our site yet. The nearest one with a photo record is a porch addition in Needham, 25 miles east, documented through the dig, the foundation pour and the framing of its posts and roof."
+ },
+ "faqs": [
+  {
+   "q": "Where do I apply for a building permit in Shrewsbury?",
+   "a": "Online, with the Building Inspector's Office, through the town's ViewPoint permitting portal."
+  },
+  {
+   "q": "Why would my electrician need SELCO?",
+   "a": "Shrewsbury owns its electric utility. Some electrical permits need a SELCO Work Request number before they can go ahead."
+  },
+  {
+   "q": "How far are you from Shrewsbury?",
+   "a": "About 4 miles as the crow flies. Shrewsbury is southwest of our Northborough base."
+  }
+ ],
+ "sources": "Census ACS 2020-24; MHC inventory via MassGIS; MassGIS utility layers; SELCO wiring page; Town of Shrewsbury permit notice of 2020; read December 2026."
+}

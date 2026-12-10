@@ -1,0 +1,42 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "clinton",
+ "meta": "Bathroom remodeling in Clinton, MA, where 54% of homes predate 1960: old drains, outside venting, GFCI and stacked baths. Free written estimate.",
+ "answer": "Bathroom remodels in Clinton are handled from our Northborough office, about 7 miles south. With 54% of Clinton homes built before 1960, many bathrooms here are small rooms with old drains and no real exhaust fan. Tile, glass and fixture options are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The pre-1960 bath",
+   "paragraphs": [
+    "Pre-1960 baths commonly combine a heavy cast-iron tub, tile laid on a thick mortar base, cast-iron or galvanized drains and a window where a fan should be. Pulling the tub reveals the floor framing under it, the part of the room that has taken the most water over the decades. Get a written answer on how rotted joists under the tub would be handled and priced.",
+    "Current code calls for a fan that exhausts outside the house rather than into attic space, and ground-fault protection on every receptacle in the room. Both are easy to price at the start and costly to add once the tile is up."
+   ]
+  },
+  {
+   "heading": "Baths stacked over each other",
+   "paragraphs": [
+    "In two- and three-family buildings the baths usually sit one above the other, sharing a drain stack. The drain for the upper bath often runs through the ceiling of the unit below, so a leak or a drain change on one floor reaches into another household. Where the bath sees hard use, a pressure-balancing valve, a fan on a humidity switch and walls of tile or solid surface with few grout lines hold up longest.",
+    "Moving a toilet or a shower drain means a plumbing permit pulled by a licensed plumber; retiling in place needs none. If walls move, the Building Department issues a building permit as well. Town contacts are on our [Clinton page](/service-areas/clinton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "One case study gathers several of our bathroom jobs: tile showers you step straight into, corner enclosures with angled glass, and a tub fitted with a glass panel on hinges. Their towns are not published."
+ },
+ "faqs": [
+  {
+   "q": "Does a bathroom remodel need a permit in Clinton?",
+   "a": "Retiling alone does not. Relocating fixtures calls for a plumbing permit; shifting walls adds a building permit."
+  },
+  {
+   "q": "Can a tub become a walk-in shower?",
+   "a": "Yes, usually within the same footprint. The drain shifts to suit the shower base, which is plumbing work under permit."
+  },
+  {
+   "q": "What about lead paint in an old bathroom?",
+   "a": "In a pre-1978 home, disturbing more than 6 square feet of painted surface in the room brings the state's lead-safe rules into play."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; Clinton Building Dept., read 2026-12-10."
+}

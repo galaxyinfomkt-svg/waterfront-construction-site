@@ -1,0 +1,39 @@
+{
+ "service": "home-remodeling",
+ "town": "bolton",
+ "meta": "Home remodeling in Bolton, MA: phased work in lived-in houses, bearing walls in raised ranches and split-levels, basement bedrooms. Free estimate.",
+ "answer": "Waterfront Construction handles layout changes and whole-house remodels in Bolton, 8 miles north of our Northborough base. Almost every Bolton home is lived in by its owner, so a remodel here is usually planned around a family still living in the house. The general process is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling a lived-in house",
+   "paragraphs": [
+    "Owners occupy 95% of Bolton's homes. A remodel then runs in phases, and the plan should say which area is sealed off with dust walls, how a working bathroom and some kind of kitchen stay available, and where the daily cleanup line falls.",
+    "Phasing also shapes the permit. One building permit can cover the whole scope, with inspections at each stage, so the order of work should be settled before the application goes in.",
+    "With oil heating most Bolton homes, many basements hold a fuel tank and boiler. Their location limits where new walls and rooms can go, and moving or replacing an oil tank brings its own fire department permit, so settle that early. Bedrooms upstairs in a split-level often sit over the garage; a cold floor there is fixed by insulating and air-sealing the garage ceiling while it is open."
+   ]
+  },
+  {
+   "heading": "Ranches, splits and basements",
+   "paragraphs": [
+    "A tenth of Bolton's homes went up in the 1960s and 15% in the 1970s, the era of raised ranches and split-levels. Opening their kitchens to the living room often means removing a bearing wall under the center of the roof, replaced by a flush beam sized for the span.",
+    "Walkout and raised-ranch basements are common candidates for living space. A new bedroom there needs an emergency escape opening that meets IRC R310, and moisture control on the slab and foundation walls comes before any finish. Wall and layout changes need a building permit; plumbing, gas and wiring changes are filed by the licensed trades through OpenGov. See our [Bolton page](/service-areas/bolton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay in the house during a remodel in Bolton?",
+   "a": "Often, if the work is phased and the dust is contained. The plan should say which rooms stay usable."
+  },
+  {
+   "q": "Is the center wall of a split-level bearing?",
+   "a": "It often carries the floor or roof above. It is checked before any plan is drawn."
+  },
+  {
+   "q": "Does finishing a basement need a permit?",
+   "a": "Yes, it is building permit work, and a bedroom down there needs an egress opening."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25003, B25034); IRC R310; Bolton OpenGov permitting, 2026-12-10."
+}

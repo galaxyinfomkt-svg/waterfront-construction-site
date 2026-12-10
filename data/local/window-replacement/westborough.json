@@ -1,0 +1,44 @@
+{
+ "service": "window-replacement",
+ "town": "westborough",
+ "meta": "Replacement windows in Westborough, MA: glass chosen for gas, electric or oil heat, lead rules on pre-1978 homes and the town permit. Free estimate.",
+ "answer": "Waterfront Construction swaps out old windows across Westborough, 4 miles below our Northborough office. Gas heats about half the town, but one home in four runs on electricity, and that split is the most useful starting point for choosing glass. Pocket and full-tear-out installs are compared on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "How Westborough heats its homes",
+   "paragraphs": [
+    "Of 7,964 occupied homes, the Census counts 3,904 heated with utility gas, 2,048 with electricity and 1,601 with fuel oil. Put another way: 49% gas, 26% electric, 20% oil, and a few homes on propane or wood. Gas comes from Eversource and electricity from National Grid.",
+    "Electric heat is the group to watch. In a home it usually means baseboard or wall heaters, and resistance heat makes each lost unit of warmth expensive. In such a unit, a lower U-factor on the coldest walls is money well spent, while in a gas-heated house a solid double-pane low-e unit with careful air sealing is usually enough.",
+    "Have each proposal print the NFRC rating label figures for every unit. With those two numbers side by side, competing bids are judged on performance, not on a catalogue name."
+   ]
+  },
+  {
+   "heading": "Older frames and the lead rule",
+   "paragraphs": [
+    "57% of Westborough's housing predates 1980. In a home older than 1978, swapping even one window is covered by the Massachusetts lead-safe rules no matter how small, because cutting out an old sash disturbs painted surfaces. Ask who does the containment and how the debris leaves the house.",
+    "Old wood frames are also where hidden rot sits. Probe the sill and the bottom of the side jambs; if they are soft, a full-frame replacement with new flashing tied to the wall is worth more than an insert set into a weak opening.",
+    "Massachusetts requires a building permit for this work; the town's portal and office are listed on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have photographed",
+  "text": "For photos, see the Lynnfield project 34 miles to the northeast: black frames, three of them arch-topped, fitted into a freshly wrapped upper story."
+ },
+ "faqs": [
+  {
+   "q": "My condo has electric heat. Is triple-pane worth it?",
+   "a": "It can be on north and west walls. Ask for both options on one quote, with the U-factor of each, and check what the association allows on the exterior."
+  },
+  {
+   "q": "Will the IRS give me a credit for new windows?",
+   "a": "Not anymore. The 25C credit stopped covering windows installed after December 31, 2025."
+  },
+  {
+   "q": "Do all the windows have to be done at once?",
+   "a": "No. Each opening carries its own price, so the drafty ones can go this year and others next."
+  }
+ ],
+ "sources": "ACS heating fuel and year built; MassGIS utility map; state lead regulation; Westborough Building Dept., read 2026-12-10."
+}

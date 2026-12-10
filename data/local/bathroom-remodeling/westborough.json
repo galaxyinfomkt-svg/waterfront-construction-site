@@ -1,0 +1,43 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "westborough",
+ "meta": "Bathroom remodeling in Westborough, MA: small mid-century baths, drains, exhaust venting, waterproofing behind tile and plumbing permits.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Westborough, from a single small bath in an older house to the second bath in a newer colonial. A quarter of the town's homes predate 1960, and those baths need the most work behind the walls. Tile, glass and fixture choices are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The pre-1960 bath",
+   "paragraphs": [
+    "The Census places 26% of Westborough's homes before 1960, with the 1950s alone at 9%. A bath from that era is often a small room with a cast-iron tub, tile set in a mortar bed and a single window as its only ventilation.",
+    "Taking out a mortar bed means heavy demolition and sometimes leveling the floor framing underneath. Old galvanized supply pipe and cast-iron drains are common in houses of that age; replacing what is reachable while the walls are open costs far less than opening them again later.",
+    "If the house has only one bathroom, plan where the family will wash during the work. That question should come up at the first visit, not on the day the toilet is pulled."
+   ]
+  },
+  {
+   "heading": "Water, air and the permits",
+   "paragraphs": [
+    "A tiled shower needs a waterproof layer behind the tile, either a sheet or liquid membrane over the backer board, sloped to the drain. Grout and tile are not waterproof by themselves.",
+    "The exhaust fan has to vent to the outdoors, not into the attic, and every bathroom outlet needs GFCI protection. Relocating any drain, for the toilet, the shower or the sink, is plumbing work that a Massachusetts-licensed plumber files for. New tile over the same layout requires no building permit. Permits in town are filed online, as explained on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have finished",
+  "text": "The bath gallery on our site gathers several jobs whose towns are not listed. It shows tile shower stalls you step straight into, a pair of corner units with angled glass, and a bathtub fitted with a swinging glass screen."
+ },
+ "faqs": [
+  {
+   "q": "Could the old tub become a shower stall?",
+   "a": "Usually yes. The drain may need to move and the floor may need a curbless slope, both of which are priced before work starts."
+  },
+  {
+   "q": "Is a window in the shower a problem?",
+   "a": "It can be. The sill and the sides need to be waterproofed and sloped, or the window replaced with one made for wet areas."
+  },
+  {
+   "q": "What if there is rot under the old tub?",
+   "a": "The subfloor and any damaged joists are repaired before the new floor goes down. The estimate should say how that work is priced."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing and electrical rules (GFCI, exhaust venting)."
+}

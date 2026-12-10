@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hudson",
+ "meta": "Kitchen remodeling in Hudson, MA: 1960s kitchens, gas ranges in a gas-heated town, trade permits on Open-Gov and what older walls hide.",
+ "answer": "Waterfront Construction remodels kitchens in Hudson, 6 miles northeast of our office. The Census puts the typical Hudson home's construction year at 1970, so unless it has been redone, the kitchen in an average house dates from about then. Cabinets, counters and layout options are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens from the 1960s and after",
+   "paragraphs": [
+    "About 19% of Hudson's homes went up in the 1960s, the largest share of any single decade in the town's Census count. A kitchen of that era can have a closed plan, a short run of counter and an electric panel sized for far fewer appliances than a family runs today.",
+    "Before a layout is drawn, check what the panel has room for. An induction range, a microwave drawer or under-cabinet lighting may each want a new circuit, and the electrician has to confirm the service can take them.",
+    "Soffits over the wall cabinets sometimes hide a duct or a vent pipe. Opening one early tells whether new cabinets can run to the ceiling."
+   ]
+  },
+  {
+   "heading": "Gas lines and permits",
+   "paragraphs": [
+    "Utility gas heats 62% of Hudson homes and Eversource supplies it, so a kitchen may already have a gas line to the range. Moving the range means a gas fitter with a Massachusetts license files a permit; moving the sink means a plumber does; new circuits mean an electrician does. All three file on the town's Open-Gov portal.",
+    "New cabinets and counters in the same places need no building permit. Taking down the wall between kitchen and dining room does, and if that wall carries the floor or roof above, a beam sized for it comes first. Town office details are on our [Hudson page](/service-areas/hudson).",
+    "In a house from before 1978, opening painted walls or soffits brings in the state lead rules once the disturbed area passes the room threshold."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "Our kitchen case study is in Mansfield, about 30 miles southeast of Hudson. The photos show white shaker cabinets, a dark veined island whose stone runs down to the floor at one end, three glass pendants and a gray tile backsplash."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from a gas range to induction?",
+   "a": "Yes. A gas fitter caps the line and an electrician adds a dedicated circuit."
+  },
+  {
+   "q": "Do I need a permit just for new cabinets?",
+   "a": "No, a like-for-like swap needs none; moved plumbing, gas or wiring do."
+  },
+  {
+   "q": "Where should the planning start?",
+   "a": "With the panel, the soffits and any wall you want gone, because those three set what the layout can be."
+  }
+ ],
+ "sources": "ACS B25034, B25035, B25040; MassGIS utilities; 248 CMR; townofhudson.org."
+}

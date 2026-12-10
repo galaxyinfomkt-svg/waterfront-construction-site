@@ -296,6 +296,11 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Town of Clinton Building Department, Town Hall, 242 Church Street. The Building Commissioner is also the town's Zoning Enforcement Officer. The department page offers online permitting; paper applications (building, electrical, mechanical, trench, use and occupancy) are downloadable and carry an extra processing fee.",
+  "permitSource": "https://www.clintonma.gov/179/Building-Department ; https://www.clintonma.gov/directory.aspx?did=8 ; https://clintonma.gov/DocumentCenter/View/3653/Building-Permit-Application-PDF",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -337,7 +342,9 @@
   "117",
   "136",
   "157",
+  "179",
   "211",
+  "242",
   "349",
   "364",
   "472",
@@ -356,6 +363,7 @@
   "2026",
   "2803",
   "2821",
+  "3653",
   "6758",
   "6977",
   "25003",

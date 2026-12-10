@@ -1,0 +1,42 @@
+{
+ "service": "decks",
+ "town": "bolton",
+ "meta": "Decks in Bolton, MA: 132 frost nights a year, footings below frost, a 50 psf snow load and Conservation Commission review near wetlands. Free estimate.",
+ "answer": "Waterfront Construction designs and builds decks in Bolton, about 8 miles north of our office. Decks here hang almost entirely off detached single-family houses, and the questions that shape them are frost, snow and how close the yard runs to wet ground. Boards, rails and stairs are covered on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Cold enough to heave a pier",
+   "paragraphs": [
+    "The NOAA grid for the Bolton town centre averages 132 nights of frost a year, between 109 and 154 depending on the winter, with 31 days that stay below freezing from morning to night. Soil that freezes and thaws that often will jack up a shallow pier, so footings must bear below frost on undisturbed soil, and the inspector looks at the holes before the pour.",
+    "Snow is the other design input: Bolton's code ground snow load is 50 psf. That figure, not the old deck's framing, sets joist sizes, beam sizes and their spans."
+   ]
+  },
+  {
+   "heading": "Conservation and the permit",
+   "paragraphs": [
+    "Bolton issues permits for attached decks through its OpenGov site. Work inside the 100-foot buffer of a wetland, stream or pond is the Conservation Commission's business under 310 CMR 10.02, and its review can come before the building permit, so raise that question at the start.",
+    "A deck off a raised ranch or a walkout basement sits high off the grade. Posts, diagonal bracing and stairs carry more of the design there, and guards must meet code height on every open side. Town office details are on our [Bolton page](/service-areas/bolton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck in our case studies",
+  "text": "Among our case studies, the closest deck to Bolton is in Salem, NH, about 32 miles northeast: an above-ground pool surrounded by a treated-lumber frame, gray boards edged in a contrasting border, and white rails with dark balusters."
+ },
+ "faqs": [
+  {
+   "q": "Do I need Conservation Commission approval for a deck in Bolton?",
+   "a": "Only when the work falls within its jurisdiction, such as within 100 feet of a wetland. The commission can confirm that for your lot before any digging starts."
+  },
+  {
+   "q": "What about a screened porch instead of a deck?",
+   "a": "A roofed porch is a larger project: it carries roof snow, needs full footings and is treated as building area. The [home additions page](/services/home-additions) covers that kind of work."
+  },
+  {
+   "q": "What depth do the piers need?",
+   "a": "Deeper than the frost depth the building official sets, bearing on undisturbed soil; the inspector sees each hole before it is filled."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); 310 CMR 10.02; Bolton OpenGov permitting, 2026-12-10."
+}

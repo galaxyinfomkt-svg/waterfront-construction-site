@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "westborough",
+ "meta": "Decks in Westborough, MA: frost depth, footings, the snow a deck carries and wetland review near brooks and ponds. Free written estimate.",
+ "answer": "Waterfront Construction designs and builds decks in Westborough, 4 miles south of our Northborough base. In this climate the footings and the frame matter more than the boards on top, because the ground freezes and thaws all winter. Railing and decking materials are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Ground that freezes all winter",
+   "paragraphs": [
+    "NOAA climate normals give Westborough's town centre about 136 nights a year at or below freezing, and in a typical winter 29 days when the air never rises above it. On about 5 nights the temperature reaches zero Fahrenheit or lower.",
+    "That cycle lifts anything set too shallow. A post on a precast block or a short pier heaves a little each winter until the stairs no longer line up and the railing leans. Concrete piers have to reach under the depth where soil freezes and bear on firm, undug earth, and the inspector looks at the holes before they are filled, so the dig has to be scheduled around that visit.",
+    "Ask what pier diameter the plan uses and whether each post stands in a metal base that keeps end grain off the concrete."
+   ]
+  },
+  {
+   "heading": "Snow on the boards, and the ledger",
+   "paragraphs": [
+    "Massachusetts sizes residential framing here for 50 psf of snow on the ground. A platform beside a roof edge also catches whatever slides off the shingles, so joist depth, spacing and beam spans belong on a drawing made for that weight, never borrowed from the structure being demolished.",
+    "On an attached design, the board that ties the frame to the house should be through-bolted to solid framing and capped with metal flashing. If the existing one was simply nailed over clapboards, expect to open that band of wall and inspect the band joist for rot before anything new is fastened."
+   ]
+  },
+  {
+   "heading": "Brooks, ponds and the permit",
+   "paragraphs": [
+    "Decks fastened to a house require a building permit. Yards that come close to a stream, pond or marsh can also trigger a filing with the Conservation Commission under the state wetlands rules, which is worth settling before any lumber is ordered. Where to apply is on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Photos of a finished deck",
+  "text": "Our fullest deck record is around an above-ground pool in Salem, NH, roughly 42 miles northeast of Westborough: treated framing, gray boards inside a picture-frame border, white rails with black balusters and two stairways."
+ },
+ "faqs": [
+  {
+   "q": "Can I skip the ledger with a freestanding design?",
+   "a": "Yes. It takes an extra row of posts and piers next to the house, and size or height may still call for a permit."
+  },
+  {
+   "q": "What does each decking material ask of me later?",
+   "a": "Capped composite mostly needs a wash each spring. Treated lumber starts cheaper but wants stain or water repellent on a regular cycle. Pricing both on one estimate makes the trade-off plain."
+  },
+  {
+   "q": "Is it safe to resurface an old frame?",
+   "a": "Only once the attachment to the house, the posts and the piers have been inspected. Fresh boards on a tired frame hide the problem instead of fixing it."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; state residential snow table (780 CMR); state wetlands rules (310 CMR 10.02)."
+}

@@ -1,0 +1,42 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "bolton",
+ "meta": "Kitchen remodeling in Bolton, MA, where few homes have a gas main: propane or induction, opening walls, and permits through OpenGov. Free estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Bolton, about 8 miles north of our office. Very few Bolton homes are on a gas main, so a gas range here usually means a propane tank, and that changes the plan. The full kitchen process is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Propane, oil and the range",
+   "paragraphs": [
+    "Only 38 of Bolton's occupied homes heat with utility gas from Eversource; 313 use bottled gas, and most of the rest burn oil. If the new kitchen has a gas cooktop and the house has no propane yet, a tank, a regulator and a line through the house all have to be planned, and a licensed gas fitter runs that line under permit.",
+    "An induction cooktop avoids the tank but needs a heavy electrical circuit. Check the size of the electrical service before choosing appliances: a range, a wall oven and a heat pump can add up quickly. A propane tank also needs a level pad and a clear route for the delivery truck, which is worth confirming before the kitchen design is final."
+   ]
+  },
+  {
+   "heading": "Kitchens from the 1980s and 1990s",
+   "paragraphs": [
+    "Bolton homes from the 1980s and 1990s usually have drywall, copper or plastic supply lines and grounded wiring, so there are fewer hidden repairs than in an older house. The surprises tend to be a soffit hiding a duct or a beam where an island was meant to go.",
+    "Cabinets and counters can be replaced without a building permit. Taking out a wall, or relocating the sink, calls for a building permit for the structure and a plumbing permit from a licensed plumber. Applications go online through OpenGov; see our [Bolton page](/service-areas/bolton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "Mansfield, 34 miles southeast of Bolton, is where our kitchen case study was shot. It covers the finished space only: white cabinets, a stone island whose top runs down the sides, glass pendant lights and a gray tiled wall."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit for a kitchen remodel in Bolton?",
+   "a": "Not to replace cabinets and counters. A wall change, a moved sink, new gas or new circuits each need a permit."
+  },
+  {
+   "q": "Can I switch from electric to propane cooking?",
+   "a": "Yes. It takes a propane tank on site, a gas line by a licensed fitter and a range hood sized for gas."
+  },
+  {
+   "q": "Can the kitchen be opened to the family room?",
+   "a": "If the wall between them carries load, a beam sized by an engineer or by code tables replaces it, under a building permit."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25040); MassGIS utility layers; Bolton OpenGov permitting, 2026-12-10."
+}

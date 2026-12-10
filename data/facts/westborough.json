@@ -295,6 +295,14 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Westborough Building Department, Forbes Municipal Building, 45 West Main Street, 2nd floor (Room 213). Permit applications, plans and the owner authorization are uploaded through the town's PermitPro online portal (westborough.patriotpermitpro.com). The Building Commissioner is also the Zoning Enforcement Officer. Residential guidance asks for a certified plot plan for new houses, additions and pools.",
+  "permitSource": "https://www.town.westborough.ma.us/179/Residential-Building-Permit-Requirements ; https://westborough.patriotpermitpro.com/",
+  "permitFeeNote": "The town fee schedule says a permit lapses if no work starts within 180 days of issue, and the fee is doubled when work proceeds without a permit.",
+  "permitFeeSource": "https://www.town.westborough.ma.us/DocumentCenter/View/191/Building-Fee-Schedule-PDF",
+  "notConfirmed": "Demolition delay bylaw text and age threshold (a 2019 MHC list on a preservation mailing list gives a 6-month delay; town text not read).",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -310,6 +318,7 @@
   "07",
   "10",
   "11",
+  "12",
   "13",
   "14",
   "15",
@@ -324,6 +333,7 @@
   "40",
   "41",
   "42",
+  "45",
   "48",
   "49",
   "50",
@@ -341,6 +351,10 @@
   "136",
   "153",
   "156",
+  "179",
+  "180",
+  "191",
+  "213",
   "215",
   "304",
   "423",
@@ -354,6 +368,7 @@
   "1976",
   "1991",
   "2018",
+  "2019",
   "2020",
   "2024",
   "2026",

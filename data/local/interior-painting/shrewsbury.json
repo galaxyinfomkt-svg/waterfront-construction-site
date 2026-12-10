@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "shrewsbury",
+ "meta": "Interior painting in Shrewsbury, MA: lead-safe rules room by room, rentals and owner-occupied homes, drywall and plaster prep. Free written estimate.",
+ "answer": "Inside a Shrewsbury house built before 1978, the first question about painting is lead, and the second is who is living there while the work happens. Waterfront Construction paints interiors in town from our Northborough office, about 4 miles away. The [interior painting page](/services/interior-painting) explains products and steps.",
+ "sections": [
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "Of Shrewsbury's homes, 51% predate 1980 on the Census count. In a house built before 1978, paid work that disturbs over 6 square feet of painted surface in a single room falls under the state's lead-safe rules. Sanding window trim, scraping a stairway or cutting out damaged plaster can pass that limit.",
+    "Have the estimate name the rooms handled as lead work, and how each will be closed off and cleaned. Rooms that stay under the limit, such as a wall-only repaint with no sanding of old trim, can be priced as ordinary work."
+   ]
+  },
+  {
+   "heading": "Owners and renters",
+   "paragraphs": [
+    "About 72% of Shrewsbury homes are owner-occupied, and 28% are rented. In an owner's home, painting moves through the house a room or two at a time while the family stays. In a rental, timing depends on the tenant and on the landlord's go-ahead, and lead rules apply the same way.",
+    "Moving and covering furniture, and keeping one bathroom and the kitchen usable, are worth planning before the first room is started. A child's room or a home office can be booked for a day when it stands empty."
+   ]
+  },
+  {
+   "heading": "Prep by era",
+   "paragraphs": [
+    "Houses from the 1990s, the town's biggest decade, have drywall that needs little more than nail pops reset and seams touched up. Plaster in older houses opens in long hairline cracks; those get cut out, taped and skimmed flat. Ceilings in the 1950s and 1970s houses may have a sprayed texture; painting over it is possible, but scraping it off should wait for a test, since older textures can contain asbestos. Painting needs no building permit in Massachusetts; town details are on our [Shrewsbury page](/service-areas/shrewsbury)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should trim be painted with the walls?",
+   "a": "Usually, yes. Trim is prepped and painted first so the walls can be cut in cleanly, and in a pre-1978 house the trim is where lead is most likely."
+  },
+  {
+   "q": "Can you paint a rental between tenants?",
+   "a": "That is the easiest time, with the unit empty and lead rules followed if it is pre-1978."
+  },
+  {
+   "q": "Do I need a permit?",
+   "a": "No. Painting needs no building permit in Massachusetts, though lead-safe rules still apply in a pre-1978 home."
+  }
+ ],
+ "sources": "Census tables B25034 and B25003; lead rules.",
+ "derived": {
+  "28": "100-72"
+ }
+}

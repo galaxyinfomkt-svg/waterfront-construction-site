@@ -1,0 +1,42 @@
+{
+ "service": "interior-painting",
+ "town": "clinton",
+ "meta": "Interior painting in Clinton, MA for rentals between tenants and lived-in homes: plaster repair, lead rules room by room. Free written estimate.",
+ "answer": "Waterfront Construction paints interiors in Clinton, 7 miles north of our office. About 45% of Clinton homes are rented, so painting a vacant unit between tenants and painting a lived-in home are both everyday requests, and both meet the state's lead rule in older rooms. Our full process is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Between tenants",
+   "paragraphs": [
+    "Owners occupy 55% of Clinton homes; the remaining 45% are rented. A vacant unit is the easiest place to paint well: the furniture is gone, ceilings and trim can be done in one pass, and floors can be covered wall to wall.",
+    "For a landlord with several units of the same layout, an estimate broken down room by room keeps the price for each unit comparable. Painting inside a home needs no permit of any kind.",
+    "Ceilings in older units often carry water stains from past leaks upstairs. A stain-blocking primer keeps them from bleeding through the new finish, once the leak itself has been fixed. Kitchens and baths in rentals take a scrubbable satin or semi-gloss finish better than flat paint."
+   ]
+  },
+  {
+   "heading": "Lead and plaster, room by room",
+   "paragraphs": [
+    "In a room built before 1978, sanding or scraping more than 6 square feet of painted surface puts the work under the state's lead-safe rules; a door with its casing can reach that size. Where a child under 6 lives in a rental, the Massachusetts lead law also places duties on the owner.",
+    "Plaster walls in older homes crack along the lath lines. Those cracks need taping or a skim coat before paint, or they reappear by the next winter. In an occupied home, rooms can be done one at a time with furniture moved to the middle and covered. Local contacts are on our [Clinton page](/service-areas/clinton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do landlords in Clinton need lead-safe painters?",
+   "a": "If the building predates 1978 and the job disturbs more than the state's thresholds, the work has to follow lead-safe rules, whoever does it."
+  },
+  {
+   "q": "Can one unit be painted while the others are occupied?",
+   "a": "Yes. The work stays inside that unit, and dust control matters more in the shared halls, where neighbors pass every day and drop cloths have to stay out of the way."
+  },
+  {
+   "q": "Is wallpaper removal part of the job?",
+   "a": "It can be. Old paper over plaster comes off with steam, and the wall is washed of paste and primed before paint. Torn paper facing on drywall needs a sealing primer first, or the new paint will bubble."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00; Clinton Building Dept., read 2026-12-10.",
+ "derived": {
+  "45": "100-55"
+ }
+}

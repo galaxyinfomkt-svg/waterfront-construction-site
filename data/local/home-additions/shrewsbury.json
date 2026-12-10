@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "shrewsbury",
+ "meta": "Home additions in Shrewsbury, MA: zoning, Title 5 on septic lots, the ADU rule, the stretch energy code since 2018 and SELCO service upgrades.",
+ "answer": "Adding floor area in Shrewsbury runs through zoning, the stretch energy code the town adopted in 2018, and in many cases the town's own electric utility. Waterfront Construction builds additions there from our base in Northborough, about 4 miles away. The stages are laid out on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning, septic and ADUs",
+   "paragraphs": [
+    "An addition needs a building permit and has to meet Shrewsbury's zoning setbacks, which get checked before the plan is final.",
+    "A house on septic that gains a bedroom needs a Board of Health sign-off under Title 5 before the building permit. Where the house is on town sewer, that step does not apply, so find out which one serves the lot.",
+    "Accessory apartments got easier on February 2, 2025. State law now allows one per single-family lot by right, up to 900 square feet, or half the existing house if that is less."
+   ]
+  },
+  {
+   "heading": "Energy code and the electric service",
+   "paragraphs": [
+    "Since 2018 Shrewsbury has been a stretch-code town. For an addition, that means higher insulation and air-sealing targets than the base code, checked at inspection.",
+    "An addition often means more circuits, and sometimes a larger electric service. In Shrewsbury that can need a Work Request number from SELCO, the town-run utility, before the electrical permit goes ahead, so the electrician should start that early."
+   ]
+  },
+  {
+   "heading": "Roof and match",
+   "paragraphs": [
+    "Snow is the other load. The state code puts Shrewsbury's flat-roof figure at 35 psf, and where an addition's roof tucks under the eaves of the main house, sliding and drifting snow piles on top of that. The addition should also read as part of the house: the same clapboard reveal, the same roof slope and windows of similar proportion. More town facts are on our [Shrewsbury page](/service-areas/shrewsbury)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the ground up",
+  "text": "Our nearest addition with photos is a porch on a two-story colonial in Needham, 25 miles east. The set follows the excavation, the foundation and the framing of posts and roof, with the house wall wrapped behind."
+ },
+ "faqs": [
+  {
+   "q": "Is an accessory apartment allowed in Shrewsbury?",
+   "a": "One per single-family lot, by right, within the state size cap described above."
+  },
+  {
+   "q": "Does an addition need a bigger electric service?",
+   "a": "Sometimes. A load calculation decides it, and in Shrewsbury a SELCO Work Request may be needed."
+  },
+  {
+   "q": "How is an addition made to look original?",
+   "a": "By copying the details people see: the slope of the roof, the trim and the reveal of the siding. That is drawn before anything is built."
+  }
+ ],
+ "sources": "DOER stretch code adoptions; state building code; Title 5; SELCO."
+}

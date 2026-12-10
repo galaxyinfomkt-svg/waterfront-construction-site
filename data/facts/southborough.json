@@ -295,6 +295,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Southborough Building Department, lower level of Cordaville Hall, 9 Cordaville Road (entrance from the back parking lot). It takes building, electrical, HVAC, plumbing and gas permit applications, filed online through the town's ViewPoint Cloud portal (southboroughma.viewpointcloud.com), launched in 2018.",
+  "permitSource": "https://southboroughma.gov/853/BUILDING ; https://southboroughma.gov/855/ELECTRICAL-WIRING ; https://southboroughma.gov/642/Building-Zoning",
+  "demolitionDelay": "Town Code Chapter 63, Demolition Delay (Town Meeting 4-14-2015, Art. 29): covers buildings built before 1925 that are listed in the town's historic properties survey; when the Historical Commission finds such a building preferably preserved, no demolition permit may be issued until nine months after its determination. A 2021 opinion of Town Counsel on part of the bylaw was reported in the local press; check the current text.",
+  "demolitionSource": "https://ecode360.com/30371664 ; https://ecode360.com/30371656",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -312,6 +319,7 @@
   "11",
   "12",
   "13",
+  "14",
   "15",
   "17",
   "20",
@@ -328,6 +336,7 @@
   "48",
   "49",
   "52",
+  "63",
   "69",
   "85",
   "88",
@@ -344,16 +353,24 @@
   "281",
   "295",
   "332",
+  "360",
   "391",
+  "642",
   "770",
   "780",
+  "853",
+  "855",
   "1131",
   "1710",
+  "1925",
   "1963",
   "1981",
   "1991",
+  "2015",
   "2017",
+  "2018",
   "2020",
+  "2021",
   "2024",
   "2026",
   "3319",
@@ -365,6 +382,8 @@
   "25035",
   "25040",
   "301.2",
-  "821100"
+  "821100",
+  "30371656",
+  "30371664"
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "bolton",
+ "meta": "Bathroom remodeling in Bolton, MA: large primary baths from the 1980s on, small older baths, waterproofing, venting and plumbing permits. Free estimate.",
+ "answer": "Waterfront Construction remodels bathrooms in Bolton, 8 miles north of our Northborough office. Bolton bathrooms range from small baths in pre-1960 houses to large primary baths in homes from the 1980s and later, and the work differs between them. Tile and glass options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Large baths from the 1980s on",
+   "paragraphs": [
+    "Some 60% of Bolton's homes were built in 1980 or later. Primary baths of that era often have a platform tub, a separate fiberglass shower stall and a fan that vents into the attic, or one that is not ducted at all.",
+    "Replacing the tub with a large tiled shower needs a waterproofing membrane on the walls and pan, a floor sloped evenly to the drain, and a drain sized for the shower. The fan should discharge outdoors through the roof or a wall cap, and every receptacle in the room needs GFCI protection. A curbless shower needs the joists recessed or the floor built up around it, a framing decision made before any tile is chosen."
+   ]
+  },
+  {
+   "heading": "Older baths, septic and permits",
+   "paragraphs": [
+    "Only 15% of the town's homes predate 1960. In those, the bath is often small, with cast-iron drains and plaster walls that need care when tile comes off. Old mortar-bed tile floors are thick, so a new floor may sit lower or higher than the hall unless a reducer or a threshold is planned. The wall cavity behind an old tub is also the moment to add blocking for grab bars.",
+    "Moving a toilet or shower drain needs a plumbing permit from a licensed plumber, applied for through OpenGov; retiling in place needs none. For a house on septic, Title 5 counts bedrooms, not bathrooms, so a bath alone does not change the system's design. More on Bolton's offices is on our [Bolton page](/service-areas/bolton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos",
+  "text": "Photos from several of our bathroom remodels are collected in one case study: walk-in showers in tile, two neo-angle glass enclosures and a tub with a hinged glass panel. Those jobs are published without their towns."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit needed to remodel a bathroom in Bolton?",
+   "a": "Retiling and new fixtures in the same spots need none. Moving drains or walls needs permits, applied for online through OpenGov."
+  },
+  {
+   "q": "Can a jetted tub be replaced with a shower?",
+   "a": "Yes. The tub drain is usually moved to suit a shower pan, and the walls get a waterproof membrane before tile."
+  },
+  {
+   "q": "Should the bath fan be replaced too?",
+   "a": "If it vents into the attic or is noisy and weak, yes. The new one should exhaust outdoors."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); 310 CMR 15.000; Bolton OpenGov permitting, 2026-12-10.",
+ "derived": {
+  "60": "100-40"
+ }
+}

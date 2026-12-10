@@ -1,0 +1,42 @@
+{
+ "service": "window-replacement",
+ "town": "clinton",
+ "meta": "Window replacement in Clinton, MA: glass chosen for gas, oil or electric heat, older wood frames, lead-safe work and the town permit. Free estimate.",
+ "answer": "Window replacement in Clinton is run from our office in Northborough, about 7 miles south. Clinton homes heat with a real mix of fuels, and what a room costs to heat is the clearest guide to how much glass upgrade a window deserves. Window types and installation methods are on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Let the heating fuel pick the glass",
+   "paragraphs": [
+    "Of Clinton's 6,758 occupied homes, the Census counts 41% heated by utility gas, 28% by fuel oil, 22% by electricity and 7% by bottled gas. Gas in town comes from National Grid. For a home on electric resistance heat or oil, a lower U-factor returns its cost sooner than it does on gas, so a better low-e coating on the north and west sides is worth pricing.",
+    "The federal 25C credit for efficient windows ended for units placed in service after December 31, 2025. The comparison between two window packages now rests on fuel savings and comfort alone."
+   ]
+  },
+  {
+   "heading": "Old frames and the lead rule",
+   "paragraphs": [
+    "In Clinton, 72% of homes were built before 1980, and older ones may still have wood sash hung on weights inside the wall. An insert window keeps the old frame and interior trim; a full-frame replacement removes them, which lets the weight pocket be insulated and any rot in the sill repaired. The state of the sill usually settles the choice.",
+    "In a home from before 1978, each replaced window counts as lead-regulated work regardless of size. The estimate should name who carries out the lead-safe steps and how the cleanup is verified. Replacement windows also need a building permit; town contacts are on our [Clinton page](/service-areas/clinton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in a documented job",
+  "text": "Window work in our photos is from Lynnfield, about 33 miles east of Clinton, where the older house's upper story got new black units and the addition got arched ones. These are full new openings, not sash inserts in an old frame."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit needed for replacement windows in Clinton?",
+   "a": "Yes, a building permit. Apply through the Building Department's online permitting, or on paper with an added fee."
+  },
+  {
+   "q": "Can only some of the windows be done now?",
+   "a": "Yes. If the rest will follow later, keep the exact product, color and grille pattern on paper so the second round matches."
+  },
+  {
+   "q": "Do storm windows still make sense?",
+   "a": "On original wood sash you plan to keep, a tight exterior or interior storm cuts drafts without replacing the window. It is a fair option to price next to replacement."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; 454 CMR 22.00; IRS 25C; Clinton Building Dept., read 2026-12-10."
+}

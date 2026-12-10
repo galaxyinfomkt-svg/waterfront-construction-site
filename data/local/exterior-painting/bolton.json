@@ -1,0 +1,42 @@
+{
+ "service": "exterior-painting",
+ "town": "bolton",
+ "meta": "Exterior painting in Bolton, MA for Federal, Greek Revival and Cape clapboard houses: paint build-up, lead-safe prep, no color review. Free estimate.",
+ "answer": "House painting outdoors is part of our work in Bolton, 8 miles north of our Northborough office. The older part of Bolton's housing is Federal and Greek Revival clapboard, and on those houses the paint history matters more than the color. Our process is on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Federal, Greek Revival and Cape",
+   "paragraphs": [
+    "In the state's inventory of Bolton buildings, the most recorded styles are Federal, with 50, Greek Revival with 31, Cape with 29 and Colonial Revival with 25. These are largely plain clapboard houses with corner boards, simple cornices and six-over-six windows, repainted many times over two centuries. Federal entries often keep fanlights, sidelights and fine cornice moldings that are hard to reproduce, so epoxy consolidation and dutchman patches usually beat new millwork on them.",
+    "Paint built up that thick tends to crack across the grain and lift in sheets. The estimate should say whether the plan is spot scraping or taking some areas down to bare wood, and how the sills and lower clapboards, which weather first, will be treated. Cedar shingles on a Cape's walls or roof-line dormers take a stain or a breathable paint; sealing them under a heavy film traps moisture behind it."
+   ]
+  },
+  {
+   "heading": "Lead and the historic districts",
+   "paragraphs": [
+    "On any Bolton house older than 1978, scraping past 20 square feet of exterior paint makes it lead-regulated work. Ground containment, HEPA cleanup and a ban on open-flame stripping come with that.",
+    "Bolton Center, the East End and Pan are National Register districts, and that listing does not control paint. With no local district under c.40C, color is the owner's decision, and a repaint requires no building permit. More town details are on our [Bolton page](/service-areas/bolton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Closest photographed work",
+  "text": "No repaint is among our case studies so far; the Lynnfield remodel, 29 miles east of Bolton, shows new trim and white siding, not prep on old clapboard."
+ },
+ "faqs": [
+  {
+   "q": "Is there a color review for painting in Bolton?",
+   "a": "No. Bolton has created no local historic district, so no commission approves paint colors."
+  },
+  {
+   "q": "How often does a clapboard house need repainting?",
+   "a": "It depends on exposure and prep. South and west walls wear first, and careful preparation matters more than the paint label."
+  },
+  {
+   "q": "Can old wood be repaired instead of replaced?",
+   "a": "Often. Small soft spots can be cut out and filled with epoxy; badly split clapboards and rotted sills get new wood primed on all sides."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; Bolton Building Dept., 2026-12-10."
+}

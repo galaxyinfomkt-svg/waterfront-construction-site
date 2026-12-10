@@ -289,6 +289,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Boylston Building Department, Town Hall, 221 Main Street, Boylston, MA 01505. The department page links the PermitPro online permitting system to apply for permits and check their status; a paper building permit form is also published.",
+  "permitSource": "https://www.boylston-ma.gov/node/36 ; https://cms3.revize.com/revize/boylstonma/Documents/Community/building_permit.pdf",
+  "historicDistrictRule": "Boylston has a local historic district (Boylston Center Historic District, 21 historic properties per the town master plan chapter by CMRPC) with a Historic District Commission that votes on Certificates of Appropriateness (July 2023 agenda: Boylston Public Library application). Bylaw text, and whether paint colour is reviewed, not read.",
+  "historicSource": "https://cmrpc.org/boylston-master-plan-historical-and-cultural-chapter ; https://www.boylston-ma.gov/sites/g/files/vyhlif4171/f/events/agenda2023.7.19.pdf",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "2",
@@ -301,16 +308,19 @@
   "03",
   "10",
   "11",
+  "12",
   "15",
   "16",
   "17",
   "19",
+  "21",
   "22",
   "23",
   "25",
   "30",
   "31",
   "35",
+  "36",
   "37",
   "38",
   "47",
@@ -331,6 +341,7 @@
   "151",
   "157",
   "220",
+  "221",
   "374",
   "385",
   "780",
@@ -342,14 +353,18 @@
   "1991",
   "1998",
   "2020",
+  "2023",
   "2024",
   "2026",
+  "4171",
+  "01505",
   "25003",
   "25024",
   "25034",
   "25035",
   "25040",
   "301.2",
+  "2023.7",
   "578600"
  ]
 }

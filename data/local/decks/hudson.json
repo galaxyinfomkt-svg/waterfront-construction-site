@@ -1,0 +1,43 @@
+{
+ "service": "decks",
+ "town": "hudson",
+ "meta": "Decks in Hudson, MA: a 50 psf ground snow load, 137 frost nights, wetland review by the Conservation Commission and the town permit.",
+ "answer": "Waterfront Construction builds and rebuilds decks in Hudson, about 6 miles from our Northborough office. A deck here has to carry the town's snow and stand on footings below its frost, and a yard near water adds the Conservation Commission to the permit path. Framing and decking choices are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Snow and frost under a Hudson deck",
+   "paragraphs": [
+    "Hudson's ground snow load in the state code is 50 pounds per square foot. Snow sliding off a roof onto a deck below can pile well past that, so the joist and beam sizes should follow where drifts land, not the flat-yard figure.",
+    "Frost is the other load. NOAA counts about 137 frost nights a year in Hudson, ranging from 115 to 156 over 1991-2020. Footings set below the frost line keep the deck from heaving; a post resting on a surface block will move.",
+    "With about 48 inches of precipitation a year, the ledger board where the deck meets the house needs flashing lapped under the siding, and joist tape on top of the framing helps it shed water."
+   ]
+  },
+  {
+   "heading": "Permits and wetlands",
+   "paragraphs": [
+    "Hudson issues the permit for an attached deck through its Open-Gov portal. Wet ground, a stream or a pond close to the yard (inside 100 feet) can put the plan before the Conservation Commission first, and that review keeps its own calendar. The [Hudson page](/service-areas/hudson) has the town offices.",
+    "The Census counts 308 mobile homes in Hudson. A deck or landing beside one is built to stand on its own footings, since the home's light wall framing is no place to hang a ledger. Ask the park or the lot owner what they allow before the design is drawn."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck in our photos",
+  "text": "The deck we have documented is in Salem, NH, 33 miles northeast of Hudson: built around an above-ground pool, with a pressure-treated frame, a border board outlining the gray surface, and black balusters set in white rails."
+ },
+ "faqs": [
+  {
+   "q": "What keeps a deck from heaving in winter?",
+   "a": "Footings poured below the frost line, which the footing inspection confirms."
+  },
+  {
+   "q": "Can a deck be built over an old patio?",
+   "a": "Only if the footings go down through it to proper depth; the slab itself is not a footing."
+  },
+  {
+   "q": "Does a low deck near the ground need a permit?",
+   "a": "Ask the Building Department before building. The answer turns on size, height and whether it attaches to the house."
+  }
+ ],
+ "sources": "780 CMR snow table; NOAA normals; ACS B25024; wetlands, 310 CMR 10.02; townofhudson.org."
+}

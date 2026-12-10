@@ -13,5 +13,61 @@
   "historicDistrictRule": "City ordinance establishes the Monument Square Historic District under M.G.L. Chapter 40C, with a Historic District Commission; inside the district no demolition permit is issued until the owner holds a certificate (appropriateness, non-applicability or hardship) from that Commission. The Historic District Commission is a separate body from the Marlborough Historical Commission.",
   "historicSource": "https://ecode360.com/9210948 ; https://ecode360.com/9210929 ; https://www.marlborough-ma.gov/node/734",
   "checked": "2026-12-10"
+ },
+ "clinton": {
+  "permitOffice": "Town of Clinton Building Department, Town Hall, 242 Church Street. The Building Commissioner is also the town's Zoning Enforcement Officer. The department page offers online permitting; paper applications (building, electrical, mechanical, trench, use and occupancy) are downloadable and carry an extra processing fee.",
+  "permitSource": "https://www.clintonma.gov/179/Building-Department ; https://www.clintonma.gov/directory.aspx?did=8 ; https://clintonma.gov/DocumentCenter/View/3653/Building-Permit-Application-PDF",
+  "checked": "2026-12-10"
+ },
+ "bolton": {
+  "permitOffice": "Bolton Building Department / Inspection Services, Town Hall, 663 Main Street. Building, plumbing, gas and electrical permits are all applied for online through OpenGov Permitting.",
+  "permitSource": "https://www.townofbolton.com/print/192 ; https://www.townofbolton.com/print/210",
+  "demolitionDelay": "Bolton demolition review bylaw (Town Meeting 5-7-2012, based on a 1997 bylaw): sets a review procedure for requests to demolish significant buildings; the Building Department refers demolition permit applications to the Bolton Historical Commission.",
+  "demolitionSource": "https://ecode360.com/14850061 ; https://ecode360.com/14850065",
+  "checked": "2026-12-10"
+ },
+ "hudson": {
+  "permitOffice": "Hudson Building Department, Town Hall, 78 Main Street, Hudson. The department's page says to apply for all permits through the town's Open-Gov online portal (another town page links the same service at hudsonma.viewpointcloud.com); the permit is emailed once the fee is paid in the portal.",
+  "permitSource": "https://www.townofhudson.org/node/15 ; https://townofhudson.org/167 ; https://townofhudson.org/m/faq?cat=16",
+  "historicDistrictRule": "The Silas Felton Hudson Historic District is a local district under M.G.L. Chapter 40C with a five-member Historic District Commission that meets monthly at Town Hall. Its Rules and Regulations (effective June 18, 2025) say a property owner inside the district must apply for a Certificate of Appropriateness before starting work. Whether paint colour is exempt in Hudson was not confirmed.",
+  "historicSource": "https://townofhudson.org/637/Historic-District-Commission ; https://townofhudson.org/804/Historic-District-Rules-and-Regulations-",
+  "wetlandsSource": "https://townofhudson.org/588/Wetland-Permits (Conservation Commission wetland permits page; contents not read)",
+  "checked": "2026-12-10"
+ },
+ "southborough": {
+  "permitOffice": "Southborough Building Department, lower level of Cordaville Hall, 9 Cordaville Road (entrance from the back parking lot). It takes building, electrical, HVAC, plumbing and gas permit applications, filed online through the town's ViewPoint Cloud portal (southboroughma.viewpointcloud.com), launched in 2018.",
+  "permitSource": "https://southboroughma.gov/853/BUILDING ; https://southboroughma.gov/855/ELECTRICAL-WIRING ; https://southboroughma.gov/642/Building-Zoning",
+  "demolitionDelay": "Town Code Chapter 63, Demolition Delay (Town Meeting 4-14-2015, Art. 29): covers buildings built before 1925 that are listed in the town's historic properties survey; when the Historical Commission finds such a building preferably preserved, no demolition permit may be issued until nine months after its determination. A 2021 opinion of Town Counsel on part of the bylaw was reported in the local press; check the current text.",
+  "demolitionSource": "https://ecode360.com/30371664 ; https://ecode360.com/30371656",
+  "checked": "2026-12-10"
+ },
+ "berlin": {
+  "permitOffice": "Town of Berlin Inspectional Services, Berlin Town Offices, 23 Linden Street. The group reviews applications and plans to construct, alter or demolish any building or structure in Berlin for compliance with the zoning bylaw and the state code. The town page read did not say whether applications are filed online.",
+  "permitSource": "https://www.townofberlin.com/node/20 ; https://www.townofberlin.com/select-board/pages/building-hours-berlin-town-offices-23-linden-street-berlin-ma-01503",
+  "demolitionDelay": "The Berlin Historical Commission can impose a 6-month demolition delay on buildings 50 years old or older.",
+  "demolitionSource": "https://townofberlin.com/historical-commission/pages/what-demolition-delay",
+  "checked": "2026-12-10"
+ },
+ "shrewsbury": {
+  "permitOffice": "Town of Shrewsbury Building Inspector's Office. Permits are applied for online through the town's ViewPoint (OpenGov) permitting portal. Since January 1, 2019 the Building Department handles all electrical permits and inspections, and some electrical permits need a Work Request number from the town's own electric utility, SELCO (Shrewsbury Electric and Cable Operations). Office address (100 Maple Avenue) seen only in third-party listings, not on an official page: not used.",
+  "permitSource": "https://selco.shrewsburyma.gov/wiring-work-requests/ ; town press release of 2020-06-19 (ViewPoint portal https://shrewsburyma.viewpointcloud.com/), reproduced at https://patch.com/massachusetts/shrewsbury/shrewsbury-water-sewer-permit-update",
+  "historicDistrictRule": "MHC/MassGIS lists the Shrewsbury Historic District as both a local historic district and a National Register district; the local commission's own rules were not found on an official page.",
+  "historicSource": "MassGIS MHC layer (see measured.historic)",
+  "checked": "2026-12-10"
+ },
+ "westborough": {
+  "permitOffice": "Westborough Building Department, Forbes Municipal Building, 45 West Main Street, 2nd floor (Room 213). Permit applications, plans and the owner authorization are uploaded through the town's PermitPro online portal (westborough.patriotpermitpro.com). The Building Commissioner is also the Zoning Enforcement Officer. Residential guidance asks for a certified plot plan for new houses, additions and pools.",
+  "permitSource": "https://www.town.westborough.ma.us/179/Residential-Building-Permit-Requirements ; https://westborough.patriotpermitpro.com/",
+  "permitFeeNote": "The town fee schedule says a permit lapses if no work starts within 180 days of issue, and the fee is doubled when work proceeds without a permit.",
+  "permitFeeSource": "https://www.town.westborough.ma.us/DocumentCenter/View/191/Building-Fee-Schedule-PDF",
+  "notConfirmed": "Demolition delay bylaw text and age threshold (a 2019 MHC list on a preservation mailing list gives a 6-month delay; town text not read).",
+  "checked": "2026-12-10"
+ },
+ "boylston": {
+  "permitOffice": "Boylston Building Department, Town Hall, 221 Main Street, Boylston, MA 01505. The department page links the PermitPro online permitting system to apply for permits and check their status; a paper building permit form is also published.",
+  "permitSource": "https://www.boylston-ma.gov/node/36 ; https://cms3.revize.com/revize/boylstonma/Documents/Community/building_permit.pdf",
+  "historicDistrictRule": "Boylston has a local historic district (Boylston Center Historic District, 21 historic properties per the town master plan chapter by CMRPC) with a Historic District Commission that votes on Certificates of Appropriateness (July 2023 agenda: Boylston Public Library application). Bylaw text, and whether paint colour is reviewed, not read.",
+  "historicSource": "https://cmrpc.org/boylston-master-plan-historical-and-cultural-chapter ; https://www.boylston-ma.gov/sites/g/files/vyhlif4171/f/events/agenda2023.7.19.pdf",
+  "checked": "2026-12-10"
  }
 }

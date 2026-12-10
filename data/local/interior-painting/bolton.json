@@ -1,0 +1,38 @@
+{
+ "service": "interior-painting",
+ "town": "bolton",
+ "meta": "Interior painting in Bolton, MA: plaster in older houses, tall foyers in newer ones, and lead-safe prep in pre-1978 rooms. Free written estimate.",
+ "answer": "Interior painting is one of the services Waterfront Construction offers in Bolton, 8 miles up from our Northborough office. Walls in Bolton run from plaster on lath in the oldest houses to drywall in newer ones, and each needs different preparation. Our painting process is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster in older houses",
+   "paragraphs": [
+    "Bolton has 12% of its homes from before 1940, and 53 buildings on the state inventory date to before 1800. Their walls are plaster on wood lath, often split where the plaster keys into the lath and sometimes hiding old wallpaper under several coats of paint. Cracks should be opened, taped and skimmed before paint, and loose plaster pinned back with plaster washers rather than covered. Old wallpaper should come off rather than be painted over, since the water in latex paint loosens the paste and the seams lift.",
+    "Massachusetts treats work in a pre-1978 room as lead work once it disturbs over 6 square feet of old paint. Windows, doors and trim are where old lead paint most often remains. Wet scraping, plastic sheeting on the floor and a HEPA vacuum keep that dust out of the rest of the house."
+   ]
+  },
+  {
+   "heading": "Tall walls in newer houses",
+   "paragraphs": [
+    "Homes from the 1990s and 2000s often have two-story foyers and open stairwells. Those walls need planks or scaffold to reach safely, which should appear as its own line on the estimate.",
+    "Drywall of that age shows nail pops and cracked corner tape; both are set and sanded before the finish coats. Open plans from those decades carry one wall color through several rooms; breaking color at an inside corner or a trim line keeps a later touch-up from showing. No permit applies to interior paint work. Town details: see our [Bolton page](/service-areas/bolton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is interior painting in an older Bolton house a lead job?",
+   "a": "If the house was built before 1978 and more than 6 square feet of paint in a room is disturbed, yes."
+  },
+  {
+   "q": "Can rooms be painted while we live in the house?",
+   "a": "Yes. Working one or two rooms at a time, with belongings grouped and sheeted in the center, keeps the rest of the house in use."
+  },
+  {
+   "q": "Which finish suits trim and doors?",
+   "a": "A semi-gloss or satin enamel stands up to hands and cleaning better than a flat wall paint. Oil-based trim paint from earlier decades needs a bonding primer before a water-based enamel goes over it."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); MHC MACRIS via MassGIS; 454 CMR 22.00; Bolton Building Dept., 2026-12-10."
+}

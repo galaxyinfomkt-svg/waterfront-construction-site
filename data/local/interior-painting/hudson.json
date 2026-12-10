@@ -1,0 +1,43 @@
+{
+ "service": "interior-painting",
+ "town": "hudson",
+ "meta": "Interior painting in Hudson, MA: plaster in older homes, the lead threshold per room, rental units and painting around a household.",
+ "answer": "Waterfront Construction takes interior painting work in Hudson, from a single bedroom to every room of a rental unit. Since 73% of the town's homes are lived in by their owners, much of it goes on around a family still at home. General prep and finish choices are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting around a household",
+   "paragraphs": [
+    "An occupied home is painted in sequence: one or two rooms cleared at a time, furniture grouped and covered, floors protected, and the room put back each evening so the house still works. Bedrooms are easier to schedule than a kitchen, which a family needs every day.",
+    "Choose a scrubbable finish for halls and children's rooms, eggshell or satin for living spaces, and flat on ceilings to hide small flaws. Colours look different by daylight and lamplight, so a sample patch is worth a day on the wall.",
+    "Rented units, roughly a quarter of the housing, can be painted straight through while empty, with the colour plan kept on file so the landlord can match it at the next turnover without guessing."
+   ]
+  },
+  {
+   "heading": "Plaster, old trim and lead",
+   "paragraphs": [
+    "Hudson's pre-war houses have plaster that shows hairline cracks along the lath, and trim that may carry many coats including old oil paint. Cracks get cut out, taped and skimmed, and glossy oil needs sanding and an adhesion primer so the new coat grips.",
+    "No permit is needed to paint. In a home built before 1978, though, paid prep that disturbs more than 6 square feet of old paint in a room puts that room under the state lead-safe rules for containment and cleanup, and landlords carry added duties under the lead law.",
+    "Doors and window sashes in older houses are often painted shut or stuck with layers of paint; they are freed, sanded at the edges and painted so they still close. More about the town is on our [Hudson page](/service-areas/hudson)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need to empty the rooms?",
+   "a": "Small items and electronics are safer packed by the owner; larger furniture is moved to the middle and covered."
+  },
+  {
+   "q": "Should the ceilings be done too?",
+   "a": "Usually with the walls, since fresh walls make an old ceiling look dull; flat white hides the most."
+  },
+  {
+   "q": "Is old oil paint on trim a problem?",
+   "a": "Only if latex goes straight over it; without sanding and a bonding primer it peels."
+  }
+ ],
+ "sources": "ACS B25003; 454 CMR 22.00.",
+ "derived": {
+  "27": "100-73"
+ }
+}

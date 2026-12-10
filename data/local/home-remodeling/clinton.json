@@ -1,0 +1,42 @@
+{
+ "service": "home-remodeling",
+ "town": "clinton",
+ "meta": "Home remodeling in Clinton, MA: units in multi-family buildings, balloon-framed walls, basement bedrooms and the permits they need. Free estimate.",
+ "answer": "Waterfront Construction takes on layout changes and whole-house remodels in Clinton, 7 miles north of our office. A large share of Clinton's housing sits in buildings with more than one unit, and a remodel inside one of them runs into shared walls, shared pipes and sometimes an association. The general process is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "The Census places 1,639 Clinton homes in buildings of five or more units, close to a quarter of the town's housing. Opening a wall in a unit like that can expose fire separations, shared risers and wiring that serves more than one apartment. Noise and dust also travel through shared floors, so the work plan should note working hours, how debris leaves the building and how the common hall is protected.",
+    "A condominium association will often want to see the plan, and proof of the contractor's state registration, before work starts. Ours is Home Improvement Contractor registration #196540."
+   ]
+  },
+  {
+   "heading": "Taking out walls in an older house",
+   "paragraphs": [
+    "In Clinton's older houses, a wall that looks like a simple partition may be carrying the floor above. Balloon framing, common before 1940, also lets fire and air travel from basement to attic inside the stud bays, so fire blocking belongs in the plan whenever walls are open. Plaster and lath come down with heavy dust; sealing the work area with plastic and exhausting air to the outside keeps it out of the rest of the home.",
+    "Removing a wall takes a building permit, and a bearing wall needs a beam sized on the plans. A basement turned into a bedroom needs an emergency escape window or door that meets IRC R310. Permit contacts are on our [Clinton page](/service-areas/clinton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Closest documented work",
+  "text": "Our case studies do not yet include an interior layout change. The closest is the Lynnfield addition, about 33 miles east, where the second floor of the existing house was opened, wrapped and fitted with new windows."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to remove a wall in Clinton?",
+   "a": "Yes, a building permit from the Building Department at Town Hall; a bearing wall also needs a sized beam on the plans."
+  },
+  {
+   "q": "Can a basement become living space?",
+   "a": "Often, if there is enough ceiling height and the space can be kept dry. A bedroom down there needs an egress opening."
+  },
+  {
+   "q": "Can I remodel my condo unit without the association?",
+   "a": "Check the master deed and bylaws first. Many associations require approval for work that touches common walls, floors or pipes."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; M.G.L. c.142A; Clinton Building Dept., read 2026-12-10."
+}

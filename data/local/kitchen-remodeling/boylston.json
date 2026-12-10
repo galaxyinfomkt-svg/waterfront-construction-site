@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "boylston",
+ "meta": "Kitchen remodeling in Boylston, MA: 1970s layouts, cooking where gas mains are scarce, wiring and the town's own electric utility. Free written estimate.",
+ "answer": "Waterfront Construction rebuilds kitchens in Boylston, roughly 6 miles northwest of our office. Boylston's busiest building decade was the 1970s, and utility gas reaches only one home in five; between them, those facts steer both the floor plan and the choice of range. Cabinet and design options are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The 1970s kitchen",
+   "paragraphs": [
+    "Homes from the 1970s account for 19% of Boylston's housing, more than any other decade. Kitchens of that period are often shut off from the dining room by a partition, with a peninsula and a small window over the sink.",
+    "Taking out that partition is the usual wish. If it supports joists or rafters above, a beam goes in under a building permit, and the price turns on where its posts can bear. Swapping cabinets, tops and finishes alone involves no building permit, and once the partition is gone a peninsula can often become an island, provided its outlets and clearances are drawn from the start."
+   ]
+  },
+  {
+   "heading": "Gas, propane or electric cooking",
+   "paragraphs": [
+    "With only 19% of homes on utility gas, plenty of Boylston kitchens have no gas pipe at all. Cooking on a flame there means an outdoor propane tank and piping installed under permit by a Massachusetts-licensed gas fitter; bottled gas already heats 6% of homes. Induction asks only for its own circuit.",
+    "Power in town is sold by the Boylston Municipal Light Department. An electrician files for any added circuits and, if the remodel calls for a larger service, works that out with the department."
+   ]
+  },
+  {
+   "heading": "Budget and value",
+   "paragraphs": [
+    "Median value for a Boylston home, per the Census, is $578,600. Breaking the scope into cabinetry, tops, appliances, each trade and repairs lets you see where money goes and which items could wait a year. Town permit contacts are on our [Boylston page](/service-areas/boylston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "For a finished example, see our Mansfield kitchen, around 35 miles southeast of Boylston, with white shaker doors and an island in dark veined stone that wraps down both ends."
+ },
+ "faqs": [
+  {
+   "q": "No gas main on my street. Can I still cook with gas?",
+   "a": "Yes, from a propane tank, with the line permitted and run by a licensed fitter."
+  },
+  {
+   "q": "Will induction overload my panel?",
+   "a": "Possibly, if a wall oven and other new circuits arrive at once. A load calculation comes first."
+  },
+  {
+   "q": "Can the sink go in the island?",
+   "a": "Usually, when the drain can reach the stack with the right slope and venting, under a plumbing permit."
+  }
+ ],
+ "sources": "ACS B25034, B25040, B25077; MassGIS utility map; state trade permit rules."
+}

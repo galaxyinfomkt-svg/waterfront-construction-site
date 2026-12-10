@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "southborough",
+ "meta": "Bathroom remodeling in Southborough, MA: primary baths from the 1980s and 1990s, tub-to-shower swaps, fans and the plumbing permit.",
+ "answer": "In Southborough, where 88% of homes are owner-occupied, Waterfront Construction remodels bathrooms for the people who live in them. In a house from the 1980s or 1990s, the primary bath may still have its first whirlpool tub, a fiberglass shower stall and a builder-grade vanity. Shower types, tile and fixtures in general are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Primary baths from the 1980s and 1990s",
+   "paragraphs": [
+    "Trading a large tub for a walk-in shower means moving or resizing the drain, building a pan with a waterproofing membrane, and adding a niche or bench while the walls are open.",
+    "Fiberglass stalls of that period can hide a slow leak at the drain or valve, and the subfloor under them is worth checking once the unit is out. Plywood that is stained dark or soft underfoot is replaced before any tile is set.",
+    "A whirlpool tub runs its pump on a circuit of its own; when the tub goes, the electrician can repurpose that circuit for a heated floor or new lighting."
+   ]
+  },
+  {
+   "heading": "Permits, fans and GFCI",
+   "paragraphs": [
+    "Tile and fixtures replaced where they sit need no permit. Relocating a toilet, shower or vanity drain brings a plumbing permit, which the plumber, licensed by the state, files through ViewPoint Cloud; walls that move add a building permit. Office details are on our [Southborough page](/service-areas/southborough).",
+    "Some fans in houses of that age end in the attic. The code wants the duct carried to an exterior hood, and every receptacle in the room protected by a ground-fault device.",
+    "A double vanity, a toilet room or a linen closet each take floor area, so the layout is drawn to scale before fixtures are chosen. Doors swing, drawers open and the shower glass needs clearance; a plan on paper shows where they collide before anything is bought."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom album",
+  "text": "The bathroom photos on our site come from several remodels with their towns left off, so none can be placed in Southborough: walk-in tile showers, corner enclosures and frameless glass."
+ },
+ "faqs": [
+  {
+   "q": "Can a whirlpool tub be swapped for a shower?",
+   "a": "Yes; the drain moves under a plumbing permit and the floor is checked under the old tub."
+  },
+  {
+   "q": "Do I need a second sink?",
+   "a": "Only if the room allows it; a wider single vanity is sometimes the better use of the space."
+  },
+  {
+   "q": "Is a heated floor worth adding?",
+   "a": "Under tile in a cold room it helps. It needs its own GFCI-protected circuit."
+  }
+ ],
+ "sources": "Southborough Building Department page; Census tenure table; IRC; electrical code."
+}

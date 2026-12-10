@@ -1,0 +1,48 @@
+{
+ "service": "window-replacement",
+ "town": "southborough",
+ "meta": "Window replacement in Southborough, MA: oil- and propane-heated homes, insert or full-frame on 1980s colonials, the lead rule and the permit.",
+ "answer": "Waterfront Construction replaces windows in Southborough, where heating oil warms 52% of homes. When fuel arrives by truck, the heat a drafty window lets out is easy to see on the bill. Our [window replacement page](/services/window-replacement) explains insert and full-frame units.",
+ "sections": [
+  {
+   "heading": "Oil and propane households",
+   "paragraphs": [
+    "Of 3,777 occupied homes in Southborough, the Census counts 1,963 heated with fuel oil and 332 with bottled gas, against 1,131 on utility gas and 272 on electricity. That puts 2,295 homes, about 61%, on delivered fuel.",
+    "For those households, coated low-emissivity glass with gas fill and an insulating spacer pays back faster than in a house on utility gas. Triple glazing is worth pricing for the north and west walls, where winter wind does the most work.",
+    "Gaps between the frame and the rough opening leak more air than people expect; low-expansion foam and a sealed interior casing close them. On a large colonial with many openings, the estimate should list each window with its size, type and install method, so the unit count and the total can be checked against the house."
+   ]
+  },
+  {
+   "heading": "Which install suits the frame",
+   "paragraphs": [
+    "About 49% of Southborough's homes predate 1980, and the houses from the 1980s and 1990s may still have their first windows. A builder-grade unit of that age in a sound, square frame is a fair candidate for an insert. Where the sill is soft or water has stained the wall below, a full-frame replacement lets the opening be rebuilt and flashed from the sheathing out.",
+    "Every window swap in a house built before 1978 falls under the state lead rules, regardless of size, so the work area is contained and cleaned to that standard.",
+    "A building permit is required for replacement windows and is filed online with the town; the [Southborough page](/service-areas/southborough) gives the office address."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work in photos",
+  "text": "Photos of window work: the Lynnfield exterior remodel, 29 miles northeast, with arched-top black units on the new addition and replacements upstairs in the original house."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit required for replacement windows in Southborough?",
+   "a": "Yes, a building permit, filed in the ViewPoint Cloud portal."
+  },
+  {
+   "q": "Can I still claim 25C for windows?",
+   "a": "No; that federal credit only covered windows in service by the end of 2025."
+  },
+  {
+   "q": "Should I replace windows or the oil burner first?",
+   "a": "They fix different problems. A home energy assessment can rank both for your house."
+  }
+ ],
+ "sources": "Southborough Building Department page; Census heating-fuel table; lead law; IRS.",
+ "derived": {
+  "2295": "1963+332",
+  "61": "52+9"
+ }
+}

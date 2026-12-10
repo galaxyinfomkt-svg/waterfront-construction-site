@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "berlin",
+ "meta": "Home remodeling in Berlin, MA: opening walls in farmhouses, condos and two-family houses, basement bedrooms, and the permits each one needs.",
+ "answer": "Waterfront Construction takes on whole-house and multi-room remodels in Berlin, a few miles north of our office in Northborough. Changing a layout means walls, structure and trades, and the permits follow from those. What we cover is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening an old floor plan",
+   "paragraphs": [
+    "Farmhouses were built as a string of small rooms. Taking out a wall between two of them is a common request, but first find out what the wall carries: in an old house a wall that looks like a partition may hold up a floor or a chimney girt.",
+    "Removing a bearing wall means a beam sized for the load, posts down to proper footings and a building permit from Inspectional Services. New or moved plumbing, gas and wiring each come with their own permits from licensed trades.",
+    "Ask for a plan that marks which walls come out, which stay and where each new beam bears. Comparing two bids is hard without it."
+   ]
+  },
+  {
+   "heading": "Condos and two-families",
+   "paragraphs": [
+    "Berlin is not all single houses. The Census counts 163 homes in two-family buildings, 25 in three- and four-unit buildings and 215 in buildings of five or more units. In a condominium, work on shared walls, floors and plumbing stacks needs the association's written approval.",
+    "In an owner-occupied two-family, a remodel often covers one unit while the other stays lived in, so dust control, shared utilities and access belong in the plan."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A farmhouse cellar may have fieldstone walls, a low ceiling and some water in spring, and it often makes better storage than living space. A basement under a house from the 2000s usually has poured walls and more headroom, which makes it far easier to finish.",
+    "Finishing a basement adds space without an addition. If it will include a bedroom, the residential code requires an emergency escape opening, a window or door large enough to climb out of. Town contacts are on our [Berlin page](/service-areas/berlin)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at what sits on it from above. Joists that end or splice over a wall usually mean it carries load; have it confirmed before anything is cut."
+  },
+  {
+   "q": "Does a condo remodel need the association?",
+   "a": "For anything touching common elements, yes. Get that approval before applying for the permit."
+  },
+  {
+   "q": "Can a basement bedroom be legal?",
+   "a": "Yes, with an egress opening and the ceiling height and smoke alarms the code calls for."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); IRC R310 as adopted in 780 CMR."
+}

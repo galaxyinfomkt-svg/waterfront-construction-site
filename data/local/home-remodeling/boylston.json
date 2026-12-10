@@ -1,0 +1,39 @@
+{
+ "service": "home-remodeling",
+ "town": "boylston",
+ "meta": "Home remodeling in Boylston, MA: opening walls, finishing basements around the oil tank and boiler, egress for bedrooms, trade permits. Free estimate.",
+ "answer": "Waterfront Construction remodels Boylston houses, from removing one wall to finishing a whole basement. Since most homes here burn oil, a basement project usually shares the floor with a boiler and a tank, and that shapes the plan. What a full remodel involves is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Basements with an oil tank",
+   "paragraphs": [
+    "Oil is the main fuel in 61% of occupied Boylston homes. Where tank and boiler sit downstairs, a finished basement is laid out around them: an equipment room with service clearance, a fill pipe and vent kept reachable, and a door wide enough for a technician to get at the burner.",
+    "Have an aging tank looked at before walls go up around it, since swapping it after the room is finished costs far more. Some owners use a remodel to leave oil behind entirely; that is a heating decision to make while walls are still open. Heat pumps, a propane boiler or a new oil system each need a different amount of floor space and venting, so the choice comes before the floor plan.",
+    "Dampness is the other basement issue. Water marks on the slab or foundation should be dealt with before framing, and any bedroom below grade needs an emergency escape opening, a window or door big enough to climb through."
+   ]
+  },
+  {
+   "heading": "Walls, structure and permits",
+   "paragraphs": [
+    "Taking a wall out needs a building permit and, if it carries anything above, a beam sized for the load with posts down to proper footings. Older houses sometimes hide past alterations, a notched joist or a missing post, that show only once the ceiling is opened, so the quote should state how such surprises are handled. Plumbing, gas and wiring changes are each filed by the Massachusetts-licensed trade doing them.",
+    "With 85% of homes single-family, a Boylston remodel is rarely limited by neighbours or an association; structure and budget are the real limits. Permit details are on our [Boylston page](/service-areas/boylston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the boiler move?",
+   "a": "Yes, though relocating it is heating and venting work under its own permit, and planning rooms around it usually costs less."
+  },
+  {
+   "q": "Does a finished basement need permits?",
+   "a": "A building permit, plus electrical and plumbing permits for new circuits or fixtures."
+  },
+  {
+   "q": "Room by room over two years?",
+   "a": "Fine, if wiring and plumbing for later rooms are mapped at the outset so walls open only once."
+  }
+ ],
+ "sources": "ACS B25040, B25024; IRC R310; state trade permit rules."
+}

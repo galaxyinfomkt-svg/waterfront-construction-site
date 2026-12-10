@@ -294,6 +294,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Bolton Building Department / Inspection Services, Town Hall, 663 Main Street. Building, plumbing, gas and electrical permits are all applied for online through OpenGov Permitting.",
+  "permitSource": "https://www.townofbolton.com/print/192 ; https://www.townofbolton.com/print/210",
+  "demolitionDelay": "Bolton demolition review bylaw (Town Meeting 5-7-2012, based on a 1997 bylaw): sets a review procedure for requests to demolish significant buildings; the Building Department refers demolition permit applications to the Bolton Historical Commission.",
+  "demolitionSource": "https://ecode360.com/14850061 ; https://ecode360.com/14850065",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -302,6 +309,7 @@
   "4",
   "5",
   "6",
+  "7",
   "8",
   "9",
   "01",
@@ -337,11 +345,15 @@
   "132",
   "144",
   "154",
+  "192",
+  "210",
   "235",
   "283",
   "313",
+  "360",
   "378",
   "584",
+  "663",
   "780",
   "1285",
   "1700",
@@ -349,6 +361,8 @@
   "1976",
   "1988",
   "1991",
+  "1997",
+  "2012",
   "2017",
   "2020",
   "2024",
@@ -360,6 +374,8 @@
   "25035",
   "25040",
   "301.2",
-  "796000"
+  "796000",
+  "14850061",
+  "14850065"
  ]
 }

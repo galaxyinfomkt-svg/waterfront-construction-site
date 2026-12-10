@@ -1,0 +1,52 @@
+{
+ "service": "siding",
+ "town": "shrewsbury",
+ "meta": "Re-siding a Shrewsbury, MA home from the 1950s, 1970s or 1990s: what each era hides, wind at 649 feet, and the online permit. Free written estimate.",
+ "answer": "Half of Shrewsbury's houses come from three building booms, the 1950s, the 1970s and the 1990s, and each leaves something different under the old siding. Waterfront Construction re-sides homes across the town from our base in Northborough, about 4 miles northeast. The [siding page](/services/siding) lists the materials we work with.",
+ "sections": [
+  {
+   "heading": "Postwar walls",
+   "paragraphs": [
+    "A Shrewsbury house from the 1950s, part of the 15% built in that decade, was often first clad in wood shingles or clapboard and later covered over with aluminum or vinyl. Under two layers the sheathing may be plain boards with gaps and no housewrap at all.",
+    "Taking the wall down to sheathing is how that gets fixed: wrap goes on, window and door heads get proper flashing, and soft boards are replaced before anything new is nailed up. Ask for the board replacement as its own allowance on the estimate."
+   ]
+  },
+  {
+   "heading": "The 1970s and the 1990s",
+   "paragraphs": [
+    "Together those two decades built 35% of the town's homes. Their walls are plywood or OSB under vinyl or cedar, and the questions are local ones: rot at window sills, at the corners where a roof meets a wall, and behind any deck ledger. A new layer over those spots only hides them.",
+    "Shrewsbury sits at about 649 feet, and the state code assigns it a design wind speed of 118 mph. A hillside house facing west or north takes that wind straight on. Pick a panel rated for it and have it nailed at the maker's spacing, loose enough to move with heat and cold."
+   ]
+  },
+  {
+   "heading": "Permit and the historic district",
+   "paragraphs": [
+    "Re-siding needs a building permit, applied for online in Shrewsbury. In the Shrewsbury Historic District, a change of siding visible from the street needs the district commission first. Office details are on our [Shrewsbury page](/service-areas/shrewsbury)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our siding photos",
+  "text": "Siding appears in one of our case studies, the Lynnfield addition and exterior remodel, 38 miles northeast of Shrewsbury. The walls were wrapped and then finished in white siding around black windows."
+ },
+ "faqs": [
+  {
+   "q": "Should the old aluminum come off?",
+   "a": "In most cases, yes. Covering it again buries the original sheathing, and a tear-off is the only look at what is underneath."
+  },
+  {
+   "q": "Is lead a concern on a 1950s house?",
+   "a": "Yes, where the old wood siding or trim is painted. On a pre-1978 house, removing over 20 square feet of it outside triggers the state's lead-safe work rules."
+  },
+  {
+   "q": "Can the siding be done in stages?",
+   "a": "It can, a side at a time, as long as the whole job's material is bought together so the color matches."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed.; USGS; 454 CMR 22.00.",
+ "derived": {
+  "50": "15+14+21",
+  "35": "14+21"
+ }
+}

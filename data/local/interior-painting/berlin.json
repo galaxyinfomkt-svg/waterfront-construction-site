@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "berlin",
+ "meta": "Interior painting in Berlin, MA: plaster walls, lead-safe rules room by room in older homes, and painting while the family stays home. Free estimate.",
+ "answer": "Interior painting in Berlin is handled from our Northborough office, about 4 miles to the south. Inside, the work splits between plaster in old houses and drywall in new ones, and older rooms bring Massachusetts lead rules with them. Products and process are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "Of Berlin's homes, 43% predate 1980 in the Census tables. Massachusetts lead rules start when paid work in a pre-1978 house breaks up more than 6 square feet of old paint inside a single room. Sanding trim, cutting out cracked plaster or stripping a door can pass that line quickly.",
+    "A written estimate ought to list which rooms count as lead work, how they will be sealed off and how the cleanup is checked. Houses from the 2000s and 2010s fall outside the rule, and their prep is simpler."
+   ]
+  },
+  {
+   "heading": "Plaster and drywall",
+   "paragraphs": [
+    "Old plaster cracks along the lath and at ceiling corners. A proper repair opens the crack, tapes and skims it; caulk alone lets the line come back under fresh paint. Newer drywall mostly needs nail pops and seam cracks fixed before the first coat.",
+    "Ceilings in older houses may be plaster as well, sometimes sagging where the keys behind the lath have broken. They can be fastened back with plaster washers or covered with new drywall, a choice to settle before the painting is priced."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "About 77% of Berlin homes are owner-occupied, so interior painting usually happens around the household. Doing one or two rooms at a time, with furniture pulled to the middle and draped, keeps the rest of the house in use. Bedrooms are easiest when the family can sleep elsewhere for a night while the paint cures.",
+    "The other 23% are rented, and there the tenant's schedule and the owner's sign-off both decide when rooms can be painted. Painting needs no building permit; more on the town is on our [Berlin page](/service-areas/berlin)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do the ceilings go first?",
+   "a": "If they are stained or yellowed, paint them before the walls. Rolling a ceiling after the walls are done risks marks on the fresh wall color."
+  },
+  {
+   "q": "Is old wallpaper a problem?",
+   "a": "Paint over wallpaper tends to bubble at the seams. Stripping it and sealing the wall first is the reliable route, and in an older house the plaster under the paper often needs patching once it is exposed."
+  },
+  {
+   "q": "Is there a town permit for interior painting?",
+   "a": "No. Massachusetts requires none for painting, inside or out."
+  }
+ ],
+ "sources": "Census ACS 2020-2024; lead rules 454 CMR 22.00.",
+ "derived": {
+  "23": "100-77"
+ }
+}

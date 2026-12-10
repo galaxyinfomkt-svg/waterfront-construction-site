@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "berlin",
+ "meta": "Kitchen remodeling in Berlin, MA: propane or gas for the range, National Grid circuits, farmhouse walls and 2000s kitchens. Free itemized estimate.",
+ "answer": "Kitchen remodels in Berlin are a short drive from our Northborough office. Before cabinets are picked, two practical questions shape a Berlin kitchen: what the range will run on, and what is inside the walls. Our [kitchen remodeling page](/services/kitchen-remodeling) explains layouts and finishes.",
+ "sections": [
+  {
+   "heading": "Gas, propane or electric",
+   "paragraphs": [
+    "Natural gas in Berlin comes from Eversource, and 402 homes heat with it; another 103 heat with bottled gas, which means propane from a tank on the property. A gas range needs a supply either way, and moving or adding a gas line is work for a Massachusetts-licensed gas fitter under a separate permit.",
+    "An induction or electric range skips the gas line but may need a new circuit. Electric service in Berlin is National Grid, and new circuits go in under an electrical permit pulled by a licensed electrician. Check the panel's capacity before choosing appliances."
+   ]
+  },
+  {
+   "heading": "Behind the walls",
+   "paragraphs": [
+    "A farmhouse kitchen may have plaster on lath, older wiring and walls that are far from plumb, so cabinets need scribing and some walls need furring or new board. A kitchen from the 2000s or 2010s usually has straight drywall, and the work there is mostly layout and finish.",
+    "Plumbing is the other hidden piece. If the sink moves to an island, the drain and its vent have to reach it, which can mean opening the floor, and a Massachusetts-licensed plumber pulls that permit. Leaving the sink on its current wall keeps that part of the cost down.",
+    "Cabinets, counters and finishes need no building permit. Taking out a wall or changing structure does, through Inspectional Services; see our [Berlin page](/service-areas/berlin)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "The kitchen in our case studies is 32 miles southeast of Berlin, in Mansfield. Its photos show the result, shaker cabinets in white, an island in dark stone that drops to the floor at the end, glass pendants and gray tile, and do not show the rough work."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from an electric range to gas?",
+   "a": "Yes, if gas or propane reaches the house. The new line is run by a licensed gas fitter under its own permit."
+  },
+  {
+   "q": "Does a kitchen remodel need a permit in Berlin?",
+   "a": "Only for structural, plumbing, gas or electrical changes. New cabinets and counters alone do not."
+  },
+  {
+   "q": "Should the old floor come up?",
+   "a": "It depends on what is underneath. Old layers add height under the cabinets and can trap moisture, so it gets decided at the walkthrough."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040); MassGIS utility layers; state permit rules (780 CMR, 248 CMR, 527 CMR)."
+}

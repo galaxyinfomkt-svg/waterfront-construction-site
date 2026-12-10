@@ -1,0 +1,47 @@
+{
+ "service": "siding",
+ "town": "westborough",
+ "meta": "Siding in Westborough, MA on single houses and two- to four-family buildings: wind exposure, staging, trim details and the building permit. Free estimate.",
+ "answer": "Waterfront Construction re-sides houses and small multi-family buildings in Westborough, a short drive south of our Northborough office. Two things shape a siding job in this town: how tall and how exposed the wall is, and how many households live behind it. Materials and installation steps are covered on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Buildings with more than one front door",
+   "paragraphs": [
+    "Westborough has 856 homes in two- to four-unit buildings, 16% of the town's housing by the Census count: 423 in two-families and 433 in buildings of three or four units. On these buildings a siding job is planned around the tenants or co-owners as much as around the wall.",
+    "A few points belong in writing before work starts. Which entrances stay open each day, where the dumpster and the staging sit on a lot that is often shared, and who answers the door when a crew needs to reach a back porch. If the units are owned separately, every owner should sign off on one colour and one profile so the building does not end up two-toned.",
+    "Separate electric meters, cable runs and dryer vents also crowd the walls of a multi-unit house. Each penetration needs a mounting block and flashing, and the estimate should list them rather than lump them into a single line."
+   ]
+  },
+  {
+   "heading": "Wind, height and what holds the panels on",
+   "paragraphs": [
+    "The state building code sets Westborough's design wind speed at 118 mph, and the town centre sits at about 304 feet. Open lots and hilltop streets take that wind straight on, which is where loose vinyl starts to rattle and lift at the corners.",
+    "For an exposed wall, ask what wind rating the panel carries and whether the fastening schedule follows the maker's high-wind instructions, with nails at the stated spacing and left loose enough for the panel to move with temperature. Fiber cement and engineered wood both hold well in wind when fastened to schedule; the choice between them usually comes down to upkeep and budget.",
+    "A building permit is required for re-siding in Massachusetts. The Westborough address and how to file are on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding work in photos",
+  "text": "Our siding photos come from the Lynnfield exterior remodel, about 34 miles northeast of Westborough: the second floor wrapped before white siding went on beside new black windows and a front porch."
+ },
+ "faqs": [
+  {
+   "q": "Can the tenants stay in a two-family while it is re-sided?",
+   "a": "Yes. The work is on the outside, so the main questions are access to doors and porches and noise during the day."
+  },
+  {
+   "q": "Is lead a concern on an older three-family?",
+   "a": "On a building from before 1978, removing more than 20 square feet of painted exterior surface brings in the state's lead-safe rules, which govern how the old siding comes off."
+  },
+  {
+   "q": "Do I need the town's permit to re-side?",
+   "a": "Yes, a building permit, uploaded through Westborough's PermitPro portal."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); USGS elevation; 454 CMR 22.00; Westborough Building Dept., read 2026-12-10.",
+ "derived": {
+  "856": "423+433"
+ }
+}

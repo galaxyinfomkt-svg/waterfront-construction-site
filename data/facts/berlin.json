@@ -293,6 +293,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Town of Berlin Inspectional Services, Berlin Town Offices, 23 Linden Street. The group reviews applications and plans to construct, alter or demolish any building or structure in Berlin for compliance with the zoning bylaw and the state code. The town page read did not say whether applications are filed online.",
+  "permitSource": "https://www.townofberlin.com/node/20 ; https://www.townofberlin.com/select-board/pages/building-hours-berlin-town-offices-23-linden-street-berlin-ma-01503",
+  "demolitionDelay": "The Berlin Historical Commission can impose a 6-month demolition delay on buildings 50 years old or older.",
+  "demolitionSource": "https://townofberlin.com/historical-commission/pages/what-demolition-delay",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -306,12 +313,15 @@
   "03",
   "10",
   "11",
+  "12",
   "13",
   "14",
   "17",
   "19",
+  "20",
   "21",
   "22",
+  "23",
   "25",
   "27",
   "28",
@@ -353,6 +363,7 @@
   "2020",
   "2024",
   "2026",
+  "01503",
   "25003",
   "25024",
   "25034",

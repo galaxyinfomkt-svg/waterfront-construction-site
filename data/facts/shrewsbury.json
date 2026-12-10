@@ -296,6 +296,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Town of Shrewsbury Building Inspector's Office. Permits are applied for online through the town's ViewPoint (OpenGov) permitting portal. Since January 1, 2019 the Building Department handles all electrical permits and inspections, and some electrical permits need a Work Request number from the town's own electric utility, SELCO (Shrewsbury Electric and Cable Operations). Office address (100 Maple Avenue) seen only in third-party listings, not on an official page: not used.",
+  "permitSource": "https://selco.shrewsburyma.gov/wiring-work-requests/ ; town press release of 2020-06-19 (ViewPoint portal https://shrewsburyma.viewpointcloud.com/), reproduced at https://patch.com/massachusetts/shrewsbury/shrewsbury-water-sewer-permit-update",
+  "historicDistrictRule": "MHC/MassGIS lists the Shrewsbury Historic District as both a local historic district and a National Register district; the local commission's own rules were not found on an official page.",
+  "historicSource": "MassGIS MHC layer (see measured.historic)",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -308,8 +315,10 @@
   "9",
   "01",
   "03",
+  "06",
   "10",
   "11",
+  "12",
   "13",
   "14",
   "15",
@@ -334,6 +343,7 @@
   "72",
   "79",
   "86",
+  "100",
   "102",
   "103",
   "113",
@@ -350,6 +360,7 @@
   "1979",
   "1991",
   "2018",
+  "2019",
   "2020",
   "2024",
   "2026",

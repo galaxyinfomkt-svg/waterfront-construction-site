@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "shrewsbury",
+ "meta": "Kitchen remodeling in Shrewsbury, MA: SELCO work requests for new circuits, gas ranges on Eversource lines, permits online. Free itemized estimate.",
+ "answer": "Before a Shrewsbury kitchen is torn out, the electrical side deserves a look, because the town runs its own electric utility and its own electrical permits. Waterfront Construction remodels kitchens there from our Northborough base, about 4 miles northeast. Layouts and finishes are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Circuits, SELCO and the permit",
+   "paragraphs": [
+    "A new kitchen usually needs new circuits for the range, the dishwasher, the microwave and the countertop outlets. Since January 1, 2019, every electrical permit in Shrewsbury has been handled by the town's Building Department, and some need a Work Request number from SELCO, the municipal electric utility, before they go ahead.",
+    "If a bigger panel or a new service is part of the plan, the electrician should get the SELCO request started early, since the kitchen cannot be finished without power to it. Ask whether the panel has room for the new circuits before the appliance list is final; an induction cooktop, for example, draws as much as an electric range."
+   ]
+  },
+  {
+   "heading": "Gas in a gas town",
+   "paragraphs": [
+    "Nearly half of Shrewsbury homes, 49%, heat with utility gas from Eversource, so a gas range is often an easy addition. Moving or extending the gas line is work for a Massachusetts-licensed gas fitter under a separate permit.",
+    "Moving the sink, for an island or a new wall, needs a licensed plumber and a plumbing permit; cabinets, counters and finishes need no permit at all."
+   ]
+  },
+  {
+   "heading": "Kitchens from the 1990s",
+   "paragraphs": [
+    "The 1990s built 21% of today's Shrewsbury homes, and many of those kitchens still have their original cabinets and laminate counters. Walls there are usually straight drywall, which keeps the job to layout and finish unless a wall comes out. Removing a wall needs a building permit; see our [Shrewsbury page](/service-areas/shrewsbury)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One kitchen, finished",
+  "text": "Our documented kitchen is in Mansfield, 31 miles southeast of Shrewsbury. The photos are of the completed room: white shaker cabinetry, an island topped in dark veined stone that wraps down its end, three glass pendant lights and gray tile on the backsplash wall."
+ },
+ "faqs": [
+  {
+   "q": "Will my kitchen need new circuits?",
+   "a": "Most remodels add some, for the appliances and the counter outlets. A licensed electrician pulls the permit."
+  },
+  {
+   "q": "Can an island have a sink?",
+   "a": "Yes, if the drain and its vent can reach it. That is checked before the layout is fixed."
+  },
+  {
+   "q": "Do cabinets and counters need a permit?",
+   "a": "No. Permits come in for plumbing, gas, electrical and structural changes."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); SELCO wiring page; MassGIS utility layers."
+}

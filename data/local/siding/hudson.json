@@ -1,0 +1,47 @@
+{
+ "service": "siding",
+ "town": "hudson",
+ "meta": "Siding in Hudson, MA: two- to four-family buildings, a 117 mph design wind, the Silas Felton district and the permit filed on Open-Gov.",
+ "answer": "Waterfront Construction re-sides houses and multi-unit buildings in Hudson, 6 miles northeast of our Northborough office. Hudson has a sizable stock of two- to four-unit buildings, and on those the height of the wall and the porches attached to it shape the job as much as the cladding does. Materials and installation steps are covered on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Taller walls on multi-unit buildings",
+   "paragraphs": [
+    "The Census puts 487 Hudson homes in two-family buildings and 749 in three- and four-unit buildings, 1,236 in all, or about 17% of the housing. Walls on those buildings can reach two and a half stories, so getting a crew safely to the top course is a real part of the cost.",
+    "Ask how the wall will be reached: pump jacks, pipe staging or a lift, and whether a porch roof sits in the way. When the access method is written as its own line, two bids for the same building can be compared on equal terms.",
+    "Where a porch or deck meets the house, the old siding may be covering soft sheathing. Plan for those boards to be opened, checked and replaced before new wrap and flashing go on."
+   ]
+  },
+  {
+   "heading": "Wind, exposure and the product",
+   "paragraphs": [
+    "780 CMR sets Hudson's design wind speed at 117 mph, and the town centre lies at about 210 feet. A tall gable facing an open field takes the full gust, so pick a vinyl or engineered panel the maker rates above the town's figure and nail it on the spacing the maker prints.",
+    "Re-siding is a permit job in Massachusetts, and in Hudson the application goes through the Open-Gov portal; the [Hudson page](/service-areas/hudson) has the office details. In the Silas Felton district, a change of cladding seen from the street needs the commission's certificate first.",
+    "On houses older than 1978, tearing off painted clapboard beyond 20 square feet outside brings in the state lead-safe rules for how the old siding comes down and how the yard is cleaned."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "Our siding photos come from the Lynnfield exterior remodel, about 28 miles east of Hudson: white siding going on beside black arched-top windows, on an addition sheathed in ZIP System panels. It is a single-family house, not a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old clapboard?",
+   "a": "Sometimes, but covering it hides any rot behind it. Stripping to the sheathing lets the wall be inspected and wrapped properly."
+  },
+  {
+   "q": "Does a building in the historic district need approval for new siding?",
+   "a": "Yes. Inside the Silas Felton district, exterior changes visible from a public way wait for the commission's certificate."
+  },
+  {
+   "q": "Is insulated vinyl worth it on a two-family?",
+   "a": "It stiffens long, flat walls and adds a little insulation. Whether it pays depends on the wall and how the building is heated."
+  }
+ ],
+ "sources": "ACS B25024; 780 CMR wind table; USGS; lead law 454 CMR 22.00; townofhudson.org.",
+ "derived": {
+  "1236": "487+749"
+ }
+}

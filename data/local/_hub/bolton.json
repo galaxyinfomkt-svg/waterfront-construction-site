@@ -1,0 +1,50 @@
+{
+ "service": "_hub",
+ "town": "bolton",
+ "meta": "Home improvement in Bolton, MA, 8 miles north of our Northborough office: OpenGov permits at 663 Main Street, housing facts, free estimates.",
+ "answer": "From our shop on Bearfoot Road in Northborough, Bolton is roughly 8 miles to the north, and Waterfront Construction offers its full list of ten home services in town. Bolton is a town of owner-occupied single-family houses, mostly heated with oil, so nearly every project is one household's own home.",
+ "sections": [
+  {
+   "heading": "Owned houses, mostly built since 1960",
+   "paragraphs": [
+    "Census figures give Bolton 2,084 homes. Single-family houses make up 92%, with 1,909 of them detached, and owners occupy 95%. Just 12% date from before 1940; the typical Bolton home was built in 1988, and every decade since the 1960s contributed somewhere from 10% to 18% of the current stock.",
+    "Census respondents put the median value of an owned home at $796,000. Electricity in town comes from National Grid. Multi-unit housing is scarce: 3% of homes are in small multi-family buildings, and 90 are apartments in larger complexes."
+   ]
+  },
+  {
+   "heading": "Permits at 663 Main Street",
+   "paragraphs": [
+    "The Building Department, also called Inspection Services, works out of Town Hall at 663 Main Street. Every permit type, from building to wiring, plumbing and gas, is requested online in OpenGov Permitting.",
+    "Bolton adopted the state stretch energy code effective January 1, 2017, which raises the energy bar for new houses, additions and big renovations.",
+    "Town Meeting adopted a demolition review bylaw in 2012, built on an earlier one from 1997. The Building Department refers demolition permit applications to the Bolton Historical Commission, which reviews requests to take down significant buildings. When a project would remove part of an older building, ask early whether the bylaw applies."
+   ]
+  },
+  {
+   "heading": "Old Bolton on the record",
+   "paragraphs": [
+    "State preservation records list 584 Bolton buildings; 53 are dated before 1800, and the earliest to 1700. National Register listings in town include the Bolton Center, East End and Pan historic districts, plus two old burial grounds.",
+    "No local district has been created under Chapter 40C, so exterior work needs no historic certificate here. Federal and Greek Revival houses lead the inventory's style counts; our page on [exterior painting in Bolton](/services/exterior-painting/bolton) covers what that means for prep."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest project with photos",
+  "text": "We have not yet published a Bolton project. For photos of our own work, the Needham porch addition, about 22 miles southeast, documents a new foundation, framing and porch roof."
+ },
+ "faqs": [
+  {
+   "q": "How far is Bolton from Northborough?",
+   "a": "Roughly 8 miles as the crow flies; Bolton lies north of our base."
+  },
+  {
+   "q": "What other towns around Bolton are on your list?",
+   "a": "Hudson, Lancaster, Still River, Berlin and Clinton, each about 4 miles from Bolton; Harvard and Stow, about 5; and Boxborough, about 6."
+  },
+  {
+   "q": "Is Bolton on the stretch energy code?",
+   "a": "Yes, since January 1, 2017. It shapes insulation and air-sealing on additions and large renovations."
+  }
+ ],
+ "sources": "Bolton Building Dept. and bylaw on ecode360 (2026-12-10); DOER code list; MACRIS; Census ACS 2020-24 tables B25003, B25024, B25034, B25035; MassGIS utilities."
+}

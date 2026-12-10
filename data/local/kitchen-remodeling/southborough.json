@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "southborough",
+ "meta": "Kitchen remodeling in Southborough, MA: cooking without a gas main, propane and induction, mid-century kitchens and the trade permits.",
+ "answer": "In Southborough, Waterfront Construction plans and builds kitchen remodels from our office 6 miles west. Only 30% of the town's homes heat with utility gas, so the cooking fuel is often a choice to make in the design: propane, electric or induction. Layouts, cabinets and counters are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The fuel question",
+   "paragraphs": [
+    "In a house heated by oil there may be no gas line at all, so the range is electric, induction, or propane from a tank. Bottled gas already heats 9% of Southborough homes, and in those houses a propane range can share the supply.",
+    "Induction needs a dedicated circuit and room on the panel. A propane range needs a licensed gas fitter, a regulator and a tank set where the code allows. Both are settled before cabinets are ordered, because the range location fixes the rest of the plan.",
+    "A range hood that vents outdoors matters with any fuel; with gas or propane it also clears combustion products."
+   ]
+  },
+  {
+   "heading": "Mid-century kitchens and permits",
+   "paragraphs": [
+    "The 1950s and 1960s each account for 13% of Southborough's homes. Kitchens of that period tend to be small and closed, and opening one to the dining room means checking for a bearing wall first. Their wiring may also predate modern kitchen circuits, so the electrician checks the panel and the branch circuits before the plan is final.",
+    "Moving the sink is a plumbing permit, a new gas line a gas permit and new circuits an electrical permit, each pulled by a Massachusetts-licensed trade through the ViewPoint Cloud portal. Replacing cabinets and counters without moving anything is not a building-permit job; removing a wall is. The office is on our [Southborough page](/service-areas/southborough).",
+    "In a pre-1978 house, opening painted plaster brings the state lead rules into the demolition."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The one kitchen in our case studies is in Mansfield, 24 miles southeast: painted shaker-style cabinetry, an island in dark stone that wraps down its end, pendant lights in glass, and gray tile behind the counters."
+ },
+ "faqs": [
+  {
+   "q": "Can I cook on gas without a gas main?",
+   "a": "Yes, with propane from a tank; a gas fitter runs the line and sets the regulator."
+  },
+  {
+   "q": "Is induction a good fit?",
+   "a": "It heats fast and the surface stays cooler. It needs magnetic cookware and a dedicated circuit."
+  },
+  {
+   "q": "Will opening the wall to the dining room need an engineer?",
+   "a": "If the wall is bearing, a beam is sized for it, often by an engineer."
+  }
+ ],
+ "sources": "Southborough Building Department page; Census year-built and heating-fuel tables; state gas code."
+}

@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "berlin",
+ "meta": "Bathroom remodeling in Berlin, MA: small baths in older houses, drains, exhaust venting and waterproofing behind tile. Free written estimate.",
+ "answer": "Bathroom remodels in Berlin are run from our Northborough office, about 4 miles to the south. In Berlin's older houses a bathroom may have been fitted into a corner or under a roof slope long after the house was built, and a remodel has to work with that. The full process is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Older, smaller baths",
+   "paragraphs": [
+    "By the Census count, 32% of Berlin's homes were built before 1960. A bath in a house that age is usually small, and in a farmhouse it may sit under a sloped ceiling or over an unheated porch. Moving the toilet or tub drain even a short way takes a plumbing permit and a check on whether the old drain lines can take it.",
+    "Cast iron and galvanized pipe turn up in houses of that age. Open walls are the moment to replace them rather than tie new fixtures into old lines. The floor joists under an old toilet deserve a look as well, since slow leaks over the years can soften them before new tile goes down."
+   ]
+  },
+  {
+   "heading": "Water behind the tile",
+   "paragraphs": [
+    "Tile alone does not keep water out. The estimate should name the membrane or board system behind the shower tile and how the shower pan is built, so it can be compared between bids.",
+    "Massachusetts requires the exhaust fan to vent straight outdoors, not into the attic, and every bathroom receptacle has to be GFCI protected. In an old house the fan duct may need a long run to reach an outside wall, and that run belongs in the price."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "Retiling alone needs no building permit; moving walls does, through Berlin's Inspectional Services. Details are on our [Berlin page](/service-areas/berlin)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "The bath photos on our projects page come from several jobs with no town attached, and none of them is in Berlin. They show tiled walk-in showers, two corner showers with angled glass, and a tub fitted with a hinged glass panel."
+ },
+ "faqs": [
+  {
+   "q": "Is there room for a separate shower in a small old bath?",
+   "a": "Sometimes, by trading the tub for a shower or borrowing space from a closet. Drain location and floor framing decide it, and both get checked before pricing."
+  },
+  {
+   "q": "Is a permit needed just to retile?",
+   "a": "No. One comes in when plumbing moves, which takes a plumbing permit, or when a wall moves, which takes a building permit."
+  },
+  {
+   "q": "Why does the fan matter so much?",
+   "a": "Moisture left in a small bath feeds mold and peels paint. The fan has to vent outside and be sized for the room."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); 248 CMR; NEC 210.8 as adopted in 527 CMR."
+}

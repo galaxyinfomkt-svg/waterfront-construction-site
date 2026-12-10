@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "hudson",
+ "meta": "Home projects in Hudson, MA, 6 miles northeast of our Northborough office: permits at Town Hall, the Silas Felton district and housing facts.",
+ "answer": "Hudson sits about 6 miles northeast of our office at 44 Bearfoot Road in Northborough, close enough to meet at the house, measure and talk through the job. Waterfront Construction then sends a written estimate, free and broken into lines, for anything from one entry door to a full addition.",
+ "sections": [
+  {
+   "heading": "What Hudson's housing looks like",
+   "paragraphs": [
+    "The Census counts 8,858 homes in Hudson. The typical one was built in 1970, and about 60% are older than 1980, which puts most of the town's houses on the far side of the 1978 date the state uses for lead paint. Roughly 23% go back further than 1940.",
+    "Three homes in four are owner-occupied (73%), and 54% are single-family houses. The rest is a real mix: 1,912 homes in buildings of five or more units, 1,236 in two- to four-unit buildings and 308 mobile homes. The Census median home value is $496,800.",
+    "Electricity in Hudson comes from the Hudson Light and Power Department, a municipal light plant owned by the town, while gas service is Eversource. The town adopted the state's stretch energy code in July 2019, so additions and major renovations are drawn and inspected to it."
+   ]
+  },
+  {
+   "heading": "Permits at Town Hall",
+   "paragraphs": [
+    "Hudson's Building Department works out of Town Hall at 78 Main Street. Its page asks for every permit application to go through the town's Open-Gov online portal, and once the fee is paid there the permit arrives by email. The plumber, the gas fitter and the electrician each file for their own part of a project.",
+    "If a project sits within 100 feet of a brook, pond or wet ground, the Conservation Commission has its own wetland permit process, and that review can come before the building permit is any use."
+   ]
+  },
+  {
+   "heading": "The Silas Felton Historic District",
+   "paragraphs": [
+    "Hudson has one local historic district, the Silas Felton Hudson Historic District, run under c.40C by a five-member commission that meets monthly at Town Hall. Its rules, in force since June 18, 2025, ask owners inside the district for a Certificate of Appropriateness before work begins. The state's historic inventory lists 386 Hudson buildings, the oldest dated 1693."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The closest work you can see",
+  "text": "We have no published project in Hudson yet. The nearest case study with photos is a front porch addition in Needham, about 19 miles southeast, shown from excavation to roof framing; the projects page lists every documented job with its real town."
+ },
+ "faqs": [
+  {
+   "q": "How far is Hudson from your office?",
+   "a": "About 6 miles in a straight line, with Hudson to the northeast of our Northborough base."
+  },
+  {
+   "q": "What other towns near Hudson do you cover?",
+   "a": "Marlborough, 3 miles south, and Bolton, Berlin and Stow, each about 4 miles off. Clinton, Southborough and Maynard are all within 7 miles."
+  },
+  {
+   "q": "Where do I file a permit in Hudson?",
+   "a": "Online, through the town's Open-Gov portal; the Building Department at 78 Main Street reviews it."
+  }
+ ],
+ "sources": "townofhudson.org Building Department and Historic District Commission pages (Dec 2026); ACS 2020-24; MACRIS; MassGIS; DOER.",
+ "derived": {
+  "1236": "487+749"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hudson",
+ "meta": "Bathroom remodeling in Hudson, MA: small baths in pre-1940 houses, rental units, drains, fans and plumbing permits on Open-Gov.",
+ "answer": "Waterfront Construction remodels bathrooms in Hudson, in owner-occupied houses and in rental units alike. Roughly one Hudson home in four is rented, and close to a quarter of the housing predates 1940, so a project may start with a small, old bath and pipes patched over many decades. Our [bathroom remodeling page](/services/bathroom-remodeling) covers showers, tile and fixtures.",
+ "sections": [
+  {
+   "heading": "Small baths in older houses",
+   "paragraphs": [
+    "About 23% of Hudson's homes were built before 1940. A bathroom in a house that old was often added later, fitted into a bedroom corner or a hall closet, which can leave a tight footprint, a window in the shower wall and floor joists notched for drain lines.",
+    "In a room like that, a curbless shower or a wall-hung vanity can buy back floor space, but only after the joists are checked. A notched joist under a tub may need sistering before tile goes down, and a window inside the shower needs a sloped, sealed sill as part of the waterproofing.",
+    "Cast-iron drains and galvanized supply pipe can turn up behind the old plaster, and replacing them while the room is open costs less than later."
+   ]
+  },
+  {
+   "heading": "Rentals, permits and ventilation",
+   "paragraphs": [
+    "With 73% of homes owner-occupied, about 27% are rented. In a rental, pick surfaces that clean fast and fail slowly: fewer grout lines, a solid-surface or tiled pan, and a pressure-balancing valve that protects a tenant from scalding.",
+    "Retiling alone is not a permit job. Moving a drain, toilet or shower requires a plumbing permit from a Massachusetts-licensed plumber, filed on Hudson's Open-Gov portal; moving walls requires the building permit. The town office is on our [Hudson page](/service-areas/hudson).",
+    "The exhaust fan must vent through the roof or a wall to the outside, and each receptacle in the bath needs ground-fault protection."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos",
+  "text": "Our bathroom album gathers finished remodels whose towns are not published, so none is confirmed as Hudson work. It shows tiled walk-in showers, two neo-angle glass enclosures and a tub with a hinged glass panel."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub become a walk-in shower in an old house?",
+   "a": "Often, if the drain can move and the floor framing checks out; a plumbing permit comes with it."
+  },
+  {
+   "q": "What should a landlord plan for?",
+   "a": "Where tenants will wash during the work, and whether the unit below shares drain lines."
+  },
+  {
+   "q": "Does the bath fan really need to go outside?",
+   "a": "Yes. Venting into the attic puts wet air where it feeds mold."
+  }
+ ],
+ "sources": "ACS B25003, B25034; IRC M1501.1; NEC 210.8; 248 CMR; townofhudson.org.",
+ "derived": {
+  "27": "100-73"
+ }
+}

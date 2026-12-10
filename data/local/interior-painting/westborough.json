@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "westborough",
+ "meta": "Interior painting in Westborough, MA for owners and landlords: rentals between tenants, lead rules in pre-1978 rooms, occupied homes. Free estimate.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Westborough homes. With close to four in ten homes rented, a good share of interior painting here happens between tenants, on a deadline set by the next lease. The full scope of an interior job is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a rental between leases",
+   "paragraphs": [
+    "The Census shows 62% of Westborough homes occupied by their owners, which leaves 38% rented. For a landlord, interior painting is usually a turnover job: patch the nail holes, cover the marks, repaint the kitchen and bath ceilings, and hand the keys over on time.",
+    "Tell the painter the move-out and move-in dates at the first visit and ask for the rooms to be done in an order that lets cleaning and any repairs follow behind. A scrubbable finish such as eggshell or satin on walls in halls and kitchens holds up better to the next tenant than flat paint."
+   ]
+  },
+  {
+   "heading": "Lead inside older rooms",
+   "paragraphs": [
+    "57% of the town's homes were built before 1980. In a home built before 1978, paid work that disturbs more than 6 square feet of painted surface in one room falls under the state's lead-safe rules. Sanding a door, scraping a window stool or opening a wall in that room can pass the threshold quickly.",
+    "On a rental that is repainted every few years, the same old layers get disturbed again at each turnover. A painting estimate should say whether lead-safe practices are included and how the dust will be cleaned and checked."
+   ]
+  },
+  {
+   "heading": "Working around the people who live there",
+   "paragraphs": [
+    "In an occupied home, ask how furniture will be moved and covered, how many rooms will be open at once and when each room is back in use. Low-odour paint helps where a room has to be slept in the same night, and a clear plan for pets and children keeps wet walls out of reach. Painting needs no building permit; other town details are on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should ceilings be painted with the walls?",
+   "a": "In a turnover, usually yes, since stains and marks on a ceiling are what the next tenant notices first."
+  },
+  {
+   "q": "Can trim be a different sheen?",
+   "a": "Yes. Semi-gloss or satin on trim and doors cleans easily and contrasts with a softer wall finish."
+  },
+  {
+   "q": "Do I need to leave during the work?",
+   "a": "Not usually. Unless lead work or heavy sanding is planned, rooms are done in turns and you can stay."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00, 780 CMR.",
+ "derived": {
+  "38": "100-62"
+ }
+}

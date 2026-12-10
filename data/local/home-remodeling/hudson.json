@@ -1,0 +1,40 @@
+{
+ "service": "home-remodeling",
+ "town": "hudson",
+ "meta": "Home remodeling in Hudson, MA: condo units in larger buildings, mobile homes, pre-1960 houses and the permits that come with wall changes.",
+ "answer": "Waterfront Construction takes on interior and whole-house remodels in Hudson, from opening a first floor to redoing a condo unit. Hudson has 1,912 homes in buildings of five or more units and 308 mobile homes, and each type sets its own limits on what can move. The general remodeling scope is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condo units and manufactured homes",
+   "paragraphs": [
+    "A condo remodel starts with the master deed. It says which walls, pipes and windows belong to the unit and which to the association, and that sets what can change without a board vote. Many buildings also limit work to set weekday hours and want the contractor's paperwork on file with the manager.",
+    "A mobile home is framed lighter than a site-built house, and its plumbing runs below the floor. Remodeling one means finding which walls carry the roof before anything comes out, and, on a rented lot, reading the park's rules.",
+    "Sound matters in stacked units. A change from carpet to a hard floor may need an underlayment the association approves, and neighbours above and below should hear about noisy days ahead of time."
+   ]
+  },
+  {
+   "heading": "Older houses and permits",
+   "paragraphs": [
+    "About 31% of Hudson's homes predate 1960. In those houses, opening the plan means first finding which walls hold up the floor above; a beam and posts sized by an engineer replace any bearing wall that comes out.",
+    "A finished basement is a common way to add room. A basement bedroom needs an escape window or door big enough to get out through in a fire, and the space has to be dry before anything is framed. Grading, gutters and any sign of water on the foundation walls are checked first.",
+    "Wall changes need the town building permit, and each licensed trade files for its own pipes, gas or wiring through the Open-Gov portal; see our [Hudson page](/service-areas/hudson). Opening walls in a pre-1978 house brings in the lead-safe rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I open the wall between my kitchen and living room?",
+   "a": "If it is not bearing, usually yes with a permit; if it is, a beam sized by an engineer carries the load."
+  },
+  {
+   "q": "Can a mobile home be remodeled?",
+   "a": "Yes, with care for its lighter framing and the park's rules if it sits on a rented lot."
+  },
+  {
+   "q": "Does my condo association need to approve a new floor?",
+   "a": "Many set rules for hard flooring and sound underlayment, so ask the manager first."
+  }
+ ],
+ "sources": "ACS B25024, B25034; IRC R310; 454 CMR 22.00; townofhudson.org."
+}

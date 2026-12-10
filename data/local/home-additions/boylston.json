@@ -1,0 +1,42 @@
+{
+ "service": "home-additions",
+ "town": "boylston",
+ "meta": "Home additions in Boylston, MA: the base energy code, septic and Title 5, setbacks, the ADU rule and matching a 1970s house. Free written estimate.",
+ "answer": "Waterfront Construction designs and frames additions in Boylston, about 6 miles from our office. Boylston still builds to the state's base energy code rather than the stretch or specialized version, and many lots treat their own wastewater, two points that shape what new space costs. The general process is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Codes and wastewater",
+   "paragraphs": [
+    "On the state's adoption list, Boylston stays with the base Massachusetts energy code and has taken neither the stretch nor the specialized version. New space here is designed to that base code, which asks less of insulation and air sealing than the other two.",
+    "Where a house runs on a septic system, an extra bedroom triggers Board of Health review under Title 5, because systems are sized by bedroom count. A den or a bigger kitchen is no bedroom, yet a room with a closet and a door may be treated as one. Ask the Board for the design flow on file before anything is drawn. Knowing that number early can decide whether the new room is a bedroom, an office or a family room."
+   ]
+  },
+  {
+   "heading": "Room to grow on the lot",
+   "paragraphs": [
+    "Any addition takes a building permit and must clear the town's zoning setbacks. Under state law since February 2, 2025, one accessory apartment is permitted by right in single-family zones, capped at 900 square feet or half the main dwelling, whichever is smaller.",
+    "Boylston keeps adding houses: 10% of its homes date from the 2010s and 4% from 2020 on. Most additions still attach to a 1970s or older house, so matching roof pitch, floor height and cladding is part of the design. Over an oil-heated house, new rooms also need a heating plan, whether a new zone off the boiler or a heat pump of their own. Town contacts are on our [Boylston page](/service-areas/boylston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition being framed",
+  "text": "Winter videos from Lynnfield, about 35 miles east, show an upper floor rising over gray-sided walls, wrapped in green ZIP System panels with the roof framing under way."
+ },
+ "faqs": [
+  {
+   "q": "Is a three-season room an addition?",
+   "a": "If it is enclosed and heated, yes: building permit and setbacks, as for any other."
+  },
+  {
+   "q": "May I add an in-law apartment?",
+   "a": "One unit within the state size cap is allowed by right since 2025, with local rules on placement and design."
+  },
+  {
+   "q": "What if the septic system is undersized?",
+   "a": "A new bedroom may then require a larger system, as the Board of Health decides under Title 5."
+  }
+ ],
+ "sources": "DOER code list, 2026-11-03; ACS B25034; 310 CMR 15.000; state ADU law."
+}

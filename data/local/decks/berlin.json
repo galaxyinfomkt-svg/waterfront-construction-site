@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "berlin",
+ "meta": "Deck building in Berlin, MA: 50 psf ground snow, footings below frost, wetland review near water and the permit at 23 Linden Street. Free estimate.",
+ "answer": "Waterfront Construction designs and builds decks in Berlin, a few miles north of our Northborough office. A Berlin deck has to carry a winter of snow and sit on footings the frost cannot move, and a lot close to a stream or marsh may need the Conservation Commission before anything else. Materials and railings are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Sized for snow",
+   "paragraphs": [
+    "Under the state building code, Berlin's ground snow load is 50 pounds per square foot. That weight sits on a deck for weeks, and a deck below a roof edge also catches whatever slides off. Joists, beams and spans have to be sized for it, and the drawing should show those sizes.",
+    "Ask how the deck connects to the house. A ledger bolted into the house framing with flashing above it, or a freestanding deck on its own beam, are both sound choices; a ledger nailed through the siding is not."
+   ]
+  },
+  {
+   "heading": "Frost under the posts",
+   "paragraphs": [
+    "NOAA averages put Berlin at about 136 frost nights a year, with a range of 113 to 157. Frost lifts any post set in shallow soil, and a deck on footings that are too high goes out of level over a few winters.",
+    "Footings belong below frost depth on undisturbed soil, and the inspector should see the open holes before any concrete is poured."
+   ]
+  },
+  {
+   "heading": "Wet ground, setbacks and the permit",
+   "paragraphs": [
+    "Wetland review comes before the permit when the deck will stand within 100 feet of a stream, marsh or vernal pool, and Berlin's Conservation Commission may want to see the plan first. Settle that question before lumber is ordered.",
+    "The building permit and the zoning check both go through Inspectional Services at 23 Linden Street. More town details are on our [Berlin page](/service-areas/berlin)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck from framing to railings",
+  "text": "The deck with the most photos in our case studies wraps an above-ground pool in Salem, NH, 36 miles northeast of Berlin. It shows the treated framing, a border board running around gray decking, and railings in white and black. It is not a Berlin job."
+ },
+ "faqs": [
+  {
+   "q": "What depth do footings need in Berlin?",
+   "a": "Deeper than frost reaches, as the building code sets it, and on soil nobody has dug before. The inspector sees the holes while they are open."
+  },
+  {
+   "q": "Is a freestanding deck simpler?",
+   "a": "It skips the ledger connection to the house, which removes one place for water to get in. Whether it needs a permit is a question for Inspectional Services."
+  },
+  {
+   "q": "When is the Conservation Commission involved?",
+   "a": "Only when the deck sits close to a wetland, inside that 100-foot band. The commission then decides on the review, and a sketch marking the wet area speeds it up."
+  }
+ ],
+ "sources": "State building code snow table; NOAA normals 1991-2020; wetlands regulations 310 CMR 10.02; Berlin Inspectional Services."
+}

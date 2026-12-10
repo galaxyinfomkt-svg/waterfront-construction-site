@@ -1,0 +1,42 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "clinton",
+ "meta": "Kitchen remodeling in Clinton, MA, where the typical home dates from 1956: wiring, drains, gas and the permits a new layout needs. Free estimate.",
+ "answer": "Kitchen remodels in Clinton are part of what Waterfront Construction does from its Northborough office, 7 miles south. The typical Clinton home dates from 1956, and a room that old usually needs work behind the walls before new cabinets go in. Layouts, trades and planning are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What a mid-century kitchen hides",
+   "paragraphs": [
+    "Besides the large share of houses older than 1940, 5% of Clinton's homes date from the 1940s and 12% from the 1950s. In kitchens from those years the wiring may be ungrounded or too small for modern appliances, drain lines may be galvanized steel or cast iron, and the walls may be plaster on wood lath.",
+    "Opening the first wall shows what the rest will need. A careful estimate carries the likely fixes as named allowances, so the owner sees them before demolition instead of after it."
+   ]
+  },
+  {
+   "heading": "Trades, gas and permits",
+   "paragraphs": [
+    "Cabinet boxes, countertops and tile can be changed without a building permit. Once the plan moves a wall, shifts a sink drain or adds a circuit, permits come in: the building permit from the Building Department, the plumbing and electrical ones pulled by the licensed trades doing that work.",
+    "Gas in Clinton is supplied by National Grid, and 41% of homes already heat with it, so a gas cooktop is often an easy option; relocating the line is a job for a licensed gas fitter under permit. In a stacked two- or three-family, kitchens tend to line up floor over floor, and moving one sink can mean opening the ceiling of the unit below. For Town Hall contacts, see our [Clinton page](/service-areas/clinton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we documented",
+  "text": "The kitchen we documented is in Mansfield, roughly 36 miles southeast of Clinton: painted shaker-style cabinetry, a waterfall island in dark stone and pendant lighting over it. Only the completed room is pictured, not what was behind its walls."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit needed just to swap cabinets in Clinton?",
+   "a": "No. Permits start when the plan touches walls, pipes, gas or wiring."
+  },
+  {
+   "q": "Can I keep a working sink during the job?",
+   "a": "Sometimes a temporary sink and a stretch of counter can be set up in another room. Ask for it to be written into the plan."
+  },
+  {
+   "q": "Is a kitchen in a rental unit handled differently?",
+   "a": "The permits are the same. If the building predates 1978 and a child under 6 lives there, the owner's duties under the state lead law also apply."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); MassGIS utility layers; Clinton Building Dept., read 2026-12-10."
+}

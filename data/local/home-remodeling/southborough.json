@@ -1,0 +1,40 @@
+{
+ "service": "home-remodeling",
+ "town": "southborough",
+ "meta": "Home remodeling in Southborough, MA: opening up Capes and postwar houses, basements, bearing walls and the permits that follow.",
+ "answer": "Waterfront Construction remodels houses in Southborough: Capes opened up, basements finished, kitchens and halls rearranged. About 27% of the town's homes were built before 1960, and the state inventory lists 38 Capes and 38 Postwar Traditional houses, layouts built around small separate rooms. The [home remodeling page](/services/home-remodeling) lays out the general scope.",
+ "sections": [
+  {
+   "heading": "Opening a Cape or postwar house",
+   "paragraphs": [
+    "A Cape has a center stair, small first-floor rooms and a second floor tucked under the roof. Opening the first floor usually means removing or cutting a bearing wall, which then needs a beam and posts carried down to a footing. A dormer can make the upstairs usable.",
+    "Postwar houses can have plaster on gypsum lath, cloth-wrapped wiring and cast-iron drains. Those are easier to replace while the walls are open than later.",
+    "Insulation in those walls is often thin or missing, and an open wall is the cheapest time to fill it. Once the plan is open, the stair, the heating runs and the chimney mass are what stay in place, so the new layout is drawn around them. Floors in an older house are rarely level across a removed wall, and a strip of new flooring or a full refinish ties the rooms together."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "With 85% of homes single-family, the basement is a natural place to gain space without adding on. Sleeping space down there requires an emergency escape opening, a window well or door large enough to climb out of, and a dry foundation, so grading and gutters are checked before framing.",
+    "An oil tank or boiler in the basement shapes the layout, and it needs clearance and service access kept open.",
+    "Southborough issues building permits for wall and layout changes, and the plumber, gas fitter and electrician pull theirs separately through ViewPoint Cloud. The [Southborough page](/service-areas/southborough) has the office. Pre-1978 walls opened for the work fall under lead-safe practices."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a bearing wall be removed?",
+   "a": "Yes, once a beam and posts sized for the load take over; that work needs a permit."
+  },
+  {
+   "q": "Is a dormer a remodel or an addition?",
+   "a": "It adds floor area under a raised roof, so zoning and a building permit apply."
+  },
+  {
+   "q": "Should the oil tank move during a basement remodel?",
+   "a": "If it is in the way, it can; moving or removing a tank is work for a specialist with its own permit."
+  }
+ ],
+ "sources": "Southborough Building Department page; Census year-built table; MACRIS; IRC escape-opening rule."
+}

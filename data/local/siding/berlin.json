@@ -1,0 +1,52 @@
+{
+ "service": "siding",
+ "town": "berlin",
+ "meta": "Siding in Berlin, MA: clapboard on 1800s farmhouses, newer homes built since 2000, and the 117 mph design wind. Free written estimate from Northborough.",
+ "answer": "Waterfront Construction replaces and repairs siding in Berlin, a short drive north of our Northborough office. The town's houses fall into two groups, old farmhouses and homes built since 2000, and they call for different materials and different prep. Products and the full process are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Farmhouse walls",
+   "paragraphs": [
+    "On a Berlin farmhouse from the 1800s, the original wall is usually wood clapboard nailed over wide board sheathing, sometimes with asphalt or aluminum layered on later. Stripping it is the only way to see the sills and corner posts, and those are where water from an old leak would show.",
+    "If rot turns up, put the repair on the estimate as a separate allowance, priced by the board or by the post, so the siding price itself can still be compared between bids.",
+    "Fiber cement or primed wood clapboard keeps the narrow exposure these houses were built with. Wide vinyl laps change the face of an old facade noticeably, and trim around windows and corners has to be rebuilt to the old depth."
+   ]
+  },
+  {
+   "heading": "Houses from the last two decades",
+   "paragraphs": [
+    "About 42% of Berlin's homes date from 2000 or later. Their walls are typically OSB sheathing behind vinyl, and the spots to inspect are around windows, doors and deck ledgers, where flashing details matter most. Re-siding one is mostly new housewrap with its seams taped and correct flashing at every opening.",
+    "The state building code gives Berlin a design wind speed of 117 mph, and at 322 feet of elevation a house facing open ground takes the weather head on. Pick siding whose wind rating clears that figure, nailed on the maker's schedule."
+   ]
+  },
+  {
+   "heading": "Permit",
+   "paragraphs": [
+    "A building permit is required for re-siding anywhere in Massachusetts; in Berlin it goes to Inspectional Services. Town details are on our [Berlin page](/service-areas/berlin)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "The siding in our photo case studies is on the Lynnfield addition, about 32 miles east of Berlin: white siding installed after the new walls were wrapped, next to black arched windows."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old clapboard?",
+   "a": "On some newer walls it can, but on an old farmhouse covering the clapboard hides whatever is wrong behind it. A tear-off lets the sheathing and sills be checked first."
+  },
+  {
+   "q": "Does lead matter on a farmhouse?",
+   "a": "On a house built before 1978, removing more than 20 square feet of painted siding or trim puts the tear-off under Massachusetts lead rules for containment and cleanup."
+  },
+  {
+   "q": "Who issues the siding permit?",
+   "a": "Berlin's Inspectional Services, at the Town Offices on Linden Street."
+  }
+ ],
+ "sources": "Census year-built table; state wind map; USGS; lead rules.",
+ "derived": {
+  "42": "19+17+6"
+ }
+}

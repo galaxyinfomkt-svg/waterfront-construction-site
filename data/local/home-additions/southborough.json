@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "southborough",
+ "meta": "Home additions in Southborough, MA: zoning, septic and Title 5, the ADU rule, the 2017 stretch code and the pre-1925 demolition delay.",
+ "answer": "Of Southborough's 3,908 homes, 3,319 are detached single-family houses, the kind of lot with room for a family room, a primary suite, a garage with space above or a small separate apartment. Waterfront Construction designs and builds that new space, and our [home additions page](/services/home-additions) walks through the process.",
+ "sections": [
+  {
+   "heading": "Septic, zoning and accessory units",
+   "paragraphs": [
+    "Before a design is worth paying for, three checks come first in Southborough: the zoning setbacks and coverage on the lot, the septic system's rated bedroom count, and the age of any structure that would come down. Septic capacity is sized by bedrooms, so a new one waits on the Board of Health and Title 5.",
+    "Massachusetts has permitted an ADU without a special permit on single-family land since February 2, 2025, up to 900 square feet. With the median home here valued at $821,100, it lets a family add a second household on land it already holds instead of buying into a high-priced market.",
+    "New rooms in town are designed to the stretch energy code, in force locally since 2017, which shapes wall thickness, insulation and air sealing from the first sketch."
+   ]
+  },
+  {
+   "heading": "Pre-1925 buildings and heat",
+   "paragraphs": [
+    "Taking down an old ell, porch or barn on a pre-1925 property listed in the town's historic properties survey can bring in Chapter 63, the demolition delay, which can hold the demolition permit for nine months. The Building Department, listed on our [Southborough page](/service-areas/southborough), can say whether it applies.",
+    "Oil heats 52% of homes here, and an older boiler may lack output for added rooms. A ductless heat pump serving only the addition is worth pricing next to extending the existing system.",
+    "Outside, the addition should borrow the house's roof slope, eave line, trim width and siding exposure, and inside, the floor heights should meet without a surprise step."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we built",
+  "text": "Our closest documented addition is 15 miles east in Needham: a front porch on a colonial, recorded from the digging and new foundation through the porch roof framing."
+ },
+ "faqs": [
+  {
+   "q": "Does a new bedroom need septic approval?",
+   "a": "If the house is on septic, yes: the Board of Health checks the system under Title 5 first."
+  },
+  {
+   "q": "Can a garage apartment count as an ADU?",
+   "a": "It can, if it meets the size cap and the town's rules for the lot."
+  },
+  {
+   "q": "How do I know if the demolition delay applies?",
+   "a": "Ask the Building Department whether the structure is pre-1925 and on the survey before planning to remove it."
+  }
+ ],
+ "sources": "Southborough Town Code chapter 63; Census tables; Title 5; state ADU law; DOER."
+}

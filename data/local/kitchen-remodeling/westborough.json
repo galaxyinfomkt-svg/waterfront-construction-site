@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "westborough",
+ "meta": "Kitchen remodeling in Westborough, MA for 1970s and 1990s homes: layout, gas and electrical permits, and scoping on a $685,300 median home. Free estimate.",
+ "answer": "Waterfront Construction redoes kitchens in Westborough, a few miles south of our Northborough office. The town built more homes in the 1970s than in any other decade, followed closely by the 1990s, and kitchens from those two eras open up very differently. Design steps and cabinet options are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Two building decades, two kinds of kitchen",
+   "paragraphs": [
+    "By the Census count, 17% of Westborough's homes went up in the 1970s and 15% in the 1990s. A 1970s kitchen is often a closed room with a wall toward the dining area, and the usual wish is to open it. Whether that wall carries the floor or roof above decides the cost: a bearing wall needs a beam, sized by someone qualified, and a building permit.",
+    "A 1990s kitchen tends to be open already, so the work is about finishes, storage and lighting. Cabinets, counters and flooring need no building permit, which keeps the paperwork light when the layout stays."
+   ]
+  },
+  {
+   "heading": "Gas, wiring and who pulls which permit",
+   "paragraphs": [
+    "Utility gas in town comes from Eversource. Moving a range, adding a gas line or relocating the sink is permitted by the Massachusetts-licensed gas fitter or plumber doing it, while added circuits are filed by the electrician. On a full remodel the estimate should name each trade and show who files which permit.",
+    "Older wiring is the other unknown. A 1970s kitchen may have too few circuits for today's appliances, and adding them can mean a larger panel. Ask for the electrical scope to be priced on its own line."
+   ]
+  },
+  {
+   "heading": "Scope on a Westborough budget",
+   "paragraphs": [
+    "The Census puts the median home value in Westborough at $685,300. At that value, a kitchen tends to be judged against the rest of the house, so a written scope that lists cabinets, counters, appliances, trades and repairs separately makes it easier to see where the money goes and what can wait. Town permit contacts are on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "Photos of a kitchen we completed are from Mansfield, 26 miles to the southeast. White shaker doors surround an island of dark veined stone whose top folds down the sides, under three glass pendants."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cabinets and replace the counters?",
+   "a": "Yes, if the boxes are sound and level. New stone counters need cabinets that can carry the weight."
+  },
+  {
+   "q": "What about just changing appliances?",
+   "a": "A like-for-like electric swap usually needs no permit. A new gas connection or a new circuit does, filed by the licensed trade."
+  },
+  {
+   "q": "Can the kitchen be used during the work?",
+   "a": "Rarely for long. A temporary station with a microwave and a sink elsewhere in the house helps."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25077); MassGIS utility layers; MA plumbing, gas and electrical permit rules."
+}

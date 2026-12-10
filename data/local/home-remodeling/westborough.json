@@ -1,0 +1,39 @@
+{
+ "service": "home-remodeling",
+ "town": "westborough",
+ "meta": "Home remodeling in Westborough, MA: condo and apartment interiors, walls and structure, basements and the permits each change needs. Free written estimate.",
+ "answer": "Waterfront Construction takes on layout changes and whole-floor remodels in Westborough. Close to a third of the town's homes are in buildings of five or more units, so a remodel here is often a condominium interior, where the walls you own end at the drywall. What a full remodel involves is explained on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a larger building",
+   "paragraphs": [
+    "The Census counts 2,612 Westborough homes in buildings with five or more units, 31% of the town's housing. In that setting, the unit owner usually controls the interior finishes, while the structure, the shared pipes, the fire separations and the outside walls belong to the association.",
+    "Before any plan is drawn, get the master deed or bylaws and the association's renovation rules. Many set working hours, require proof that trades are registered, limit hard flooring over a neighbour's ceiling and ask for drawings before demolition. Moving a kitchen or bath often means tying into risers that serve other units, which takes the board's approval and careful timing.",
+    "Walls inside a unit can sometimes come out, but a wall that carries the floor above or a rated wall between units cannot be touched without an engineer and the association."
+   ]
+  },
+  {
+   "heading": "Houses, basements and permits",
+   "paragraphs": [
+    "In a detached house the decisions are simpler, but the rules are the same. Layout and wall changes need a building permit, and new or moved plumbing, gas and wiring need permits filed by Massachusetts-licensed trades.",
+    "Finishing a basement adds a check of its own. A new bedroom below grade needs an emergency escape opening, a window or door big enough to climb out of, which usually means cutting the foundation and digging a window well. Moisture in the walls and floor should be dealt with before any framing goes up. The town's permit desk is described on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my condo?",
+   "a": "Only if it is inside your unit, not load-bearing and not a fire separation, and the association agrees in writing. A permit is still needed."
+  },
+  {
+   "q": "Who pulls the permits on a remodel?",
+   "a": "The building permit covers the layout and structure; the plumber, gas fitter and electrician each file for their own work."
+  },
+  {
+   "q": "Can the remodel be done in stages?",
+   "a": "Yes. Phasing by room is common, as long as plumbing and electrical rough-in for later phases are planned from the start."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; MA permit rules for building, plumbing, gas and electrical work."
+}

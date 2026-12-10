@@ -1,0 +1,43 @@
+{
+ "service": "home-additions",
+ "town": "westborough",
+ "meta": "Home additions in Westborough, MA: the specialized energy code from 2027, the certified plot plan, setbacks and the ADU rule. Free written estimate.",
+ "answer": "Waterfront Construction plans and frames new living space in Westborough, about 4 miles from our office. Two town details stand out for anyone adding floor area here: the town has adopted the state's specialized energy code, and its permit desk asks for a certified plot plan with every addition. The general process is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The energy code is changing",
+   "paragraphs": [
+    "Westborough adopted the Massachusetts stretch energy code in July 2018. The state's adoption list now shows the town moving to the specialized code, effective January 1, 2027. An addition permitted after that date has to be designed to the newer code, which can affect insulation, air sealing and how the new space is heated.",
+    "If an addition is on your list for the next year or two, ask your designer which code the drawings follow and when the permit will be filed. A plan drawn for one code and filed under the other means redesign."
+   ]
+  },
+  {
+   "heading": "Plot plan, setbacks and new floor area",
+   "paragraphs": [
+    "The town's residential permit guidance asks for a certified plot plan for new houses, additions and pools, which means a surveyor's drawing showing the lot lines and where the addition will sit. Because the Building Commissioner is also Zoning Enforcement Officer, the setback check happens with the permit.",
+    "State law changed on February 2, 2025: single-family zones now permit one accessory apartment by right, capped at 900 square feet or at half the floor area of the primary home, whichever is less. Where wastewater goes to a septic system and not the town sewer, any extra bedroom goes to the Board of Health first, because Title 5 sizes the system by bedrooms.",
+    "Newer houses are a small part of the town: the Census puts 8% of homes in the 2010s and 2% since 2020. Most additions here will attach to an older frame, and matching its roof pitch, floor height and siding is part of the design. Permit office details are on our [Westborough page](/service-areas/westborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from foundation to frame",
+  "text": "The closest of our documented additions is in Needham, 20 miles east: a roofed porch across the front of a colonial, shown from the digging and the poured foundation to the framed posts and rafters."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a surveyor for an addition?",
+   "a": "In Westborough, yes. The permit file asks for a certified plot plan."
+  },
+  {
+   "q": "Is a special permit needed for a backyard or attached apartment?",
+   "a": "Not for one accessory unit within the state size cap, since 2025. Local rules on where it sits and how it looks still apply."
+  },
+  {
+   "q": "Which energy code applies to my addition?",
+   "a": "The filing date decides: before January 1, 2027 the stretch code, after it the specialized code, per the state's list."
+  }
+ ],
+ "sources": "Mass. DOER adoption list, 2026-11-03; Westborough residential permit guidance, read 2026-12-10; Census ACS 2020-24 (B25034); state ADU law; Title 5."
+}

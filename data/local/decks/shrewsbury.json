@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "shrewsbury",
+ "meta": "Building a deck in Shrewsbury, MA: 50 psf ground snow, footings past frost on 134 freezing nights a year, wetland review and the online permit.",
+ "answer": "A deck in Shrewsbury has to hold the town's design snow load and stand on footings that frost cannot lift. Waterfront Construction builds them from our base in Northborough, 4 miles northeast, and the full range of materials is on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Snow first",
+   "paragraphs": [
+    "The state building code sets Shrewsbury's ground snow load at 50 pounds per square foot. That load stays on a deck for weeks, more where a roof sheds onto it, and it decides joist size, spacing and beam span. A drawing that shows those numbers is worth asking for.",
+    "Of the town's homes, 10,018 are detached single-family houses, and most decks attach to one. That joint, the ledger, needs structural bolts or screws into the rim of the house and a metal flashing cap above; nails through siding are not enough."
+   ]
+  },
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "Shrewsbury sees about 134 nights a year below freezing on NOAA's averages, ranging from 113 to 154. Each freeze tugs on posts that sit above frost depth, and a deck built that way slowly racks and tilts.",
+    "Footings go down past frost depth onto undisturbed soil, and the building inspector checks them open. Precast deck blocks sitting on the surface are not footings for a deck attached to a house, whatever the store display suggests."
+   ]
+  },
+  {
+   "heading": "Wetlands and permits",
+   "paragraphs": [
+    "A deck within 100 feet of a wetland may need the Conservation Commission to review it under the state wetlands rules. If there is a stream, pond or marsh behind the yard, ask that question first.",
+    "The building permit itself is applied for online through the town's portal. Shrewsbury details are on our [Shrewsbury page](/service-areas/shrewsbury)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck on video",
+  "text": "A short video on our projects page circles a deck and stair with treated rails, gray boards, white risers and lattice panels around the base. No town is given for it, so it is not a Shrewsbury job. The pool deck in Salem, NH, 43 miles northeast, has the fuller photo record."
+ },
+ "faqs": [
+  {
+   "q": "Which decking material?",
+   "a": "Composite and treated pine both handle Shrewsbury winters. The trade is cost now against upkeep later: composite asks for washing, treated wood for fresh sealer on a regular cycle. Price both on one estimate."
+  },
+  {
+   "q": "Can a new deck reuse my old footings?",
+   "a": "Only if they reach below frost depth and are sized for the new load. That gets checked before the design is final."
+  },
+  {
+   "q": "Is a permit needed for a deck in Shrewsbury?",
+   "a": "Yes when it attaches to the house. The application goes online to the Building Inspector's Office."
+  }
+ ],
+ "sources": "State building code snow table; NOAA 1991-2020; wetlands rules; Census B25024."
+}

@@ -1,0 +1,46 @@
+{
+ "service": "siding",
+ "town": "bolton",
+ "meta": "Siding in Bolton, MA for houses built from the 1970s to the 1990s: hardboard and cedar tear-offs, sheathing, gable walls and wind. Free estimate.",
+ "answer": "Re-siding in Bolton is part of Waterfront Construction's work, about 8 miles north of our Northborough office. Much of the town's housing was built between 1970 and 2000, and cladding from those years has had decades of weather. Product choices are explained on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "A 1970s-to-1990s housing stock",
+   "paragraphs": [
+    "Census year-built counts assign 15% of Bolton's homes to the 1970s, 13% to the 1980s and 18% to the 1990s, 46% across the three decades. Builders then used cedar clapboard and shingle, hardboard lap siding and first-generation vinyl, nailed over plywood or waferboard.",
+    "Hardboard swells and softens where it stays wet, usually at the bottom courses and below window corners. The sheathing behind a failed corner or a leaking window head is where hidden repair cost sits, so the estimate should price replacement sheathing by the sheet rather than leave it open."
+   ]
+  },
+  {
+   "heading": "Long gable walls in open country",
+   "paragraphs": [
+    "The building code's wind map rates Bolton at 117 mph, and the town centre stands about 378 feet up. A large colonial's gable end is a tall, unbroken surface; siding there should be fastened to the manufacturer's high-wind schedule, with the last course secured under the rake trim.",
+    "Fiber cement and engineered wood suit an owner who wants the look of painted clapboard; vinyl and insulated vinyl skip the paint. While the wall is stripped to sheathing, rigid foam can be added outside it, as long as window and door trim are extended for the thicker wall.",
+    "Bolton requires a building permit for new siding, requested through OpenGov; office details sit on our [Bolton page](/service-areas/bolton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in a documented job",
+  "text": "For siding in our own photos, see Lynnfield, about 29 miles east of Bolton, where the main house and its addition were wrapped and finished in white lap siding. That is new work on fresh framing, not a hardboard tear-off."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit required to re-side in Bolton?",
+   "a": "Yes. Apply for the building permit online through OpenGov; the Building Department is at Town Hall, 663 Main Street."
+  },
+  {
+   "q": "Can new siding go over the old?",
+   "a": "Sometimes, but stripping lets the sheathing be checked and wrapped properly, and it keeps window and door trim at the right depth."
+  },
+  {
+   "q": "Is lead a concern on a 1970s house?",
+   "a": "If it was built before 1978 and the tear-off disturbs over 20 square feet of painted siding or trim, state lead-safe rules apply."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); 780 CMR Table 301.2(2); USGS; 454 CMR 22.00; Bolton OpenGov permitting, 2026-12-10.",
+ "derived": {
+  "46": "15+13+18"
+ }
+}
