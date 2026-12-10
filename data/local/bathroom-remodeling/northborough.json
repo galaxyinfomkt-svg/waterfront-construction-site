@@ -1,0 +1,43 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "northborough",
+ "meta": "Bathroom remodeling in Northborough, MA: builder baths from the 1990s and 2000s, venting, GFCI and plumbing permits. Free itemized estimate.",
+ "answer": "Waterfront Construction remodels bathrooms in Northborough. Many baths in town were installed when the house was built in the 1990s or 2000s and are now twenty to thirty years old: fiberglass tub surrounds, tile over plain drywall and fans that vent into the attic. Showers, tile and fixtures are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "When the original bath wears out",
+   "paragraphs": [
+    "The Census puts 13% of Northborough's homes in the 1990s and 9% in the 2000s, and 83% of homes in town are lived in by their owners, so many of these baths have had one family using them since the day they were finished.",
+    "What wears out first is usually hidden: grout and caulk that let water behind the tile, a shower valve that has never been replaced, and a subfloor around the toilet that has softened. A remodel is the moment to put a proper waterproofing membrane behind the new tile and to replace the valve while the wall is open.",
+    "Ventilation is the other common gap. A bathroom exhaust fan must vent directly outdoors, and a fan that blows into the attic leaves moisture on the roof sheathing. Dark staining on the attic boards above the bath is the usual sign."
+   ]
+  },
+  {
+   "heading": "Plumbing permits and electrical",
+   "paragraphs": [
+    "Retiling needs no building permit. Moving a toilet, shower or vanity drain needs a plumbing permit taken out by a Massachusetts-licensed plumber, filed through the town's online permit center, and moving a wall needs a building permit from the Northborough Building Department, listed on our [Northborough page](/service-areas/northborough).",
+    "Every bathroom receptacle needs GFCI protection. In an older bath that often means a new circuit, which is a licensed electrician's permit. Ask that the estimate list the plumbing, electrical and tile work as separate lines, so the trades' share of the cost is clear before you choose fixtures."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms you can look at",
+  "text": "Our bathroom photos come from several remodels published without their towns: tiled walk-in showers, neo-angle glass, and a tub-shower with a hinged glass panel."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub become a walk-in shower?",
+   "a": "Yes, in most baths. The drain usually moves and the floor needs a proper slope and membrane, so it is a plumbing permit job."
+  },
+  {
+   "q": "Should the shower valve be replaced during a remodel?",
+   "a": "Yes, whenever the wall is open, because it is the one part that cannot be reached later without tearing out tile."
+  },
+  {
+   "q": "Can my bathroom floor stay while the rest changes?",
+   "a": "Sometimes. If the subfloor is sound and the tile runs under the vanity, it can stay."
+  }
+ ],
+ "sources": "US Census, ACS 5-year 2020-2024 (B25034, B25003); IRC M1501.1; NEC 210.8(A)(1) via 527 CMR 12.00; 248 CMR 3.00; northboroughma.gov (read 2026-12-10)."
+}

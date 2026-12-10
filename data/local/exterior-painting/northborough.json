@@ -1,0 +1,39 @@
+{
+ "service": "exterior-painting",
+ "town": "northborough",
+ "meta": "Exterior house painting in Northborough, MA: old clapboard near the town centre, the lead threshold outside, and Meeting House Common.",
+ "answer": "Waterfront Construction paints house exteriors in Northborough. The town's oldest houses, many of them Greek Revival and Federal clapboard near the centre, are where painting is the main way to protect the wood, and the prep decides how long the paint lasts. The full painting process is on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old wood near the centre",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 306 Northborough buildings on its inventory, 40 of them dated before 1800 and 210 from the 1800s, the oldest from 1711. Greek Revival is the style recorded most often, with 67 buildings, then Victorian Eclectic and Federal. Those houses have wide trim, corner boards, cornices and window casings in old-growth wood that holds paint well when it is prepared well.",
+    "Prep on a house like that means washing, scraping loose paint, sanding the edges smooth, priming bare wood the same day, and caulking only the joints that should be sealed. The bottom edge of each clapboard is left open so the wall can dry. Northborough gets about 48 inches of rain and melted snow a year, and paint fails first where water collects: the sills, the bottom courses and the tops of trim.",
+    "On a newer house the work is lighter, but the same order applies: wash, scrape, prime what is bare, then two finish coats."
+   ]
+  },
+  {
+   "heading": "Lead and the historic district",
+   "paragraphs": [
+    "Painting needs no building permit. On a house built before 1978, though, exterior prep that disturbs more than 20 square feet of painted surface in total falls under Massachusetts lead-safe rules, which rule out open-flame burning and power sanding without a shroud and HEPA vacuum.",
+    "The state inventory lists one local historic district in town, Meeting House Common. In a local historic district, exterior changes seen from a public way need the district commission's approval first. Some commissions review paint colour and many do not, so ask before you choose; our [Northborough page](/service-areas/northborough) has more on the town's historic rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "When in the year can a house be painted?",
+   "a": "When the surface and the air stay above the paint maker's minimum through the night. Here that is usually late spring through early fall."
+  },
+  {
+   "q": "Will new paint fix peeling on my sills?",
+   "a": "Not on its own. Peeling on sills and lower clapboards usually means water; the source has to be fixed before paint will hold."
+  },
+  {
+   "q": "Can vinyl siding be painted?",
+   "a": "Yes, with paint made for vinyl, in a colour no darker than the siding maker allows. It is worth it only where the panels are still sound."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission MACRIS via MassGIS; NOAA RCC-ACIS, PRISM 1991-2020; 454 CMR 22.00; 780 CMR; M.G.L. c.40C."
+}

@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "marlborough",
+ "meta": "Kitchen remodeling in Marlborough, MA: 1960s and 1970s kitchens, gas cooking, condo rules and city permits through OpenGov. Free itemized estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Marlborough, about 5 miles from our Northborough office. The typical home in the city was built in 1974, so the kitchen being replaced is often fifty years old, in a split-level, a ranch or a unit in a larger building. Layouts, cabinets and counters in general are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Fifty-year-old kitchens",
+   "paragraphs": [
+    "The Census puts 15% of Marlborough's homes in the 1960s and 11% in the 1970s. Kitchens of that age often have aluminium branch wiring or too few circuits for today's appliances, soffits above the wall cabinets that hide ducts or pipes, and a layout with the refrigerator far from the sink.",
+    "Before a design is drawn, it pays to open one soffit and look, and to check the panel for spare capacity. What runs inside decides whether the new cabinets can go to the ceiling or whether the soffit stays.",
+    "In a condominium kitchen, the walls, the risers and the exhaust route may belong to the association. A range hood that vents outside may not be allowed, so check before buying one. Appliances that need a new dedicated circuit, such as an induction range, also need the panel checked for space."
+   ]
+  },
+  {
+   "heading": "Gas, trades and city permits",
+   "paragraphs": [
+    "Gas is the main heating fuel in Marlborough, and many kitchens cook on it. Up to three trades may pull permits on OpenGov for a kitchen: a gas fitter when the range moves or a line is added, a plumber for a sink in a new spot, and an electrician for any new circuit, each holding a state license.",
+    "Swapping cabinets or counters alone needs no building permit. Taking out a wall, even a short one between the kitchen and dining room in a split-level, does; the city office is listed on our [Marlborough page](/service-areas/marlborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in photos",
+  "text": "The kitchen in our case studies was done in Mansfield, 28 miles southeast of Marlborough. Its photos show shaker-style white cabinetry, an island topped in dark stone that drops to the floor at the end, and three glass pendant lights."
+ },
+ "faqs": [
+  {
+   "q": "Can the soffits come down?",
+   "a": "Often, if nothing important runs inside. If a duct or pipe does, it can sometimes be rerouted, which is priced separately."
+  },
+  {
+   "q": "Does a condo kitchen need association approval?",
+   "a": "Usually yes for plumbing, electrical and venting changes. Ask the property manager for the renovation rules early."
+  },
+  {
+   "q": "Is a counter-only update a permit job?",
+   "a": "No. It becomes one when walls, pipes, gas or new wiring are part of the work."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); 780 CMR 51 R105.2; 248 CMR 3.00; City of Marlborough OIS, checked 2026-12-10."
+}

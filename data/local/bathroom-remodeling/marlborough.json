@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "marlborough",
+ "meta": "Bathroom remodeling in Marlborough, MA for owners and landlords: older baths in two-families, plumbing permits, venting and GFCI. Free estimate.",
+ "answer": "Waterfront Construction remodels bathrooms in Marlborough. With 44% of the city's homes rented, a good share of bathroom work here is for owners of two- and three-family buildings updating a unit between tenants, as well as owners redoing their own bath. Showers, tile and fixtures are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths in rental units",
+   "paragraphs": [
+    "Only 56% of Marlborough's homes are owner-occupied, so 44% are rented. In a rental unit, a bathroom has to stand up to heavy use and be fixed fast when something fails, which favours simple, durable choices: a one-piece or tiled surround with a membrane behind it, a pressure-balancing valve, and a floor that sheds water.",
+    "Stacked bathrooms in a two-family share drain and vent lines. Work on the upper bath can disturb the ceiling of the unit below, so the tenant below needs notice, and the plumber needs access to both units.",
+    "If a unit is going to be empty for a short window, the order of work is planned around the plumbing inspection, because nothing gets closed in before it passes."
+   ]
+  },
+  {
+   "heading": "Permits, fans and outlets",
+   "paragraphs": [
+    "New tile on its own is not a permit job. Once a drain moves, a plumber with a Massachusetts license files the plumbing permit on OpenGov, and a wall that moves needs the city's building permit (office on our [Marlborough page](/service-areas/marlborough)).",
+    "Code also wants the fan ducted to the outside, never into the attic, and ground-fault protection on each outlet in the room. Older units often lack both, so they belong in the remodel."
+   ]
+  },
+  {
+   "heading": "An owner's own bathroom",
+   "paragraphs": [
+    "Owners living in their own unit tend to ask for different things: a tub kept for children, a wider vanity, better light, storage. The building is the same, so the same shared drains and the unit below still shape the plan, and the estimate lists the plumbing, electrical and tile work separately so the choices can be compared."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos",
+  "text": "Our bathroom album collects finished remodels whose towns are not published. It shows walk-in tile showers, corner showers with angled glass, and glass panels without frames."
+ },
+ "faqs": [
+  {
+   "q": "Can a bathroom be redone between tenants?",
+   "a": "Often, if the layout stays and the materials are ordered before the unit is empty. Moving the plumbing adds permit and inspection steps."
+  },
+  {
+   "q": "Do I need to tell the tenant below?",
+   "a": "Yes, if the work could open their ceiling or shut off shared water. Plan access to both units."
+  },
+  {
+   "q": "Is a one-piece shower unit a good choice?",
+   "a": "For a rental, often yes: few seams and quick to clean. It has to fit through the doors, so measure first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25024); IRC M1501.1; NEC 210.8(A)(1) via 527 CMR 12.00; 248 CMR 3.00; City of Marlborough OIS, checked 2026-12-10.",
+ "derived": {
+  "44": "100-56"
+ }
+}
