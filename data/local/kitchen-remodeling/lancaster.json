@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "lancaster",
+ "meta": "Kitchen remodeling in Lancaster, MA: propane ranges and tanks, 2000s kitchens, permits by trade, and older houses behind the walls.",
+ "answer": "Waterfront Construction remodels kitchens in Lancaster, 10 miles north of Northborough. With only 13% of Lancaster homes on utility gas, cooking with gas usually means propane, which changes the plan. Our [kitchen remodeling page](/services/kitchen-remodeling) describes each stage.",
+ "sections": [
+  {
+   "heading": "Propane and the range",
+   "paragraphs": [
+    "Bottled gas heats 16% of occupied homes in town, and other houses keep a tank only for cooking or hot water. Moving a propane range to an island means a new line from the tank or regulator, run by a Massachusetts-licensed gas fitter under a permit. An induction or electric range avoids the line but may need a heavier circuit, which an electrician permits. National Grid serves the town's electric meters, and a larger service for an all-electric kitchen is arranged with the utility.",
+    "A range hood should vent outdoors, and in a tight house a large hood can draw enough air to need a makeup air supply."
+   ]
+  },
+  {
+   "heading": "Kitchens from the 2000s",
+   "paragraphs": [
+    "The 2000s built 19% of Lancaster's homes. Their kitchens are often sound but dated: builder-grade cabinets, laminate or early granite counters, and lighting that stops at a centre fixture. Cabinets, counters and finishes alone need no building permit, which keeps a refresh simple; under-cabinet lights or new outlets bring in an electrician.",
+    "Keeping the existing sink, range and refrigerator spots holds the cost of a refresh down, since plumbing and gas stay where they are. Moving them opens the floor and brings in the trades."
+   ]
+  },
+  {
+   "heading": "Older houses",
+   "paragraphs": [
+    "In the town's oldest houses, a kitchen wall can hide knob-and-tube wiring, old drain pipe or no insulation at all, and floors may slope enough to matter for cabinets and a long counter. Removing a wall or changing structure needs a building permit; see our [Lancaster page](/service-areas/lancaster). Demolition of painted surfaces in a pre-1978 kitchen brings in the lead-safe rules."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "For a finished kitchen, see our Mansfield project, about 37 miles southeast of Lancaster: white shaker cabinets, an island in dark veined stone with a waterfall edge, three glass pendants and gray tile behind the counters."
+ },
+ "faqs": [
+  {
+   "q": "Can I cook with gas without a gas main?",
+   "a": "Yes, on propane. A licensed gas fitter runs the line from the tank under a permit."
+  },
+  {
+   "q": "Does a cabinet and counter swap need a permit?",
+   "a": "Not for cabinets, counters and finishes alone. New circuits or moved plumbing do."
+  },
+  {
+   "q": "Can an out-of-level floor take new cabinets?",
+   "a": "Yes. Base cabinets are shimmed to a level line, and a badly sagging floor is stiffened from below first."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25040, B25034); MA gas, plumbing and electrical permit rules; 454 CMR 22.00."
+}

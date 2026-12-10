@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "ashland",
+ "meta": "Kitchen remodeling in Ashland, MA: gas lines and ranges, 1980s and 1990s kitchens, which trades pull permits, and what older walls hide.",
+ "answer": "Kitchen remodels in Ashland are planned and built by Waterfront Construction, 10 miles from our Northborough office. Utility gas reaches most of the town, so a gas range is usually a matter of moving a line rather than adding a tank. See our [kitchen remodeling page](/services/kitchen-remodeling) for the full process.",
+ "sections": [
+  {
+   "heading": "Gas in the kitchen",
+   "paragraphs": [
+    "Utility gas heats 65% of occupied Ashland homes, so many kitchens already have a gas range or a line close by. Moving the range to an island, or adding a cooktop, means a new or rerouted line, and that work needs a permit pulled by a Massachusetts-licensed gas fitter. A hood vented outside belongs in the same plan.",
+    "Eversource supplies gas in town, and a bigger range or an added cooktop raises the question of whether the meter and pipe size carry the extra load."
+   ]
+  },
+  {
+   "heading": "Kitchens from the 1980s and 1990s",
+   "paragraphs": [
+    "One in three Ashland homes dates from the 1980s or 1990s. Kitchens from those decades often have closed layouts, soffits above the wall cabinets and too few counter circuits. Removing a wall to open the room needs a building permit, and if the wall carries the floor above, a beam sized for it. Taking the soffits down also gains room for taller upper cabinets that reach the ceiling.",
+    "New counter circuits need an electrician's permit, and moving the sink needs a plumber's. Cabinets, counters and finishes on their own need no building permit. Town permit contacts are on our [Ashland page](/service-areas/ashland)."
+   ]
+  },
+  {
+   "heading": "Behind the walls of older houses",
+   "paragraphs": [
+    "In the 29% of homes built before 1960, opening a kitchen wall can turn up old wiring, galvanized or cast-iron drain pipe and little insulation. A written allowance for that on the estimate keeps the budget honest.",
+    "Pre-1978 kitchens also fall under lead-safe rules when demolition disturbs painted walls or trim."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our kitchen photos come from Mansfield, about 20 miles southeast of Ashland: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash."
+ },
+ "faqs": [
+  {
+   "q": "Can a gas range go on an island?",
+   "a": "Yes, with a gas line run under the floor and a hood or downdraft vent sized for it."
+  },
+  {
+   "q": "Do new cabinets alone need a permit?",
+   "a": "No. Cabinets, counters and finishes need no building permit; wiring, plumbing and wall changes do."
+  },
+  {
+   "q": "What happens to the old soffits?",
+   "a": "They can come down if no duct or pipe runs inside. If one does, it is rerouted or that section stays."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25040, B25034); MA plumbing, gas and electrical permit rules; Ashland Inspection Services, 2026-12-10.",
+ "derived": {
+  "33": "20+13"
+ }
+}

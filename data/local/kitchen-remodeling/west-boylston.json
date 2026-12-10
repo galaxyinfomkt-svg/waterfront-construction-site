@@ -1,0 +1,46 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "west-boylston",
+ "meta": "Kitchen remodeling in West Boylston, MA: rooms in pre-1960 houses, plaster and old pipes, municipal electric, licensed trades.",
+ "answer": "Close to half of West Boylston's houses were standing before 1960, and their kitchens were built around one range, one sink and very little counter. Waterfront Construction rebuilds those rooms in West Boylston, about 8 miles northwest of Northborough. What goes into a full kitchen project is described in our [kitchen section](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens from before 1960",
+   "paragraphs": [
+    "The Census dates 44% of West Boylston homes before 1960, plus another 8% to the 1960s. Kitchens from those years are usually closed off from the dining room by a door or a narrow opening, lit by one window above the sink, and wired with one or two circuits for everything.",
+    "Behind the finishes there is often plaster on wood lath, galvanized water pipe, cloth-covered wiring and a cast-iron drain. Ask for allowances on each of those in writing. A bid that never mentions them will likely grow once demolition starts."
+   ]
+  },
+  {
+   "heading": "Trades, utilities and permits",
+   "paragraphs": [
+    "Swapping cabinets, tops and flooring calls for no building permit; removing a wall calls for one. A relocated sink is a licensed plumber's permit and new circuits a licensed electrician's.",
+    "Electricity in town comes from the municipal lighting plant rather than a regional company. An induction range or more appliance circuits can push an older 100-amp panel to its limit, and a service upgrade is then booked with that plant. Piped gas is Eversource; a new line to a range or island is for a licensed gas fitter. Contacts for the building office are on our [West Boylston overview](/service-areas/west-boylston).",
+    "Plan the venting early: a hood ducted through an outside wall clears steam and grease far better than a recirculating one, and the duct path decides where the range can go."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One of our finished kitchens",
+  "text": "About 37 miles southeast, in Mansfield, the photos show shaker cabinetry in white around a waterfall island with dark veining, under three glass pendants, backed by gray tile."
+ },
+ "faqs": [
+  {
+   "q": "Can the dining room door become an open passage?",
+   "a": "Usually, with a header or beam sized for whatever the wall carries, under a building permit."
+  },
+  {
+   "q": "Should old plaster stay?",
+   "a": "It can be patched, but opening and repairing it is slower than drywall, so many owners replace it in the kitchen only."
+  },
+  {
+   "q": "Is a gas range possible if the house has none now?",
+   "a": "If Eversource gas runs in the street, yes, through a new service line, a meter and a licensed fitter."
+  }
+ ],
+ "sources": "Census year built table; MassGIS utility layers.",
+ "derived": {
+  "52": "44+8"
+ }
+}

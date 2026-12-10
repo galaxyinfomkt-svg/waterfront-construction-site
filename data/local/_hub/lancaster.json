@@ -1,0 +1,49 @@
+{
+ "service": "_hub",
+ "town": "lancaster",
+ "meta": "Lancaster, MA home projects 10 miles north of our office: PermitPro filing at the Prescott Building, National Register districts and housing data.",
+ "answer": "Lancaster lies about 10 miles due north of our Northborough base, beyond Clinton and Berlin. Waterfront Construction works on Lancaster houses inside and out; a visit to look at the house comes first, then a free estimate that prices each part of the job on its own line.",
+ "sections": [
+  {
+   "heading": "A town of owned, detached houses",
+   "paragraphs": [
+    "Of Lancaster's 3,025 homes, 82% are single-family houses and 85% are owner-occupied, according to the Census. The middle year of construction is 1971. One home in five predates 1940, and recent subdivisions sit beside old farmhouses along the same roads. The median home value is $519,100.",
+    "Heating oil is the main fuel in town, and National Grid supplies the electricity. Lancaster adopted the stretch energy code on January 1, 2011, and has not moved to the specialized code."
+   ]
+  },
+  {
+   "heading": "Permits at the Prescott Building",
+   "paragraphs": [
+    "Inspectional Services works from the Prescott Building at 701 Main Street. Building, plumbing, gas, electrical, sheet metal, fence and trench permits can be filed online through PermitPro, which the town has used since 2021; anyone can look up permits already applied for in the same system. Paper forms are kept outside the office and carry an added processing fee.",
+    "Under the town code the Building Inspector also enforces the zoning bylaws, so setback questions for a deck or an addition go to the same desk."
+   ]
+  },
+  {
+   "heading": "Lancaster's historic record",
+   "paragraphs": [
+    "The state inventory records 516 Lancaster buildings, 105 of them dated before 1800 and the oldest to 1653. Federal is the style recorded most often. Five National Register listings fall in town, among them the Center Village and North Village historic districts.",
+    "National Register status brings no local design review, and Lancaster has no local historic district under M.G.L. c.40C, so repainting or new windows are not reviewed by a commission. We could not confirm on a town page whether Lancaster has a demolition delay bylaw; ask the office before taking down an old outbuilding."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest photographed job",
+  "text": "No Lancaster job appears on our site so far. Our closest case study with photos is about 25 miles southeast in Needham: a porch addition on a two-story colonial, documented from the dig to the framed roof."
+ },
+ "faqs": [
+  {
+   "q": "How far is Lancaster from your office?",
+   "a": "About 10 miles, straight north of Northborough."
+  },
+  {
+   "q": "Do you work in the towns around Lancaster?",
+   "a": "Yes: Clinton at 3 miles, Bolton and Still River at 4, Sterling, Boylston and Berlin at 5, and Harvard and Shirley at 6."
+  },
+  {
+   "q": "Can I look up permits filed for my house?",
+   "a": "PermitPro shows the public every permit applied for since the system started in 2021, which can reveal recent work on a house you are buying."
+  }
+ ],
+ "sources": "Lancaster Inspectional Services pages and PermitPro (Dec 2026); town code; ACS 2020-24; MACRIS; DOER."
+}

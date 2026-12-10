@@ -291,6 +291,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Sterling Building Department, Butterick Municipal Building, 1 Park Street (the town hall on the north side of the Town Common). The town asks that all permits be submitted electronically through its PermitLink online system, which also shows permit status and past permits on a property; approved permits are emailed. Inspections are held Tuesday and Thursday mornings.",
+  "permitSource": "https://www.sterling-ma.gov/327/Building-Department ; https://www.sterling-ma.gov/714/E-permitting ; https://www.sterling-ma.gov/node/12231 (town site refused automated reading on 2026-12-10; read through the search engine copy)",
+  "checked": "2026-12-10",
+  "notConfirmed": "A 2014 MHC map lists Sterling among towns with a demolition delay bylaw, but the bylaw text and delay length were not found on the town site; not used."
+ },
  "_allowedNumbers": [
   "0",
   "2",

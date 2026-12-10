@@ -1,0 +1,45 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "grafton",
+ "meta": "Bathroom remodeling in Grafton, MA: 1990s and 2000s baths ready for an update, drain moves, fan venting, GFCI and shower membranes.",
+ "answer": "Grafton grew fastest in the 1990s and 2000s, and the original bathrooms from those years are now reaching the age of slow leaks, noisy fans and dated surrounds. Waterfront Construction rebuilds bathrooms across town, about 8 miles from Northborough. What a full bath project covers is on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Builder-grade baths",
+   "paragraphs": [
+    "Census tables put 14% of Grafton's homes in the 1990s and 16% in the 2000s, its largest decade. Baths of that era typically have a one-piece fiberglass tub surround, a vanity sitting over the factory drain location and sometimes a fan ducted only as far as the attic.",
+    "Replacing the surround with tile is the change requested most. Tile alone is not a waterproof layer, so behind it there should be a sheet or liquid-applied membrane, and the shower floor must pitch toward the drain. Expect the estimate to name the system used."
+   ]
+  },
+  {
+   "heading": "Plumbing, air and power",
+   "paragraphs": [
+    "Moving a toilet, shower or vanity drain is a licensed plumber's permit; removing a wall is a building permit; new tile on old walls is neither.",
+    "Fans in Massachusetts must exhaust straight to the outside, and every outlet in the room needs GFCI protection. An attic-dumping fan deserves correction during any remodel, because that moist air soaks the insulation and can rot roof sheathing. Grafton filing details are on our [Grafton overview](/service-areas/grafton).",
+    "If the bath is the only full one, plan the sequence so the toilet works overnight as often as possible.",
+    "Small upgrades ride along well during a gut job: blocking in the walls for future grab bars, an electric mat under floor tile, and a fan on a timer or humidity switch so it actually runs long enough after a shower."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our shower work",
+  "text": "Our bath gallery gathers several projects: tiled walk-in showers, two neo-angle glass enclosures and a tub with a hinged glass screen. The towns are not published."
+ },
+ "faqs": [
+  {
+   "q": "Tub out, walk-in shower in?",
+   "a": "Often possible on the existing drain. The floor needs a sloped pan or membrane, and a low curb or none is a design choice."
+  },
+  {
+   "q": "Does a bath with a window still need a fan?",
+   "a": "A fan vented outdoors is the safer plan either way in a cold climate."
+  },
+  {
+   "q": "Can the vanity move to the other wall?",
+   "a": "Yes, with a plumbing permit and access to the drain from below. A finished ceiling underneath may need a patch once the new line is run."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034).",
+ "derived": {}
+}

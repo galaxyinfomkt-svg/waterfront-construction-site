@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "sterling",
+ "meta": "Kitchen remodeling in Sterling, MA: what pre-1960 walls hide, propane ranges, permits for moved plumbing, gas and wiring. Free written estimate.",
+ "answer": "Kitchen remodels are part of our work in Sterling, MA, about 10 miles northwest of our Northborough office. The age of the house decides most of what happens once the old cabinets are off the wall. Layout, trades and steps are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Older houses, older wiring",
+   "paragraphs": [
+    "About 24% of Sterling homes were built before 1960: 13% before 1940, 6% in the 1940s and 4% in the 1950s. Kitchens in those houses have usually been redone more than once, so opening a wall can turn up anything from knob-and-tube wiring to plaster patched over an old chimney.",
+    "Plan an allowance for what the walls reveal, and ask that it be listed apart from cabinets and counters so bids can still be compared. Mid-century houses bring their own list: two-prong outlets on ungrounded circuits, small electrical panels, and galvanized or early copper supply lines."
+   ]
+  },
+  {
+   "heading": "Propane, plumbing and permits",
+   "paragraphs": [
+    "Only 4% of Sterling homes heat with piped gas, against 7% on bottled gas. That suggests a gas range here is more likely to run on a propane tank than on a street main, and relocating its line is a job for a gas fitter holding a state license, who files the permit.",
+    "Relocating the sink requires a plumbing permit from a licensed plumber, and new circuits for an induction cooktop or wall oven need an electrician's permit. New cabinets, tops and finishes alone stay outside the building permit, which only comes in once a wall moves. Sterling takes these applications online; the [Sterling page](/service-areas/sterling) has the office."
+   ]
+  },
+  {
+   "heading": "Opening up the room",
+   "paragraphs": [
+    "In a house from before 1960 the kitchen is often a closed room with doors to the dining room and a back hall. Whether the wall you want gone carries the floor above decides the rest: a bearing wall needs a beam sized for the load, posts carried down to footings, and drawings for the permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "The kitchen we documented is in Mansfield, some 39 miles southeast. Its finished photos show shaker doors in white around an island topped in dark veined stone that runs down both ends, lit by glass pendants."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from a propane range to induction?",
+   "a": "Yes. It needs a new dedicated circuit from a licensed electrician, and the gas line capped by a licensed gas fitter."
+  },
+  {
+   "q": "Do new cabinets need a permit?",
+   "a": "Not cabinets and counters alone. Changes to walls, plumbing, gas or wiring do."
+  },
+  {
+   "q": "What if the walls show old wiring?",
+   "a": "It is priced as a separate line, so the base kitchen figure stays clear."
+  }
+ ],
+ "sources": "Census ACS year-built and heating fuel tables; state permit rules."
+}

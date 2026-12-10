@@ -290,6 +290,16 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Hopkinton Department of Municipal Inspections: a consolidated department under a Director of Municipal Inspections that covers the Building Inspector/Zoning Enforcement Officer, the Wiring Inspector and the Plumbing/Gas Inspector, with one application process for the inspections a project needs (town bylaw). Building permits and plan review are handled by the building inspector/zoning enforcement officer under the Director (town job posting). Town Hall is at 18 Main Street, but the department's office location and any online portal were not confirmed on an official page: not used.",
+  "permitSource": "https://ecode360.com/46883958 (Hopkinton General Bylaws, search-engine copy; ecode360 returned 403) ; https://groups.google.com/a/hopkintonma.gov/g/jobs/c/OOCxeNMbL-0",
+  "historicDistrictRule": "Two local historic districts under M.G.L. c.40C, each with its own commission: the Hopkinton Historic District Commission for the Hopkinton Center Historic District, and a separate Woodville Historic District Commission of seven members appointed by the Select Board, three of whom must live in or own property in the Woodville district (town bylaw). Exterior features visible from a public way are reviewed by the district commission (town-hosted historical properties pages).",
+  "historicSource": "https://ecode360.com/46886074 (search-engine copy) ; https://sites.google.com/hopkintonma.gov/historical-properties",
+  "demolitionRule": "A demolition delay bylaw names the Hopkinton Historical Commission and the Director of Municipal Inspections as the permit-issuing official.",
+  "demolitionSource": "https://ecode360.com/46886110 (search-engine copy)",
+  "notConfirmed": "Length of the demolition delay and the age of buildings it covers (mailing-list posts mention 6, then 18 months, and 75 years; town text not read). Online permit portal. Inspections office address.",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "2",
@@ -322,6 +332,7 @@
   "54",
   "56",
   "70",
+  "75",
   "87",
   "116",
   "119",
@@ -333,6 +344,8 @@
   "175",
   "261",
   "282",
+  "360",
+  "403",
   "435",
   "498",
   "512",
@@ -359,6 +372,9 @@
   "25035",
   "25040",
   "301.2",
-  "802700"
+  "802700",
+  "46883958",
+  "46886074",
+  "46886110"
  ]
 }

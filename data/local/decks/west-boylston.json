@@ -1,0 +1,44 @@
+{
+ "service": "decks",
+ "town": "west-boylston",
+ "meta": "Deck building in West Boylston, MA: Watershed Protection Act zones near the reservoir, frost-deep footings, 50 psf snow, permits.",
+ "answer": "Before a deck goes up in West Boylston, check how close the yard is to the Wachusett Reservoir or one of its streams, because state watershed rules can limit digging there. Waterfront Construction builds and rebuilds decks in West Boylston, about 8 miles northwest of Northborough. Board and railing choices are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "The watershed rule",
+   "paragraphs": [
+    "West Boylston is a Wachusett watershed town under the Massachusetts Watershed Protection Act. In the Primary Protection Zone, within 400 feet of the reservoir and 200 feet of tributaries and other surface waters, alteration such as excavating, grading or expanding a structure is prohibited unless the work is exempt or the DCR Division of Water Supply Protection grants a variance (313 CMR 11.04). Compliance is the landowner's responsibility.",
+    "Footings for a deck are excavation. If your lot is near the water, settle with DCR whether the project is exempt before any design is final. Wetlands near the house can also bring the Conservation Commission in under the state wetlands rules."
+   ]
+  },
+  {
+   "heading": "Cold, wet winters",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals give West Boylston about 136 frost nights a year, from 116 in a mild year to 159 in a cold one, and some 33 days that never get above freezing. Annual precipitation is about 47 inches.",
+    "Piers must reach below the frost line on undisturbed soil, and every place water can sit, from the ledger to the stair stringers, needs flashing or joist tape. The code's ground snow load here is 50 psf; framing under a roof edge also has to carry snow sliding off.",
+    "An attached deck needs a building permit, with the ledger through-bolted to the house frame. Permit filing in town is on our [West Boylston page](/service-areas/west-boylston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "Our pool deck in Salem, NH, about 42 miles northeast, is photographed from the treated frame to gray boards with a border and white railings with black balusters."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if my yard is in the protection zone?",
+   "a": "DCR keeps a list of affected parcels; ask the Division of Water Supply Protection before planning."
+  },
+  {
+   "q": "Does replacing old deck boards count as alteration?",
+   "a": "Reboarding on existing footings disturbs no soil, but ask DCR if you are unsure. New footings are excavation."
+  },
+  {
+   "q": "Composite or treated wood?",
+   "a": "Composite needs only washing; treated wood costs less up front and needs sealing on a regular cycle."
+  }
+ ],
+ "sources": "DCR WsPA guidance; 313 CMR 11.04; NOAA normals; 780 CMR.",
+ "derived": {}
+}

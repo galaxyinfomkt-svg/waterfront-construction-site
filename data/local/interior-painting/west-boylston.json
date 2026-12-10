@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "west-boylston",
+ "meta": "Interior painting in West Boylston, MA: lived-in homes and rentals, lead-safe practice in pre-1978 rooms, plaster cracks and oil trim.",
+ "answer": "Nearly four out of five West Boylston homes are occupied by their owners, so inside painting there is mostly done with the family still living in the house. Waterfront Construction handles walls, ceilings, doors and trim for West Boylston households, about 8 miles northwest of our Northborough office. Our method is set out on the [interior paint page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "A family at home",
+   "paragraphs": [
+    "Census tenure data show 78% of homes in town owner-occupied, leaving about 22% rented. With people living in the house, each room's furniture is pushed together and wrapped, the floor is covered from wall to doorway, and the schedule keeps beds and the kitchen available every evening.",
+    "Vacant rentals are simpler: the crew can move through without stopping. Settling colors and repairs during the walk-through lets work begin the morning after move-out."
+   ]
+  },
+  {
+   "heading": "Older rooms and lead",
+   "paragraphs": [
+    "Half of the houses in town were built by 1967, the median year, and most predate 1978. If the job breaks up more than 6 square feet of old paint inside one room, state lead-safe practice applies. Sanding window stools or stripping a door frame can reach that quickly; cleaning and recoating intact paint stays under it.",
+    "Expect a room-by-room note in the estimate showing which spaces need containment and how dust will be cleaned up. Children and pets stay out of a contained room until it has been cleaned and checked."
+   ]
+  },
+  {
+   "heading": "Plaster and old trim",
+   "paragraphs": [
+    "Plaster on lath cracks along the lath lines and needs mesh tape and compound before color goes on. Water stains from old roof or plumbing leaks need a stain-blocking primer, or they bleed back through two finish coats. Trim finished in oil decades ago will shed latex unless it is scuffed and given an adhesion primer. Paint jobs, inside or out, need no building permit. More about the town sits on our [West Boylston page](/service-areas/west-boylston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is there a painting job in your photo gallery?",
+   "a": "Not yet. What we have published covers an addition, siding, decks, one kitchen and showers."
+  },
+  {
+   "q": "How can I tell oil paint from latex on trim?",
+   "a": "Wipe a hidden spot with rubbing alcohol on a rag. Latex softens and transfers; oil stays put."
+  },
+  {
+   "q": "Which rooms go first?",
+   "a": "The least-used ones, so the kitchen and the main bathroom stay open as long as possible. Hallways and stairwells usually come last, once furniture no longer has to pass through."
+  }
+ ],
+ "sources": "Census tenure and year built tables; lead-safe rule.",
+ "derived": {
+  "22": "100-78"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "service": "decks",
+ "town": "lancaster",
+ "meta": "Decks in Lancaster, MA: about 137 frost nights, 29 days that stay below freezing, a snow load of 50 psf, footing depth, ledger bolts and wet lots.",
+ "answer": "Waterfront Construction designs and builds decks in Lancaster, 10 miles north of our Northborough office. The frame of a Lancaster deck is sized around the town's code snow figure before anything else. Boards, rails and stairs are compared on the [decks service page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Snow on the frame",
+   "paragraphs": [
+    "For Lancaster, the state code sets ground snow at 50 psf. Joists, beams and the posts under them are chosen for that weight, plus whatever slides down from a roof onto the boards. Under a long eave the real load can run well past the code figure.",
+    "Where the frame is fastened to the house, through-bolts into a solid rim and flashing over the top carry the house side of that weight. If the rim is rotten or hidden behind old siding, a self-supporting deck on extra posts is the safer design."
+   ]
+  },
+  {
+   "heading": "Cold and footings",
+   "paragraphs": [
+    "Climate normals from NOAA (1991-2020) for the centre of Lancaster give roughly 137 nights of frost in a typical year, as few as 114 and as many as 159, and about 29 days when the temperature never rises above freezing. A pier set too shallow gets pushed up, and the stair landing is usually the first piece to tilt.",
+    "Get the depth and diameter of each pier written into the estimate, along with the point when the inspector looks at the open holes."
+   ]
+  },
+  {
+   "heading": "Materials that handle the cold",
+   "paragraphs": [
+    "Pressure-treated framing is standard, with hardware rated for contact with treated lumber. Composite boards expand and shrink with temperature, so the gaps at butt joints are set to the maker's chart for the day they go down. A plastic shovel is the safer tool for clearing snow, since metal edges scar both wood and composite."
+   ]
+  },
+  {
+   "heading": "Wet ground and the permit",
+   "paragraphs": [
+    "Backing onto a brook or wet meadow can place a deck inside the 100-foot buffer of a wetland, and then the Conservation Commission may need to sign off under 310 CMR 10.02 before construction. Any deck fastened to the house also needs a building permit; office contacts are on our [Lancaster page](/service-areas/lancaster)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Deck photos",
+  "text": "The deck work in our photos was done in Salem, NH, some 33 miles northeast of Lancaster: framing in pressure-treated lumber around an above-ground pool, gray boards edged with a border course, white railing posts and black balusters."
+ },
+ "faqs": [
+  {
+   "q": "Can a deck be built in winter?",
+   "a": "Framing can go on in the cold, but footing holes must be dug and poured before the ground freezes."
+  },
+  {
+   "q": "Does a low deck need a permit?",
+   "a": "An attached deck does. For a freestanding one close to the ground, the building office decides."
+  },
+  {
+   "q": "What sets the distance from my property line?",
+   "a": "The zoning district your lot is in. The building office can give the setback for that district."
+  }
+ ],
+ "sources": "State building code snow table; NOAA climate normals; wetlands regulation 310 CMR 10.02."
+}

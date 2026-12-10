@@ -1,0 +1,47 @@
+{
+ "service": "door-installation",
+ "town": "hopkinton",
+ "meta": "Entry and patio doors in Hopkinton, MA: townhouse association approval, sill pans, threshold height, swing and the local permit question.",
+ "answer": "Hopkinton has 981 attached single-family homes such as townhouses, and on those a new front or patio door is often an association decision as much as an owner's. Waterfront Construction replaces entry, storm and sliding doors in town from Northborough, 9 miles up the road; door types are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Townhouses and the association",
+   "paragraphs": [
+    "In a condominium, the entry door and the patio slider usually belong to the building's shell, and the master deed or the rules decide color, style and sometimes the maker. Get the association's written approval before ordering, because custom doors are rarely returnable. If the association replaces doors on its own schedule, ask whether an owner may upgrade early and who pays."
+   ]
+  },
+  {
+   "heading": "Sill, threshold and swing",
+   "paragraphs": [
+    "A rotted sill is the classic door failure, and it starts when water runs off a step or a deck into the bottom of the frame. A new unit should sit on a sloped sill pan that sends water outward, never into the floor framing. Threshold height is a trade-off: a low one is easier underfoot, while a taller sill with a good sweep keeps melting snow out of an entry that faces drifts.",
+    "Decide the swing before measuring. In-swinging doors are standard on entries; out-swing units seal better against wind-driven rain but need hinges whose pins cannot be pulled from outside. Doors facing north or west take the hardest weather, and there a storm door or a deeper overhang protects the finish."
+   ]
+  },
+  {
+   "heading": "Does Hopkinton want a permit?",
+   "paragraphs": [
+    "Massachusetts leaves it to the local building official whether swapping an exterior door needs a permit, so ask the town's inspections office before work starts; how it is organized is on the [Hopkinton page](/service-areas/hopkinton). Widening or narrowing the opening is structural work and needs one either way."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in a documented job",
+  "text": "Door installation is part of our Lynnfield case study, an addition and exterior remodel about 32 miles northeast that also added a front porch and rewrapped the house."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel for a front door?",
+   "a": "Steel costs less and secures well but dents and can rust at the bottom edge. Fiberglass shrugs off dents and moisture and can take a wood-grain stain."
+  },
+  {
+   "q": "Can a slider be swapped for a hinged patio door?",
+   "a": "Often, if the rough opening keeps its width. A change in width means new framing and a permit."
+  },
+  {
+   "q": "Is an old painted door a lead issue?",
+   "a": "Only if the work disturbs painted surfaces past the state thresholds, 6 square feet in a room or 20 outside, on a pre-1978 home."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); state building code table on door permits; 454 CMR 22.00."
+}

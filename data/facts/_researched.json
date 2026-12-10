@@ -69,5 +69,64 @@
   "historicDistrictRule": "Boylston has a local historic district (Boylston Center Historic District, 21 historic properties per the town master plan chapter by CMRPC) with a Historic District Commission that votes on Certificates of Appropriateness (July 2023 agenda: Boylston Public Library application). Bylaw text, and whether paint colour is reviewed, not read.",
   "historicSource": "https://cmrpc.org/boylston-master-plan-historical-and-cultural-chapter ; https://www.boylston-ma.gov/sites/g/files/vyhlif4171/f/events/agenda2023.7.19.pdf",
   "checked": "2026-12-10"
+ },
+ "sterling": {
+  "permitOffice": "Sterling Building Department, Butterick Municipal Building, 1 Park Street (the town hall on the north side of the Town Common). The town asks that all permits be submitted electronically through its PermitLink online system, which also shows permit status and past permits on a property; approved permits are emailed. Inspections are held Tuesday and Thursday mornings.",
+  "permitSource": "https://www.sterling-ma.gov/327/Building-Department ; https://www.sterling-ma.gov/714/E-permitting ; https://www.sterling-ma.gov/node/12231 (town site refused automated reading on 2026-12-10; read through the search engine copy)",
+  "checked": "2026-12-10",
+  "notConfirmed": "A 2014 MHC map lists Sterling among towns with a demolition delay bylaw, but the bylaw text and delay length were not found on the town site; not used."
+ },
+ "upton": {
+  "permitOffice": "Upton Code Enforcement Department (Building Commissioner), Town Hall, 1 Main Street. Permits can be applied for, paid and researched online; a building permit application asks for building plans and a signed contract among other papers. An older town form still shows 2 Main Street.",
+  "permitSource": "https://www.uptonma.gov/180/Code-Enforcement ; https://www.uptonma.gov/190/Permits (town site refused automated reading on 2026-12-10; read through the search engine copy)",
+  "checked": "2026-12-10",
+  "notConfirmed": "A 2019 MHC mailing-list post lists a 12-month demolition delay for Upton; the bylaw text was not found on the town site; not used."
+ },
+ "ashland": {
+  "permitOffice": "Ashland Inspection Services (Building Department), 2nd floor of Town Hall. The department page says all permitting is now done through OpenGov, via its Building Permit Portal. Town Hall street address (101 Main Street) is printed on the Planning Department's application form, not on the Inspection Services page.",
+  "permitSource": "https://ashlandmass.com/179/Inpsection-Services ; https://www.ashlandmass.com/DocumentCenter/View/13649/PB_APPLICATION_W_FEES-REV-1172024",
+  "demolitionDelay": "Town Code Chapter 125, demolition delay bylaw, adopted at the October 17, 2001 Annual Town Meeting (Art. 21): the Historical Commission decides whether a building in a demolition permit application is historically or architecturally significant. Amendments were proposed in 2022 and 2024; current delay length and age threshold not confirmed.",
+  "demolitionSource": "https://ecode360.com/12610021 ; https://www.ashlandmass.com/DocumentCenter/View/9794/ATM-2022-Final-Warrant-Book-with-FinCom-Recommendations",
+  "checked": "2026-12-10"
+ },
+ "lancaster": {
+  "permitOffice": "Lancaster Inspectional Services, Prescott Building, 701 Main Street. Residential and commercial building, sheet metal, fence, plumbing, gas, electrical and trench permits may be filed online through the town's PermitPro system (lancaster.patriotpermitpro.com), in use since 2021, where the public can also view permits applied for. Paper applications are kept at the Prescott Building in front of the Inspectional Services office and carry an extra fee. Under the town code the Building Inspector also enforces the zoning bylaws.",
+  "permitSource": "https://www.ci.lancaster.ma.us/189/Inspectional-Services ; https://www.ci.lancaster.ma.us/191/Permits-Applications ; https://lancaster.patriotpermitpro.com/ ; https://ecode360.com/index/LA2689",
+  "notConfirmed": "Whether Lancaster has a demolition delay bylaw (not found on an official page).",
+  "checked": "2026-12-10"
+ },
+ "hopkinton": {
+  "permitOffice": "Hopkinton Department of Municipal Inspections: a consolidated department under a Director of Municipal Inspections that covers the Building Inspector/Zoning Enforcement Officer, the Wiring Inspector and the Plumbing/Gas Inspector, with one application process for the inspections a project needs (town bylaw). Building permits and plan review are handled by the building inspector/zoning enforcement officer under the Director (town job posting). Town Hall is at 18 Main Street, but the department's office location and any online portal were not confirmed on an official page: not used.",
+  "permitSource": "https://ecode360.com/46883958 (Hopkinton General Bylaws, search-engine copy; ecode360 returned 403) ; https://groups.google.com/a/hopkintonma.gov/g/jobs/c/OOCxeNMbL-0",
+  "historicDistrictRule": "Two local historic districts under M.G.L. c.40C, each with its own commission: the Hopkinton Historic District Commission for the Hopkinton Center Historic District, and a separate Woodville Historic District Commission of seven members appointed by the Select Board, three of whom must live in or own property in the Woodville district (town bylaw). Exterior features visible from a public way are reviewed by the district commission (town-hosted historical properties pages).",
+  "historicSource": "https://ecode360.com/46886074 (search-engine copy) ; https://sites.google.com/hopkintonma.gov/historical-properties",
+  "demolitionRule": "A demolition delay bylaw names the Hopkinton Historical Commission and the Director of Municipal Inspections as the permit-issuing official.",
+  "demolitionSource": "https://ecode360.com/46886110 (search-engine copy)",
+  "notConfirmed": "Length of the demolition delay and the age of buildings it covers (mailing-list posts mention 6, then 18 months, and 75 years; town text not read). Online permit portal. Inspections office address.",
+  "checked": "2026-12-10"
+ },
+ "worcester": {
+  "permitOffice": "City of Worcester Department of Inspectional Services, 25 Meade Street, Worcester, MA 01610. Building, electrical, gas, plumbing and mechanical permits are applied for through the city's online permitting system; since January 1, 2022 a $50 processing fee is added to every paper permit application, and online filing carries no such fee (fee schedule effective March 1, 2024). A tradesperson's license and workers' compensation papers must be on file or attached to the application.",
+  "permitSource": "https://www.worcesterma.gov/inspections ; https://WorcesterMA.gov/inspections/document-center/schedule-of-fees.pdf",
+  "historicDistrictRule": "The Worcester Historical Commission reviews alterations in the city's four local historic districts (Crown Hill, Elm Park Neighborhood, Montvale, Massachusetts Avenue): any work to any part of a property in one of them needs a Certificate of Appropriateness, and paint colour is also reviewed in Crown Hill, Montvale and Massachusetts Avenue. Work that changes nothing visible can get a Certificate of Non-Applicability. Meetings at 25 Meade Street, Room 109.",
+  "historicSource": "https://worcesterma.gov/planning-regulatory/boards/historical-commission ; https://www.worcesterma.gov/housing-neighborhood-development/document-center/2026-landlord-working-with-historical-commission.pdf",
+  "demolitionRule": "Building Demolition Delay Ordinance: a 'designated historic building' (in a local district, or listed on or within an area listed on the National or State Register, pending listing, or on the commission's National Register Eligible List) cannot be demolished without commission approval; demolition includes removing a designated historic portion, which the city's guidance says covers siding, walls, roofs, windows, doors, gutters and porches. A hearing is held within 45 days; if approval is refused, the delay is twelve months. Replacing non-historic parts (vinyl windows, rolled rubber roofs, aluminum doors) can be authorized administratively with a Compliance Form.",
+  "demolitionSource": "https://www.worcesterma.gov/planning-regulatory/document-center/building-demolition-ordinance.pdf ; 2026 landlord guidance PDF above",
+  "checked": "2026-12-10"
+ },
+ "grafton": {
+  "permitOffice": "Grafton Building Department. Since August 2020 the department takes residential, plumbing, gas and sheet metal permit applications through an online permitting system (OpenGov / ViewpointCloud portal graftonma.portal.opengov.com, which answered on 2026-12-10). Street address of the office not read on the town site (grafton-ma.gov refused the connection), so no address is given.",
+  "permitSource": "https://patch.com/massachusetts/grafton/line-permiting-available-town-grafton (Town of Grafton press release, 2020-08-10) ; https://graftonma.portal.opengov.com/",
+  "historicDistrictRule": "MACRIS via MassGIS lists the Grafton Common Historic District as a local historic district (it is also a National Register district). Name of the commission, bylaw text and whether paint colour is reviewed: not read.",
+  "historicSource": "MassGIS MHC inventory layer (measured block) ; https://npgallery.nps.gov/AssetDetail/NRIS/88000707",
+  "checked": "2026-12-10"
+ },
+ "west-boylston": {
+  "permitOffice": "West Boylston Building Department, 140 Worcester Street, West Boylston, MA 01583. Permits are applied for and tracked online through PermitLink. The building inspector is also the town's zoning enforcement officer, and inspections are by appointment Tuesday through Thursday. The department's 'What Permits Do I Need?' page says most building permit applications need a copy of the signed contract showing the contract price.",
+  "permitSource": "https://www.westboylston-ma.gov/building-department ; https://www.westboylston-ma.gov/building-department/pages/what-permits-do-i-need (town site answered 403 to direct reads; text read from the search engine copy)",
+  "watershedRule": "West Boylston is a Wachusett Reservoir watershed town under the Massachusetts Watershed Protection Act, administered by the DCR Division of Water Supply Protection. In the Primary Protection Zone, within 400 feet of the reservoir and 200 feet of tributaries and surface waters, alteration (grading, excavating, expanding structures) is prohibited unless the work is exempt or DCR grants a variance (313 CMR 11.04(3)(a)). It is the landowner's responsibility to comply.",
+  "watershedSource": "https://www.mass.gov/info-details/watershed-protection-act-and-lake-front-property ; https://www.mass.gov/service-details/towns-affected-by-the-wspa (mass.gov answered 403 to direct reads; text read from the search engine copy)",
+  "historicDistrictRule": "No local historic district in the MACRIS/MassGIS layer; two National Register districts (Bigelow Tavern, Oakdale Village), which bring no local design review by themselves.",
+  "checked": "2026-12-10"
  }
 }

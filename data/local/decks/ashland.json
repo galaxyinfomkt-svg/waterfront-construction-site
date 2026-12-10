@@ -1,0 +1,53 @@
+{
+ "service": "decks",
+ "town": "ashland",
+ "meta": "Deck building in Ashland, MA: 138 frost nights a year, footings below frost, a 40 psf ground snow value, ledgers and wetland review.",
+ "answer": "Waterfront Construction builds and rebuilds decks in Ashland, 10 miles southeast of our Northborough shop. In Ashland, cold is what sets the plan, so the footings are worked out before any board is chosen. Decking and railing options are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost nights and footings",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals for the Ashland town centre show about 138 frost nights a year, between 120 and 158 depending on the winter. About 25 days stay below freezing all day, and 5 nights a year drop to zero or colder. A footing that stops above the frost line is lifted a little each winter, and the deck tilts or the stair stringers pull away.",
+    "Ask how deep each footing goes, how wide it is, and when the inspector sees the holes before concrete."
+   ]
+  },
+  {
+   "heading": "Snow and the ledger",
+   "paragraphs": [
+    "Ashland's ground snow value in the state code is 40 psf. The deck frame carries that load, plus snow sliding off a roof above it. The ledger board, bolted to the house rim joist, is where many old decks fail: missing flashing lets water rot the rim from behind. A new deck should get fresh flashing over a sound rim, or stand free on its own posts."
+   ]
+  },
+  {
+   "heading": "Stairs and railings",
+   "paragraphs": [
+    "Railings and stairs follow the code's height and opening rules, and the inspector checks them at the final visit. A stair that ends on a lawn needs a landing set on firm, compacted base so the bottom step does not sink, and stringers should be fastened at the top with hardware rather than toenails."
+   ]
+  },
+  {
+   "heading": "Wetlands and the permit",
+   "paragraphs": [
+    "An attached deck needs a building permit from the town. Within 100 feet of a wetland, a brook or a pond edge, the Conservation Commission may need to review the work first under 310 CMR 10.02. Town contacts are on our [Ashland page](/service-areas/ashland)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck in our photos",
+  "text": "The deck in our photos wraps an above-ground pool in Salem, NH, about 39 miles north of Ashland: a pressure-treated frame, gray boards with a picture-frame border and white rails with black balusters."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a deck to a townhouse?",
+   "a": "Often, with association approval, since the yard or limited common area may belong to the association."
+  },
+  {
+   "q": "Composite or wood decking?",
+   "a": "Pressure-treated wood costs less at the start; composite needs less upkeep. The frame under either is pressure-treated."
+  },
+  {
+   "q": "Can old footings be reused?",
+   "a": "Only if their depth and size can be confirmed. Footings of unknown depth are normally replaced."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); 310 CMR 10.02; Ashland Inspection Services, 2026-12-10."
+}

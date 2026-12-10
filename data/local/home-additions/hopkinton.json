@@ -1,0 +1,47 @@
+{
+ "service": "home-additions",
+ "town": "hopkinton",
+ "meta": "Home additions in Hopkinton, MA: setbacks, septic review for a new bedroom, the state ADU rule and the town's specialized energy code. Free estimate.",
+ "answer": "70% of Hopkinton's homes are single-family houses, and since 2025 state law allows one accessory apartment on a single-family lot by right. Our company adds rooms in Hopkinton working out of Northborough, 9 miles away; the [home additions page](/services/home-additions) walks through the steps from drawing to final inspection.",
+ "sections": [
+  {
+   "heading": "Setbacks before sketches",
+   "paragraphs": [
+    "Any addition requires a building permit, and the new footprint must respect the setback lines for its zone. In Hopkinton, the person who issues building permits also enforces zoning, so one office answers both questions; get a surveyed plot plan early if the new wing comes close to a line.",
+    "State law has, since February 2, 2025, let an owner in a single-family zone build one accessory apartment without special permission, capped at 900 square feet or half the size of the primary dwelling, whichever is less. The apartment still goes through permitting and code review."
+   ]
+  },
+  {
+   "heading": "Septic and bedrooms",
+   "paragraphs": [
+    "If the property drains to a septic tank, Title 5 makes a new bedroom a Board of Health matter, because systems are sized by how many bedrooms they serve. A system designed for three bedrooms may need an upgrade before a fourth is approved, so check the design capacity before drawing plans. Homes on public sewer skip this step. The Board of Health file for the system shows the design flow and the bedroom count it was approved for, and it is worth reading before a designer is hired."
+   ]
+  },
+  {
+   "heading": "Energy code and snow",
+   "paragraphs": [
+    "Hopkinton adopted the state's specialized energy code effective January 1, 2025, after following the stretch code since 2011. The energy rules for new floor area follow the code the town has adopted, which shapes insulation, air sealing and heating choices. The roof framing must also carry the 40 psf ground snow load the state sets for the town. The [Hopkinton page](/service-areas/hopkinton) explains how inspections are organized."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "In Needham, roughly 15 miles east, we documented a covered porch going onto the front of a colonial: digging along the house, pouring the footings, then posts and a roof framed against the wrap."
+ },
+ "faqs": [
+  {
+   "q": "Should an addition match the existing siding?",
+   "a": "In profile and color, yes. On vinyl that may mean a close substitute, since old colors fade."
+  },
+  {
+   "q": "Can I build up instead of out?",
+   "a": "Sometimes. It depends on the foundation and framing of the house, which an engineer checks before design."
+  },
+  {
+   "q": "Is an ADU allowed on my lot?",
+   "a": "In a single-family zone state law allows one by right, but setbacks, septic capacity and the building code still apply."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); DOER energy code list; 780 CMR; 310 CMR 15.000; ADU law 2025."
+}

@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "worcester",
+ "meta": "Interior painting in Worcester, MA: lead-safe prep in older rooms, plaster repair, and painting rental units between or around tenants.",
+ "answer": "57% of Worcester's occupied homes are rented, so a large share of interior painting in the city happens in apartments, between tenants or with them living there. Waterfront Construction paints walls, ceilings and trim in Worcester from our Northborough base, 9 miles off; the [interior painting page](/services/interior-painting) explains prep and finishes.",
+ "sections": [
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "Most of the city's housing predates 1978. When painting a room in one of those homes disturbs more than 6 square feet of paint, the state's lead-safe rules apply: the room is sealed off, dust is kept down while scraping, and the room is cleaned and checked before anyone uses it again. Window sills, door jambs and stair treads, where paint rubs, need the most care.",
+    "Original stained or varnished woodwork is a decision in itself. Once painted it rarely goes back, and paint holds on it only after deglossing and a bonding primer."
+   ]
+  },
+  {
+   "heading": "Plaster walls",
+   "paragraphs": [
+    "Old plaster cracks along lath lines and at ceiling corners. Loose areas are reattached with plaster washers or cut out and patched before paint, and a bonding primer goes over each repair so the sheen matches. Calcimine on old ceilings has to be washed off, or new paint will peel away with it. Hairline cracks that reopen every winter move with the house, and a fiberglass mesh tape under the patch holds better than filler alone."
+   ]
+  },
+  {
+   "heading": "Between tenants",
+   "paragraphs": [
+    "A vacant unit is the easiest time to paint: no furniture, full access, and the work can move room to room without pauses. With a tenant in place, agree on the order of rooms and give notice. One wall color across the units means touch-ups between leases come from a single can, labeled with the unit and date. On a pre-1978 rental, the lead-safe steps above apply whoever lives there. Turnover painting also includes closets, the inside of cabinets if they are painted, and radiator walls, which collect dust and need washing before a coat. Housing data for the city is on the [Worcester page](/service-areas/worcester)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What sheen holds up in a rental?",
+   "a": "Eggshell or satin on walls cleans better than flat; semi-gloss goes on trim and doors."
+  },
+  {
+   "q": "Can paint go over wallpaper?",
+   "a": "It is better to remove the paper. Paint over it can loosen the seams and make them bubble."
+  },
+  {
+   "q": "Can radiators be painted?",
+   "a": "Yes, with a paint rated for heat, applied while the system is off and cool."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00.",
+ "derived": {
+  "57": "100-43"
+ }
+}

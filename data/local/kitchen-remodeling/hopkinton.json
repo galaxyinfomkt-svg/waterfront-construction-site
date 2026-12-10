@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hopkinton",
+ "meta": "Kitchen remodeling in Hopkinton, MA homes from the 1980s and 1990s: opening the layout, gas and electrical permits, and the trades involved.",
+ "answer": "Hopkinton's middle home was built in 1990, and 32% of the town's houses date from the 1980s or 1990s, so a kitchen here may still be on its original cabinets. Waterfront Construction remodels kitchens in town from Northborough, 9 miles away, and the [kitchen remodeling page](/services/kitchen-remodeling) explains how a project is scoped.",
+ "sections": [
+  {
+   "heading": "A kitchen from 1990",
+   "paragraphs": [
+    "Kitchens of that era were laid out around a closed dining room, a peninsula and one overhead light. Opening the plan usually means removing a wall, and in a two-story colonial the first question is whether that wall carries the floor above. If it does, a beam sized by a designer or engineer replaces it under a building permit. New cabinets, counters and flooring on their own need no building permit."
+   ]
+  },
+  {
+   "heading": "Gas, circuits and the trades",
+   "paragraphs": [
+    "Gas is the most common heating fuel in town, at 54% of homes, and a range that runs on it cannot move without a gas fitter's permit. Shifting the sink takes a plumber's permit, and new counter circuits, an induction cooktop or under-cabinet lights need an electrician's. Hopkinton keeps its building, wiring and plumbing inspectors in one department, described on the [Hopkinton page](/service-areas/hopkinton)."
+   ]
+  },
+  {
+   "heading": "Behind the walls",
+   "paragraphs": [
+    "A house from around 1990 has copper or early plastic supply lines and plastic drains, which are simple to extend. Less predictable is the wiring: a kitchen of that age may have fewer counter circuits than the current code expects, so the electrical line on the estimate should say exactly what is added.",
+    "Ventilation is the other gap. A range hood of that era often recirculates through a filter instead of venting outdoors. A ducted hood is worth planning now, before cabinets are hung, and a very powerful one may need a source of makeup air, which affects where the duct runs."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen case study",
+  "text": "Our kitchen photos come from Mansfield, about 21 miles southeast of Hopkinton: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants over it and a gray tile backsplash."
+ },
+ "faqs": [
+  {
+   "q": "Can we live at home during the remodel?",
+   "a": "Yes, most families do. Set up a temporary kitchen with the fridge and a microwave in another room."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not for a cabinet and counter refresh. If walls or beams move, a drawing is needed for the permit."
+  },
+  {
+   "q": "What does an itemized estimate list?",
+   "a": "Each trade and material as its own line: demolition, cabinets, counters, plumbing, electrical, flooring and finish carpentry."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); MA building, plumbing and gas codes.",
+ "derived": {
+  "32": "14+18"
+ }
+}

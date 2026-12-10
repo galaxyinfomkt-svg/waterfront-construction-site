@@ -1,0 +1,54 @@
+{
+ "service": "interior-painting",
+ "town": "grafton",
+ "meta": "Interior painting in Grafton, MA: rentals and lived-in homes, the per-room lead threshold in pre-1978 houses, and prep before color.",
+ "answer": "Over a quarter of Grafton's homes are rented, so a lot of interior painting in town happens between tenants or around a household that is still living there. Waterfront Construction paints walls, ceilings and trim inside Grafton homes, about 8 miles south of Northborough. How we approach it is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Empty units and full houses",
+   "paragraphs": [
+    "The Census shows 73% of Grafton homes owner-occupied, leaving about 27% rented. A vacant apartment can be painted straight through, room after room. An occupied house means furniture pulled to the middle and covered, with at least one bedroom and the kitchen usable every evening.",
+    "For a landlord, the window between leases is the deadline. Agree in advance which rooms come first and when the keys change hands. Patching and color choices can be settled at the walk-through, so the crew starts the day the last tenant leaves."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "In a house built before 1978, paid work that disturbs more than 6 square feet of painted surface in a single room falls under the lead-safe rules. Sanding a full wall or scraping around a window crosses it easily; washing and repainting sound paint does not.",
+    "A clear estimate names the rooms over the line and says how containment, HEPA vacuuming and cleaning will be handled there."
+   ]
+  },
+  {
+   "heading": "Where the hours go",
+   "paragraphs": [
+    "Filling nail pops, deglossing trim, spot-priming water stains and caulking gaps at casings take longer than rolling the finish coats. Painting needs no building permit. More about Grafton is on our [Grafton page](/service-areas/grafton)."
+   ]
+  },
+  {
+   "heading": "Ceilings and trim in 1970s rooms",
+   "paragraphs": [
+    "Textured ceilings in houses from that decade may contain asbestos, so a sample goes to a lab before anyone scrapes. Stained or varnished pine trim needs a bonding primer before it will take latex, and knots bleed through without a shellac-based spot primer.",
+    "Ceilings go first, then walls, then trim and doors, so drips only ever land on surfaces still to be painted."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I see interior painting you have done?",
+   "a": "There is no published painting case study yet; our documented jobs cover additions, siding, decks, a kitchen and baths."
+  },
+  {
+   "q": "Which sheen for hallways?",
+   "a": "Eggshell or satin cleans up after scuffs from bags and boots; flat hides wall flaws and suits ceilings. Trim and doors get semi-gloss."
+  },
+  {
+   "q": "Can a tenant stay during painting?",
+   "a": "Yes, with notice and a room order agreed beforehand. Low-odor paint and open windows keep the unit livable, and each room can usually go back into use the next day."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25003); 454 CMR 22.00.",
+ "derived": {
+  "27": "100-73"
+ }
+}

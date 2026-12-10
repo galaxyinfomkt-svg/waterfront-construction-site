@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "worcester",
+ "meta": "Kitchen remodeling in Worcester, MA: postwar and older kitchens, what's in the walls, gas and plumbing permits, and stacked apartment kitchens.",
+ "answer": "The typical Worcester home was built in 1951, and a kitchen in a house that age may hide old wiring and steel pipe behind the plaster. We rebuild kitchens across Worcester from our Northborough office, 9 miles to the northeast, and how a project gets scoped is set out on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the plaster",
+   "paragraphs": [
+    "In a house from the 1940s or 1950s, 18% of the city's stock, kitchen walls are usually plaster on lath or early gypsum board. Opening them can show ungrounded wiring, galvanized supply pipe narrowed by rust, or a cast-iron drain. None of that is a reason to skip the remodel, but the estimate should expect it, with allowances for electrical and plumbing upgrades instead of a surprise later."
+   ]
+  },
+  {
+   "heading": "One kitchen per floor",
+   "paragraphs": [
+    "In a two- or three-family house, kitchens stack above each other and share a drain and vent stack. Moving a sink away from that stack is plumbing work under a licensed plumber's permit, and it may mean opening the ceiling of the unit below. Gas heats 51% of Worcester homes, and a moved gas range is a licensed gas fitter's job with its own permit, while any added outlet circuit is filed by an electrician. In Worcester these trade permits are filed online; see the [Worcester page](/service-areas/worcester)."
+   ]
+  },
+  {
+   "heading": "Cabinets without a permit",
+   "paragraphs": [
+    "A kitchen that keeps its layout, with new cabinets, counters, flooring and backsplash, needs no building permit. Removing a wall to join the kitchen and dining room does, and in a house of this age that wall may carry the joists above.",
+    "Postwar kitchens were also small and closed. Borrowing space from a pantry or a back hall can gain room without moving any outside wall. A window over the sink, often the only one in the room, is worth keeping where the layout allows."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we photographed",
+  "text": "The kitchen we have photographed is in Mansfield, 34 miles southeast: shaker-style cabinets in white, an island topped in dark veined stone that drops to the floor at one end, three glass pendant lights and gray tile behind the counters."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen in a rented unit be redone with tenants in place?",
+   "a": "With notice and a plan for water and power shutoffs, yes. A working sink elsewhere in the unit helps."
+  },
+  {
+   "q": "Should old plaster be replaced with drywall?",
+   "a": "Where walls are opened for wiring or plumbing, patching with drywall is common. Sound plaster elsewhere can stay."
+  },
+  {
+   "q": "Does the radiator have to move?",
+   "a": "Only if the new layout needs that wall. Moving a hot-water or steam radiator is plumbing work and belongs on the estimate."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); MA plumbing, gas and electrical codes.",
+ "derived": {
+  "18": "8+10"
+ }
+}

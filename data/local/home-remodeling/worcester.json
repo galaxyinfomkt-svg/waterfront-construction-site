@@ -1,0 +1,42 @@
+{
+ "service": "home-remodeling",
+ "town": "worcester",
+ "meta": "Home remodeling in Worcester, MA: opening walls in early-1900s houses, fire blocking in balloon frames, wet basements and multi-family units.",
+ "answer": "The state inventory dates 1,343 Worcester buildings to the first half of the 1900s, and Colonial Revival, with 472 entries, is the style it records most. Remodeling a house of that age in Worcester means working with plaster walls and older framing methods. Waterfront Construction does that work from Northborough, 9 miles away; the [home remodeling page](/services/home-remodeling) explains planning and permits.",
+ "sections": [
+  {
+   "heading": "Balloon frames and plaster",
+   "paragraphs": [
+    "Many houses built in the early 1900s use balloon framing, with studs running from the sill to the roof. Opening a wall in one exposes a channel fire can climb, so fire blocking goes in at each floor level before the wall is closed. Taking out a bearing wall needs a beam, drawings and a permit, and plaster and lath come off in heavy, dusty sections that affect cleanup and disposal."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Worcester sees about 48 inches of precipitation a year, and old stone or block foundations take on water. Deal with that first: grading, gutters, a perimeter drain or a sump. A finished basement with a bedroom must have an emergency escape opening the occupants can climb out of. Old cellars often have low ceilings, and the code sets a minimum height for habitable rooms, so measure under the beams and ducts before planning one."
+   ]
+  },
+  {
+   "heading": "Units and associations",
+   "paragraphs": [
+    "In a two- or three-family house the owner controls the work, but tenants need notice and the shared stairs and exits must stay usable throughout. In one of the city's 24,573 homes in buildings of five or more units, the condominium association approves structural and plumbing changes first. Each trade files its permit online with the city. Wherever a remodel opens the floors or walls between apartments, the fire separation between units has to be restored before they are closed; the [Worcester page](/service-areas/worcester) has the office."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is old plaster worth keeping?",
+   "a": "Sound plaster blocks noise well and can be patched. Where a wall is opened for wiring or a new layout, drywall replaces it."
+  },
+  {
+   "q": "Does an interior layout change trigger historic review?",
+   "a": "The city's historic reviews focus on exterior parts such as walls, windows, doors and porches. Ask before changing any of those."
+  },
+  {
+   "q": "Can the basement of a three-family be finished?",
+   "a": "Often, if exits, ceiling height and fire separation meet code. A shared basement may also hold the building's meters and boilers, which need clear access."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25024); IRC R310."
+}

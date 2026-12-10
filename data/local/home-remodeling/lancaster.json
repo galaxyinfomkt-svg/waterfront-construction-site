@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "lancaster",
+ "meta": "Home remodeling in Lancaster, MA: 1960s and 1970s layouts, bearing walls, finished lower levels with escape openings, and remodeling a lived-in house.",
+ "answer": "Waterfront Construction remodels existing houses in Lancaster, 10 miles north of our Northborough office. The typical Lancaster home dates from 1971, and layouts from that era are a frequent reason to remodel. Our [home remodeling page](/services/home-remodeling) explains how a project runs.",
+ "sections": [
+  {
+   "heading": "Layouts from around 1971",
+   "paragraphs": [
+    "The Census puts the median year built in Lancaster at 1971, and 55% of homes predate 1980; the 1960s alone account for 14%. Ranches, splits and raised ranches from those decades tend to have closed kitchens, a bearing wall down the middle and low basements. Opening the plan means a beam to carry the joists, posts down to proper footings and a building permit.",
+    "Wiring and plumbing from those decades may be undersized for a modern kitchen or an added bath; new work is permitted by the licensed trades. An older, smaller electrical panel is a common limit; an electrician can tell whether the service needs an upgrade before the design is final."
+   ]
+  },
+  {
+   "heading": "Lower levels",
+   "paragraphs": [
+    "A raised ranch's lower level or a full basement is the obvious place to add rooms. A bedroom there needs an emergency escape opening under IRC R310, sized and placed so a person can climb out. Moisture comes first: damp walls are dealt with before framing and insulation go in.",
+    "Ductwork and beams often hang low in a basement, so the clear ceiling height decides where rooms can go. Leave the furnace, water heater and oil tank reachable for service and for the oil delivery fill line."
+   ]
+  },
+  {
+   "heading": "Living in the house during work",
+   "paragraphs": [
+    "With 85% of Lancaster homes lived in by their owners, a remodel usually happens around a family. Phasing the work so a bathroom and a way to cook stay available, with dust walls between, keeps the house usable. Partial demolition of painted walls in a pre-1978 house brings in the lead-safe rules. Permit contacts are on our [Lancaster page](/service-areas/lancaster)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "What we can show",
+  "text": "No interior layout remodel of ours is published yet. The nearest related photos are from Lynnfield, about 32 miles east, and they show exterior and addition work, not a remodel inside."
+ },
+ "faqs": [
+  {
+   "q": "Is the middle wall in a ranch load-bearing?",
+   "a": "Often, since ceiling joists rest on it. The attic and basement framing confirm it at the site visit."
+  },
+  {
+   "q": "Can a split-level be opened up?",
+   "a": "Partly. The half-flight stairs limit what can move, but the kitchen and living room walls often can be."
+  },
+  {
+   "q": "What does a basement bedroom need?",
+   "a": "An escape opening that meets IRC R310, smoke alarms and heat."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25035, B25003); IRC R310; 454 CMR 22.00."
+}

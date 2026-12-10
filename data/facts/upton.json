@@ -292,6 +292,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Upton Code Enforcement Department (Building Commissioner), Town Hall, 1 Main Street. Permits can be applied for, paid and researched online; a building permit application asks for building plans and a signed contract among other papers. An older town form still shows 2 Main Street.",
+  "permitSource": "https://www.uptonma.gov/180/Code-Enforcement ; https://www.uptonma.gov/190/Permits (town site refused automated reading on 2026-12-10; read through the search engine copy)",
+  "checked": "2026-12-10",
+  "notConfirmed": "A 2019 MHC mailing-list post lists a 12-month demolition delay for Upton; the bylaw text was not found on the town site; not used."
+ },
  "_allowedNumbers": [
   "0",
   "1",

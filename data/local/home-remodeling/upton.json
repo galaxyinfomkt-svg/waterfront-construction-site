@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "upton",
+ "meta": "Home remodeling in Upton, MA: layout changes in multi-unit buildings, bearing walls, basement rooms with egress, and the trades and permits involved.",
+ "answer": "Waterfront Construction handles larger remodels in Upton, MA, where walls move and rooms change use, about 10 miles from our Northborough office. The sequence of structure, trades and inspections decides how smoothly that goes. Our [home remodeling page](/services/home-remodeling) lays out the general process.",
+ "sections": [
+  {
+   "heading": "Apartments and condominiums",
+   "paragraphs": [
+    "Beyond its detached houses, Upton has 114 homes in buildings of three or four units and 154 in buildings of five or more, according to the Census. Remodeling inside one of those means working around neighbors and shared systems: a plumbing stack that serves several units, fire-rated walls and floors between homes, and condo rules on noise and work hours.",
+    "Plans that change those shared elements need the association's approval as well as the town's."
+   ]
+  },
+  {
+   "heading": "Moving walls",
+   "paragraphs": [
+    "Before a wall comes out, its load has to be traced. A wall under a ceiling joist splice or a point load from above needs a beam and posts with proper bearing to the foundation, and the permit set should show that.",
+    "Building permits cover layout and wall changes, and the licensed plumber, gas fitter and electrician each file for their part. Rough inspections come before insulation and drywall, so the walls stay open until each trade has passed. Planning the order of trades around those inspections keeps the house usable for longer during the work."
+   ]
+  },
+  {
+   "heading": "Basement space",
+   "paragraphs": [
+    "Finishing a basement is one of the more common ways to add room. A bedroom there requires an emergency escape opening, typically an egress window with a well, under the state residential code.",
+    "Check for water first. A basement that stays dry through spring melt is a good candidate; one that does not needs drainage work before any framing. Low ceilings under beams and ducts also limit what a basement room can be, so measure clear height early. Where to file is on our [Upton page](/service-areas/upton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Nearest kind of work we documented",
+  "text": "We do not yet have an interior remodel among our case studies. The Lynnfield framing videos, about 38 miles northeast, show structural work on an addition, not the interior layout changes this page covers."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if a wall is bearing?",
+   "a": "Look at what sits on it: joists, posts or another wall above. When in doubt, have it checked before planning."
+  },
+  {
+   "q": "Does a finished basement need a permit?",
+   "a": "Yes, for the framing, wiring and any plumbing, and a bedroom needs an egress opening."
+  },
+  {
+   "q": "Can I remodel a condo without the association?",
+   "a": "Interior finishes often yes; anything touching shared walls, floors or pipes usually needs approval."
+  }
+ ],
+ "sources": "Census ACS structure type table; IRC R310; state permit rules."
+}

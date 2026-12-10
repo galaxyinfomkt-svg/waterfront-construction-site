@@ -1,0 +1,49 @@
+{
+ "service": "_hub",
+ "town": "hopkinton",
+ "meta": "Home improvement in Hopkinton, MA, 9 miles southeast of Northborough: housing data, the Municipal Inspections office and two historic district commissions.",
+ "answer": "From our office at 44 Bearfoot Road in Northborough, Hopkinton is roughly 9 miles to the southeast. Ernando Nunes started Waterfront Construction in 2017 and still runs it, and in Hopkinton we handle cladding, replacement windows, doors, decks, painting, kitchens, baths, additions and remodels. Prices come as a free written estimate with each item on its own line.",
+ "sections": [
+  {
+   "heading": "Young houses, mostly owner-occupied",
+   "paragraphs": [
+    "Hopkinton has 6,936 homes on the Census count, and 87% of the occupied ones are lived in by their owners. The stock is young for this part of Massachusetts. The middle house dates from 1990, and the 2010s alone produced 21% of everything standing today, more than any other decade. Seven in ten stand alone as single-family dwellings.",
+    "Half of the owner-occupied homes are worth more than $802,700, by the Census median. At that level, an owner usually weighs a project against what it adds to the house, which is why a breakdown by trade and material says more than one total. Each Hopkinton service page takes a single piece of this data and explains how it shapes that particular job."
+   ]
+  },
+  {
+   "heading": "One department for building, wiring and gas",
+   "paragraphs": [
+    "Hopkinton folds its building, wiring and plumbing-and-gas inspectors into a single Department of Municipal Inspections, headed by a Director of Municipal Inspections. The town bylaw calls for one application process covering the inspections a project needs, so a kitchen that touches framing, circuits and a gas line is reviewed by the same office.",
+    "The same building inspector enforces zoning, which puts setback questions for an addition or a deck in front of the person who signs the building permit. We could not confirm on an official town page whether plans go through an online portal, so ask the department how it wants them submitted."
+   ]
+  },
+  {
+   "heading": "Two districts, two commissions",
+   "paragraphs": [
+    "State preservation records have inventoried 635 Hopkinton properties; the earliest carries a date of 1670. Two areas are local historic districts under state law, the Hopkinton Center Historic District and the Woodville Historic District, and each has its own commission. The Woodville body has seven members named by the Select Board, three of whom must live in or own property in Woodville. In either district, exterior changes visible from a public way go before the district commission before work begins.",
+    "A separate demolition delay bylaw gives the Hopkinton Historical Commission a say before an old building comes down. We have not read the current text that sets which buildings it covers and how long the delay runs, so check with the town before planning any teardown."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest documented project",
+  "text": "We have not yet published a Hopkinton job. Our nearest photo record sits about 15 miles east in Needham: a porch with its own roof built across the front of a colonial, photographed from excavation and new footings through the framing."
+ },
+ "faqs": [
+  {
+   "q": "How far do you travel to reach Hopkinton?",
+   "a": "About 9 miles, from 44 Bearfoot Road in Northborough. Call (508) 816-2726 any day but Sunday between 7am and 6pm."
+  },
+  {
+   "q": "Which neighbouring towns do you also serve?",
+   "a": "Ashland is about 4 miles off, Southborough and Holliston about 5, and Upton, Westborough, Milford and Framingham about 6. Hopedale is roughly 7 miles south."
+  },
+  {
+   "q": "Is your company registered with Massachusetts?",
+   "a": "Yes. Waterfront Construction, Inc. holds Home Improvement Contractor registration #196540, active through 2028, and anyone can look it up in the state's HIC search."
+  }
+ ],
+ "sources": "Census ACS 2020-24; MHC MACRIS via MassGIS; Hopkinton bylaws on inspections and historic districts, search copy read 2026-12-10."
+}

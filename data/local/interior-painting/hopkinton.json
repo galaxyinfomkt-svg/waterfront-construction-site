@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "hopkinton",
+ "meta": "Interior painting in Hopkinton, MA: walls, ceilings and trim, lead-safe prep in older rooms, and painting while the family stays home.",
+ "answer": "Hopkinton is a town of owner-occupied homes, 87% by the Census count, so most interior painting happens with the household still living there. Waterfront Construction paints walls, ceilings and trim in town from our Northborough base, 9 miles off; the [interior painting page](/services/interior-painting) covers prep and finishes.",
+ "sections": [
+  {
+   "heading": "Rooms in older houses",
+   "paragraphs": [
+    "About 24% of Hopkinton's homes were built before 1970, and lead paint is likely on the trim, doors and sills of those. In any pre-1978 home, disturbing more than 6 square feet of painted surface in one room triggers the state lead-safe rules: plastic containment, methods that keep dust down, and a cleanup that is verified before the room is used again.",
+    "Testing settles the question. A certified inspector, or a test kit recognized by the EPA, can show whether a given surface has lead; if it does not, the extra steps fall away for that room."
+   ]
+  },
+  {
+   "heading": "Newer drywall",
+   "paragraphs": [
+    "In a house from the 1990s or later, the work is mostly drywall: setting nail pops, taping cracks where framing has dried and shifted, and priming every patch so the finish looks even. Ceilings in open plans run long, so the painter has to keep a wet edge across the whole span to avoid lap marks. Flat builder paint on newer walls scuffs easily, and moving to eggshell at the first repaint makes them washable."
+   ]
+  },
+  {
+   "heading": "Living through it",
+   "paragraphs": [
+    "Plan the job room by room. Furniture moves to the center under plastic, floors are covered, and each room is finished and returned before the next one starts. Ask for low-odor paint in bedrooms that will be slept in that night. Kitchens and baths take a moisture-resistant finish, and hallways and stair walls, where hands and bags rub, a scrubbable one. Leftover paint from the same batch should be labeled by room and left with you for touch-ups. Painting needs no town permit; the [Hopkinton page](/service-areas/hopkinton) has the housing data behind these figures."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do the rooms have to be emptied?",
+   "a": "No. Small items and wall hangings come down; furniture can be grouped and covered."
+  },
+  {
+   "q": "Which sheen goes where?",
+   "a": "Flat on ceilings, eggshell or satin on walls, semi-gloss on trim and doors that get touched."
+  },
+  {
+   "q": "Is a 1980s house a lead concern?",
+   "a": "Not if it was built in 1978 or later. Earlier homes should be treated as if lead is present until tested."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00.",
+ "derived": {
+  "24": "10+3+6+5"
+ }
+}

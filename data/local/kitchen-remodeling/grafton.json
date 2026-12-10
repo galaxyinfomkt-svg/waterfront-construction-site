@@ -1,0 +1,45 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "grafton",
+ "meta": "Kitchen remodeling in Grafton, MA: 1950s and 1960s kitchens, gas from Eversource, which trades pull permits, what old walls hide.",
+ "answer": "Close to a quarter of Grafton's homes went up in the 1950s and 1960s, and their kitchens tend to be closed rooms wired for far fewer appliances than people own today. Waterfront Construction rebuilds kitchens across town, 8 miles from our Northborough office. A full kitchen job is walked through on our [kitchen remodel page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar kitchens",
+   "paragraphs": [
+    "Census data place 12% of Grafton's homes in the 1950s and 11% in the 1960s; altogether 28% predate 1960. Those kitchens were laid out for a range, a sink and a refrigerator, often on one or two circuits.",
+    "Demolition tends to expose the real scope: ungrounded cable, galvanized supply pipe, or a vent stack sitting exactly where a new opening was planned. Asking for allowances on those items in the estimate keeps the total from jumping once the plaster is down."
+   ]
+  },
+  {
+   "heading": "Who pulls which permit",
+   "paragraphs": [
+    "Cabinets, counters and floors need no building permit, while taking out or moving a wall does. Relocating the sink requires a licensed plumber's permit, and added circuits a licensed electrician's.",
+    "Piped gas in Grafton comes from Eversource. Converting an electric range to gas, or rerouting a line, is a licensed gas fitter's job and may need the utility to upgrade the meter, so raise it at the design stage. Permit filing in town is on our [Grafton page](/service-areas/grafton).",
+    "Cabinet lead times usually set the start date, so the order goes in once measurements are final and the layout is signed.",
+    "Ventilation deserves a line of its own. A range hood should duct outdoors, not recirculate, and a large hood in a tight house may need make-up air; ask for its rating before the duct route is drawn."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "In Mansfield, about 27 miles southeast of Grafton, we completed white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash."
+ },
+ "faqs": [
+  {
+   "q": "Can the dining room wall come down?",
+   "a": "Usually, with a beam if it bears load. That takes a permit and, for longer spans, an engineer's sizing."
+  },
+  {
+   "q": "Will an induction range need a new panel?",
+   "a": "It might if the service is small. An electrician should load-check the panel before you choose appliances."
+  },
+  {
+   "q": "Do people live at home through it?",
+   "a": "Most do, with a makeshift kitchen in another room, a microwave and a utility sink, and dust barriers zipped across the doorways."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); MassGIS gas layer.",
+ "derived": {}
+}

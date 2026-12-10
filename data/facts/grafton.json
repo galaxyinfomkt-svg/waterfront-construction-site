@@ -297,6 +297,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Grafton Building Department. Since August 2020 the department takes residential, plumbing, gas and sheet metal permit applications through an online permitting system (OpenGov / ViewpointCloud portal graftonma.portal.opengov.com, which answered on 2026-12-10). Street address of the office not read on the town site (grafton-ma.gov refused the connection), so no address is given.",
+  "permitSource": "https://patch.com/massachusetts/grafton/line-permiting-available-town-grafton (Town of Grafton press release, 2020-08-10) ; https://graftonma.portal.opengov.com/",
+  "historicDistrictRule": "MACRIS via MassGIS lists the Grafton Common Historic District as a local historic district (it is also a National Register district). Name of the commission, bylaw text and whether paint colour is reviewed: not read.",
+  "historicSource": "MassGIS MHC inventory layer (measured block) ; https://npgallery.nps.gov/AssetDetail/NRIS/88000707",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -310,6 +317,7 @@
   "01",
   "03",
   "07",
+  "08",
   "10",
   "11",
   "12",
@@ -371,6 +379,7 @@
   "25035",
   "25040",
   "301.2",
-  "525300"
+  "525300",
+  "88000707"
  ]
 }

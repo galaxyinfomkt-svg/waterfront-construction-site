@@ -288,6 +288,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Ashland Inspection Services (Building Department), 2nd floor of Town Hall. The department page says all permitting is now done through OpenGov, via its Building Permit Portal. Town Hall street address (101 Main Street) is printed on the Planning Department's application form, not on the Inspection Services page.",
+  "permitSource": "https://ashlandmass.com/179/Inpsection-Services ; https://www.ashlandmass.com/DocumentCenter/View/13649/PB_APPLICATION_W_FEES-REV-1172024",
+  "demolitionDelay": "Town Code Chapter 125, demolition delay bylaw, adopted at the October 17, 2001 Annual Town Meeting (Art. 21): the Historical Commission decides whether a building in a demolition permit application is historically or architecturally significant. Amendments were proposed in 2022 and 2024; current delay length and age threshold not confirmed.",
+  "demolitionSource": "https://ecode360.com/12610021 ; https://www.ashlandmass.com/DocumentCenter/View/9794/ATM-2022-Final-Warrant-Book-with-FinCom-Recommendations",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -308,6 +315,7 @@
   "14",
   "15",
   "16",
+  "17",
   "20",
   "21",
   "22",
@@ -325,15 +333,19 @@
   "65",
   "70",
   "75",
+  "101",
   "109",
   "119",
   "120",
+  "125",
   "138",
   "158",
+  "179",
   "181",
   "212",
   "220",
   "313",
+  "360",
   "780",
   "801",
   "847",
@@ -343,8 +355,10 @@
   "1740",
   "1984",
   "1991",
+  "2001",
   "2013",
   "2020",
+  "2022",
   "2024",
   "2025",
   "2026",
@@ -352,12 +366,16 @@
   "4935",
   "7643",
   "8094",
+  "9794",
+  "13649",
   "25003",
   "25024",
   "25034",
   "25035",
   "25040",
   "301.2",
-  "611700"
+  "611700",
+  "1172024",
+  "12610021"
  ]
 }

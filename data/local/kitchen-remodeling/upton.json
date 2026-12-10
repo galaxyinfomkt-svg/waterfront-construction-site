@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "upton",
+ "meta": "Kitchen remodeling in Upton, MA: 18% of homes from before 1940, what old walls hold, gas lines and the trades and permits a new layout needs.",
+ "answer": "Waterfront Construction does kitchen remodels in Upton, MA, about 10 miles from our Northborough office. Nearly a fifth of the town's houses are from before 1940, and in those the kitchen walls often hold surprises. The steps of a kitchen job are explained on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What an older Upton kitchen hides",
+   "paragraphs": [
+    "Census figures date 18% of Upton homes to before 1940 and another 7% to the 1950s, so 26% of the town was built before 1960. Behind the cabinets of a kitchen that old there may be plaster on wood lath, wiring from several eras spliced together, and floors that were leveled with shims more than once.",
+    "Ask for the unknowns to be written as allowances, each with its own line: electrical updates found once walls open, subfloor repair, and plaster work where cabinets come off. That keeps the base price honest and comparable."
+   ]
+  },
+  {
+   "heading": "Gas, water and the trades",
+   "paragraphs": [
+    "About 31% of Upton homes have piped natural gas for heat, so a gas range on a street line is common here. Moving that range, or the sink, brings in licensed trades: a gas fitter or a plumber files the permit for that work, and an electrician files for any new circuits.",
+    "Replacing cabinets and counters in place needs no building permit. A new opening or a moved wall does, and a bearing wall needs a beam and a plan. Upton takes applications online; our [Upton page](/service-areas/upton) has the department."
+   ]
+  },
+  {
+   "heading": "Layout in a newer house",
+   "paragraphs": [
+    "Many Upton homes are from the 1980s through the 2000s, and their kitchens tend to have the room for an island but a dated layout. There, the remodel is more about moving the sink or range to work with the island than about structure."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "Our Mansfield project, about 22 miles southeast of Upton, is photographed complete. It has white cabinets in a shaker style, a waterfall island in dark veined stone, glass pendants over it and gray tile behind the counters."
+ },
+ "faqs": [
+  {
+   "q": "Does a new island need a permit?",
+   "a": "If it adds a sink or new circuits, the plumbing and electrical work does. Cabinets alone do not."
+  },
+  {
+   "q": "What is an allowance on an estimate?",
+   "a": "A set amount for work nobody can see yet, such as wiring behind a wall, billed on what is actually found."
+  },
+  {
+   "q": "Can a gas range be moved across the kitchen?",
+   "a": "Yes, by a licensed gas fitter with a permit."
+  }
+ ],
+ "sources": "Census ACS year-built and heating fuel tables; state permit rules."
+}

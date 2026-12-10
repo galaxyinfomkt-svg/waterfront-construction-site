@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "sterling",
+ "meta": "Home remodeling in Sterling, MA: opening walls, beams and posts, basement bedrooms with egress, and work in two- to four-family buildings.",
+ "answer": "Waterfront Construction takes on whole-house and multi-room remodels in Sterling, MA, about 10 miles from Northborough. Changing a layout touches structure, trades and permits at once, and the order of the work matters. Our [home remodeling page](/services/home-remodeling) describes the general process.",
+ "sections": [
+  {
+   "heading": "Buildings with more than one home",
+   "paragraphs": [
+    "Sterling's housing is mostly detached, but the Census also counts 107 homes in two-family buildings, 99 in buildings of three or four units and 123 in buildings of five or more. Remodeling one unit in a shared building involves the neighbors on the other side of the wall and often a condominium board.",
+    "Fire separation between units, shared plumbing stacks and sound between floors all have to be kept intact when walls move. Work touching common elements usually needs the association's sign-off before a permit is filed."
+   ]
+  },
+  {
+   "heading": "Walls and structure",
+   "paragraphs": [
+    "Removing a wall starts with knowing what it holds up. In a two-story colonial the center wall often carries the floor joists above, and taking it out means a beam sized for that load with posts carried down to proper footings.",
+    "Layout and wall changes need a building permit. New or relocated plumbing, gas and wiring need permits pulled by licensed trades, and those inspections happen before the walls are closed."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A finished basement is a common way to gain room in a detached Sterling house. If it will include a bedroom, the state code requires an emergency escape opening, either an egress window with a well or a door to the outside.",
+    "Deal with moisture before framing. Check the foundation for water after a spring thaw, use treated plates or a gasket where framing meets concrete, and keep insulation that can soak up water off the foundation walls. Sterling's online filing is described on our [Sterling page](/service-areas/sterling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Closest case study",
+  "text": "Our case studies do not include an interior remodel yet. The nearest in kind is the Lynnfield addition and exterior remodel, about 37 miles east, which shows structural framing and new openings but no interior layout work."
+ },
+ "faqs": [
+  {
+   "q": "Can I take a wall down before the remodel starts?",
+   "a": "Only after someone confirms it is not bearing, and wall changes need a permit."
+  },
+  {
+   "q": "Does a basement bedroom need a second way out?",
+   "a": "Yes. An emergency escape opening such as an egress window is required."
+  },
+  {
+   "q": "Do condo rules affect my remodel?",
+   "a": "In a building with shared walls the association may have to approve work on common elements."
+  }
+ ],
+ "sources": "Census ACS structure type table; IRC R310; state permit rules."
+}

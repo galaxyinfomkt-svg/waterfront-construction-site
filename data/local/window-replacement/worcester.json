@@ -1,0 +1,48 @@
+{
+ "service": "window-replacement",
+ "town": "worcester",
+ "meta": "Replacement windows in Worcester, MA: glass for electric and gas heat, old sash-weight frames, lead rules and Historical Commission review.",
+ "answer": "Nearly three in ten Worcester homes heat with electricity, 22,805 by the Census count, and in those the window glass shows up directly on the power bill. Waterfront Construction replaces windows across the city from our Northborough base, 9 miles away; the [window replacement page](/services/window-replacement) shows the options.",
+ "sections": [
+  {
+   "heading": "Heat source and glass",
+   "paragraphs": [
+    "Gas heats 51% of occupied homes in Worcester and electricity 29%. For an electric-heated unit, a lower U-factor trims every monthly bill, and a low-e coating keeps the room side of the glass warmer, which cuts the cold draft people feel sitting near it. Compare quotes on the NFRC label numbers rather than on names. The federal 25C credit no longer applies to windows installed after 2025."
+   ]
+  },
+  {
+   "heading": "Sash weights and old frames",
+   "paragraphs": [
+    "Three-quarters of the city's homes, 75%, were built before 1980, and many still have wood frames with weight pockets and pulleys. An insert window can go into a sound old frame; insulating the empty weight pockets while the sash is out stops a hidden draft. Where the sill has rotted or the outside casing is split, full-frame replacement is the honest fix.",
+    "In a pre-1978 house, every window replacement falls under the state's lead-safe work rules, regardless of size."
+   ]
+  },
+  {
+   "heading": "Historic review and permits",
+   "paragraphs": [
+    "Replacement windows need a building permit, applied for through the city's online system. On a building listed on the State or National Register, or inside a listed area, original windows count as a historic part, and the Historical Commission has to approve removing them; swapping windows that are already vinyl can be cleared with a Compliance Form.",
+    "In the four local districts a Certificate of Appropriateness applies, although the city has cleared rear windows not seen from the street through a Certificate of Non-Applicability. See the [Worcester page](/service-areas/worcester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in a documented job",
+  "text": "Our Lynnfield case study, 43 miles northeast, includes new black windows in a two-story addition and across the rewrapped second floor of the main house, three of them with arched tops."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace windows in my own unit of a three-decker?",
+   "a": "If you own the unit or the building, yes. In a condominium, check the association rules on style and color first."
+  },
+  {
+   "q": "Must windows in a district be true wood sash?",
+   "a": "Not necessarily. The city's own guidance mentions simulated divided-lite, aluminum-clad wood windows as a less costly option that keeps the look."
+  },
+  {
+   "q": "Do storm windows still make sense?",
+   "a": "On original wood sash worth saving, a tight storm window brings much of the benefit of a replacement."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; Worcester Historical Commission guidance, 2026."
+}

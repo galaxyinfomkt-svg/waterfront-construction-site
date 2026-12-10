@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "lancaster",
+ "meta": "Bathroom remodeling in Lancaster, MA: baths added to old houses, postwar bathrooms, drains, outdoor-vented fans, waterproofing and permits.",
+ "answer": "Lancaster bathroom remodels are handled from our Northborough office, about 10 miles south of town. Bathrooms there range from baths squeezed into farmhouses long after they were built to postwar baths with their original tile. Fixtures and finishes are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths added to old houses",
+   "paragraphs": [
+    "Many of Lancaster's oldest homes got indoor bathrooms decades after they were framed. That can mean a bath tucked under a roof slope, a drain run through a notched joist and floors that are not level. Before tiling, the floor framing is checked and stiffened, because tile cracks on a floor that bends.",
+    "A walk-in shower in a small old bath depends on where the drain can go and on a waterproof membrane over the whole wet area, not only the tile. Cement board or a foam backer board under that membrane gives tile a surface that will not rot."
+   ]
+  },
+  {
+   "heading": "Postwar baths",
+   "paragraphs": [
+    "Homes from the 1940s and 1950s, 16% of the town by Census count, often still have mortar-set tile and a steel or cast-iron tub. Taking that out is heavy work, and the wall behind may need new backing and insulation on an outside wall.",
+    "Small windows in a tub wall are common in baths of that age. A window inside a shower needs tempered glass and careful flashing, or it can be moved or closed in during the remodel."
+   ]
+  },
+  {
+   "heading": "Permits, fans and outlets",
+   "paragraphs": [
+    "Tiling over the existing layout is permit-free. Relocating the toilet, shower or sink drain needs a plumbing permit from a licensed plumber. The exhaust fan has to discharge outdoors and each receptacle needs GFCI protection. Contacts for the building office are on our [Lancaster page](/service-areas/lancaster).",
+    "In a house from before 1978, tearing out painted plaster can pass the 6 square foot lead threshold for one room."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Several bathroom remodels with unpublished towns make up our bath photos: tiled walk-ins, two neo-angle glass enclosures, a tub-shower with a hinged glass panel and frameless glass throughout."
+ },
+ "faqs": [
+  {
+   "q": "Can a half bath go on the first floor?",
+   "a": "If a drain and vent can reach the spot, yes, with a plumbing permit."
+  },
+  {
+   "q": "Do I need a fan if the bath has a window?",
+   "a": "Yes. The rule calls for a fan that vents directly outdoors."
+  },
+  {
+   "q": "Can heated floors go under tile?",
+   "a": "Yes. An electric mat needs its own circuit, wired by an electrician under a permit."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); MA plumbing code; NEC GFCI rule; 454 CMR 22.00.",
+ "derived": {
+  "16": "9+7"
+ }
+}

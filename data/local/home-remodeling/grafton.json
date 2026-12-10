@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "grafton",
+ "meta": "Home remodeling in Grafton, MA: opening up 1970s layouts, basement bedrooms and egress, condo board approvals, permits by trade.",
+ "answer": "The typical Grafton house dates from 1977, a generation of raised ranches and garrisons with closed rooms and bare basements that owners now want opened or finished. Waterfront Construction takes on those layout changes across town, about 8 miles south of Northborough. The full scope of a remodel is on our [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Working with 1970s floor plans",
+   "paragraphs": [
+    "Census figures put 14% of Grafton homes in the 1970s and give 1977 as the median year built. Houses of that period often carry a bearing wall down the centre, so joining kitchen and living room calls for a beam with posts that carry the load down to the footing.",
+    "Moving walls takes a building permit, and relocated plumbing, gas or wiring takes permits from licensed trades. A sketch showing the beam, its posts and where they land belongs with any serious estimate.",
+    "Before demolition in a house of that age, test suspect materials. Floor tile, its mastic and textured ceilings from before the 1980s can contain asbestos, and a lab result costs far less than a cleanup."
+   ]
+  },
+  {
+   "heading": "Finishing the lower level",
+   "paragraphs": [
+    "A finished basement adds room without touching the lot lines. Any bedroom down there must have an emergency escape opening, a window or door sized and placed to code, and the foundation walls need a moisture strategy before studs go up."
+   ]
+  },
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "Grafton counts 930 homes in buildings with five or more units. Interior work in one of those usually requires the association's written approval, proof of coverage for the board and limits on hours and use of shared halls. Get those rules in writing first. Permit filing in town is on our [Grafton page](/service-areas/grafton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Interior work we have shown",
+  "text": "No whole-house remodel is published yet. The closest interior job is a kitchen in Mansfield, about 27 miles southeast, with shaker cabinets and a waterfall island; it does not show layout changes."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if a wall carries load?",
+   "a": "Joists resting on it, a wall stacked above or a beam beneath are clues. Have it confirmed before anything is cut."
+  },
+  {
+   "q": "Can the work be phased over two years?",
+   "a": "Yes, if the order is set so finished rooms are not reopened later for wires or pipes."
+  },
+  {
+   "q": "Does a basement rec room need a permit?",
+   "a": "Yes, for framing, wiring and plumbing, plus any egress opening for a bedroom. Inspections happen before insulation and drywall close the walls, so plan the schedule around them."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024, B25035); IRC R310.",
+ "derived": {}
+}

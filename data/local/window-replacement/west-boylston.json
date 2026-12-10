@@ -1,0 +1,46 @@
+{
+ "service": "window-replacement",
+ "town": "west-boylston",
+ "meta": "Window replacement in West Boylston, MA: oil, gas and propane heat, lead-safe sash removal in older homes, insert or full frame.",
+ "answer": "Over a third of West Boylston households heat with fuel oil and a few more with propane, so every leaky sash in town has a delivery bill attached to it. Waterfront Construction puts in new windows across West Boylston, roughly 8 miles northwest of Northborough. Pocket inserts and tear-outs are compared in our [window guide](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "How the town keeps warm",
+   "paragraphs": [
+    "Census heating data for 2,982 occupied homes: 1,254 use piped gas, which is 42%; 1,061 use fuel oil, 36%; 401 use electricity, 13%; and 192 burn bottled gas such as propane, 6%. Sixty more rely on wood.",
+    "Oil and propane are delivered fuels whose price swings with the market, so for the 42% of homes on one of the two, better glass tends to earn its cost back sooner. Low-e coated, argon-filled double panes make a reasonable minimum, and a triple-pane price is worth getting for the coldest elevations. Foam and tape in the gap around each frame count for nearly as much as the glazing does.",
+    "Two quotes can only be compared fairly on the rated numbers printed on each unit's label: how fast heat escapes, and how much of the sun's warmth comes through."
+   ]
+  },
+  {
+   "heading": "Postwar and older openings",
+   "paragraphs": [
+    "In West Boylston, 67% of homes were built before 1980. For any house older than 1978, state rules handle each sash removal as lead work, no matter how small the room, since prying out stops and parting beads cracks old paint. Plastic containment, a HEPA vacuum and sealed bags for the debris belong in the price.",
+    "Openings that are square with solid sills take a pocket insert and keep the inside trim. Rot, racked frames or stains on the wall below call for removal down to the studs and new flashing. A state permit is required for this work; the town's office and online system are on our [West Boylston town page](/service-areas/west-boylston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Units in our photos",
+  "text": "In Lynnfield, around 39 miles east, we set black windows, three of them arch-topped, into a fresh addition and along a re-wrapped second story."
+ },
+ "faqs": [
+  {
+   "q": "How much will new windows save on oil?",
+   "a": "That depends on how loose the old ones were and how carefully the new ones are sealed in; the frame gap is often the bigger leak."
+  },
+  {
+   "q": "Do aluminum storms stay on?",
+   "a": "Usually they come off. Over modern double glazing they add little and can trap water on the new sill."
+  },
+  {
+   "q": "Can the inside casing stay?",
+   "a": "With a pocket insert, generally yes. Full tear-outs often mean new casing on one side."
+  }
+ ],
+ "sources": "Census heating fuel and year built tables; lead-safe rule.",
+ "derived": {
+  "42": "36+6"
+ }
+}

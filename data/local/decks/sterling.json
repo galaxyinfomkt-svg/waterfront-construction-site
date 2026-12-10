@@ -1,0 +1,48 @@
+{
+ "service": "decks",
+ "town": "sterling",
+ "meta": "Decks in Sterling, MA: 136 frost nights a year, a 50 psf ground snow load, footings below frost and wetland review near water. Free estimate.",
+ "answer": "New decks and replacement decks in Sterling, MA, are part of what Waterfront Construction does, roughly 10 miles northwest of Northborough. Sterling runs cold, and a deck here is judged by how it comes through a winter rather than by its first summer. Decking and railing choices are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "The cold, in numbers",
+   "paragraphs": [
+    "Climate normals for 1991-2020 at the town center count roughly 136 nights each year at or below freezing, ranging from 116 to 160 depending on the year. Around 34 days never rise above freezing, and about 5 nights drop to zero or lower. Precipitation totals roughly 47 inches.",
+    "All that freezing and thawing lifts anything set shallow in the ground. Footings have to reach below frost depth and bear on undisturbed soil, and posts belong on brackets above the concrete so their end grain does not draw up water."
+   ]
+  },
+  {
+   "heading": "Snow on the frame",
+   "paragraphs": [
+    "The state code table gives Sterling a ground snow load of 50 pounds per square foot, and 35 for a flat roof. Snow drifts against the house and slides off the roof onto whatever is below, so joist size, spacing and beam span should be picked for that load. A deck under a long eave may call for closer joists or a heavier beam than the same deck in open yard."
+   ]
+  },
+  {
+   "heading": "Ledger, wetlands and the permit",
+   "paragraphs": [
+    "A deck fastened to the house is permitted work, and Sterling accepts that application online. Through-bolts or structural screws should tie the ledger into solid framing, and a flashing tucked under the cladding above should shed water over the joint.",
+    "On a lot near a brook, pond or marsh, digging close to the resource area may need the Conservation Commission to review it first under state rules. Raise that early. The town offices are listed on our [Sterling page](/service-areas/sterling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we photographed",
+  "text": "Photos of the deck we framed around a backyard pool in Salem, NH, roughly 37 miles northeast, follow it from bare treated joists to finished gray boards, white rails and black balusters."
+ },
+ "faqs": [
+  {
+   "q": "How deep do the footings go?",
+   "a": "Below frost depth, on undisturbed soil. The building inspector looks at the holes before concrete is placed."
+  },
+  {
+   "q": "Does composite hold up in this cold?",
+   "a": "Composite boards do not check or split from freeze cycles the way wood can, but the frame under them is still treated lumber and still needs water kept off its tops."
+  },
+  {
+   "q": "My yard backs onto a wet area. Who do I ask?",
+   "a": "Start with the Sterling Conservation Commission before anyone digs."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; 780 CMR snow table; 310 CMR 10.02."
+}

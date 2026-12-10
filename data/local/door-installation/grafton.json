@@ -1,0 +1,45 @@
+{
+ "service": "door-installation",
+ "town": "grafton",
+ "meta": "Door installation in Grafton, MA: entry and patio doors on townhouses and older homes, sill pans, swing direction, the permit question.",
+ "answer": "A large group of Grafton households live in townhouse-style attached units, where the front door opens onto a narrow stoop or a landing shared with neighbours. Waterfront Construction fits entry, storm and patio doors throughout town, about 8 miles south of Northborough. Door styles and materials are compared in our [doors section](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Townhouse entries",
+   "paragraphs": [
+    "Census figures show 1,178 single-family attached homes in Grafton, separate from the detached houses and the multi-family buildings. In those units the door is often recessed under an overhang or set over a landing that two households share.",
+    "On a cramped landing an outswing slab can push someone off the top step, and adding a storm door means two swings competing for the same space. Read the association rules first. Many fix door style and color for an entire row and want written sign-off before anything is ordered."
+   ]
+  },
+  {
+   "heading": "Where water gets in",
+   "paragraphs": [
+    "Rot around an entry nearly always begins under the threshold, where runoff from the slab collects. A sloped pan beneath the new sill, sides taped into the house wrap and a threshold tall enough to hold back drifted snow solve most of it.",
+    "On the stormy side of a house, a slider with a deep track tends to shed rain better than a hinged door facing into the weather. Settle the handing before ordering: which side the hinges go on and which way it opens.",
+    "Where a patio door lets out onto a deck, the sill pan has to drain outward over the deck's ledger flashing, never back toward the rim joist. Getting that lap right is what keeps the floor framing dry below the door.",
+    "Same-size replacements leave the permit decision to the local inspector under the state table, while cutting a wider opening is structural work that always needs one. Grafton's portal is linked from our [Grafton overview](/service-areas/grafton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors on a finished house",
+  "text": "In Lynnfield, roughly 40 miles northeast, our exterior remodel included new doors framed into a two-story addition plus a front porch."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel at the front?",
+   "a": "Fiberglass shrugs off dents and will not rust along the bottom; steel is cheaper and rigid. Either seals far better than a warped wood slab."
+  },
+  {
+   "q": "Will the association allow a storm door?",
+   "a": "Often, if the landing leaves room for it to open. Ask for the approved model list."
+  },
+  {
+   "q": "Is lead an issue for a door swap?",
+   "a": "Only when the painted area disturbed passes the state thresholds, which one door often does not."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024); 780 CMR.",
+ "derived": {}
+}

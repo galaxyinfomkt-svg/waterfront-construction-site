@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "sterling",
+ "meta": "Interior painting in Sterling, MA: wood-stove soot, plaster in older rooms, lead-safe rules above 6 square feet per room, rental turnovers.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Sterling homes, about 10 miles from our Northborough office. Indoor work in a lived-in house is mostly prep and protecting what stays in the room. The general process is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Wood heat leaves a film",
+   "paragraphs": [
+    "The Census counts 179 Sterling homes heated mainly by wood. Stoves and fireplaces leave a fine layer of soot on ceilings and upper walls, and paint rolled over it can peel or let stains bleed through.",
+    "Washing with a degreasing cleaner and priming with a stain-blocking primer before the finish coat is what lets the new color hold. The same treatment suits kitchens near the range and rooms where someone smoked."
+   ]
+  },
+  {
+   "heading": "Plaster and lead",
+   "paragraphs": [
+    "Houses from before 1940, 13% of Sterling's stock, often have plaster walls rather than drywall. Plaster takes paint well once cracks are opened, taped and skimmed; a quick fill tends to crack again along the same line.",
+    "In any house built before 1978, scraping or sanding more than 6 square feet of painted surface in a room falls under the Massachusetts lead-safe rules. Window casings, doors and baseboards are where the oldest coats usually sit, so the trim is where that limit is reached first. Ask how dust will be contained and how the room will be cleaned before furniture comes back."
+   ]
+  },
+  {
+   "heading": "Renters and occupied homes",
+   "paragraphs": [
+    "About 14% of Sterling homes are rented. Between tenants, an empty unit lets walls, ceilings and trim be done in one pass. In an occupied house, rooms are done in sequence, with furniture moved, covered and put back.",
+    "Ceilings in older rooms are often the hardest surface in the house. Hairline cracks, earlier water stains and flaking calcimine paint on old plaster ceilings all need attention before a new roller coat, and stains need a stain-blocking primer or they come back through the finish.",
+    "Painting needs no building permit. Other town details are on our [Sterling page](/service-areas/sterling)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over wood-stove soot?",
+   "a": "Not directly. The surface is cleaned and primed with a stain blocker first."
+  },
+  {
+   "q": "Is my old trim a lead risk?",
+   "a": "In a house built before 1978, treat it as one until tested, and expect lead-safe methods if more than 6 square feet per room is disturbed."
+  },
+  {
+   "q": "Can a rental be painted between tenants?",
+   "a": "Yes, and an empty unit is the easiest time to do every room at once."
+  }
+ ],
+ "sources": "Census ACS heating fuel, tenure and year-built tables; 454 CMR 22.00."
+}

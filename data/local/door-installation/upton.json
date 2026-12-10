@@ -1,0 +1,48 @@
+{
+ "service": "door-installation",
+ "town": "upton",
+ "meta": "Door installation in Upton, MA: entry and patio doors on two-family houses and townhomes, sills, thresholds, and whether a permit is needed.",
+ "answer": "Waterfront Construction replaces front, back and sliding doors for Upton, MA homeowners, a short drive south of our Northborough office. Most of a door's life is decided at the bottom, where the sill meets weather, and Upton's two-family houses add a second set of doors to think about. For door styles and how an install runs, see the [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Two-family houses and townhomes",
+   "paragraphs": [
+    "The Census finds 142 Upton homes in two-family buildings and 138 attached single-family units such as townhouses. In a two-family house the doors often come in pairs: a front entry for each unit, a back stair door, and sometimes a shared hall door that needs to latch and seal in both directions.",
+    "Replacing a pair together keeps the look consistent, and in a building where one owner lives upstairs and rents downstairs, the work can be planned around the tenant. In a townhome community, check the association rules on style and color before anything is ordered."
+   ]
+  },
+  {
+   "heading": "Sill, swing and weather side",
+   "paragraphs": [
+    "Water does the damage at a door. An exposed entry on the weather side of the house benefits from a deeper overhang or a storm door, and the sill needs a sloped pan flashing under it so any water that gets past the threshold drains out rather than into the floor framing.",
+    "Swing direction matters in tight entries. An inswing door is common, but an outswing patio door seals tighter against wind because pressure pushes it into the weatherstrip. Where a slider opens onto a deck, keep its sill a step up from the boards so drifted snow stays below it."
+   ]
+  },
+  {
+   "heading": "Permit question",
+   "paragraphs": [
+    "Massachusetts does not settle the permit question for door swaps; in Upton the Building Commissioner in Code Enforcement does, and our [Upton page](/service-areas/upton) gives the address. Door jobs on houses older than 1978 come under the lead-safe regime only when the disturbed paint exceeds the state's size limits."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "The project tagged for doors",
+  "text": "Door work appears in only one of our case studies, a remodel in Lynnfield roughly 38 miles northeast. The photographs there feature the new wing, its windows, a porch and pale cladding, not a close-up of a door going in."
+ },
+ "faqs": [
+  {
+   "q": "Should both units' doors be replaced at once?",
+   "a": "It is not required, but doing them together keeps the house looking consistent and saves a second setup."
+  },
+  {
+   "q": "Inswing or outswing for a patio door?",
+   "a": "Outswing seals tighter against wind; inswing is more common and easier with a screen. It depends on the space."
+  },
+  {
+   "q": "Is a permit needed for a new front door in Upton?",
+   "a": "That is the Building Commissioner's call, so contact Code Enforcement before work begins."
+  }
+ ],
+ "sources": "Census ACS structure type table; state permit table; 454 CMR 22.00."
+}

@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "ashland",
+ "meta": "Ashland, MA home projects from our Northborough office 10 miles away: OpenGov permits at Town Hall, the Chapter 125 demolition delay and housing data.",
+ "answer": "From our shop at 44 Bearfoot Road, Ashland is about 10 miles to the southeast, just past Framingham and Hopkinton. Waterfront Construction handles inside and outside projects for Ashland homeowners; each begins with a walk through the house and ends in a written estimate split into separate lines.",
+ "sections": [
+  {
+   "heading": "What the Census says about Ashland homes",
+   "paragraphs": [
+    "Ashland has 8,094 homes in the latest Census count, and 75% are occupied by their owners. The median year built is 1984, later than in older mill towns, because the 1980s, 1990s and 2000s together added 48% of what stands today. Detached and attached single-family houses make up 56% of the total; the rest is a mix of townhouses, two- to four-family buildings and larger complexes.",
+    "The median home value is $611,700, and Eversource provides both electricity and gas."
+   ]
+  },
+  {
+   "heading": "Energy code: specialized since 2025",
+   "paragraphs": [
+    "Ashland took the state's stretch energy code in 2013 and moved to the specialized code on January 1, 2025. Repairs and replacements are not redesigned because of that, but plans for a new house or a large addition are checked against the specialized version's tighter targets."
+   ]
+  },
+  {
+   "heading": "Permits on the second floor of Town Hall",
+   "paragraphs": [
+    "Ashland's Inspection Services office, which issues building permits, is on the second floor of Town Hall. The department now takes every application through OpenGov, on its online Building Permit Portal, and staff answer questions in person or by phone.",
+    "Plumbing, gas and electrical work is permitted to the Massachusetts-licensed trade doing it, so a kitchen or bath can carry three or four permits besides the building one."
+   ]
+  },
+  {
+   "heading": "Older buildings and Chapter 125",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory lists 220 Ashland buildings; 15 are dated before 1800 and the oldest to 1740. Colonial Revival is the style recorded most. Ashland has not created a local historic district, which leaves exterior paint, siding and windows outside any commission's review.",
+    "Tearing a building down is treated differently. Under Chapter 125, the bylaw Town Meeting adopted in 2001, an application to demolish goes to the Historical Commission for a ruling on significance. The text has been revisited since, so confirm today's delay with Inspection Services before planning to remove an old barn or ell."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest work in photos",
+  "text": "We have not yet posted an Ashland project. Our nearest photographed one is a front porch addition in Needham, about 12 miles east, shown from excavation through roof framing."
+ },
+ "faqs": [
+  {
+   "q": "How far is Ashland from your office?",
+   "a": "About 10 miles in a straight line, to the southeast of Northborough."
+  },
+  {
+   "q": "Which nearby towns are on your list?",
+   "a": "Framingham at 3 miles, Hopkinton and Southborough at 4, Holliston and Sherborn at 5, Natick at 6, Marlborough at 7 and Westborough at 8."
+  },
+  {
+   "q": "Do I need permission to repaint the outside of an old Ashland house?",
+   "a": "Painting needs no building permit, and with no local district in town nobody reviews colour. Lead-safe rules still cover a pre-1978 house."
+  }
+ ],
+ "sources": "Ashland Inspection Services and Town Code ch. 125; Census ACS 2020-24; MHC inventory; DOER; MassGIS.",
+ "derived": {
+  "48": "20+13+15"
+ }
+}

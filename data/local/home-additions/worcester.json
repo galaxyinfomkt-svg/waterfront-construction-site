@@ -1,0 +1,48 @@
+{
+ "service": "home-additions",
+ "town": "worcester",
+ "meta": "Home additions in Worcester, MA: setbacks on city lots, the ADU rule, the specialized energy code, snow load and historic review. Free estimate.",
+ "answer": "The energy rules for an addition in Worcester follow the code the city has adopted, and it moved to the state's specialized energy code on July 1, 2024. Waterfront Construction builds additions in the city from our Northborough office, 9 miles northeast; the [home additions page](/services/home-additions) lays out the process.",
+ "sections": [
+  {
+   "heading": "Lots and setbacks",
+   "paragraphs": [
+    "Only 27,107 of the city's homes are detached houses, and many sit close to their neighbors. An addition needs a building permit and must meet zoning setbacks, so a survey of the lot comes before the design. Going up, with a second-floor addition or a dormer over the existing footprint, can add space where the lot cannot grow.",
+    "A dense street also leaves little room to work. Plan where the dumpster and lumber will sit, and ask whether a street or sidewalk permit is needed for them."
+   ]
+  },
+  {
+   "heading": "ADU and bedrooms",
+   "paragraphs": [
+    "Since February 2, 2025, a single-family lot may have one accessory dwelling unit by right, no larger than 900 square feet or half the main house, whichever is smaller. Where a property relies on septic, a new bedroom needs Board of Health review under Title 5; on city sewer that step falls away. An accessory unit can also be carved out of an existing attic, basement or garage instead of new construction."
+   ]
+  },
+  {
+   "heading": "Snow load and historic houses",
+   "paragraphs": [
+    "A new roof has to carry the 50 psf ground snow load the state assigns to Worcester, and where the addition meets a taller roof, drifting adds more. On a building listed on the State or National Register, or inside a listed area, removing an exterior wall to connect the addition counts as partial demolition and needs Historical Commission approval first.",
+    "The [Worcester page](/service-areas/worcester) has the commission and permit details."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition in progress",
+  "text": "Our winter framing videos from Lynnfield, about 43 miles northeast, show an addition going up: green ZIP System sheathing on the new walls above a gray-sided first floor, with roof framing and red sheathing under way."
+ },
+ "faqs": [
+  {
+   "q": "Is building up cheaper than building out?",
+   "a": "Not always. Going up saves foundation work, but the existing walls and footings must be checked for the new load."
+  },
+  {
+   "q": "Will the addition match my siding?",
+   "a": "Matching profile and color is part of the design. On an older house with painted wood, new clapboard can be painted to match."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "A designer or architect prepares the permit drawings, and an engineer sizes beams and footings where needed."
+  }
+ ],
+ "sources": "DOER energy code list; Census ACS 2020-24 (B25024); 780 CMR; 310 CMR 15.000; Worcester demolition ordinance."
+}

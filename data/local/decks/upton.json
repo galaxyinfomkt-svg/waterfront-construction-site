@@ -1,0 +1,48 @@
+{
+ "service": "decks",
+ "town": "upton",
+ "meta": "Decks in Upton, MA: about 136 frost nights and 49 inches of precipitation a year, a 40 psf ground snow load, footings, ledgers and wetlands.",
+ "answer": "Waterfront Construction designs and builds decks in Upton, about 10 miles south of our Northborough base. Upton winters bring a lot of freezing and a lot of water, so the parts nobody sees, the footings, ledger and drainage, decide how long a deck lasts. Our [decks page](/services/decks) compares boards and rails.",
+ "sections": [
+  {
+   "heading": "Upton's freeze and rain",
+   "paragraphs": [
+    "For the town center, the NOAA climate normals show around 136 frost nights in a typical year, anywhere from 118 to 155. Roughly 27 days stay below freezing all day, about 5 nights reach zero or colder, and precipitation adds up to about 49 inches.",
+    "Wet wood that freezes and thaws repeatedly checks and rots. Joist tape on the tops of joists and beams, gaps between boards, and stair stringers kept off the ground on a pad all help water leave the frame. Footings belong below the frost line on undisturbed soil."
+   ]
+  },
+  {
+   "heading": "Snow load",
+   "paragraphs": [
+    "Upton's figures in the state code table are 40 pounds per square foot of ground snow and 35 for flat roofs. A deck takes that load in winter and often more where snow is shoveled off a walkway onto it or slides from a roof above, and the joist and beam sizes on the permit drawing should reflect it."
+   ]
+  },
+  {
+   "heading": "Attaching to the house, wetlands, permit",
+   "paragraphs": [
+    "Where an old deck meets the house is the usual weak link. The ledger should be bolted into the rim joist through the sheathing, never nailed through siding alone, with a metal or membrane flashing above it.",
+    "A deck tied to the house is permitted work, applied for online with Upton's Code Enforcement Department. A yard that slopes toward a stream, pond or wet meadow can bring in Upton's Conservation Commission for a wetlands review ahead of digging. Town details are on our [Upton page](/service-areas/upton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "One of our decks",
+  "text": "We built a deck around an above-ground pool in Salem, NH, about 47 miles northeast of Upton. Its photos show the treated frame first, then gray boards with a contrasting border, white rails and black balusters."
+ },
+ "faqs": [
+  {
+   "q": "Can an old deck be resurfaced instead of rebuilt?",
+   "a": "Only if the frame, ledger and footings are sound. New boards on a tired frame just hide the problem."
+  },
+  {
+   "q": "Does a freestanding deck need a permit?",
+   "a": "Ask the Building Commissioner. Attached decks always do."
+  },
+  {
+   "q": "What does joist tape do?",
+   "a": "It covers the top of each joist so water sitting under the boards cannot soak into the wood."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; 780 CMR snow table; 310 CMR 10.02."
+}

@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "west-boylston",
+ "meta": "Home remodeling in West Boylston, MA: opening up 1960s floor plans, basement bedrooms, condo rules and electric service upgrades.",
+ "answer": "The median West Boylston house was built in 1967, and many owners now want to open its closed rooms, finish the basement or update a dated layout throughout. Waterfront Construction handles those whole-house changes in West Boylston, about 8 miles northwest of our office. The range of remodel work is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Ranches and splits",
+   "paragraphs": [
+    "Ranches and split-levels of the 1960s often have a bearing wall along the middle of the house. Opening the kitchen to the living area means a beam, posts and a footing below them, drawn and permitted before work starts.",
+    "Layout and wall changes need a building permit, and moving plumbing, gas or wiring needs permits from licensed trades. Electric service in town comes from the West Boylston Municipal Lighting Plant, so if a remodel adds circuits or a heat pump, a service upgrade is coordinated with them."
+   ]
+  },
+  {
+   "heading": "Basements and egress",
+   "paragraphs": [
+    "A finished basement adds living space without new foundation. A bedroom there needs an emergency escape opening sized to code, and walls need a plan for moisture before framing. Split-levels often have a lower level partly above grade, which makes a code-compliant window easier to fit.",
+    "Basement work in older houses also turns up the oil tank, the old boiler and exposed duct runs. Deciding early whether those stay, move or go keeps the ceiling height and layout from being settled twice."
+   ]
+  },
+  {
+   "heading": "Condos and apartments",
+   "paragraphs": [
+    "The Census counts 342 homes in buildings of five or more units in West Boylston. Work inside a unit there usually needs written association approval and follows building rules on hours and common areas. Get those rules before pricing, and ask whether the association needs a floor plan or the contractor's registration on file. Permit details are on our [West Boylston page](/service-areas/west-boylston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Interior work we have shown",
+  "text": "We have not published a whole-house remodel. The closest interior job is a Mansfield kitchen, about 37 miles southeast; it does not show wall or layout changes."
+ },
+ "faqs": [
+  {
+   "q": "Which wall can come out?",
+   "a": "Any wall can, but a bearing wall needs a beam sized for its load. Find out which kind it is before planning around it."
+  },
+  {
+   "q": "Can a garage become living space?",
+   "a": "Yes, with insulation, a raised or insulated floor, heat and a building permit."
+  },
+  {
+   "q": "Should old materials be tested first?",
+   "a": "Floor tile, mastic and some ceiling finishes from before the 1980s can contain asbestos; test before demolition."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024, B25035); MassGIS; IRC R310.",
+ "derived": {}
+}

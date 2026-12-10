@@ -1,0 +1,54 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "upton",
+ "meta": "Bathroom remodeling in Upton, MA: 1970s and 1980s baths, rot under old tile, waterproofing, exhaust venting, GFCI and plumbing permits.",
+ "answer": "In Upton, MA, Waterfront Construction remodels bathrooms from small powder rooms to full baths, about 10 miles south of our Northborough office. A large group of houses from the 1970s and 1980s has original baths that now need more than new tile. The general steps are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths from the 1970s and 1980s",
+   "paragraphs": [
+    "The Census places 12% of Upton's homes in the 1970s and 15% in the 1980s. Tile set over drywall or a mortar bed without a waterproof layer was common then, and decades of showers can soften the wall behind it and the subfloor at the tub edge.",
+    "Demolition shows how far water traveled. A sound remodel replaces wet framing and sheathing, then puts a continuous waterproof membrane behind new tile, with the shower pan sloped to the drain."
+   ]
+  },
+  {
+   "heading": "Air and electricity",
+   "paragraphs": [
+    "Under the state rules the exhaust fan has to discharge to the outdoors, not into an attic or a soffit, and every bathroom receptacle needs GFCI protection. Older baths often have a fan ducted only into the attic and one outlet without protection, so both are usually part of the work.",
+    "A fan on a humidity sensor or a timer runs long enough after a shower to clear the room, which protects new paint and grout. In a windowless powder room it is the only fresh air the room gets."
+   ]
+  },
+  {
+   "heading": "Small rooms",
+   "paragraphs": [
+    "Many older Upton baths are tight. A curbless shower, a wall-hung vanity or a pocket door can free floor space, but each has a cost: a curbless floor needs the joists recessed or the floor built up, and a pocket door needs a wall with no pipes or wires in it."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "Retiling in place involves no building permit. When the toilet, shower or vanity drain moves, a licensed plumber files for a plumbing permit, and moving a wall means a building permit from Upton's Code Enforcement Department, which accepts applications online. See our [Upton page](/service-areas/upton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Photos from our bathrooms",
+  "text": "Our bathroom collection shows several finished rooms with tiled showers and frameless glass. The towns are not named for those jobs, so none of them should be read as an Upton project."
+ },
+ "faqs": [
+  {
+   "q": "Can new tile go over the old tile?",
+   "a": "Sometimes on a dry floor, but in a shower the old wall needs to be checked for water damage first."
+  },
+  {
+   "q": "Is a humidity-sensing fan worth it?",
+   "a": "It keeps running until the room is dry, which matters in a small bath without a window."
+  },
+  {
+   "q": "Will I need a plumbing permit?",
+   "a": "Only if a drain or supply line moves. Replacing fixtures in place usually does not."
+  }
+ ],
+ "sources": "Census year-built table; state plumbing and electrical rules."
+}

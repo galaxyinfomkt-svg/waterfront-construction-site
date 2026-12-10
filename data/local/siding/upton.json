@@ -1,0 +1,52 @@
+{
+ "service": "siding",
+ "town": "upton",
+ "meta": "Siding in Upton, MA: a 119 mph design wind, a third of homes from the 1990s and 2000s, older clapboard in the center, permit filed online.",
+ "answer": "Waterfront Construction replaces siding on Upton houses, about 10 miles south of our Northborough base. A third of the town was built in the 1990s and 2000s, and those walls are now reaching the age where cladding and flashing show their weak spots. Siding materials and our process are on the [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Walls from the 1990s and 2000s",
+   "paragraphs": [
+    "Census figures place 17% of Upton's homes in the 1990s and 16% in the 2000s, 33% together. Those houses were mostly built with OSB sheathing, and builder-grade vinyl was the common cladding of that era.",
+    "Two decades or more of winters show up in specific places: faded and brittle panels on the south and west faces, loose J-channel around windows, and stains under the kickout at a roof-to-wall joint where the flashing was skipped. OSB that has been wet soft at those spots needs to be cut out and replaced before new siding goes on.",
+    "A full re-side is the moment to install a proper water-resistive barrier with taped seams, kickout flashing at every roof edge that meets a wall, and new trim at openings."
+   ]
+  },
+  {
+   "heading": "Wind exposure",
+   "paragraphs": [
+    "The state building code sets Upton's design wind speed at 119 mph. The town center is lower than much of the region, at about 299 feet, but a house on an open ridge or at the edge of a field still takes gusts directly. Choose a panel rated for that speed and fasten it at the spacing its maker specifies."
+   ]
+  },
+  {
+   "heading": "The older center, lead and permits",
+   "paragraphs": [
+    "Upton also has houses from before 1940 with wood clapboard under later layers. On any home built before 1978, taking off more than 20 square feet of painted siding or trim triggers the state's lead-safe work rules.",
+    "Re-siding requires a building permit, which Upton's Code Enforcement Department accepts online. Office details are on our [Upton page](/service-areas/upton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding we have photographed",
+  "text": "In Lynnfield, about 38 miles northeast of Upton, our photos show an addition wrapped in ZIP System panels and then clad in white siding alongside the main house. That is new construction, not a re-side of an older wall."
+ },
+ "faqs": [
+  {
+   "q": "Should 1990s vinyl be replaced or repaired?",
+   "a": "Isolated cracked panels can be swapped, but faded, brittle siding across a whole wall is usually past matching. Replacing it also lets the flashing be corrected."
+  },
+  {
+   "q": "What is a kickout flashing?",
+   "a": "A small diverter where a roof edge meets a wall. Without it, roof water runs behind the siding."
+  },
+  {
+   "q": "Who issues the siding permit in Upton?",
+   "a": "The Code Enforcement Department at Town Hall, which takes applications online."
+  }
+ ],
+ "sources": "Census year-built table; 780 CMR wind table; USGS elevation; 454 CMR 22.00.",
+ "derived": {
+  "33": "17+16"
+ }
+}

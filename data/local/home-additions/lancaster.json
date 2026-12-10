@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "lancaster",
+ "meta": "Home additions in Lancaster, MA: zoning setbacks, Title 5 for an added bedroom, the stretch energy code, by-right ADUs and matching old houses.",
+ "answer": "Waterfront Construction builds additions in Lancaster, 10 miles north of our Northborough office. Since 82% of Lancaster's homes are single-family houses, many lots fall in zones where the state's by-right accessory unit applies, and on septic the system decides how many bedrooms can be added. The steps are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Septic and bedrooms",
+   "paragraphs": [
+    "Where a Lancaster house uses a septic system, adding a bedroom triggers a Title 5 review (310 CMR 15.000) by the local health board, because the system is sized by bedroom count. That review comes before the building permit, so it is the first call when an addition includes a bedroom.",
+    "Setbacks set how close the addition can come to a lot line. In Lancaster the Building Inspector also enforces the zoning bylaw, and applications for both go in through PermitPro."
+   ]
+  },
+  {
+   "heading": "Accessory units",
+   "paragraphs": [
+    "A 2025 state law, in effect since February 2, 2025, permits one accessory dwelling unit without a special permit in single-family zones. The unit may not exceed 900 square feet or half of the main house, if that is smaller. A detached house on a wide lot can take one as a wing or over a garage.",
+    "Owners planning a home office or room for a parent can weigh an accessory unit against a plain addition, since the rules and the cost differ."
+   ]
+  },
+  {
+   "heading": "Energy code and old houses",
+   "paragraphs": [
+    "Lancaster has been on the stretch energy code since January 1, 2011 and has not adopted the specialized version, so a new wing is designed to stretch-code insulation and air-sealing targets.",
+    "On a Federal or Greek Revival house, keeping the roof pitch, cornice and window proportions of the old block makes an addition read as part of the house. Town contacts are on our [Lancaster page](/service-areas/lancaster)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Additions in our photos",
+  "text": "The closest addition in our photos is a covered front porch in Needham, about 25 miles southeast of Lancaster, shown from the new foundation to the porch roof framing. Two Lynnfield jobs, about 32 miles east, show a two-story addition framed and sheathed in ZIP System panels."
+ },
+ "faqs": [
+  {
+   "q": "How large can an ADU be?",
+   "a": "Up to 900 square feet, or half the main house's floor area if that is less."
+  },
+  {
+   "q": "Does the energy code reach a small addition?",
+   "a": "New heated space is designed to the code the town has adopted; the permit drawings show how."
+  },
+  {
+   "q": "Can an attached garage become living space?",
+   "a": "Yes, with a permit. The slab, walls and ceiling need insulation, and the room needs heat and a proper exit."
+  }
+ ],
+ "sources": "310 CMR 15.000; 2025 MA ADU law; DOER adoption list; ACS 2020-24; MACRIS; Lancaster town code."
+}

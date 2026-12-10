@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hopkinton",
+ "meta": "Bathroom remodeling in Hopkinton, MA: builder-grade baths in newer homes, drains, a fan duct that survives freezing days, and waterproofing.",
+ "answer": "51% of Hopkinton's homes were built in 1990 or later, so many bathroom projects in town start from a builder-grade bath rather than a crumbling one. Waterfront Construction remodels bathrooms here from our Northborough base, 9 miles off; the [bathroom remodeling page](/services/bathroom-remodeling) lists what a project covers.",
+ "sections": [
+  {
+   "heading": "Builder baths",
+   "paragraphs": [
+    "A bath from the 1990s or 2010s often has a fiberglass tub-shower, a cultured-marble vanity top and a fan sized for the minimum. Swapping the tub for a tiled walk-in shower changes the drain, and moving the toilet or vanity does too; each needs a plumbing permit pulled by a licensed plumber. Retiling in place, with the fixtures where they are, needs no building permit.",
+    "Fiberglass units also make a project easy to scope. They come out in pieces, and the framing behind a recent tub is often dry and straight, which keeps surprises small and the allowance lines short."
+   ]
+  },
+  {
+   "heading": "A fan that works in January",
+   "paragraphs": [
+    "Hopkinton averages about 28 days a year when the temperature never climbs above freezing. A fan duct running through a cold attic condenses moisture on those days, and the water drains back into the fan housing or stains the ceiling. The duct should be insulated, short and straight, and end at a wall or roof cap outdoors, never loose in the attic. A humidity-sensing switch helps in a busy family bath."
+   ]
+  },
+  {
+   "heading": "Waterproofing and power",
+   "paragraphs": [
+    "Tile is not waterproof on its own. Behind a shower the wall needs a membrane or coated board sealed at seams and around the valve, and a curbless shower needs the floor recessed or sloped to the drain. Every receptacle in the room needs GFCI protection. The office that issues these permits is described on the [Hopkinton page](/service-areas/hopkinton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos",
+  "text": "Our bathroom gallery collects photos from several remodels in Massachusetts: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower with a hinged glass panel and frameless glass throughout. The towns of those jobs are not published."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub become a shower without moving walls?",
+   "a": "Usually, inside the same footprint. The drain and possibly the valve move, so a plumbing permit is needed."
+  },
+  {
+   "q": "Is a heated floor worth it?",
+   "a": "On tile in a cold month it is comfortable. It needs its own circuit and an electrician's permit."
+  },
+  {
+   "q": "How do we keep a second bath usable?",
+   "a": "Remodel one bath at a time and plan the water shutoffs so the other stays in service."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; MA plumbing code; NEC 210.8.",
+ "derived": {
+  "51": "18+10+21+2"
+ }
+}

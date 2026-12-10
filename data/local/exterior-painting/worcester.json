@@ -1,0 +1,44 @@
+{
+ "service": "exterior-painting",
+ "town": "worcester",
+ "meta": "Exterior painting in Worcester, MA: Queen Anne and Second Empire trim, lead-safe prep, and paint color review in three local historic districts.",
+ "answer": "The state inventory records 368 Queen Anne, 196 Victorian Eclectic and 133 Second Empire buildings in Worcester, and their brackets, shingles and window hoods take more prep than a flat wall. Waterfront Construction paints houses in the city from Northborough, 9 miles away; the [exterior painting page](/services/exterior-painting) explains prep and coatings.",
+ "sections": [
+  {
+   "heading": "Old paint and the lead rules",
+   "paragraphs": [
+    "41% of Worcester's homes were built before 1940, so on most older houses the lowest paint layers contain lead. When a job scrapes more than 20 square feet outside on a pre-1978 home, the state's lead-safe work rules take over: tarps under the work area, misting while scraping, no torch, and a cleanup before the site is left for the day.",
+    "Ask how paint chips are bagged and where wash water goes; both belong in the written scope. Houses built in or after 1978 skip these steps, and so do surfaces that test free of lead."
+   ]
+  },
+  {
+   "heading": "Victorian details",
+   "paragraphs": [
+    "Fish-scale shingles, turned porch posts and the deep cornice of a Second Empire roof hold water where pieces meet. Prep there is hand work: scraping to sound wood, hardening soft spots with consolidant, and priming bare wood the same day. On a three-decker, the porch ceilings and railings stacked across the front take the most wear and are worth pricing as their own line. A Second Empire mansard puts its dormers and trim high above the yard, so access and staging are a real part of the price."
+   ]
+  },
+  {
+   "heading": "Color review in three districts",
+   "paragraphs": [
+    "Paint needs no building permit in Massachusetts. In Worcester, though, paint color is reviewed in three of the four local historic districts, Crown Hill, Montvale and Massachusetts Avenue, so a new color there needs a Certificate of Appropriateness from the Historical Commission before work starts. In the Elm Park Neighborhood district the city lists building and site work as reviewed, not paint. Outside the districts, repainting a listed building is the owner's call, since the demolition ordinance is about removing historic parts.",
+    "Commission details are on the [Worcester page](/service-areas/worcester)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a repaint in the same color skip review?",
+   "a": "Work that changes nothing visible can get a Certificate of Non-Applicability, but ask the commission before assuming."
+  },
+  {
+   "q": "How many colors suit a Queen Anne?",
+   "a": "That is a design choice. Two or three, body, trim and an accent for sash or shingles, are common on houses of that style."
+  },
+  {
+   "q": "Is the whole house stripped?",
+   "a": "No, only areas where paint has failed. Full stripping disturbs the most lead and is rarely needed."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00; Worcester Historical Commission guidance, 2026."
+}

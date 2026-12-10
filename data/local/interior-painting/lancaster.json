@@ -1,0 +1,51 @@
+{
+ "service": "interior-painting",
+ "town": "lancaster",
+ "meta": "Interior painting in Lancaster, MA: plaster walls in pre-1940 houses, oil-based trim, the lead limit per room, and painting occupied homes.",
+ "answer": "Waterfront Construction paints interiors in Lancaster, 10 miles north of our Northborough base. A fifth of Lancaster's houses were built before 1940, and their plaster walls and painted woodwork set the pace of the prep. Our [interior painting page](/services/interior-painting) walks through each step.",
+ "sections": [
+  {
+   "heading": "Plaster and woodwork",
+   "paragraphs": [
+    "The Census counts 20% of Lancaster homes as built before 1940. Plaster from that era is hard and durable but cracks where the lath shifts; loose plaster is reattached with washers, cracks are taped, and patches are skim-coated before paint. Wide baseboards, window casings and paneled doors are often coated in old oil paint, which needs cleaning, a light sanding and a bonding primer.",
+    "Wallpaper under paint is another find in old rooms; scoring and steaming it off is slower than painting over it but avoids bubbles later."
+   ]
+  },
+  {
+   "heading": "Lead per room",
+   "paragraphs": [
+    "In a house built before 1978, disturbing more than 6 square feet of painted surface in one room, for pay, triggers state lead-safe rules. Sanding a stair rail or scraping window stools reaches that limit fast, so the plan for an older Lancaster room should say how dust is contained and cleaned up.",
+    "That usually means plastic over floors and doorways, misting instead of dry scraping, and a HEPA vacuum for the final cleanup."
+   ]
+  },
+  {
+   "heading": "Colour and sheen in old rooms",
+   "paragraphs": [
+    "Old plaster walls are rarely flat, and a high sheen shows every wave. A matte or eggshell finish hides those irregularities on walls, while trim, doors and window sashes take a harder satin or semi-gloss. Ceilings in older rooms are often stained from past roof or plumbing leaks and need a stain-blocking primer before the finish coat.",
+    "Painting old windows so they still open means keeping paint off the sash edges and parting beads, and freeing any sash already painted shut before starting."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in home",
+   "paragraphs": [
+    "Furniture should be moved to the middle and covered, floors protected, and rooms done a few at a time so the household keeps a place to sleep and cook. Bedrooms are easiest early in the day so they can air out before night. Town details are on our [Lancaster page](/service-areas/lancaster)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can wallpaper be painted over?",
+   "a": "It can, with an oil-based primer, but removal gives a better wall and keeps seams from showing through."
+  },
+  {
+   "q": "Does interior painting need a permit?",
+   "a": "No. Massachusetts requires no building permit for painting."
+  },
+  {
+   "q": "Which finish suits old woodwork?",
+   "a": "Satin or semi-gloss wears well on trim and doors and wipes clean."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR."
+}

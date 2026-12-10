@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "west-boylston",
+ "meta": "Bathroom remodeling in West Boylston, MA: small 1950s baths, cast-iron drains, fan venting, GFCI outlets and waterproofing. Free estimate.",
+ "answer": "The 1950s gave West Boylston almost a quarter of its homes, and many of them still have one small bathroom with a tub, a pedestal sink and tile set in mortar. Waterfront Construction remodels bathrooms in West Boylston, about 8 miles from our Northborough office. Steps and options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "One small bath",
+   "paragraphs": [
+    "The Census attributes 23% of West Boylston homes to the 1950s. A bath from that decade is often the only full one in the house, sometimes without a fan, with a window over the tub that lets water into the wall.",
+    "Getting more out of a small room means careful choices: a wall-hung or narrow vanity, a pocket door, a recessed niche instead of a shelf, and a shower glass panel in place of a curtain. Tile set in a thick mortar bed may sit higher than a new floor, so plan the transition at the hall.",
+    "A second bathroom is the other common wish in houses of that age. A closet beside the existing bath, or space under the stairs near the main drain stack, can often take a half bath without moving walls."
+   ]
+  },
+  {
+   "heading": "Drains, fan, power, water",
+   "paragraphs": [
+    "Old cast-iron or galvanized drain lines often turn up corroded once the floor is open; budget an allowance for replacing them. Moving a toilet, shower or vanity drain needs a licensed plumber's permit, and moving a wall a building permit; new tile on the same layout needs neither.",
+    "The exhaust fan must vent directly outdoors, and all bathroom outlets need GFCI protection. Behind new tile, a waterproof membrane, sheet or liquid, should cover the wet walls, with the shower floor sloped to its drain. Town permit details are on our [West Boylston page](/service-areas/west-boylston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers in our gallery",
+  "text": "Our bathroom photos come from several jobs: tiled walk-in showers, two neo-angle glass showers and a tub with a hinged glass panel. Their towns are not published."
+ },
+ "faqs": [
+  {
+   "q": "Can a second bath be added?",
+   "a": "Often, where a closet or the space under the stairs sits near the drain stack. A plumber should check the route first."
+  },
+  {
+   "q": "Should the window over the tub stay?",
+   "a": "It can, with a vinyl or fiberglass unit and proper flashing; many owners replace it with a smaller one set higher."
+  },
+  {
+   "q": "Is the old tile worth saving?",
+   "a": "Rarely once the walls behind it are wet, but a vintage floor in good shape can stay."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034).",
+ "derived": {}
+}

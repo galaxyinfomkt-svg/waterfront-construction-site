@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "hopkinton",
+ "meta": "Home remodeling in Hopkinton, MA: removing walls, finishing a basement with a legal bedroom, and condo or multi-unit rules. Free itemized estimate.",
+ "answer": "Hopkinton counts 777 homes in buildings of five or more units, plus 307 in two- to four-unit houses, and remodeling one of those is shaped by shared walls and association rules. In single-family houses the big projects are open layouts and finished basements. Waterfront Construction handles both from Northborough, 9 miles away; the [home remodeling page](/services/home-remodeling) shows how a project is planned.",
+ "sections": [
+  {
+   "heading": "Opening a floor plan",
+   "paragraphs": [
+    "Taking down a wall between rooms starts with one question: does it hold up the floor or roof above? A bearing wall is replaced by a beam and posts carried down to the foundation, drawn for the permit. Ducts, wires or a drain inside the wall must be rerouted, and each trade pulls its own permit.",
+    "In a house from the 1990s or 2010s the framing is dimensional lumber and often engineered joists, and the original plans may be in the town's building file. Ask the inspections office for copies before design; they show where the beams and bearing lines are."
+   ]
+  },
+  {
+   "heading": "Basements with a bedroom",
+   "paragraphs": [
+    "A finished basement adds living space without changing the footprint. If it includes a bedroom, the building code requires an emergency escape opening, a window or door large enough to climb through, with a well outside if the sill sits below grade.",
+    "Water comes before framing. Hopkinton gets about 49 inches of rain and snowmelt a year, so check the slab joint and the walls after a heavy storm, and fix gutters, grading or drainage first."
+   ]
+  },
+  {
+   "heading": "Condos and shared buildings",
+   "paragraphs": [
+    "In a unit inside a larger building, the association usually controls structure, plumbing risers and shared walls, and may set working hours. Read the master deed and get written consent before applying for a permit. Plan noise and debris as well: shared hallways need floor protection, and a dumpster needs a spot the association accepts. The town's inspections office is described on the [Hopkinton page](/service-areas/hopkinton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay home during a whole-floor remodel?",
+   "a": "Often, if another floor keeps a working kitchen or bath. Dust walls and a separate path for the crew help."
+  },
+  {
+   "q": "Does finishing a basement need a permit?",
+   "a": "Yes, for framing, electrical and any plumbing. A bedroom adds the escape-opening rule."
+  },
+  {
+   "q": "What if a wall turns out to be bearing?",
+   "a": "The estimate should say how that was checked. If it is, a beam is sized and the permit drawings show it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS 1991-2020; IRC R310.",
+ "derived": {
+  "307": "132+175"
+ }
+}

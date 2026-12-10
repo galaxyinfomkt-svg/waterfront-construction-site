@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "sterling",
+ "meta": "Home improvement in Sterling, MA, 10 miles northwest of Northborough: Building Department at 1 Park Street, online permits, local housing data.",
+ "answer": "Sterling sits about 10 miles northwest of our office at 44 Bearfoot Road in Northborough, close enough for all ten of our home services. Waterfront Construction, Inc. puts every Sterling estimate in writing, broken out line by line, at no charge.",
+ "sections": [
+  {
+   "heading": "A town split at 1980",
+   "paragraphs": [
+    "The Census counts 3,309 homes in Sterling, and 86% are lived in by the people who own them. The typical house went up around 1980, and that year divides the town almost evenly: 50% of homes are older and the rest are newer. Only 13% reach back before 1940.",
+    "Detached single-family houses account for 82% of the stock, and the Census estimate for the median value of an owner-occupied home is $498,800. In practice that puts two kinds of estimate side by side on the same street. A house from before 1980 brings questions about lead paint, aging wiring and original windows, while one from the 1990s or 2000s is more often about worn finishes and tired exterior materials."
+   ]
+  },
+  {
+   "heading": "Filing a permit in Sterling",
+   "paragraphs": [
+    "Building permits are handled by the Building Department in the Butterick Municipal Building, 1 Park Street, the town hall on the north side of the Town Common. Sterling asks that every permit be filed electronically through its PermitLink system, where an owner can also follow an application and look up earlier permits on a property. Approved permits come back by email, and inspections are scheduled on Tuesday and Thursday mornings.",
+    "Looking up the permit history before planning a project is worth ten minutes. It shows whether an older deck, porch or finished basement on the property was ever inspected, which can change the scope of the new work."
+   ]
+  },
+  {
+   "heading": "Old buildings on the state list",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory, MACRIS, records 564 buildings in Sterling, the oldest carrying a date of 1700. The center of town is listed on the National Register as the Sterling Center Historic District. Sterling has no local historic district, so exterior changes there are not put to a district commission vote."
+   ]
+  },
+  {
+   "heading": "Around Sterling",
+   "paragraphs": [
+    "Clinton and Boylston are each about 4 miles away, Lancaster and West Boylston 5, Princeton and Leominster 6, and Jefferson and Berlin 7. Electricity in town comes from the Sterling Municipal Light Department, a town-owned utility."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest photo record",
+  "text": "No Sterling project is on our projects page yet. The closest documented job is a covered front porch added to a colonial in Needham, about 29 miles east, photographed from excavation and the new concrete foundation through the framed posts and roof."
+ },
+ "faqs": [
+  {
+   "q": "How do I apply for a building permit in Sterling?",
+   "a": "Online, through the town's PermitLink system. The Building Department at 1 Park Street asks that all applications come in that way."
+  },
+  {
+   "q": "Can I see what was permitted on my house before?",
+   "a": "Yes. PermitLink lets anyone look up past permits on a property, which helps before buying or remodeling."
+  },
+  {
+   "q": "Is Sterling Center a local historic district?",
+   "a": "No. It is on the National Register. Sterling has no local historic district, so no commission approval is needed for exterior work there."
+  }
+ ],
+ "sources": "Census ACS 2020-2024; MACRIS via MassGIS; MassGIS utility layers; Town of Sterling web pages, December 2026."
+}

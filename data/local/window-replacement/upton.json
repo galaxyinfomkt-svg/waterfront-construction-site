@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "upton",
+ "meta": "Window replacement in Upton, MA: oil and gas heat, the stretch energy code since 2015, insert or full-frame units, lead rules on older sashes.",
+ "answer": "Upton homeowners can have their windows replaced by Waterfront Construction, about 10 miles south of our Northborough office. The way the town heats and its early adoption of the stretch energy code both bear on which glass makes sense. See the [window replacement page](/services/window-replacement) for frame types and the install sequence.",
+ "sections": [
+  {
+   "heading": "Oil, gas and the glass",
+   "paragraphs": [
+    "Upton is split between two fuels. Of 3,003 occupied homes, 1,616 heat mainly with oil, which is 54%, and 923 with piped natural gas, 31%. Electricity heats 10%. National Grid supplies the power and Eversource the gas.",
+    "Where oil is the fuel, better glass pays back one tank fill at a time; with gas, it appears on the monthly bill. Either way, compare each quote's U-value and solar heat gain coefficient, and how the gap around each frame will be sealed and insulated."
+   ]
+  },
+  {
+   "heading": "The stretch code",
+   "paragraphs": [
+    "Upton adopted the state's stretch energy code effective January 1, 2015, according to the Department of Energy Resources list. Replacement windows have to meet the energy code values that apply in town, and the building inspector checks the product label at the inspection.",
+    "Keep the labels on until then. Removing them early is a common reason an inspection has to be rescheduled. If a window is being enlarged or a new opening cut, the header above it is structural and the permit drawing should show it."
+   ]
+  },
+  {
+   "heading": "Keeping the frame or replacing it",
+   "paragraphs": [
+    "When the existing frames are sound, insert windows go in without disturbing inside trim. Rotted sills, failed weight pockets or a plan to change the window size call for removing the old unit down to the framing, so the opening can then be flashed and insulated properly.",
+    "Massachusetts counts any window swap on a house older than 1978 as lead-safe work, and each job is permitted. Upton takes that application online; see our [Upton page](/service-areas/upton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A window install we documented",
+  "text": "Our Lynnfield photos, roughly 38 miles northeast of Upton, record black units, including three with arched heads, going into a newly wrapped upper story. They record the install, not energy data."
+ },
+ "faqs": [
+  {
+   "q": "Does the stretch code change my window choice?",
+   "a": "It sets the energy values the new windows must meet. The inspector checks the label."
+  },
+  {
+   "q": "Is the federal window credit still available?",
+   "a": "No. The federal 25C credit does not cover windows installed from 2026 on."
+  },
+  {
+   "q": "Can I keep my interior trim?",
+   "a": "With insert windows in sound frames, usually yes. A full-frame job means new trim."
+  }
+ ],
+ "sources": "Census ACS heating fuel table; MassGIS utility layers; DOER stretch code list; 454 CMR 22.00."
+}

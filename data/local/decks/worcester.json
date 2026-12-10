@@ -1,0 +1,46 @@
+{
+ "service": "decks",
+ "town": "worcester",
+ "meta": "Decks in Worcester, MA: 50 psf ground snow, 138 frost nights, piers below frost, tight city lots and wetland review. Free written estimate.",
+ "answer": "The state sizes Worcester framing for 50 psf of ground snow, and a deck in the city has to carry that plus what drops from the roof above. Waterfront Construction builds decks here from our Northborough base, 9 miles to the northeast; decking and railing materials are on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Snow on the frame",
+   "paragraphs": [
+    "A deck is a floor that sits outdoors all winter, loaded by drifts rather than furniture. The size of the joists and beams, and how far apart they sit, should come from a drawing for that load, with extra margin under an eave. Where the frame attaches to the house, the ledger is bolted into solid framing with flashing over it; on an old house that often means removing siding to find the rim and check it for rot."
+   ]
+  },
+  {
+   "heading": "Freezing ground",
+   "paragraphs": [
+    "NOAA normals give the city about 138 nights a year at or below freezing, anywhere between 115 and 162 depending on the winter, and about 5 nights at zero or colder. Footings must bear on undisturbed soil below the frost line, or the ground heaves them a little each year. An inspector looks into each hole before it is filled."
+   ]
+  },
+  {
+   "heading": "City lots, wetlands and the permit",
+   "paragraphs": [
+    "Only 27,107 of Worcester's homes are detached houses, and many sit on narrow lots where a deck lands close to the property line. Setbacks still apply, so measure before sizing. An attached deck needs a building permit, filed online with the city, and land near a pond, brook or wetland may also need Conservation Commission review first. The [Worcester page](/service-areas/worcester) has the office details."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we documented",
+  "text": "The fullest deck we have documented wraps an above-ground pool in Salem, NH, 48 miles northeast: pressure-treated framing, gray decking edged by a contrasting border, white railings with black spindles, and steps to both the house and the yard."
+ },
+ "faqs": [
+  {
+   "q": "Can a deck replace the rotted rear porch on a three-decker?",
+   "a": "That is a different structure: stacked porches carry exits and loads from the floors above. It is a design and permit question for the building inspector, not a deck swap."
+  },
+  {
+   "q": "Which decking asks the least of me?",
+   "a": "Capped composite or PVC boards need only washing. Treated pine costs less and needs re-staining every few years."
+  },
+  {
+   "q": "Is a ground-level deck simpler?",
+   "a": "It needs fewer stairs and less railing, but its piers still have to reach below frost."
+  }
+ ],
+ "sources": "780 CMR snow table; NOAA RCC-ACIS normals 1991-2020; Census ACS 2020-24 (B25024); 310 CMR 10.02."
+}

@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "sterling",
+ "meta": "Window replacement in Sterling, MA: two-thirds of homes burn oil, power from the town light plant, lead-safe rules on every older sash. Free estimate.",
+ "answer": "Waterfront Construction replaces windows in Sterling, MA, a 10-mile drive from our Northborough office. Where oil heats most houses, the glass you pick shows up on every delivery ticket. Window types and the install steps are on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "How Sterling heats",
+   "paragraphs": [
+    "Of 3,282 occupied homes, the Census counts 2,171 heated mainly by fuel oil, which is 66%. Electricity heats 15%, bottled gas 7% and wood 5%; piped natural gas reaches only 4%. Electricity is supplied by the Sterling Municipal Light Department, the town's own utility.",
+    "Heat lost through a drafty sash in an oil-heated house is paid for by the gallon, so the glass deserves as much attention as the frame. When comparing quotes, line up the U-factor, the low-E coating and the gas fill between panes, and ask how the gap between the new unit and the old opening will be sealed.",
+    "Rebates are worth a phone call before ordering. A municipal light plant runs its own customer programs, which may differ from those advertised by the large utilities, so ask the light department what applies."
+   ]
+  },
+  {
+   "heading": "Insert or full frame",
+   "paragraphs": [
+    "Many older houses here still have their first wood windows or 1970s replacements. An insert unit sits inside the existing frame and leaves the interior trim alone, which works when that frame is square, dry and solid.",
+    "When the sill is soft or the old weight pockets are empty and drafty, a full-frame replacement takes everything back to the rough opening. That allows the cavity around the window to be insulated and the opening flashed, at the cost of new trim inside and out."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Massachusetts treats every window replacement on a pre-1978 house as lead-safe work, however small. A building permit is required as well, filed online in Sterling; the [Sterling page](/service-areas/sterling) has the office details."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "The Lynnfield exterior remodel, about 37 miles east, shows black windows going in, three of them with arched tops, on a wrapped second floor. The photos document the installation, not energy savings."
+ },
+ "faqs": [
+  {
+   "q": "Do new windows matter more with oil heat?",
+   "a": "Oil is billed per delivery, so heat lost through old glass costs real money. Better glass lowers the load; how much depends on the house."
+  },
+  {
+   "q": "Is there still a federal tax credit?",
+   "a": "No. The federal 25C credit ended for windows placed in service after December 31, 2025."
+  },
+  {
+   "q": "Will the light department help pay?",
+   "a": "Ask the Sterling Municipal Light Department directly what it offers. We do not track its programs."
+  }
+ ],
+ "sources": "Census ACS heating fuel table; MassGIS utility layers; 454 CMR 22.00."
+}

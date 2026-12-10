@@ -1,0 +1,54 @@
+{
+ "service": "interior-painting",
+ "town": "upton",
+ "meta": "Interior painting in Upton, MA: plaster and drywall prep, lead-safe rules above 6 square feet a room in older homes, and painting rentals.",
+ "answer": "Upton homes get their walls, ceilings and trim painted by Waterfront Construction, whose office is 10 miles north in Northborough. Inside a home, the finish depends on how walls and trim are prepared and how the rooms are protected while people live there. How an interior job runs is described on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old rooms and new ones",
+   "paragraphs": [
+    "In an Upton house from before 1940, walls are often plaster with layers of paint, some of them oil-based. New latex will not grip glossy oil paint without sanding and a bonding primer, and a test patch shows which one is there.",
+    "In the 1990s and 2000s houses, drywall seams, nail pops and corner bead cracks are the common prep. Filling and sanding those before the first coat is what makes the walls look new rather than freshly painted over."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "Massachusetts lead-safe practice applies to houses older than 1978 once the scraping or sanding in one room passes 6 square feet of old paint. Windows, stair rails and doors usually carry the oldest paint, so a trim-heavy room reaches that line quickly. The estimate should say which rooms fall under the rule and how dust is contained.",
+    "Lead-safe work changes the day-to-day of a job: plastic on floors and doorways, no dry sanding or open-flame removal, and a careful cleanup before the room is used again. Families with small children should plan to stay out of the rooms being worked on."
+   ]
+  },
+  {
+   "heading": "Ceilings and trim",
+   "paragraphs": [
+    "Ceilings take the most light and show the most flaws, so cracks need repair and old water marks need sealing with a stain-sealing primer, or they return through the topcoat. Trim gets its own sanding, caulking of gaps at the wall and a harder enamel that stands up to handling."
+   ]
+  },
+  {
+   "heading": "Renters and landlords",
+   "paragraphs": [
+    "Roughly 13% of Upton households rent their home. For a landlord, the time between tenants is when a unit can be painted top to bottom, and durable, washable finishes in halls and kitchens make the next turnover easier.",
+    "When the family stays in the house, rooms are emptied or covered one at a time. The state building code does not require a permit for painting. For other town offices, see our [Upton page](/service-areas/upton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can latex go over oil paint?",
+   "a": "Only after sanding and a bonding primer. Skip that and the new coat may lift in sheets."
+  },
+  {
+   "q": "Which finish holds up in a rental?",
+   "a": "Eggshell or satin on walls and semi-gloss on trim are easier to wash than flat paint."
+  },
+  {
+   "q": "Does lead matter in a newer Upton house?",
+   "a": "Not for homes built in 1978 or later; the state rule covers older ones."
+  }
+ ],
+ "sources": "Census ACS tenure and year-built tables; 454 CMR 22.00.",
+ "derived": {
+  "13": "100-87"
+ }
+}

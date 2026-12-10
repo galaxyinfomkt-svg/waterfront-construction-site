@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "west-boylston",
+ "meta": "Exterior painting in West Boylston, MA: Greek Revival and Victorian houses, lead-safe prep on pre-1978 paint, no local district review.",
+ "answer": "West Boylston's old houses are fewer than in many neighbouring towns, but they go back far: the state inventory includes 41 entries dated before 1800 and one from 1730. Waterfront Construction paints house exteriors in West Boylston, about 8 miles northwest of our office. The steps we follow are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the inventory records",
+   "paragraphs": [
+    "The Massachusetts Historical Commission lists 216 West Boylston buildings and sites, 120 of them from the 1800s. Greek Revival leads the recorded styles with 44, followed by Victorian Eclectic with 19, Colonial Revival with 16 and Federal with 14.",
+    "Greek Revival houses carry wide trim boards, pilasters and cornice returns that hold water where paint has cracked. Victorian Eclectic houses add brackets, turned porch posts and shingle panels. Every one of those surfaces needs its own scraping and priming, and an estimate should show prep as a separate line from the finish coats.",
+    "Many postwar houses in town were later covered in aluminum or vinyl, leaving only trim, doors and porch parts to paint. On those, the work is narrower but fussier: rotted sills and fascia get replaced first, and caulk joints between trim and siding are cut out and redone so water cannot follow them in."
+   ]
+  },
+  {
+   "heading": "Lead on old clapboards",
+   "paragraphs": [
+    "About 15% of homes in town were built before 1940, and an exterior of that age is likely to hold lead paint in its lower layers. For pre-1978 houses, paid work disturbing more than 20 square feet outside falls under the state lead-safe rule. Ask how the ground will be covered, how chips are collected and what methods are ruled out."
+   ]
+  },
+  {
+   "heading": "Color and permits",
+   "paragraphs": [
+    "Painting needs no building permit. West Boylston has no local historic district in the state inventory; the Bigelow Tavern and Oakdale Village districts are National Register listings, which bring no color review on their own. Town contacts are on our [West Boylston page](/service-areas/west-boylston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do you have a painting case study?",
+   "a": "Not yet. Our published jobs cover additions, siding, decks, a kitchen and bathrooms, not paint."
+  },
+  {
+   "q": "Paint or stain for cedar shingles?",
+   "a": "Stain soaks in and wears away slowly; paint forms a film that peels if moisture gets behind it."
+  },
+  {
+   "q": "How often does a south wall need repainting?",
+   "a": "Sooner than the north side, since sun breaks paint down faster; look for chalking and hairline cracks each spring and touch them up before bare wood shows."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; ACS 2020-24; 454 CMR 22.00.",
+ "derived": {}
+}

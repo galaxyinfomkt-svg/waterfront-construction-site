@@ -1,0 +1,48 @@
+{
+ "service": "decks",
+ "town": "hopkinton",
+ "meta": "Decks in Hopkinton, MA: 135 frost nights a year, piers below the frost line, 40 psf snow, ledger flashing and wetland review. Free estimate.",
+ "answer": "Hopkinton averages about 135 nights a year at or below freezing, and that cycle is what a deck's footings have to survive. Waterfront Construction builds decks in town from our Northborough base, 9 miles northwest; boards and railings are compared on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and the piers",
+   "paragraphs": [
+    "NOAA normals for the town centre range from 116 to 155 frost nights in a given year, with about 4 nights reaching zero Fahrenheit or colder. Wet soil swells as it freezes and pushes up on anything not anchored below that zone. A pier poured to full depth on undisturbed soil stays put; a post dropped onto a patio block rises and settles every year until the stair no longer meets the landing.",
+    "On a sloped lot the downhill posts can stand several feet tall. Those need bracing and a base that holds the wood off the concrete, and the inspector will want to see the holes before any concrete is poured."
+   ]
+  },
+  {
+   "heading": "Snow load and the ledger",
+   "paragraphs": [
+    "Residential framing in Hopkinton is designed for 40 psf of ground snow. A deck under a roof edge collects more than that from slides, so joist size and spacing should come from a plan drawn for this site, not copied from the old deck.",
+    "Where the frame hangs off the house, the ledger needs through-bolts or structural screws into the rim joist and flashing above it. On a newer house with vinyl siding, that means cutting the siding back and flashing the band, never bolting through the vinyl."
+   ]
+  },
+  {
+   "heading": "Wetlands and the permit",
+   "paragraphs": [
+    "An attached deck requires a building permit. Lots near a pond, brook or marsh may also need the Conservation Commission to review the work under the state wetlands rules before any digging, so settle that first. The [Hopkinton page](/service-areas/hopkinton) explains how the town's inspections are organized."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A finished deck on video",
+  "text": "A 52-second walk-around video in our project gallery shows a finished deck and stairs: treated rails and balusters, gray boards and treads with white risers, and white lattice skirting around the base. The town of that job is not published."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated boards?",
+   "a": "Composite costs more up front and mostly needs washing; treated wood is cheaper and needs stain or sealer every few years. Price both on one estimate."
+  },
+  {
+   "q": "Does a low freestanding deck need a permit?",
+   "a": "It may not, depending on height and size, but ask the building inspector first. The state rule is summarized on our [decks page](/services/decks)."
+  },
+  {
+   "q": "Can the old frame stay under new boards?",
+   "a": "Only after the ledger, posts and footings are opened up and checked. Fresh decking on a weak frame just hides the problem."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; 780 CMR snow table; 310 CMR 10.02."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "grafton",
+ "meta": "Deck building in Grafton, MA: 136 frost nights a year, 49 inches of precipitation, 50 psf ground snow and wetland review. Free estimate.",
+ "answer": "Grafton winters freeze and thaw a deck for months on end, so its footings and drainage outrank the choice of board. Waterfront Construction builds new decks and replaces failing ones there, 8 miles south of our Northborough office. Boards, rails and stairs are covered on the [deck building page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Months of freeze and thaw",
+   "paragraphs": [
+    "NOAA normals for 1991-2020 put Grafton near 136 frost nights a year, anywhere from 114 in a gentle winter to 156 in a severe one, with about 30 days when the thermometer never passes freezing. Annual precipitation is close to 49 inches.",
+    "Piers have to bear on undisturbed ground beneath the frost line, or the posts lift a bit each season and the frame twists. Moisture trapped on joist tops, at the house connection or under stair treads keeps cycling all winter, so tape the joists and leave drainage gaps between boards."
+   ]
+  },
+  {
+   "heading": "Snow and the ledger",
+   "paragraphs": [
+    "Code puts Grafton's ground snow load at 50 psf. Platforms under an eave also collect what slides off the roof, and joist and beam sizes should reflect that.",
+    "Attached frames hang on a ledger through-bolted to the rim of the house, with flashing tucked under the siding above it. An old ledger nailed on over clapboards is a reason to rebuild rather than reboard.",
+    "Boards come after the frame. Treated pine costs least up front, composite asks only for washing, and either one needs fasteners and hangers rated for treated lumber, because today's preservatives corrode plain steel."
+   ]
+  },
+  {
+   "heading": "Water in the yard",
+   "paragraphs": [
+    "If a Grafton yard runs down to a brook, pond or marsh, tell us at the first visit. Inside 100 feet of a wetland the Conservation Commission may need to review the plan before the building permit that any attached deck requires. Flag it before drawings. How permits are filed in town is on our [Grafton page](/service-areas/grafton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A pool deck start to finish",
+  "text": "Our above-ground pool deck in Salem, NH, about 47 miles northeast, is photographed from bare treated framing to gray boards with a border and white rails."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the old frame and just reboard?",
+   "a": "Only if piers, ledger and joists all pass inspection. The ledger is where older frames usually fail."
+  },
+  {
+   "q": "Is a low freestanding platform exempt?",
+   "a": "Possibly; size and height decide it, so check with the building department."
+  },
+  {
+   "q": "Helical piles or poured footings?",
+   "a": "Both reach below frost. Helicals disturb less soil, which helps near a wetland buffer."
+  }
+ ],
+ "sources": "NOAA normals; 780 CMR; 310 CMR 10.02.",
+ "derived": {}
+}

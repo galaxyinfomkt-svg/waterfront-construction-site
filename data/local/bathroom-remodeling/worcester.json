@@ -1,0 +1,47 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "worcester",
+ "meta": "Bathroom remodeling in Worcester, MA: small older baths, stacked drains in multi-family houses, venting in freezing weather and waterproofing.",
+ "answer": "59% of Worcester's homes were built before 1960, so a bathroom here is often small, and in a two- or three-family it sits above or below another unit's bath. Our company redoes bathrooms across the city working from Northborough, 9 miles away, and the [bathroom remodeling page](/services/bathroom-remodeling) covers fixtures and finishes.",
+ "sections": [
+  {
+   "heading": "Small rooms, old pipes",
+   "paragraphs": [
+    "Baths of that era are compact and built around a cast-iron tub on a mortar-set tile floor. Lifting that floor can expose a sagging or notched joist where an earlier plumber cut through. Fixing the framing comes before any new tile, and the estimate should carry it as an allowance."
+   ]
+  },
+  {
+   "heading": "Stacked baths",
+   "paragraphs": [
+    "In a multi-family house the drain and vent stack serves every floor. Keeping the toilet near the stack avoids long horizontal runs; moving it, the shower or the vanity drain needs a plumbing permit, filed online through the inspections department described on the [Worcester page](/service-areas/worcester). A leak test before tile goes on protects the ceiling of the unit below. Old cast-iron stacks can crack where they pass through floors, so look at the stack's condition while the wall is open; a damaged section can be cut out and replaced."
+   ]
+  },
+  {
+   "heading": "Venting and waterproofing",
+   "paragraphs": [
+    "The city averages about 33 days a year that never rise above freezing. A bath fan has to push moist air all the way outdoors through an insulated duct, or the water condenses in a cold attic or wall cavity. A window does not replace the fan.",
+    "Behind the shower, a waterproof membrane sealed at every seam keeps the wall dry; tile and grout alone do not. All receptacles in the room need GFCI protection."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Photos from our bathrooms",
+  "text": "Rather than one bath, our bathroom gallery mixes jobs from around Massachusetts: tile walk-ins, a pair of corner neo-angle enclosures and a glass screen hinged on a tub, all frameless. Which towns they came from is not published."
+ },
+ "faqs": [
+  {
+   "q": "Can the old cast-iron tub be kept?",
+   "a": "Sometimes, if the enamel is sound; it can be refinished in place. It is heavy, so plan carefully if it has to come out and go back."
+  },
+  {
+   "q": "Will the unit below need access?",
+   "a": "If drains are opened or moved, its ceiling may need to come down too. Arrange that with the downstairs occupant first."
+  },
+  {
+   "q": "Is lead a concern in an old bath?",
+   "a": "On painted walls or trim in a pre-1978 house, yes, once the work disturbs more than 6 square feet in the room."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; MA plumbing code; NEC 210.8."
+}

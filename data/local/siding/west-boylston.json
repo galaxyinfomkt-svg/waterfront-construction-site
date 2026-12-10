@@ -1,0 +1,52 @@
+{
+ "service": "siding",
+ "town": "west-boylston",
+ "meta": "Siding in West Boylston, MA: 117 mph design wind on hills above the reservoir, two- to four-family buildings, what older walls hide.",
+ "answer": "West Boylston wraps around the Wachusett Reservoir, and wind coming across open water and up the slopes is what new siding there has to stand up to. Waterfront Construction re-clads houses and small multi-family buildings in town, 8 miles northwest of Northborough. Material options are laid out on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Exposure",
+   "paragraphs": [
+    "The Massachusetts code gives West Boylston a design wind speed of 117 mph, and the town centre stands at about 506 feet. A house facing the reservoir or a long open field takes winter gusts head on, and uplift starts at corners, eaves and gable ends.",
+    "Vinyl and other lap products carry a wind rating that depends on the nail pattern and the locking profile. Ask the bid to name the rated product and to fasten it to that schedule. Starter strips and the top course under the soffit are where loose siding usually lets go."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "Some 11% of homes in town are in buildings with two to four units: 134 in two-unit buildings and 121 in three- and four-unit ones, 255 in all. Their walls are tall, often three stories at the back, and every unit's windows and entries must be flashed into the new layer.",
+    "Staging costs on those walls can rival the material cost. Scheduling the tear-off one side at a time keeps rooms closed against weather and tenants able to come and go."
+   ]
+  },
+  {
+   "heading": "What comes off with the old siding",
+   "paragraphs": [
+    "Older houses here may carry two layers already, such as asbestos-cement shingles under aluminum or vinyl. Test before tear-off, since cement shingles that contain asbestos are removed under separate rules. Then check sheathing, replace soft boards at an agreed unit price, and wrap the whole wall before cladding.",
+    "Re-siding needs a building permit in Massachusetts; the West Boylston filing route is on our [West Boylston page](/service-areas/west-boylston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "New siding we documented",
+  "text": "On our Lynnfield project, about 39 miles east, white siding went onto a two-story addition and the main house after both were wrapped, with new black windows and a porch."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old?",
+   "a": "Sometimes, but stripping it lets the sheathing be checked and flashed properly, which matters on an older house."
+  },
+  {
+   "q": "Which side of the house fails first?",
+   "a": "Usually the side facing prevailing wind and weather, where water is driven into laps and trim joints."
+  },
+  {
+   "q": "Are insulated panels worth it?",
+   "a": "They add a little R-value and stiffness; air sealing the wall before cladding does more for comfort."
+  }
+ ],
+ "sources": "780 CMR 10th ed.; USGS elevation; ACS 2020-24 (B25024).",
+ "derived": {
+  "255": "134+121"
+ }
+}

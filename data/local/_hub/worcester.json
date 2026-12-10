@@ -1,0 +1,48 @@
+{
+ "service": "_hub",
+ "town": "worcester",
+ "meta": "Home improvement in Worcester, MA, 9 miles southwest of Northborough: the city's housing, the 25 Meade Street permit office and historic reviews.",
+ "answer": "Worcester's center is about 9 miles southwest of our Northborough office. Waterfront Construction, which Ernando Nunes founded in 2017 and still leads, takes on houses all over the city, outside work such as siding, windows, doors, decks and paint as well as kitchens, bathrooms, additions and remodels. An owner who asks gets a free estimate broken down item by item.",
+ "sections": [
+  {
+   "heading": "A city of two- and three-family houses",
+   "paragraphs": [
+    "Worcester holds 85,876 homes by the Census count, and only 32% of them are single-family houses. Buildings with two to four units account for 42%, the three-decker being the city's signature, and another 24,573 homes are in buildings of five or more units. Owners occupy 43% of occupied homes; the rest are rented. The Census puts the median home value at $374,400.",
+    "The stock is old as well as dense, with a typical building date of 1951. That matters for contracting: the state home improvement law covers owner-occupied buildings of up to four units, so a two- or three-family owner who lives there has the same protections as a single-family owner. Each Worcester service page picks one feature of this housing and explains what it changes."
+   ]
+  },
+  {
+   "heading": "Permits at 25 Meade Street",
+   "paragraphs": [
+    "Worcester's Department of Inspectional Services works out of 25 Meade Street. Building, electrical, gas, plumbing and mechanical permits are filed through the city's online permitting system. Paper applications are still taken, but since January 1, 2022 each carries a fifty-dollar processing fee that online filing avoids. A trade permit also needs the tradesperson's license and workers' compensation papers on file or attached."
+   ]
+  },
+  {
+   "heading": "Historic review and the demolition delay",
+   "paragraphs": [
+    "The state inventory covers 2,808 Worcester buildings and sites, the oldest from 1717. The Worcester Historical Commission oversees four local historic districts, Crown Hill, Elm Park Neighborhood, Montvale and Massachusetts Avenue, where work on any part of a property needs a Certificate of Appropriateness.",
+    "The commission also runs the city's Building Demolition Delay Ordinance, which reaches well past those districts to buildings listed on the National or State Register or standing inside a listed area. Under it, removing a historic part of such a building counts as demolition, and if the commission refuses approval the work can be held for twelve months. The service pages say which jobs this touches."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest photographed job",
+  "text": "There is no published case study inside Worcester yet. The closest, about 29 miles east in Needham, tracks a covered porch added to the front of a colonial, from the dig and new concrete footings up to the framed posts and roof."
+ },
+ "faqs": [
+  {
+   "q": "How far is your office from Worcester?",
+   "a": "About 9 miles, at 44 Bearfoot Road in Northborough. Phone (508) 816-2726, Monday through Saturday, 7am to 6pm."
+  },
+  {
+   "q": "Do you also cover the towns around the city?",
+   "a": "Yes. Cherry Valley is about 4 miles off; Auburn, Shrewsbury and Millbury about 5; Leicester 6; and Rochdale, Holden and Grafton about 7."
+  },
+  {
+   "q": "Do you work on two- and three-family houses?",
+   "a": "Yes. Owner-occupied buildings of one to four units fall under the state home improvement contractor law, and our registration, #196540, is valid through 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24; MHC MACRIS via MassGIS; Worcester Inspectional Services fee schedule; Historical Commission pages and demolition ordinance, read 2026-12-10."
+}
