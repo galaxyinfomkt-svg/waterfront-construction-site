@@ -19,9 +19,15 @@ export default function Analytics() {
       const href = a.getAttribute("href") || "";
       const w = window as unknown as { gtag?: (...args: unknown[]) => void };
       if (!w.gtag) return;
-      if (href.startsWith("tel:")) w.gtag("event", "phone_click", { event_category: "contact" });
-      else if (href.startsWith("mailto:")) w.gtag("event", "email_click", { event_category: "contact" });
-      else if (isEstimateHref(href)) w.gtag("event", "quote_click", { event_category: "lead" });
+      // page_location + link_text say WHICH page and WHICH button (top bar, header, bottom bar, body…) produced the call
+      // (conversion audit 10 Dec 2026, plan step 1). aria-label first, so the icon-only desktop call button is named too.
+      const where = {
+        page_location: window.location.href,
+        link_text: (a.getAttribute("aria-label") || a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
+      };
+      if (href.startsWith("tel:")) w.gtag("event", "phone_click", { event_category: "contact", ...where });
+      else if (href.startsWith("mailto:")) w.gtag("event", "email_click", { event_category: "contact", ...where });
+      else if (isEstimateHref(href)) w.gtag("event", "quote_click", { event_category: "lead", ...where });
     };
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
