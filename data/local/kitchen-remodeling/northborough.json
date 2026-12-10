@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "northborough",
+ "meta": "Kitchen remodeling in Northborough, MA: ranch-era and 1980s kitchens, gas lines and permits, and what a remodel finds behind the walls.",
+ "answer": "Waterfront Construction remodels kitchens in Northborough. Here the kitchen being redone is often in a 1950s-1960s ranch or a 1980s colonial, and each era hides different things behind the cabinets. The estimate keeps cabinets, counters, trades and walls on separate lines, and our [kitchen remodeling page](/services/kitchen-remodeling) explains each part.",
+ "sections": [
+  {
+   "heading": "Two kinds of kitchen",
+   "paragraphs": [
+    "The Census puts 13% of Northborough's homes in the 1950s and 9% in the 1960s. Kitchens from that period are small and closed, often with the sink under a window on an outside wall, and the wiring behind them may be two-wire with no ground. Opening that kitchen to the dining room is a common wish, and whether the wall carries load is the first thing to settle.",
+    "The 1980s, the town's largest decade at 18%, left a different kitchen: bigger, with an eat-in area and an island or peninsula, but with builder-grade cabinets and laminate that are now forty years old. Here the layout often stays and the money goes into cabinets, counters, lighting and ventilation.",
+    "Either way, the age of the house shapes the budget for what is behind the walls more than the finishes do."
+   ]
+  },
+  {
+   "heading": "Gas, trades and permits",
+   "paragraphs": [
+    "About 35% of Northborough homes heat with utility gas, and many of them cook with it too. Moving a range or running a new gas line needs a permit from a Massachusetts-licensed gas fitter, a moved sink needs a licensed plumber, and new circuits need a licensed electrician. Each trade files with the town online.",
+    "Cabinets, counters and finishes need no building permit. Taking out or moving a wall does, from the Northborough Building Department (see our [Northborough page](/service-areas/northborough)). Ask for the permit fees to be shown on the estimate as their own line, so they do not surface as an extra later."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen you can look at",
+  "text": "Our documented kitchen is in Mansfield, about 29 miles southeast: white shaker-style cabinets, a dark island with a waterfall edge, glass pendants and a gray tile backsplash."
+ },
+ "faqs": [
+  {
+   "q": "Can a ranch kitchen be opened to the dining room?",
+   "a": "Usually, if the wall can be carried by a beam. Whether it is load-bearing decides the cost, so the attic and basement are checked before pricing."
+  },
+  {
+   "q": "Do I need a building permit for new cabinets?",
+   "a": "No. Cabinets, counters and finishes do not need one in Massachusetts; walls and structure do."
+  },
+  {
+   "q": "Can we keep using the kitchen during the work?",
+   "a": "Not for most of it. Plan a temporary kitchen elsewhere in the house with the fridge and a microwave."
+  }
+ ],
+ "sources": "US Census, ACS 5-year 2020-2024 (B25034, B25040); 780 CMR 51 R105.2; 248 CMR 3.00; Northborough Building Dept. site, read 2026-12-10."
+}

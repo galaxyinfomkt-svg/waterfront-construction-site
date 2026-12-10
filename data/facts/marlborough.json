@@ -1,0 +1,388 @@
+{
+ "town": "Marlborough",
+ "state": "MA",
+ "slug": "marlborough",
+ "label": "Marlborough, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 5,
+  "direction": "east",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Southborough",
+   "label": "Southborough, MA",
+   "slug": "southborough",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Hudson",
+   "label": "Hudson, MA",
+   "slug": "hudson",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Northborough",
+   "label": "Northborough, MA",
+   "slug": "northborough",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Berlin",
+   "label": "Berlin, MA",
+   "slug": "berlin",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Westborough",
+   "label": "Westborough, MA",
+   "slug": "westborough",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Bolton",
+   "label": "Bolton, MA",
+   "slug": "bolton",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Stow",
+   "label": "Stow, MA",
+   "slug": "stow",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Ashland",
+   "label": "Ashland, MA",
+   "slug": "ashland",
+   "miles": 7,
+   "direction": "southeast"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 17,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 28,
+   "direction": "southeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 29,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 29,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 35,
+   "direction": "northeast",
+   "outOfState": true
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 391,
+  "milesFromCoast": 30,
+  "housing": {
+   "homes": 17247,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 30,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 56,
+   "pctSingleFamily": 44,
+   "pctIn2to4FamilyBuildings": 22,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 2,
+    "1950s": 7,
+    "1960s": 15,
+    "1970s": 11,
+    "1980s": 16,
+    "1990s": 11,
+    "2000s": 7,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7513,
+   "attached": 1271,
+   "two": 1620,
+   "threeFour": 1350,
+   "fivePlus": 4941,
+   "mobile": 552,
+   "total": 17247
+  },
+  "heating": {
+   "occupiedHomes": 16665,
+   "homes": {
+    "gas": 10174,
+    "bottled": 559,
+    "electric": 3682,
+    "oil": 1860,
+    "wood": 31,
+    "solar": 11,
+    "other": 174,
+    "none": 174
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 3,
+    "electric": 22,
+    "oil": 11,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 513100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1217,
+   "datedBefore1800": 55,
+   "dated1800s": 817,
+   "dated1900to1949": 292,
+   "oldestDatedYear": 1657,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     179
+    ],
+    [
+     "Italianate",
+     126
+    ],
+    [
+     "Colonial Revival",
+     121
+    ],
+    [
+     "Victorian Eclectic",
+     89
+    ],
+    [
+     "Greek Revival",
+     84
+    ],
+    [
+     "Bungalow",
+     53
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Monument Square Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Marlborough Center Historic District",
+    "Pleasant Street Historic District",
+    "Wachusett Aqueduct Linear District",
+    "West Main Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    155
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "researched": {
+  "permitOffice": "City of Marlborough Office of Inspectional Services, 140 Main Street, 2nd floor. Permit applications go through the city's OpenGov online portal. Marlborough is a city, so permits come from the City, not a town.",
+  "permitSource": "https://www.marlborough-ma.gov/node/38",
+  "historicDistrictRule": "City ordinance establishes the Monument Square Historic District under M.G.L. Chapter 40C, with a Historic District Commission; inside the district no demolition permit is issued until the owner holds a certificate (appropriateness, non-applicability or hardship) from that Commission. The Historic District Commission is a separate body from the Marlborough Historical Commission.",
+  "historicSource": "https://ecode360.com/9210948 ; https://ecode360.com/9210929 ; https://www.marlborough-ma.gov/node/734",
+  "checked": "2026-12-10"
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "5",
+  "6",
+  "7",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "28",
+  "29",
+  "30",
+  "31",
+  "35",
+  "38",
+  "40",
+  "44",
+  "48",
+  "50",
+  "52",
+  "53",
+  "55",
+  "56",
+  "57",
+  "61",
+  "84",
+  "89",
+  "115",
+  "118",
+  "121",
+  "126",
+  "136",
+  "140",
+  "155",
+  "174",
+  "179",
+  "292",
+  "360",
+  "391",
+  "552",
+  "559",
+  "734",
+  "780",
+  "817",
+  "1217",
+  "1271",
+  "1350",
+  "1620",
+  "1657",
+  "1860",
+  "1974",
+  "1991",
+  "2012",
+  "2020",
+  "2024",
+  "2026",
+  "3682",
+  "4941",
+  "7513",
+  "10174",
+  "16665",
+  "17247",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "513100",
+  "9210929",
+  "9210948"
+ ]
+}

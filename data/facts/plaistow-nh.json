@@ -1,0 +1,183 @@
+{
+ "town": "Plaistow",
+ "state": "NH",
+ "slug": "plaistow-nh",
+ "label": "Plaistow, NH",
+ "county": "Rockingham County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 45,
+  "direction": "northeast",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Atkinson",
+   "label": "Atkinson, NH",
+   "slug": "atkinson-nh",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Haverhill",
+   "label": "Haverhill, MA",
+   "slug": "haverhill",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Hampstead",
+   "label": "Hampstead, NH",
+   "slug": "hampstead-nh",
+   "miles": 5,
+   "direction": "northwest"
+  },
+  {
+   "town": "Danville",
+   "label": "Danville, NH",
+   "slug": "danville-nh",
+   "miles": 5,
+   "direction": "north"
+  },
+  {
+   "town": "Salem",
+   "label": "Salem, NH",
+   "slug": "salem-nh",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Kingston",
+   "label": "Kingston, NH",
+   "slug": "kingston-nh",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Sandown",
+   "label": "Sandown, NH",
+   "slug": "sandown-nh",
+   "miles": 8,
+   "direction": "northwest"
+  },
+  {
+   "town": "Amesbury",
+   "label": "Amesbury, MA",
+   "slug": "amesbury",
+   "miles": 8,
+   "direction": "east"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 6,
+   "direction": "southwest",
+   "outOfState": true
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 21,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 21,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 39,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 56,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "_allowedNumbers": [
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "21",
+  "39",
+  "45",
+  "52",
+  "56"
+ ]
+}

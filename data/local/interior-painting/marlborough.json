@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "marlborough",
+ "meta": "Interior painting in Marlborough, MA: rental turnovers, older plaster in pre-1940 homes, and the lead rule per room. Free itemized estimate.",
+ "answer": "Waterfront Construction paints interiors in Marlborough: walls, ceilings, trim and doors in houses, condos and rental units. Many interior jobs here fall between tenants, when an empty unit has to be repainted and ready in a set window. Prep, primers and finishes in general are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Turnovers and occupied homes",
+   "paragraphs": [
+    "With 44% of the city's homes rented, repainting a unit between tenants is routine work in Marlborough. The fastest turnovers keep to one wall colour and one trim colour for the whole unit, with a washable finish on walls and semi-gloss on doors and trim, so touch-ups at the next turnover are simple.",
+    "Kitchens and baths in rentals get a paint made for humid rooms. Ceilings with water stains get a stain-blocking primer first, or the stain bleeds through again.",
+    "In an occupied home the job is planned room by room, so furniture moves once and the house stays usable. Trim and doors come last, after the walls, so that drips land on work that is about to be covered anyway."
+   ]
+  },
+  {
+   "heading": "Older plaster and the lead rule",
+   "paragraphs": [
+    "About 21% of Marlborough's homes were built before 1940. Their plaster walls and many-layered trim take more prep: cracks opened and taped, loose paint scraped, glossy oil paint sanded and primed with a bonding primer before latex goes on.",
+    "No city permit is needed to paint. The limit that matters in a home from before 1978 is the state's: once paid prep disturbs over 6 square feet of old paint in one room, the room has to be set up and cleaned as lead-safe work, and a landlord has further duties under the state lead law. More on city rules is on our [Marlborough page](/service-areas/marlborough)."
+   ]
+  },
+  {
+   "heading": "Condo hallways and shared spaces",
+   "paragraphs": [
+    "Halls, stairwells and lobbies in the city's larger buildings belong to the association, and repainting them is usually arranged by the property manager, often floor by floor so residents keep a way in and out. Fresh paint in a stairwell needs ventilation and clear signs, and the work hours follow the building's rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a whole rental unit be painted between tenants?",
+   "a": "Usually, if the unit is empty and the scope is set ahead. Repairs found on the walls are priced before work starts."
+  },
+  {
+   "q": "Do I need a special paint for bathrooms?",
+   "a": "A paint rated for high-humidity rooms holds up better there, along with a working exhaust fan."
+  },
+  {
+   "q": "Will you paint over wallpaper?",
+   "a": "It is better removed. Paint over wallpaper can lift the seams later."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "44": "100-56"
+ }
+}

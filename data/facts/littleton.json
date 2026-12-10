@@ -1,0 +1,362 @@
+{
+ "town": "Littleton",
+ "state": "MA",
+ "slug": "littleton",
+ "label": "Littleton, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 17,
+  "direction": "northeast",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Westford",
+   "label": "Westford, MA",
+   "slug": "westford",
+   "miles": 4,
+   "direction": "northeast"
+  },
+  {
+   "town": "Boxborough",
+   "label": "Boxborough, MA",
+   "slug": "boxborough",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Acton",
+   "label": "Acton, MA",
+   "slug": "acton",
+   "miles": 5,
+   "direction": "southeast"
+  },
+  {
+   "town": "Ayer",
+   "label": "Ayer, MA",
+   "slug": "ayer",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Harvard",
+   "label": "Harvard, MA",
+   "slug": "harvard",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Devens",
+   "label": "Devens, MA",
+   "slug": "devens",
+   "miles": 6,
+   "direction": "west"
+  },
+  {
+   "town": "Groton",
+   "label": "Groton, MA",
+   "slug": "groton",
+   "miles": 7,
+   "direction": "northwest"
+  },
+  {
+   "town": "Carlisle",
+   "label": "Carlisle, MA",
+   "slug": "carlisle",
+   "miles": 7,
+   "direction": "east"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 22,
+   "direction": "southeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 22,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 22,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 23,
+   "direction": "northeast",
+   "outOfState": true
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 38,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 215,
+  "milesFromCoast": 30,
+  "housing": {
+   "homes": 3975,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 39,
+   "pctBuiltBefore1980": 52,
+   "pctOwnerOccupied": 84,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 7,
+    "1950s": 16,
+    "1960s": 6,
+    "1970s": 7,
+    "1980s": 8,
+    "1990s": 11,
+    "2000s": 13,
+    "2010s": 12,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3330,
+   "attached": 121,
+   "two": 34,
+   "threeFour": 66,
+   "fivePlus": 344,
+   "mobile": 80,
+   "total": 3975
+  },
+  "heating": {
+   "occupiedHomes": 3804,
+   "homes": {
+    "gas": 1638,
+    "bottled": 473,
+    "electric": 380,
+    "oil": 1184,
+    "wood": 87,
+    "solar": 19,
+    "other": 18,
+    "none": 5
+   },
+   "pct": {
+    "gas": 43,
+    "bottled": 12,
+    "electric": 10,
+    "oil": 31,
+    "wood": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 658300,
+  "utilities": {
+   "electric": "Littleton Electric Light & Water Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 353,
+   "datedBefore1800": 43,
+   "dated1800s": 164,
+   "dated1900to1949": 100,
+   "oldestDatedYear": 1676,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     43
+    ],
+    [
+     "Victorian Eclectic",
+     39
+    ],
+    [
+     "Greek Revival",
+     38
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Italianate",
+     17
+    ],
+    [
+     "Colonial",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    116,
+    159
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "23",
+  "29",
+  "30",
+  "31",
+  "33",
+  "34",
+  "35",
+  "38",
+  "39",
+  "43",
+  "48",
+  "50",
+  "52",
+  "66",
+  "80",
+  "84",
+  "87",
+  "100",
+  "116",
+  "117",
+  "121",
+  "139",
+  "159",
+  "164",
+  "215",
+  "344",
+  "353",
+  "380",
+  "473",
+  "780",
+  "1184",
+  "1638",
+  "1676",
+  "1977",
+  "1991",
+  "2016",
+  "2020",
+  "2024",
+  "2026",
+  "3330",
+  "3804",
+  "3975",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "658300"
+ ]
+}

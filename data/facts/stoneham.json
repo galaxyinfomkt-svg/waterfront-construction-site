@@ -1,0 +1,372 @@
+{
+ "town": "Stoneham",
+ "state": "MA",
+ "slug": "stoneham",
+ "label": "Stoneham, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 30,
+  "direction": "east",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Melrose",
+   "label": "Melrose, MA",
+   "slug": "melrose",
+   "miles": 2,
+   "direction": "southeast"
+  },
+  {
+   "town": "Wakefield",
+   "label": "Wakefield, MA",
+   "slug": "wakefield",
+   "miles": 2,
+   "direction": "northeast"
+  },
+  {
+   "town": "Woburn",
+   "label": "Woburn, MA",
+   "slug": "woburn",
+   "miles": 3,
+   "direction": "west"
+  },
+  {
+   "town": "Winchester",
+   "label": "Winchester, MA",
+   "slug": "winchester",
+   "miles": 3,
+   "direction": "southwest"
+  },
+  {
+   "town": "Reading",
+   "label": "Reading, MA",
+   "slug": "reading",
+   "miles": 3,
+   "direction": "north"
+  },
+  {
+   "town": "Malden",
+   "label": "Malden, MA",
+   "slug": "malden",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Medford",
+   "label": "Medford, MA",
+   "slug": "medford",
+   "miles": 4,
+   "direction": "south"
+  },
+  {
+   "town": "Saugus",
+   "label": "Saugus, MA",
+   "slug": "saugus",
+   "miles": 5,
+   "direction": "east"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 5,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 5,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 15,
+   "direction": "southwest",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 22,
+   "direction": "north",
+   "outOfState": true
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 31,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 153,
+  "milesFromCoast": 10,
+  "housing": {
+   "homes": 10196,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 25,
+   "pctBuiltBefore1960": 46,
+   "pctBuiltBefore1980": 70,
+   "pctOwnerOccupied": 71,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 15,
+   "pctByDecade": {
+    "pre1940": 25,
+    "1940s": 5,
+    "1950s": 16,
+    "1960s": 12,
+    "1970s": 12,
+    "1980s": 12,
+    "1990s": 6,
+    "2000s": 4,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5531,
+   "attached": 412,
+   "two": 785,
+   "threeFour": 413,
+   "fivePlus": 3055,
+   "mobile": 0,
+   "total": 10196
+  },
+  "heating": {
+   "occupiedHomes": 9749,
+   "homes": {
+    "gas": 4320,
+    "bottled": 292,
+    "electric": 2057,
+    "oil": 2810,
+    "solar": 18,
+    "other": 107,
+    "none": 145
+   },
+   "pct": {
+    "gas": 44,
+    "bottled": 3,
+    "electric": 21,
+    "oil": 29,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 671900,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 235,
+   "datedBefore1800": 8,
+   "dated1800s": 172,
+   "dated1900to1949": 36,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     42
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Queen Anne",
+     36
+    ],
+    [
+     "Second Empire",
+     17
+    ],
+    [
+     "Victorian Eclectic",
+     12
+    ],
+    [
+     "Colonial Revival",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Central Square Historic District",
+    "Middlesex Fells Reservation Parkways",
+    "Middlesex Fells Reservoirs Historic District",
+    "Nobility Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 117,
+   "frostNightsRange": [
+    97,
+    135
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "25",
+  "27",
+  "29",
+  "30",
+  "31",
+  "36",
+  "39",
+  "40",
+  "42",
+  "44",
+  "46",
+  "49",
+  "52",
+  "54",
+  "70",
+  "71",
+  "97",
+  "107",
+  "117",
+  "119",
+  "135",
+  "145",
+  "153",
+  "172",
+  "235",
+  "292",
+  "412",
+  "413",
+  "780",
+  "785",
+  "1700",
+  "1964",
+  "1991",
+  "2017",
+  "2020",
+  "2024",
+  "2026",
+  "2057",
+  "2810",
+  "3055",
+  "4320",
+  "5531",
+  "9749",
+  "10196",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "671900"
+ ]
+}

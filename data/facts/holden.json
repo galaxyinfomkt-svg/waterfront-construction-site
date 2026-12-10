@@ -1,0 +1,371 @@
+{
+ "town": "Holden",
+ "state": "MA",
+ "slug": "holden",
+ "label": "Holden, MA",
+ "county": "Worcester County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 12,
+  "direction": "west",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Jefferson",
+   "label": "Jefferson, MA",
+   "slug": "jefferson",
+   "miles": 2,
+   "direction": "north"
+  },
+  {
+   "town": "West Boylston",
+   "label": "West Boylston, MA",
+   "slug": "west-boylston",
+   "miles": 4,
+   "direction": "east"
+  },
+  {
+   "town": "Paxton",
+   "label": "Paxton, MA",
+   "slug": "paxton",
+   "miles": 4,
+   "direction": "southwest"
+  },
+  {
+   "town": "Rutland",
+   "label": "Rutland, MA",
+   "slug": "rutland",
+   "miles": 4,
+   "direction": "west"
+  },
+  {
+   "town": "Princeton",
+   "label": "Princeton, MA",
+   "slug": "princeton",
+   "miles": 7,
+   "direction": "north"
+  },
+  {
+   "town": "Worcester",
+   "label": "Worcester, MA",
+   "slug": "worcester",
+   "miles": 7,
+   "direction": "southeast"
+  },
+  {
+   "town": "Leicester",
+   "label": "Leicester, MA",
+   "slug": "leicester",
+   "miles": 8,
+   "direction": "south"
+  },
+  {
+   "town": "Sterling",
+   "label": "Sterling, MA",
+   "slug": "sterling",
+   "miles": 8,
+   "direction": "northeast"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 33,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 40,
+   "direction": "southeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 44,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 44,
+   "direction": "east",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 45,
+   "direction": "northeast",
+   "outOfState": true
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 823,
+  "milesFromCoast": 46,
+  "housing": {
+   "homes": 7188,
+   "typicalYearBuilt": 1971,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 85,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 5,
+    "1950s": 20,
+    "1960s": 13,
+    "1970s": 12,
+    "1980s": 12,
+    "1990s": 7,
+    "2000s": 12,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5863,
+   "attached": 294,
+   "two": 101,
+   "threeFour": 125,
+   "fivePlus": 793,
+   "mobile": 0,
+   "total": 7188
+  },
+  "heating": {
+   "occupiedHomes": 7158,
+   "homes": {
+    "gas": 1355,
+    "bottled": 422,
+    "electric": 723,
+    "oil": 4342,
+    "wood": 216,
+    "other": 88,
+    "none": 12
+   },
+   "pct": {
+    "gas": 19,
+    "bottled": 6,
+    "electric": 10,
+    "oil": 61,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 470700,
+  "utilities": {
+   "electric": "Holden Municipal Light Department",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 379,
+   "datedBefore1800": 36,
+   "dated1800s": 199,
+   "dated1900to1949": 115,
+   "oldestDatedYear": 1733,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     72
+    ],
+    [
+     "Victorian Eclectic",
+     54
+    ],
+    [
+     "Federal",
+     37
+    ],
+    [
+     "Colonial Revival",
+     37
+    ],
+    [
+     "Colonial",
+     30
+    ],
+    [
+     "Craftsman",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Boyden Road Historic District",
+    "Holden Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Eagleville Historic District",
+    "Holden Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    111,
+    153
+   ],
+   "daysNeverAboveFreezing": 42,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "03",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "19",
+  "20",
+  "30",
+  "33",
+  "35",
+  "36",
+  "37",
+  "40",
+  "42",
+  "44",
+  "45",
+  "46",
+  "50",
+  "52",
+  "54",
+  "60",
+  "61",
+  "72",
+  "82",
+  "85",
+  "88",
+  "101",
+  "111",
+  "115",
+  "116",
+  "125",
+  "131",
+  "153",
+  "199",
+  "216",
+  "294",
+  "379",
+  "422",
+  "723",
+  "780",
+  "793",
+  "823",
+  "1355",
+  "1733",
+  "1971",
+  "1991",
+  "2020",
+  "2024",
+  "2026",
+  "4342",
+  "5863",
+  "7158",
+  "7188",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "470700"
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "town": "Danvers",
+ "state": "MA",
+ "slug": "danvers",
+ "label": "Danvers, MA",
+ "county": "Essex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 40,
+  "direction": "northeast",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Beverly",
+   "label": "Beverly, MA",
+   "slug": "beverly",
+   "miles": 3,
+   "direction": "southeast"
+  },
+  {
+   "town": "Wenham",
+   "label": "Wenham, MA",
+   "slug": "wenham",
+   "miles": 3,
+   "direction": "northeast"
+  },
+  {
+   "town": "Peabody",
+   "label": "Peabody, MA",
+   "slug": "peabody",
+   "miles": 3,
+   "direction": "south"
+  },
+  {
+   "town": "Salem",
+   "label": "Salem, MA",
+   "slug": "salem",
+   "miles": 4,
+   "direction": "southeast"
+  },
+  {
+   "town": "Topsfield",
+   "label": "Topsfield, MA",
+   "slug": "topsfield",
+   "miles": 4,
+   "direction": "north"
+  },
+  {
+   "town": "Middleton",
+   "label": "Middleton, MA",
+   "slug": "middleton",
+   "miles": 5,
+   "direction": "west"
+  },
+  {
+   "town": "Hamilton",
+   "label": "Hamilton, MA",
+   "slug": "hamilton",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Marblehead",
+   "label": "Marblehead, MA",
+   "slug": "marblehead",
+   "miles": 6,
+   "direction": "southeast"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 7,
+   "direction": "west",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 7,
+   "direction": "west",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 20,
+   "direction": "northwest",
+   "outOfState": true
+  },
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 25,
+   "direction": "southwest",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 40,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 23,
+  "milesFromCoast": 4,
+  "housing": {
+   "homes": 11536,
+   "typicalYearBuilt": 1963,
+   "pctBuiltBefore1940": 25,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 69,
+   "pctSingleFamily": 58,
+   "pctIn2to4FamilyBuildings": 18,
+   "pctByDecade": {
+    "pre1940": 25,
+    "1940s": 3,
+    "1950s": 15,
+    "1960s": 19,
+    "1970s": 7,
+    "1980s": 9,
+    "1990s": 5,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6643,
+   "attached": 698,
+   "two": 800,
+   "threeFour": 488,
+   "fivePlus": 2759,
+   "mobile": 133,
+   "total": 11536
+  },
+  "heating": {
+   "occupiedHomes": 11005,
+   "homes": {
+    "gas": 5343,
+    "bottled": 274,
+    "electric": 1633,
+    "oil": 3504,
+    "wood": 39,
+    "other": 81,
+    "none": 131
+   },
+   "pct": {
+    "gas": 49,
+    "bottled": 2,
+    "electric": 15,
+    "oil": 32,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 644200,
+  "utilities": {
+   "electric": "Danvers Electric Division",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 643,
+   "datedBefore1800": 57,
+   "dated1800s": 425,
+   "dated1900to1949": 78,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     153
+    ],
+    [
+     "Italianate",
+     81
+    ],
+    [
+     "Colonial Revival",
+     36
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Victorian Eclectic",
+     31
+    ],
+    [
+     "Colonial",
+     23
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Glen Magna Estate",
+    "Holten House",
+    "Salem Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Glen Magna Estate",
+    "Holten House",
+    "Salem Village Historic District",
+    "State Lunatic Hospital at Danvers"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 116,
+   "frostNightsRange": [
+    90,
+    133
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "03",
+  "10",
+  "11",
+  "15",
+  "18",
+  "19",
+  "20",
+  "23",
+  "25",
+  "27",
+  "30",
+  "31",
+  "32",
+  "33",
+  "36",
+  "39",
+  "40",
+  "43",
+  "48",
+  "49",
+  "50",
+  "52",
+  "57",
+  "58",
+  "69",
+  "78",
+  "81",
+  "90",
+  "116",
+  "118",
+  "131",
+  "133",
+  "153",
+  "274",
+  "425",
+  "488",
+  "643",
+  "698",
+  "780",
+  "800",
+  "1633",
+  "1650",
+  "1963",
+  "1991",
+  "2020",
+  "2024",
+  "2026",
+  "2759",
+  "3504",
+  "5343",
+  "6643",
+  "11005",
+  "11536",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "644200"
+ ]
+}

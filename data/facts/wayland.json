@@ -1,0 +1,371 @@
+{
+ "town": "Wayland",
+ "state": "MA",
+ "slug": "wayland",
+ "label": "Wayland, MA",
+ "county": "Middlesex County",
+ "isBase": false,
+ "fromNorthborough": {
+  "miles": 15,
+  "direction": "east",
+  "note": "straight line, town centre to town centre (lib/towns.ts)"
+ },
+ "nearestServedPlaces": [
+  {
+   "town": "Weston",
+   "label": "Weston, MA",
+   "slug": "weston",
+   "miles": 3,
+   "direction": "east"
+  },
+  {
+   "town": "Sudbury",
+   "label": "Sudbury, MA",
+   "slug": "sudbury",
+   "miles": 3,
+   "direction": "northwest"
+  },
+  {
+   "town": "Lincoln",
+   "label": "Lincoln, MA",
+   "slug": "lincoln",
+   "miles": 5,
+   "direction": "northeast"
+  },
+  {
+   "town": "Natick",
+   "label": "Natick, MA",
+   "slug": "natick",
+   "miles": 6,
+   "direction": "south"
+  },
+  {
+   "town": "Wellesley",
+   "label": "Wellesley, MA",
+   "slug": "wellesley",
+   "miles": 6,
+   "direction": "southeast"
+  },
+  {
+   "town": "Framingham",
+   "label": "Framingham, MA",
+   "slug": "framingham",
+   "miles": 6,
+   "direction": "southwest"
+  },
+  {
+   "town": "Waltham",
+   "label": "Waltham, MA",
+   "slug": "waltham",
+   "miles": 6,
+   "direction": "east"
+  },
+  {
+   "town": "Maynard",
+   "label": "Maynard, MA",
+   "slug": "maynard",
+   "miles": 7,
+   "direction": "northwest"
+  }
+ ],
+ "ourDocumentedJobs": [
+  {
+   "projectId": "home-addition-needham-ma",
+   "title": "Front Porch Addition in Needham, MA",
+   "town": "Needham, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A covered front porch added across the front of a two-story colonial in Needham, MA: excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind it.",
+   "url": "/projects/home-addition-needham-ma",
+   "milesFromHere": 9,
+   "direction": "southeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-exterior-lynnfield-ma",
+   "title": "Two-Story Addition and Exterior Remodel in Lynnfield, MA",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions",
+    "siding",
+    "window-replacement",
+    "door-installation"
+   ],
+   "whatThePhotosShow": "A two-story addition and exterior remodel in Lynnfield, MA: the addition framed and sheathed in ZIP System panels, black windows including three arched-top units, the main house's second floor wrapped and fitted with new windows, a front porch, and white siding.",
+   "url": "/projects/home-addition-exterior-lynnfield-ma",
+   "milesFromHere": 20,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "home-addition-framing-lynnfield-ma",
+   "title": "Home Addition Framing in Lynnfield, MA: Winter Site Videos",
+   "town": "Lynnfield, MA",
+   "shows": [
+    "home-additions"
+   ],
+   "whatThePhotosShow": "A home addition in Lynnfield, MA, filmed in winter while it was being framed: new walls sheathed in green ZIP System panels rise above the gray-sided first floor, with the roof framing and red roof sheathing in progress.",
+   "url": "/projects/home-addition-framing-lynnfield-ma",
+   "milesFromHere": 20,
+   "direction": "northeast",
+   "outOfState": false
+  },
+  {
+   "projectId": "kitchen-remodel-mansfield-ma",
+   "title": "Kitchen Remodel in Mansfield, MA",
+   "town": "Mansfield, MA",
+   "shows": [
+    "kitchen-remodeling"
+   ],
+   "whatThePhotosShow": "A finished kitchen remodel in Mansfield, MA, with white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash.",
+   "url": "/projects/kitchen-remodel-mansfield-ma",
+   "milesFromHere": 24,
+   "direction": "south",
+   "outOfState": false
+  },
+  {
+   "projectId": "pool-deck-salem-nh",
+   "title": "Above-Ground Pool Deck in Salem, NH",
+   "town": "Salem, NH",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A deck we built around an above-ground pool in Salem, NH: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard.",
+   "url": "/projects/pool-deck-salem-nh",
+   "milesFromHere": 31,
+   "direction": "north",
+   "outOfState": true
+  },
+  {
+   "projectId": "bathroom-remodels",
+   "title": "Bathroom Remodels: Tiled Showers and Frameless Glass",
+   "town": "Massachusetts",
+   "shows": [
+    "bathroom-remodeling"
+   ],
+   "whatThePhotosShow": "Photos from several bathroom remodels by Waterfront Construction: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout.",
+   "url": "/projects/bathroom-remodels",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  },
+  {
+   "projectId": "exterior-remodel-siding-deck",
+   "title": "Deck and Stairs with Lattice Skirting",
+   "town": "Massachusetts",
+   "shows": [
+    "decks"
+   ],
+   "whatThePhotosShow": "A 52-second walk-around video of a deck and stairs: pressure-treated railings and balusters, white lattice skirting, gray deck boards and stair treads with white risers, beside a house with gray siding.",
+   "url": "/projects/exterior-remodel-siding-deck",
+   "milesFromHere": null,
+   "direction": null,
+   "outOfState": false,
+   "townNotPublished": true
+  }
+ ],
+ "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 117,
+  "milesFromCoast": 21,
+  "housing": {
+   "homes": 5245,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 19,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 88,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 19,
+    "1940s": 7,
+    "1950s": 20,
+    "1960s": 15,
+    "1970s": 7,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 6,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4131,
+   "attached": 506,
+   "two": 170,
+   "threeFour": 71,
+   "fivePlus": 367,
+   "mobile": 0,
+   "total": 5245
+  },
+  "heating": {
+   "occupiedHomes": 5062,
+   "homes": {
+    "gas": 3168,
+    "bottled": 82,
+    "electric": 602,
+    "oil": 1192,
+    "solar": 18
+   },
+   "pct": {
+    "gas": 63,
+    "bottled": 2,
+    "electric": 12,
+    "oil": 24
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 978400,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 267,
+   "datedBefore1800": 26,
+   "dated1800s": 169,
+   "dated1900to1949": 56,
+   "oldestDatedYear": 1645,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     47
+    ],
+    [
+     "Italianate",
+     37
+    ],
+    [
+     "Federal",
+     35
+    ],
+    [
+     "Greek Revival",
+     26
+    ],
+    [
+     "Colonial",
+     24
+    ],
+    [
+     "Victorian Eclectic",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bow Road Historic District",
+    "First Parish Church, Carriage Shed and Parish House",
+    "Wayland Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Cochituate Aqueduct Linear District",
+    "First Parish Church, Carriage Shed and Parish House",
+    "Wayland Center Historic District",
+    "Weston Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    107,
+    151
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "01",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "15",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24",
+  "26",
+  "27",
+  "31",
+  "35",
+  "37",
+  "40",
+  "47",
+  "48",
+  "52",
+  "56",
+  "63",
+  "69",
+  "71",
+  "79",
+  "82",
+  "88",
+  "107",
+  "117",
+  "119",
+  "132",
+  "151",
+  "169",
+  "170",
+  "267",
+  "367",
+  "506",
+  "602",
+  "780",
+  "1192",
+  "1645",
+  "1962",
+  "1991",
+  "2011",
+  "2020",
+  "2024",
+  "2025",
+  "2026",
+  "3168",
+  "4131",
+  "5062",
+  "5245",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "301.2",
+  "978400"
+ ]
+}

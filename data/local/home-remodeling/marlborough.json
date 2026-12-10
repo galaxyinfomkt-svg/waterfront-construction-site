@@ -1,0 +1,39 @@
+{
+ "service": "home-remodeling",
+ "town": "marlborough",
+ "meta": "Whole-home and interior remodeling in Marlborough, MA: condos, two-families, older downtown houses and the city's permits. Free itemized estimate.",
+ "answer": "Waterfront Construction takes whole-home and interior remodels in Marlborough, from a full first floor in a single house to a unit in a larger building. With 4,941 homes in buildings of five or more units, a remodel in this city often starts with the condominium's rules, not with the floor plan. The general scope of a remodel is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condos and multi-unit buildings",
+   "paragraphs": [
+    "In a condominium, the unit owner usually controls the finishes inside the walls, while the association controls structure, risers, exterior walls and often the plumbing and wiring beyond the unit. A remodel that moves a kitchen or a bathroom can need the association's written approval, and many buildings limit work hours and noise.",
+    "Sound between units is the other issue. When flooring changes from carpet to hard surface, many associations require an underlayment rated for impact noise. Ask for the building's rule before choosing the floor.",
+    "In a two-family, a remodel of one unit has to keep the other unit's exits and utilities working throughout, and a shared basement or stair may need fire separation restored where old walls were opened."
+   ]
+  },
+  {
+   "heading": "Older houses and the city's permits",
+   "paragraphs": [
+    "About 30% of Marlborough's homes were built before 1960, and the historic inventory records 53 Bungalow and 121 Colonial Revival buildings from the early 1900s. Those houses often have plaster walls, a center stair and small rooms that owners want to open up. Finding which walls carry the floors above comes first. Old wiring and steel or galvanized supply pipe often turn up once walls open, and both are cheaper to replace while the room is bare than later through finished plaster.",
+    "Moving walls is a building permit job with the city, and each licensed trade files its own permit for pipes, gas or wiring, all on OpenGov; the office is on our [Marlborough page](/service-areas/marlborough). Opening painted walls in a pre-1978 home also brings in the state lead rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remodel my condo without the association?",
+   "a": "Finishes, often yes; anything touching structure, risers or common walls, usually not. Read the master deed and rules first."
+  },
+  {
+   "q": "Can my basement become a bedroom?",
+   "a": "Only with a window or door big enough to escape through in a fire, and only once the basement is dry."
+  },
+  {
+   "q": "Can one unit of a two-family be redone while the other is occupied?",
+   "a": "Yes, with planning for noise, dust, and keeping shared utilities and exits working."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); MHC MACRIS via MassGIS; 454 CMR 22.00; IRC R310; City of Marlborough OIS, checked 2026-12-10."
+}

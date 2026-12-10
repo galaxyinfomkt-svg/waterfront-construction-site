@@ -1,0 +1,43 @@
+{
+ "service": "decks",
+ "town": "marlborough",
+ "meta": "Deck building in Marlborough, MA: rear decks on two-families, snow load, wetland review by the city's Conservation Commission, and permits.",
+ "answer": "Waterfront Construction builds decks in Marlborough, about 5 miles east of our Northborough office. Many decks in the city are on two-families and attached units, where one deck may serve two households and the lot is tight. Framing, materials and railings in general are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Decks on tight lots and shared buildings",
+   "paragraphs": [
+    "Only 44% of Marlborough's homes are single-family houses, and on the city's smaller lots a deck often sits close to a side lot line, so zoning setbacks are checked with the Office of Inspectional Services before the design is final.",
+    "On a two-family, an upper-level deck or porch is common, and it is a structure two households depend on as a second way out. Its posts, beams and guards deserve a close look when the boards are replaced, along with the surface. Guards on an upper deck must be tall and strong enough to stop a fall, and old railings often are not.",
+    "Marlborough's code snow figure for the ground is 50 pounds for each square foot. Under a roof valley or a steep roof, sliding snow piles far more onto a deck, so the joists and beams are sized for where it actually sits."
+   ]
+  },
+  {
+   "heading": "Wetlands and permits",
+   "paragraphs": [
+    "The city permits attached decks through OpenGov. If the yard has a pond, a brook or soggy ground within 100 feet of the work, Marlborough's Conservation Commission may have to look at it first, and that can take longer than the building permit. The [Marlborough page](/service-areas/marlborough) lists the city offices.",
+    "Footings for a deck go below the frost line, and a ledger fastened to the house needs flashing over it. Both are checked at inspection."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck in photos",
+  "text": "Our deck case study is a pool deck in Salem, NH, about 35 miles northeast of Marlborough: a pressure-treated frame, gray decking with a picture-frame border and white railings."
+ },
+ "faqs": [
+  {
+   "q": "Can the deck on my two-family be rebuilt one level at a time?",
+   "a": "Sometimes, but the posts often carry both levels, so the structure is looked at as one before any part is replaced."
+  },
+  {
+   "q": "Does the city need to approve a deck near a pond?",
+   "a": "Possibly. Work that close to water can need the city's conservation review before the building permit is useful."
+  },
+  {
+   "q": "Is a freestanding deck easier to permit?",
+   "a": "It avoids the ledger detail at the house, but it still needs footings and usually a permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); 310 CMR 10.02; City of Marlborough OIS, checked 2026-12-10."
+}

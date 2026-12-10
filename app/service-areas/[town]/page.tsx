@@ -15,6 +15,9 @@ import { pageGraph, webPageNode, breadcrumbNode, imageNode, placeNode, pageUrl }
 import { areaCopy } from "@/lib/area-copy";
 import HeroPhoto from "@/components/HeroPhoto";
 import { townHero } from "@/lib/hero-photos";
+import LocalBody from "@/components/LocalBody";
+import LocalText from "@/components/LocalText";
+import { hubPage, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
 
 // City hubs: one page per served place (201: cities and towns, villages and Devens), all prerendered (spec §5).
 // Every string comes from areaCopy() (lib/area-copy.ts), built only from verifiable data; keep the rendered order in
@@ -36,7 +39,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = resolve(town);
   if (!c) return {};
   const k = areaCopy(c);
-  return pageMeta({ title: k.title, absoluteTitle: k.titleIsAbsolute, description: k.description, path: k.path, image: k.og });
+  // Authored hub text (lib/local-pages.ts) brings its own meta description; title, H1 and URL never change.
+  const lp = hubPage(town);
+  return pageMeta({ title: k.title, absoluteTitle: k.titleIsAbsolute, description: lp?.meta ?? k.description, path: k.path, image: k.og });
 }
 
 const block = "mt-12 border-t border-line pt-12"; // body blocks are separated by a hairline
@@ -55,20 +60,59 @@ export default async function CityHubPage({ params }: Props) {
   if (!c) notFound();
   const k = areaCopy(c);
   const CL = cityLabel(c);
+  // Authored hub? Then summary, body and questions come from data/local/_hub/<town>.json (components/LocalBody.tsx).
+  const lp = hubPage(town);
+  const showQuote = Boolean(k.quote) && (!lp || SHOW_TESTIMONIALS);
 
   const ld = pageGraph([
     webPageNode({
-      path: k.path, type: "CollectionPage", name: k.h1, description: k.description,
+      path: k.path, type: "CollectionPage", name: k.h1, description: lp?.meta ?? k.description,
       mainEntity: {
         "@type": "ItemList", name: `Our services in ${CL}`, numberOfItems: k.services.length,
         itemListElement: k.services.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.label, url: pageUrl(s.href) })),
       },
       spatialCoverage: placeNode(c), primaryImage: k.sameTownPhoto?.src,
-      dateModified: k.updated.iso, relatedLink: k.caseStudyLinks.map(pageUrl),
+      dateModified: lp ? LOCAL_PAGES_UPDATED : k.updated.iso, relatedLink: k.caseStudyLinks.map(pageUrl),
     }),
     k.sameTownPhoto ? imageNode(k.sameTownPhoto.src, { caption: k.sameTownPhoto.caption, own: true, place: placeNode(c) }) : null,
     breadcrumbNode(k.crumbs),
   ]);
+
+  // The <nav> link lists, the same in both layouts: the ten service pages, and the 8 nearest city hubs.
+  const servicesNav = (
+    <>
+            {/* SERVICES — the ten service×town pages, D10 order, 2 columns from sm (5 full rows); a muted proof line only
+                where a located case study of that service exists */}
+            <nav aria-labelledby="services-h">
+              <h2 id="services-h" className="text-h2-doc text-navy">{k.servicesHeading}</h2>
+              <ul className={`mt-8 ${twoColRules} ${stackItems}`}>
+                {k.services.map((s) => (
+                  <li key={s.slug}>
+                    <Link prefetch={false} href={s.href} className="link-nav">{s.label}</Link>{" "}
+                    {s.meta && <span>{s.meta}</span>}{" "}
+                  </li>
+                ))}
+              </ul>
+            </nav>
+    </>
+  );
+  const nearbyNav = (first: boolean) => (
+    <>
+            {/* NEARBY — the 8 true nearest places, each linking its own city hub, with the distance from this place */}
+            <nav aria-labelledby="nearby-h" className={first ? block : undefined}>
+              <h2 id="nearby-h" className="text-h2-doc text-navy">{k.nearbyHeading}</h2>
+              <ul className={`mt-6 ${twoColRules} ${rowItems}`}>
+                {k.nearby.map((n) => (
+                  <li key={n.href}>
+                    <Link prefetch={false} href={n.href} className="link-nav">{n.label}</Link>{" "}
+                    <span>{n.meta}</span>{" "}
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+    </>
+  );
 
   return (
     <>
@@ -84,7 +128,7 @@ export default async function CityHubPage({ params }: Props) {
             {/* Typeset keeps "Town, ST" on one line; a long hyphenated name (Manchester-by-the-Sea, MA) cannot fit one line
                 at 360px, so it is left to break at its hyphens instead of overflowing. */}
             <h1 className="mt-5 text-h1-long text-navy">{CL.length <= 20 ? <Typeset text={k.h1} /> : k.h1}</h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{k.summary}</p>
+            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{lp ? <LocalText text={lp.answer} /> : k.summary}</p>
             {k.heroNotes.map((n) => (
               <p key={n.text} className="mt-4 text-ink/80 max-w-[34em] mx-auto">
                 {n.text}{" "}
@@ -105,7 +149,7 @@ export default async function CityHubPage({ params }: Props) {
 
           <EstimateForm className="min-w-0 self-start lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2" />
 
-          {k.quote && (
+          {showQuote && k.quote && (
             <figure className="min-w-0 lg:col-span-7 lg:col-start-1 lg:row-start-2 border-t border-line pt-6">
               <blockquote className="font-display text-[1.375rem] leading-[1.4] text-navy max-w-[34em] mx-auto">“{k.quote.text}”</blockquote>
               <figcaption className="mt-3 mx-auto max-w-[40em] text-[13px] text-muted text-balance">
@@ -117,24 +161,16 @@ export default async function CityHubPage({ params }: Props) {
         </div>
       </section>
 
+      {lp ? (
+        <LocalBody page={lp} lead={servicesNav} navs={nearbyNav(false)} />
+      ) : (
+        <>
       {/* BODY — one centered column (46rem): the ten services, the place at a glance and the nearest documented work
           (first half); the mid-page estimate band; then permits, questions and the nearby hubs (second half) */}
       <section className="section-doc bg-paper">
         <div className="container-x">
           <div className="max-w-[46rem] mx-auto">
-            {/* SERVICES — the ten service×town pages, D10 order, 2 columns from sm (5 full rows); a muted proof line only
-                where a located case study of that service exists */}
-            <nav aria-labelledby="services-h">
-              <h2 id="services-h" className="text-h2-doc text-navy">{k.servicesHeading}</h2>
-              <ul className={`mt-8 ${twoColRules} ${stackItems}`}>
-                {k.services.map((s) => (
-                  <li key={s.slug}>
-                    <Link prefetch={false} href={s.href} className="link-nav">{s.label}</Link>{" "}
-                    {s.meta && <span>{s.meta}</span>}{" "}
-                  </li>
-                ))}
-              </ul>
-            </nav>
+            {servicesNav}
             <CtaRow className="mt-10" />
 
             {/* AT A GLANCE — label over value, centered (inherited), 1 / 2 columns */}
@@ -235,25 +271,15 @@ export default async function CityHubPage({ params }: Props) {
               </>
             )}
 
-            {/* NEARBY — the 8 true nearest places, each linking its own city hub, with the distance from this place */}
-            <nav aria-labelledby="nearby-h" className={block}>
-              <h2 id="nearby-h" className="text-h2-doc text-navy">{k.nearbyHeading}</h2>
-              <ul className={`mt-6 ${twoColRules} ${rowItems}`}>
-                {k.nearby.map((n) => (
-                  <li key={n.href}>
-                    <Link prefetch={false} href={n.href} className="link-nav">{n.label}</Link>{" "}
-                    <span>{n.meta}</span>{" "}
-                  </li>
-                ))}
-              </ul>
-            </nav>
-
+            {nearbyNav(true)}
             <p className="mt-12 mx-auto max-w-[40em] text-[13px] text-muted">
               {k.footnote} {k.updated.label} <time dateTime={k.updated.iso}>{k.updated.date}</time>.
             </p>
           </div>
         </div>
       </section>
+        </>
+      )}
     </>
   );
 }

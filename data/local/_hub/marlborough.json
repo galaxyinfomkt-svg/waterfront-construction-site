@@ -1,0 +1,46 @@
+{
+ "service": "_hub",
+ "town": "marlborough",
+ "meta": "Home improvement in Marlborough, MA, 5 miles east of our Northborough office: city permits at 140 Main Street, housing facts and a free estimate.",
+ "answer": "Waterfront Construction works in Marlborough from our office at 44 Bearfoot Road in Northborough, about 5 miles west of the city centre. We take ten kinds of home projects here, from siding and windows to kitchens, baths and additions, and every estimate is free, itemized and in writing.",
+ "sections": [
+  {
+   "heading": "A city of many building types",
+   "paragraphs": [
+    "Marlborough is a city, not a town, and its housing shows it. The Census counts 17,247 homes, and only 44% are single-family houses. There are 1,620 homes in two-family buildings, 1,350 in three- and four-unit buildings, 4,941 in buildings of five or more units and 552 mobile homes. Just over half, 56%, are lived in by their owners.",
+    "Age is just as mixed. About 21% of the homes were built before 1940, mostly in and around the old downtown, and the typical home dates from 1974. Building picked up again in the 1960s, at 15% of today's homes, and in the 1980s, at 16%.",
+    "The Massachusetts Historical Commission has 1,217 Marlborough buildings on its inventory, the oldest dated 1657, and the city has a local historic district around Monument Square. The Census puts the median home value at $513,100."
+   ]
+  },
+  {
+   "heading": "Permits in Marlborough",
+   "paragraphs": [
+    "Because Marlborough is a city, permits come from the City of Marlborough Office of Inspectional Services, on the 2nd floor at 140 Main Street. Applications go through the city's OpenGov online portal, which also handles plumbing, gas and electrical permits filed by the trades.",
+    "Inside the Monument Square Historic District, a separate body, the Historic District Commission, reviews exterior changes and must issue a certificate before the city can grant a demolition permit there. That commission is not the same as the Marlborough Historical Commission, which advises the city on preservation in general. The city adopted the state's stretch energy code in 2012, so additions and major renovations here are built and inspected to it, which affects insulation and air-sealing details from the first drawing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest documented work",
+  "text": "No Marlborough job is published on our site yet. The closest case study with photos is the porch addition in Needham, about 17 miles east. Each of our 7 documented jobs is listed on the projects page with its real town."
+ },
+ "faqs": [
+  {
+   "q": "How far is Marlborough from your office?",
+   "a": "About 5 miles, straight line, from our base in Northborough to the centre of Marlborough, which lies east of us."
+  },
+  {
+   "q": "Which nearby places do you also serve?",
+   "a": "Southborough and Hudson, each about 3 miles from Marlborough, plus Berlin, Westborough, Bolton, Stow and Ashland, all within about 7 miles."
+  },
+  {
+   "q": "Do I file with the city or the town?",
+   "a": "With the City of Marlborough: there is no separate town government. Permits are filed with the Office of Inspectional Services through OpenGov."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25034, B25035, B25077); MHC MACRIS via MassGIS; City of Marlborough OIS, checked 2026-12-10; Marlborough City Code, Monument Square Historic District (ecode360).",
+ "derived": {
+  "44": "100-56"
+ }
+}

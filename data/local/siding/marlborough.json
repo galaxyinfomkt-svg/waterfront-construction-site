@@ -1,0 +1,46 @@
+{
+ "service": "siding",
+ "town": "marlborough",
+ "meta": "Siding in Marlborough, MA for single houses and two- to four-family buildings: wall height, staging, wind and the city permit. Free written estimate.",
+ "answer": "Waterfront Construction installs and replaces siding in Marlborough, about 5 miles east of our Northborough office. A good part of the siding work in the city is on taller buildings, two-families and triple-deckers, where staging and access decide much of the plan. The [siding page](/services/siding) explains materials; this page covers what is particular to Marlborough.",
+ "sections": [
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "The Census counts 2,970 Marlborough homes in two- to four-unit buildings, about 22% of the housing. Those buildings are usually taller than a single house, often with porches stacked on the front or back, and their walls run two and a half or three stories to the eaves.",
+    "On a wall that tall, how the crew gets up there is part of the price. Pump jacks or pipe staging set along each side, and porch roofs that the staging has to clear, take time before a single panel goes on. Ask that staging be its own line on the estimate so you can compare two quotes fairly.",
+    "Stacked porches are also where water gets behind siding. The ledger of each porch, and the joints where porch roofs meet the wall, need flashing that is tied into the new housewrap, or the new siding will hide the same rot the old siding did."
+   ]
+  },
+  {
+   "heading": "Which material for a Marlborough wall",
+   "paragraphs": [
+    "The 1960s, at 15% of the city's homes, left many ranches and split-levels with low walls and wide overhangs. There, vinyl or engineered wood is often the practical choice, and an insulated panel adds stiffness on long, plain walls.",
+    "Marlborough sits at about 391 feet, and the state code sets its design wind speed at 118 mph. On a three-story wall facing west, a product rated well above that figure and fastened to the maker's schedule is worth the small difference in cost."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding you can see in photos",
+  "text": "The siding in our case studies is on the Lynnfield addition, about 29 miles northeast of Marlborough: white siding going up next to three arched black windows, with the wall wrapped first."
+ },
+ "faqs": [
+  {
+   "q": "Does re-siding a two-family need a permit in Marlborough?",
+   "a": "Yes, re-siding needs a building permit. File it with the Office of Inspectional Services through the city's OpenGov portal."
+  },
+  {
+   "q": "Can one side of the building be done at a time?",
+   "a": "Yes, though the colour and profile should be bought for the whole building at once so later walls still match."
+  },
+  {
+   "q": "Is lead an issue on an older triple-decker?",
+   "a": "Yes, if it was built before 1978 and the job will strip off over 20 square feet of old painted clapboard or trim; the state's lead rules then set how the tear-off is done. More city rules are on our [Marlborough page](/service-areas/marlborough)."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); 780 CMR 10th ed. Table 301.2(2); USGS elevation; 454 CMR 22.00; City of Marlborough OIS, checked 2026-12-10.",
+ "derived": {
+  "2970": "1620+1350"
+ }
+}

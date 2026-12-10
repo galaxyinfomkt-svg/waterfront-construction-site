@@ -1,0 +1,17 @@
+{
+ "_note": "Facts that cannot be computed, read on the town's own pages or its published code, one entry per town, each with URL and date. The town websites refused automated fetches on 2026-12-10 (403 / connection refused), so these lines were read from the search-engine copy of the official pages; a person should open each URL once before release. fatos.py merges an entry into the town's sheet under 'researched'. A town with no entry gets no permit-office sentence beyond 'the building department'.",
+ "northborough": {
+  "permitOffice": "Northborough Building Department, Town Offices, 63 Main Street. Building, plumbing, gas, electrical and HVAC permits are pulled online through the town's online permit center. The department also enforces the town's zoning bylaw.",
+  "permitSource": "https://www.northboroughma.gov/building-department ; https://www.town.northborough.ma.us/node/915",
+  "demolitionDelay": "Town Code Part 2, Chapter 2-36 (demolition delay), adopted at the April 10, 1979 Annual Town Meeting: covers buildings 100 or more years old, in whole or in part, that the Historical Commission finds historically or architecturally significant.",
+  "demolitionSource": "https://ecode360.com/41978379",
+  "checked": "2026-12-10"
+ },
+ "marlborough": {
+  "permitOffice": "City of Marlborough Office of Inspectional Services, 140 Main Street, 2nd floor. Permit applications go through the city's OpenGov online portal. Marlborough is a city, so permits come from the City, not a town.",
+  "permitSource": "https://www.marlborough-ma.gov/node/38",
+  "historicDistrictRule": "City ordinance establishes the Monument Square Historic District under M.G.L. Chapter 40C, with a Historic District Commission; inside the district no demolition permit is issued until the owner holds a certificate (appropriateness, non-applicability or hardship) from that Commission. The Historic District Commission is a separate body from the Marlborough Historical Commission.",
+  "historicSource": "https://ecode360.com/9210948 ; https://ecode360.com/9210929 ; https://www.marlborough-ma.gov/node/734",
+  "checked": "2026-12-10"
+ }
+}
