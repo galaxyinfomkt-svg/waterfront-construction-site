@@ -1,0 +1,50 @@
+{
+ "service": "_hub",
+ "town": "boxborough",
+ "meta": "Remodeling in Boxborough, MA, 13 miles northeast of Northborough: PermitPro filing at Town Hall, a 1990s-heavy housing stock, wells and septic.",
+ "answer": "Boxborough sits about 13 miles northeast of our Northborough shop, close enough that Waterfront Construction walks the house before writing a number down. The estimate that follows is free and broken into separate lines, so a Boxborough owner can see what each part of the job is priced at.",
+ "sections": [
+  {
+   "heading": "A young housing stock",
+   "paragraphs": [
+    "The Census counts 2,353 homes in Boxborough, and the typical one was built in 1989. Only 1% predates 1940 and 10% predates 1960. Two waves did most of the building: 24% of homes date from the 1970s and 29% from the 1990s, with another 11% added in the 2010s.",
+    "Owners live in 73% of the homes. Single-family houses make up 59% of the count, 1,395 of them detached, while 807 units sit in buildings with five or more homes, which gives the town a large condominium and apartment share for its size. The Census median home value is $706,900."
+   ]
+  },
+  {
+   "heading": "Permits at 29 Middle Road",
+   "paragraphs": [
+    "The Building Department works out of Town Hall at 29 Middle Road and keeps Monday to Thursday hours. Applications go in through PermitPro, the town's online system, and the fee is paid when the application is filed. Jobs that call for a full plan set still need a paper copy of the drawings brought to the office, so an addition or a layout change involves one trip to Middle Road even in the online era. Inspections for building, wiring, plumbing and gas are booked on their own phone line.",
+    "Boxborough adopted the Massachusetts stretch energy code in July 2020. Electricity comes from the Littleton Electric Light & Water Department, a municipal plant, and National Grid supplies gas where its mains run."
+   ]
+  },
+  {
+   "heading": "Wells, septic and wet ground",
+   "paragraphs": [
+    "Every home in town draws on a private well and drains to a septic system, according to the Conservation Commission's own regulations. That is the reason Boxborough keeps a wetland bylaw stricter than the state Act, and it is why a deck, an addition or a new bathroom here can involve the commission or the Board of Health before the building permit.",
+    "Old houses are fewer but not absent. The state inventory lists 165 Boxborough buildings, the oldest dated 1690, and the Old Town Center is on the National Register. Under the general bylaw, the Historical Commission can put a twelve-month hold on demolishing a building it finds worth preserving."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest case study",
+  "text": "No Boxborough job is published yet. The nearest one in our case studies is a covered front porch on a colonial in Needham, roughly 21 miles southeast, shown from the excavation and new foundation through the framing of posts and roof."
+ },
+ "faqs": [
+  {
+   "q": "Do you work in Boxborough?",
+   "a": "Yes. It is about 13 miles northeast of Northborough, and the first visit is at the house."
+  },
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "Harvard to the west and Stow to the south, both 3 to 4 miles off, plus Littleton, Acton, Maynard, Bolton, Devens and Still River."
+  },
+  {
+   "q": "How are Boxborough permits filed?",
+   "a": "Online in PermitPro, paid at filing, with paper plans dropped at Town Hall when the job needs drawings."
+  }
+ ],
+ "sources": "Boxborough Building Department and Permits pages, wetland regulations, demolition delay bylaw (search copies, Dec 2026); ACS 2020-24; MACRIS; MassGIS; DOER.",
+ "derived": {}
+}

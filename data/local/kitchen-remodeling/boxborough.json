@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "boxborough",
+ "meta": "Kitchen remodeling in Boxborough, MA: gas mains reach about a quarter of homes, municipal electric service, permits for each trade.",
+ "answer": "Waterfront Construction remodels kitchens in Boxborough, where only 24% of occupied homes heat with utility gas. That figure hints at how many houses actually have a gas line to cook on, which shapes the range, the venting and the electrical plan. How a kitchen job runs is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas, propane or electric cooking",
+   "paragraphs": [
+    "National Grid supplies gas where its mains run, but the heating figures show most homes in town off those mains. A house heated with oil or electricity may have no gas at all, or a propane tank already in the yard. Adding a gas range there means a licensed gas fitter, a permit and a line run, while an electric or induction range means a dedicated high-amperage circuit.",
+    "Power comes from the Littleton Electric Light & Water Department. A panel upgrade for an induction range, a wall oven and new appliance circuits may need coordination with the plant on the service size, so it belongs early in the plan."
+   ]
+  },
+  {
+   "heading": "What changes the permit",
+   "paragraphs": [
+    "Cabinets, counters and flooring are finish work and need no building permit. Taking out a wall, moving a window or shifting a beam does. A sink or dishwasher moved to an island needs a licensed plumber's permit, and new circuits need a licensed electrician's. In Boxborough each of those goes through PermitPro; the [Boxborough page](/service-areas/boxborough) covers filing and inspections.",
+    "In a home on septic, a garbage disposal adds solids to the tank. Ask whether the system was sized for one before adding it."
+   ]
+  },
+  {
+   "heading": "Behind the cabinets",
+   "paragraphs": [
+    "Houses from the 1970s may carry aluminum branch wiring in some circuits and undersized kitchen runs. Houses from the 1990s are usually cleaner, but range hoods from that era often vent into the attic or recirculate. A new hood should be ducted outdoors at a size the cooktop calls for."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The kitchen in our photos is about 35 miles southeast in Mansfield. Its island is dark stone with veining that runs down one end to the floor, lit by three glass pendants, with white shaker doors around it and gray tile on the wall."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch to a gas range without gas service?",
+   "a": "With a propane tank, yes; a licensed gas fitter installs the line under a permit."
+  },
+  {
+   "q": "Do new cabinets need a permit?",
+   "a": "Not on their own. Structural, plumbing or electrical changes do."
+  },
+  {
+   "q": "Is a disposal a problem with septic?",
+   "a": "It loads the tank faster; check the system's design and pumping schedule first."
+  }
+ ],
+ "sources": "ACS B25040; MassGIS utilities; state permit rules.",
+ "derived": {}
+}

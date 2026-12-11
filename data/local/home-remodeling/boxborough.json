@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "boxborough",
+ "meta": "Home remodeling in Boxborough, MA: 807 units in larger buildings, 1970s split-levels, basement bedrooms and the demolition delay bylaw.",
+ "answer": "Waterfront Construction takes on layout changes in Boxborough homes, from opening a wall in a 1970s split-level to reworking a condo unit in one of the town's larger buildings. Those buildings hold 807 units, about a third of the housing count. The general scope of our remodeling work is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units in shared buildings",
+   "paragraphs": [
+    "Inside a condominium, walls between units, floor structure and plumbing stacks usually belong to the association. A layout change has to stay within the unit, and the association may ask for drawings and proof of permits before work starts. Sound control between floors is worth planning when flooring changes from carpet to hard surfaces.",
+    "Some of these units are rentals, and any work there has to account for tenants and their access."
+   ]
+  },
+  {
+   "heading": "Opening up a house",
+   "paragraphs": [
+    "Houses from the 1970s often have a bearing wall between kitchen and living room. Removing it needs a beam sized by load, posts carried down to footings, and a building permit. In split-levels and raised ranches, the lower level tempts owners to add a bedroom. Code requires an emergency escape opening for any basement bedroom, which can mean a larger window and a well dug outside.",
+    "In a house before 1978, cutting into painted walls is partial demolition under the state lead rule, so containment is part of the scope."
+   ]
+  },
+  {
+   "heading": "Older buildings and demolition",
+   "paragraphs": [
+    "The Historical Commission can advise the building inspector on a demolition application and hold up the razing of a building it considers worth preserving for twelve months. A gut renovation of an inventoried house should be talked through with the department before it is designed. Permits are filed online, as the [Boxborough page](/service-areas/boxborough) explains.",
+    "Layout work on a house with oil heat often turns up a second job: ductwork or baseboard loops that ran along the wall being removed. Rerouting them is a heating trade's work and should be priced in the same estimate, so the opened room is warm by the next winter."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my condo?",
+   "a": "If it is inside your unit and not structural or shared, usually yes, with association approval and a permit."
+  },
+  {
+   "q": "What does a basement bedroom need?",
+   "a": "An emergency escape opening, plus smoke and carbon monoxide alarms."
+  },
+  {
+   "q": "Does the demolition delay apply to a renovation?",
+   "a": "It applies to demolition applications; ask the department whether your scope counts as one."
+  }
+ ],
+ "sources": "ACS B25024; IRC R310; Boxborough demolition delay bylaw (search copy); 454 CMR 22.00.",
+ "derived": {}
+}

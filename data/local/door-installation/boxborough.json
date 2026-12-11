@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "boxborough",
+ "meta": "Door installation in Boxborough, MA: 115 attached homes and 807 units in larger buildings, sills on the weather side, and the permit question.",
+ "answer": "Waterfront Construction installs entry and patio doors in Boxborough, where 115 homes are attached single-family units and 807 sit in buildings of five or more. In a shared building the door is often part of the common exterior, so the first question is who decides its look. Door types and hardware are on the [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Doors in shared buildings",
+   "paragraphs": [
+    "For a townhouse or condominium, an association may set the colour, style and glass pattern of entry doors and sliders, and may require its approval before a building permit is sought. Bring the association's rules to the estimate. Matching an existing door across a row is easier when the rough opening and the swing stay the same.",
+    "Patio sliders on units over a garage or a lower floor bring the deck or balcony into play. The new sill has to sit on a flashed, level base, and the deck boards outside need a gap below the sill so water can leave."
+   ]
+  },
+  {
+   "heading": "Sills, swings and the weather side",
+   "paragraphs": [
+    "Detached houses make up 1,395 of the town's homes, many from the 1970s and 1990s. On those, the rotted part is nearly always the bottom: the sill, the subfloor under it, and the lower ends of the jambs. A replacement that sits on the old sill seldom stays dry. The opening should be stripped to the framing, a pan installed, and the threshold height checked against the floor inside and the step outside.",
+    "Doors on the north and west walls catch the worst winter wind, and Boxborough averages 29 days a year when the air never climbs above freezing. An outswing door or a storm door helps on an exposed side; an inswing door needs a sweep and sill that seal under wind load."
+   ]
+  },
+  {
+   "heading": "Permit or not",
+   "paragraphs": [
+    "The state table leaves door replacement to the local building official, so ask before ordering. If one is needed, Boxborough takes it through PermitPro, described on the [Boxborough page](/service-areas/boxborough). Painted trim on a house older than 1978 brings lead-safe rules only above the state's square-foot thresholds."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work on record",
+  "text": "Our documented exterior remodel in Lynnfield, about 25 miles east, includes new doors as part of a two-story addition, a front porch and a rewrapped main house."
+ },
+ "faqs": [
+  {
+   "q": "Can I change my condo's entry door?",
+   "a": "Check the association rules first; many set the style and colour for the whole building."
+  },
+  {
+   "q": "Why replace the sill and not only the door?",
+   "a": "Because the rot that ended the old door usually started in the sill and subfloor."
+  },
+  {
+   "q": "Does a door need a permit in Boxborough?",
+   "a": "The building official decides case by case; ask before the door is ordered."
+  }
+ ],
+ "sources": "ACS B25024; NOAA climate grid; state permit table; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -211,5 +211,87 @@
   "holdenFigures": "Holden town-wide figures that apply to the village (from the Holden measured sheet, town centre about 2 miles south): 780 CMR ground snow 50 psf, design wind 116 mph; NOAA 1991-2020 about 131 frost nights a year.",
   "checked": "2026-12-10",
   "notConfirmed": "No Census CDP named Jefferson was found; the village has no measured climate, elevation or MHC inventory of its own. The exact stream name at the Jefferson dam (Asnebumskit Brook) is from the search copy of the nomination, not read in full."
+ },
+ "boxborough": {
+  "permitOffice": "Boxborough Building Department, Town Hall, 29 Middle Road, Boxborough, MA 01719; department hours Monday to Thursday 8am-4pm. Permit applications are filed through the town's online permitting system, PermitPro, with full payment at the time of application; permits that need a full set of plans also need a hard-copy set delivered to the department for review. Building, electrical, plumbing and gas inspections are booked on a separate inspection line.",
+  "permitSource": "https://boxborough-ma.gov/159/Building-Department ; https://www.boxborough-ma.gov/388/Permits (town site refused direct connection on 2026-12-10; text read from the search engine copy)",
+  "historicDistrictRule": "No local historic district listed for Boxborough in MACRIS; the Boxborough Old Town Center is a National Register district, which by itself does not review private exterior work. The general bylaw 'Preservation of Historically Significant Buildings' lets the Historical Commission advise the Building Inspector on demolition permit applications; a building it finds 'preferably preserved' is subject to a twelve-month demolition delay. Age threshold of the bylaw not confirmed.",
+  "historicSource": "MassGIS MHC inventory layer (measured block); https://www.boxborough-ma.gov/DocumentCenter/View/691 (search engine copy)",
+  "wetlandsRule": "Boxborough has a local wetland bylaw (General Bylaws Article 10, Section 1, administered by the Conservation Commission) with regulations adopted 11/14/01 and amended 11/17/04. The regulations say the bylaw protects more than the state Act because all Boxborough residents are served by private wells and septic systems. The commission keeps a policy for minor maintenance in wetland buffer zones (2013, revised 2018).",
+  "wetlandsSource": "https://boxborough-ma.gov/DocumentCenter/View/2339 ; https://www.boxborough-ma.gov/DocumentCenter/View/736 ; https://www.boxborough-ma.gov/DocumentCenter/View/786 (search engine copies)",
+  "checked": "2026-12-10"
+ },
+ "maynard": {
+  "permitOffice": "Maynard Building Division, Office of Municipal Services, Town Hall, 195 Main Street, Maynard, MA 01754. Building, electrical, plumbing and gas permit applications are processed online through the town's permitting portal (launched 2014); the fee is set after the Building Commissioner reviews the application, and staff at the Office of Municipal Services help in person. Town Hall is open until 7pm on Tuesdays and closes at noon on Fridays.",
+  "permitSource": "https://townofmaynard-ma.gov/380/Building-Division ; https://townofmaynard-ma.gov/191/Building-Permitting-Procedures-Fee-Sched ; https://townofmaynard-ma.gov/m/faq?cat=24 (town site refused direct connection on 2026-12-10; text read from the search engine copy)",
+  "historicDistrictRule": "No local historic district listed for Maynard in MACRIS. Maynard's Bylaw for the Preservation of Historically Significant Buildings (Chapter 26, demolition delay), approved at the January 2017 Special Town Meeting, lets the Historical Commission advise the Building Commissioner on demolition applications; a building found 'preferably preserved' is subject to a twelve-month delay. Age threshold not confirmed.",
+  "historicSource": "MassGIS MHC inventory layer (measured block); https://www.townofmaynard-ma.gov/277/Historical-Commission ; https://townofmaynard-ma.gov/278/Historical-Commission-Responsibilities-R (search engine copies)",
+  "wetlandsRule": "Maynard has a local Wetlands Administration Bylaw (Chapter 32) with Conservation Commission regulations (2023 edition); the commission administers the state Wetlands Protection Act together with the local wetlands and stormwater bylaws.",
+  "wetlandsSource": "https://townofmaynard-ma.gov/DocumentCenter/View/3751 ; https://townofmaynard-ma.gov/411/Conservation-Commission (search engine copies)",
+  "checked": "2026-12-10"
+ },
+ "holliston": {
+  "permitOffice": "Holliston Building Department, Town Hall, 703 Washington Street, Holliston, MA 01746. Permits are filed through the town's online permitting software (applicants who had not registered since December 10, 2021 must register again); every building permit application must be paid before it enters the review queue. The office has a computer kiosk to guide applicants. Listed hours for the general department: Mon-Wed 7:30am-4:00pm, Thu 7:30am-4:30pm, Fri 7:30am-12:00pm.",
+  "permitSource": "https://www.townofholliston.us/node/1998 (town site refused automated reading 2026-12-10, 403; read through the search engine copy)",
+  "demolitionRule": "The Holliston Historical Commission, appointed by the Select Board, administers the town's Demolition Delay By-law (General By-law XXIV, Section 10) and advises the building inspector on demolition permits for significant buildings.",
+  "demolitionSource": "https://www.townofholliston.us/node/3931 (search engine copy, 2026-12-10)",
+  "nationalRegister": "East Holliston Historic District, National Register, listed June 14, 2002 (NRIS 02000636): a linear, largely residential district with Washington Street as its spine, Georgian and Federal styles recorded. A National Register listing brings no local design review by itself; Holliston has no local historic district in the MHC data.",
+  "nationalRegisterSource": "https://npgallery.nps.gov/AssetDetail/NRIS/02000636 ; https://en.wikipedia.org/wiki/East_Holliston_Historic_District (read 2026-12-10)",
+  "notConfirmed": "Length of the demolition delay and which buildings it covers (a Holliston Reporter piece says the 2006 bylaw could reach structures built before 1950 and that a new bylaw went to the May 7, 2025 Town Meeting; outcome not confirmed). Building Commissioner name and direct phone. Name of the permitting software.",
+  "checked": "2026-12-10"
+ },
+ "hopedale": {
+  "permitOffice": "Hopedale Building Department, staffed daily, with six inspectors and an administrative assistant; the Building Commissioner, who is also the Zoning Enforcement Officer, is part time. Inspections are scheduled by phone at 508-634-2203. Town Hall is at 78 Hopedale Street, Hopedale, MA 01747 (Zoning Board of Appeals letterhead).",
+  "permitSource": "https://www.hopedale-ma.gov/node/606 ; https://www.hopedale-ma.gov/sites/g/files/vyhlif711/f/uploads/zoning_complaints.pdf (town site refused connection 2026-12-10; read through the search engine copy)",
+  "zoningPermitRule": "The Hopedale Zoning By-Laws say no structure or accessory structure may be erected, externally altered or changed in use without a zoning permit from the Building Commissioner.",
+  "zoningSource": "https://www.hopedale-ma.gov/node/1311 (search engine copy, 2026-12-10)",
+  "nationalRegister": "Hopedale Village Historic District, National Register, listed June 12, 2002 (NRIS 02000635): the 19th-century industrial village centre around the Draper mill complex, along Dutcher and Freedom Streets, including the mill pond. A separate nomination, Draper Company Double Houses and Boardinghouses, records at least forty-five double-house designs built in the village from the 1860s through the 1910s; the first company houses went up at the north end of Hopedale Street in 1857, and the Dutcher Street duplex rows date from 1902-1907 (NPS). A National Register listing brings no local design review by itself; Hopedale has no local historic district in the MHC data.",
+  "nationalRegisterSource": "https://npgallery.nps.gov/AssetDetail/NRIS/02000635 ; https://www.nps.gov/blrv/planyourvisit/5-dutcher-street-company-housing.htm ; https://en.wikipedia.org/wiki/Hopedale_Village_Historic_District (read 2026-12-10)",
+  "notConfirmed": "Online building permit portal (only fire permits confirmed online). Demolition delay bylaw: none found. Building Department street address on an official page.",
+  "checked": "2026-12-10"
+ },
+ "northbridge": {
+  "permitOffice": "Northbridge Building Department, Municipal Inspectional Offices, 1679 Providence Road, inside the new fire station. The department's pages say permit applications and the required authorization forms are picked up at the Building Department office; no online filing system was found.",
+  "permitSource": "https://www.northbridgemass.org/building-department ; https://www.northbridgemass.org/building-department/pages/permit-fees-applications-forms (northbridgemass.org refused the connection on 2026-12-10; read through the search engine copy)",
+  "historicDistrictRule": "Northbridge has one local historic district, the Whitinsville-Downtown Crossroads Historic District (MACRIS), with its own section in the town code (General Bylaws 4-323 on eCode360). Under M.G.L. c.40C exterior changes visible from a public way there need the district commission's approval first. The section text itself could not be opened (eCode360 returned 403).",
+  "historicSource": "MassGIS MHC inventory layer (measured block); https://ecode360.com/NO1101/index (section title only, search copy, 2026-12-10)",
+  "village": "Whitinsville is a village of Northbridge; the Town Clerk's office is at 7 Main Street, Whitinsville.",
+  "villageSource": "Northbridge Town Clerk town meeting document (search copy, 2026-12-10)",
+  "checked": "2026-12-10",
+  "notConfirmed": "What the Whitinsville-Downtown Crossroads commission reviews (paint colour, signs, materials) and the district boundary; whether Northbridge has a demolition delay bylaw. Not used."
+ },
+ "sutton": {
+  "permitOffice": "Sutton Building & Zoning Department, Town Hall, 4 Uxbridge Road, Sutton. Since May 2021 all permitting is online through the town's portal; mailed or dropped-off applications are no longer accepted. The department applies the state building code and the Sutton zoning bylaw.",
+  "permitSource": "https://www.suttonma.gov/469/Building-Zoning-Department ; http://www.suttonma.org/Pages/SuttonMA_Building/index (suttonma.org refused the connection on 2026-12-10; read through the search engine copy)",
+  "historicDistrictRule": "No local historic district listed for Sutton in MACRIS. Sutton Center, West Sutton, Manchaug Village, Marble/Freegrace Farm and the Blackstone Canal districts are National Register districts, which by themselves bring no local design review.",
+  "historicSource": "MassGIS MHC inventory layer (measured block)",
+  "checked": "2026-12-10",
+  "notConfirmed": "Demolition delay bylaw for Sutton not found; not used."
+ },
+ "leicester": {
+  "permitOffice": "Building / Code Enforcement, Leicester Town Hall, 3 Washburn Square, Leicester. Inspections are by appointment; the gas, plumbing and wiring inspectors are reached separately. Permit applications are the town's PDF forms (one- or two-family dwelling building permit application).",
+  "permitSource": "https://www.leicesterma.org/195/Building-Code-Enforcement ; https://www.leicesterma.org/Directory.aspx?did=53 (search engine copy, town site refused automated reading, 2026-12-10)",
+  "wetlandsRule": "The Leicester Conservation Commission administers the state Wetlands Protection Act, the Rivers Protection Act and Leicester's own wetland bylaw and regulations; work in the 100-foot buffer zone next to a wetland resource area needs a filing. The town's pool permit checklist asks for a Conservation Commission affidavit.",
+  "wetlandsSource": "https://www.leicesterma.org/node/701 ; https://www.leicesterma.org/node/76413 ; https://www.leicesterma.org/DocumentCenter/View/4123/Pool-Permit-Application (search engine copy, 2026-12-10)",
+  "villages": "Leicester has four villages: Leicester Center, Cherry Valley on the eastern side near Worcester, Rochdale in the southeast (Greenville now counted with it). Cherry Valley (01611) and Rochdale (01542) have ZIP codes of their own. Route 9 is Main Street through most of town and bypasses Washburn Square as South Main Street. Incorporated in 1713.",
+  "villagesSource": "https://en.wikipedia.org/wiki/Leicester,_Massachusetts (read 2026-12-10)",
+  "waterSewer": "Water and sewer in Leicester are run by separate districts, not by the town: three water districts (Leicester Water Supply District, Hillcrest Water Supply District, Cherry Valley & Rochdale Water District) and four sewer districts. Which district, and whether a lot is sewered at all, depends on the street.",
+  "waterSewerSource": "https://en.wikipedia.org/wiki/Leicester,_Massachusetts ; https://wp.wpi.edu/wroc/?p=670 (read 2026-12-10)",
+  "mills": "DCR's 2007 Heritage Landscape Inventory says textile mills formed the core of the villages of Cherry Valley on Lynde Brook (1814) and Clappville, later Rochdale. The town's history page dates the end of Leicester's textile industry to 1991, when Worcester Spinning and Finishing in Cherry Valley closed; mills and mill housing still stand.",
+  "millsSource": "https://www.leicesterma.org/DocumentCenter/View/1256/2007-Heritage-Landscapes-Inventory-PDF ; https://www.leicesterma.org/448/About-Leicester (search engine copy, 2026-12-10)",
+  "historicDistrictRule": "Washburn Square - Leicester Common is a National Register district; the MHC data list no local historic district (M.G.L. c.40C) in Leicester, so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-10",
+  "notConfirmed": "A demolition delay bylaw is mentioned only in a 2016 mailing-list post (adopted about ten years earlier); its terms were not found, so it is not stated. Whether Leicester offers online permit filing was not found. The text of the local wetland bylaw (buffer performance standards) was not read."
+ },
+ "cherry-valley": {
+  "parentTown": "Cherry Valley is a village on the eastern side of Leicester, next to the Worcester line, with its own ZIP code (01611) and no town government of its own. Permits, zoning, the Conservation Commission and the Board of Health are Leicester's (see the leicester sheet): Building / Code Enforcement at Leicester Town Hall, 3 Washburn Square.",
+  "parentSource": "https://en.wikipedia.org/wiki/Leicester,_Massachusetts ; https://www.leicesterma.org/195/Building-Code-Enforcement (search engine copy, 2026-12-10)",
+  "village": "A mill village: DCR's 2007 Heritage Landscape Inventory names Cherry Valley on Lynde Brook (1814) as one of the two textile-mill village cores of Leicester. Leicester's textile industry ended in 1991 with the closing of Worcester Spinning and Finishing in Cherry Valley; the mills and mill housing still stand. Route 9 runs through the village as Main Street.",
+  "villageSource": "https://www.leicesterma.org/DocumentCenter/View/1256/2007-Heritage-Landscapes-Inventory-PDF ; https://www.leicesterma.org/448/About-Leicester (search engine copy); https://en.wikipedia.org/wiki/Leicester,_Massachusetts (read 2026-12-10)",
+  "sewer": "The Cherry Valley Sewer District, created by a 1998 state act, serves a portion of Leicester and is a member of Upper Blackstone Clean Water, whose regional plant in Millbury treats its wastewater with Worcester's. Water comes from the Cherry Valley & Rochdale Water District. Lots outside the sewered streets are on septic.",
+  "sewerSource": "https://malegislature.gov/Laws/SessionLaws/Acts/1998/Chapter33 ; https://ubcleanwater.org/about ; https://wp.wpi.edu/wroc/?p=670 (read 2026-12-10)",
+  "leicesterFigures": "Leicester town-wide figures that apply to the village (Leicester sheet, town centre about 2 miles west): 780 CMR ground snow 50 psf, design wind 117 mph; NOAA 1991-2020 about 124 frost nights a year; Washburn Square - Leicester Common National Register district is in Leicester Center, not in the village; no local historic district in Leicester.",
+  "checked": "2026-12-10",
+  "notConfirmed": "No Census Designated Place named Cherry Valley was found, so the housing figures use ZIP Code Tabulation Area 01611. The village has no measured climate, elevation or MHC inventory of its own. Which Cherry Valley streets are sewered was not checked street by street."
  }
 }

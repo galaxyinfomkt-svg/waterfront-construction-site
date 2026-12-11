@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "boxborough",
+ "meta": "Home additions in Boxborough, MA: Title 5 septic review for new bedrooms, the ADU rule, stretch energy code and 50 psf snow loads.",
+ "answer": "Waterfront Construction plans and builds additions in Boxborough, where every house is on septic and a new bedroom means a Title 5 review before the building permit. Zoning setbacks, the energy code and the roof load follow from there. How an addition is staged is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Septic comes first",
+   "paragraphs": [
+    "A septic system is sized by bedrooms, and Boxborough has no town sewer to fall back on. If an addition creates a bedroom, the Board of Health reviews whether the system can carry it under the state's Title 5 rules. A family room or a larger kitchen usually avoids that question; a primary suite does not. The well's location also limits where a new foundation can go.",
+    "Wet ground on the lot adds a second review. Within the wetland buffer, the Conservation Commission looks at the work under the local bylaw before the permit is issued."
+   ]
+  },
+  {
+   "heading": "Accessory apartments",
+   "paragraphs": [
+    "Massachusetts has, since February 2, 2025, let an owner add one accessory apartment without a special permit in single-family zones, capped at 900 square feet or half the floor area of the house, whichever is less. In Boxborough the septic question still applies, since an apartment adds a bedroom or more."
+   ]
+  },
+  {
+   "heading": "Code, loads and matching the house",
+   "paragraphs": [
+    "Boxborough has used the stretch energy code since July 2020, which affects insulation levels, air sealing and the testing done at the end. The code also sets a ground snow load of 50 psf and a flat-roof figure of 35 psf, so a low-slope roof over a new room needs framing sized for drifting snow beside a taller wall.",
+    "Matching a 1990s colonial is mostly about rooflines and siding exposure. Matching one of the older Federal or Greek Revival houses near the Old Town Center takes more care with trim and window proportions. Plans go in through PermitPro with a paper set delivered to Town Hall; the [Boxborough page](/service-areas/boxborough) has the details."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "Our Needham case study, some 21 miles southeast, tracks a covered porch built onto the front of a two-story colonial: digging along the house, pouring its footing walls, then standing the posts and the roof frame."
+ },
+ "faqs": [
+  {
+   "q": "Will my addition need Board of Health review?",
+   "a": "If it adds a bedroom on a septic system, yes."
+  },
+  {
+   "q": "Is an accessory apartment allowed here?",
+   "a": "One ADU within the state size cap is, as long as the septic system can take the added bedroom."
+  },
+  {
+   "q": "Do I need drawings for the permit?",
+   "a": "Yes, and Boxborough wants a paper copy of the plans along with the online filing."
+  }
+ ],
+ "sources": "310 CMR 15.000; state ADU law; DOER stretch code list; 780 CMR snow table; Boxborough permit page (search copy).",
+ "derived": {}
+}

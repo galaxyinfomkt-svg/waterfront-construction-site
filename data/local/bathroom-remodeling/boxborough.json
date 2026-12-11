@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "boxborough",
+ "meta": "Bathroom remodeling in Boxborough, MA: every drain runs to a septic system, venting fans outdoors, waterproofing showers, plumbing permits.",
+ "answer": "Waterfront Construction remodels bathrooms in Boxborough, a town where every home drains to its own septic system and draws water from a private well. That makes the drain lines and what goes down them part of the bathroom plan. Tile, glass and fixture options are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Drains that end in the yard",
+   "paragraphs": [
+    "The Conservation Commission's regulations state that all residents rely on private wells and septic. Relocating any fixture's drain is permit work for a licensed plumber, and the new pipe has to slope correctly to the existing stack. Adding a bathroom where none was before can raise a separate question with the Board of Health about the septic design, especially if the room turns a den into a bedroom suite.",
+    "Well water can carry iron or hardness that stains glass and clogs aerators. If the house has a treatment system, keep the new fixtures on the treated side."
+   ]
+  },
+  {
+   "heading": "Fans and membranes",
+   "paragraphs": [
+    "Many bathrooms in 1970s and 1990s houses have fans that dump into the attic or never worked well. Code requires the fan to discharge outdoors, and a timer or humidity switch keeps it running long enough. Outlets by the sink and tub must sit on GFCI-protected circuits.",
+    "Behind a shower, cement board alone is not a waterproof wall. A liquid or sheet membrane, a sloped pan under the tile and sealed niches keep water out of the framing. Ask the estimate to name the system."
+   ]
+  },
+  {
+   "heading": "Permits and the small bath",
+   "paragraphs": [
+    "New tile on its own is not building-permit work; walls moved to enlarge a small bath do. Filing runs through PermitPro, explained on the [Boxborough page](/service-areas/boxborough). In a condo, the association may also need to approve plumbing changes that affect units below.",
+    "In a narrow bath with a tub across the end, swapping that tub for a walk-in shower keeps the drain near where it is, which saves the floor framing from being cut more than it already has been."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have built",
+  "text": "The remodels gathered in our bathroom gallery, with their towns left off, include tile-walled showers you step straight into, a pair of corner enclosures in glass and a bathtub fitted with a swinging glass screen."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a bathroom on septic?",
+   "a": "Often, but if it adds a bedroom the Board of Health reviews the septic capacity under Title 5."
+  },
+  {
+   "q": "Where does the exhaust duct end?",
+   "a": "At a roof or wall cap outside the house; an attic is the wrong place."
+  },
+  {
+   "q": "Does a new shower need waterproofing beyond cement board?",
+   "a": "Yes. A membrane and a sloped pan are what keep the framing dry."
+  }
+ ],
+ "sources": "Boxborough wetland regulations (search copy, Dec 2026); state plumbing and electrical rules; 310 CMR 15.000.",
+ "derived": {}
+}

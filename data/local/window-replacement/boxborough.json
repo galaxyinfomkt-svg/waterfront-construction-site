@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "boxborough",
+ "meta": "Window replacement in Boxborough, MA: 40% of homes heat with oil and 31% with electricity, frames from the 1970s, and the lead rule.",
+ "answer": "Waterfront Construction replaces windows in Boxborough, where 40% of occupied homes heat with fuel oil and 31% with electricity. Gas covers only 24%, so most households pay for heat by the delivery or by the kilowatt-hour. Insert and full-frame options are compared on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What the heating mix means for glass",
+   "paragraphs": [
+    "Of 2,279 occupied homes, 901 burn oil, 710 run on electricity and 542 on utility gas, with about 60 more on bottled propane. With oil and electric heat both priced by use, every square foot of leaky glass shows up on a bill, and the glass package deserves more attention than the grille pattern.",
+    "Electric homes buy power from the Littleton Electric Light & Water Department, a town-owned plant. Ask the plant about rebates before ordering; municipal programs set their own rules. Windows installed from 2026 on earn no federal 25C credit."
+   ]
+  },
+  {
+   "heading": "Frames from the 1970s on",
+   "paragraphs": [
+    "Nearly half of Boxborough's homes, 46%, were built before 1980. Wood double-hung units from that time often have sound frames but worn sash tracks and failed glazing. When the frame is true and the sill still firm, a pocket insert leaves the inside casings untouched. If the sill is soft or the opening leaks behind the trim, the whole unit should come out so the opening can be flashed again.",
+    "Windows in the 1990s houses tend to be vinyl or clad units whose seals have fogged. Many of those can be replaced as inserts, provided the original install had a proper sill pan."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "In any home built before 1978, the state lead-safe rule covers each window removed, even a single one. Replacement windows also need a building permit, which Boxborough takes through PermitPro; the [Boxborough page](/service-areas/boxborough) explains how filing works."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have photographed",
+  "text": "Lynnfield, roughly 25 miles east, is where our window photos come from: dark-framed units, three with rounded tops, set in a new addition and in the rewrapped upper storey of the original house."
+ },
+ "faqs": [
+  {
+   "q": "Is a new frame always better than an insert?",
+   "a": "No. An insert suits a dry, square frame; a rotted sill or a leaking opening calls for full-frame work."
+  },
+  {
+   "q": "My house dates from the early 1970s. Does the lead rule apply?",
+   "a": "Yes, to every window replaced in a house built before 1978."
+  },
+  {
+   "q": "Which glass makes sense with oil heat?",
+   "a": "Low-e double glazing with a gas fill is the common choice; the estimate should list the rated U-factor."
+  }
+ ],
+ "sources": "ACS B25040, B25034; MassGIS utilities; 454 CMR 22.00; IRS 25C.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "boxborough",
+ "meta": "Exterior painting in Boxborough, MA: Federal and Colonial Revival houses, the Old Town Center, 48 inches of rain a year and lead prep.",
+ "answer": "Waterfront Construction paints house exteriors in Boxborough, where the state inventory records 165 buildings and the Old Town Center is on the National Register. Most of the town is newer, but its old houses carry clapboards and trim that have been painted many times over. Prep and coating systems are described on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Older houses in the inventory",
+   "paragraphs": [
+    "Of the inventoried buildings, 29 carry dates before 1800 and 42 date to the 1800s; the oldest is recorded as 1690. Colonial Revival is the style listed most often, with 17 entries, followed by Federal with 14, and Greek Revival and Victorian Eclectic at 12 each. Those houses have cornices, pilasters and window caps whose layers of old paint fail first where water sits.",
+    "A National Register listing does not by itself bring a design review for private repainting, and the inventory shows no local historic district in Boxborough. Colour is the owner's call. Preserving the trim profiles is still worth asking for in the scope."
+   ]
+  },
+  {
+   "heading": "Lead on painted wood",
+   "paragraphs": [
+    "Nearly every inventoried house predates 1978, and so do many 1970s homes in town. Paid work that scrapes or sands more than 20 square feet of painted exterior falls under the Massachusetts lead-safe rule, which sets out ground covers, debris handling and the final cleanup. The estimate should name the method rather than just the gallons."
+   ]
+  },
+  {
+   "heading": "Weather and timing",
+   "paragraphs": [
+    "Boxborough averages about 48 inches of precipitation a year. Siding has to be dry through its thickness before primer goes on, and fresh paint needs a few dry, mild days to cure, so the season is shorter than the calendar suggests. Bare wood after scraping should be primed the same day it is exposed.",
+    "Newer houses in town still have painted parts: wood trim, fascia boards, garage doors and the clapboards on some 1990s colonials. Their failures tend to be peeling at joints that were never caulked or primed on the cut ends, which careful spot priming fixes without stripping the whole wall.",
+    "Painting needs no building permit under the state code. The [Boxborough page](/service-areas/boxborough) lists what the town does review."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Will the town review my paint colour?",
+   "a": "Not through a local historic district; the inventory lists none in Boxborough."
+  },
+  {
+   "q": "My house went up in the mid-1970s. Is lead a concern?",
+   "a": "Yes. Any house before 1978 is treated as possibly having lead paint until tested."
+  },
+  {
+   "q": "Should rotted trim be fixed before painting?",
+   "a": "Yes. Paint over soft wood fails within a season or two; the estimate should price repairs separately."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; NOAA climate grid; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

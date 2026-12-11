@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "boxborough",
+ "meta": "Deck building in Boxborough, MA: 136 frost nights a year, a local wetland bylaw stricter than the state Act, footings, ledgers and permits.",
+ "answer": "Waterfront Construction builds decks in Boxborough, a town whose Conservation Commission enforces a wetland bylaw stricter than the state Act. Wet ground covers a sizable share of the town, so the first check on a deck is how far the yard is from it. Framing, boards and railings are covered on the [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "The commission before the permit",
+   "paragraphs": [
+    "Boxborough's bylaw sits in Article 10 of the general bylaws, and its regulations explain why it goes beyond state law: every home relies on a private well and a septic system. Within 100 feet of a wetland, the state already lets the commission review work. Here a deck in the buffer should be raised with the commission first; the commission also keeps a written policy on minor work in buffer zones that may cover small projects.",
+    "Footings dug near a brook or a swamp edge can need silt fence and a plan for the spoil pile. Those conditions belong in the estimate, not as a surprise after the hole is open."
+   ]
+  },
+  {
+   "heading": "Frost and snow load",
+   "paragraphs": [
+    "At the town centre NOAA averages 136 frost nights a year, with a range from 114 to 156, and about five nights a year at or below zero. Ground that freezes and thaws that often will lift a shallow pier. Each footing has to reach the depth the building inspector requires, bear on undisturbed soil and be inspected before concrete goes in.",
+    "The code ground snow load for Boxborough is 50 psf. That figure sizes joists, beams and the posts that carry them, so an old deck's framing is no template for a new one."
+   ]
+  },
+  {
+   "heading": "At the house wall",
+   "paragraphs": [
+    "On houses with vinyl siding, the ledger cannot simply be bolted through the cladding. The siding is cut back, the ledger flashed above and below, and fastened to the rim joist with through-bolts or rated screws. A building permit is required for an attached deck and is filed in PermitPro; see the [Boxborough page](/service-areas/boxborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck from our case studies",
+  "text": "Around 26 miles northeast, in Salem, NH, we built a deck around an above-ground pool: treated framing, gray boards edged with a picture-frame border, white rails with black balusters and stairs to both the house and the yard."
+ },
+ "faqs": [
+  {
+   "q": "My lot has a wet corner. Can I still add a deck?",
+   "a": "Often yes, after the Conservation Commission reviews it; it may set conditions on footings and erosion control."
+  },
+  {
+   "q": "Can I reuse the footings from my old deck?",
+   "a": "Only if they reach frost depth and are sized for the new loads."
+  },
+  {
+   "q": "Does a freestanding deck need a permit?",
+   "a": "An attached one always does; for a low freestanding platform, ask the building official."
+  }
+ ],
+ "sources": "Boxborough wetland bylaw regulations and buffer policy (search copies, Dec 2026); NOAA climate grid; 780 CMR snow table; 310 CMR 10.02.",
+ "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+ "service": "interior-painting",
+ "town": "boxborough",
+ "meta": "Interior painting in Boxborough, MA: owner-occupied and rental homes, lead limits per room in pre-1978 houses, prep on drywall and trim.",
+ "answer": "Waterfront Construction paints interiors in Boxborough, where 46% of homes were built before 1980 and a little over a quarter are rentals. Older rooms bring lead rules when paint is disturbed, and occupied rentals bring scheduling around tenants. Prep and finish options are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "In a house built before 1978, paid work that disturbs more than six square feet of painted surface in a single room falls under Massachusetts lead-safe rules. Sanding a door, scraping a window stool or patching a cracked ceiling can cross that line. Plastic sheeting, HEPA cleanup and a final wipe check are part of the scope, and the estimate should say so.",
+    "Houses from the 1990s are past that date and need only ordinary dust control. The prep is mostly about nail pops, settled seams in drywall and trim joints that opened as framing dried."
+   ]
+  },
+  {
+   "heading": "Owners and tenants",
+   "paragraphs": [
+    "Owners live in 73% of Boxborough's homes. The rest are rented, many in multi-unit buildings. Painting a rental between tenants is simpler; painting while someone lives there means working one room at a time, keeping furniture covered and agreeing on hours. In a pre-1978 rental, the lead rules protect the tenant as well as the owner.",
+    "Condo hallways and common stairs belong to the association, which picks the colours."
+   ]
+  },
+  {
+   "heading": "Walls in a newer house",
+   "paragraphs": [
+    "Where a house has a two-story foyer or an open stairwell, painting the tall wall safely takes staging or a plank system rather than a ladder leaned on fresh drywall, and the estimate should show it. Cathedral ceilings in family rooms raise the same question.",
+    "Kitchens and baths in homes heated by electricity can run humid in winter if the fans are weak. A moisture-resistant finish there lasts longer than a flat wall paint."
+   ]
+  },
+  {
+   "heading": "No permit, still a plan",
+   "paragraphs": [
+    "Painting needs no building permit under the state code. What it does need is a written scope: which walls, ceilings and trim, how many coats, what sheen, and who moves furniture. The [Boxborough page](/service-areas/boxborough) covers what the town does regulate."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does lead matter for a 1970s house?",
+   "a": "Yes, if it was built before 1978 and the work disturbs more than six square feet per room."
+  },
+  {
+   "q": "Can you paint while tenants live there?",
+   "a": "Yes, room by room, with a schedule agreed in advance."
+  },
+  {
+   "q": "What sheen should trim get?",
+   "a": "Semi-gloss or satin is easier to wipe clean; ceilings are usually flat."
+  }
+ ],
+ "sources": "ACS B25034, B25003; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}
