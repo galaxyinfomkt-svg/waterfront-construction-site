@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "holden",
+ "meta": "Window replacement in Holden, MA: 61% of homes burn heating oil, 60% predate 1980 and every window swap falls under the lead rule.",
+ "answer": "In Holden, 61% of occupied homes heat with fuel oil, so every drafty window is burning a delivered fuel that is billed by the gallon. Waterfront Construction replaces windows across Holden, 12 miles west of our Northborough base. Frame types and the install sequence are explained on our [windows page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Oil heat and the glass you choose",
+   "paragraphs": [
+    "The Census puts 4,342 Holden homes on oil, against 1,355 on utility gas and 723 on electricity. With oil carrying most of the load, a window's U-factor shows up directly on the delivery tickets, and low-e glass with an insulated spacer is worth pricing against a basic double pane.",
+    "Homes moving to a heat pump through the town's own light department have a second reason to look at glass: a tighter shell lets a smaller unit keep up on the coldest nights."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame",
+   "paragraphs": [
+    "An insert keeps the existing frame and trim and sets a new unit inside it. It works when the old frame is square and the sill is solid. A full-frame job removes everything to the rough opening, which lets the opening be flashed and the gaps insulated, and it is the better choice where the sill is soft or the frame has racked.",
+    "Ask each bidder which method they propose for each opening and why. A list that treats a rotten sill like a sound one is a list nobody looked at."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "With 60% of Holden homes built before 1980, many windows sit in painted frames old enough to matter. Every window replacement in a pre-1978 home is covered by the Massachusetts lead-safe rule, whatever the size of the job. Replacement windows also need a building permit; Holden's filing steps are on our [Holden page](/service-areas/holden)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we installed",
+  "text": "Our Lynnfield exterior remodel, about 44 miles east, shows black windows set in a wrapped second floor and in a new addition, three of them with arched tops."
+ },
+ "faqs": [
+  {
+   "q": "Does triple pane pay off here?",
+   "a": "It cuts loss further than double pane, but it is heavier and costs more. On an oil-heated house, ask for the U-factor of each option and compare."
+  },
+  {
+   "q": "Can I replace only a few windows?",
+   "a": "Yes. The lead rule and the permit still apply to each window in a pre-1978 home."
+  },
+  {
+   "q": "What happens to the interior trim?",
+   "a": "With an insert, the trim usually stays. With a full-frame job it comes off and is reset or replaced; the estimate should say which."
+  }
+ ],
+ "sources": "ACS 2020-24 heating fuel and year built; 454 CMR 22.00; MA building code.",
+ "derived": {}
+}

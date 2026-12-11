@@ -1,0 +1,41 @@
+{
+ "service": "interior-painting",
+ "town": "still-river",
+ "meta": "Interior painting in Still River, Harvard, MA: plaster walls, wide trim, lead rules per room in pre-1978 houses, and owner-occupied homes.",
+ "answer": "Waterfront Construction paints interiors in Still River, roughly 12 miles north of Northborough. Still River's older houses have plaster walls, wide pine trim and many layers of old paint, and across Harvard 89% of homes are lived in by their owners, so most jobs happen around a family at home. Prep and finishes are covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster and wide trim",
+   "paragraphs": [
+    "Plaster on lath cracks along the ceiling joints and around doors as an old house moves. Cracks get opened, taped with mesh and filled before painting; loose plaster may need re-securing with plaster washers. Wide pine baseboards and casings often carry oil paint, which needs a bonding primer before latex.",
+    "Uneven walls and ceilings are part of the character here. Flat or matte finishes hide them better than eggshell or satin.",
+    "Ceilings in old houses may have calcimine or distemper paint, a chalky early finish that new paint will not stick to. It has to be washed off or sealed with a special primer, or the new coat will peel; a simple wet-sponge test shows whether it is there.",
+    "Stair halls with tall walls and winding stairs need a plank or staging setup, and the estimate should list it. Old wood floors are covered with drop cloths rather than plastic, which can be slippery and trap moisture, and furniture is grouped in the middle of each room under its own cover."
+   ]
+  },
+  {
+   "heading": "Lead rules room by room",
+   "paragraphs": [
+    "Any room in a pre-1978 house where the work disturbs over 6 square feet of old paint comes under the state's lead-safe method, so floors are sheeted, dust is caught with a HEPA vacuum and surfaces are wiped wet at the end of each day. A few doors and a window stool sanded smooth can pass that amount sooner than people expect.",
+    "With the family still at home, the job moves through the house in a planned order, so that a bedroom and a bath are always free. No building permit is needed for painting; town details are on our [Still River page](/service-areas/still-river)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can old painted trim be stripped to natural wood?",
+   "a": "Yes, with lead-safe methods, but it is slow and costly; most owners repaint."
+  },
+  {
+   "q": "What color works in old farmhouse rooms?",
+   "a": "Warm whites and soft historic colors suit plaster walls, but the choice is yours."
+  },
+  {
+   "q": "Do you paint ceilings?",
+   "a": "Yes. Ceilings are usually painted first, then walls, then trim."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (Harvard); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

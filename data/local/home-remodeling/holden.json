@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "holden",
+ "meta": "Home remodeling in Holden, MA: moving walls in postwar houses, 793 apartments in larger buildings, basements, egress windows, permits for each trade.",
+ "answer": "Remodeling in Holden usually means reworking a postwar house: opening rooms, finishing a basement or rearranging a floor plan that was drawn for a different era. Waterfront Construction does that kind of work in Holden, 12 miles west of Northborough. The general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls and structure",
+   "paragraphs": [
+    "Taking out or moving a wall is the core of most layout changes. The first job is finding out whether it carries a floor or roof above. If it does, a beam and posts carry that load down to the foundation, sized for the span, and the change goes on a building permit.",
+    "Every layout change also moves the services in the wall: switches, outlets, heating runs, sometimes a drain. Each of those trades files its own permit. The town's process is on our [Holden page](/service-areas/holden)."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Postwar houses often have full basements with headroom worth using. Turning one into living space means managing moisture first: grading outside, a vapor plan for the walls and floor, and a dehumidifier where needed. Oil tanks and boilers often sit in the middle of these basements, so the layout has to leave clearance and access for service and fuel delivery.",
+    "If a basement room will be used as a bedroom, it needs an emergency escape opening, either a code-sized window with a well or a door to the outside."
+   ]
+  },
+  {
+   "heading": "Larger buildings",
+   "paragraphs": [
+    "Holden has 793 housing units in buildings with five or more apartments. Remodeling inside a condo or apartment brings in the association or owner, fire separation between units, and rules about work hours and shared systems. Ask the association what it requires before an estimate is final."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing we filmed",
+  "text": "Our winter videos from Lynnfield, about 44 miles east, show new framing in ZIP sheathing over an existing first floor. They document an addition, not an interior remodel."
+ },
+ "faqs": [
+  {
+   "q": "Can I open the wall between kitchen and living room?",
+   "a": "Often. If it is load-bearing, a beam takes its place and the work needs a permit."
+  },
+  {
+   "q": "Do I need an egress window for a basement office?",
+   "a": "Only a sleeping room requires one. An office or family room does not, though a second way out is still sensible."
+  },
+  {
+   "q": "Who pulls the permits for a remodel?",
+   "a": "The building permit covers structure; each licensed trade files for its own plumbing, gas or electrical work."
+  }
+ ],
+ "sources": "ACS 2020-24 units in structure; IRC R310; MA permit rules.",
+ "derived": {}
+}

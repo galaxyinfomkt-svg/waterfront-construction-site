@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "holden",
+ "meta": "Deck building in Holden, MA: 131 frost nights a year, 50 psf ground snow, and Wachusett watershed rules near streams and the Quinapoxet.",
+ "answer": "Holden averages about 131 frost nights a year, which makes the footings the most important part of any deck built here. Our crew from Northborough, about 12 miles east, puts up new decks and replaces tired ones across Holden. Board, railing and stair options live on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and snow",
+   "paragraphs": [
+    "Measured at the town center over the 1991-2020 period, the count swings from 111 frost nights in an easy winter to 153 in a severe one, and about 4 nights a year reach zero or below. Ground that freezes and thaws that often heaves any pier that stops short of the frost line.",
+    "Each pier has to bear on firm native ground beneath frost depth, with a footing wide enough for its share of the load. Holden's code figure for snow on the ground is 50 psf; joists and beams are sized to hold it, and a deck below an eave must also take the snow that slides down. Where the deck meets the house, the ledger is bolted into the rim and covered with flashing."
+   ]
+  },
+  {
+   "heading": "Watershed and wetlands",
+   "paragraphs": [
+    "Runoff from much of Holden reaches the Wachusett Reservoir by way of the Quinapoxet River, and the state counts Holden among the watershed communities where some parcels are regulated. On a regulated lot near a stream, the Watershed Protection Act limits excavation and growing a structure, and DCR decides exemptions and variances.",
+    "A footing hole is excavation in that sense. When a brook runs near your yard, look your parcel up on the DCR list for Holden before settling the layout. A wetland within 100 feet can also bring the town's Conservation Commission into the review."
+   ]
+  },
+  {
+   "heading": "The permit",
+   "paragraphs": [
+    "Any deck attached to the house needs a building permit. Holden's online filing and the office that handles it are on our [Holden page](/service-areas/holden). Expect the plan to show footing size and depth, joist span and the ledger connection, since those are what the inspector checks first."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "Deck and stairs on video",
+  "text": "A short walk-around video of one of our decks shows treated rails and balusters, gray treads with white risers, and white lattice closing in the space under the platform. The town of that job is not published."
+ },
+ "faqs": [
+  {
+   "q": "Where do I check whether the watershed rule touches my lot?",
+   "a": "The state publishes the regulated Holden parcels by assessor's map and lot; DCR's watershed staff answer questions about a specific lot."
+  },
+  {
+   "q": "Can I put new boards on my old frame?",
+   "a": "Only if the footings, ledger and joists are sound. Reboarding a frame that has heaved or rotted just covers the problem."
+  },
+  {
+   "q": "Is lattice under the deck a good idea?",
+   "a": "It hides the framing and keeps animals out, but leave a gap or vents so air can dry the space below the boards."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals; 780 CMR snow table; DCR WsPA list; 310 CMR 10.02.",
+ "derived": {}
+}

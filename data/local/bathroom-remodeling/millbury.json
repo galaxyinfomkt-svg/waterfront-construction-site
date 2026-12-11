@@ -1,0 +1,57 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "millbury",
+ "meta": "Bathroom remodeling in Millbury, MA: small baths in pre-1960 houses, drain and vent upgrades, waterproofing and plumbing permits.",
+ "answer": "Waterfront Construction remodels bathrooms in Millbury, where 42% of homes were built before 1960. Baths from that period are often tight, with a single small window and drains sized for another era. Our [bathroom remodeling page](/services/bathroom-remodeling) explains what a full remodel includes.",
+ "sections": [
+  {
+   "heading": "Small rooms, old drains",
+   "paragraphs": [
+    "A bath in a pre-1960 house may be five feet by seven, with a tub on the long wall and a window over it. Moving the toilet or the shower drain in such a room needs a plumbing permit from a licensed plumber, and the joists under it decide where the new drain can run.",
+    "Cast iron stacks and galvanized supply pipes are common in houses of that age. Opening the floor and walls is the moment to replace them, and the estimate should say what happens if they turn out worse than expected."
+   ]
+  },
+  {
+   "heading": "Moisture and venting",
+   "paragraphs": [
+    "A shower window does not replace a fan. Exhaust has to leave the house through a wall or roof cap, never into the attic, and each outlet near the sink and tub must be GFCI protected. Behind tile, a waterproof membrane or sealed board is what keeps the walls dry, since grout alone does not.",
+    "On a bathroom built against an outside wall, insulation behind the shower and a vapour plan help keep pipes from freezing on the coldest nights."
+   ]
+  },
+  {
+   "heading": "Shared buildings",
+   "paragraphs": [
+    "With 1,017 Millbury homes in two- to four-unit buildings, a bath often sits over someone else's ceiling. Drains and waterproofing get extra care there, and the downstairs owner or tenant should know when water will be shut off. The [Millbury page](/service-areas/millbury) lists the permit office."
+   ]
+  },
+  {
+   "heading": "Sizing the new layout",
+   "paragraphs": [
+    "Clearances drive a small bath plan: space in front of the toilet, room to open the shower door, and a vanity that does not block the entry. A curbless shower helps in a tight room, but the floor must be recessed or sloped for it, which is decided before the tile is chosen."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "The bathroom case study pulls photos from several jobs: tiled walk-ins, a pair of neo-angle enclosures and a tub with a hinged glass panel. Their towns are not published, so none of them is shown as a Millbury bath."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be replaced with a walk-in shower?",
+   "a": "Usually. The drain may need to move, which brings a plumbing permit."
+  },
+  {
+   "q": "Is retiling alone a permit job?",
+   "a": "No building permit for retiling; moving drains or walls is different."
+  },
+  {
+   "q": "Why does the fan have to vent outside?",
+   "a": "Moist air in the attic leads to mould and rot, and the code requires it."
+  }
+ ],
+ "sources": "ACS B25034, B25024; MA plumbing code; NEC 210.8.",
+ "derived": {
+  "1017": "601+416"
+ }
+}

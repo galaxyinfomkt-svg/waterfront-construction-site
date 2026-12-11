@@ -1,0 +1,41 @@
+{
+ "service": "exterior-painting",
+ "town": "harvard",
+ "meta": "Exterior painting in Harvard, MA: 411 inventoried buildings, Colonial Revival and Federal houses, lead rules on pre-1978 trim, and district review.",
+ "answer": "Waterfront Construction paints the outside of Harvard houses from its base in Northborough, 13 miles south. Harvard keeps one of the longer historic inventories in the area, with houses dated back to 1668, so prep on old clapboard and the lead rule matter more than the color card. General prep steps are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "A deep inventory of old clapboard",
+   "paragraphs": [
+    "The state inventory lists 411 Harvard buildings: 49 dated before 1800, 134 from the 1800s and 146 from the first half of the 1900s. Colonial Revival is the style recorded most, 87 times, followed by Federal and Greek Revival at 39 each. Those houses carry many coats of oil and lead paint over old-growth clapboard, and the job is mostly scraping, sanding to a sound edge, priming bare wood and replacing split boards before any finish coat.",
+    "On a house built before 1978, paid work that disturbs more than 20 square feet of painted exterior falls under state lead-safe rules: ground sheeting, containment and a careful cleanup.",
+    "Federal and Greek Revival houses carry wide corner boards, cornice returns and sometimes a fanlight over the door. Those details take the most hand scraping and the most caulk, and they are where water sits first. Glazing putty on old sash is usually cracked and should be renewed before paint, or the new coat fails along the glass.",
+    "A clear estimate lists siding area, trim length, the number of windows and doors, and any carpentry as separate lines, so you can see where the hours go."
+   ]
+  },
+  {
+   "heading": "Color and the commission",
+   "paragraphs": [
+    "Painting needs no building permit. Inside the Harvard Common and Shaker Village local districts, though, the Historical Commission reviews visible exterior changes, and it is worth asking whether a color change counts before buying paint. Outside those districts the choice is yours.",
+    "Harvard's town offices, including the commission's contact, are listed on our [Harvard page](/service-areas/harvard)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should old clapboard be stripped to bare wood?",
+   "a": "Only where the paint has failed. Sound, well-bonded layers are cleaned and scuffed; stripping a whole house adds lead exposure and cost."
+  },
+  {
+   "q": "What time of year is right for exterior paint?",
+   "a": "Late spring to early fall, when surface and air stay above the paint's minimum temperature through the night."
+  },
+  {
+   "q": "Do you replace rotten trim as part of a paint job?",
+   "a": "Rotted sills, corner boards and clapboards should be replaced before painting; the estimate should list them separately."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; Harvard Historical Commission and harvardhistory.org.",
+ "derived": {}
+}

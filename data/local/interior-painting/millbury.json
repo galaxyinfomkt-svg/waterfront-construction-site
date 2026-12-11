@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "millbury",
+ "meta": "Interior painting in Millbury, MA: rentals and occupied homes, the per-room lead threshold in pre-1978 houses, plaster and trim prep.",
+ "answer": "Waterfront Construction paints interiors in Millbury, where about 25% of homes are rented. Painting an occupied apartment or a lived-in house means planning room by room. Our [interior painting page](/services/interior-painting) covers products, prep and how rooms are protected.",
+ "sections": [
+  {
+   "heading": "Rentals and occupied rooms",
+   "paragraphs": [
+    "Owners occupy 75% of Millbury's homes, which leaves about a quarter rented. For landlords, painting between tenants is the easiest window; with someone living there, the work goes room by room, with furniture moved and covered and each room put back the same day it is done.",
+    "In a two- or three-family house, hallways and stairs are shared, so the schedule should be agreed with every household that uses them.",
+    "Low-odor, low-VOC paints help in rooms that are slept in the same night. Ceilings usually go first, then walls, then trim and doors, so drips fall onto surfaces not yet painted."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "Since much of the housing predates 1978, older trim and walls may carry lead paint. Disturbing more than 6 square feet of painted surface in one room brings in the state lead-safe rules: plastic sheeting, no dry sanding, and HEPA cleanup. Small touch-ups below that line are treated differently, and the estimate should say which rooms cross it.",
+    "Rental owners also carry duties under the state lead law when a child under six lives in the unit; that is a separate question from the painting rules.",
+    "Kitchens and bathrooms take a scrubbable finish such as satin or semi-gloss, and a stain-blocking primer covers old water marks on ceilings so they do not bleed through."
+   ]
+  },
+  {
+   "heading": "Plaster and old trim",
+   "paragraphs": [
+    "Prewar houses often have plaster walls with hairline cracks and many coats on the trim. Cracks get taped or filled and primed before color goes on, or they return. Old trim with many layers can be stripped back where the detail has filled in, or simply sanded smooth where it has not. No building permit is needed to paint. The [Millbury page](/service-areas/millbury) has more on the town's homes."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint while tenants are living there?",
+   "a": "Yes, room by room with notice; agree the schedule with the tenant first."
+  },
+  {
+   "q": "Do I need lead-safe work for one room?",
+   "a": "Only if the paint disturbed in that room passes about 6 square feet, in a pre-1978 home."
+  },
+  {
+   "q": "Should plaster cracks be fixed first?",
+   "a": "Yes. Painting over them without repair lets them show again."
+  }
+ ],
+ "sources": "ACS B25003, B25034; 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "25": "100-75"
+ }
+}

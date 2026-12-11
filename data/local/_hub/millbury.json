@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "millbury",
+ "meta": "Home projects in Millbury, MA, 11 miles southwest of Northborough: permits at 127 Elm Street, older housing, oil heat and the canal district.",
+ "answer": "Millbury lies roughly 11 miles southwest of our base at 44 Bearfoot Road in Northborough, an easy drive for a site visit with a tape measure. After that visit, Waterfront Construction writes up a free estimate with each part of the job on its own line, from a single window to a new wing.",
+ "sections": [
+  {
+   "heading": "Millbury houses by the numbers",
+   "paragraphs": [
+    "The Census puts Millbury at 5,819 homes, with a typical build year of 1965. About 65% went up before 1980, so a large share of the town predates the 1978 cutoff the state uses for lead paint, and roughly 26% are older than 1940.",
+    "Owners live in 75% of the homes. Single-family houses make up 67% of the stock, detached ones number 3,911, and the remainder spreads across two-family houses, small three- and four-unit buildings, townhouse-style attached homes and a few larger complexes. The Census puts the median home value at $450,100.",
+    "National Grid supplies electricity and Eversource runs the gas lines. Millbury took on the state's stretch energy code at the start of 2012, so additions and gut renovations are designed and inspected under it."
+   ]
+  },
+  {
+   "heading": "Where Millbury permits are filed",
+   "paragraphs": [
+    "The Building Department sits in the Municipal Office Building at 127 Elm Street. Its page points applicants to an online permitting application, and the fee is paid when the application goes in. Building, plumbing, gas and wiring permits all come through this office; some work also needs a Fire Department sign-off.",
+    "Each licensed trade pulls its own permit for its share of a project, so a kitchen with a moved sink and new circuits can carry three permits besides the building one."
+   ]
+  },
+  {
+   "heading": "Old houses and the canal district",
+   "paragraphs": [
+    "The state historic inventory lists 484 Millbury buildings. The oldest dated one goes back to 1725, 25 were dated before 1800 and 191 to the 1800s.",
+    "Part of town falls inside a National Register district tied to the old canal. National Register listing on its own does not add a local design review for private owners, and we found no local historic district under c.40C in Millbury."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Documented work nearest Millbury",
+  "text": "No published project of ours is in Millbury yet. The closest case studies with photos are about 28 to 30 miles east: a finished kitchen in Mansfield and a front porch addition in Needham. Each case study on the projects page carries the town where it was built."
+ },
+ "faqs": [
+  {
+   "q": "How far is Millbury from your office?",
+   "a": "Around 11 miles in a straight line, southwest of our Northborough base."
+  },
+  {
+   "q": "Which towns around Millbury do you also serve?",
+   "a": "Sutton, 3 miles south, then Auburn and Grafton at about 4 miles, Worcester at 5 and Northbridge at 6."
+  },
+  {
+   "q": "How do I apply for a building permit in Millbury?",
+   "a": "Through the town's online permitting application; the Building Department at 127 Elm Street reviews it."
+  }
+ ],
+ "sources": "millburyma.gov Building Department and Planning pages (search copy, Dec 2026); ACS 2020-24; MACRIS; MassGIS; DOER.",
+ "derived": {}
+}

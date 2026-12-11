@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "still-river",
+ "meta": "Kitchen remodeling in Still River, Harvard, MA: farmhouse kitchens in old ells, uneven floors, licensed trades and permits through Harvard.",
+ "answer": "Waterfront Construction remodels kitchens in Still River, about 12 miles north of our Northborough office. In Still River's older farmhouses the kitchen usually sits in a rear ell or a later addition, with floors that slope and walls that were moved over the years, so the layout plan starts with what the frame allows. Scope and planning are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens in the ell",
+   "paragraphs": [
+    "Many old New England houses put the working kitchen in an ell behind the main block, and village houses along the ridge follow that pattern. Ell floors are often lower or out of level and framed with older, smaller joists. Before setting cabinets and stone counters, the floor may need sistered joists or a leveled subfloor so the counters sit flat.",
+    "Across Harvard, 16% of homes were built before 1940. In houses that old, wiring may include knob-and-tube or cloth-sheathed cable, and plumbing may be galvanized pipe, both of which should be replaced while the walls are open."
+   ]
+  },
+  {
+   "heading": "Trades and permits",
+   "paragraphs": [
+    "Cabinets, counters and flooring need no building permit, but moving a wall does. A new or moved sink needs a licensed plumber's permit, a gas or propane range needs a licensed gas fitter's permit, and new circuits need a licensed electrician. In Still River all of these are filed with Harvard; see our [Still River page](/service-areas/still-river).",
+    "Older houses on wells and septic also deserve a look at the water supply: a new filtration system or softener can be fitted under the sink or in the basement while the plumbing is open.",
+    "Ventilation is the other old-house issue: a range hood should duct outdoors through a wall or roof, and in a tight, newly insulated kitchen a large hood may need a makeup air supply. The electrician and the hood size are chosen together."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Kitchen in our photos",
+  "text": "The kitchen in our case studies is in Mansfield, about 37 miles southeast: white shaker cabinets, an island with a waterfall edge, glass pendants and a tile backsplash."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen move into the main block?",
+   "a": "Yes, though it means new plumbing and venting runs and possibly structural work; plan it with the whole floor in mind."
+  },
+  {
+   "q": "Should I keep the old wide-plank floor?",
+   "a": "Where it is sound, it can be refinished; new cabinets can sit on it with a leveled base."
+  },
+  {
+   "q": "Is an induction range possible on old wiring?",
+   "a": "With a new dedicated circuit and enough service capacity, yes; the electrician checks the panel first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (Harvard); MA plumbing, gas and electrical licensing rules; Harvard Building Dept.",
+ "derived": {}
+}

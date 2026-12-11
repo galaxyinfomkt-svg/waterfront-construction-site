@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "sudbury",
+ "meta": "Deck construction in Sudbury, MA: 135 frost nights a year, 40 psf ground snow, footings below frost, ledger flashing and wetland review.",
+ "answer": "In Sudbury, a deck that lasts starts below ground, and Waterfront Construction designs the footings and framing before decking is picked. Frost and wet ground are the local tests. Decking and rail options are covered on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "A cold climate for posts",
+   "paragraphs": [
+    "Sudbury's 1991-2020 normals from NOAA show about 135 frost nights a year, in a range of 112 to 153 depending on the year, and about 4 nights at zero or below. With the ground freezing and thawing that often, a post on a shallow block rises a little each winter until the deck is out of level.",
+    "Footings have to reach below frost depth and bear on firm native soil. The building inspector looks at those holes before concrete, so that visit should be planned."
+   ]
+  },
+  {
+   "heading": "Load and the house connection",
+   "paragraphs": [
+    "The state code's ground snow value for Sudbury is 40 psf. Joists, beams and posts are sized for that load, plus any snow that slides off a roof above. A ledger is fastened through to the house rim joist with bolts or approved screws and flashed over the top; if the rim behind old siding is rotted, a freestanding frame with its own beam is the safer design."
+   ]
+  },
+  {
+   "heading": "Wetlands and yards",
+   "paragraphs": [
+    "Yards that slope to a stream, pond or marsh need a check first. Within 100 feet of a wetland resource area, the Conservation Commission may need to review a deck before the building permit (310 CMR 10.02). Permit details are on our [Sudbury page](/service-areas/sudbury).",
+    "On a wooded lot, leaf litter keeps boards damp. Spacing boards to drain, keeping the frame clear of soil and leaving air under a low deck all help the frame last.",
+    "Shade also slows drying after rain, so joist tape on the tops of the joists and a gap where the boards meet the house are cheap ways to add years to a frame that rarely sees full sun."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck we have filmed",
+  "text": "Our walk-around video shows a deck and stairs with pressure-treated rails, white lattice skirting, gray boards and white stair risers beside a gray-sided house. The town is not published with the video."
+ },
+ "faqs": [
+  {
+   "q": "Can I build a deck close to a wetland?",
+   "a": "Sometimes, after the Conservation Commission reviews it; start with that question if the yard is wet."
+  },
+  {
+   "q": "Does a low deck need a permit?",
+   "a": "An attached deck needs a building permit; ask the building official about a small freestanding one."
+  },
+  {
+   "q": "What decking holds up under trees?",
+   "a": "Composite and PVC boards resist rot and stains better than wood, though the frame below is still pressure-treated lumber."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); 310 CMR 10.02.",
+ "derived": {}
+}

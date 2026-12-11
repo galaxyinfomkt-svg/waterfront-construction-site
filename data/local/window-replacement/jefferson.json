@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "jefferson",
+ "meta": "Window replacement in Jefferson, MA: 60% of homes in ZIP 01522 heat with oil, 17% with electricity; frame choices and Holden permits.",
+ "answer": "Six in ten occupied homes in Jefferson's ZIP code heat with fuel oil, and another 17% run on electricity, so the windows in a Jefferson house are part of the heating bill every winter. Waterfront Construction replaces windows in Jefferson, roughly 12 miles west of Northborough. Our [window replacement page](/services/window-replacement) covers frame types and installation.",
+ "sections": [
+  {
+   "heading": "Two fuels, two reasons",
+   "paragraphs": [
+    "The Census estimate for the 01522 area counts 709 homes on oil, 202 on electricity and 177 on utility gas. In an oil house, glass with a lower U-factor reduces the number of deliveries. In an electrically heated house, often baseboard or a newer heat pump, each window that leaks makes the equipment run longer at the most expensive hours.",
+    "Ask bidders for the U-factor and the solar heat gain figure of each unit they propose, and compare those numbers side by side rather than the brand names. South-facing glass can keep a higher heat gain figure to collect winter sun; north-facing rooms gain more from the lowest U-factor you can buy."
+   ]
+  },
+  {
+   "heading": "Frames from different decades",
+   "paragraphs": [
+    "About 45% of homes in the area were built before 1980, and the 1980s added the largest single group. Windows from that decade were often early vinyl or wood units with aluminum spacers. Their frames are frequently still sound, which makes an insert install possible. Older openings in the mill-era houses can be out of square and need a full tear-out back to the framing.",
+    "A careful estimate names the method opening by opening, since one house can need both. Old sash weights in a mill-era house leave empty pockets beside the frame; a full tear-out lets those cavities be filled with insulation before the new unit goes in."
+   ]
+  },
+  {
+   "heading": "Lead and permits",
+   "paragraphs": [
+    "Any window replacement in a pre-1978 home falls under the state lead-safe rule, regardless of how many windows you change. Holden issues the required building permit; see the [Jefferson page](/service-areas/jefferson) for how filing works."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows on one of our jobs",
+  "text": "Our Lynnfield exterior remodel, about 43 miles east, shows black replacement windows on the wrapped upper floor of the main house and new units, including three with arched tops, in the addition."
+ },
+ "faqs": [
+  {
+   "q": "Do new windows help a heat pump?",
+   "a": "Yes. A tighter house lets the unit hold temperature with less backup heat on the coldest nights."
+  },
+  {
+   "q": "Is an insert good enough for my 1980s windows?",
+   "a": "Often, if the frames are dry and square. Check the sills for soft spots first."
+  },
+  {
+   "q": "Can I replace windows one wall at a time?",
+   "a": "Yes. Each phase still needs a permit and, on an older home, lead-safe work."
+  }
+ ],
+ "sources": "ACS 2020-24, ZCTA 01522 (B25040, B25034); 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "jefferson",
+ "meta": "Kitchen remodeling in Jefferson, MA: 1980s and 2000s kitchens in ZIP 01522, layout changes, which trades and Holden permits.",
+ "answer": "The two biggest groups of homes in Jefferson's ZIP code date from the 1980s, with 339 homes, and the 2000s, with 185, so many Jefferson kitchens are newer than they look on paper but laid out for an older way of cooking. From Northborough, roughly 12 miles east, we plan and build kitchen renovations for village homes. Layouts, trades and sequence are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The 1980s kitchen",
+   "paragraphs": [
+    "A kitchen from the 1980s often has a peninsula, a soffit above the cabinets and a separate dining room. Removing the soffit can uncover ducts, vent pipes or wiring that has to be rerouted. The wall to the dining room may or may not carry load, and a plan should not assume either way.",
+    "Wiring in that era is usually modern cable but light on circuits, and a 100-amp panel is common. Adding a range hood ducted outdoors, a microwave drawer and more counter receptacles usually means new home runs, and sometimes a larger panel."
+   ]
+  },
+  {
+   "heading": "The 2000s kitchen",
+   "paragraphs": [
+    "Kitchens from the 2000s tend to be open already. The work there is more often surfaces, cabinets and lighting than walls, which can mean no building permit at all. Builder-grade cabinets from that decade often have particleboard boxes that swell under the sink; replacing just the sink base is sometimes an option. Relocating the sink or cooktop still brings in the plumber, electrician or gas fitter with their own permits."
+   ]
+  },
+  {
+   "heading": "Fuel and permits",
+   "paragraphs": [
+    "Only about 15% of homes in the area use piped gas, so most ranges here are electric. Switching to induction calls for its own heavy circuit and a panel with room for it, and a service upgrade goes through the Holden Municipal Light Department. Holden issues every permit the work requires; the filing route is described on our [Jefferson page](/service-areas/jefferson)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we completed",
+  "text": "Our completed Mansfield kitchen, some 41 miles southeast, pairs white shaker-style doors with a dark stone island whose top runs down to the floor at the end, under three glass pendant lights."
+ },
+ "faqs": [
+  {
+   "q": "Can the soffit above my cabinets come out?",
+   "a": "Usually, but it may hide ducts or pipes that need a new path. Open a small section first."
+  },
+  {
+   "q": "Do I need a permit to replace cabinets?",
+   "a": "Not for cabinets, counters or finishes alone. Moving walls or fixtures does."
+  },
+  {
+   "q": "Is a range hood required?",
+   "a": "Code asks for ventilation; a hood ducted outside clears grease and moisture far better than a recirculating one."
+  }
+ ],
+ "sources": "ACS 2020-24, ZCTA 01522 (B25034, B25040); MassGIS utilities; MA permit rules.",
+ "derived": {}
+}

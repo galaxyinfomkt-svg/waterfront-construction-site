@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "framingham",
+ "meta": "Home additions in Framingham, MA: the specialized energy code from July 1, 2026, 35 psf flat-roof snow, zoning setbacks, ADUs and the demolition delay.",
+ "answer": "Waterfront Construction plans and builds additions in Framingham. Here the energy code is the newest variable: the City moves to the state's specialized code on July 1, 2026, which changes how a large addition is drawn. Our [home additions page](/services/home-additions) explains the process.",
+ "sections": [
+  {
+   "heading": "Which code applies",
+   "paragraphs": [
+    "The state energy office lists Framingham on the stretch code since 2014 and on the specialized code from July 1, 2026. The specialized version adds requirements for new homes and some major additions. An addition designed under the old rules but filed after the change is checked under the new ones, so the filing date matters.",
+    "Structure follows the building code: 35 psf of flat-roof snow for the City and a 119 mph design wind, both from the state table."
+   ]
+  },
+  {
+   "heading": "Zoning and accessory units",
+   "paragraphs": [
+    "Every addition needs a building permit and has to meet the zoning setbacks for the lot. Since February 2, 2025, state law lets a single-family lot hold one accessory dwelling unit by right, up to 900 square feet or half the main house if that is smaller. Parking, design and sewer or septic rules still apply locally.",
+    "The permit office is listed on our [Framingham page](/service-areas/framingham)."
+   ]
+  },
+  {
+   "heading": "Taking part of a house down",
+   "paragraphs": [
+    "Framingham's demolition delay, created in 1991 and run by the Historical Commission, can apply when an addition starts by removing an old ell, porch or barn. The rule covers significant buildings outside the Centre Common district. Ask the Commission early if the building is old.",
+    "Matching the old house is the other half of the work. Floor heights should line up so no step appears at the doorway, siding courses should continue at the same exposure, and the new foundation should sit below frost like the original."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition in our photos",
+  "text": "Our nearest addition is a covered front porch on a two-story colonial in Needham, 9 miles east: excavation, a new concrete foundation, posts and roof framing, with house wrap on the wall behind."
+ },
+ "faqs": [
+  {
+   "q": "Can an ADU be rented?",
+   "a": "State law allows it on a single-family lot; check local rules on short-term rentals and parking."
+  },
+  {
+   "q": "Does my addition need a survey?",
+   "a": "When it comes close to a setback line, a plot plan stamped by a surveyor is the usual way to show compliance."
+  },
+  {
+   "q": "Will the new roof match the old one?",
+   "a": "Pitch, overhang and trim can be matched; shingle colour on an older roof is harder to match exactly."
+  }
+ ],
+ "sources": "DOER adoption list, 2026-11-03; 780 CMR Table 301.2(2); MA ADU law (2025); Framingham demolition delay page.",
+ "derived": {}
+}

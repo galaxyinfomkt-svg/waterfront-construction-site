@@ -1,0 +1,40 @@
+{
+ "service": "home-remodeling",
+ "town": "harvard",
+ "meta": "Whole-home remodeling in Harvard, MA: removing walls, older framing, basement rooms with egress, and Harvard's 2025 demolition delay bylaw.",
+ "answer": "Waterfront Construction takes on whole-house and layout remodels in Harvard, about 13 miles north of our Northborough base. Since 2025 Harvard has a demolition delay bylaw for houses more than 75 years old, and the town's housing runs from very old farmhouses to apartment buildings, so the first step is knowing how much of the old structure a plan takes away. Scope and process are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "When a remodel brushes demolition",
+   "paragraphs": [
+    "Harvard voted a demolition delay bylaw in 2025. It sets a review process before a homeowner demolishes a house more than 75 years old. A gut renovation that keeps the frame is not the same as demolition, but a plan that takes off a large wing or most of the walls should be checked with the Historical Commission before the permit is filed.",
+    "Taking out a bearing wall needs an engineered beam and posts down to a footing. Older Harvard houses may have timber framing or undersized joists from earlier changes, which the demo stage tends to reveal.",
+    "A remodel that reworks several rooms at once has to keep the house's systems in step: moving a kitchen pulls ducts, gas and drains with it, and a new upstairs bath needs a vent through the roof. Listing each trade and each permit in the estimate keeps the order of work clear."
+   ]
+  },
+  {
+   "heading": "Basements and multi-unit buildings",
+   "paragraphs": [
+    "A finished basement bedroom needs an emergency escape window or door that meets IRC R310. In a hillside house a walkout wall makes that easy; in a flat lot it means an egress window well.",
+    "Harvard also has 61 homes in three- and four-unit buildings and 168 in buildings of five or more. Work inside one unit there touches shared walls, fire separation and sometimes an association's rules. Building, plumbing, gas and electrical permits are all filed in ViewPoint; see our [Harvard page](/service-areas/harvard)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often yes, if the work is phased and one bathroom and the kitchen stay usable for most of it."
+  },
+  {
+   "q": "Does opening a wall always need an engineer?",
+   "a": "A bearing wall does. A partition wall does not, though the plan still needs a building permit."
+  },
+  {
+   "q": "Who decides if my renovation is a demolition?",
+   "a": "The building official and the Historical Commission, under the 2025 bylaw; ask before the design is final."
+  }
+ ],
+ "sources": "harvardhistory.org on the 2025 bylaw; IRC R310; Census ACS 2020-24 B25024; Harvard Building Dept.",
+ "derived": {}
+}

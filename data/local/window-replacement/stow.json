@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "stow",
+ "meta": "Window replacement in Stow, MA: half the homes heat with oil, 11% with propane, the lead rule on older frames and the town permit.",
+ "answer": "Waterfront Construction swaps out old windows in Stow, where 1,376 homes, half of those occupied, heat with fuel oil. A further 11% run on bottled propane. In a house that pays by the gallon, each drafty sash adds to the delivery bill. The trade-offs between a pocket insert and a new frame are on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Oil, propane and electric heat",
+   "paragraphs": [
+    "Of Stow's 2,773 occupied homes, 1,376 burn oil (50%), 610 use utility gas (22%), 445 heat with electricity (16%) and 296 rely on propane (11%). Only gas comes through a main; the rest are delivered or billed at the meter, so heat loss through glass costs more here than in a gas town.",
+    "Homes on electric heat pay the Hudson Light and Power Department, a town-owned utility that supplies Stow. With heat pumps more common, a tighter window also lets a smaller unit keep up on the coldest nights."
+   ]
+  },
+  {
+   "heading": "Frames on older houses",
+   "paragraphs": [
+    "Roughly three in five Stow homes went up before 1980. Many of those still have their first wood frames, and the sills on the weather side are where rot starts. A solid, square frame can accept an insert; a soft sill calls for removing the whole unit and flashing the opening again.",
+    "Divided-light sashes on older Stow houses can be matched with simulated grilles fixed to both faces of the glass, so the look of the front survives the switch. On a plain rear wall, a single large pane may suit better and cost less.",
+    "In any house older than 1978, Massachusetts lead-safe rules attach to each window removed, one or twenty: plastic containment, HEPA vacuuming and records."
+   ]
+  },
+  {
+   "heading": "Permit",
+   "paragraphs": [
+    "Every replacement window is permit work under state rules, and Stow takes that application online; the [Stow page](/service-areas/stow) names the office. Windows installed after 2025 no longer qualify for the federal 25C credit. Check with Hudson Light and Power about any rebates the municipal plant offers before ordering, since those programs change."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work on record",
+  "text": "Photographed window work comes from Lynnfield, roughly 24 miles east, where a two-story addition got black units (three with rounded heads) and the original house had its upper floor refitted."
+ },
+ "faqs": [
+  {
+   "q": "Does three-pane glass pay off with oil heat?",
+   "a": "Mostly on north and windward walls. Pricing double and triple side by side shows the gap."
+  },
+  {
+   "q": "Will new windows help a heat pump?",
+   "a": "Less heat loss means the unit runs less hard on cold nights; sizing should account for it."
+  },
+  {
+   "q": "Is a permit required to change two or three windows?",
+   "a": "Yes. Massachusetts treats any window replacement as permit work."
+  }
+ ],
+ "sources": "ACS B25040, B25034; MassGIS; 454 CMR 22.00; IRS 25C.",
+ "derived": {
+  "50": "100-50"
+ }
+}

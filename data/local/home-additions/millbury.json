@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "millbury",
+ "meta": "Home additions in Millbury, MA: zoning setbacks, sewer or septic, the ADU rule since 2025, stretch code and matching an older house.",
+ "answer": "Waterfront Construction builds additions in Millbury, where 67% of homes are single-family houses. Adding space here means fitting zoning, the energy code and an older frame. How an addition is planned is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning and the lot",
+   "paragraphs": [
+    "Every addition needs a building permit and must sit inside the setbacks of its zoning district. A survey of the lot, done before design, shows how much room there is to the side and rear lines and whether a second story is the easier way to gain space.",
+    "Since February 2, 2025, a single-family lot in Massachusetts may add one accessory dwelling unit by right, up to 900 square feet or half the main house if that is smaller. That opens an in-law suite to many Millbury lots that could not have one before."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and bedrooms",
+   "paragraphs": [
+    "Whether a house is on town sewer or a private system changes the plan. On septic, an added bedroom triggers Board of Health review under Title 5, and the system may need to grow. Ask the town which applies to your street before the drawings are final.",
+    "Where the lot slopes, a walk-out lower level can add space without a new roofline, though the foundation work grows. Soil and ledge are only known once someone digs a test hole."
+   ]
+  },
+  {
+   "heading": "Matching the old house",
+   "paragraphs": [
+    "Millbury adopted the stretch energy code in 2012, so the new walls, roof and windows are built to a tighter standard than the house they join. Tying the two together means planning where the old frame is open and how the heat and insulation meet.",
+    "Roof pitch, eave depth and siding reveal should follow the existing house, especially on a Greek Revival or Federal front. The [Millbury page](/service-areas/millbury) shows the permit office and the town's housing figures."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition in our photos",
+  "text": "The front porch addition in Needham, about 28 miles east, is documented from excavation and a new concrete foundation to the framing of posts and roof. It shows a porch, not an enclosed room or a second story."
+ },
+ "faqs": [
+  {
+   "q": "Can I add an in-law apartment in Millbury?",
+   "a": "State law since 2025 allows one ADU by right on single-family lots, within size limits; zoning details still apply."
+  },
+  {
+   "q": "Do I need a survey?",
+   "a": "For most additions near a setback line, yes, so the plan clears the zoning limit."
+  },
+  {
+   "q": "Will the addition match my older siding?",
+   "a": "It can, if the reveal and trim are chosen to follow the house."
+  }
+ ],
+ "sources": "M.G.L. ADU law (2025); 310 CMR 15.000; DOER stretch code list; ACS.",
+ "derived": {}
+}

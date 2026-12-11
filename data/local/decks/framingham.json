@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "framingham",
+ "meta": "Deck building in Framingham, MA: 137 frost nights a year, footings below frost, 40 psf ground snow, ledger flashing, Conservation Commission near wetlands.",
+ "answer": "For a Framingham deck, Waterfront Construction sizes the footings first and leaves boards and rails for later, because heaving ground ruins more frames here than worn decking. Materials and railing styles are covered on the [decks service page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost in the ground",
+   "paragraphs": [
+    "Climate normals for central Framingham, 1991-2020, record about 137 nights a year below freezing, in a range from 117 to 157. About 25 days never rise above freezing, and 4 nights reach zero or below. Soil that freezes and thaws that often heaves any post resting on a shallow pad.",
+    "A footing has to reach below the local frost depth and rest on undisturbed soil. The building inspector looks into each hole before any concrete goes in, so that visit belongs on the schedule."
+   ]
+  },
+  {
+   "heading": "Snow load and the house connection",
+   "paragraphs": [
+    "The state code sets a ground snow load of 40 psf for Framingham. A deck under a roof edge also catches what slides off. Joist size and spacing come from that load, not from whatever the old frame used.",
+    "Where the frame meets the house, through-bolts hold the ledger to the rim joist and flashing keeps water off the joint. A soft rim changes the plan: the deck then stands free on a second beam and posts just off the wall."
+   ]
+  },
+  {
+   "heading": "Ponds, brooks and the permit",
+   "paragraphs": [
+    "The City issues a building permit for any deck fixed to the house. Framingham has ponds, brooks and marshy edges running through its neighbourhoods, and digging inside the 100-foot buffer of a wetland can require the Conservation Commission to sign off before the building permit (310 CMR 10.02). City contacts are on our [Framingham page](/service-areas/framingham).",
+    "Steps need a firm pad at the bottom; on bare lawn the last tread settles and the stringers work loose from the frame over a few winters. On a sloped lot, posts on the low side get tall, and diagonal bracing or a beam set lower keeps the frame from racking."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "The deck shown in our photos surrounds an above-ground pool in Salem, NH, 37 miles north. You can see its pressure-treated framing, the gray decking edged by a border course, the white railing with black balusters, and its two stairways."
+ },
+ "faqs": [
+  {
+   "q": "Can a deck sit on deck blocks instead of footings?",
+   "a": "Not for an attached deck that needs a permit; the code expects footings below frost."
+  },
+  {
+   "q": "How high before railings are required?",
+   "a": "The code ties guards to the drop beside the walking surface, and it is checked when the permit is closed."
+  },
+  {
+   "q": "Can the old ledger stay?",
+   "a": "Only if the ledger and rim behind it are sound and flashing can be added. Often both are replaced."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); 310 CMR 10.02.",
+ "derived": {}
+}

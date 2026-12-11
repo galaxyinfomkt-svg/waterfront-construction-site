@@ -1,0 +1,51 @@
+{
+ "service": "home-remodeling",
+ "town": "sudbury",
+ "meta": "Home remodeling in Sudbury, MA: 54% of homes built before 1980, layout changes, bearing walls, basement bedrooms and escape openings, condo rules.",
+ "answer": "Waterfront Construction takes on layout changes and whole-house remodels in Sudbury. More than half the town's houses were built before 1980, so a new plan often means rethinking rooms drawn for another era. Our [home remodeling page](/services/home-remodeling) explains the steps.",
+ "sections": [
+  {
+   "heading": "Changing an older layout",
+   "paragraphs": [
+    "Per the Census, 54% of Sudbury homes predate 1980, with 10% from the 1970s alone. Houses of that era usually have separate formal rooms, small closets and a kitchen at the back. Joining rooms means finding which walls hold up joists, sizing a beam for the span, and carrying the load down to the foundation.",
+    "Plumbing, gas and wiring changes each go through a licensed trade with its own permit, and the layout change itself needs a building permit. The town's office is listed on our [Sudbury page](/service-areas/sudbury)."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Finished basements add living space without new footprint. A basement bedroom needs an emergency escape opening, usually an enlarged window with a well. Moisture control comes first: a dry basement, a working sump if there is one, and a vapor-aware wall assembly.",
+    "Low ductwork, beams and drain lines can limit headroom; those are measured before any plan is drawn. Insulating the rim joist and the foundation walls, with the right foam against concrete, keeps the new room from feeling damp and cold. Carpet over a slab is a poor match for any dampness; vinyl plank or tile tolerates it better."
+   ]
+  },
+  {
+   "heading": "Condominiums",
+   "paragraphs": [
+    "The Census also counts 429 Sudbury homes in buildings of five or more units. In those, the association typically controls structure, plumbing stacks and common walls, and its approval comes before any permit application."
+   ]
+  },
+  {
+   "heading": "Living through the work",
+   "paragraphs": [
+    "Most remodels in a single-family house are done with the family at home. Zip-door dust walls, a protected path to the exit, and planned shutoffs for water and power make that workable. A phased schedule should show which rooms are closed in each phase and which inspection has to pass before the next phase starts."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "From the framing above it. An engineer or builder can check in the attic or basement before anything is removed."
+  },
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often, with dust walls and a phased plan; a full gut is harder to live through."
+  },
+  {
+   "q": "Is a permit needed to finish a basement?",
+   "a": "Yes, a building permit, plus trade permits for wiring and plumbing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); IRC R310; MA building code.",
+ "derived": {}
+}

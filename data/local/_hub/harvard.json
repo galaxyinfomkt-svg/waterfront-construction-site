@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "harvard",
+ "meta": "Harvard, MA home improvement from our Northborough base 13 miles south: permits filed online in ViewPoint, two local historic districts, free estimates.",
+ "answer": "Harvard lies about 13 miles north of our Northborough office, and Waterfront Construction offers all ten of its home services in town. Nearly every house is a detached, owner-occupied single-family home, and the town layers its own wetlands, historic and demolition bylaws on top of the state code, so planning a job here starts at the Elm Street office as much as at the lumberyard.",
+ "sections": [
+  {
+   "heading": "Houses owned by the people in them",
+   "paragraphs": [
+    "Census tables count 2,256 homes in Harvard. Of those, 1,931 are detached houses, and owners occupy 89% of the 2,073 that are lived in. The median year built is 1975: the 1960s, 1970s and 1980s together produced 49% of today's housing, while 10% went up in the 2010s.",
+    "The Census median value for an owner-occupied Harvard home is $833,600. Apartments are few; 168 units sit in buildings of five or more. Electric service comes from National Grid."
+   ]
+  },
+  {
+   "heading": "Permits at the Hildreth House",
+   "paragraphs": [
+    "Harvard's Land Use and Building Department works from the Hildreth House at 15 Elm Street, the building behind Town Hall at 13 Ayer Road. Every permit application goes through the town's ViewPoint portal; the department stopped taking paper applications by mail.",
+    "The town adopted the stretch energy code in 2012 and has been on the specialized code since January 1, 2025, according to the state's adoption list. Wetlands come under Chapter 119, a town bylaw from 2006 that is stricter than the state Act, and the Conservation Commission agent shares the Elm Street address."
+   ]
+  },
+  {
+   "heading": "Old Harvard on the state's list",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory records 411 Harvard buildings, 49 of them dated before 1800 and the earliest to 1668. Two local historic districts, Harvard Common and Shaker Village, were voted by Town Meeting in the early 1970s; inside them the Historical Commission reviews exterior changes before the work.",
+    "Outside those districts the commission has no design say over private houses, but a demolition delay bylaw approved in 2025 sets a review process before any house more than 75 years old is torn down. Our [Harvard exterior painting page](/services/exterior-painting/harvard) explains what the inventory means for prep on older clapboard."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Nearest project with photos",
+  "text": "We have not yet published a project in Harvard. The closest documented one is the Needham front porch, about 23 miles southeast, which shows excavation, a poured foundation and porch framing against a two-story colonial."
+ },
+ "faqs": [
+  {
+   "q": "How far is Harvard from your office?",
+   "a": "About 13 miles in a straight line; Harvard is due north of Northborough."
+  },
+  {
+   "q": "Which neighbouring places do you also serve?",
+   "a": "[Still River](/service-areas/still-river), about 2 miles away; Boxborough and Devens, about 3; Ayer, 4; Shirley and Bolton, 5; Lancaster and Littleton, 6."
+  },
+  {
+   "q": "Does Still River have its own building office?",
+   "a": "No. Still River is a village within Harvard, so its permits run through the same ViewPoint portal and the Elm Street department."
+  }
+ ],
+ "sources": "Harvard Building Dept. and Historical Commission pages; harvardhistory.org; ecode360 Ch. 119; DOER list; MACRIS; Census ACS 2020-24; MassGIS. Checked 2026-12-10.",
+ "derived": {
+  "49": "15+18+16"
+ }
+}

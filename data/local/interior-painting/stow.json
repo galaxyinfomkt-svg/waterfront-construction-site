@@ -1,0 +1,50 @@
+{
+ "service": "interior-painting",
+ "town": "stow",
+ "meta": "Interior painting in Stow, MA: owner-occupied homes, the per-room lead threshold in pre-1978 houses, plaster, wood trim and prep.",
+ "answer": "Waterfront Construction handles interior painting in Stow, where 85% of homes are lived in by their owners. That usually means painting around a household, one room at a time. Paints, prep and how furniture and floors are protected are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "With only about 15% of Stow homes rented, most interior jobs happen while the family is home. Furniture gets shifted to the middle under drop cloths, floors are papered, and rooms in daily use, like the kitchen, are scheduled so they are out of service for as little time as possible.",
+    "The order runs top down, ceiling and walls before trim and doors, so a drip lands only on something still waiting for its coat. In a bedroom someone sleeps in that evening, a low-odor product makes a difference.",
+    "Open floor plans in newer homes create long walls with no natural break, so a color change needs a planned stopping point, such as an outside corner, to look intentional."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "Many Stow homes are older than 1980, and those built before 1978 may hold lead paint on trim, doors and window parts. Where prep in a single room breaks up over 6 square feet of old paint, the lead-safe rules govern that room: openings sealed off in plastic, wet scraping in place of dry sanding, and a HEPA vacuum at the end.",
+    "Each room that passes that mark is worth flagging on the estimate, because its prep runs slower.",
+    "Window sashes and jambs are often the spots with the most paint layers. Friction surfaces that rub when a window opens are where old lead dust tends to come from, and they get the most care."
+   ]
+  },
+  {
+   "heading": "Plaster, wood and newer drywall",
+   "paragraphs": [
+    "Prewar houses have plaster that cracks along lath lines; those cracks need tape or patching before color. In the newer homes built in the 2000s and 2010s, drywall nail pops and corner bead cracks are more common.",
+    "Stained wood trim in older homes can be kept and cleaned, or primed with an adhesion primer before paint, which decides whether the new finish sticks to the old varnish. Painting inside requires no permit. The [Stow page](/service-areas/stow) has more on the town."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we have to move out for interior painting?",
+   "a": "No. The work moves through the house in stages, keeping the kitchen and baths usable as long as it can."
+  },
+  {
+   "q": "When does a single room need lead-safe setup?",
+   "a": "In a pre-1978 house, once prep there disturbs over about 6 square feet of old paint."
+  },
+  {
+   "q": "Can stained trim be painted?",
+   "a": "Yes, after cleaning, a light scuff sand and an adhesion primer."
+  }
+ ],
+ "sources": "ACS B25003, B25034; 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "15": "100-85"
+ }
+}

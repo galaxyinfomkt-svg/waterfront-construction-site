@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "millbury",
+ "meta": "Decks in Millbury, MA: about 140 frost nights a year, a 50 psf ground snow load, footing depth and the attached-deck building permit.",
+ "answer": "Waterfront Construction designs and builds decks in Millbury, where NOAA counts about 140 frost nights a year at the town centre. Footings that stop short of the frost line lift and settle with those cycles. Framing and board choices are explained on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "Between 1991 and 2020 Millbury saw from 119 to 162 frost nights a year, and around 30 days when the air never climbed above freezing. Footings poured below the frost depth, inspected before the concrete goes in, stay put through that. Precast blocks set on the surface do not.",
+    "Millbury sits at about 418 feet above sea level, higher than many of the towns east of it. That height has a hand in the colder nights, and it is one more reason not to skimp on footing depth."
+   ]
+  },
+  {
+   "heading": "Snow on the boards",
+   "paragraphs": [
+    "The state code assigns Millbury a ground snow load of 50 pounds per square foot. A deck under a roof edge collects what slides off, so joist size and spacing should be sized for that drift and not only for the open-yard figure.",
+    "With 48 inches of rain and snow a year, the ledger where the deck meets the house is the spot to watch: flashing lapped behind the siding and tape over the joist tops keep water out of the rim."
+   ]
+  },
+  {
+   "heading": "Permits and wet ground",
+   "paragraphs": [
+    "An attached deck needs a building permit, filed in Millbury through the town's online application; the [Millbury page](/service-areas/millbury) lists the office. If the yard is within 100 feet of a stream, pond or wetland, the Conservation Commission may need to review the plan before work starts.",
+    "Railings and stairs carry their own checks at inspection: guard height, the gap between balusters, and a handrail you can grip along the steps. Drawing those details on the permit plan avoids changes at the final visit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck you can watch",
+  "text": "One documented deck is a 52-second walk-around video: pressure-treated railings, white lattice skirting, gray boards and stair treads with white risers. Its town is not published, so it does not show local conditions in Millbury."
+ },
+ "faqs": [
+  {
+   "q": "How deep do deck footings go?",
+   "a": "Below the frost line, and the inspector checks the holes before concrete is poured."
+  },
+  {
+   "q": "Can my deck rest on the old patio slab?",
+   "a": "Not as a footing. Posts need their own footings down through it."
+  },
+  {
+   "q": "Is a freestanding deck exempt from a permit?",
+   "a": "Not always. Size and height decide it, so ask the Building Department first."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals; 780 CMR snow table; USGS; 310 CMR 10.02.",
+ "derived": {}
+}

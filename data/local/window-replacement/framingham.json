@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "framingham",
+ "meta": "Window replacement in Framingham, MA: 29% of homes heat with electricity, insert vs full-frame on postwar houses, lead rules, the City permit.",
+ "answer": "Waterfront Construction replaces windows in Framingham, where 7,677 occupied homes heat with electricity. Glass choice follows the fuel, so the heating bill is part of the first conversation. Insert and full-frame units are explained on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heating fuel and the glass",
+   "paragraphs": [
+    "The Census table on house heating fuel covers 26,803 occupied Framingham homes. Utility gas heats 12,270 of them (46%), electricity 7,677 (29%) and fuel oil 5,678 (21%). Electric heat includes baseboard and heat pumps; the first is costly to run, so tighter glass returns more to those households.",
+    "A low-emissivity coating with gas fill is the usual starting point. For a heat-pump house, a lower U-factor helps the system hold temperature on the coldest nights, when it works hardest."
+   ]
+  },
+  {
+   "heading": "Frames from the 1950s and 1960s",
+   "paragraphs": [
+    "Nearly a fifth of the city's homes were built in the 1950s and about as many in the 1960s. Many of those houses kept original wood sash or got early aluminum or vinyl replacements. If the frame is square and the sill dry, an insert keeps the interior trim. A rotted sill, a stained wall below the window, or a bowed frame points to full-frame work.",
+    "The estimate should name each opening, its size and the method, so the count can be checked room by room. Egress matters too: a bedroom window that is replaced has to keep an opening large enough to climb out of, so a smaller insert in an old frame is measured against that before it is ordered."
+   ]
+  },
+  {
+   "heading": "Lead rule and permit",
+   "paragraphs": [
+    "In a house from before 1978, every window replacement is covered by the state lead-safe rules, however small. That means plastic containment, careful removal and a cleaning check at the end.",
+    "Replacement windows need a building permit, filed with the City; office details are on our [Framingham page](/service-areas/framingham). In the Centre Common local district, visible windows also need the district commission's certificate first."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work in our photos",
+  "text": "The Lynnfield exterior remodel, 26 miles northeast, shows black windows on a new addition, three of them arched at the top, and new units on the second floor of the original house."
+ },
+ "faqs": [
+  {
+   "q": "Is a heat pump a reason to change windows?",
+   "a": "It can be. Leaky windows make a heat pump run longer, and a heat-loss check can show whether glass is the weak spot."
+  },
+  {
+   "q": "Can I keep the trim inside?",
+   "a": "With an insert, yes, provided the frame is sound."
+  },
+  {
+   "q": "Is the federal 25C credit still available for windows?",
+   "a": "No. It ended for anything placed in service after December 31, 2025."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; IRS 25C; Framingham HDC.",
+ "derived": {}
+}

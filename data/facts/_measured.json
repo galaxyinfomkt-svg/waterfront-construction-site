@@ -14066,5 +14066,73 @@
    "precipitationInches": 50,
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
+ },
+ "jefferson": {
+  "geography": "ZIP Code Tabulation Area 01522 (the Jefferson post office area inside the town of Holden). A ZCTA is built from Census blocks and is not an exact match for the village; margins of error are wide (about +/-154 on the 1,180 total).",
+  "housing": {
+   "homes": 1180,
+   "typicalYearBuilt": 1982,
+   "pctOwnerOccupied": 80,
+   "pctRenterOccupied": 20,
+   "pctBuiltBefore1980": 45,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 0,
+    "1950s": 9,
+    "1960s": 6,
+    "1970s": 19,
+    "1980s": 29,
+    "1990s": 5,
+    "2000s": 16,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "byDecadeCount": {
+    "pre1940": 120,
+    "1950s": 110,
+    "1960s": 71,
+    "1970s": 225,
+    "1980s": 339,
+    "1990s": 55,
+    "2000s": 185,
+    "2010s": 66,
+    "2020s": 9
+   },
+   "owner": 948,
+   "renter": 232,
+   "source": "US Census Bureau, ACS 2020-2024 5-year, ZCTA 01522 (B25001, B25003, B25034, B25035), read through Census Reporter (api.censusreporter.org, release acs2024_5yr) on 2026-12-10"
+  },
+  "structures": {
+   "detached": 798,
+   "attached": 144,
+   "two": 32,
+   "threeFour": 87,
+   "fiveToNine": 18,
+   "twentyToFortyNine": 101,
+   "mobile": 0,
+   "total": 1180,
+   "pctDetached": 68,
+   "source": "ACS 2020-2024, ZCTA 01522 (B25024)"
+  },
+  "heating": {
+   "occupiedHomes": 1180,
+   "homes": {
+    "gas": 177,
+    "bottled": 48,
+    "electric": 202,
+    "oil": 709,
+    "wood": 44
+   },
+   "pct": {
+    "gas": 15,
+    "bottled": 4,
+    "electric": 17,
+    "oil": 60,
+    "wood": 4
+   },
+   "source": "ACS 2020-2024, ZCTA 01522 (B25040)"
+  },
+  "medianHomeValue": 423900,
+  "medianHomeValueSource": "ACS 2020-2024, ZCTA 01522 (B25077)"
  }
 }

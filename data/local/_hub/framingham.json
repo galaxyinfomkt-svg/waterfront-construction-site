@@ -1,0 +1,57 @@
+{
+ "service": "_hub",
+ "town": "framingham",
+ "meta": "Framingham, MA projects from our Northborough shop 12 miles west: City permits on OpenGov, Census housing figures, the 40C district, the 2026 energy code.",
+ "answer": "Framingham sits about 12 miles east of our office at 44 Bearfoot Road, close enough that Waterfront Construction covers it for both interior and exterior projects. A visit to the house comes first, and the written estimate that follows breaks the job into its parts.",
+ "sections": [
+  {
+   "heading": "A city of 27,918 homes",
+   "paragraphs": [
+    "The Census counts 27,918 housing units in Framingham, and the median year built is 1966. Owners live in 55% of the occupied units; renters hold the other 45%, a far larger share than in the towns around it. That mix changes how a project is scheduled, since a rental unit often has a tenant living in it while work goes on.",
+    "Values sit high for the region: the Census median for an owner-occupied home is $627,300. Electricity and gas both come from Eversource, which matters when a remodel adds a range, a dryer line or a new heating zone."
+   ]
+  },
+  {
+   "heading": "Permits from the City, not a town hall",
+   "paragraphs": [
+    "Framingham became a city, so building permits are issued by the City of Framingham Inspectional Services Division, in Room 203 of the Memorial Building at 150 Concord Street. The City moved online permitting to OpenGov starting July 1, 2025. An older city page still mentions paper forms carried or mailed to Room 203, so check which route the office wants for your application.",
+    "Plumbing, gas and wiring permits go to the Massachusetts-licensed tradesperson who does that part of the work, which is why an estimate for a kitchen or bath can list more than one permit."
+   ]
+  },
+  {
+   "heading": "Energy code dates",
+   "paragraphs": [
+    "The City adopted the state's stretch energy code in 2014 and is listed by the state energy office for the specialized code from July 1, 2026. Swapping a window or re-siding a wall is not redesigned because of it. A new house, and large additions, are drawn to the tighter version, and that plan review happens before the building permit is issued."
+   ]
+  },
+  {
+   "heading": "Historic rules in two parts",
+   "paragraphs": [
+    "Framingham keeps two separate preservation systems. The Historic District Commission reviews exterior changes inside the Framingham Centre Common local district, and the Historical Commission runs the demolition delay ordinance for significant buildings elsewhere in the city. The first touches paint, siding and windows on the Common; the second matters when an old barn, ell or whole house is to come down. Details sit on our [exterior painting page for Framingham](/services/exterior-painting/framingham) and [home additions page for Framingham](/services/home-additions/framingham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our closest photographed job",
+  "text": "No Framingham project is posted on our site yet. The nearest one with photos is a covered front porch on a colonial in Needham, about 9 miles east, followed from the dig for its foundation to the roof framing."
+ },
+ "faqs": [
+  {
+   "q": "How far is Framingham from your shop?",
+   "a": "About 12 miles in a straight line, east of Northborough."
+  },
+  {
+   "q": "Which neighbouring places do you also cover?",
+   "a": "Ashland and Natick at 3 miles, Sherborn at 4, Holliston at 5, and Southborough, Wayland, Wellesley and Hopkinton at 6."
+  },
+  {
+   "q": "Does the City take permit applications online?",
+   "a": "Yes. Since July 1, 2025 its permitting runs through an OpenGov portal; the office in the Memorial Building answers questions."
+  }
+ ],
+ "sources": "City of Framingham ISD and HDC pages, checked 2026-12-10; Census ACS 2020-24; DOER; MassGIS.",
+ "derived": {
+  "45": "100-55"
+ }
+}

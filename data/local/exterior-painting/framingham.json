@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "framingham",
+ "meta": "Exterior painting in Framingham, MA: 953 inventoried historic buildings, the Centre Common 40C district, lead-safe prep on pre-1978 wood and trim.",
+ "answer": "Waterfront Construction paints the outside of houses in Framingham, a city with 953 buildings in the state historic inventory. On older wood, preparation and the lead rule shape the job more than the paint itself. Our [exterior painting page](/services/exterior-painting) covers the steps.",
+ "sections": [
+  {
+   "heading": "Old wood on the inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission lists 953 Framingham buildings, 56 dated before 1800 and 457 to the 1800s. The oldest recorded date is 1662. Colonial Revival is the style recorded most often, ahead of Italianate, Greek Revival and Queen Anne. Those houses carry clapboard, corner boards, cornices and brackets with many coats of old paint.",
+    "Prep is where that age shows: loose paint scraped, bare wood primed, failed glazing and caulk replaced, rotted trim pieces cut out and matched. A spray-only job on such trim does not last."
+   ]
+  },
+  {
+   "heading": "Centre Common district",
+   "paragraphs": [
+    "The Framingham Centre Common Historic District is a local district under Chapter 40C, reviewed by the City's Historic District Commission. Any exterior work visible from a public way needs a certificate (appropriateness, non-applicability or hardship). The commission has 45 days from filing to rule, and the certificate comes before any building permit. Painting needs no building permit, so the call to the commission is the step that matters. Ask it whether colour is part of its review before buying paint.",
+    "City contacts and the other districts are on our [Framingham page](/service-areas/framingham)."
+   ]
+  },
+  {
+   "heading": "Lead on pre-1978 houses",
+   "paragraphs": [
+    "Outside, scraping or sanding more than 20 square feet of painted surface on a pre-1978 house brings in the state lead-safe rules: ground sheeting, misting, no open-flame burning and a careful cleanup. On a full repaint of an older Framingham house, that threshold is passed on the first wall.",
+    "Weather sets the calendar as much as the rules do. Wood has to be dry before primer goes on, and a north wall that stays damp into late morning is painted later in the day than the sunny side. Ask for the product names and the number of coats for body and trim, written into the estimate, so the result can be checked against it."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I pick any colour on the Common?",
+   "a": "Ask the Historic District Commission first; review rules differ by district."
+  },
+  {
+   "q": "Is power washing safe on old paint?",
+   "a": "Low pressure only. High pressure drives water into old wood and can spread lead chips."
+  },
+  {
+   "q": "Do you paint in cold weather?",
+   "a": "Paint labels give a minimum temperature for application and drying; work stops below it."
+  }
+ ],
+ "sources": "MHC inventory (MACRIS) via MassGIS; Framingham HDC pages, 2026-12-10; 454 CMR 22.00.",
+ "derived": {}
+}

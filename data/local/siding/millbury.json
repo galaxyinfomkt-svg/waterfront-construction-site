@@ -1,0 +1,51 @@
+{
+ "service": "siding",
+ "town": "millbury",
+ "meta": "Siding in Millbury, MA: two-family and three-decker buildings, older walls under the cladding, a 118 mph design wind and the re-siding permit.",
+ "answer": "Waterfront Construction re-sides houses in Millbury, where about 21% of homes sit in buildings of two to four units. A tall multi-family wall is a different job from a ranch, from staging to how the cladding is fastened. Materials and trim options are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Two-family and three-decker walls",
+   "paragraphs": [
+    "The Census counts 601 homes in two-family buildings in Millbury and 416 in three- and four-unit buildings, 1,017 homes in all. Those buildings tend to be taller and deeper than a single-family house, so the estimate should show staging for the upper floors and how each side will be reached.",
+    "With several households behind one wall, it helps to agree up front which tenants or owners are told and when, and whether porches and stair landings stay usable while the side above them is open."
+   ]
+  },
+  {
+   "heading": "What the old siding may cover",
+   "paragraphs": [
+    "A quarter of the town's homes (26%) went up before 1940. On houses of that age, aluminum or vinyl was often laid over the first clapboards, and stripping it can turn up rotted sheathing, missing flashing at window heads, or no house wrap at all. An honest estimate prices the tear-off and lists sheathing repair as a separate line, so a surprise behind the wall has a known cost.",
+    "Where the original wood is painted and the house predates 1978, removing it disturbs lead paint, and the work is set up under the state lead-safe rules."
+   ]
+  },
+  {
+   "heading": "Wind and the permit",
+   "paragraphs": [
+    "The state code gives Millbury a design wind speed of 118 mph. Nail type, spacing and the panel's rating should match that number, especially on an exposed gable or a hilltop lot. Re-siding needs a building permit here; the [Millbury page](/service-areas/millbury) explains where it is filed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "The exterior remodel in Lynnfield, about 43 miles northeast, shows white siding going onto a two-story addition and the main house. It is a single-family home, so it does not show work on a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old layer?",
+   "a": "Sometimes, but a tear-off lets the sheathing and flashing be checked, which matters on older Millbury houses."
+  },
+  {
+   "q": "Do both units of a two-family need to agree?",
+   "a": "If they are separately owned, yes. The wall is shared, so the job and the colour should be settled by everyone who owns it."
+  },
+  {
+   "q": "Is a permit needed to re-side in Millbury?",
+   "a": "Yes. Re-siding requires a building permit in Massachusetts."
+  }
+ ],
+ "sources": "ACS B25024; 780 CMR wind table; 454 CMR 22.00; millburyma.gov.",
+ "derived": {
+  "1017": "601+416"
+ }
+}

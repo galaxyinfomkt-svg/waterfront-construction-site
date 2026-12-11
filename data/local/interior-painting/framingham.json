@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "framingham",
+ "meta": "Interior painting in Framingham, MA: 73% of homes from before 1980, lead rules per room, painting around tenants in rental units.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Framingham homes. With 73% of the housing built before 1980, the first question on many jobs is lead, not colour. Our [interior painting page](/services/interior-painting) lists what the job includes.",
+ "sections": [
+  {
+   "heading": "Housing age and the lead rule",
+   "paragraphs": [
+    "According to the Census, 73% of Framingham homes went up before 1980, and the state lead rule starts at 1978. Inside a pre-1978 house, disturbing more than 6 square feet of painted surface in a room brings the lead-safe rules into play: plastic sheeting, no dry sanding, and a cleanup check before the room is reopened.",
+    "Plain repainting over sound paint, with light scuff sanding, stays below that line in most rooms. Stripping doors, scraping cracked trim or cutting out plaster crosses it."
+   ]
+  },
+  {
+   "heading": "Painting around tenants",
+   "paragraphs": [
+    "Renters occupy 45% of homes in the city. Painting an occupied unit means moving furniture to the room's centre, covering it, and leaving a path to the kitchen and bath. Low-odour, low-VOC paint helps when people sleep there that night.",
+    "Before new paint, walls are patched, sanded and primed where needed. Water stains get a stain-blocking primer, or they show through again."
+   ]
+  },
+  {
+   "heading": "Plaster and trim",
+   "paragraphs": [
+    "Older houses often have plaster walls with cracks that return after a simple patch. Mesh tape and a setting compound last longer. Trim with many old coats can be sanded smooth only where lead rules are followed. Contacts for the City are on our [Framingham page](/service-areas/framingham).",
+    "Sheen is chosen by room. Flat or matte hides flaws on ceilings and old plaster, eggshell takes wiping in halls and bedrooms, and semi-gloss holds up on trim, doors and bathroom walls where steam sits. Ask that each room's colour, sheen and coat count be listed, so a later touch-up can match.",
+    "Between tenants is the easiest time to repaint a rental, with rooms empty and no furniture to shift. A landlord turning over a unit can ask for the whole job to be scheduled in the gap between leases, with ceilings done first and floors protected throughout."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my paint has lead?",
+   "a": "A certified inspector or a lead test kit can check. Assume lead in any pre-1978 house until tested."
+  },
+  {
+   "q": "Do you paint ceilings?",
+   "a": "Yes, ceilings, walls and trim are part of interior work."
+  },
+  {
+   "q": "Can you paint in a rented unit while tenants are home?",
+   "a": "Yes, room by room, with a plan agreed with the owner and tenant."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 454 CMR 22.00.",
+ "derived": {
+  "45": "100-55"
+ }
+}

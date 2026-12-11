@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "sudbury",
+ "meta": "Interior painting in Sudbury, MA: owner-occupied homes, 54% built before 1980, lead rules per room, prep for plaster and drywall.",
+ "answer": "Owners live in 90% of Sudbury's occupied homes, so when Waterfront Construction paints interiors in town, the rooms are almost always furnished and in daily use. What the work includes is on the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Working in occupied homes",
+   "paragraphs": [
+    "With so many owner-occupied houses, interior painting is usually done around a family's daily routine. Furniture is moved to the room centre and covered, floors are protected, and rooms are done one at a time so bedrooms stay usable at night. Low-odour paints help in a house that stays occupied.",
+    "A written record of colour name, finish and number of coats, room by room, makes a touch-up years later easy to match.",
+    "Order matters inside a room: ceilings first, then walls, then trim and doors last, so drips land on surfaces not yet finished. Closets, the inside of doors and stair spindles are easy to leave off an estimate, so ask that they be listed or excluded by name. The same goes for wallpaper removal, which can double the prep in an older room."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "The Census places 54% of Sudbury homes before 1980. For houses older than 1978, the state's lead regulation applies once work in one room disturbs over 6 square feet of old paint, which means sealed-off work areas, wet methods instead of power sanding, and a cleaning test at the end.",
+    "Freshening sound walls with a hand-sanded scuff coat rarely reaches that size. Peeling window stools, doors taken to bare wood and opened plaster do."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and trim",
+   "paragraphs": [
+    "Plaster in older rooms tends to re-crack where it cracked before, and fiberglass mesh bedded in hardening compound holds better than spackle. In newer drywall houses, popped fasteners get reset and taped joints feathered before priming. Ceiling water marks need a shellac or oil-based blocker.",
+    "Painting inside needs no permit; other town information is on our [Sudbury page](/service-areas/sudbury). Ceilings in two-story foyers and stairwells need staging or a tall ladder setup, and that should be priced on the estimate."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How long should paint dry before furniture goes back?",
+   "a": "Follow the label; light use is fine once dry to the touch, but full cure takes longer."
+  },
+  {
+   "q": "Can you paint stained wood trim?",
+   "a": "Yes, after cleaning, sanding and a bonding primer."
+  },
+  {
+   "q": "Should I test for lead first?",
+   "a": "For any house older than 1978, testing before scraping costs little and settles how the job is run."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 454 CMR 22.00.",
+ "derived": {}
+}

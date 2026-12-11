@@ -1,0 +1,51 @@
+{
+ "service": "siding",
+ "town": "framingham",
+ "meta": "Siding in Framingham, MA: detached houses next to two- and three-family buildings, 119 mph design wind, older sheathing, and the City permit.",
+ "answer": "Waterfront Construction re-sides houses in Framingham, a city where a detached ranch and a three-family can share a block. The material choice starts with the building type, so we look at that before talking about colour. Options are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Detached houses and multi-unit buildings",
+   "paragraphs": [
+    "The Census puts 14,534 of Framingham's homes in detached houses, 52% of the total. Another 1,154 sit in two-unit buildings and 2,016 in buildings of three or four units, 3,170 homes in all. A two- or three-decker has tall walls, several porches and more corners than a ranch, so staging, trim and flashing take up a bigger part of the estimate.",
+    "On an owner-occupied multi-family, every unit is still lived in while the walls are open. The plan should say which side goes first and how each entry stays usable."
+   ]
+  },
+  {
+   "heading": "Wind on an inland city",
+   "paragraphs": [
+    "Framingham's design wind speed in the state code is 119 mph, though the city is 24 miles from the coast. That number governs fastening: nail spacing on vinyl, clip and nail rules on fiber cement, and how corners and starter strips are held. The manufacturer's instructions name the fastener schedule, and the inspector can ask to see it."
+   ]
+  },
+  {
+   "heading": "What older walls hide",
+   "paragraphs": [
+    "When old siding comes off, the sheathing and the wrap behind it become visible. Board sheathing on a pre-war house may have gaps; plywood from later decades can be soft near the sills. Rotted sections are replaced before new wrap goes on, and windows and doors get new flashing tape lapped in the right order.",
+    "Re-siding needs a building permit from the City; office details are on the [Framingham page](/service-areas/framingham). On houses built before 1978, removing painted trim or clapboard falls under the state lead-safe rule."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "Our siding photos come from Lynnfield, 26 miles northeast: white siding on a two-story addition and the main house it joins, after ZIP System sheathing and new windows. That job was a single-family house, not a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Can one unit in a two-family be re-sided alone?",
+   "a": "It can, though the seams where new meets old show. Owners of both units usually agree on one material and colour first."
+  },
+  {
+   "q": "Does vinyl or fiber cement suit a three-decker better?",
+   "a": "Both are used. Fiber cement is heavier and needs more careful handling on tall walls; vinyl moves more with temperature."
+  },
+  {
+   "q": "Is a permit needed for siding?",
+   "a": "Yes, a building permit is required before work starts."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); 454 CMR 22.00.",
+ "derived": {
+  "3170": "1154+2016"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "stow",
+ "meta": "Decks in Stow, MA: about 136 frost nights a year, a 50 psf snow load, wet ground and the Conservation Commission, and the deck permit.",
+ "answer": "Waterfront Construction plans and builds outdoor decks in Stow, where the town centre averages about 136 frost nights a year. Each freeze pushes on any post that is not set deep enough. Our [deck page](/services/decks) goes through framing and decking options.",
+ "sections": [
+  {
+   "heading": "Footings and freeze",
+   "paragraphs": [
+    "NOAA normals for 1991-2020 put Stow at 114 to 155 frost nights a year, with roughly 29 days that stay below freezing all day. Concrete piers that reach under the frost depth, checked open by the inspector, hold a deck level all winter; a post sitting on a block near the surface will move.",
+    "Stow's centre sits near 240 feet of elevation. Low spots near brooks and ponds can hold water in the soil, which footing design has to respect."
+   ]
+  },
+  {
+   "heading": "Load and the ledger",
+   "paragraphs": [
+    "Stow's ground snow figure in 780 CMR is 50 psf. Where a roof sheds onto the deck, the drift can be far deeper, and joist spans should allow for that pile-up.",
+    "A ledger bolted to the house carries half the deck. Flashing tucked up under the wall cladding and through-bolts into the house rim keep that joint tight and dry, while tape over the joists sheds water off the framing.",
+    "Guards, stairs and handrails are part of the inspection too. The plan should show guard height, baluster spacing and stair rise and run, so nothing has to change at the last inspection. If the deck sits low over damp ground, leaving room for air under it keeps the framing drier and slows rot."
+   ]
+  },
+  {
+   "heading": "Wetlands and permits",
+   "paragraphs": [
+    "Decks fastened to the house require a building permit, applied for online in Stow; the [Stow page](/service-areas/stow) has the office. A yard inside the 100-foot buffer around a wetland, stream or pond can need the Conservation Commission's sign-off first, so check before the design is set. Stow's Conservation Commission keeps its own meeting calendar, so that review belongs early in the schedule."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "Our pool deck in Salem, NH, about 29 miles northeast of Stow, shows a pressure-treated frame, gray boards with a picture-frame border and white rails with black balusters, plus stairs from house and yard."
+ },
+ "faqs": [
+  {
+   "q": "How deep must the piers go?",
+   "a": "Under the frost depth the building official sets, with the holes inspected while open."
+  },
+  {
+   "q": "Does a deck near a pond need extra approval?",
+   "a": "Possibly. Inside 100 feet of wetland or open water, conservation review may apply."
+  },
+  {
+   "q": "Composite or wood?",
+   "a": "Both work on a sound frame; the frame and footings matter more than the boards."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS; 780 CMR snow table; USGS; 310 CMR 10.02.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "interior-painting",
+ "town": "holden",
+ "meta": "Interior painting in Holden, MA: 35% of homes built before 1960, lead thresholds room by room, rentals and occupied houses.",
+ "answer": "With 35% of Holden houses built before 1960, interior painting here often starts on plaster and trim that carry decades of older coats. Waterfront Construction paints interiors in Holden, about 12 miles west of our office. Prep, products and sequence are described on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, trim and old paint",
+   "paragraphs": [
+    "Older walls in Holden are often plaster on lath, with cracks at corners and ceilings that move with the seasons. Those cracks need cutting out, taping and filling before paint, or they show through within a winter.",
+    "Woodwork in a pre-1960 house may have oil-based coats under latex. Painting over that without a bonding primer leads to peeling. A quick test with alcohol on a hidden spot shows which you have. Ceilings come first, then walls, then trim and doors, so drips land on surfaces that still have a coat to come."
+   ]
+  },
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "In a pre-1978 home, disturbing more than 6 square feet of painted surface in a room brings the state lead-safe rules into play: plastic on floors and doorways, no dry sanding, HEPA cleanup. That threshold is easy to pass on a single window wall, so plan each room as lead-safe unless testing says otherwise. Doors and window sashes, where paint rubs every time they move, are the usual places where old coats turn to dust; they deserve the most care during prep."
+   ]
+  },
+  {
+   "heading": "Owners and renters",
+   "paragraphs": [
+    "About 15% of Holden homes are rented. Painting an occupied rental means scheduling around tenants and leaving each room usable at the end of the day. For owners staying in the house, the same approach applies, one room at a time, with furniture moved to the center and covered rather than carried out. Colour samples are worth testing on two walls of a room, since north and south light change them noticeably. Painting needs no building permit; town information is on our [Holden page](/service-areas/holden)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Interiors in our photos",
+  "text": "Our bathroom gallery shows finished tiled showers and glass enclosures. It does not document an interior painting job."
+ },
+ "faqs": [
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It is better to remove it; paint can loosen the paste and lift seams."
+  },
+  {
+   "q": "How do you handle ceiling cracks in plaster?",
+   "a": "Cut the crack open, tape it with mesh and fill in coats before priming."
+  },
+  {
+   "q": "Do landlords need to do anything extra?",
+   "a": "On a pre-1978 rental, use lead-safe methods for any work past the threshold and keep the record."
+  }
+ ],
+ "sources": "ACS 2020-24 year built and tenure; 454 CMR 22.00.",
+ "derived": {
+  "15": "100-85"
+ }
+}

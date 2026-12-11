@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "holden",
+ "meta": "Bathroom remodeling in Holden, MA: small bathrooms in pre-1950 houses, cast iron drains, outdoor venting, GFCI outlets and plumbing permits.",
+ "answer": "About 15% of Holden homes date from before 1950, and the bathrooms in those houses are often tight rooms carved out after the fact. Waterfront Construction remodels bathrooms across Holden, about 12 miles west of Northborough. Shower systems, tile and the order of work are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small, older baths",
+   "paragraphs": [
+    "In a house built before 1940, which is 10% of Holden's stock, and in the 5% built during the 1940s, the bathroom was frequently added after the plumbing first came in. That leads to sloped ceilings under a roof line, a window in the shower wall, and drain lines run wherever they would fit.",
+    "Shifting a toilet even a short distance depends on where the joists run and where the stack sits. Opening the floor tells you, and that is a step to plan, not a surprise. Old cast iron tubs and plaster walls are heavy; removing them changes what the floor framing has carried for decades, so look at the joists while the floor is open."
+   ]
+  },
+  {
+   "heading": "Water, air and power",
+   "paragraphs": [
+    "A shower must be waterproofed behind the tile, with a membrane or a board system tied into the pan, before any tile is set. Grout alone does not keep water out of the wall.",
+    "Steam leaves through a fan ducted all the way outdoors, never dumped into the attic, and the outlets near the sink get GFCI protection. Holden's long freezing season adds a detail: wrap that duct where it crosses unheated space, or condensation runs back toward the ceiling."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "New tile on the same layout is permit-free. Relocating any fixture drain is plumbing work that a licensed plumber files for, and shifting a wall brings in the building office as well. Holden's filing process is on our [Holden page](/service-areas/holden)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers in our photos",
+  "text": "The photos collected on this case study come from several of our bathrooms: tiled stalls you step straight into, corner units with angled glass, and one tub kept under a swinging glass screen. Where each one was built is not listed."
+ },
+ "faqs": [
+  {
+   "q": "Is swapping a tub for a stall shower a big job?",
+   "a": "It depends on the drain below. A tub drain is usually smaller and sits in a different spot, so the floor opens to rework it."
+  },
+  {
+   "q": "Will you replace cast iron drain lines?",
+   "a": "If the lines in the opened floor are cracked or scaled, the plumber will say so; whether to replace them is your decision, priced separately."
+  },
+  {
+   "q": "What about the window in my shower?",
+   "a": "It can stay if it is sealed and trimmed for water, or it can be replaced with an obscure glass unit rated for wet areas."
+  }
+ ],
+ "sources": "ACS 2020-24 year built; MA plumbing and electrical rules.",
+ "derived": {
+  "15": "10+5"
+ }
+}

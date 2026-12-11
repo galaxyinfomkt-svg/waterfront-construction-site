@@ -1,0 +1,43 @@
+{
+ "service": "decks",
+ "town": "still-river",
+ "meta": "Decks in Still River, Harvard, MA: lots that drop west toward the river, tall posts and bracing, frost footings, and wetland buffers near the Oxbow.",
+ "answer": "Waterfront Construction builds decks in Still River, about 12 miles north of our Northborough office. Many Still River lots fall away sharply to the west toward the Nashua River lowlands, so a deck off the back of a house often stands high on long posts, and the wet ground near the Oxbow refuge brings Harvard's wetlands bylaw into play. Materials are covered on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Building on a slope",
+   "paragraphs": [
+    "Where the yard drops off behind the house, a deck can sit a full story or more above grade. Taller posts need larger sizes, diagonal or knee bracing and solid connections at both ends, and the stairs need a landing partway down. Guards are required on every open side, and on a high deck they become the main safety feature.",
+    "Footings on a slope are dug to Harvard's frost depth measured from the low side, and each one bears on undisturbed soil. The town averages 133 frost nights a year, enough freeze and thaw to lift any shallow pier."
+   ]
+  },
+  {
+   "heading": "Near the river lowlands",
+   "paragraphs": [
+    "Harvard's own wetlands bylaw, adopted under home rule, is stricter than the state Act, and its rules set a 75-foot buffer for new structures near a freshwater wetland, with the 100-foot zone shown on applications. Lots that back onto wet meadow or refuge land should go to the Conservation Commission before a building permit is filed.",
+    "Snow sizing uses Harvard's 50 psf ground load, which on a high deck also means the beam and post connections must carry that weight down a long column. Ledger boards on old houses need special care: an old sill or rim may be too decayed to bolt into, and a freestanding deck on its own posts is sometimes the sounder answer. Office contacts are on our [Still River page](/service-areas/still-river)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our deck case study",
+  "text": "The deck in our case studies is in Salem, NH, about 30 miles to the northeast: built around an above-ground pool with a treated frame, gray boards with a border, and white railings with black balusters."
+ },
+ "faqs": [
+  {
+   "q": "How tall can a deck be before it needs engineering?",
+   "a": "The code tables cover most residential decks; very tall ones or unusual spans may need an engineer's stamp."
+  },
+  {
+   "q": "Is under-deck space usable on a sloped lot?",
+   "a": "Yes, with a drainage system under the boards, it can be dry storage or a shaded patio."
+  },
+  {
+   "q": "Does a deck near the refuge need special approval?",
+   "a": "If it falls within the wetland buffer, the Conservation Commission reviews it first."
+  }
+ ],
+ "sources": "Freedom's Way heritage report (village ridge); Harvard Ch. 119 and Ch. 147; NOAA; 780 CMR snow table.",
+ "derived": {}
+}

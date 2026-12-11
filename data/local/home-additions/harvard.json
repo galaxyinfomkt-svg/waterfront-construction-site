@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "harvard",
+ "meta": "Home additions in Harvard, MA: zoning setbacks, Title 5 and private wells, the ADU rule, a 50 psf snow load and the specialized energy code.",
+ "answer": "Waterfront Construction builds home additions in Harvard, a 13-mile trip north from our Northborough office. Harvard has been on the state's specialized energy code since 2025, its Board of Health keeps its own private well rules, and ground snow loads reach 50 psf, so an addition here is planned around the lot and the code before the floor plan. How we approach additions is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Setbacks, Title 5 and the well",
+   "paragraphs": [
+    "An addition needs a building permit and has to meet Harvard's zoning setbacks. Where the house uses a septic system, an added bedroom brings Title 5 review by the Board of Health. The board also runs its own private well regulation, Chapter 145, so a new foundation near the well or the leach field should be laid out with both in view.",
+    "State law since February 2, 2025 lets an owner in a single-family zone build one ADU without a special permit, capped at 900 square feet or half the size of the existing house, whichever is less. In a town where the median owner's home is valued at $833,600, that rule is worth asking about early."
+   ]
+  },
+  {
+   "heading": "Snow, energy and matching the house",
+   "paragraphs": [
+    "The code ground snow load in Harvard is 50 psf, and a low-slope roof is designed for 35. Those numbers decide rafter and header sizes and where drifting snow piles against a taller wall.",
+    "Harvard moved to the specialized energy code on January 1, 2025. Ask the building department in ViewPoint how it applies to your addition's size and heating before the design is final; office details are on our [Harvard page](/service-areas/harvard).",
+    "On a Colonial or Cape, copying the old roof slope, the overhang and the width of the trim boards keeps an addition from looking bolted on, and the foundation height should let the new floor meet the old one without a step."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed in winter",
+  "text": "For framing on video, our Lynnfield set, roughly 27 miles east of Harvard, was shot in the cold months as new upper walls went up in ZIP panels and the rafters and roof deck were being set."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a bedroom if I am on septic?",
+   "a": "Possibly. A septic system is sized by bedrooms under Title 5, and Harvard's health board has to sign off before the permit."
+  },
+  {
+   "q": "Can my addition be rented as an ADU?",
+   "a": "State law allows one ADU by right in single-family zones; ask Harvard's building department how local rules apply."
+  },
+  {
+   "q": "Does a four-season porch count as an addition?",
+   "a": "Once it is closed in, heated and sitting on frost footings, yes: permit, zoning and energy rules all apply."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); 310 CMR 15.000; Harvard BOH Ch. 145; MA ADU law (2025); DOER list; Census ACS 2020-24.",
+ "derived": {}
+}

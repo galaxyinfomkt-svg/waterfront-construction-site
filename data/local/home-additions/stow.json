@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "stow",
+ "meta": "Home additions in Stow, MA: zoning and septic, the ADU rule since 2025, the specialized energy code and matching an older house.",
+ "answer": "Waterfront Construction designs and frames additions in Stow, a town of mostly single-family houses each on its own parcel. Since 2024 new space here is designed to the state's specialized energy code. Planning steps for new space are set out on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The energy code in Stow",
+   "paragraphs": [
+    "Stow adopted the specialized opt-in code on January 1, 2024, after following the stretch code since 2016. An addition is built and inspected under the rules in force in the town, so its walls, windows, air sealing and heating plan are set out with that code in mind from the first drawing.",
+    "That often affects how the new rooms are heated, and whether the existing system can carry them or a separate heat pump makes more sense."
+   ]
+  },
+  {
+   "heading": "Septic, zoning and ADUs",
+   "paragraphs": [
+    "On a private septic system, one more bedroom sends the plan to the Board of Health under Title 5, and the tank or leach field may need to grow. Zoning setbacks decide how far toward the lot lines an addition can reach.",
+    "A state law in effect from February 2, 2025 lets a single-family lot carry one ADU without a special permit, capped at 900 square feet or half the size of the existing home, whichever is less. Parking, design and setback details still come from Stow's bylaw.",
+    "A survey early in design shows the setback lines and any easements, and it tells whether the new space is easier to add out the back or up over an existing wing."
+   ]
+  },
+  {
+   "heading": "Matching what is there",
+   "paragraphs": [
+    "Because Stow's recorded buildings reach back to the colonial era, some Stow additions join a Federal or Greek Revival house. Rooflines, window proportions and trim should follow the original. On a newer colonial from the 2000s, the match is simpler, but siding colour and roof shingles fade and may not line up exactly with new stock. The [Stow page](/service-areas/stow) lists the permit office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition under way",
+  "text": "Our winter videos from Lynnfield, about 24 miles east, show an addition being framed: a second storey rising in green ZIP panels above a first floor clad in gray, while rafters and red roof decking go on."
+ },
+ "faqs": [
+  {
+   "q": "Does the specialized code change an addition?",
+   "a": "It sets stricter energy rules for the new space; the designer plans to it from the start."
+  },
+  {
+   "q": "Can I add an ADU in Stow?",
+   "a": "State law allows one by right on single-family lots since 2025, within size limits and local zoning."
+  },
+  {
+   "q": "Will I need septic work?",
+   "a": "Only if a new bedroom is planned on a house with a private system; then Title 5 review comes first."
+  }
+ ],
+ "sources": "DOER code list; 310 CMR 15.000; M.G.L. ADU law (2025); ACS B25003.",
+ "derived": {}
+}

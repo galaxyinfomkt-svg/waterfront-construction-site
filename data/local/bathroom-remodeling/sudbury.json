@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "sudbury",
+ "meta": "Bathroom remodeling in Sudbury, MA: 1980s-2010s builder baths, fiberglass units, drains, outdoor-vented fans, GFCI and waterproof walls.",
+ "answer": "Waterfront Construction remodels bathrooms in Sudbury, where 43% of houses date from the 1980s through the 2010s. Many of those have a builder-grade bath that is now worn out rather than too small. The service is described on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths of the newer houses",
+   "paragraphs": [
+    "Census counts put 12% of Sudbury homes in the 1980s, 10% in the 1990s, 11% in the 2000s and 10% in the 2010s. Bathrooms of that era tend to have one-piece fiberglass tub-showers, laminate vanities and fans that were vented into the attic or not at all. Replacing a fiberglass unit with tile is a common upgrade.",
+    "When the old unit comes out, the framing behind it is often bare studs. A tiled shower needs cement board or foam board with a full waterproof membrane, lapped over the pan and sealed at every screw."
+   ]
+  },
+  {
+   "heading": "Drains, vents and power",
+   "paragraphs": [
+    "Retiling needs no building permit. Moving a toilet, a shower drain or a vanity requires a plumbing permit filed by a licensed plumber, and moving a wall needs a building permit; the town office is on our [Sudbury page](/service-areas/sudbury).",
+    "The exhaust fan must vent to the outside through a wall or roof cap, and every receptacle in the bathroom needs GFCI protection. Where a house is on septic, a new soaking tub or extra fixtures should be checked against what the system was designed for."
+   ]
+  },
+  {
+   "heading": "Older baths too",
+   "paragraphs": [
+    "About 6% of homes are from before 1940, with cast-iron tubs, old drain lines and plaster walls. In a pre-1978 house, disturbing more than 6 square feet of paint in the room brings in the state lead rule.",
+    "In those houses, a small bath can still gain space: a pocket door, a wall-hung vanity or a shower in place of a tub all free floor area without moving the drain stack."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos",
+  "text": "Our bathroom photos collect several remodels: tiled walk-in showers, two neo-angle glass units and a tub-shower with one hinged glass panel. The towns are not listed with them."
+ },
+ "faqs": [
+  {
+   "q": "Can a fiberglass tub-shower be replaced with tile?",
+   "a": "Yes. The wall behind is rebuilt with backer board and a waterproof membrane first."
+  },
+  {
+   "q": "Do I need a permit for a vanity swap?",
+   "a": "Not if the drain stays put; moving the drain needs a plumbing permit."
+  },
+  {
+   "q": "Does an extra bathroom affect the septic?",
+   "a": "Adding fixtures can matter; a new bedroom matters more, and the Board of Health reviews that."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing and electrical code; 454 CMR 22.00.",
+ "derived": {
+  "43": "12+10+11+10"
+ }
+}

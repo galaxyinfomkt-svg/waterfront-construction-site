@@ -293,6 +293,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Millbury Building Department, Municipal Office Building, 127 Elm Street, Millbury. The department's page asks applicants to file through the town's online permitting application, with fees due when the application is made. Building, plumbing, gas and wiring permits come through this office; some work may also need a Fire Department permit.",
+  "permitSource": "https://www.millburyma.gov/node/271 ; https://www.millburyma.gov/print/206 (read through the search engine copy; millburyma.gov refused the connection on 2026-12-10)",
+  "historicDistrictRule": "No local historic district listed for Millbury in MACRIS; the Blackstone Canal Historic District is a National Register district. No demolition delay bylaw found.",
+  "historicSource": "MassGIS MHC inventory layer (measured block)",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -306,6 +313,7 @@
   "03",
   "10",
   "11",
+  "12",
   "15",
   "16",
   "17",
@@ -334,10 +342,13 @@
   "84",
   "118",
   "119",
+  "127",
   "140",
   "162",
   "191",
   "201",
+  "206",
+  "271",
   "342",
   "416",
   "418",

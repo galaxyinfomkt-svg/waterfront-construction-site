@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "jefferson",
+ "meta": "Interior painting in Jefferson, MA: 232 rented homes in ZIP 01522, 120 built before 1940, lead rules per room, occupied homes.",
+ "answer": "About 20% of occupied homes in Jefferson's ZIP code are rented, 232 in the Census estimate, and 120 homes there were built before 1940, so interior painting in Jefferson often means old paint, tenants or both. Our painters come out from Northborough, roughly 12 miles east, for walls, ceilings and trim in the village. Prep and product choices are set out on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Working around tenants",
+   "paragraphs": [
+    "In a rented unit the painting itself is the easy part; access is the hard part. A landlord who books the work should hand tenants a written schedule naming the rooms and days, and agree where belongings go. Bedrooms go first in the day so beds can be made up again by night.",
+    "Turnover between leases is the better window for anything dusty: skim-coating, sanding woodwork or replacing damaged trim. An empty unit also lets ceilings be rolled without draping furniture."
+   ]
+  },
+  {
+   "heading": "Houses older than 1940",
+   "paragraphs": [
+    "The village's prewar houses, many of them near the old mill, tend to have horsehair plaster on wood lath, picture rail, tall baseboards and doors with several decades of coats. Hairline cracks that follow the lath lines usually mean the plaster keys have let go in that strip; screws with plaster washers pull it back before taping.",
+    "Old woodwork is frequently oil-based under newer latex. Scuff it, wipe it clean and use a bonding primer, or the new coat can be scratched off with a fingernail a month later."
+   ]
+  },
+  {
+   "heading": "The lead threshold indoors",
+   "paragraphs": [
+    "In homes built before 1978, the state rule kicks in once more than 6 square feet of painted surface is disturbed in a single room. That covers scraping one window and its casing. Work then runs behind sealed doorways with misting instead of dry sanding, and the room is vacuumed with a HEPA unit and wiped before anyone moves back in. Paint work needs no building permit; Holden contacts are on our [Jefferson page](/service-areas/jefferson)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "What we have photographed",
+  "text": "Our only interior case study so far is a set of bathroom photos showing tile and glass. It does not show painting, and no painting job is documented on the site."
+ },
+ "faqs": [
+  {
+   "q": "Should tenants leave during the work?",
+   "a": "Not usually. Rooms are finished in sequence, and the tenant keeps the rest of the unit."
+  },
+  {
+   "q": "Which finish holds up in a rental?",
+   "a": "Washable eggshell or satin on walls; semi-gloss on doors and trim, which take the most handling."
+  },
+  {
+   "q": "Is horsehair plaster worth keeping?",
+   "a": "Usually yes. Reattached and taped, it is harder and quieter than drywall."
+  }
+ ],
+ "sources": "ACS 2020-24, ZCTA 01522 (B25003, B25034); 454 CMR 22.00.",
+ "derived": {}
+}

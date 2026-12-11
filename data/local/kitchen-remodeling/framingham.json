@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "framingham",
+ "meta": "Kitchen remodeling in Framingham, MA: 1950s and 1960s houses, which trades pull permits, Eversource gas lines, and what old walls usually hold.",
+ "answer": "In Framingham, where 37% of homes date from the two postwar decades, Waterfront Construction remodels kitchens that were often laid out for a different way of cooking. Behind those cabinets, wiring and pipes are usually original. Layouts and steps are on the [kitchen remodeling service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar houses",
+   "paragraphs": [
+    "Census figures put 19% of Framingham's homes in the ten years after 1950 and 18% in the following ten, 37% combined. Capes, ranches and split-levels from then were built with closed kitchens, a single sink window and little counter. Joining the kitchen to the dining area is a frequent goal, and the cost turns on whether the wall between them holds up the floor or roof.",
+    "Old branch circuits, ungrounded outlets and galvanized supply pipe can turn up when cabinets come off. The estimate should say how such finds are priced."
+   ]
+  },
+  {
+   "heading": "Who pulls which permit",
+   "paragraphs": [
+    "Swapping cabinets and counters needs no building permit. Taking out a wall or changing framing does. A moved sink or a new gas line for a range is permitted to a licensed plumber or gas fitter, and new circuits to a licensed electrician. Gas service here is Eversource; if a range moves from electric to gas, the meter and line size are checked first.",
+    "The City office that issues those permits is on our [Framingham page](/service-areas/framingham)."
+   ]
+  },
+  {
+   "heading": "Order of work",
+   "paragraphs": [
+    "Demolition, rough framing, rough trades and inspections come before insulation and drywall. Cabinets go in after the walls are closed, counters are templated after the base cabinets are set, and appliances and backsplash finish the room. Ask that each inspection be named on the schedule.",
+    "A temporary kitchen, even a table with a microwave and a coffee maker in another room, makes the weeks without one easier to live through."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "Mansfield, 20 miles southeast, is where our kitchen photos were taken. The pictures show the result (white shaker doors, a dark marble-look island whose top drops to the floor, glass pendant lights, gray backsplash tile) and none of the rough work behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can a postwar kitchen be opened up?",
+   "a": "Often. If that wall is structural, plan on an engineered beam and a building permit."
+  },
+  {
+   "q": "Is lead a concern in a kitchen remodel?",
+   "a": "In a pre-1978 house, disturbing more than 6 square feet of painted surface in the room brings in the lead-safe rules."
+  },
+  {
+   "q": "Who supplies appliances?",
+   "a": "Either way works; the estimate should say which, so cutouts match the models."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; 454 CMR 22.00.",
+ "derived": {
+  "37": "19+18"
+ }
+}

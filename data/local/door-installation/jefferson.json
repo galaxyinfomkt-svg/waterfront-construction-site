@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "jefferson",
+ "meta": "Door installation in Jefferson, MA: attached homes, apartments in mid-size buildings, sill pans and swing, and when Holden wants a permit.",
+ "answer": "Jefferson's ZIP code counts 144 attached homes and 101 units in mid-size apartment buildings, so a door job in Jefferson is as likely to be a townhouse entry or a unit door as a front door on a detached house. Waterfront Construction installs entry and patio doors here, about 12 miles from Northborough. Door types and the install process are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Shared buildings",
+   "paragraphs": [
+    "In a townhouse row or an apartment building, the entry door is often part of the building envelope the association controls. Style, color and hardware may need approval, and a door between a unit and a shared hall or garage can need a fire rating and a self-closer.",
+    "Before ordering, get the association's written specification, if there is one. It saves a door being made to the wrong size or finish. Measure the rough opening, not the old door: units in older buildings were often shimmed into openings that are no longer square, and a new prehung door needs room to be set plumb."
+   ]
+  },
+  {
+   "heading": "The detached house",
+   "paragraphs": [
+    "Detached houses make up 68% of the area's homes. For those, the threshold is the weak point: water off the step, snow banked against the door and a sill that has softened under an old unit. Setting the new door on a sloped sill pan, sealed and flashed into the wall wrap, keeps water out of the floor framing below.",
+    "Swing matters too. A storm door and an inswing entry have to clear each other and the lockset, and the landing outside should sit low enough that ice does not lock the storm door shut."
+   ]
+  },
+  {
+   "heading": "Permit question",
+   "paragraphs": [
+    "Whether a door replacement needs a permit is left to the local building official by the state. In Jefferson that is Holden's office. A same-opening swap is often treated differently from widening or changing a header. The filing route is on our [Jefferson page](/service-areas/jefferson)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors on a remodel",
+  "text": "The Lynnfield exterior remodel we photographed, about 43 miles east, includes exterior doors fitted into newly wrapped walls beside a new front porch."
+ },
+ "faqs": [
+  {
+   "q": "Do I need association approval for a condo door?",
+   "a": "Often yes. Check the master deed or rules before choosing a door."
+  },
+  {
+   "q": "What is a sill pan?",
+   "a": "A formed tray under the door sill that sends any water that gets past the threshold back outside."
+  },
+  {
+   "q": "Can a single entry become a door with sidelights?",
+   "a": "If the wall allows a wider header. That changes the structure, so Holden will expect a permit."
+  }
+ ],
+ "sources": "ACS 2020-24, ZCTA 01522 (B25024); MA building code.",
+ "derived": {}
+}

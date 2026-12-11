@@ -1,0 +1,52 @@
+{
+ "service": "home-remodeling",
+ "town": "framingham",
+ "meta": "Home remodeling in Framingham, MA: 8,845 homes in buildings of five or more units, two- and three-family layouts, basements, egress, permits.",
+ "answer": "Waterfront Construction handles whole-house and interior layout changes in Framingham. About a third of the city's homes sit in buildings of five or more units, which puts many interior projects inside condominium rules. Our [home remodeling page](/services/home-remodeling) explains the process.",
+ "sections": [
+  {
+   "heading": "Condominiums and apartment buildings",
+   "paragraphs": [
+    "The Census places 8,845 Framingham homes in buildings with five or more units. In a condo, walls between units, plumbing risers and floor structure are usually common property. Moving a kitchen or bath can need the association's approval, a structural review, and a sound rating for new flooring.",
+    "Work hours, elevator use and where debris goes are written into many condo rules. They belong in the plan before the start date is set."
+   ]
+  },
+  {
+   "heading": "Two- and three-family houses",
+   "paragraphs": [
+    "Smaller multi-family buildings are common too. Combining two units into one, or splitting a large house, changes how the building is classified and raises zoning questions. Ask the City early; the office is on our [Framingham page](/service-areas/framingham).",
+    "In any layout change, walls that carry load need beams and posts sized to the span, and new plumbing, gas and wiring each need their own licensed trade."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Turning a basement into living space adds headroom, moisture and egress to the list. A bedroom there needs an emergency escape opening, often a cut window well with a ladder. A dehumidifier and a check of the sump come before finishes, and a building permit covers the work.",
+    "Ductwork, a low beam or the main drain can cut headroom below what the code allows for living space, and moving any of them is a trade job of its own. Those items are measured at the first visit, before a floor plan is drawn."
+   ]
+  },
+  {
+   "heading": "Living in the house during the work",
+   "paragraphs": [
+    "A whole-floor remodel in a single-family house usually leaves one floor usable. Dust walls with zip doors, a covered path to the exit and a shutoff plan for water and power keep the occupied part livable. The estimate should show which rooms are closed in each phase, and which inspections must pass before the next phase opens."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my condo unit?",
+   "a": "Only with the association's written consent; it may own the wall."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For structural or layout changes, plans are required. An architect or engineer is often needed for load-bearing work."
+  },
+  {
+   "q": "Is a basement bedroom allowed?",
+   "a": "Yes, if it has a code-compliant escape opening, ceiling height and a smoke alarm."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; MA building code.",
+ "derived": {}
+}

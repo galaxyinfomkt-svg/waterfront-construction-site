@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "harvard",
+ "meta": "Interior painting in Harvard, MA: occupied homes, lead rules per room in pre-1978 houses, prep on old plaster and trim. Free itemized estimate.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Harvard homes from our Northborough office, about 13 miles south. Owners live in nearly nine of every ten Harvard homes, so painting is usually done around a household that stays put, and the lead rule applies room by room in the older houses. Prep and finishes are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting around the people who live there",
+   "paragraphs": [
+    "Of the occupied homes in Harvard, 89% are owner-occupied and 11% are rented. Painting an occupied house means working room by room, moving and covering furniture, keeping one bedroom and the kitchen usable and letting each coat dry with windows cracked.",
+    "In a rental unit, the owner has extra duties under the state lead law, so ask whether the unit has a lead inspection or compliance letter before the job starts. A tenant who stays in place needs notice of the schedule and a room that is closed off while surfaces are disturbed.",
+    "Bedrooms are usually painted first so the household sleeps in finished rooms, and the busiest spaces, kitchen and front hall, go last so they are out of use for the shortest stretch."
+   ]
+  },
+  {
+   "heading": "Plaster, trim and the per-room limit",
+   "paragraphs": [
+    "On a house built before 1978, paid work that disturbs more than 6 square feet of painted surface in a room is covered by state lead-safe practice: plastic sheeting, HEPA vacuums and wet cleanup. Sanding a window stool or stripping a door can cross that line quickly.",
+    "Older Harvard houses often have plaster walls with hairline cracks, and the 1960s and 1970s houses that make up 33% of the stock have drywall with nail pops. Both get patched and spot-primed before finish coats. Town details are on our [Harvard page](/service-areas/harvard)."
+   ]
+  },
+  {
+   "heading": "Old oil paint under new coats",
+   "paragraphs": [
+    "Trim in older houses often carries oil-based paint under later latex coats. A quick rub with denatured alcohol tells which is which, and latex laid over oil without a bonding primer will peel in sheets. Stairwells and two-story foyers in newer houses need a plank or staging setup rather than a tall ladder, and the estimate should include it."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do you paint ceilings and trim the same day as walls?",
+   "a": "Usually ceilings first, then walls, then trim, with drying time between coats."
+  },
+  {
+   "q": "What sheen should I use in a hallway?",
+   "a": "Eggshell or satin cleans better than flat; semi-gloss suits trim and doors."
+  },
+  {
+   "q": "Does interior painting need a permit?",
+   "a": "No. Painting needs no building permit under the state code."
+  }
+ ],
+ "sources": "Census ACS 2020-24 B25003, B25034; 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "11": "100-89",
+  "33": "15+18"
+ }
+}

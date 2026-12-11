@@ -128,5 +128,88 @@
   "watershedSource": "https://www.mass.gov/info-details/watershed-protection-act-and-lake-front-property ; https://www.mass.gov/service-details/towns-affected-by-the-wspa (mass.gov answered 403 to direct reads; text read from the search engine copy)",
   "historicDistrictRule": "No local historic district in the MACRIS/MassGIS layer; two National Register districts (Bigelow Tavern, Oakdale Village), which bring no local design review by themselves.",
   "checked": "2026-12-10"
+ },
+ "framingham": {
+  "permitOffice": "City of Framingham Inspectional Services Division, Memorial Building, 150 Concord Street, Room 203. The city moved online permitting and licensing to OpenGov starting July 1, 2025 (framinghamma.portal.opengov.com). An older Applications page still describes printed forms brought or mailed to Room 203. Framingham is a city, so permits come from the City.",
+  "permitSource": "https://framinghamma.gov/4035/OpenGov ; https://framinghamma.gov/322/Applications ; https://framinghamma.gov/3604/Construction-Permits",
+  "historicDistrictRule": "Framingham Centre Common Historic District is a local district under M.G.L. Chapter 40C, run by the Historic District Commission (city page: voted at the 1978 Annual Town Meeting, expanded since, most recently in 2023; the HDC brochure says established 1977, expanded 2015). Work on any part of a district property visible from a public way needs a Certificate of Appropriateness, Non-Applicability or Hardship; the Commission decides within 45 days of filing, and the certificate is required before any building permit in the district.",
+  "historicSource": "https://framinghamma.gov/2545/Historic-District-Commission ; https://framinghamma.gov/3441/HDC-Brochure ; https://framinghamma.gov/3442/HDC-Application",
+  "demolitionDelay": "Demolition Delay Ordinance (created at the 1991 Town Meeting as a bylaw, Article V, Section 21), administered by the Framingham Historical Commission, a separate body from the Historic District Commission; it covers significant buildings outside the Centre Common local district. Delay length and age threshold not confirmed.",
+  "demolitionSource": "https://framinghamma.gov/4033/Demolition-Delay-Ordinance ; https://framinghamma.gov/2544/Framingham-Historical-Commission",
+  "checked": "2026-12-10"
+ },
+ "sudbury": {
+  "permitOffice": "Sudbury Building Department (Building & Inspections), 275 Old Lancaster Road. Building, electrical, gas, plumbing and sheet metal permits are applied for online through the town's Virtual Town Hall (a 2020 notice names sudburyma.viewpointcloud.com). Current portal link not re-confirmed.",
+  "permitSource": "https://sudbury.ma.us/townonline ; https://sudbury.ma.us/building/2015/06/05/sheet-metal-permits",
+  "historicDistrictRule": "Sudbury's Historic Districts Commission works under Chapter 40 of the Special Acts of 1963 (a special act, not M.G.L. c.40C). It has jurisdiction over changes visible from a public street, way or place; a Certificate of Appropriateness is required only for the parts of a structure visible from a public way. Owners in a district are told to contact the Commission to find out whether to apply. The town publishes design guidelines covering exterior architectural and colour features, landscaping, stone walls and signs.",
+  "historicSource": "https://sudbury.ma.us/historicdistricts/?p=705 ; https://sudbury.ma.us/historicdistricts/faqs/ ; https://sudbury.ma.us/historicdistricts/faq/14-are-changes-im-considering-visible-from-a-public-way/",
+  "septicRule": "Sudbury Board of Health supplemental Title 5 regulations (subsurface sewage disposal): some designs, such as retaining walls in place of the Title 5 slope requirement, need a Board variance; septage pumped in town goes to the Wayland-Sudbury Septage Treatment Facility. Whether any part of town has municipal sewer not confirmed.",
+  "septicSource": "https://cdn.sudbury.ma.us/wp-content/uploads/sites/259/2014/08/SupplementalTitleVRegulations2.pdf",
+  "checked": "2026-12-10"
+ },
+ "millbury": {
+  "permitOffice": "Millbury Building Department, Municipal Office Building, 127 Elm Street, Millbury. The department's page asks applicants to file through the town's online permitting application, with fees due when the application is made. Building, plumbing, gas and wiring permits come through this office; some work may also need a Fire Department permit.",
+  "permitSource": "https://www.millburyma.gov/node/271 ; https://www.millburyma.gov/print/206 (read through the search engine copy; millburyma.gov refused the connection on 2026-12-10)",
+  "historicDistrictRule": "No local historic district listed for Millbury in MACRIS; the Blackstone Canal Historic District is a National Register district. No demolition delay bylaw found.",
+  "historicSource": "MassGIS MHC inventory layer (measured block)",
+  "checked": "2026-12-10"
+ },
+ "stow": {
+  "permitOffice": "Stow Building Department, Town Building, 380 Great Road, second floor, Room 206. Applications for residential building, sheet metal, plumbing, gas and electrical permits have been filed through the town's online permitting system since July 1, 2021. Office hours weekdays 8:30am-4:30pm, closing at noon on Fridays.",
+  "permitSource": "https://www.stow-ma.gov/departments ; https://www.stow-ma.gov/node/481 ; https://www.stow-ma.gov/node/142661 (read through the search engine copy; stow-ma.gov returned 403 on 2026-12-10)",
+  "historicDistrictRule": "No local historic district listed for Stow in MACRIS. No demolition delay bylaw found.",
+  "historicSource": "MassGIS MHC inventory layer (measured block)",
+  "checked": "2026-12-10"
+ },
+ "harvard": {
+  "permitOffice": "Harvard Building Department (Land Use and Building), Hildreth House, 15 Elm Street, behind Town Hall at 13 Ayer Road, Harvard, MA 01451. All permit applications are filed electronically through the town's online permitting program, ViewPoint; mailed applications are no longer accepted. Erosion control questions tied to a building permit go to the department.",
+  "permitSource": "https://www.harvard-ma.gov/node/631 (town site answered 403 to direct reads; text read from the search engine copy)",
+  "historicDistrictRule": "The Harvard Historical Commission oversees changes in the town's two local historic districts, Harvard Common and Shaker Village, designated by Town Meeting in the early 1970s; the historic district bylaw gives the commission the powers of M.G.L. c.40C. Outside the two districts the commission has no design authority over private homes.",
+  "historicDistrictSource": "https://www.harvard-ma.gov/print/38 ; https://harvardhistory.org/the-creation-of-the-harvards-historic-districts/ ; https://ecode360.com/13695287 (search engine copies)",
+  "demolitionDelay": "In 2025 the town approved a demolition delay bylaw for the Historical Commission: a homeowner must follow a set review process before demolishing a house more than 75 years old. Final delay length not confirmed.",
+  "demolitionSource": "https://harvardhistory.org/the-creation-of-the-harvards-historic-districts/",
+  "wetlandsRule": "Harvard has its own Wetlands Protection Bylaw (Chapter 119, adopted 2006 under Home Rule) with standards stricter than the state Act; the Conservation Commission's rules (Chapter 147, amended 2021) require the 100-foot buffer zone to be shown on applications and set a 75-foot buffer for new structures near a freshwater wetland. Applications go to the Conservation Commission agent at 15 Elm Street.",
+  "wetlandsSource": "https://ecode360.com/13695452 ; https://ecode360.com/37683713 (search engine copies)",
+  "privateWells": "The Harvard Board of Health has its own private well regulation (Chapter 145, Article II), amended in 2022 and 2023, covering how private wells are built and decommissioned and how they are tested.",
+  "privateWellsSource": "https://ecode360.com/42255703 ; https://www.harvard-ma.gov/node/156586",
+  "checked": "2026-12-10"
+ },
+ "still-river": {
+  "parentTown": "Still River is a village inside the town of Harvard with no town government of its own: permits, zoning, Board of Health, Conservation Commission and the historic bylaws are Harvard's (see the harvard sheet). Building Department: Hildreth House, 15 Elm Street, Harvard, applications online through ViewPoint.",
+  "village": "Still River was an agricultural village formed as a linear settlement along the ridge overlooking the Nashua River. In 1846 the Worcester-Nashua Railroad began service with a station in Still River, linking farmers to markets. Land slopes off sharply to the west toward the Nashua; the village today is primarily residences and farms.",
+  "villageSource": "Freedom's Way Heritage Landscape Inventory, Harvard Reconnaissance Report (DCR), https://www.mass.gov/doc/harvard/download (search engine copy); Still River Baptist Church NRHP nomination, https://npgallery.nps.gov/AssetDetail/NRIS/96001479",
+  "landmarks": "Still River Baptist Church, a Gothic Revival meetinghouse completed in 1832 on Still River Road, listed on the National Register on December 13, 1996, now home of the Harvard Historical Society. The Joseph Willard House of 1730 stands at the northern edge of the village. St. Benedict Abbey and the Oxbow National Wildlife Refuge are in or beside the village.",
+  "landmarksSource": "https://npgallery.nps.gov/AssetDetail/NRIS/96001479 ; https://harvardhistory.org/?p=22237 ; https://mass.historicbuildingsct.com/?p=7013 ; https://en.wikipedia.org/wiki/Harvard,_Massachusetts",
+  "historicDistrictRule": "Still River is not one of Harvard's two local historic districts (Harvard Common and Shaker Village), so exterior work here needs no district certificate. Harvard's 2025 demolition delay bylaw (houses more than 75 years old) applies town-wide.",
+  "historicDistrictSource": "https://harvardhistory.org/the-creation-of-the-harvards-historic-districts/ ; https://www.harvard-ma.gov/print/38",
+  "harvardFigures": "Town-level figures that apply to Still River because it is part of Harvard: 780 CMR ground snow load 50 psf and design wind 116 mph; NOAA grid for Harvard centre 133 frost nights a year; Census ACS 2020-24 for the whole town: 16% of homes built before 1940, 55% heated with oil, 89% owner-occupied; specialized energy code in Harvard since 2025-01-01.",
+  "harvardFiguresSource": "data/facts/harvard.json (780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS; ACS 2020-2024; Mass. DOER)",
+  "notConfirmed": "No Census figures for Still River alone (no CDP found); no separate MACRIS count for the village.",
+  "checked": "2026-12-10"
+ },
+ "holden": {
+  "permitOffice": "Holden Department of Growth Management, 1196 Main Street, Holden, MA 01520 (phone 508-210-5540 on the town's fee sheets). Building, electrical, plumbing, gas and sheet metal permits are applied for, tracked and paid through the town's online permitting system. The Building Commissioner is also the Zoning Enforcement Officer.",
+  "permitSource": "https://www.holdenma.gov/home/pages/online-permitting ; https://www.holdenma.gov/sites/g/files/vyhlif4526/f/uploads/building_fees_effective_july_1_2019_0.pdf ; https://www.holdenma.gov/node/3201 (holdenma.gov refused the connection on 2026-12-10; text read from the search engine copy)",
+  "historicDistrictRule": "The Holden Historic District Commission oversees the town's two local historic districts, Holden Center and Boyden Road (Boyden Road established under M.G.L. c.40C; Town Code Chapter 4.2). It reviews maintenance and changes seen from the public way; owners apply on the commission's forms for a Certificate of Appropriateness, Non-Applicability or Hardship, and the commission may waive the public hearing for changes it finds insubstantial (Chapter 4.1 rules).",
+  "historicSource": "https://www.holdenma.gov/node/50151 ; https://www.holdenma.gov/node/4051 ; https://www.holdenma.gov/print/3106 (holdenma.gov refused the connection on 2026-12-10; text read from the search engine copy)",
+  "watershedRule": "Holden is one of the nine Wachusett Reservoir watershed communities with parcels regulated under the Massachusetts Watershed Protection Act (DCR Division of Water Supply Protection); land in town drains to the Quinapoxet River and on to the reservoir. Whether a given parcel is regulated is on DCR's affected-parcel list by town and assessor's parcel.",
+  "watershedSource": "https://www.mass.gov/service-details/towns-affected-by-the-wspa ; https://www.mass.gov/doc/holden-water-department-swap-report/download (read through the search engine copy, 2026-12-10)",
+  "checked": "2026-12-10",
+  "notConfirmed": "A 2014 MHC map lists Holden among towns with a demolition delay bylaw, but the bylaw text and delay length were not read; not used. Whether the Historic District Commission reviews paint colour: not read; not used. Current permitting vendor name: not confirmed; not named."
+ },
+ "jefferson": {
+  "parentTown": "Jefferson is a village of the town of Holden with its own post office (ZIP 01522) and no town government of its own. Permits, zoning, the Historic District Commission and the Board of Health are Holden's; electricity in Holden is from the Holden Municipal Light Department (MassGIS).",
+  "permitOffice": "Holden Department of Growth Management, 1196 Main Street, Holden (see the Holden sheet). Building, electrical, plumbing, gas and sheet metal permits go through Holden's online permitting system.",
+  "permitSource": "https://www.holdenma.gov/home/pages/online-permitting (search engine copy, 2026-12-10)",
+  "village": "The National Park Service nomination says the former mill villages of Eagleville and Jeffersonville now form one community with its own post office, known as Jefferson, and that both mill villages were established on the water power of the Asnebumskit. Main Street through the village is MA Route 122A.",
+  "eaglevilleDistrict": "Eagleville Historic District, National Register of Historic Places, listed September 24, 2010 (NRIS 10000786): 17.85 acres along Main Street, Princeton Street and High Street in northwestern Holden, now part of Jefferson; the main dam and mill complex were built about 1850 and altered into the early 20th century; significant tracts of surviving mill worker housing; styles recorded Federal and Greek Revival. A National Register listing brings no local design review by itself; Eagleville is not one of Holden's two local historic districts.",
+  "eaglevilleSource": "https://npgallery.nps.gov/AssetDetail/NRIS/10000786 ; https://en.wikipedia.org/wiki/Eagleville_Historic_District (read 2026-12-10)",
+  "jeffersonMill": "Jefferson Mills, the former Jefferson Manufacturing Company textile mill at 1665 Main Street: nine interconnected buildings built between 1850 and 1950, abandoned for more than 30 years, bought in 2020 by Bluestone Residential; the first phase of 34 apartments opened in October 2023, with 29 more planned in a second phase.",
+  "jeffersonMillSource": "https://www.massdevelopment.com/news/mill-building-abandoned-for-decades-transformed-into-apartments-in-holden (2023-10-02, read 2026-12-10)",
+  "watershedRule": "As part of Holden, Jefferson lies in a Wachusett Reservoir watershed community under the Watershed Protection Act; DCR lists regulated parcels by town and assessor's parcel.",
+  "watershedSource": "https://www.mass.gov/service-details/towns-affected-by-the-wspa (search engine copy, 2026-12-10)",
+  "holdenFigures": "Holden town-wide figures that apply to the village (from the Holden measured sheet, town centre about 2 miles south): 780 CMR ground snow 50 psf, design wind 116 mph; NOAA 1991-2020 about 131 frost nights a year.",
+  "checked": "2026-12-10",
+  "notConfirmed": "No Census CDP named Jefferson was found; the village has no measured climate, elevation or MHC inventory of its own. The exact stream name at the Jefferson dam (Asnebumskit Brook) is from the search copy of the nomination, not read in full."
  }
 }

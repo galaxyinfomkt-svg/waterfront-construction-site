@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "jefferson",
+ "meta": "Home remodeling in Jefferson, MA: two- to four-unit buildings, mill conversions, moving walls and finishing basements, with Holden permits.",
+ "answer": "Jefferson's housing is more mixed than it looks: the ZIP code counts 32 homes in two-family buildings and 87 in three- and four-unit buildings, plus the converted mill on Main Street. Waterfront Construction takes on layout changes and whole-house remodels in Jefferson, about 12 miles from our office. Our [home remodeling page](/services/home-remodeling) covers how a remodel is planned.",
+ "sections": [
+  {
+   "heading": "Multi-unit houses",
+   "paragraphs": [
+    "In a two- to four-unit building, a remodel in one unit touches the others. Walls and floors between units need fire separation that the work must keep intact, and shared plumbing stacks and heating can mean coordinating with neighbors or an owner.",
+    "If you own the whole building, a remodel is a chance to separate utilities, upgrade the stairs and improve sound control between floors. Smoke and carbon monoxide alarms in each unit are worth updating while walls are open, since the electrician is already on site."
+   ]
+  },
+  {
+   "heading": "Mill-era and newer houses",
+   "paragraphs": [
+    "The former Jefferson Manufacturing Company mill at 1665 Main Street was converted into apartments, with its first 34 opening in 2023; we did not work on it, but it shows how much of the village's older building stock is being reused. Houses from the same era often have irregular framing that changes with each addition over the years.",
+    "In newer homes the work is usually more straightforward: removing a wall between kitchen and family room, or finishing a basement. A bearing wall needs a beam sized for its load, and a basement bedroom needs an emergency escape opening. Raised ranches from the 1970s and 1980s have a half-buried lower level that is often the easiest place to add a room, because the windows already sit partly above grade."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "Moving walls needs a building permit from Holden, and plumbing, gas and electrical changes each need their own from licensed trades. The process is on our [Jefferson page](/service-areas/jefferson)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A larger job we documented",
+  "text": "Our Lynnfield project, about 43 miles east, combined a two-story addition with new siding, windows and a front porch on the main house. It is an exterior and addition job, not an interior remodel."
+ },
+ "faqs": [
+  {
+   "q": "Can I combine two units into one house?",
+   "a": "Possibly, but it changes the building's use; Holden's zoning and building offices decide."
+  },
+  {
+   "q": "Do I need a permit to finish my basement?",
+   "a": "Yes for new walls, wiring and plumbing; a bedroom also needs an escape opening."
+  },
+  {
+   "q": "What about sound between floors?",
+   "a": "Insulation in the floor cavity and resilient channel on the ceiling below reduce noise noticeably."
+  }
+ ],
+ "sources": "ACS 2020-24, ZCTA 01522 (B25024); MassDevelopment 2023; IRC R310.",
+ "derived": {}
+}

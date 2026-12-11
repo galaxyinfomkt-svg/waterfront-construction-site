@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "holden",
+ "meta": "Home additions in Holden, MA: 82% single-family lots, setbacks set by the Zoning Enforcement Officer, septic review, the state ADU rule, watershed limits.",
+ "answer": "Holden is 82% single-family, so most addition plans here start with a detached house on its own lot and a question about how far toward the lot line it can grow. Waterfront Construction builds additions in Holden, 12 miles west of Northborough. The full design-to-closing sequence is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning and the lot",
+   "paragraphs": [
+    "New floor area means a building permit and a check against the zoning district's setback lines. Because Holden's Building Commissioner is also its Zoning Enforcement Officer, one person reads both the structure and the distances. Contact details are on our [Holden page](/service-areas/holden).",
+    "A separate state change matters for families: from February 2, 2025, a single-family lot may hold one ADU without a special permit, capped at 900 sq ft or half the house, if that is less. It can take the form of an addition, a garage conversion or a cottage."
+   ]
+  },
+  {
+   "heading": "Septic, sewer and the watershed",
+   "paragraphs": [
+    "A house that drains to a septic system faces a Board of Health look whenever a bedroom is added, because Title 5 sizes the system by bedroom count. Homes tied into sewer skip that step. Find out which you have before the plan grows.",
+    "Some Holden parcels near streams feeding the Wachusett Reservoir are regulated by the state, and enlarging a building there may need a DCR exemption or variance. A foundation for new floor area is exactly that kind of change, so the parcel list is worth a look early."
+   ]
+  },
+  {
+   "heading": "Matching the house",
+   "paragraphs": [
+    "About 22% of Holden's homes were built since 2000, while a much larger share comes from the postwar decades. An addition on a 1960s ranch and one on a newer colonial ask different things: roof pitch, siding profile, window height and floor levels all need to line up with what is there. Foundation height matters as much: if the new floor does not meet the old one at the same level, every doorway between them becomes a step."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A two-story addition",
+  "text": "Our Lynnfield project, about 44 miles east, added two stories framed and wrapped in ZIP System panels, then tied them into the main house with matching white siding and new black windows on both."
+ },
+ "faqs": [
+  {
+   "q": "Could a garage become a small apartment for a parent?",
+   "a": "Yes, as the lot's one ADU under the state rule, provided it fits the size cap and the town's site standards."
+  },
+  {
+   "q": "Does building up instead of out avoid septic review?",
+   "a": "No. The trigger is a new bedroom on a septic system, wherever it sits."
+  },
+  {
+   "q": "Who checks the setbacks?",
+   "a": "Holden's Building Commissioner, who is also the Zoning Enforcement Officer."
+  }
+ ],
+ "sources": "ACS 2020-24; 310 CMR 15.000; MA ADU law; DCR WsPA list.",
+ "derived": {
+  "22": "12+10"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "millbury",
+ "meta": "Door installation in Millbury, MA: 440 attached homes, entries on multi-unit buildings, 48 inches of yearly precipitation and the permit question.",
+ "answer": "Waterfront Construction installs entry and patio doors in Millbury, a town with 440 attached homes and 435 units in buildings of five or more. On those homes a door often opens onto a shared walk or a landing, which changes how it swings and seals. Door types and hardware are covered on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Doors on attached and multi-unit homes",
+   "paragraphs": [
+    "An attached home or a unit in a larger building usually has a door the association or landlord has a say in: colour, style, even which way it swings. Before ordering, it is worth getting that approval in writing.",
+    "Where the door opens onto a landing or a shared stair, the swing and the threshold height decide whether the landing still works. An outswing door can save room inside but needs clear space outside, and a low threshold must still keep water out."
+   ]
+  },
+  {
+   "heading": "The weather side",
+   "paragraphs": [
+    "Millbury averages about 48 inches of precipitation a year, and the town sees around 140 frost nights. A door on the exposed side of the house needs a sill pan under it, flashing tied into the wall wrap, and a sweep that seals without dragging.",
+    "On houses older than 1978, the lead-safe rules only come in once the work disturbs more painted surface than the state threshold, which a plain slab swap may or may not reach. The estimate should say which applies.",
+    "A storm door over a dark entry that faces the afternoon sun can trap heat against the panel and cook the finish. On that side, a vented storm door, or none, is kinder to the door behind it."
+   ]
+  },
+  {
+   "heading": "Does a door need a permit",
+   "paragraphs": [
+    "The state table marks a door replacement as a maybe. In Millbury that question goes to the Building Department at 127 Elm Street, and the [Millbury page](/service-areas/millbury) shows how to file. A new opening cut into a wall always needs one."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our case studies",
+  "text": "The Lynnfield exterior remodel, about 43 miles northeast, is the documented job that includes door work, as part of a larger addition and re-siding. It does not show a single door swap on its own."
+ },
+ "faqs": [
+  {
+   "q": "Inswing or outswing for a front door?",
+   "a": "Inswing is common in Massachusetts; outswing can help on a tight landing if the hinge side is protected from weather."
+  },
+  {
+   "q": "Can a sliding patio door be replaced with French doors?",
+   "a": "Often, if the rough opening and header fit. Widening the opening is a structural change with its own permit."
+  },
+  {
+   "q": "Who approves a door on a condo unit?",
+   "a": "Usually the association. Ask for its rules before the door is ordered."
+  }
+ ],
+ "sources": "ACS B25024; NOAA normals; 454 CMR 22.00; MA building code door table.",
+ "derived": {}
+}

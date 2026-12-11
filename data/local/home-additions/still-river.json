@@ -1,0 +1,43 @@
+{
+ "service": "home-additions",
+ "town": "still-river",
+ "meta": "Home additions in Still River, Harvard, MA: farm-village lots, Title 5 septic, the ADU rule, matching an old house and Harvard's energy code.",
+ "answer": "Waterfront Construction builds additions in Still River, about 12 miles north of our Northborough office. Still River lots are often deep farm parcels behind houses that sit close to Still River Road, which leaves room to build behind but puts septic, wells and slopes in the plan, and every approval runs through Harvard. Our approach to additions is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room behind the house",
+   "paragraphs": [
+    "Village houses here were built close to the road with land stretching behind, so most additions go to the rear or the side. That area often holds the septic system and well. An added bedroom on septic needs Board of Health review under Title 5, and the new foundation has to keep its distance from the leach field and the well.",
+    "Since February 2, 2025, Massachusetts allows one accessory dwelling unit by right in single-family zones, up to 900 square feet or half the main house, whichever is smaller. On a farm lot behind an old house, a detached or attached ADU is worth asking Harvard about."
+   ]
+  },
+  {
+   "heading": "Matching an old house",
+   "paragraphs": [
+    "A connected addition on an old Still River house looks right when it steps down in scale, the way New England houses grew: main block, ell, then barn. Lower roof lines, matching clapboard exposure and similar window proportions keep it from overpowering the original. Barns and sheds on a farm lot can also be converted or rebuilt, though a heated conversion is treated as new living space under the code.",
+    "Harvard has been under the specialized energy code since 2025, and the snow load used for the roof is 50 psf. Ask the building department how the code applies to your addition early; see our [Still River page](/service-areas/still-river)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "An addition we documented",
+  "text": "Our Lynnfield project, about 29 miles east, shows a two-story addition framed and sheathed in ZIP panels, with arched-top windows and new siding to match the main house."
+ },
+ "faqs": [
+  {
+   "q": "Can I build an addition onto an 1800s house?",
+   "a": "Yes. The new foundation and framing are modern; the connection and trim are designed to match the old house."
+  },
+  {
+   "q": "Does Harvard's demolition delay affect an addition?",
+   "a": "Only if the plan removes a large part of a house more than 75 years old; ask the Historical Commission early."
+  },
+  {
+   "q": "Can I add a bedroom on septic?",
+   "a": "Possibly. Title 5 ties septic capacity to bedrooms, so the Board of Health reviews it first."
+  }
+ ],
+ "sources": "Freedom's Way heritage report; 310 CMR 15.000; MA ADU law (2025); DOER code list; 780 CMR snow table.",
+ "derived": {}
+}

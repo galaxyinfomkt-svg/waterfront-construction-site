@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "millbury",
+ "meta": "Kitchen remodeling in Millbury, MA: 1950s and 1960s houses, gas or oil heat, which trades pull permits and what sits behind old walls.",
+ "answer": "Waterfront Construction remodels kitchens in Millbury, where 26% of homes date from the two postwar decades. Those postwar kitchens were small and closed off, which is why so many layout changes start there. What a kitchen project covers is laid out on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The postwar kitchen",
+   "paragraphs": [
+    "The Census shows 11% of Millbury homes built in the 1950s and 15% in the 1960s. A kitchen from those decades was usually closed off from where the family ate, lit by a single window over the sink, with little counter between appliances. Opening that wall is a structural question first: is it bearing, and what runs through it.",
+    "Behind the plaster in those houses, expect older wiring that may not carry today's appliance circuits and galvanized or cast iron drain lines. An estimate that names those unknowns, with a price to fix each if found, is easier to trust."
+   ]
+  },
+  {
+   "heading": "Gas, oil and the range",
+   "paragraphs": [
+    "Piped gas reaches 1,835 Millbury homes, a third of the occupied stock. Where a gas line is there, a range can move with a gas fitter's permit; in an oil-heated house without gas, the choice is electric or a propane tank.",
+    "Cabinets, counters and finishes on their own need no building permit. Moving a wall does, and moving a sink or adding circuits needs permits from the licensed plumber, gas fitter or electrician. The [Millbury page](/service-areas/millbury) has the office."
+   ]
+  },
+  {
+   "heading": "The oldest houses",
+   "paragraphs": [
+    "In Millbury's prewar houses, floors run out of level and walls out of plumb, so cabinet bases need shimming and long counters need scribing to fit. If painted trim or walls come out and the house predates 1978, lead-safe work rules apply.",
+    "Older floors also hide layers: vinyl over linoleum over boards. Some old flooring and its adhesive can contain asbestos, so a sample test before demolition keeps the schedule clean."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "The kitchen we have photographed is in Mansfield, some 30 miles east. Its pictures cover only the completed room: painted white shaker doors, an island topped in dark stone that drops to the floor at its end, a row of three pendants over it and gray backsplash tile. Demolition and rough-in are not shown."
+ },
+ "faqs": [
+  {
+   "q": "Can I remove the wall between kitchen and dining room?",
+   "a": "Often. If it carries load, a header or beam takes its place, and that work goes under a building permit."
+  },
+  {
+   "q": "Will a 1960s kitchen need rewiring?",
+   "a": "Many need new circuits for modern appliances. An electrician confirms it at the walk-through."
+  },
+  {
+   "q": "Can I add a gas range without gas service?",
+   "a": "Only with a propane tank or by asking Eversource about a new gas line."
+  }
+ ],
+ "sources": "ACS B25034, B25040; MA plumbing, gas and electrical permit rules.",
+ "derived": {
+  "26": "11+15"
+ }
+}

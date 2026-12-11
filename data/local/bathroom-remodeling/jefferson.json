@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "jefferson",
+ "meta": "Bathroom remodeling in Jefferson, MA: 1970s baths in ZIP 01522, fiberglass surrounds, venting outdoors, GFCI and Holden plumbing permits.",
+ "answer": "About 19% of homes in Jefferson's ZIP code were built in the 1970s, and a bathroom of that age is often still wearing its first fiberglass tub surround and vinyl floor. Waterfront Construction remodels bathrooms in Jefferson, roughly 12 miles west of Northborough. Our [bathroom remodeling page](/services/bathroom-remodeling) covers fixtures, tile and the order of work.",
+ "sections": [
+  {
+   "heading": "What a 1970s bath hides",
+   "paragraphs": [
+    "Fiberglass surrounds and vinyl floors from that decade often trap water at the edges for years. Once the surround comes off, look for soft subfloor at the tub apron and toilet flange, and mold or rot in the wall behind the valve.",
+    "Tile showers built then were often set on a mortar bed with no membrane behind them. A new shower needs a continuous waterproof layer, sheet or liquid, joined to the pan before tile goes on. Flood-test the pan before tiling: plug the drain, fill it and check the level the next day. Niches and benches are the places most likely to leak, so they get extra attention at the seams."
+   ]
+  },
+  {
+   "heading": "Air and electrical",
+   "paragraphs": [
+    "A fan that blows into the attic, or into nothing at all, is common in bathrooms of that age. The fan has to exhaust to the outside, and in a cold attic its duct should be insulated against condensation. Every outlet in the room needs GFCI protection, and the vanity light and fan often need their own circuit when upgraded. A humidity-sensing switch runs the fan until the room is dry rather than until someone remembers to turn it off."
+   ]
+  },
+  {
+   "heading": "Permits in Jefferson",
+   "paragraphs": [
+    "Retiling alone needs no permit. Moving a toilet, shower or vanity drain is plumbing work that a licensed plumber files with Holden, and moving walls adds a building permit. See the [Jefferson page](/service-areas/jefferson) for how Holden takes applications."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our gallery",
+  "text": "This case study gathers photos from several of our bathroom remodels: tiled showers you walk into, two angled corner showers, and a tub with a hinged glass panel. Where those jobs were done is not published."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub stay?",
+   "a": "If it is sound, yes; new tile or a surround can go around it. Check the drain and overflow first."
+  },
+  {
+   "q": "Is a curbless shower possible on a wood floor?",
+   "a": "Sometimes. The floor framing has to be lowered or built up so water drains to the pan, which needs planning early."
+  },
+  {
+   "q": "Do I need a permit for a new fan?",
+   "a": "If it needs a new circuit, an electrician files for it."
+  }
+ ],
+ "sources": "ACS 2020-24, ZCTA 01522 (B25034); MA plumbing and electrical rules.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "harvard",
+ "meta": "Entry and patio doors in Harvard, MA: sills that face 47 inches of rain a year, five nights at or below zero, swing direction, and the permit question.",
+ "answer": "Waterfront Construction installs entry and patio doors in Harvard, roughly 13 miles north of our Northborough base. Harvard doors take about 47 inches of rain and snow a year and a handful of nights at or below zero, so the sill pan, the threshold and the weatherstrip decide how long a door works. Door styles are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "The sill is where doors fail",
+   "paragraphs": [
+    "Water that gets past a door almost always gets in at the bottom corners. A sloped sill pan or a formed flexible flashing under the new threshold sends that water back outside, and the side jambs are wrapped over it, never under it.",
+    "On a north or west entry with no porch roof, an outswing door, or an inswing unit with a taller sill and a sweep, keeps wind-driven rain from creeping across the floor. The NOAA grid also records about 5 nights a year at or below zero at the town centre, which is when a stiff or crushed weatherstrip shows up as a draft."
+   ]
+  },
+  {
+   "heading": "Patio doors on older houses",
+   "paragraphs": [
+    "Many Harvard houses from the 1960s and 1970s have a slider to a deck or patio. Swapping it for a hinged French door or a new slider means checking the header above, since a wider unit may need a new header sized for the load.",
+    "Some townhouse units in Harvard's 96 attached homes share a wall at the entry, so fire separation and trim lines need to match the neighbour's side."
+   ]
+  },
+  {
+   "heading": "Permit or not",
+   "paragraphs": [
+    "The state table lists exterior door replacement as a maybe, which leaves it to Harvard's building official. Ask through ViewPoint before ordering; contacts are on our [Harvard page](/service-areas/harvard)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in a documented job",
+  "text": "Our Lynnfield exterior remodel, about 27 miles east, includes a front porch and new openings on a two-story addition; the photos show the finished exterior rather than the door install itself."
+ },
+ "faqs": [
+  {
+   "q": "Is a fiberglass or steel entry door better here?",
+   "a": "Both work in this climate. Fiberglass resists dents and does not rust at the bottom edge; steel costs less."
+  },
+  {
+   "q": "Can a door be added where there is now a window?",
+   "a": "Yes, but it means cutting the wall down, a new header and usually a building permit, plus steps or a landing outside."
+  },
+  {
+   "q": "Does a door in a historic district need approval?",
+   "a": "In Harvard's two local districts a visible door change needs the Historical Commission's approval first."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 B25024; 780 CMR door permit table; Harvard Building Dept.",
+ "derived": {}
+}

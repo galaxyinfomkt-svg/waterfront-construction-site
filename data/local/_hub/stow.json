@@ -1,0 +1,50 @@
+{
+ "service": "_hub",
+ "town": "stow",
+ "meta": "Home projects in Stow, MA, 11 miles northeast of Northborough: the Town Building permit office, specialized energy code, housing and old houses.",
+ "answer": "Stow is about 11 miles northeast of our shop at 44 Bearfoot Road in Northborough, so a first meeting happens at your house, not over photos. Waterfront Construction follows it with a written estimate, free of charge and split into line items, for work as small as a door or as large as an addition.",
+ "sections": [
+  {
+   "heading": "Stow's homes in figures",
+   "paragraphs": [
+    "Census counts give Stow 2,820 homes. The typical one dates from 1974, and 60% were standing before 1980. Building picked up again later: 13% went up in the 2000s and 12% in the 2010s, so newer subdivisions sit beside farmhouses.",
+    "Owners occupy 85% of homes, and 80% are single-family houses, 2,248 of them detached. Apartments and condos are a small slice of the total. The median home value in the Census is $729,600.",
+    "Electric service in Stow comes from the Hudson Light and Power Department, a municipal plant, and Eversource provides gas where mains reach. Many homes sit beyond those mains and heat with oil or propane instead."
+   ]
+  },
+  {
+   "heading": "The Building Department and the energy code",
+   "paragraphs": [
+    "Stow's Building Department is on the second floor of the Town Building at 380 Great Road, Room 206. Since July 1, 2021 the town has taken residential building, sheet metal, plumbing, gas and electrical permit applications through its online permitting system. The office keeps weekday hours and closes at noon on Fridays.",
+    "Stow moved from the stretch code, adopted in 2016, to the state's specialized opt-in energy code at the start of 2024. That is the strictest of the three Massachusetts energy codes, and it shapes how an addition or a major renovation is designed and inspected."
+   ]
+  },
+  {
+   "heading": "A long building history",
+   "paragraphs": [
+    "The state historic inventory holds 412 Stow buildings. The oldest carries a date of 1669, 30 were dated before 1800, 153 to the 1800s and 165 to the first half of the 1900s. We found no local historic district under c.40C in the inventory, so no district commission reviews exterior changes."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The nearest work on record",
+  "text": "We have not published a Stow project yet. The closest documented case study is a front porch addition in Needham, about 18 miles southeast, photographed from the dig for the foundation to the roof framing. Every case study is listed on the projects page with its town."
+ },
+ "faqs": [
+  {
+   "q": "How far is Stow from Northborough?",
+   "a": "About 11 miles as the crow flies, with Stow to the northeast."
+  },
+  {
+   "q": "Which neighbouring towns do you also cover?",
+   "a": "Maynard, 3 miles east; Boxborough and Hudson at about 4 miles; Acton and Bolton at 5; Harvard and Sudbury at 6."
+  },
+  {
+   "q": "Where are Stow building permits filed?",
+   "a": "Online, through the town's permitting system; the office is Room 206 in the Town Building at 380 Great Road."
+  }
+ ],
+ "sources": "stow-ma.gov Building Department and departments pages (search copy, Dec 2026); ACS 2020-24; MACRIS; MassGIS; DOER.",
+ "derived": {}
+}

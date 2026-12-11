@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "jefferson",
+ "meta": "Deck building in Jefferson, MA: footings under Holden's frost and 50 psf snow figures, brooks feeding the Wachusett, and permits.",
+ "answer": "A deck in Jefferson sits on ground that freezes most of the winter and often slopes toward one of the brooks that feed the Wachusett system, so the footings and the location deserve the most thought. Waterfront Construction designs and builds decks for Jefferson homes, about 12 miles west of our base. Railing and board options are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Cold ground, heavy snow",
+   "paragraphs": [
+    "The village has no weather station of its own; Holden's town-center normals, about 2 miles south, show some 131 nights of frost a year. The state code gives Holden, and so Jefferson, a ground snow figure of 50 psf.",
+    "Piers stop below frost depth on solid soil, and the framing is sized to carry a full winter of snow, including what slides off a roof above. A ledger fastened to the house with through-bolts and covered by flashing keeps the connection dry."
+   ]
+  },
+  {
+   "heading": "Brooks and the watershed",
+   "paragraphs": [
+    "The mill villages here grew around water power from the Asnebumskit, and Holden is one of the Wachusett watershed communities under state law. On a regulated parcel near a stream, excavation and expanding structures can need DCR's approval as an exemption or variance.",
+    "Digging footings is excavation. If your yard runs down to a brook, check the parcel list before planning. Wetlands within 100 feet of the work can also bring a review by Holden's Conservation Commission."
+   ]
+  },
+  {
+   "heading": "Sloped lots",
+   "paragraphs": [
+    "Many village lots fall away from the house, which puts the deck high at the outer edge. Tall posts need bracing, and a stair that comes down a slope needs a landing at the bottom on solid ground. Attached decks need a building permit from Holden; how to file is on our [Jefferson page](/service-areas/jefferson)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "One of our decks",
+  "text": "Our deck around an above-ground pool in Salem, NH, about 44 miles northeast, shows the treated frame, gray boards framed by a border, and white railings with black balusters."
+ },
+ "faqs": [
+  {
+   "q": "Does a freestanding deck need a permit?",
+   "a": "Holden's building office decides; attached decks always do, and a high freestanding one usually will."
+  },
+  {
+   "q": "Can the deck step down to a brook?",
+   "a": "Possibly, but that is where the watershed and wetland rules are strictest. Check before designing."
+  },
+  {
+   "q": "Should the stairs come down toward the yard or the driveway?",
+   "a": "Toward wherever the ground is firm and level enough for a landing; on a slope that decides the layout more than looks do."
+  }
+ ],
+ "sources": "NOAA normals for Holden; 780 CMR; DCR WsPA list; 310 CMR 10.02; NPS nomination.",
+ "derived": {}
+}

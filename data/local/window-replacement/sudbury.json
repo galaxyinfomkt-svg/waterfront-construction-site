@@ -1,0 +1,53 @@
+{
+ "service": "window-replacement",
+ "town": "sudbury",
+ "meta": "Window replacement in Sudbury, MA: 22% of homes on heating oil and 7% on propane, insert vs full-frame, the lead rule for every window, the permit.",
+ "answer": "In Sudbury, 1,814 occupied homes buy their heat by the truckload as oil or propane, and Waterfront Construction plans window replacements there around that cost. Those households see heat loss directly in each tank they fill, which shapes the glass we suggest. Insert and full-frame methods are compared on the [windows service page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What heats Sudbury",
+   "paragraphs": [
+    "Census heating-fuel figures cover 6,297 occupied homes in Sudbury. Gas piped by National Grid heats 3,897 (62%). Fuel oil heats 1,398 (22%), bottled propane 416 (7%) and electricity 527 (8%). Oil and propane together come to 1,814 homes, 29% of the town.",
+    "For delivered-fuel houses, double glazing with a low-e coating, argon and a warm-edge spacer is a reasonable minimum. Triple glazing on the north side and in rooms above a garage is worth a separate price line.",
+    "Propane and oil prices swing with the season, so a quote that lists the rated U-factor for each window type lets the gain be estimated rather than guessed."
+   ]
+  },
+  {
+   "heading": "Insert or full frame",
+   "paragraphs": [
+    "Sudbury's median house was built in 1977, so half the stock is newer and often has its original factory windows, with fogged glass and tired balances. When the old frame is plumb and free of rot, a pocket insert slips inside and leaves the casings alone. Rot at the sill, or new siding going on anyway, favours tearing out to the studs and flashing a complete new unit into the wall.",
+    "A room-by-room schedule of openings, sizes and method lets the number on the estimate be checked."
+   ]
+  },
+  {
+   "heading": "Lead, permits and districts",
+   "paragraphs": [
+    "On pre-1978 houses, the state lead rule applies to every window removed, small or large. A building permit is filed for the replacement too; our [Sudbury page](/service-areas/sudbury) lists the office. Inside a local historic district, windows visible from a public way may need the Historic Districts Commission's certificate before work."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window installs in our photos",
+  "text": "Lynnfield, 22 miles northeast, is our photographed window job: dark-framed units with three arched tops on the new wing, and replacements upstairs in the existing house."
+ },
+ "faqs": [
+  {
+   "q": "Will new windows cut my oil use?",
+   "a": "They reduce drafts and heat loss through glass; how much depends on the house. A home energy assessment can rank windows against insulation and air sealing."
+  },
+  {
+   "q": "What about the federal window tax credit?",
+   "a": "Section 25C stopped covering windows installed after the last day of 2025."
+  },
+  {
+   "q": "Can I keep my original wood windows?",
+   "a": "Often, with new sash cords, weatherstripping and storm windows. That is worth pricing next to replacement."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25035); 454 CMR 22.00; IRS 25C; Sudbury HDC.",
+ "derived": {
+  "1814": "1398+416",
+  "29": "22+7"
+ }
+}

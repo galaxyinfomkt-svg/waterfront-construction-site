@@ -1,0 +1,56 @@
+{
+ "service": "home-remodeling",
+ "town": "stow",
+ "meta": "Home remodeling in Stow, MA: opening 1970s floor plans, bearing walls, basements with egress, condos and permits from each trade.",
+ "answer": "Waterfront Construction plans and builds layout changes in Stow, where the typical home was built in 1974. Splits, colonials and raised ranches from that time have rooms that can be opened up, once the structure is understood. Our [home remodeling page](/services/home-remodeling) sets out what a whole-house project covers.",
+ "sections": [
+  {
+   "heading": "Changing a 1970s layout",
+   "paragraphs": [
+    "Houses of that decade often separate the living room, dining room and kitchen with walls that carry the floor or roof above. Taking one out means a beam sized for what it carries, posts bearing on proper footings, and a building permit with drawings.",
+    "Moving plumbing, gas or wiring along with the walls adds permits from each licensed trade, and an estimate split by trade shows where the money goes.",
+    "Opening walls in a house of that age is also the moment to add insulation to exterior walls and air seal the attic floor, work that is hard to reach once finishes are back."
+   ]
+  },
+  {
+   "heading": "Lower levels",
+   "paragraphs": [
+    "Raised ranches and splits leave a half-buried lower level that is often finished into a family room. Making one of those rooms a bedroom brings in the IRC R310 egress rule, a window or door big enough to climb out of, and any damp wall gets fixed before framing. Grading outside and a working sump, where one exists, come before any finished wall goes up.",
+    "With oil heating half the town, heating equipment and the oil tank usually share that level, and finished walls must leave room to service them."
+   ]
+  },
+  {
+   "heading": "Condos and attached homes",
+   "paragraphs": [
+    "Stow has 265 units in larger buildings and 144 attached homes. Work inside such a unit runs into common walls, fire-rated assemblies and condo bylaws, which can require a vote or a letter of approval before work starts. The [Stow page](/service-areas/stow) has the permit office."
+   ]
+  },
+  {
+   "heading": "Planning the sequence",
+   "paragraphs": [
+    "A whole-house remodel is easier to live through when it runs in phases, one floor or one wing at a time. Inspections follow the same order: framing, then rough plumbing and wiring, then insulation, before walls are closed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing we have filmed",
+  "text": "Our winter footage from Lynnfield, roughly 24 miles east, records the framing of an addition. They do not show an interior remodel or a wall removed inside a house."
+ },
+ "faqs": [
+  {
+   "q": "Can the wall between kitchen and living room come out?",
+   "a": "Usually, with a beam if it is bearing, under a building permit."
+  },
+  {
+   "q": "Is a lower-level bedroom allowed?",
+   "a": "Only with a code-size escape opening and enough headroom, inspected under the permit."
+  },
+  {
+   "q": "Can the family live at home through the work?",
+   "a": "Often, if a kitchen or bath stays working and the work is phased around it."
+  }
+ ],
+ "sources": "ACS B25035, B25024, B25040; IRC R310; MA permit rules.",
+ "derived": {}
+}

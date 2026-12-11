@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "jefferson",
+ "meta": "Home additions in Jefferson, MA: 68% detached homes, Holden zoning and septic review, the state ADU rule and watershed limits.",
+ "answer": "Detached houses make up 68% of homes in Jefferson's ZIP code, so most addition projects in Jefferson start with a single-family lot and Holden's zoning rules. Waterfront Construction builds additions for Jefferson families, about 12 miles from Northborough. The steps from design to final inspection are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Holden's rules apply",
+   "paragraphs": [
+    "Jefferson has no zoning of its own. An addition here needs a Holden building permit and has to respect the setbacks of the Holden zoning district the lot sits in, enforced by Holden's Building Commissioner. Filing details are on our [Jefferson page](/service-areas/jefferson).",
+    "For households thinking of a second unit, Massachusetts now permits one ADU on a single-family lot without special zoning relief, effective February 2, 2025. The unit is capped at 900 sq ft, or at half the main dwelling when that figure is lower. A parent's suite over the garage or a small wing off the kitchen both fit the idea."
+   ]
+  },
+  {
+   "heading": "Septic and the watershed",
+   "paragraphs": [
+    "Whether the lot uses a septic tank or town sewer changes the paperwork. Under Title 5, a septic system is designed for a set number of bedrooms, so a plan that adds one goes to Holden's Board of Health. Homes on sewer are spared that review.",
+    "Holden's parcels near streams feeding the Wachusett Reservoir can be regulated by the state, and expanding a building there may need DCR approval. A new foundation counts, so check the parcel list early."
+   ]
+  },
+  {
+   "heading": "Matching a 1980s or older house",
+   "paragraphs": [
+    "With a median build year of 1982, many Jefferson additions attach to a 1980s colonial or raised ranch. Matching roof pitch, siding profile and window height keeps the addition from looking added. On a mill-era house near Eagleville, wall thickness and ceiling height may differ, and a step between old and new floors is often the honest solution."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the ground up",
+  "text": "The Needham porch addition, about 33 miles east, is photographed through its early stages: digging beside the house, pouring a foundation, then framing posts and a roof against a wrapped wall."
+ },
+ "faqs": [
+  {
+   "q": "Does Jefferson have different zoning from Holden?",
+   "a": "No. Jefferson is part of Holden and follows Holden's zoning bylaw."
+  },
+  {
+   "q": "Can an ADU be rented?",
+   "a": "The state rule allows one ADU by right; rental terms follow state law and Holden's regulations."
+  },
+  {
+   "q": "Is a sunroom treated like an addition?",
+   "a": "Yes, if it is heated new floor area on a foundation. It needs a permit and must meet setbacks."
+  }
+ ],
+ "sources": "ACS 2020-24, ZCTA 01522; 310 CMR 15.000; MA ADU law; DCR WsPA list.",
+ "derived": {}
+}

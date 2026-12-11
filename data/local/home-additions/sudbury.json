@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "sudbury",
+ "meta": "Home additions in Sudbury, MA: Title 5 and Board of Health rules, the 2025 ADU law, the specialized energy code since 2025, 30 psf flat-roof snow.",
+ "answer": "Waterfront Construction builds additions in Sudbury, where new space must fit both zoning and the septic system that serves the lot. The Board of Health is often a first stop. The general process is on the [additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Septic, bedrooms and the Board of Health",
+   "paragraphs": [
+    "Under Title 5 (310 CMR 15.000), adding a bedroom to a house on septic needs Board of Health review, because the system is sized by bedroom count. Sudbury's Board of Health also keeps supplemental septic rules; some designs, such as retaining walls used in place of the required slope, need a variance from the Board. Septage pumped in town goes to the Wayland-Sudbury treatment facility.",
+    "Before drawing a plan, the septic permit and the as-built plan for the lot are worth pulling from the Board's records. If the system has to be upgraded for the new bedroom, its design and approval can take longer than the addition's own permit, so that question goes first."
+   ]
+  },
+  {
+   "heading": "Zoning, ADUs and code",
+   "paragraphs": [
+    "Zoning setbacks and a building permit apply to any addition. State law, in force since February 2, 2025, allows one accessory apartment by right on single-family land; its cap is 900 square feet or half the house's area, whichever is less. That unit still has to pass the same septic review as a bedroom.",
+    "Sudbury has been on the specialized energy code since September 1, 2025, which shapes the insulation and heating design of larger additions. For framing, the state's table sets Sudbury's flat-roof snow figure at 30 psf. Permit information is on our [Sudbury page](/service-areas/sudbury)."
+   ]
+  },
+  {
+   "heading": "Matching the original",
+   "paragraphs": [
+    "The new wing should read as part of the old house: same floor level at the doorway, a roof pitch that matches, and clapboard or shingle courses that line up. Inside a local historic district, an addition visible from a public way needs the Historic Districts Commission's review as well."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition in our photos",
+  "text": "The Needham job, 12 miles southeast, is a porch with its own roof built onto the front of a colonial. The pictures run from the trench and new concrete through post setting and rafters, with wrapped sheathing behind."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a bedroom on septic?",
+   "a": "Only if the system is rated for it or upgraded; the Board of Health reviews the plan."
+  },
+  {
+   "q": "Is an ADU allowed on my lot?",
+   "a": "State law permits one per single-family lot by right, but septic capacity and the town's own conditions still decide the design."
+  },
+  {
+   "q": "Do I need an architect for an addition?",
+   "a": "Permit drawings are required; who draws them depends on size and structure."
+  }
+ ],
+ "sources": "310 CMR 15.000; Sudbury Board of Health supplemental Title 5 rules; MA ADU law (2025); DOER; 780 CMR Table 301.2(2).",
+ "derived": {}
+}

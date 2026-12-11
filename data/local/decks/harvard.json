@@ -1,0 +1,43 @@
+{
+ "service": "decks",
+ "town": "harvard",
+ "meta": "Harvard, MA deck building: Chapter 119 wetland buffers, 133 nights of frost each year, piers set deep, joists sized for heavy snow. Free estimate.",
+ "answer": "A new deck in Harvard is planned from Waterfront Construction's Northborough shop, a 13-mile drive south of town. Harvard has its own wetlands bylaw on top of the state Act, and its winters bring frost on more than a third of the nights of the year, so the footings and the Conservation Commission question come before any choice of boards. Boards, railings and stairs are explained on the main [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost below the posts",
+   "paragraphs": [
+    "At the Harvard town centre, NOAA averages 133 frost nights a year, ranging from 110 to 156, and 31 days on which it never climbs above freezing. Ground that cycles through freezing so many times heaves any pier set too shallow, so each footing goes down past the depth Harvard's inspector requires, sits on native soil, and gets looked at before the pour.",
+    "Harvard's code ground snow figure is 50 psf. Joist and beam sizes come from that load, which is why copying a tired deck's framing piece for piece is a mistake."
+   ]
+  },
+  {
+   "heading": "Chapter 119 and the buffer",
+   "paragraphs": [
+    "Harvard's Wetlands Protection Bylaw, Chapter 119, was written in 2006 under home rule and is stricter than the state Act. The Conservation Commission's rules ask for the 100-foot buffer to be shown on an application and set a 75-foot buffer for new structures near a freshwater wetland. Before the building permit, a deck on a lot near a brook, pond or swamp should go to the commission agent at 15 Elm Street.",
+    "Where the deck bolts to the house, the ledger needs flashing above it and through-bolts or structural screws into the rim, never just nails. Guards are required on every open side more than 30 inches above grade, and stairs need a landing and a graspable rail. Permit filing is in ViewPoint; see our [Harvard page](/service-areas/harvard)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "The deck in our case studies closest to Harvard sits around a pool in Salem, NH, roughly 28 miles to the northeast, with treated framing, gray boards trimmed by a contrasting edge and stairs at both the house and yard sides."
+ },
+ "faqs": [
+  {
+   "q": "Does every deck in Harvard need a permit?",
+   "a": "An attached deck does. A low freestanding platform may not, but the building official decides."
+  },
+  {
+   "q": "My yard slopes down to wet ground. Can I still build?",
+   "a": "Often yes, with the Conservation Commission's approval first; it may set conditions on footings and erosion control."
+  },
+  {
+   "q": "Can the new deck reuse the old footings?",
+   "a": "Only if they are deep enough and sized for the new loads, which is rare with older decks."
+  }
+ ],
+ "sources": "NOAA climate grid; state building code snow table; Harvard wetlands bylaw and Conservation Commission rules (ecode360), read 2026-12-10.",
+ "derived": {}
+}

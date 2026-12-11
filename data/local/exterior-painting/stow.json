@@ -1,0 +1,48 @@
+{
+ "service": "exterior-painting",
+ "town": "stow",
+ "meta": "Exterior painting in Stow, MA: 412 historic buildings, Greek Revival, Federal and Queen Anne trim, lead-safe scraping and no colour review.",
+ "answer": "Stow's recorded history runs to 412 buildings in the MHC inventory, the earliest from 1669, and Waterfront Construction repaints exteriors across that whole range. Siding that old carries decades of coatings, so the scraping and priming beneath fresh paint set its lifespan. Our [exterior painting page](/services/exterior-painting) lists the coatings and the prep sequence.",
+ "sections": [
+  {
+   "heading": "The styles on Stow's older houses",
+   "paragraphs": [
+    "Greek Revival heads the inventory with 50 entries, then Federal with 47, Queen Anne with 25, Colonial Revival with 22 and Italianate with 17. A Federal house has fine, narrow trim and fanlights; Greek Revival brings wide pilasters and cornices; Queen Anne and Italianate add brackets, patterned shingles and turned porch parts.",
+    "Detailed trim is slow to prep by hand, and that time should show in the estimate rather than surprise anyone later.",
+    "Clapboards on the south and west walls take the most sun and fail first, while north walls tend to grow mildew. Washing and treating the mildew before prep keeps the new coat from lifting on the shady side."
+   ]
+  },
+  {
+   "heading": "Lead and scraping",
+   "paragraphs": [
+    "The inventory dates 153 Stow buildings to the nineteenth century, and a big share of all housing here predates 1978, so expect lead somewhere in the old layers. Once outdoor scraping passes 20 square feet, Massachusetts lead-safe practice takes over: drop sheets under the work, no torches and no dry power sanding, and a cleanup that leaves no chips in the beds.",
+    "Bare wood gets primed the same day it is exposed, and failed joints are recaulked before topcoats. Nail heads that have rusted through are set and spot-primed so they do not bleed."
+   ]
+  },
+  {
+   "heading": "Colour and timing",
+   "paragraphs": [
+    "Paint is exempt from building permits in Massachusetts. We found no c.40C district for Stow in the inventory, which leaves colour choice with the owner. Town details are on the [Stow page](/service-areas/stow).",
+    "Paint needs dry wood and nights that stay warm enough for the label, so spring work starts late and fall work wraps up early.",
+    "Window sashes, storm frames and porch floors each want their own product: a flexible glazing compound on old sash, and a floor enamel where people walk. The estimate should say which parts of the house are included."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need permission to change my house colour in Stow?",
+   "a": "Not from a historic commission; the inventory shows no local district in Stow."
+  },
+  {
+   "q": "Is lead testing needed?",
+   "a": "Assume it is present on a pre-1978 house unless a test shows otherwise."
+  },
+  {
+   "q": "Can rotted trim be matched?",
+   "a": "Yes, profiles can be milled or built up to match before painting."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

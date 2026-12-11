@@ -1,0 +1,51 @@
+{
+ "service": "siding",
+ "town": "stow",
+ "meta": "Siding in Stow, MA: detached houses on open lots, a 117 mph design wind, older wood walls, altered historic houses and the re-siding permit.",
+ "answer": "Waterfront Construction replaces siding in Stow, where 2,248 of the town's homes are detached houses, many standing on open lots. Exposure to wind matters more on a lone house in a field than on a street of close neighbours. Siding materials and trim details are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Wind on open lots",
+   "paragraphs": [
+    "The Massachusetts code puts Stow's design wind speed at 117 mph. On a house with no trees or neighbours to break the wind, the gable ends and the corners take the hardest gusts, which is where loose courses and blown-off trim show up first.",
+    "For vinyl, that points to a panel rated for high wind and nailed at the spacing its maker specifies. For fiber cement or wood, the fastener length and the starter strip at the bottom do much of the work, and the estimate should name them.",
+    "Long walls facing west or northwest catch winter wind straight on. Housewrap taped at the seams and sealed around every opening matters as much as the cladding on those sides, because air driven through the wall carries moisture with it."
+   ]
+  },
+  {
+   "heading": "What is under the cladding",
+   "paragraphs": [
+    "About 22% of Stow homes predate 1940. Their walls often carry board sheathing with gaps, older layers of siding, and window heads that were never flashed. Taking the old cladding off lets those be fixed; covering them traps the problems for another few decades.",
+    "A pre-1978 house with painted wood siding has lead in play once that paint is disturbed, so tear-off goes under the state lead-safe rules."
+   ]
+  },
+  {
+   "heading": "Houses already changed",
+   "paragraphs": [
+    "The state inventory marks 18 Stow buildings as altered beyond recognition, often because earlier re-siding covered or removed the original trim. New siding is a chance to put back corner boards, window casings and a frieze board in proportions that suit the house, if the owner wants that.",
+    "Re-siding needs a building permit, filed online in Stow; the [Stow page](/service-areas/stow) explains where."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding we have photographed",
+  "text": "In Lynnfield, about 24 miles east, our photos show white siding on a two-story addition and on the main house after its second floor was wrapped and fitted with new windows."
+ },
+ "faqs": [
+  {
+   "q": "Which siding handles wind well?",
+   "a": "Any of the common materials can, if the product's wind rating and the fastening schedule match the 117 mph design figure."
+  },
+  {
+   "q": "Should old clapboards be removed?",
+   "a": "Removal lets the sheathing and flashing be inspected and fixed; it also brings lead-safe rules on older houses."
+  },
+  {
+   "q": "Can trim be restored when siding is replaced?",
+   "a": "Yes. Casings, corner boards and frieze boards can be rebuilt to fit the house."
+  }
+ ],
+ "sources": "780 CMR wind table; ACS B25024, B25034; MACRIS; 454 CMR 22.00.",
+ "derived": {}
+}

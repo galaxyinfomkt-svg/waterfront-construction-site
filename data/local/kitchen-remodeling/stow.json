@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "stow",
+ "meta": "Kitchen remodeling in Stow, MA: 1970s and prewar houses, propane or electric cooking, trade permits and what older walls hold.",
+ "answer": "Waterfront Construction remodels kitchens in Stow, where 17% of homes were built in the 1970s and 22% before 1940. A kitchen in either kind of house hides different things behind its walls. Our [kitchen remodeling page](/services/kitchen-remodeling) lays out what the work includes.",
+ "sections": [
+  {
+   "heading": "1970s kitchens",
+   "paragraphs": [
+    "The 1970s were Stow's busiest building decade in the Census table. Kitchens from those years tend to be L-shaped or galley rooms with a soffit over the upper cabinets and a separate eating area. Removing the soffit can open space for taller cabinets, but it often hides ducts or pipes that need a new route.",
+    "Aluminum branch wiring turns up in some houses from the late 1960s and 1970s, and it calls for an electrician's review before new circuits are added.",
+    "Many of those kitchens also have a range hood that recirculates or vents into the cabinet space. A new hood should exhaust outdoors, and a larger one may need makeup air, which the plan addresses early."
+   ]
+  },
+  {
+   "heading": "Cooking without a gas main",
+   "paragraphs": [
+    "Utility gas reaches just 22% of Stow homes. Elsewhere a gas range means a propane tank and a gas fitter's permit, or the cooktop goes electric or induction on a new circuit from the electrician.",
+    "Cabinets, counters and finishes alone do not need a building permit. Moving a wall does, and each licensed trade files for its own work. The [Stow page](/service-areas/stow) has the permit office."
+   ]
+  },
+  {
+   "heading": "Prewar kitchens",
+   "paragraphs": [
+    "In houses from before 1940, walls and floors are rarely straight, so cabinets need shimming and counters need scribing. Painted trim and plaster in a pre-1978 house bring the lead-safe rules into demolition. Old flooring layers may also need testing before they come up. Wide pine floors in those houses can sometimes be kept and refinished through the kitchen, if they are sound under the vinyl."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen on record",
+  "text": "The kitchen we have documented is in Mansfield, about 32 miles southeast of Stow. Photos show the finished space with white shaker cabinets, a dark island whose stone wraps down one end, three glass pendants and gray tile. They do not show the work behind the walls."
+ },
+ "faqs": [
+  {
+   "q": "Can I take out a kitchen soffit?",
+   "a": "Usually, once whatever runs inside it is rerouted; that may need trade permits."
+  },
+  {
+   "q": "Is induction an option without gas?",
+   "a": "Yes. It needs a dedicated circuit, which the electrician permits."
+  },
+  {
+   "q": "Do I need a permit to replace cabinets?",
+   "a": "Not for cabinets and counters alone; walls, plumbing, gas and wiring changes do."
+  }
+ ],
+ "sources": "ACS B25034, B25040; MA permit rules; 454 CMR 22.00.",
+ "derived": {}
+}

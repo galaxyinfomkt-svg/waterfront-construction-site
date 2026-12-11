@@ -289,6 +289,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Stow Building Department, Town Building, 380 Great Road, second floor, Room 206. Applications for residential building, sheet metal, plumbing, gas and electrical permits have been filed through the town's online permitting system since July 1, 2021. Office hours weekdays 8:30am-4:30pm, closing at noon on Fridays.",
+  "permitSource": "https://www.stow-ma.gov/departments ; https://www.stow-ma.gov/node/481 ; https://www.stow-ma.gov/node/142661 (read through the search engine copy; stow-ma.gov returned 403 on 2026-12-10)",
+  "historicDistrictRule": "No local historic district listed for Stow in MACRIS. No demolition delay bylaw found.",
+  "historicSource": "MassGIS MHC inventory layer (measured block)",
+  "checked": "2026-12-10"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -334,11 +341,15 @@
   "153",
   "155",
   "165",
+  "206",
   "240",
   "265",
   "296",
+  "380",
+  "403",
   "412",
   "445",
+  "481",
   "610",
   "780",
   "1376",
@@ -347,6 +358,7 @@
   "1991",
   "2016",
   "2020",
+  "2021",
   "2024",
   "2026",
   "2248",
@@ -358,6 +370,7 @@
   "25035",
   "25040",
   "301.2",
+  "142661",
   "729600"
  ]
 }

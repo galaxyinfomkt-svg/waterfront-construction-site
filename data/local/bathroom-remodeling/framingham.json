@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "framingham",
+ "meta": "Bathroom remodeling in Framingham, MA: rental units, small pre-1940 baths, drains, vent fans to the outside, GFCI and waterproofing.",
+ "answer": "Rented homes make up 45% of Framingham's occupied housing, and Waterfront Construction plans bathroom remodels there with that in mind. In a rental, the bath may be the only one the tenant has, so the plan has to cover how long the room is out of use. Fixtures and finishes are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Rentals and multi-family buildings",
+   "paragraphs": [
+    "Owners live in 55% of Framingham's occupied homes; the rest are rented. In a two- or three-family, the bathrooms are stacked, so drains run through the unit below. Opening a floor in one unit can mean a ceiling patch in the next one down, and both tenants should be told in writing.",
+    "For a rental, durable choices matter: a one-piece or tiled shower without fussy grout lines, a fan on a timer or humidity switch, and shutoff valves everyone can reach."
+   ]
+  },
+  {
+   "heading": "Older, smaller rooms",
+   "paragraphs": [
+    "About 17% of the city's homes date from before 1940. A bath in those houses can be small, with a cast-iron tub, a drain line of cast iron or lead, and a window inside the shower. Each of those is worth checking before a tile is chosen.",
+    "Retiling alone needs no building permit. A relocated drain, for the toilet, shower or vanity, is a plumbing permit that the plumber files, and shifting a wall adds a building permit. City details are on our [Framingham page](/service-areas/framingham)."
+   ]
+  },
+  {
+   "heading": "Water and air",
+   "paragraphs": [
+    "Behind tile, shower walls need a true waterproof membrane, sheet or brushed on, lapped over the pan. The fan duct ends at an exterior hood rather than in attic space, and outlets in the room are GFCI-protected.",
+    "Floors that bounce crack grout in a season, so old joists get checked and sistered if needed before backer board."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "The bathroom gallery groups photos from more than one remodel, including curbless tile showers, corner glass enclosures and a tub fitted with a swinging glass screen. The photos are not labelled by town, so none is tied to Framingham."
+ },
+ "faqs": [
+  {
+   "q": "Can the tub be swapped for a shower?",
+   "a": "Yes, if the drain can be moved to suit the new base and the floor framing allows the slope."
+  },
+  {
+   "q": "Must tenants leave during the work?",
+   "a": "Not always; a second bath or a plan with the owner makes it possible to stay."
+  },
+  {
+   "q": "Is there a lead rule for bathrooms?",
+   "a": "Yes. Before 1978 construction, disturbing over 6 square feet of painted wall or trim in the room triggers it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); state plumbing and electrical rules; 454 CMR 22.00.",
+ "derived": {
+  "45": "100-55"
+ }
+}

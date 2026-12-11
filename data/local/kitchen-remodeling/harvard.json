@@ -1,0 +1,46 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "harvard",
+ "meta": "Kitchen remodeling in Harvard, MA: 1960s and 1970s houses, propane and oil heat, which trades file which permits in ViewPoint. Free itemized estimate.",
+ "answer": "Waterfront Construction plans and builds kitchens in Harvard, about 13 miles north of our Northborough office. A third of Harvard's houses were built in the 1960s and 1970s, and many cook on propane rather than piped gas, which shapes both what is found behind the old cabinets and which licensed trades file permits. Layout and scope are explained on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind cabinets from 1960 to 1980",
+   "paragraphs": [
+    "The 1960s and 1970s gave Harvard 33% of its homes. Kitchens from that era often have a single small-amp circuit feeding the counters, ungrounded outlets and range hoods that recirculate rather than vent outside. Opening the walls is the moment to bring receptacles to current code, add dedicated circuits for the dishwasher and microwave and duct the hood outdoors.",
+    "Moving a wall between kitchen and dining room is common in these houses. If it carries load, a beam sized by the span replaces it, and the building permit is filed with the plan.",
+    "In a house heated by hot water baseboard, check where the loops run under the kitchen before placing a new island or sink; moving a fixture over a heating pipe means rerouting it. Opening painted plaster in a pre-1978 house adds the state lead precautions to the scope."
+   ]
+  },
+  {
+   "heading": "Propane, gas and electric ranges",
+   "paragraphs": [
+    "In Harvard 207 occupied homes heat with bottled gas and 321 with utility gas, so a propane range is often the cooking choice where no main reaches the street. Any new or relocated gas piping, propane or National Grid, is permitted by a gas fitter holding a Massachusetts license, and relocating a sink drain is a plumber's permit. Swapping cabinets, counters or floors in place triggers neither.",
+    "Permits are all requested online; town office details are on our [Harvard page](/service-areas/harvard)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The finished kitchen in our case studies is in Mansfield, roughly 37 miles southeast of Harvard. Its photos show painted shaker doors, an island whose dark stone wraps down both ends, pendant lights over it and tile behind the range."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from propane to induction?",
+   "a": "Yes. It needs a dedicated circuit and enough capacity in the panel; the electrician checks that before the range is ordered."
+  },
+  {
+   "q": "Can the kitchen be opened to the family room?",
+   "a": "Usually, once someone confirms whether the wall is bearing. A bearing wall gets a beam and a building permit."
+  },
+  {
+   "q": "Is a permit required to replace cabinets in place?",
+   "a": "Not for the boxes and tops themselves. Walls, piping or circuits that change are what bring permits in."
+  }
+ ],
+ "sources": "Census ACS 2020-24 B25034, B25040; MassGIS utilities; MA plumbing and gas board rules; Harvard Building Dept.",
+ "derived": {
+  "33": "15+18"
+ }
+}

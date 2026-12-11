@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "stow",
+ "meta": "Door installation in Stow, MA: 49 inches of yearly precipitation, sills and swing on older entries, condo units and the door permit question.",
+ "answer": "Waterfront Construction installs entry and patio doors in Stow, a town that gets about 49 inches of rain and melted snow a year. Doors facing that weather fail first at the sill. Door styles and hardware are covered on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "The sill and the weather",
+   "paragraphs": [
+    "Water that gets past a door usually comes in under it. A new door should sit on a sloped sill pan with its corners sealed, with flashing tied into the house wrap above. Where a porch roof does not shelter the entry, the sweep and the threshold have to stop wind-driven rain on their own.",
+    "In older houses the subfloor under a threshold is often soft from years of small leaks. Cutting the old unit out shows it, and the estimate should price that repair as a separate line in case it is needed."
+   ]
+  },
+  {
+   "heading": "Swing, height and steps",
+   "paragraphs": [
+    "Raising a threshold helps keep water out but can create a trip step inside. The finished floor height, the landing outside and the door swing are worth settling before ordering. A slider or French door onto a deck needs the deck height and the door sill planned together.",
+    "Stow has 144 attached homes and 108 units in three- and four-unit buildings. In those, the association may control door colour and style, so ask before choosing.",
+    "A slider onto a back deck sees the most traffic in the house. Its track, rollers and lock are worth comparing between models, because those parts wear long before the glass does."
+   ]
+  },
+  {
+   "heading": "Permit and lead",
+   "paragraphs": [
+    "The state's table lists a door replacement as maybe needing a permit, so the call belongs to the Building Department. The [Stow page](/service-areas/stow) shows how to apply. Cutting a new opening always needs one. On a pre-1978 house, the lead-safe rules apply once the painted surface disturbed passes the state threshold."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work in our photos",
+  "text": "Doors appear in our Lynnfield exterior remodel, roughly 24 miles east, as one piece of a larger job with an addition, windows and siding. It does not show a stand-alone entry door replacement."
+ },
+ "faqs": [
+  {
+   "q": "Why do door sills rot?",
+   "a": "Water gets under a sill without a pan or with failed caulk; a sloped pan below the new door stops it."
+  },
+  {
+   "q": "Can I add a storm door?",
+   "a": "Yes. On a door in full sun, a vented storm door protects the finish."
+  },
+  {
+   "q": "Who decides if my door needs a permit?",
+   "a": "The Stow Building Department, since the state table leaves it open."
+  }
+ ],
+ "sources": "NOAA normals; ACS B25024; MA building code door table; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "stow",
+ "meta": "Bathroom remodeling in Stow, MA: drains on septic and older lines, venting, waterproofing, newer 2000s baths and plumbing permits.",
+ "answer": "Waterfront Construction remodels bathrooms in Stow, where a quarter of the homes were built in the 2000s and 2010s and many more well before that. A bath from each era has its own weak points, from builder-grade showers to old cast iron. Our [bathroom remodeling page](/services/bathroom-remodeling) explains the full scope.",
+ "sections": [
+  {
+   "heading": "Newer baths",
+   "paragraphs": [
+    "Houses from the 2000s (13% of Stow) and the 2010s (12%) often have fiberglass shower units and builder-grade fans. Remodels there tend to be about finishes and a better shower: tile over a proper waterproof layer, a niche, a larger glass panel.",
+    "Even in a newer house, the fan should be checked to make sure it really vents through the roof or a wall, since some were left blowing into the attic.",
+    "A second-floor bath over a finished room needs extra care with the shower pan, since a slow leak there shows up as a stain on the ceiling below months later."
+   ]
+  },
+  {
+   "heading": "Older baths",
+   "paragraphs": [
+    "In a house built before 1980, opening the walls can show cast iron or galvanized pipe, an old wax ring that has leaked into the subfloor, or no vent near the toilet. Moving a drain or the toilet requires a licensed plumber and a plumbing permit.",
+    "Every receptacle in the room needs GFCI protection, and tiled walls need a membrane or sealed board behind them, since tile and grout alone do not keep water out."
+   ]
+  },
+  {
+   "heading": "Septic and water use",
+   "paragraphs": [
+    "A bath remodel that adds a bedroom elsewhere in the plan can bring in Board of Health review if the house uses a septic system. A plain bath upgrade does not, but low-flow fixtures still ease the load on a tank and field, and a larger soaking tub may be worth checking against the system's size. The [Stow page](/service-areas/stow) lists the permit office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have shown",
+  "text": "Our bathroom case study combines photos from several remodels: tiled walk-in showers, two neo-angle glass enclosures and a tub with a hinged glass screen. No town is published for them, so this is not a Stow job."
+ },
+ "faqs": [
+  {
+   "q": "Can a fiberglass shower be replaced with tile?",
+   "a": "Yes, with a waterproof membrane or board behind the tile and a properly sloped pan."
+  },
+  {
+   "q": "Is a permit needed for a new vanity?",
+   "a": "Not if the drain stays put; moving it needs a plumbing permit."
+  },
+  {
+   "q": "Why check the fan in a newer house?",
+   "a": "Some were never ducted outside, which leads to moisture in the attic."
+  }
+ ],
+ "sources": "ACS B25034; MA plumbing code; NEC 210.8; 310 CMR 15.000.",
+ "derived": {
+  "25": "13+12"
+ }
+}
