@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "leicester",
+ "meta": "Bathroom remodeling in Leicester, MA: small pre-1960 baths, supply lines in cold outside walls, waterproofing and venting done right.",
+ "answer": "Nearly half of Leicester's homes, 47%, were built before 1960, and bathrooms in houses that age tend to be tight and short on ventilation. Waterfront Construction takes on Leicester baths, from tub-to-shower conversions to full gut jobs, about 15 miles west of our base. Tile, glass and fixture choices are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms, older drains",
+   "paragraphs": [
+    "A bath from that period often fits a tub, a toilet and a pedestal sink with little room to spare. Gaining space usually means moving a fixture, and that means new drain piping, done under a permit by a licensed plumber.",
+    "Under the floor, cast-iron or galvanized drain lines may be near the end of their life. With the floor already open, replacing them is far simpler than coming back for them later.",
+    "A tub-to-shower change keeps the footprint and is often the simplest way to gain elbow room. A vanity with drawers in place of the pedestal sink adds storage without taking another square foot of floor."
+   ]
+  },
+  {
+   "heading": "Cold walls and frozen lines",
+   "paragraphs": [
+    "NOAA normals for Leicester show about 4 nights a year at or below zero. A supply line inside an outside wall is the one most likely to freeze on those nights. During a remodel the lines can be moved to an interior wall, or the outside wall insulated behind them, before any tile goes up.",
+    "Heat belongs in the same conversation. A baseboard behind the toilet or under a new vanity may have to shift, and an uninsulated wall behind a tub keeps the water and the person in it cold. With the plaster off, that cavity can be insulated and air-sealed for little extra work."
+   ]
+  },
+  {
+   "heading": "Water and air",
+   "paragraphs": [
+    "Tile and grout let some water through, so a continuous membrane goes on before they do, with seams, corners and the niche sealed; cement board alone is not waterproof. Steam has to leave the building, so the fan gets its own duct through the roof or a wall, and outlets are GFCI-protected throughout. How to reach the town's inspectors is on our [Leicester page](/service-areas/leicester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photos",
+  "text": "The gallery on our site gathers finished showers from more than one Massachusetts house, with tile walls, corner units and frameless glass. We do not publish where those houses are, and none is presented as a Leicester job."
+ },
+ "faqs": [
+  {
+   "q": "Is there room for a shower where the tub stands?",
+   "a": "Usually. The drain moves to suit the new pan, and the valve wall is opened and rebuilt."
+  },
+  {
+   "q": "Do I need a permit just to retile?",
+   "a": "No. Plumbing changes and moved walls need permits; new tile on its own does not."
+  },
+  {
+   "q": "What about a window over the tub?",
+   "a": "It can be if water sits on the sill. A sloped, sealed sill or a vinyl window holds up better."
+  }
+ ],
+ "sources": "ACS B25034; NOAA RCC-ACIS 1991-2020; Mass. plumbing code; NEC 210.8.",
+ "derived": {}
+}

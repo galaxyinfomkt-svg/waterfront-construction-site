@@ -1,0 +1,47 @@
+{
+ "service": "window-replacement",
+ "town": "holliston",
+ "meta": "Replacement windows in Holliston, MA: insert or full-frame in post-war openings, glass choices where 58% heat with gas and 27% with oil, and the lead rule.",
+ "answer": "Most Holliston windows sit in post-war frames, and the town heats largely with gas and oil, which shapes how far the glass is worth upgrading. Waterfront Construction replaces windows here from Northborough, 14 miles northwest; product types are on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Insert or full frame",
+   "paragraphs": [
+    "A replacement can slide into the existing frame as an insert, or the whole unit can come out down to the rough opening. Inserts are less work, but they give up some glass area and depend on the old frame being sound. In a house from the 1950s or 1960s, original wood frames may have soft sills, and the sash balances may already be worn out; a full-frame swap lets the opening be flashed and insulated again. The estimate should say which method goes in which opening, since one house can take both."
+   ]
+  },
+  {
+   "heading": "Glass and the heating fuel",
+   "paragraphs": [
+    "By Census count, 58% of occupied Holliston homes heat with utility gas, 27% with fuel oil and 12% with electricity, and Eversource supplies both the gas and the power. The fuel matters when choosing glass. A house on oil or electric resistance heat has more reason to chase a low U-factor, while a gas-heated house may weigh comfort near the glass and an end to drafts as much as the bill. Either way, ask for the U-factor and solar heat gain of each unit in writing.",
+    "The federal 25C credit no longer applies to windows placed in service after 2025, so any payback has to come from the fuel itself."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Every window replaced in a pre-1978 house falls under the state lead-safe rules, whatever the size of the opening, and roughly seven in ten Holliston homes were built before 1980. Replacement windows also need a building permit; the [Holliston page](/service-areas/holliston) explains how the town takes applications."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have documented",
+  "text": "Window work is documented in our Lynnfield job, 30 miles northeast: black units, three with arched tops, went into a new addition and the existing second floor after both were wrapped. The photos show new openings and replacements on one house, not historic sash repair."
+ },
+ "faqs": [
+  {
+   "q": "Do I have to replace every window at once?",
+   "a": "No. Phasing by side or by floor works; the lead rule and the permit apply to each phase."
+  },
+  {
+   "q": "Is there still a federal tax credit?",
+   "a": "Not for windows put in after December 31, 2025, when the 25C credit ended."
+  },
+  {
+   "q": "What happens to my old storm windows?",
+   "a": "Exterior storms usually come off with the replacement. If the original sash is worth keeping, new storms over it are an alternative worth pricing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utilities; 454 CMR 22.00."
+}

@@ -1,0 +1,54 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "northbridge",
+ "meta": "Kitchen remodeling in Northbridge, MA: what 1940s to 1990s houses hide behind the cabinets, which walls can move, and which trades pull permits.",
+ "answer": "Northbridge kitchens come from every decade, from the 10% of homes built in the 1950s to the 14% built in the 1980s, and each era leaves different wiring and pipe behind the cabinets. Waterfront Construction plans kitchens around that; the process is on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What each decade can leave behind",
+   "paragraphs": [
+    "Houses from the 1940s and 1950s, 15% of Northbridge together, may still have ungrounded two-wire circuits and galvanized supply pipe. Those from the 1960s and 1970s, 9% and 8%, often have one or two outlets for a counter that now holds a toaster, a kettle and a coffee maker.",
+    "The 1980s and 1990s account for 27% of homes. Their wiring and copper are usually serviceable, and the change owners ask about is the plan, since many of them were drawn with a separate, closed kitchen."
+   ]
+  },
+  {
+   "heading": "Which trades sign the paperwork",
+   "paragraphs": [
+    "Fresh cabinets, counters and surfaces go in without a building permit, but taking out or shifting a wall needs one. A relocated sink or gas line is permitted by the licensed plumber or gas fitter, and every new circuit by the licensed electrician.",
+    "In Northbridge all of those applications begin at the Building Department described on our [Northbridge page](/service-areas/northbridge).",
+    "Appliance hookups, such as a gas range line or a dedicated microwave circuit, belong on their own lines too."
+   ]
+  },
+  {
+   "heading": "Before a wall comes out",
+   "paragraphs": [
+    "Find out whether the wall carries joists from the floor above. If it does, a beam and posts down to the foundation take its place, and the estimate should show that structural work as a line of its own, apart from cabinets and finishes.",
+    "Gas ranges also need make-up air thinking once a big hood goes in; a hood that pulls hard in a tight older house can draw air backward through a chimney or flue."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our documented kitchen is in Mansfield, about 24 miles east, with pale shaker doors, an island whose stone top drops to the floor at the end, glass pendants and a gray backsplash. The photos show the finished room, not the wiring or plumbing behind it."
+ },
+ "faqs": [
+  {
+   "q": "Do new cabinets need a permit in Northbridge?",
+   "a": "No. Only structural, plumbing, gas and electrical changes do."
+  },
+  {
+   "q": "Can the sink move to an island?",
+   "a": "Usually, with a drain and vent plan and a plumbing permit."
+  },
+  {
+   "q": "Will the estimate separate each trade?",
+   "a": "Yes. Every part of the job is listed on its own line."
+  }
+ ],
+ "sources": "Census B25034; MA plumbing and wiring permit rules.",
+ "derived": {
+  "15": "5+10",
+  "27": "14+13"
+ }
+}

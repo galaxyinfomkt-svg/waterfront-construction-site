@@ -296,6 +296,16 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Northbridge Building Department, Municipal Inspectional Offices, 1679 Providence Road, inside the new fire station. The department's pages say permit applications and the required authorization forms are picked up at the Building Department office; no online filing system was found.",
+  "permitSource": "https://www.northbridgemass.org/building-department ; https://www.northbridgemass.org/building-department/pages/permit-fees-applications-forms (northbridgemass.org refused the connection on 2026-12-10; read through the search engine copy)",
+  "historicDistrictRule": "Northbridge has one local historic district, the Whitinsville-Downtown Crossroads Historic District (MACRIS), with its own section in the town code (General Bylaws 4-323 on eCode360). Under M.G.L. c.40C exterior changes visible from a public way there need the district commission's approval first. The section text itself could not be opened (eCode360 returned 403).",
+  "historicSource": "MassGIS MHC inventory layer (measured block); https://ecode360.com/NO1101/index (section title only, search copy, 2026-12-10)",
+  "village": "Whitinsville is a village of Northbridge; the Town Clerk's office is at 7 Main Street, Whitinsville.",
+  "villageSource": "Northbridge Town Clerk town meeting document (search copy, 2026-12-10)",
+  "checked": "2026-12-10",
+  "notConfirmed": "What the Whitinsville-Downtown Crossroads commission reviews (paint colour, signs, materials) and the district boundary; whether Northbridge has a demolition delay bylaw. Not used."
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -340,6 +350,9 @@
   "204",
   "278",
   "309",
+  "323",
+  "360",
+  "403",
   "452",
   "507",
   "706",
@@ -347,6 +360,8 @@
   "953",
   "960",
   "1063",
+  "1101",
+  "1679",
   "1775",
   "1944",
   "1973",

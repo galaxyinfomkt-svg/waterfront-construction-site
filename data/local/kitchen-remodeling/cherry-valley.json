@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "cherry-valley",
+ "meta": "Kitchen remodeling in Cherry Valley, MA: working with a 1951-era floor plan, electric cooking, range hoods and plumbing on an old drain.",
+ "answer": "Half the homes in Cherry Valley's ZIP code were standing by 1951, and kitchens from that time were built around one cook, one window and a table. Waterfront Construction remodels kitchens in the village, keeping the footprint or borrowing space from the room next door. What a full project covers is described under [kitchen remodeling](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Draw the room you have first",
+   "paragraphs": [
+    "Before looking at cabinets, sketch the kitchen with its doors, radiators, chimney, window sills and the cellar stair. Houses of that age tend to have at least one of those where you would like a counter. A chimney breast that no longer serves a fireplace may still vent the boiler, so check before planning to remove it.",
+    "Then mark what moves easily and what does not. A radiator can be swapped for a slim panel or a toe-kick heater tied to the same loop. A cellar door can sometimes be re-hung to open the other way. A chimney in use stays, and the cabinets get designed around it."
+   ]
+  },
+  {
+   "heading": "Electric cooking and the panel",
+   "paragraphs": [
+    "Only about 40 of 812 occupied homes in 01611 heat with utility gas, so an electric or induction range is the likely choice for most kitchens here. Both want a heavy dedicated circuit. Add a dishwasher, a microwave, a disposal and countertop outlets, and an older panel may have no free spaces.",
+    "Have an electrician open that panel during the estimate stage. A panel upgrade is easy to schedule at the start and a nuisance to discover after the cabinets are hung. The wiring is done under a separate permit."
+   ]
+  },
+  {
+   "heading": "Air out, water down",
+   "paragraphs": [
+    "A range hood ought to blow outdoors through a short, smooth duct. On an outside wall that is simple; on an interior wall, the route through joists or a cabinet soffit should be on the drawing. A recirculating hood catches grease but leaves the moisture in the house.",
+    "The sink likes to stay near its old drain. Shifting it along the same wall is modest work, while sending it to an island needs a vent as well as a drain, plus a plumber's permit. Wall removal goes to Leicester's building office, listed on the [village page](/service-areas/cherry-valley). New cabinets and counters in the same places need no building permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A completed kitchen for comparison",
+  "text": "Mansfield is 36 miles away and that kitchen has a roomy island, with a counter that runs down the side to the floor, pendants above and gray tile behind white shaker doors. A compact postwar kitchen may have no room for an island, so use the photos to judge finishes and not layout."
+ },
+ "faqs": [
+  {
+   "q": "What if there is no space for an island?",
+   "a": "Try a peninsula, a narrow work table on legs, or one long run with the fridge at the end. Keep at least enough aisle for an oven door and a person."
+  },
+  {
+   "q": "Are the floors likely to be level?",
+   "a": "In a house this age, often not. Cabinets are shimmed to a level line and the toe-kick hides the difference; a serious slope needs a look at the framing below."
+  },
+  {
+   "q": "Should I order cabinets before the walls are open?",
+   "a": "Wait for final measurements. Plaster thickness and pipes found inside a wall can change a run by an inch or more."
+  }
+ ],
+ "sources": "ACS B25035 and B25040, ZCTA 01611; Massachusetts trade permit rules.",
+ "derived": {}
+}

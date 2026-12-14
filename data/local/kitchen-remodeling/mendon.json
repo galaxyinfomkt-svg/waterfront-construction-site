@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "mendon",
+ "meta": "Kitchen remodeling in Mendon, MA: propane or electric ranges, well water at the sink, septic limits and 1980s layouts. Free itemized estimate.",
+ "answer": "A kitchen in Mendon usually runs on well water, drains to its own septic tank and has no gas main at the wall. Waterfront Construction remodels kitchens in Mendon, and those three conditions come up before cabinet doors do; the work itself is outlined on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Cooking without a gas main",
+   "paragraphs": [
+    "Only 5% of homes in town heat with piped gas, while 10% use bottled gas. A house on oil that wants a gas flame will need a propane tank outside, a buried or surface line and a gas fitter's permit. The range must be set up for propane, since the jets differ from those for natural gas.",
+    "Induction skips the tank. It asks for a heavy electrical circuit, which an electrician installs under a separate permit, and it goes quiet in a power cut just as the well pump does. Families who lose power in storms sometimes keep one propane burner for that reason. Decide the fuel first, because it fixes the hood, the wiring and where the range can stand."
+   ]
+  },
+  {
+   "heading": "Sink, well and septic",
+   "paragraphs": [
+    "Have the well water tested before ordering fixtures. Iron stains a white sink and a pale grout; hard water spots dark faucets and shortens the life of a dishwasher. If the result calls for a softener or filter, its pipe connections belong in the plan while the cabinets are out. Ask also where a softener's rinse water will go, as the septic side may have a say.",
+    "A garbage disposal is the appliance to question. Ground food settles in the tank and fills it sooner. A good compost bin in a pull-out drawer does the same duty without the load. Keep grease out of the drain altogether."
+   ]
+  },
+  {
+   "heading": "Opening up the back of the house",
+   "paragraphs": [
+    "The 1980s left Mendon more houses than any other decade, and the usual colonial of that time puts a kitchen and breakfast corner beside a family room one step down. The partial wall and railing between them can go if no load sits on them. The step stays unless you rebuild the floor, so plan the island to keep people clear of its edge.",
+    "Formal dining rooms beside such kitchens are often idle. Taking that wall gives more space than any bump-out, though a bearing wall needs a beam and a building permit. Cabinet and counter swaps on the old layout need neither."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The kitchen in our project gallery",
+  "text": "It is in Mansfield, 18 miles east: white doors with a shaker profile, gray tile, glass pendants and a dark island whose stone runs down the side. It tells you about finish and layout, not about wells, propane or septic."
+ },
+ "faqs": [
+  {
+   "q": "Does a new kitchen trigger a septic inspection?",
+   "a": "Remodeling a kitchen adds no bedroom, which is what Title 5 counts. Confirm with the Board of Health if other rooms change too."
+  },
+  {
+   "q": "What should be done about the well during construction?",
+   "a": "Know where the pump switch is, and flush the lines after plumbing work before drinking."
+  },
+  {
+   "q": "Which office handles the building permit?",
+   "a": "The Building Department on Main Street, online. Hours and telephone are on the [Mendon page](/service-areas/mendon)."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); Town of Mendon information pages, checked 2026-12-14."
+}

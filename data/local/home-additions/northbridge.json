@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "northbridge",
+ "meta": "Home additions in Northbridge, MA: 4,047 detached houses, a $448,600 median value, setbacks, septic review and the state ADU rule.",
+ "answer": "Northbridge has 4,047 detached houses, and a detached house on its own lot is the usual starting point for an addition. Waterfront Construction designs and frames additions and accessory units in Northbridge; the [additions page](/services/home-additions) shows how a project runs.",
+ "sections": [
+  {
+   "heading": "What the lot allows",
+   "paragraphs": [
+    "Zoning setbacks decide where a new wing can sit. Before any drawing, get the plot plan and the zoning district for the lot from the town. A house on a septic system adds another step: a new bedroom goes before the Board of Health under Title 5.",
+    "Slopes, ledge and old stone walls on a lot also steer where a foundation can go, so a site walk comes before the sketch.",
+    "On a street with town sewer the septic question drops away, but the new drain still has to reach the old one with enough fall. Ask early where the building drain leaves the cellar, because a bath planned on the far side of the house may need a longer trench or a pump."
+   ]
+  },
+  {
+   "heading": "Accessory units",
+   "paragraphs": [
+    "Massachusetts has allowed one accessory dwelling unit by right on single-family lots since February 2, 2025. The cap is 900 square feet, or half the floor area of the main house when that is less. A permit and the usual setbacks still apply, and some owners build one over a garage instead of beside the house."
+   ]
+  },
+  {
+   "heading": "Value and matching the house",
+   "paragraphs": [
+    "According to the Census, the median Northbridge home is valued at $448,600. An addition that follows the rooflines, cladding and window pattern of the original reads as one building, and a mismatched wing is hard to undo.",
+    "Heat is the other question. Oil warms about half of Northbridge homes, so an addition means deciding whether the old boiler has spare capacity for new zones or whether the new rooms get a heat pump of their own.",
+    "Northbridge has followed the stretch energy code since 2017, so new walls and windows are designed and tested to it. Permits start at the Building Department described on our [Northbridge page](/service-areas/northbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "In Needham, about 23 miles northeast, we dug along a colonial, poured a foundation and framed a covered porch with its roof across the front of the house. It shows the foundation stage; it is not in Northbridge."
+ },
+ "faqs": [
+  {
+   "q": "Is an ADU allowed on my Northbridge lot?",
+   "a": "On a single-family lot, state law allows one by right within the size cap."
+  },
+  {
+   "q": "Does an extra bedroom on septic need review?",
+   "a": "Yes, by the Board of Health under Title 5."
+  },
+  {
+   "q": "Does every addition need a permit?",
+   "a": "Yes, together with a zoning check."
+  }
+ ],
+ "sources": "Census ACS; DOER list; 310 CMR 15.000; 2025 state ADU law.",
+ "derived": {}
+}

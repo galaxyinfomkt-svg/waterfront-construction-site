@@ -1,0 +1,56 @@
+{
+ "service": "interior-painting",
+ "town": "northbridge",
+ "meta": "Interior painting in Northbridge, MA: about 30% of homes are rented, pre-1978 walls, the 6 sq ft lead threshold per room, and painting occupied rooms.",
+ "answer": "Renters live in about 30% of Northbridge homes, so interior painting here often happens between leases or around people who still live in the unit. Our painters do walls, ceilings and trim in Northbridge; prep steps are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Between leases or with people at home",
+   "paragraphs": [
+    "An empty apartment can be patched, primed and painted in a single pass. In an occupied one, rooms go one at a time, with furniture pulled to the centre and covered, so the household always has a usable bedroom and kitchen.",
+    "For an owner with a rental, the estimate can list each unit or room as its own line, which makes it easier to repaint one apartment now and another at the next turnover."
+   ]
+  },
+  {
+   "heading": "Where lead rules start indoors",
+   "paragraphs": [
+    "In a house older than 1978, paid work that disturbs over 6 square feet of painted surface inside one room is covered by Massachusetts lead-safe practice. Sanding all the trim in a bedroom passes that mark quickly; filling a few nail holes may not.",
+    "Above the threshold, the room is sealed off with plastic, dust is kept down with misting and a HEPA vacuum, and the floor is cleaned before anyone moves back in."
+   ]
+  },
+  {
+   "heading": "Sheen for a rental",
+   "paragraphs": [
+    "Flat paint on ceilings hides patched plaster. Eggshell or satin on walls wipes clean between tenants, and semi-gloss on trim and doors stands up to hands and furniture. Picking one colour per sheen for every unit in a building makes later touch-ups simple.",
+    "Kitchens and baths in a rental deserve their own line on the list. Grease near the stove has to be washed off and dulled before paint will hold, and a bath with a weak fan needs the mildew cleaned and dried out first. Painting over either one only hides it until the next tenant moves in."
+   ]
+  },
+  {
+   "heading": "Plaster and old trim",
+   "paragraphs": [
+    "Plaster walls crack at corners and along the ceiling line. The crack is opened, taped and skimmed before primer, or it shows through the new paint within a season.",
+    "Old oil-based trim needs a bonding primer under latex. The [Northbridge page](/service-areas/northbridge) has more about the town's housing.",
+    "Windows painted shut are worth mentioning at the walk-through. Cutting the paint line frees the sash, but on an older house that cut, and the scraping that follows, counts toward the lead threshold for the room."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint while we still live there?",
+   "a": "Yes, a room at a time, with furniture moved and covered."
+  },
+  {
+   "q": "When does lead-safe work apply indoors?",
+   "a": "In a pre-1978 home, beyond 6 square feet of disturbed paint in a room."
+  },
+  {
+   "q": "Why does old trim need a special primer?",
+   "a": "Latex does not grip old oil paint without a bonding coat."
+  }
+ ],
+ "sources": "Census B25003; 454 CMR 22.00.",
+ "derived": {
+  "30": "100-70"
+ }
+}

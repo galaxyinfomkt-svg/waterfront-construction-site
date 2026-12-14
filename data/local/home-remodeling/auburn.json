@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "auburn",
+ "meta": "Home remodeling in Auburn, MA: lower levels in 1970s and 1980s houses, condo and multi-unit rules, basement bedrooms and layout changes.",
+ "answer": "A quarter of Auburn's homes, 26%, came out of the 1970s and 1980s, a period of split-entry houses, garrison colonials and the first condominiums. Waterfront Construction remodels them, along with the older stock, when the rooms no longer match the people using them. Planning steps are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "The split entry",
+   "paragraphs": [
+    "You open the front door onto a landing and have to choose up or down. Owners who dislike that can rebuild the stair, widen the landing or push the entry out a few feet. The last of those needs new foundation, so price it against simply opening the wall beside the stairs, which brings in light for much less.",
+    "Downstairs, the family room often sits on an uninsulated slab beside a garage. Lay a drainage mat and insulated subfloor, seal the wall shared with the garage, and the same room becomes usable all winter. The garage wall has to keep its fire-resistant drywall, so patches there are not cosmetic."
+   ]
+  },
+  {
+   "heading": "What houses of that age tend to hide",
+   "paragraphs": [
+    "Aluminum branch wiring was sold into the early 1970s. It can be made safe with approved connectors at each device, and an electrician should look before walls are closed. Popcorn ceilings of the period may contain asbestos; a lab test comes before scraping.",
+    "Gray flexible plastic pipe, used for water lines from the late 1970s on, has a history of failing at fittings. If it turns up in a wall you are opening, replace the run and find out how far the rest of it goes."
+   ]
+  },
+  {
+   "heading": "When you share the building",
+   "paragraphs": [
+    "Auburn counts 622 homes in buildings of five or more units and 238 in two-family houses. In a condominium, the pipes inside your wall may serve the unit above. Read the master deed, ask about working hours and water shut-offs, and have the board's consent on paper.",
+    "Two-family owners have another task: keeping the fire separation between units whole when ceilings are opened for wiring or plumbing. Draw it on the plan. Layout changes go to the Building Inspections Division, and our [Auburn page](/service-areas/auburn) has the address."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What makes a basement bedroom legal?",
+   "a": "An escape window or door, enough ceiling height, heat, and smoke and carbon monoxide alarms. The inspector checks each one, so plan the window first."
+  },
+  {
+   "q": "Can a garage become living space?",
+   "a": "Usually. The slab slopes toward the door and has to be leveled and insulated, and zoning may require parking to be replaced elsewhere on the lot."
+  },
+  {
+   "q": "Should I do the whole house or one floor?",
+   "a": "One floor at a time lets you stay home. The whole house at once opens each wall only once. Ask for both to be priced."
+  }
+ ],
+ "sources": "ACS B25034, B25024; IRC R310; auburnma.gov Building Inspections.",
+ "derived": {
+  "26": "14+12"
+ }
+}

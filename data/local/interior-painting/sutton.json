@@ -1,0 +1,54 @@
+{
+ "service": "interior-painting",
+ "town": "sutton",
+ "meta": "Interior painting in Sutton, MA: tall foyers, builder flat paint, nail pops and knots, pre-1978 checks and choosing sheen room by room.",
+ "answer": "Slightly more than half of Sutton's homes, 53%, date from 1980 or later. Houses that new tend to have drywall and factory-primed trim, and their problems differ from those of an old farmhouse. Waterfront Construction paints rooms in both. Coats, sheens and surfaces are covered on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Drywall that has lived through some winters",
+   "paragraphs": [
+    "Framing lumber shrinks after a house is built, and the evidence rises through the paint as round bumps over the fasteners. Hammering them flat does not last. A screw beside each one pulls the board tight again, and then the old nail can be set and filled. Corner bead knocked by furniture needs recutting, and long ceiling joints may want fresh tape.",
+    "Builders frequently sprayed one thin coat of flat. It drinks whatever goes over it, so a primer evens out the surface and keeps the finish color from looking striped in side light."
+   ]
+  },
+  {
+   "heading": "Foyers and stairwells",
+   "paragraphs": [
+    "A two-story entry is the hardest room in the house to paint and the first one visitors see. Reaching the top corner safely takes a platform built over the stair. Change the chandelier bulbs, wash the high window and patch the ceiling while it is up, since nobody wants to build it twice.",
+    "Where the stair wall runs into an upstairs hall with no corner, choose the stopping point of the color before the paint is mixed."
+   ]
+  },
+  {
+   "heading": "The older quarter of town",
+   "paragraphs": [
+    "Close to one home in four, 23%, was standing before 1960. In those rooms, and in any house from before 1978, sanding or scraping over 6 square feet of old paint brings in the state's lead precautions. A test on the window trim tells you which set of rules the estimate must follow.",
+    "Older farmhouses bring two more habits: pine knots that bleed yellow through white paint unless sealed with shellac primer, and wallpaper painted over more than once. Try lifting a seam behind a door before deciding to paint it again."
+   ]
+  },
+  {
+   "heading": "Sheen, rooms and timing",
+   "paragraphs": [
+    "Matte hides waves on a long wall, satin survives a mudroom, and semi-gloss suits doors that get handled daily. Heating season is a good time for indoor work because dry air helps the film cure, as long as rooms stay warm overnight. No building permit applies. For projects where one does, read our [Sutton page](/service-areas/sutton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What causes the bumps on my walls?",
+   "a": "Fasteners working loose as the studs dried. Refasten beside them, then fill and prime."
+  },
+  {
+   "q": "Can dark trim be painted white?",
+   "a": "Yes, after degloss, a stain-sealing primer and a test patch for bleed-through."
+  },
+  {
+   "q": "Do I need a lead test in a 1990s house?",
+   "a": "No. The rule concerns homes built before 1978."
+  }
+ ],
+ "sources": "Census ACS B25034; 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "53": "100-47"
+ }
+}

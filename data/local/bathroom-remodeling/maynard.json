@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "maynard",
+ "meta": "Bathroom remodeling in Maynard, MA: baths fitted into early-1900s houses, worn iron drains, stacked two-family bathrooms, fans and shower waterproofing.",
+ "answer": "State records date 656 Maynard buildings to the first half of the 1900s, and a bathroom in one of them was often fitted in after the fact, in a closet or the corner of a bedroom. Waterfront Construction rebuilds those rooms, beginning with the pipes and the floor. Tile, glass and fixture options are on the [bathroom service page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The floor under the tub",
+   "paragraphs": [
+    "Plumbers of that era cut joists wherever a pipe wanted to go. Once the old floor is up, a notched joist can be doubled or sistered, and the deck stiffened so that grout lines stay whole. Planks move with the seasons, which is why tile glued straight onto them cracks; an uncoupling layer over new plywood separates the two.",
+    "The open floor is also the moment to judge the drains. Cast iron rusts from the inside and galvanized supply narrows until the shower goes weak. Replacing a worn branch now means paying for demolition once."
+   ]
+  },
+  {
+   "heading": "Two baths, one stack",
+   "paragraphs": [
+    "In a two-family, the upper bath usually sits over the lower one so that both drain into the same pipe. Shutting off water for one means shutting it off for both, and a failed shower pan upstairs announces itself on the neighbor's ceiling. A flood test of the new pan, before tile, protects the people below. Moving a toilet or a shower drain away from that shared pipe is licensed plumbing work with its own permit."
+   ]
+  },
+  {
+   "heading": "Steam has to leave the house",
+   "paragraphs": [
+    "A sash window was the original ventilation in many of these rooms, and nobody opens it in January. The replacement is a quiet fan ducted to the outdoors, never into the attic. Outlets in the room must be GFCI protected.",
+    "Where a shower lands on an outside wall, keep the supply lines in an inside wall and insulate behind the membrane. Trim and doors painted before 1978 bring in the lead rule beyond 6 square feet per room. Town filing steps are on the [Maynard overview](/service-areas/maynard)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths from our own gallery",
+  "text": "These pictures show finished work: walk-in showers in tile, corner enclosures in frameless glass and a tub with a swinging glass screen. The towns are unnamed, and we do not claim any of them as Maynard."
+ },
+ "faqs": [
+  {
+   "q": "Is there room for a shower where the tub stands?",
+   "a": "Usually the tub's footprint is enough. A base of the same length reuses the space and limits drain changes."
+  },
+  {
+   "q": "How can I tell if my iron drains are worn out?",
+   "a": "Slow flow, rust streaks and damp joints are signs; a camera inspection settles it before design."
+  },
+  {
+   "q": "Does replacing tile alone need a permit?",
+   "a": "No building permit is needed for tile by itself. Moved drains and moved walls are different."
+  }
+ ],
+ "sources": "MACRIS building dates via MassGIS; Massachusetts plumbing and wiring rules; 454 CMR 22.00.",
+ "derived": {}
+}

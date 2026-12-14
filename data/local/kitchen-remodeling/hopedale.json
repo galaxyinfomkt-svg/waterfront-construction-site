@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hopedale",
+ "meta": "Kitchen remodeling in Hopedale, MA: narrow kitchens in older half-houses, ranges without street gas, and which plans need a permit.",
+ "answer": "The kitchen in an older, narrow Hopedale house can be short of wall: one door to the yard, another to the cellar, and what is left has to hold the cabinets. Waterfront Construction works out the plan on paper before pricing it. Cabinet types, counters and the order of work are on the [kitchen guide](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Finding wall space in a narrow house",
+   "paragraphs": [
+    "Count the openings first. A back kitchen in a pre-1940 house, and 35% of homes here are that old, may lose more space to doors than to appliances. Moving the cellar door to the hall, or turning a swinging door into a cased opening, can free a full run of counter without adding a foot to the building.",
+    "An attached house gets daylight on three sides at most, so upper cabinets that cover a window cost you twice. Open shelves beside the sash, or drawers below in place of uppers, keep the light. A galley with both runs at full depth needs a clear aisle between them, and tape on the floor is a cheap way to test that."
+   ]
+  },
+  {
+   "heading": "The wall you share",
+   "paragraphs": [
+    "Cabinets can hang on a party wall. Pipes, vents and outlets cut into it are another matter, because the wall may be what keeps a fire on one side from reaching the other. Put the sink and range on walls you own outright where the plan allows, and the hood duct gets a short path outdoors too."
+   ]
+  },
+  {
+   "heading": "Cooking without street gas",
+   "paragraphs": [
+    "Only 17% of occupied homes heat with utility gas, so do not assume a line reaches your range. Ask Eversource about service at your address before choosing the appliance. An induction range needs a heavier circuit; a propane one needs a tank outside and a gas fitter.",
+    "Older electrical panels may already be full. Find out at the start, since a new panel changes the budget more than a different countertop does. New circuits, pipe and gas each go in under the permit of the licensed trade, and a wall removal needs a building permit. Cabinets and counters alone need none. The town contact is on the [Hopedale page](/service-areas/hopedale)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Eighteen miles east, in Mansfield",
+  "text": "That finished kitchen has room for an island with stone running down its end, lit by three glass pendants. A back kitchen in a village duplex may never fit one. Look at the cabinet joints and the tile lines, not the floor plan."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen grow into the back porch?",
+   "a": "Possibly. An enclosed porch may lack a proper foundation and insulation, so expect it to be reviewed much as an addition would be."
+  },
+  {
+   "q": "Will a dishwasher fit in an old galley?",
+   "a": "A narrow 18-inch model often does when the full-size one will not. It still needs its own water, drain and power."
+  },
+  {
+   "q": "Should the floor be leveled before cabinets?",
+   "a": "Yes, or the base units shimmed to one line. Stone counters can crack when the boxes beneath them are out of plane."
+  }
+ ],
+ "sources": "Census B25034, B25040; MassGIS gas service layer; Massachusetts trade permit rules.",
+ "derived": {}
+}

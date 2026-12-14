@@ -1,0 +1,50 @@
+{
+ "service": "interior-painting",
+ "town": "milford",
+ "meta": "Interior painting in Milford, MA for rentals and older plaster rooms: turnover planning, sheen, stains and lead thresholds. Free estimate.",
+ "answer": "Roughly 35% of Milford households rent, which makes the repaint between tenants a natural kind of interior job here. Waterfront Construction paints occupied homes and empty apartments in Milford; products, prep and room order are covered on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting between tenants",
+   "paragraphs": [
+    "An empty unit is the easiest one to paint, so walk it on the day the keys come back. List nail holes, door dents, smoke film and grease around the stove, then decide what is wear and what is damage while the evidence is fresh. Smoke and cooking residue need a wash and a sealing primer, or they bleed through new paint as yellow shadows.",
+    "Landlords save trouble by standardizing. One wall color, one trim color and one sheen across every unit mean a half-used can still matches next year, and touch-ups disappear instead of flashing. Write the product, color code and date on the inside of a closet door. Satin on trim and a washable matte or eggshell on walls is a workable pair for hallways that take bicycles and boxes.",
+    "Shared stairs and entries come last. Post the schedule, paint one side of the rail at a time and leave the treads walkable."
+   ]
+  },
+  {
+   "heading": "Rooms with plaster and many coats",
+   "paragraphs": [
+    "A majority of Milford homes, 64%, were built before 1980. In the older ones, wall paint may be thick enough to show alligator cracks. Feather the edges, skim the surface and prime it, because another coat over a cracked film copies the cracks. Plaster that gives when pressed has let go of its lath; washers and screws can pull it back, and a section that crumbles should be cut out and patched with board.",
+    "Hairline cracks over doors return every winter as the frame dries and shrinks. Flexible tape under the compound helps more than extra filler.",
+    "Calcimine, a chalky wash once used on ceilings, makes new paint peel in curtains. Rub a wet finger on a bare spot: if it turns to milk, the ceiling has to be washed down or sealed with the right primer."
+   ]
+  },
+  {
+   "heading": "The lead line inside",
+   "paragraphs": [
+    "State rules start when old paint on more than 6 square feet of one room is disturbed in a home from before 1978. Sanding the trim of a single window wall can reach that. Homes with a young child raise the stakes, and a landlord should learn the paint's status before a family moves in.",
+    "Ask the estimate to separate rooms that will only be washed and rolled from rooms where paint is scraped. The two need different containment and should carry different numbers."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can one color work in north and south rooms?",
+   "a": "It will read cooler to the north. Paint two large sample boards and move them around the apartment during a day before ordering."
+  },
+  {
+   "q": "How soon can a tenant move furniture back?",
+   "a": "Follow the cure time on the can. Dry to the touch is not hard, and a dresser pushed against fresh enamel will stick."
+  },
+  {
+   "q": "Are there Milford rules about interior paint?",
+   "a": "No building permit applies to it. For other town questions see the [Milford page](/service-areas/milford)."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00.",
+ "derived": {
+  "35": "100-65"
+ }
+}

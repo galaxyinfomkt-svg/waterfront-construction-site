@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "cherry-valley",
+ "meta": "Interior painting in Cherry Valley, MA: plaster in older houses, turning over a rental, lead-safe room prep and picking the right primer.",
+ "answer": "About 138 homes in Cherry Valley's ZIP code are rented, 17% of the occupied total, and the rest are lived in by their owners, so interior painting in the village is either a turnover between tenants or a project around daily life. Waterfront Construction can price either one. Sheens and prep levels are explained on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Between tenants",
+   "paragraphs": [
+    "An empty unit is the easiest room to paint well, and the temptation is to rush it. Patch first, then look at the walls with a lamp held flat against the surface, which shows every dent the ceiling light hides. Grease near the stove and old tape marks need cleaning, since no finish sticks to them.",
+    "Keep a record of color, brand and sheen for each unit. Using one wall color across a small building lets a scuffed hallway be touched up without repainting it. Satin on trim and a washable matte or eggshell on walls stand up to the next move-in.",
+    "In rentals built before 1978, landlords have duties of their own under the state lead law, particularly where a young child lives. Ask for that paperwork before painting, as it can change which surfaces get covered and which get replaced."
+   ]
+  },
+  {
+   "heading": "Plaster that has seen a century",
+   "paragraphs": [
+    "Press gently beside a crack. If the plaster moves, it has let go of the lath behind it and wants screws with plaster washers or a patch; paint alone will crack again along the same line. Firm plaster with a web of fine lines can be skim-coated, or lined with a smooth wall fabric and painted.",
+    "Old calcimine is another trap. It is a chalky ceiling wash used in early houses, and modern paint peels off it in curls. Wet a finger and rub: if it comes away white, the ceiling has to be washed or sealed with a primer meant for it."
+   ]
+  },
+  {
+   "heading": "Trim, doors and lead",
+   "paragraphs": [
+    "Older woodwork holds the thickest paint in the room. On a pre-1978 home, paid prep that disturbs more than 6 square feet in a room must follow lead-safe methods, and one door can come close to that by itself. Sanding should be done wet or with a vacuum attached, never with a bare power sander.",
+    "Doors are often better taken off and laid flat. While they are down, the hinge side can be eased so they stop sticking. Painting needs no permit from Leicester. For anything that does, see the [village page](/service-areas/cherry-valley)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay in the house while rooms are painted?",
+   "a": "Usually, if bedrooms are done one at a time and aired out. During lead-safe prep, children and pets should stay away from the work area until it has been cleaned."
+  },
+  {
+   "q": "Why did the last paint job peel in the bathroom?",
+   "a": "Steam, a glossy old coat, or both. Wash, sand until dull, prime, and get the fan working before the finish coat."
+  },
+  {
+   "q": "Does dark paint over light need more coats?",
+   "a": "Deep colors cover better over a tinted primer. Budget for it, since skipping that step tends to add a third finish coat."
+  }
+ ],
+ "sources": "ACS B25003, ZCTA 01611; 454 CMR 22.00; Massachusetts lead law for rentals.",
+ "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "holliston",
+ "meta": "Interior painting in Holliston, MA: lead rules room by room in pre-1978 homes, plaster and drywall prep, and painting around a household or tenants.",
+ "answer": "Inside a Holliston home, the paint job is shaped by the age of the walls and by who is living there while it happens. Waterfront Construction paints interiors in Holliston from Northborough, 14 miles away, and the [interior painting page](/services/interior-painting) explains prep, products and the order of work.",
+ "sections": [
+  {
+   "heading": "The room-by-room lead rule",
+   "paragraphs": [
+    "Massachusetts applies its lead-safe rules to interior work in a pre-1978 home once more than 6 square feet of painted surface is disturbed in a room. Scraping a peeling ceiling or sanding a whole stair rail passes that mark quickly; washing and repainting sound walls may not. In a Holliston house from the 1950s or 1960s, the oldest paint tends to sit on original trim, doors and window stools rather than on walls that have been recoated many times since."
+   ]
+  },
+  {
+   "heading": "Plaster and drywall",
+   "paragraphs": [
+    "Older homes may have plaster on lath; post-war houses may have early drywall or a thin plaster skim over gypsum board. Plaster cracks along the lath and at corners and is repaired with setting compound and mesh before paint; drywall shows nail pops and taped seams. Ceilings and trim deserve their own lines in the estimate.",
+    "Stairwells, high ceilings over a split-level entry and closets add time that a simple wall count misses. Colour changes from dark to light need an extra coat, and stained wood trim that is being painted for the first time needs a bonding primer first, so both should be named in writing before work starts.",
+    "Glossy paneling and kitchen enamel from those decades need scuffing or a bonding coat too, or the new finish peels off in sheets at the first bump."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "The Census counts 87% of occupied Holliston homes as owner-occupied, so interior painting here mostly happens in a house where people live. That means moving furniture room by room, covering floors and keeping bedrooms usable each night. In the 13% that are rented, tenants stay in the rooms while work goes on, and the schedule has to be set with them. The [Holliston page](/service-areas/holliston) has more on the town."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need to empty the room?",
+   "a": "Large furniture can be moved to the middle and covered; small items, pictures and curtains should come out."
+  },
+  {
+   "q": "Should ceilings be painted too?",
+   "a": "Ceilings yellow and crack over time. Painting them with the walls keeps the room even, and they are priced as a separate line."
+  },
+  {
+   "q": "Is a permit needed for interior painting?",
+   "a": "No. Painting needs no building permit under the state building code."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "13": "100-87"
+ }
+}

@@ -290,6 +290,16 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Town of Milford Building & Inspections: the Building Commissioner is also the Zoning Officer, office phone (508) 634-2313; separate contacts for the gas/plumbing inspector and the wiring inspector. The town page links to an online permitting system. Office address, room and portal vendor appear only on third-party sites: not used.",
+  "permitSource": "https://www.milfordma.gov/node/22 (search-engine copy; site refused the connection)",
+  "sewer": "The town has a Sewer Department that owns and operates its own waste water plant; treatment began in 1906 with a slow sand filtration plant to protect the Charles River. This does not prove that every house is connected.",
+  "sewerSource": "https://www.milfordma.gov/node/42 (search-engine copy)",
+  "historicNote": "Prospect Heights Historic District (around Prospect Heights, Prospect and Water Streets), listed on the National Register in 1990: company housing planned for Draper Corporation workers, built 1903 to 1913; most of the houses are brick.",
+  "historicSource": "https://npgallery.nps.gov/AssetDetail/NRIS/90001344 ; Cornell University Library archive item (search-engine copies)",
+  "notConfirmed": "Office address, portal vendor, demolition delay bylaw, local wetlands bylaw, local ADU zoning text, share of homes on sewer.",
+  "checked": "2026-12-14"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -309,6 +319,7 @@
   "16",
   "17",
   "18",
+  "22",
   "23",
   "26",
   "27",
@@ -316,6 +327,7 @@
   "35",
   "37",
   "40",
+  "42",
   "46",
   "48",
   "50",
@@ -333,7 +345,9 @@
   "259",
   "401",
   "428",
+  "508",
   "548",
+  "634",
   "780",
   "1005",
   "1161",
@@ -341,11 +355,16 @@
   "1409",
   "1628",
   "1722",
+  "1903",
+  "1906",
+  "1913",
   "1971",
+  "1990",
   "1991",
   "2020",
   "2024",
   "2026",
+  "2313",
   "3921",
   "5403",
   "6454",
@@ -357,6 +376,7 @@
   "25035",
   "25040",
   "301.2",
-  "476700"
+  "476700",
+  "90001344"
  ]
 }

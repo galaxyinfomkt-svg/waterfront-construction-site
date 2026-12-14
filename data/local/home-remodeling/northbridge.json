@@ -1,0 +1,51 @@
+{
+ "service": "home-remodeling",
+ "town": "northbridge",
+ "meta": "Home remodeling in Northbridge, MA: layout changes in mill-era and multi-unit buildings, hidden structure, basement bedrooms and trade permits.",
+ "answer": "Northbridge has 960 homes in buildings of five or more units, and National Register districts of former mill housing at Linwood and Rockdale. Waterfront Construction handles layout changes in those buildings and in single-family homes; see the [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Older multi-unit buildings",
+   "paragraphs": [
+    "The Register lists the Linwood Historic District and the Rockdale Common Housing District in Northbridge. In buildings of that kind, a partition that looks light may hold up the floor above, and the wall between two households may be a required fire separation.",
+    "Both need to be confirmed before anything is cut. Opening a ceiling bay or a small patch of plaster first lets the framing be seen instead of guessed, and the estimate can then show structure as its own line.",
+    "When a floor is opened in a two- or three-family, the ceiling below may be the rated separation between households, and the patch has to restore it with the right board and seams."
+   ]
+  },
+  {
+   "heading": "Basement rooms",
+   "paragraphs": [
+    "A bedroom in the basement must have an emergency escape opening under IRC R310, a window or door big enough to climb out through. Ceiling height, dampness and the spot where the boiler and oil tank stand shape how the rest of the space is laid out.",
+    "A dehumidifier and a sump check come before framing, because a finished wall hides the first signs of water.",
+    "Houses built since 1980, 45% of Northbridge's total, may have engineered joists or roof trusses. Those cannot be notched or cut for a new opening or stair without an engineer's design.",
+    "Where an old stone or block foundation stays damp, keep the new wall framing off the masonry and use insulation that moisture cannot ruin. A drawing that marks the boiler, the oil tank, the electrical panel and the cleanouts, with clear access to each, keeps the finished room from boxing in something that will need service."
+   ]
+  },
+  {
+   "heading": "Who signs off",
+   "paragraphs": [
+    "Reworking the layout or moving walls calls for a building permit, and plumbing, gas and wiring each get a separate permit from the licensed trade. In a condominium, the association also has a say on structural and shared-wall work.",
+    "The [Northbridge page](/service-areas/northbridge) explains where applications are picked up."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take out a wall inside my condo?",
+   "a": "Only with the association's consent and a permit, after the framing is checked."
+  },
+  {
+   "q": "What does a legal basement bedroom need?",
+   "a": "An escape opening under IRC R310, plus the usual permits."
+  },
+  {
+   "q": "Who pulls the plumbing and wiring permits?",
+   "a": "Each licensed trade pulls its own."
+  }
+ ],
+ "sources": "Census B25024; MHC; IRC R310.",
+ "derived": {
+  "45": "14+13+10+7+1"
+ }
+}

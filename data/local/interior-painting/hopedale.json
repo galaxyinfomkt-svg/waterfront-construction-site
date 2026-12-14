@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "hopedale",
+ "meta": "Interior painting in Hopedale, MA: tall stairwells, plaster in mill-era houses, 1980s textured ceilings and lead-safe prep room by room.",
+ "answer": "Two kinds of room come up when you plan interior painting in Hopedale: plaster ones from before 1940, and drywall ones from the 1980s building years. They fail in different ways and need different prep. Waterfront Construction paints both, and the steps are written out on the [interior painting guide](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster rooms",
+   "paragraphs": [
+    "Run a hand over the wall before choosing a color. Plaster that moves under light pressure has let go of its lath, and paint will not hold it; washers and screws pull it back, then the spot is skimmed. Sound plaster with a fine web of cracks takes a fiberglass mesh or a lining paper, which lasts longer than filling line by line.",
+    "Calcimine is worth a test on old ceilings. Wet a patch and rub it: if a white paste comes off, that chalky old coating has to be washed away or sealed with the right primer, or the new paint will come down in sheets.",
+    "Stairwells in narrow houses are tall and tight. They need a plank and ladder setup, so price them by themselves and not as part of the hall."
+   ]
+  },
+  {
+   "heading": "Drywall rooms from the eighties",
+   "paragraphs": [
+    "Here the trouble is nail pops and taped seams that have lifted. Each pop is reset with a screw beside it and patched twice. Textured ceilings were popular then, and they stain around fans and leaks. Rolling water-based paint straight on can loosen the texture, so a solvent-based sealer goes first. If the age or make-up of the texture is in doubt, have it tested before anyone scrapes it."
+   ]
+  },
+  {
+   "heading": "Dust, lead and daily life",
+   "paragraphs": [
+    "Eight in ten occupied homes here are lived in by the owner, so plan on sleeping in the house while the work goes on. Pick a room that stays untouched as the place to retreat to, and finish bedrooms early in the day so they can air out by night.",
+    "In pre-1978 rooms, the state's lead-safe method begins once over 6 square feet of old paint in that room will be disturbed. Window sashes and stair parts reach that quickly. Keep children and pets out until cleanup is done. No permit is required for paint alone; for anything bigger, see the [Hopedale page](/service-areas/hopedale)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the ceiling or the walls come first?",
+   "a": "Ceilings, then walls, then trim. Drips fall on surfaces that still have a coat to come."
+  },
+  {
+   "q": "Can stained woodwork be left as it is?",
+   "a": "Yes. Clean it, touch up the finish and mask it well. Once painted, it is slow work to bring back."
+  },
+  {
+   "q": "What paint suits a narrow, dark hall?",
+   "a": "A light color in a soft sheen reflects what daylight there is. High gloss shows each ripple in the plaster."
+  }
+ ],
+ "sources": "Census B25034, B25003; 454 CMR 22.00.",
+ "derived": {}
+}

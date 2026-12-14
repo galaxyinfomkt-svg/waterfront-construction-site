@@ -1,0 +1,53 @@
+{
+ "service": "home-remodeling",
+ "town": "sutton",
+ "meta": "Home remodeling in Sutton, MA: opening closed-off colonials, finishing basements, unused formal rooms, first-floor suites and phased work.",
+ "answer": "In a newer house the trouble is often arrangement more than size, and 39% of Sutton's homes date from the 1980s and 2000s, decades fond of formal dining rooms, two-story foyers and long unfinished basements. Waterfront Construction reworks layouts like these within the existing walls, and the scope is outlined on the [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Giving unused rooms a job",
+   "paragraphs": [
+    "List the rooms nobody entered last week. A front parlor can become an office with a door that shuts, and a dining room next to a half bath can turn into a first-floor bedroom suite for a parent or for later life. Keeping new plumbing near existing pipes holds that plan together.",
+    "Closing a two-story foyer to gain floor above looks easy on paper. It needs joists hung from walls that were never framed to receive them, and it darkens the hall, so price it against a simpler use of the rooms you have."
+   ]
+  },
+  {
+   "heading": "What holds up a colonial",
+   "paragraphs": [
+    "The line of posts in the cellar tells you where the house carries its weight. The wall above it, usually running parallel to the street, is the one that cannot leave without a beam. Roofs framed with factory trusses are a different case: no member of a truss may be cut to raise a ceiling unless an engineer redesigns it. Find out which kind of roof you have before falling for a vaulted room."
+   ]
+  },
+  {
+   "heading": "Making the basement livable",
+   "paragraphs": [
+    "Poured walls from recent decades are easier to finish than old stone, yet they still sweat in July. Rigid foam against the concrete, a pressure-treated sole plate and a thermal break under the floor control that. Allow for the furnace's need of air and leave access to shutoffs and the panel.",
+    "An oil tank in the cellar takes up a corner and needs clearance around its fittings. Plan the room around it or price a move. Sleeping space downstairs calls for an escape window or a walk-out door, a point where a sloping lot helps."
+   ]
+  },
+  {
+   "heading": "Staying put during the work",
+   "paragraphs": [
+    "Nine in ten occupied homes here belong to the people living in them, so a layout job is usually planned around a household. A temporary sink, a dust wall with a zipper and one clear route to a bathroom should be in the written plan. Structural changes need a permit; the [Sutton page](/service-areas/sutton) tells you how the town receives it. Painted walls older than 1978 add lead precautions."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can my cathedral ceiling idea work with trusses?",
+   "a": "Not by cutting them. An engineer can design a change, or the attic floor stays where it is."
+  },
+  {
+   "q": "Is it cheaper to remodel in phases?",
+   "a": "Phases spread the spending but repeat setup and cleanup. Group the work by plumbing wall to limit that."
+  },
+  {
+   "q": "Does a finished basement need a permit?",
+   "a": "Framing, wiring and any bedroom do. Ask before covering the walls."
+  }
+ ],
+ "sources": "ACS B25034, B25003; IRC R310; 454 CMR 22.00.",
+ "derived": {
+  "39": "22+17"
+ }
+}

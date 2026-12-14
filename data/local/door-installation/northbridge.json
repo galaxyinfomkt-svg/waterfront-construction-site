@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "northbridge",
+ "meta": "Door installation in Northbridge, MA: 953 attached homes, 29 days a year that stay below freezing, sill pans, thresholds and the permit question.",
+ "answer": "Northbridge has 953 attached homes, townhouse-style units whose front doors often open straight onto a shared walk. Waterfront Construction hangs entry and patio doors in those and in detached houses; styles and hardware are on the [door page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Doors in attached units",
+   "paragraphs": [
+    "In an attached row the entry is framed between neighbors' walls, with little room to widen it. A prehung replacement has to fit the rough opening already there, and the threshold must sit at a height that clears the landing without creating a trip step.",
+    "If a condominium association runs the building, its rules on door style and color come before anything is ordered. Bring the association's written approval to the measuring visit so the order can match it.",
+    "Shared walls also limit where a storm door closer and latch can mount, so the measuring visit looks at the trim on both sides of the opening."
+   ]
+  },
+  {
+   "heading": "Cold sills and exposure",
+   "paragraphs": [
+    "NOAA normals give Northbridge 29 days a year that never get above freezing, and about 5 nights at or below zero. A sloped pan under the threshold and an adjustable sweep keep meltwater and drafts out of the subfloor.",
+    "An entry facing the open yard gains more from an overhang or storm door than one tucked under a porch roof. A patio slider on a deck sees the same weather, and its track drains only if the sill is set level and slightly proud of the deck boards."
+   ]
+  },
+  {
+   "heading": "Permits and old trim",
+   "paragraphs": [
+    "Whether a straight door swap needs a building permit is up to the local building official, so ask the department listed on our [Northbridge page](/service-areas/northbridge). On a house older than 1978, the lead-safe rules reach a door job only when it disturbs more paint than the state thresholds, which is why trim is pried off carefully and not torn."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "An entry we documented",
+  "text": "The Lynnfield exterior remodel, about 41 miles northeast, included a new front porch and entry along with cladding and windows. It does not show an attached unit or a Northbridge permit."
+ },
+ "faqs": [
+  {
+   "q": "Does Northbridge want a permit for an entry door swap?",
+   "a": "Ask the Building Department. The state leaves that call to the local official."
+  },
+  {
+   "q": "Can a townhouse get a wider front door?",
+   "a": "Only if the wall can take a new header, which is structural work with its own permit."
+  },
+  {
+   "q": "What keeps water from getting under the sill?",
+   "a": "A sloped pan sealed to the subfloor and lapped by the house wrap."
+  }
+ ],
+ "sources": "Census B25024; NOAA RCC-ACIS normals; 454 CMR 22.00.",
+ "derived": {}
+}

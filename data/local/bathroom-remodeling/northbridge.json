@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "northbridge",
+ "meta": "Bathroom remodeling in Northbridge, MA: 39% of homes predate 1960, small baths over old drains, fans ducted outdoors and GFCI outlets.",
+ "answer": "About 39% of Northbridge homes were built before 1960, when baths were small and drains ran in cast iron or galvanized steel. Our crew rebuilds bathrooms in Northbridge with that in view; the full scope is on the [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Old drains under the floor",
+   "paragraphs": [
+    "Pull up the floor in a bath from before 1960 and you may find a cast-iron stack and galvanized branches whose insides have closed up with scale. Replacing them while the joists are exposed costs far less than reopening a finished floor.",
+    "Relocating a toilet, shower or vanity drain takes a plumbing permit, and only a licensed plumber can pull it. Ask for pipe work to be priced apart from tile and fixtures. In a two-family, the same stack may carry the upstairs unit, so its water shutdowns need a schedule both households know."
+   ]
+  },
+  {
+   "heading": "Getting space out of a small room",
+   "paragraphs": [
+    "Older Northbridge baths were laid out tight. A shower with no curb, or a tub behind one fixed glass screen, leaves more open floor. Retiling needs no building permit; pushing a partition into a closet for extra room does.",
+    "A pocket door or a vanity hung off the wall also returns the inches that a swinging door and a floor cabinet use up.",
+    "Floors in a house that age can sag between joists. Large tile cracks on a floor that flexes, so the subfloor is checked for bounce and leveled first, or a small mosaic is chosen that tolerates a little more movement. Either way, have the floor preparation written down as its own item in the estimate, next to the tile."
+   ]
+  },
+  {
+   "heading": "Venting and waterproofing",
+   "paragraphs": [
+    "Duct the fan to a wall or roof cap outdoors; an attic is the wrong place for wet air. Each receptacle in the room must be GFCI-protected. Under tile, a sheet or liquid membrane across the shower walls and pan holds moisture back from framing that went up before 1960.",
+    "Where to file and whom to call are on our [Northbridge page](/service-areas/northbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths we documented",
+  "text": "Our bathroom case study pulls together pictures of finished showers: walk-ins tiled to the ceiling, corner glass enclosures and a tub with a glass panel on hinges. We have not published which towns they are in, so none of it is evidence about a Northbridge house."
+ },
+ "faqs": [
+  {
+   "q": "Can I retile without a permit?",
+   "a": "Yes. Moving drains or walls is what triggers one."
+  },
+  {
+   "q": "Where should the bath fan exhaust?",
+   "a": "Outside the house, through its own cap."
+  },
+  {
+   "q": "Can an old tub be replaced with a walk-in shower?",
+   "a": "Yes, if the drain can be moved or resized under a plumbing permit."
+  }
+ ],
+ "sources": "Census B25034; MA plumbing code; NEC GFCI rule.",
+ "derived": {}
+}

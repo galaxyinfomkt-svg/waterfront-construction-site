@@ -1,0 +1,48 @@
+{
+ "service": "exterior-painting",
+ "town": "northbridge",
+ "meta": "Exterior painting in Northbridge, MA: 452 inventoried historic buildings, Greek Revival and Queen Anne trim, the Whitinsville local district, lead rules.",
+ "answer": "Northbridge has 452 buildings in the state historic inventory, many carrying trim that makes repainting slow, careful work. Waterfront Construction scrapes, primes and repaints exterior wood and trim in Northbridge; the steps are on our [painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Two styles, two kinds of prep",
+   "paragraphs": [
+    "Greek Revival leads the town's inventory with 76 entries and Queen Anne follows with 58. Greek Revival houses have wide flat corner boards, cornice returns and pilasters, where failing paint shows up as long cracks running with the grain. Those flat boards also show every lap mark, so they are finished one full board at a time.",
+    "Queen Anne houses add brackets, turned spindles and patterned shingles in the gables. Those surfaces need hand scraping and a lot of brush work, and a spray rig saves little on them. A lift or staging that reaches the gable peaks belongs in the price."
+   ]
+  },
+  {
+   "heading": "Lead in the old coats",
+   "paragraphs": [
+    "The inventory puts 204 Northbridge buildings in the 1800s, and paint on a house that old is assumed to contain lead. When paid work disturbs more than 20 square feet of painted exterior, Massachusetts rules decide how scraping, containment and cleanup happen, from ground sheeting to the final wipe-down. No building permit is required for painting itself.",
+    "Bare wood exposed by scraping gets primed the same day it is opened up, before dew or rain can raise the grain.",
+    "The inventory also holds 11 Federal and 7 Italianate buildings, with fanlights, thin muntins and deep bracketed eaves that call for small brushes and patience. Caulk goes only where water would get in, and never along the bottom edge of clapboard, which has to drain."
+   ]
+  },
+  {
+   "heading": "The Whitinsville-Downtown Crossroads district",
+   "paragraphs": [
+    "Northbridge's one local historic district is the Whitinsville-Downtown Crossroads Historic District. Some Massachusetts district commissions review paint colour and many do not, so an owner inside it should ask before choosing colours.",
+    "The town offices are listed on our [Northbridge page](/service-areas/northbridge). The four National Register districts in town add no colour review of their own.",
+    "Outside the district, an owner who wants a period scheme can look up the house in the state inventory by street address first. An entry may record the style and a construction date, and both help in choosing which boards were meant to stand out from the body color."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Will the Whitinsville district review my paint colours?",
+   "a": "Possibly. Ask the district commission whether colour is on its list."
+  },
+  {
+   "q": "Does Northbridge issue permits for house painting?",
+   "a": "No. The state building code does not call for one."
+  },
+  {
+   "q": "What happens to the old lead paint?",
+   "a": "It is scraped under containment, collected and cleaned up under the state rules."
+  }
+ ],
+ "sources": "MHC inventory via MassGIS; 454 CMR 22.00; c.40C.",
+ "derived": {}
+}

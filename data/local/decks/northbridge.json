@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "northbridge",
+ "meta": "Decks in Northbridge, MA: about 137 frost nights a year, a 40 psf ground snow load, footings below frost and the permit for attached decks.",
+ "answer": "A deck in Northbridge goes through about 137 frost nights a year, according to NOAA's 1991-2020 averages for the town centre. Footings must start under the frost line or the posts heave. Our crew builds decks here; framing and board options are laid out on the [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "Across those three decades the yearly count swung from 119 to 156 frost nights. Each freeze tugs at a shallow footing, and a post that climbs a little every winter racks the railing and opens the joint at the house. Poured piers or helical piles set below frost depth, and looked at by the inspector before they are buried, stay where they are put.",
+    "Precast blocks resting on the lawn are sold for decks too, but they sit on top of the frozen layer and move with it."
+   ]
+  },
+  {
+   "heading": "Snow load and the house connection",
+   "paragraphs": [
+    "The state code gives Northbridge a ground snow load of 40 pounds per square foot. Joists, beams and the ledger board are sized for that, plus the drift that piles up where a roof sheds onto the boards.",
+    "Northbridge also averages about 49 inches of precipitation a year. Flashing tucked behind the cladding above the ledger, and butyl tape along the tops of the joists, keep that water from soaking into the rim of the house."
+   ]
+  },
+  {
+   "heading": "Permit and wet yards",
+   "paragraphs": [
+    "Any deck fastened to the house needs a permit. In Northbridge the application is collected at the Building Department described on our [Northbridge page](/service-areas/northbridge). Within 100 feet of a wetland, pond or stream, the Conservation Commission may want to review the plan before digging.",
+    "Guard height, baluster spacing and a stair rail you can grip are checked at the final visit, so they belong on the drawing.",
+    "Ask for the footing layout and joist sizes to be written into the estimate, so the permit drawing and the price describe the same deck."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "One documented deck surrounds an above-ground pool in Salem, NH, about 50 miles northeast, framed in treated lumber with a contrasting border board and white rails. Being out of state, it shows nothing about Northbridge soil or permits."
+ },
+ "faqs": [
+  {
+   "q": "How far down do deck footings go here?",
+   "a": "Below the frost line, and the holes are inspected before concrete."
+  },
+  {
+   "q": "Does a low platform deck need a permit?",
+   "a": "Size and height decide it. Ask the Building Department."
+  },
+  {
+   "q": "Can a new deck hang off an old porch?",
+   "a": "Only if that framing can carry it; otherwise it stands on its own posts."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS; 780 CMR snow table; 310 CMR 10.02.",
+ "derived": {}
+}

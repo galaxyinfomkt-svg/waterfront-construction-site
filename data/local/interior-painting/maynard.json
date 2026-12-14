@@ -1,0 +1,52 @@
+{
+ "service": "interior-painting",
+ "town": "maynard",
+ "meta": "Interior painting in Maynard, MA: cracked plaster, stained ceilings over old chimneys, lead dust in pre-1978 rooms, and stairs shared by two households.",
+ "answer": "Old plaster sets the pace of an interior paint job in Maynard, where 44% of the housing went up before 1960. The color goes on last; washing, crack repair and priming decide how long it looks right. Waterfront Construction describes its painting service on the [interior page](/services/interior-painting), and this one covers what Maynard's houses add to it.",
+ "sections": [
+  {
+   "heading": "Reading a plaster wall before it is painted",
+   "paragraphs": [
+    "Plaster fails in different ways, and each has its own cure. A hairline that follows the lath can be opened slightly, bedded with mesh and skimmed. A patch that flexes under your palm has let go of its backing and needs plaster washers or a new piece of board. A brown ring points to a leak, past or present, and paint over it only hides the evidence until the next storm.",
+    "Walk the rooms with whoever is pricing them and mark every soft spot with painter's tape. The marked areas become a repair line in the quote, separate from coats and color."
+   ]
+  },
+  {
+   "heading": "Soot, stains and stove rooms",
+   "paragraphs": [
+    "Census heating counts find 144 Maynard homes warmed by wood and another 920 by oil. Smoke film and burner soot settle high on walls and around registers, and latex will not grip them. Those rooms call for a degreasing wash and a stain-blocking primer before anything decorative. Yellowed ceilings above a stove or an old chimney breast get the same treatment."
+   ]
+  },
+  {
+   "heading": "Lead on the woodwork",
+   "paragraphs": [
+    "Casings, stair parts and doors in a Maynard house of this age may hold layer upon layer of old enamel. Massachusetts sets the trigger for lead-safe interior work at 6 square feet of disturbed paint in any one room of a pre-1978 home, so planing two sticking doors could reach it. A scope that chemically strips or encapsulates trim, instead of sanding it dry, makes far less dust."
+   ]
+  },
+  {
+   "heading": "Hallways that belong to two households",
+   "paragraphs": [
+    "Renters live in 25% of the occupied homes here. In a converted house the front stair usually serves both floors, which means wet railings and fumes reach everyone. Low-odor products, one side of the stair at a time and a note on each door solve most of that. The [Maynard overview](/service-areas/maynard) shows how many of the town's homes sit in small multi-family buildings."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Why do the same cracks return after every repaint?",
+   "a": "Filler alone cannot bridge plaster that still moves. Mesh, or refastening the loose section, has to come first."
+  },
+  {
+   "q": "Will a water stain bleed through new paint?",
+   "a": "Yes, unless the leak is fixed and the mark is sealed with a stain-blocking primer."
+  },
+  {
+   "q": "Does Maynard ask for a permit to paint rooms?",
+   "a": "No. Painting sits outside the state building permit rules."
+  }
+ ],
+ "sources": "Census ACS tables B25003, B25034 and B25040; state lead rule 454 CMR 22.00.",
+ "derived": {
+  "25": "100-75"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "leicester",
+ "meta": "Home remodeling in Leicester, MA: reworking 1970s floor plans, basement bedrooms, and units in two- to four-family buildings.",
+ "answer": "Leicester built 14% of its housing in the 1970s, so a good share of remodeling here means reworking a raised ranch or split-level for the way a family lives now. Waterfront Construction handles layout changes, finished basements and whole-floor renovations in Leicester, roughly 15 miles west of us. The remodeling process is laid out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening a 1970s floor plan",
+   "paragraphs": [
+    "Houses from that decade divide living space into small rooms, often with a bearing wall down the middle. Removing or shortening that wall takes a beam sized for the load above, posts carried down to footings and a building permit.",
+    "Ducts, plumbing vents and wiring tend to run inside that wall and have to be rerouted before it comes out. The estimate should show that rerouting as its own item.",
+    "On a split-level, each half flight of stairs also lands at a wall that someone will want gone. Before that happens, find out which way the floor joists run on both levels, since the two floors rarely line up and the wall between them may carry one of the two."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Raised ranches and split-levels put half a story below grade. Turning that space into a bedroom requires an emergency escape opening, either an egress window large enough to climb through or a door to the outside.",
+    "Moisture comes first. A basement that takes water in spring should be drained and sealed before framing or drywall goes in.",
+    "Headroom is worth measuring before anything else is drawn. Beams, ducts and the main drain hang below the joists, and routing a soffit around them decides where the full-height part of the room can be."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "About 8% of Leicester's homes sit in buildings of two to four units, and 241 more are in buildings of five or more. Remodeling one unit can touch fire separation, shared plumbing stacks and exits used by the neighbors, so the scope goes to the building office early. Where to file in town is on our [Leicester page](/service-areas/leicester)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need an architect?",
+   "a": "For moving walls, a stamped beam calculation or framing plan is often enough. Ask the building office what it wants for your job."
+  },
+  {
+   "q": "Can we live in the house during the work?",
+   "a": "Usually, if the work is phased so one bath and a place to cook stay usable."
+  },
+  {
+   "q": "What should the estimate leave room for?",
+   "a": "An allowance for whatever the walls hide, priced item by item once it is uncovered."
+  }
+ ],
+ "sources": "ACS B25034, B25024; IRC R310; Mass. building code.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "auburn",
+ "meta": "Kitchen remodeling in Auburn, MA: opening a 1960s kitchen, choosing gas or induction, and the separate permits the town asks for.",
+ "answer": "The middle of Auburn's housing stock was built in 1963, when a kitchen was a separate room with one door to the dining room and a light in the center of the ceiling. Waterfront Construction remodels kitchens like that, and older and newer ones. Scope, cabinets and steps are described at [kitchen remodeling](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The wall between kitchen and dining room",
+   "paragraphs": [
+    "This is the change most plans begin with. In a ranch, the wall that runs the length of the house is the one to suspect of carrying the roof or ceiling; one that runs across it may be carrying nothing. Look in the attic to see where joists overlap before assuming either.",
+    "There are choices short of full removal. A wide cased opening leaves a short stretch of wall on each side for switches and cabinet ends. A pass-through at counter height keeps the base cabinets. If the wall goes altogether, the beam can hang below the ceiling or sit up inside it, and the hidden version costs more because every joist has to be cut and hung.",
+    "Plan the floor at the same time. Once a wall is gone there is a bare strip where it stood, and two floors that may not be the same height."
+   ]
+  },
+  {
+   "heading": "Gas, or not",
+   "paragraphs": [
+    "Eversource is the gas utility in Auburn, yet only 1,124 homes, 16% of those occupied, heat with it. If there is no gas meter on your house, find out whether a main runs along your street before choosing a gas range. Propane is the fallback, and induction avoids the subject.",
+    "Induction also leaves the room cooler and the hood smaller. It does need a heavy circuit, so the panel is checked first."
+   ]
+  },
+  {
+   "heading": "Several permits for one room",
+   "paragraphs": [
+    "Auburn issues the building permit and, separately, gas, plumbing and wiring permits, each applied for by the trade doing that work. Ask for a list that names who files each one and when the rough inspection happens, since nothing gets covered until then. The office and portal are on our [Auburn page](/service-areas/auburn).",
+    "Replacing cabinets and counters where they stand calls for no building permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen from our files",
+  "text": "The Mansfield remodel, 34 miles east, is the one finished kitchen with a full photo page: shaker doors in white, a dark island with strong veining, three pendants in glass, gray backsplash tile. It shows the end result. The walls and wiring behind it were not photographed."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cabinets and change the rest?",
+   "a": "If the boxes are square and you like the layout, new doors and counters go a long way. If the layout is the problem, new doors will not fix it."
+  },
+  {
+   "q": "How is a kitchen estimate easiest to compare?",
+   "a": "Give every bidder the same drawing and the same appliance list, then read them line by line. Allowances for tile and counters are where totals drift apart."
+  },
+  {
+   "q": "Do under-cabinet lights need to be planned early?",
+   "a": "Yes. Their wires run inside the walls, so they belong on the electrician's plan before drywall."
+  }
+ ],
+ "sources": "ACS B25035, B25040; MassGIS utility layer; auburnma.gov permit pages (search copy).",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hopedale",
+ "meta": "Bathroom remodeling in Hopedale, MA: replacing 1980s one-piece tubs, carving a second bath from an older house, drains, fans and permits.",
+ "answer": "One decade stands out in Hopedale: 26% of the homes were built in the 1980s, and a bathroom from those years may still be on its first tub, first valve and first fan. Waterfront Construction rebuilds baths of that age and the much older kind found near the mill. Showers, glass and tile are described on the [bathroom guide](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths from the eighties",
+   "paragraphs": [
+    "A one-piece fiberglass tub and surround was a common choice then. Units like that went in before the walls were closed, so they rarely go out through the door whole and are cut up in place. Behind one, the framing is usually regular and the drain plastic, which makes this the simpler of the two kinds of bath to redo.",
+    "The valve is the part to replace while the wall is open. An older single-handle mixer may not hold a steady temperature when someone flushes, and a pressure-balanced one does. Check the fan as well: a duct that ends loose in the attic should be run to the outside before the ceiling is closed."
+   ]
+  },
+  {
+   "heading": "Baths in the mill village",
+   "paragraphs": [
+    "A house from the 1800s was not necessarily built with a bathroom. Some baths were fitted later into a bedroom corner or the end of a hall, with pipes boxed out from the wall and a floor raised to hide the drain. Opening it up shows if joists were notched to make room for pipe, a repair to settle before tile goes down.",
+    "In an attached house, the neighbor's plumbing may back onto yours. Sound carries through that wall, so wrap the new drain and fill the stud bays with mineral wool while you can reach them."
+   ]
+  },
+  {
+   "heading": "Adding a second bath",
+   "paragraphs": [
+    "The easy spot is above or beside an existing one, where the drain and vent are a few feet away. A bath on the far side of the house can be done, but the pipe slope eats into the ceiling below. New fixtures mean a plumbing permit taken out by a licensed plumber, and moved partitions mean a building permit. Outlets get GFCI protection. Who to phone is on the [Hopedale page](/service-areas/hopedale)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers from our files",
+  "text": "Corner glass, frameless panels and tiled walk-ins make up our bathroom album. The houses are unnamed and the pictures show finished rooms, so they are no guide to what sits behind a wall in Hopedale."
+ },
+ "faqs": [
+  {
+   "q": "Can a fiberglass surround be tiled over?",
+   "a": "No. It flexes, and tile needs a rigid backing. The unit comes out first."
+  },
+  {
+   "q": "Is a small closet big enough for a half bath?",
+   "a": "Sometimes. Code sets clear space in front of and beside the toilet, so measure the inside of the closet before planning on it."
+  },
+  {
+   "q": "Do you need the neighbor for work on a shared wall?",
+   "a": "For finishes on your side, no. For pipes or openings in the wall itself, talk to them and to the building office first."
+  }
+ ],
+ "sources": "Census B25034 (homes by decade); National Park Service on the village; state plumbing code; NEC 210.8.",
+ "derived": {}
+}

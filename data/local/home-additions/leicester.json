@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "leicester",
+ "meta": "Home additions in Leicester, MA: separate water and sewer districts, septic lots and Title 5, the 2025 ADU rule, and the stretch energy code.",
+ "answer": "Before anyone draws an addition in Leicester, find out what serves the lot, because water and sewer there come from independent districts and some streets have no sewer at all. Waterfront Construction plans and builds additions in Leicester, about 15 miles west of Northborough. Design steps and what an addition includes are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Sewer district or septic",
+   "paragraphs": [
+    "Leicester has three water districts and four sewer districts, each with its own rules for new or larger connections. On a sewered street, ask the district what an added bedroom or bath requires.",
+    "On a septic lot, a new bedroom brings Board of Health review under Title 5, which sizes the system by bedroom count. An undersized system can mean upgrading the leach field before the addition is approved, so that check comes before design."
+   ]
+  },
+  {
+   "heading": "Zoning and the ADU rule",
+   "paragraphs": [
+    "Detached single-family houses make up 85% of Leicester's homes, and most stand in single-family zones. Since February 2, 2025, one accessory dwelling unit of up to 900 square feet, or half the main house if that is smaller, is allowed by right in those zones. The town's setbacks still apply, and so does any wetland buffer."
+   ]
+  },
+  {
+   "heading": "Energy code and matching the house",
+   "paragraphs": [
+    "Leicester has used the state's stretch energy code since 2017, so the energy rules for new work in town are the stretch version; the building office says how they apply to an addition of your size.",
+    "A new wing built to current rules ends up tighter than the original rooms, and the heating system may need a new zone to keep up. Matching roof pitch, trim and siding keeps the addition from looking attached as an afterthought. Leicester's offices are listed on our [Leicester page](/service-areas/leicester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition in progress",
+  "text": "Our winter videos from Lynnfield, about 48 miles northeast, follow an addition being framed: green ZIP System walls rising over the gray first floor and red roof sheathing going on."
+ },
+ "faqs": [
+  {
+   "q": "How do I find out if my lot is on sewer?",
+   "a": "Ask the district that serves your street, or look in the Board of Health file for a septic permit on the property."
+  },
+  {
+   "q": "Can the addition be a separate apartment?",
+   "a": "Under the 2025 state rule one ADU is allowed by right in a single-family zone, within the size limit."
+  },
+  {
+   "q": "Build up or build out?",
+   "a": "Going up keeps the yard and septic area free but needs the existing walls and foundation checked for the load; going out is simpler to frame but uses lot space."
+  }
+ ],
+ "sources": "Leicester water and sewer districts; 310 CMR 15.000; ADU law 2025; DOER stretch code list.",
+ "derived": {}
+}

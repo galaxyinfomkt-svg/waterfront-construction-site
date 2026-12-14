@@ -1,0 +1,46 @@
+{
+ "service": "home-additions",
+ "town": "holliston",
+ "meta": "Home additions in Holliston, MA: zoning on 4,707 detached-house lots, the ADU rule since 2025, the stretch energy code since 2015, and septic review.",
+ "answer": "Holliston is a town of detached houses, 4,707 of them by the Census, so an addition here usually means new floor area on a single-family lot under zoning setbacks. Waterfront Construction plans and builds additions from Northborough, 14 miles away; the process is set out on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Lot, setbacks and the ADU rule",
+   "paragraphs": [
+    "Holliston's zoning decides how close to each boundary a new wing may come, how tall it may be and how much of the lot it may cover, and the building permit follows from that. A 2025 change in state law also made room for one accessory dwelling unit on a single-family lot without a special permit, capped at 900 square feet or at half the main house, whichever figure is lower. That opens an in-law suite or a small rental to owners who could not have built one before, subject to the town's site rules."
+   ]
+  },
+  {
+   "heading": "Septic or sewer",
+   "paragraphs": [
+    "If the house is on a septic system, adding a bedroom brings in the Board of Health under Title 5, which ties the bedroom count to the system's design flow. Find out from the Board of Health or the town's records which system serves the lot before design starts, because it can cap how many bedrooms the addition may hold."
+   ]
+  },
+  {
+   "heading": "Energy code and value",
+   "paragraphs": [
+    "Holliston adopted the Massachusetts stretch energy code on January 1, 2015, so new walls, roofs and windows in an addition are held to its insulation and air-sealing rules. With a Census median owner home value of $650,300, an addition gets weighed against what it adds to the house, and a written estimate split by trade makes that comparison possible. Building permits here are filed through the town's online system and paid before review begins; details are on the [Holliston page](/service-areas/holliston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest addition on record",
+  "text": "Our closest documented addition is 11 miles northeast in Needham: a covered front porch added across a two-story colonial, photographed from excavation and a new concrete foundation through the framing of posts and roof. It is a porch and not a heated room, but it shows new foundation and framing tied into an existing house."
+ },
+ "faqs": [
+  {
+   "q": "Do I need an architect?",
+   "a": "For a large addition the town may ask for stamped plans; a smaller one can often be drawn by a designer. Ask the Building Department what the plan set must include."
+  },
+  {
+   "q": "Can the addition match the old house?",
+   "a": "Siding, trim, roof pitch and windows can follow the existing house; the estimate should list them so you can see what matching costs."
+  },
+  {
+   "q": "Is an ADU allowed on my lot?",
+   "a": "On a single-family lot, one ADU up to 900 square feet has been allowed by right since 2025, subject to Holliston's site rules."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); DOER stretch code list; 310 CMR 15.000; Holliston Building Department, search copy 2026-12-10."
+}

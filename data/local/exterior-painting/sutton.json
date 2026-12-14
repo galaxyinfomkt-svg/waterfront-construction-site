@@ -1,0 +1,50 @@
+{
+ "service": "exterior-painting",
+ "town": "sutton",
+ "meta": "Exterior painting in Sutton, MA: Greek Revival and Federal trim, barns and ells, peeling on one side, cedar stain and lead-safe prep.",
+ "answer": "Sutton has 607 buildings in the state historic inventory, and Greek Revival is the style recorded most, with 72 entries. Wide corner boards, flat pilasters and heavy cornices are what give those houses their look, and they are also where paint gives out first. Waterfront Construction explains its exterior process on the [house painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a Greek Revival or a Federal front",
+   "paragraphs": [
+    "Flat trim holds water. The top edge of a wide frieze or a pilaster cap catches rain, the joint opens, and the board rots from behind while the face still looks fair. Tap along those ledges with a screwdriver handle before choosing colors. Federal houses, 31 in the inventory, carry thinner moldings around the entry, and careless scraping rounds off details that cannot be bought at a lumberyard.",
+    "Repairs belong ahead of primer: a glued-in patch for a small hollow, a milled piece for a longer run, end grain sealed on every cut."
+   ]
+  },
+  {
+   "heading": "Why one side always peels",
+   "paragraphs": [
+    "Paint that fails on a single wall usually has moisture pushing from inside, from a bathroom, a damp cellar or a missing vapor path, or it has a gutter spilling over it. Roughly 49 inches of rain and melted snow fall on Sutton in a year. Find the water before blaming the product. A moisture meter pressed into the clapboard tells the painter whether the wood is ready or needs more dry weather."
+   ]
+  },
+  {
+   "heading": "Barns, ells and cedar",
+   "paragraphs": [
+    "Properties with an ell, a barn or a long shed should be priced building by building, since rough boards drink stain and smooth clapboards do not. Solid stain forgives more than paint on rough-sawn wood and is easier to refresh. On cedar that has only ever been stained, switching to a film-forming paint starts a cycle of scraping that did not exist before."
+   ]
+  },
+  {
+   "heading": "Color is yours to choose",
+   "paragraphs": [
+    "Five areas of Sutton are on the National Register, and none of them comes with a paint review. Owners in Sutton Center or Manchaug may follow a period palette or ignore it. Lead rules do apply: on houses older than 1978, disturbing over 20 square feet of exterior paint calls for ground sheeting, controlled dust and a proper cleanup. For permits on other kinds of work, see our [Sutton page](/service-areas/sutton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is a Manchaug Village house subject to color approval?",
+   "a": "Not through its Register listing, and the state file shows no local district in Sutton that could ask for one."
+  },
+  {
+   "q": "Can peeling be stopped with a thicker coat?",
+   "a": "No. Thick film peels in larger sheets. Dry the wall, remove what is loose, then prime."
+  },
+  {
+   "q": "Should a barn be painted or stained?",
+   "a": "Rough boards generally take solid stain better, and later coats need less scraping."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; NOAA averages; 454 CMR 22.00.",
+ "derived": {}
+}

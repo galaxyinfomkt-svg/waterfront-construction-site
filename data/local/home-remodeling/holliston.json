@@ -1,0 +1,43 @@
+{
+ "service": "home-remodeling",
+ "town": "holliston",
+ "meta": "Home remodeling in Holliston, MA: opening walls in older houses, two-family and apartment buildings, basement bedrooms and the permits each needs.",
+ "answer": "Remodeling in Holliston ranges from opening up a post-war floor plan to reworking units in the town's two-family and larger buildings. Waterfront Construction handles layout changes here from its office in Northborough; how a remodel is run is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "More than single-family",
+   "paragraphs": [
+    "Most of Holliston is single-family, but the Census also counts 90 homes in two-family buildings, 287 in buildings of three or four units and 451 in buildings of five or more. Work inside one unit of a multi-family building has to respect the fire separation between units and, in larger buildings, the shared systems. A condominium also needs the association's written consent before walls move.",
+    "Turning a two-family into one house, or the reverse, changes the number of units, which is a zoning matter as well as a building one. Talk to the town before drawing plans, since the answer decides what the rest of the design can do."
+   ]
+  },
+  {
+   "heading": "Walls in older layouts",
+   "paragraphs": [
+    "Before 1940, 18% of the town's present houses were already standing. In those, partitions are often plaster on wood lath, and floor joists may be undersized by modern rules. Moving a wall means finding out whether it carries load, then sizing a beam and posts that land on something solid. Any change to walls or layout needs a building permit, and new or moved plumbing, gas lines and wiring need their own permits from Massachusetts-licensed trades."
+   ]
+  },
+  {
+   "heading": "Finishing a basement",
+   "paragraphs": [
+    "Basements in mid-century houses are a natural place to add room. A new bedroom down there needs an emergency escape opening under IRC R310, usually an egress window with a well, and the basement should be checked for water before any finish goes in. With 27% of Holliston homes still on oil, the tank and boiler may sit right where a new room would go, so their position shapes the plan. The [Holliston page](/service-areas/holliston) has the town's permit details."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I live in the house during a remodel?",
+   "a": "Usually, if the work is phased and a kitchen or bath stays usable. Dust walls and a clear plan for utility shutoffs help."
+  },
+  {
+   "q": "Who checks whether a wall is load-bearing?",
+   "a": "The framing has to be traced, often by opening a small section. For a bearing wall, the permit set carries a beam sized by an engineer or the supplier's design software."
+  },
+  {
+   "q": "Does a remodel trigger lead rules?",
+   "a": "In a pre-1978 house, partial demolition of painted surfaces falls under the state lead-safe rules."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034, B25040); IRC R310; 454 CMR 22.00."
+}

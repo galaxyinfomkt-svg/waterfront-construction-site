@@ -1,0 +1,53 @@
+{
+ "service": "home-remodeling",
+ "town": "maynard",
+ "meta": "Home remodeling in Maynard, MA: reworking two- to four-unit houses, carrying loads in old frames, dry basements and the Chapter 26 demolition review.",
+ "answer": "Counting doorbells is a fair way to start a remodel in Maynard: 613 of the town's homes share a building with one, two or three other households. How many units a house holds, and how many it should hold when the work ends, settles most of the design. Waterfront Construction plans that kind of project from the structure outward, as the [remodeling page](/services/home-remodeling) sets out.",
+ "sections": [
+  {
+   "heading": "One house, several households",
+   "paragraphs": [
+    "Merging two flats into a single home sounds like subtraction, yet it adds work. A second kitchen comes out and its pipes are capped, a closed stair is opened, and two electric services may become one. Changing the number of units can raise a zoning question, and it goes to the town before the drawings do.",
+    "Keeping both units has its own limits. Floors and walls between households resist fire and sound, and any hole cut for a duct or a recessed light has to be sealed again. Staging the job floor by floor lets one household stay put while the other is torn up."
+   ]
+  },
+  {
+   "heading": "What an old frame will carry",
+   "paragraphs": [
+    "Houses in the 34% built before 1940 were often framed by eye, with long studs running from sill to roof and joists notched for pipes that have since been moved. Before a wall comes out, somebody has to trace where its load lands, right down to the cellar floor. A beam upstairs is wasted money if the post beneath it stands on a loose brick.",
+    "Painted plaster and trim torn out of those rooms is lead work under the state rule for pre-1978 houses, and the containment belongs in the price."
+   ]
+  },
+  {
+   "heading": "Cellars: dry first, finished second",
+   "paragraphs": [
+    "Fieldstone and block cellars take in water through the joints. Correct the gutters, grading and drainage, then watch the walls through a wet season before any studs go up. A bedroom down there also needs a window or door large enough to climb out of in an emergency, which may mean cutting the foundation."
+   ]
+  },
+  {
+   "heading": "When the Historical Commission gets a say",
+   "paragraphs": [
+    "Applying to take down an older building can bring in Chapter 26, Maynard's preservation bylaw, under which a structure judged preferably preserved waits twelve months. Keeping the shell and remodeling within it is frequently the quicker road. Office address and filing details are on our [Maynard overview](/service-areas/maynard)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can two apartments be turned back into one house?",
+   "a": "It can be done, subject to zoning. Ask the Building Division how the new unit count is handled before spending on plans."
+  },
+  {
+   "q": "How do I know whether a wall is holding something up?",
+   "a": "Joist direction, the wall above and the post below give clues; a framing check with the ceiling opened gives the answer."
+  },
+  {
+   "q": "Will interior work set off the twelve-month wait?",
+   "a": "The bylaw is written around demolition. Describe the scope to the town and get its reading before tear-out."
+  }
+ ],
+ "sources": "Census ACS B25024, B25034; Maynard Chapter 26 (search copy, Dec 2026); IRC R310; 454 CMR 22.00.",
+ "derived": {
+  "613": "428+185"
+ }
+}

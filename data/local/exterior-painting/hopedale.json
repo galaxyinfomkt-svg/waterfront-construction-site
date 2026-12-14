@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "hopedale",
+ "meta": "Exterior painting in Hopedale, MA: 630 surveyed buildings, Colonial Revival trim, English Revival stucco, bungalow eaves, and no color board.",
+ "answer": "State surveyors have recorded 630 buildings in Hopedale, a large number beside a total of 2,336 homes, and most of the dated ones belong to the first half of the 1900s. Painting those fronts is a job of shapes as much as surfaces. Waterfront Construction handles the prep and the finish coats; our [exterior painting guide](/services/exterior-painting) sets out the order of work.",
+ "sections": [
+  {
+   "heading": "Three kinds of house, three kinds of prep",
+   "paragraphs": [
+    "Colonial Revival is the largest group in the survey at 187. Expect a columned entry, a dentil band under the eave and paired shutters. Column bases and the tops of moldings hold water, so failure starts there, and a probe with an awl tells you if the wood needs a patch before primer.",
+    "Bungalows, 59 of them, carry wide eaves with exposed rafter tails. The undersides peel when damp attic air pushes out through them, and repainting without clearing the vents buys only a short rest.",
+    "English Revival fronts, 63 on the list, may mix stucco with dark timbering. Stucco wants hairline cracks filled and a breathable masonry coating. The timbers want a separate product and a steady hand at every edge."
+   ]
+  },
+  {
+   "heading": "One house, two color schemes",
+   "paragraphs": [
+    "Where two owners share a front, agree on the trim color even if the bodies differ. Cornice and porch roof usually run unbroken across both units, and a color change halfway along that line looks like a mistake. If one half is painted now and the other in a few years, write down the product and the color code for the next person.",
+    "The village has Register status but no local commission, so there is no color approval to apply for."
+   ]
+  },
+  {
+   "heading": "Old coatings and the rules",
+   "paragraphs": [
+    "Of the dated buildings, 225 are from the 1800s and 331 from the decades up to 1950, long before lead was taken out of house paint. Massachusetts lead-safe practice starts once a paid crew disturbs over 20 square feet of exterior paint, which on a full repaint is nearly certain. Plantings get covered and windows on that side stay shut while scraping goes on.",
+    "No building permit applies to painting. If carpentry turns up along the way, the [Hopedale page](/service-areas/hopedale) tells you who to call."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can only the trim be repainted?",
+   "a": "Yes, when the body color is sound. Trim faces more weather at joints and edges, and it often fails first."
+  },
+  {
+   "q": "Does stucco have to be painted?",
+   "a": "Not unless it already has been. Bare stucco in good order can be left alone or given a mineral coating."
+  },
+  {
+   "q": "How do I find out my house's style and date?",
+   "a": "Look it up by street address in MACRIS, the state's historic building database."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission survey (MACRIS) through MassGIS; 454 CMR 22.00.",
+ "derived": {}
+}

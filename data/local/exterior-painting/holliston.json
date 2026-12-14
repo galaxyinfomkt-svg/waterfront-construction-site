@@ -1,0 +1,44 @@
+{
+ "service": "exterior-painting",
+ "town": "holliston",
+ "meta": "Exterior painting in Holliston, MA: prep on old clapboard, lead rules on pre-1978 houses, and why the East Holliston Register listing sets no colour rules.",
+ "answer": "Paint colours on a Holliston house are not reviewed by any local commission, even in the East Holliston Historic District, because that district is a National Register listing rather than a local one. Waterfront Construction paints exteriors here from Northborough; prep and products are on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Register listing, no colour board",
+   "paragraphs": [
+    "East Holliston was entered on the National Register of Historic Places in 2002: a long, mostly residential district strung along Washington Street, with Georgian and Federal buildings recorded. The town has a second Register district as well. A Register listing honours the buildings but creates no commission that reviews paint, and the state data shows no local historic district in Holliston. Colour is the owner's choice."
+   ]
+  },
+  {
+   "heading": "Prep on very old wood",
+   "paragraphs": [
+    "Holliston's oldest inventoried building carries a date of 1660, and 29 recorded properties are older than 1800. Wood that old has been painted many times over. The order matters: loose film comes off, hard edges are feathered, punky boards are swapped for new ones milled to the same shape, and raw wood gets primer before evening damp reaches it. Leave the laps between clapboards free of caulk, because that gap is how the wall breathes out moisture.",
+    "On a house from the 1960s the work can be lighter: shingles and trim that need washing, spot priming and two finish coats. Stained cedar shingles are a separate case, since a solid paint over them changes how they shed water and cannot easily be undone.",
+    "Window sashes, porch floors and railings wear faster than the walls. Pricing them as their own lines shows where the money goes and lets an owner decide which parts to do now and which to leave for another season."
+   ]
+  },
+  {
+   "heading": "Lead outside",
+   "paragraphs": [
+    "Old coats on a pre-1978 wall can contain lead even when the top layer is new. The state threshold outdoors is 20 square feet of disturbed paint in total; past it, expect sheeting over the beds, controlled scraping and a defined cleanup. Painting needs no building permit, so the town's role is small here; the [Holliston page](/service-areas/holliston) covers the offices that do get involved in other projects."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does the Historical Commission approve paint colours?",
+   "a": "No. Its role in Holliston is the demolition delay bylaw, not paint."
+  },
+  {
+   "q": "Can vinyl siding be painted?",
+   "a": "Yes, with a coating made for vinyl in a shade no darker than the maker allows, or the panels can warp in sun."
+  },
+  {
+   "q": "When in the year can exterior painting happen?",
+   "a": "Most coatings need air and surface temperatures above a minimum printed on the label, so the season runs from late spring into fall."
+  }
+ ],
+ "sources": "NPS NRIS 02000636; MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "auburn",
+ "meta": "Home additions in Auburn, MA: small lots, 20-foot front and 10-foot side setbacks, unsewered land in the aquifer zone and the ADU rule.",
+ "answer": "About 900 Auburn lots are smaller than today's 10,000-square-foot minimum, and most of them already hold a house, so an addition in town often turns on a few feet of side yard. Waterfront Construction builds additions here once those feet are known. The full process is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Measure the yard against the table",
+   "paragraphs": [
+    "According to the 2019 master plan, a house in the Residential A district needs 20 feet in front and 10 feet at the side and rear. Residential B lots start at 20,000 square feet. Zoning tables get amended, so confirm the current one, and your district, with the Planning Division.",
+    "If the house predates zoning, which Auburn first adopted in 1941, or sits on one of the undersized lots, it may be legally non-conforming. An addition that does not make the shortfall worse follows a different path from one that does, and the Zoning Board of Appeals hears the harder cases. Find out which you have before paying for full drawings.",
+    "Building up is the usual way around a tight line. A second floor over an existing footprint adds no ground coverage, provided the foundation and height limit allow it."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and the wells",
+   "paragraphs": [
+    "Town sewer runs along about 85 percent of the roads, and the master plan reports no intention of extending it to the rest. Auburn's drinking water comes largely from shallow wells in sand and gravel, so land over that aquifer has its own overlay district. An unsewered home there needs 40,000 square feet per unit, and hard surfaces are limited.",
+    "On septic anywhere in Massachusetts, a new bedroom brings in the Board of Health under Title 5."
+   ]
+  },
+  {
+   "heading": "An apartment for family",
+   "paragraphs": [
+    "State law has allowed one accessory unit by right in single-family zones since February 2025, up to 900 square feet or half the size of the house. Auburn's earlier bylaw used a special permit for accessory apartments. Ask the town which procedure its own text follows now, since that decides how you apply. Contacts are on the [Auburn page](/service-areas/auburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing through a winter",
+  "text": "A set of site videos from Lynnfield, 47 miles away, shows new green-sheathed walls standing on top of an existing gray first floor, with the roof partly covered in red panels. For anyone thinking of building up on a small lot, it is the most relevant footage we have. It does not cover zoning or finishes."
+ },
+ "faqs": [
+  {
+   "q": "How do I find my exact lot lines?",
+   "a": "The plan at the Registry of Deeds gives dimensions; a surveyor marks them on the ground. A fence is not evidence."
+  },
+  {
+   "q": "Does a sunroom count as an addition?",
+   "a": "For zoning, yes. It has a roof and a footing, so the setbacks apply even if it is unheated."
+  },
+  {
+   "q": "Will my taxes change?",
+   "a": "An addition is normally picked up by the assessor after the permit closes. The Assessor's office can explain how it values new space."
+  }
+ ],
+ "sources": "Auburn 2019 Master Plan, Table 2 and sewer, water chapters; 310 CMR 15.000; state ADU rule.",
+ "derived": {}
+}

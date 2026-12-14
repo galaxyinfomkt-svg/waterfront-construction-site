@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "auburn",
+ "meta": "Door installation in Auburn, MA: entries for mobile homes, townhouses and ranches, freezing sills, and when to ask about a permit.",
+ "answer": "Auburn has 311 mobile homes along with its ranches, capes and townhouses, and a door made for one will often not fit another. Waterfront Construction installs front, side, patio and storm doors in town, and the type of wall is the first thing to establish. Materials and lock options are on the [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Mobile and manufactured homes",
+   "paragraphs": [
+    "Mobile home parks were popular here after the war, until town rules adopted around 1960 slowed them. Doors for those homes are their own product. Openings are commonly shorter and narrower than a stock house door, the wall is thinner, and many units swing outward with a storm door built into the same frame.",
+    "Forcing a standard house door into that wall means cutting structure that the home needs. Measure the rough opening and the wall thickness, note which way it swings, and order the size made for it. If the home stands in a park, ask the management about approved colors before buying."
+   ]
+  },
+  {
+   "heading": "Attached homes and small buildings",
+   "paragraphs": [
+    "Another 300 Auburn homes are attached side to side. There the outside of the door may belong to the association and the inside to you, so get its written approval of style and color. Where 409 homes share three- and four-unit buildings, entry doors may also need a fire rating, which rules out cutting them down to fit.",
+    "A fire-rated door carries a metal label on its hinge edge. Painting over that label, or planing the door, can cost it the rating."
+   ]
+  },
+  {
+   "heading": "Thresholds through a long winter",
+   "paragraphs": [
+    "On about 33 days a year Auburn never gets above freezing. Snowmelt that reaches the sill stays there as ice, so a pan under the threshold and a step that pitches away from the house are worth more than decorative glass. Check that the new door clears the thickest mat you plan to use.",
+    "Town officials decide whether a plain replacement needs a permit, and a wider opening always does. How to reach them is on our [Auburn page](/service-areas/auburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "The project that included doors",
+  "text": "At a house in Lynnfield, door replacement was one part of a larger exterior job with a new porch. The photos were taken to record siding and windows, so they do not give a good view of the entries."
+ },
+ "faqs": [
+  {
+   "q": "How do I tell which way my door should be hinged?",
+   "a": "Stand outside facing it. Note the side the hinges are on and whether it moves toward you; those two facts are what the supplier needs."
+  },
+  {
+   "q": "Does the garage-to-house door have special rules?",
+   "a": "Yes. It has to resist fire, so a hollow interior door is not acceptable there. A solid or rated door with a self-closer is the usual answer."
+  },
+  {
+   "q": "Is a keyless lock hard on a door?",
+   "a": "No, if the bolt lines up without pushing. Motorized locks fail early when the door has to be pulled shut to latch."
+  }
+ ],
+ "sources": "ACS B25024; Auburn 2019 Master Plan; NOAA freeze days, 1991-2020.",
+ "derived": {}
+}

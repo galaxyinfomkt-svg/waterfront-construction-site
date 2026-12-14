@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "northbridge",
+ "meta": "Northbridge, MA home projects from Waterfront Construction, 12 miles south of Northborough: Whitinsville, Providence Road permits, mill-era housing.",
+ "answer": "Northbridge, Whitinsville included, lies about 12 miles south of our shop at 44 Bearfoot Road in Northborough. Waterfront Construction drives down to look and measure, then puts the price on paper with every part of the job priced separately, at no charge to you.",
+ "sections": [
+  {
+   "heading": "Northbridge housing in numbers",
+   "paragraphs": [
+    "Census tables count 7,173 homes in Northbridge. Half were built before roughly 1973 and half after. One in four went up before 1940, and 56% before 1980, so much of the town falls under the state lead-safe rules whenever paid work disturbs old paint.",
+    "Owners occupy 70% of the homes. Single-family houses account for 56%, while 21% are in buildings holding two to four households. According to the same survey, the typical Northbridge home is worth $448,600.",
+    "Electric service here is National Grid; Eversource runs the gas lines. The town signed on to the stretch energy code at the beginning of 2017, which governs how additions and gut jobs are designed and tested."
+   ]
+  },
+  {
+   "heading": "Where Northbridge permits start",
+   "paragraphs": [
+    "Building permits are handled by the Building Department in the Municipal Inspectional Offices, 1679 Providence Road, which share the new fire station. The town's pages say paper applications and owner authorization forms are collected at that office; we found no online portal. Town Hall and the Town Clerk sit apart from it, at 7 Main Street in Whitinsville.",
+    "Plumbing, gas and electrical work each get their own permit, taken out by the licensed tradesperson doing that part, alongside the building permit."
+   ]
+  },
+  {
+   "heading": "Whitinsville and the historic districts",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory records 452 Northbridge buildings. The earliest dated one is from 1775, and 204 carry dates in the 1800s. Four National Register districts fall inside the town, Linwood, Rockdale Common Housing and Whitinsville among them. Being on the Register brings no design review of a private house by itself.",
+    "The town's single local district is the Whitinsville-Downtown Crossroads Historic District, which has a section of its own in the town bylaws. In a local district, any exterior change that can be seen from a public way is approved by the district commission first. We could not open the bylaw text, so what that commission reviews is something to ask the town."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Photos from the jobs closest to Northbridge",
+  "text": "We have not yet published a project in Northbridge. The closest documented ones are a porch built onto a colonial in Needham, roughly 23 miles to the northeast, and a remodeled kitchen in Mansfield, roughly 24 miles east. The projects page names the town of each one."
+ },
+ "faqs": [
+  {
+   "q": "How long is the drive from Northborough to Northbridge?",
+   "a": "The two town centres are about 12 miles apart as the crow flies, Northbridge lying south."
+  },
+  {
+   "q": "Is Whitinsville part of Northbridge?",
+   "a": "Yes. Whitinsville is a village of Northbridge, so its permits go through the Northbridge Building Department."
+  },
+  {
+   "q": "What other towns around Northbridge are on your list?",
+   "a": "Upton and Whitinsville at about 3 miles, Grafton at 4, Uxbridge at 5, then Sutton, Hopedale, Mendon and Millbury at 6."
+  }
+ ],
+ "sources": "northbridgemass.org (search copy, Dec 2026); Census ACS; MHC; MassGIS; DOER.",
+ "derived": {}
+}

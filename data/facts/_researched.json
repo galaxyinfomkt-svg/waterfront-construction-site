@@ -266,7 +266,9 @@
   "historicDistrictRule": "No local historic district listed for Sutton in MACRIS. Sutton Center, West Sutton, Manchaug Village, Marble/Freegrace Farm and the Blackstone Canal districts are National Register districts, which by themselves bring no local design review.",
   "historicSource": "MassGIS MHC inventory layer (measured block)",
   "checked": "2026-12-10",
-  "notConfirmed": "Demolition delay bylaw for Sutton not found; not used."
+  "notConfirmed": "Demolition delay bylaw: a 2014 statewide map lists Sutton, text and current status not found; not used. Which streets have town sewer; local wetland buffer distances.",
+  "wetlandsRule": "The Sutton Conservation Commission reports enforcing both the state Wetlands Protection Act and a local bylaw, the Sutton Wetlands and Riverfront District Administration Bylaw; its page lists filing types (including the Notice of Intent) with state and municipal fee schedules. Local buffer distances not confirmed.",
+  "wetlandsSource": "https://www.suttonma.org/conservation-commission/pages/wetlands ; https://www.suttonma.gov/DocumentCenter/View/1023/2008 (town annual report; search engine copies read 2026-12-14)"
  },
  "leicester": {
   "permitOffice": "Building / Code Enforcement, Leicester Town Hall, 3 Washburn Square, Leicester. Inspections are by appointment; the gas, plumbing and wiring inspectors are reached separately. Permit applications are the town's PDF forms (one- or two-family dwelling building permit application).",
@@ -293,5 +295,41 @@
   "leicesterFigures": "Leicester town-wide figures that apply to the village (Leicester sheet, town centre about 2 miles west): 780 CMR ground snow 50 psf, design wind 117 mph; NOAA 1991-2020 about 124 frost nights a year; Washburn Square - Leicester Common National Register district is in Leicester Center, not in the village; no local historic district in Leicester.",
   "checked": "2026-12-10",
   "notConfirmed": "No Census Designated Place named Cherry Valley was found, so the housing figures use ZIP Code Tabulation Area 01611. The village has no measured climate, elevation or MHC inventory of its own. Which Cherry Valley streets are sewered was not checked street by street."
+ },
+ "milford": {
+  "permitOffice": "Town of Milford Building & Inspections: the Building Commissioner is also the Zoning Officer, office phone (508) 634-2313; separate contacts for the gas/plumbing inspector and the wiring inspector. The town page links to an online permitting system. Office address, room and portal vendor appear only on third-party sites: not used.",
+  "permitSource": "https://www.milfordma.gov/node/22 (search-engine copy; site refused the connection)",
+  "sewer": "The town has a Sewer Department that owns and operates its own waste water plant; treatment began in 1906 with a slow sand filtration plant to protect the Charles River. This does not prove that every house is connected.",
+  "sewerSource": "https://www.milfordma.gov/node/42 (search-engine copy)",
+  "historicNote": "Prospect Heights Historic District (around Prospect Heights, Prospect and Water Streets), listed on the National Register in 1990: company housing planned for Draper Corporation workers, built 1903 to 1913; most of the houses are brick.",
+  "historicSource": "https://npgallery.nps.gov/AssetDetail/NRIS/90001344 ; Cornell University Library archive item (search-engine copies)",
+  "notConfirmed": "Office address, portal vendor, demolition delay bylaw, local wetlands bylaw, local ADU zoning text, share of homes on sewer.",
+  "checked": "2026-12-14"
+ },
+ "mendon": {
+  "permitOffice": "Town of Mendon Building Department, 18 Main Street, Mendon, MA 01756, (508) 473-2679; office open Monday to Thursday 8 am to 4 pm, closed Friday (town directory). All building permits are filed through the town's online permitting system; the office helps applicants who have trouble with it.",
+  "permitSource": "https://mendonma.gov/175/Applications-Checklists-Permits-Inspecti ; https://mendonma.gov/Directory.aspx?did=16 (search-engine copies; site refused the connection)",
+  "septicAndWells": "The town provides no sewer service: each residence has its own septic system, and most residents get their water from private wells (town 'About Our Town' page). The Board of Health, 18 Main Street, reviews septic plans and has its own private well regulations, current version effective September 24, 2025.",
+  "septicSource": "https://www.mendonma.gov/node/400 ; https://www.mendonma.gov/226/Board-of-Health ; https://www.taftpubliclibrary.org/DocumentCenter/View/529/ (search-engine copies)",
+  "historicDistrictRule": "Historic District Bylaw adopted at the May 2017 Town Meeting. There are four local historic districts: Mendon Center, Taft Homestead, Washington Street and Jotham Hayward Homestead. The commission asks that all proposed exterior work inside a district be preceded by an application; it decides whether the work is in its jurisdiction and issues certificates of non-applicability for work that is not. Features visible from a public street are reviewed.",
+  "historicSource": "https://mendonma.gov/217/Historic-District-Commission ; https://cmrpc.org/mendon-master-plan-historical-and-cultural-chapter (search-engine copies)",
+  "demolitionRule": "A Demolition Delay By-Law covers regulated buildings, which include those on the National or State Register and on the Historical Commission's resource inventory.",
+  "demolitionSource": "https://www.mendonma.gov/node/65093 (search-engine copy)",
+  "notConfirmed": "Length of the demolition delay; list of exclusions of the district bylaw (paint colour, storm doors, windows not confirmed either way).",
+  "checked": "2026-12-14"
+ },
+ "auburn": {
+  "permitOffice": "Building Inspections Division, Department of Development & Inspectional Services, 104 Central Street, Auburn. Building permits are filed through the town's Online Permits Portal. The one- and two-family building permit is listed as covering new construction, additions, alterations, porches, decks, garages, roofing and vinyl siding; replacement windows are not named in that row. Separate gas, plumbing and wiring permits are filed for each dwelling unit.",
+  "permitSource": "https://www.auburnma.gov/158/Building-Inspections-Division ; https://www.auburnma.gov/769/Permits-Licenses ; https://www.auburnma.gov/DocumentCenter/View/65/Building-Permit-Fees-PDF (search engine copy; auburnma.gov refused the connection on 2026-12-14)",
+  "wetlandsRule": "Auburn has its own wetlands protection bylaw (General Bylaws, Chapter 12) and regulations on top of the state act. The buffer zone is 100 feet from water bodies, banks and vegetated wetlands; no construction within 25 feet of a bank or vegetated wetland unless the Conservation Commission grants a waiver; plans must show the 100-foot, 50-foot and 25-foot lines. The regulations contain an exemption for some minor work on small older single-family lots.",
+  "wetlandsSource": "https://www.auburnma.gov/DocumentCenter/View/565/Auburn-Wetland-Bylaws-PDF ; https://www.auburnma.gov/DocumentCenter/View/566/Auburn-Wetland-Regulations-PDF ; https://www.auburnma.gov/296/Special-Conditions (search engine copy, 2026-12-14)",
+  "zoning": "Auburn 2019 Master Plan, Table 2: Residential A lots need 10,000 square feet, 100 feet of frontage, a 20-foot front setback, 10-foot side and 10-foot rear yards. Residential B needs 20,000 square feet. About 900 lots are non-conforming (under 10,000 square feet), most of them with a house; about 350 houses are on less than 8,000 square feet. The first zoning bylaw dates from 1941; the 10,000 minimum was voted in 1950. In the aquifer and watershed overlay an unsewered residential lot needs 40,000 square feet per unit.",
+  "sewerWater": "2019 Master Plan: the town's Sewer Division maintains sewers in about 85 percent of the town's roads; the unsewered areas are mainly the hilly rural parts, with no plan to extend. Water comes from independent districts: the Auburn Water District (about 80 percent of the population) and the Elm Hill Water District, supplied by the City of Worcester, plus private wells. The Auburn Water District draws from twelve shallow gravel and sand wells. In the overlay, impervious surface is limited to 15 percent of the lot or 2,500 square feet unless recharge is built.",
+  "soils": "2019 Master Plan (USDA soil survey): sandy, fast-draining outwash soils (Merrimac-Hinckley-Windsor) are the largest group, in a north-south swath from Leesville Pond past Dunn's Brook and Eddy Pond to the Oxford line; stony glacial till on uplands such as Prospect Hill, Tinker Hill, Deadhorse Hill and along the Millbury line; some shallow soils over bedrock.",
+  "history": "Settled 1714, incorporated in 1778 as Ward from parts of Worcester, Sutton, Oxford and Leicester, renamed Auburn in 1837 because the Post Office found Ward too close to Ware. Mills stood on Kettle Brook, Pondville Pond and Young's Brook. Interstates I-90, I-290 and I-395 meet in town and with their interchanges take up about 5 percent of its area; US 20 and Route 12 also cross it. Mobile home parks were a postwar trend checked by town rules between 1959 and 1961.",
+  "historicDistrictRule": "The 2024 Housing Production Plan says Auburn has no National Register or local historic district; areas it calls historically significant are Auburn Center, Pakachoag Hill, Pondville, West Auburn, Stoneville and Drury Square.",
+  "planSource": "https://cmrpc.org/wp-content/uploads/2024/01/Auburn-2019-Master-Plan.pdf (read 2026-12-14) ; https://www.mass.gov/doc/auburn-housing-production-plan-2024/download (search engine copy)",
+  "checked": "2026-12-14",
+  "notConfirmed": "Whether a demolition delay bylaw exists; whether the town's accessory apartment bylaw (special permit) was updated after the 2025 state ADU rule; whether the 2019 zoning table was amended since; the page that names permits does not list window replacement."
  }
 }

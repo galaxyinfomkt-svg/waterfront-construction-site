@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "maynard",
+ "meta": "Home additions in Maynard, MA: the specialized energy code since 2024, the ADU rule, tight lots and setbacks, and matching older houses.",
+ "answer": "Waterfront Construction builds additions in Maynard, a town that switched to the Massachusetts specialized energy code at the start of 2024. That code changes how a new room is insulated, heated and tested. The way we stage an addition is described on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Building under the specialized code",
+   "paragraphs": [
+    "The specialized opt-in code is the strictest of the three state energy codes. For an addition, it shapes wall and roof insulation, air sealing, and often the choice of heating for the new space, with an emphasis on all-electric systems. The design should be checked against the code before drawings go to the Building Commissioner, because changes after review cost time.",
+    "Snow load remains a structural concern: the code sets 50 psf for ground snow and 35 psf for flat roofs in Maynard."
+   ]
+  },
+  {
+   "heading": "Setbacks, lots and an ADU",
+   "paragraphs": [
+    "On a small lot close to the neighbours, zoning setbacks decide where an addition can go and how high. Going up over an existing footprint can avoid the side yards altogether.",
+    "State law now allows one accessory apartment by right on single-family lots, limited to 900 square feet or half the main house, whichever is smaller, effective February 2, 2025. A garden cottage or a rear wing can qualify if it fits the setbacks.",
+    "A plot plan with the house, the lot lines and any easement drawn to scale is the first document to find, because it shows in minutes which side of the house can grow. Old plans from a mortgage file are a start, but a surveyor's stakes settle a close call."
+   ]
+  },
+  {
+   "heading": "Matching an older house",
+   "paragraphs": [
+    "With 34% of homes built before 1940, many additions join walls of plaster and board sheathing. Rooflines, siding exposure and window proportions should follow the original. Tearing down an old structure to rebuild bigger can trigger the town's demolition delay bylaw, a twelve-month hold if the Historical Commission finds the building worth preserving. Permits are filed online; the [Maynard page](/service-areas/maynard) gives the office details."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from our case studies",
+  "text": "Some 15 miles southeast in Needham, we documented a covered porch added along the front of a two-story colonial, from the foundation trench to the posts and rafters."
+ },
+ "faqs": [
+  {
+   "q": "What does the specialized code change for my addition?",
+   "a": "Insulation, air sealing and heating choices; the plans must meet it before the permit is issued."
+  },
+  {
+   "q": "Can I add an in-law unit in Maynard?",
+   "a": "One ADU within the state size limit is allowed by right in single-family zones, subject to setbacks."
+  },
+  {
+   "q": "Can I go up instead of out?",
+   "a": "Often, if the foundation and framing can carry it and the height limit allows."
+  }
+ ],
+ "sources": "DOER energy code list; state ADU law; 780 CMR snow table; Maynard demolition delay bylaw (search copy).",
+ "derived": {}
+}

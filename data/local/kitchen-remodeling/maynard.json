@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "maynard",
+ "meta": "Kitchen remodeling in Maynard, MA: gas lines in most homes, pre-1940 walls and wiring, two-family kitchens stacked above each other, permits.",
+ "answer": "Waterfront Construction remodels kitchens in Maynard, where 62% of occupied homes heat with Eversource gas, so most houses already have a gas line that a range can share. What sits behind the old cabinets matters just as much, because a third of homes in town were built before 1940. Our kitchen process is on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls built before 1940",
+   "paragraphs": [
+    "Opening a kitchen wall in a pre-war Maynard house can reveal plaster on wood lath, balloon framing with open channels up to the attic, and wiring older than the current code allows. Any of those changes the scope. Fire blocking has to be added where framing is open, and old circuits feeding the counters have to be replaced with new ones.",
+    "Floors in old kitchens are often out of level by an inch or more across the room. Cabinets and a stone top need a flat base, so leveling the subfloor belongs in the estimate."
+   ]
+  },
+  {
+   "heading": "Gas, plumbing and the permits",
+   "paragraphs": [
+    "Moving a gas range to an island means a new line run by a licensed gas fitter, under a permit. Moving a sink means a licensed plumber's permit and a vent that reaches the stack. New appliance circuits need an electrician's permit. Cabinets and counters alone need none. In Maynard each trade permit is filed through the online portal; see the [Maynard page](/service-areas/maynard).",
+    "If walls move or a beam goes in, a building permit is required as well."
+   ]
+  },
+  {
+   "heading": "Stacked kitchens in a two-family",
+   "paragraphs": [
+    "In a two- or three-family building, kitchens usually sit one above another, sharing the plumbing stack and the chimney or vent chase. Remodeling the lower kitchen can mean working on pipes that serve the unit above, so tenants need notice of any shutoffs. Sound and fire separation between units also has to be kept when ceilings are opened."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our finished kitchen",
+  "text": "In Mansfield, about 30 miles southeast, we photographed a finished kitchen with white shaker cabinets, a dark island whose veined top wraps down one side, three glass pendants and a gray backsplash."
+ },
+ "faqs": [
+  {
+   "q": "Can I move my gas range to an island?",
+   "a": "Yes, with a new line installed by a licensed gas fitter under a permit."
+  },
+  {
+   "q": "What if my old kitchen has knob-and-tube wiring?",
+   "a": "The circuits in the remodeled area are replaced by an electrician under a permit."
+  },
+  {
+   "q": "Will remodeling my first-floor kitchen affect upstairs tenants?",
+   "a": "It can, through shared pipes and vents; plan shutoffs and give notice."
+  }
+ ],
+ "sources": "ACS B25040, B25034; MassGIS utilities; state permit rules.",
+ "derived": {}
+}

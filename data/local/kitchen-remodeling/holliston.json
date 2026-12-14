@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "holliston",
+ "meta": "Kitchen remodeling in Holliston, MA: what 1950s and 1960s houses hide behind the cabinets, gas lines, and which trades need permits.",
+ "answer": "Four in ten Holliston homes went up in the 1950s and 1960s, and a kitchen in one of them opens onto wiring, plumbing and framing from that era. Waterfront Construction remodels kitchens in Holliston from its Northborough office; the scope of the work is on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind mid-century cabinets",
+   "paragraphs": [
+    "The Census dates 16% of Holliston's homes to the 1950s and 24% to the 1960s. A kitchen of that age may have two-wire circuits without a ground, one circuit feeding both counters and the refrigerator, galvanized steel water lines and cast-iron drains. None of that has to be a crisis, but it costs less to fix while the walls are open than after new cabinets are hung. A useful estimate separates the finish work from the allowance for what turns up behind it."
+   ]
+  },
+  {
+   "heading": "Layout in a ranch or split-level",
+   "paragraphs": [
+    "Houses from those decades often close the kitchen off from the living room with a wall that may or may not carry the roof. Cabinets, counters and finishes need no building permit, but taking out or moving that wall does, and a bearing wall needs a beam sized for the load above it plus posts that land on the foundation."
+   ]
+  },
+  {
+   "heading": "Gas, water and wiring",
+   "paragraphs": [
+    "With 58% of Holliston homes heated by gas, a gas line may already reach the range. Moving it, or the sink, means a permit pulled by a Massachusetts-licensed gas fitter or plumber, and new circuits need one from a licensed electrician. A range hood that vents outdoors needs its wall or roof opening planned before cabinets are ordered. The [Holliston page](/service-areas/holliston) explains where those permits are filed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our nearest documented kitchen",
+  "text": "The kitchen we have documented is in Mansfield, about 16 miles southeast: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room, not what was found behind its walls."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cabinets and change the counters?",
+   "a": "Yes. Counters, backsplash and cabinet fronts can change without a building permit as long as no plumbing or wiring moves."
+  },
+  {
+   "q": "Does a kitchen in an older house need lead-safe work?",
+   "a": "If the house was built before 1978 and the job disturbs more than 6 square feet of painted surface in the room, yes."
+  },
+  {
+   "q": "Can the stove switch from gas to electric?",
+   "a": "It can. The range needs a dedicated circuit, and the old gas line should be capped by a licensed gas fitter."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 454 CMR 22.00.",
+ "derived": {
+  "40": "16+24"
+ }
+}

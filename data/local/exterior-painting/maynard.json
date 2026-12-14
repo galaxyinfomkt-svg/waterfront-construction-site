@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "maynard",
+ "meta": "Exterior painting in Maynard, MA: 1,069 inventoried buildings, Colonial Revival and Italianate trim, lead-safe scraping and 49 inches of rain.",
+ "answer": "Waterfront Construction paints exteriors in Maynard, where the state inventory records 1,069 buildings, a large record for its size. Colonial Revival houses lead the list with 267 entries. Their clapboards, porches and cornices hold decades of paint, and getting a new coat to last is mostly preparation. Our coating systems are on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Styles in the inventory",
+   "paragraphs": [
+    "After Colonial Revival come four-squares with 72 entries, Victorian Eclectic with 71, Italianate with 68, bungalows with 46 and capes with 39. Italianate houses have bracketed eaves and window hoods; Victorians carry turned porch posts and shingled gables. Each detail has corners and end grain where paint breaks down first, and those are the places to probe for rot before any primer.",
+    "Maynard has no local historic district, so paint colours are not reviewed by a commission. An owner can choose a historically suitable scheme or a modern one.",
+    "Four-squares and bungalows have deep porch ceilings and wide eaves. Those stay damp and grow mildew, so they need washing and drying before any sanding starts, and a separate line in the quote."
+   ]
+  },
+  {
+   "heading": "Lead-safe preparation",
+   "paragraphs": [
+    "Nearly all these houses predate 1978. Once paid work disturbs more than 20 square feet of painted exterior surface, the state lead-safe rule applies: ground covers, no open-flame burning or dry power sanding without controls, and a documented cleanup. On a two-family with a tenant upstairs, the rule protects the occupants as well.",
+    "Aluminum or vinyl added over the original wood often leaves only the trim exposed. Painting then means trim, porches and windows, with the same lead rules for each."
+   ]
+  },
+  {
+   "heading": "Moisture and the season",
+   "paragraphs": [
+    "Maynard averages about 49 inches of precipitation a year. Clapboards need time to dry after rain before primer, and porches shaded by trees dry slowest. A scope that lists priming bare wood the same day it is scraped, and caulking only where water should not enter, will hold up longer.",
+    "No building permit is needed for painting under the state code; the [Maynard page](/service-areas/maynard) covers the permits the town does issue."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does Maynard approve exterior paint colours?",
+   "a": "No local historic district exists, so there is no colour review."
+  },
+  {
+   "q": "What does lead-safe painting involve?",
+   "a": "Containment on the ground, controlled scraping and a documented cleanup once more than 20 square feet is disturbed."
+  },
+  {
+   "q": "Is a porch worth painting separately?",
+   "a": "It can be. Floors, rails and steps take foot traffic and standing water, so they tend to need a coat well before the clapboards do."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; NOAA climate grid; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "sutton",
+ "meta": "Kitchen remodeling in Sutton, MA: cooking without utility gas, propane or induction, dated 1980s and 2000s layouts, islands, venting and permits.",
+ "answer": "Only 11% of occupied Sutton homes heat with utility gas, so the cooking question comes first: electric, induction or a propane tank outside. Each one leads to different wiring, venting and permits. Waterfront Construction lays out its approach to cabinets, counters and layout on the [kitchens page](/services/kitchen-remodeling); here is how the choices play out in town.",
+ "sections": [
+  {
+   "heading": "Choosing the fuel before the range",
+   "paragraphs": [
+    "Bottled gas already heats 212 homes here, and a house with a tank can usually feed a range from it once the line and regulator are sized for the extra demand. A licensed gas fitter runs and tests that line. Without a tank, induction gives the same quick response on a heavy electric circuit, and the question becomes whether the panel has room for it.",
+    "Decide early. The cooktop fixes the hood, the hood fixes the duct route, and the duct may cross a joist that the island lights also need."
+   ]
+  },
+  {
+   "heading": "Two generations of builder kitchens",
+   "paragraphs": [
+    "Kitchens from the 1980s, the decade of 22% of the town's homes, often pair a peninsula with a dropped soffit and a fluorescent box. Pull the soffit and you may find empty air, or a duct and a drain from the bath above. One exploratory hole answers that before cabinets are ordered to full height.",
+    "Houses of the 2000s, 17% of the stock, may have a larger room with an island too small to sit at. There the cabinets may be worth keeping. New counters, a longer island and better lighting can change the room while the plumbing stays put."
+   ]
+  },
+  {
+   "heading": "Walls, beams and the dining room",
+   "paragraphs": [
+    "Removing the wall to a formal dining room is the request that turns a cabinet job into a structural one. In a two-story colonial that wall commonly supports the floor above, and a flush beam has to be sized, posted and carried to a footing in the basement. It takes a building permit and puts the drawings ahead of the demolition.",
+    "Cabinets, counters and flooring by themselves need no building permit. Wiring and plumbing changes each bring a trade permit; our [Sutton page](/service-areas/sutton) covers filing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen of ours, 29 miles east",
+  "text": "The finished room in Mansfield has shaker doors in white, a dark veined island whose top runs down the side to the floor, three glass pendants above it and gray tile behind the counters. The photos show the result only. They do not record what was behind the walls or what it cost."
+ },
+ "faqs": [
+  {
+   "q": "Can I have a gas range if my street has no gas?",
+   "a": "With propane, yes. Allow space for the tank and have the line run under a gas permit."
+  },
+  {
+   "q": "How do I know if my panel can handle induction?",
+   "a": "An electrician adds up the existing loads and compares them with the service size before you buy the cooktop."
+  },
+  {
+   "q": "Is it worth keeping cabinets from the 2000s?",
+   "a": "If the boxes are solid and the layout works, new doors and counters may be enough."
+  }
+ ],
+ "sources": "ACS B25040, B25034; Massachusetts gas, plumbing and wiring permit rules.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "decks",
+ "town": "holliston",
+ "meta": "Decks in Holliston, MA: footings below frost for 139 freezing nights a year, a 40 psf ground snow load, the ledger, and wetland review near water.",
+ "answer": "In Holliston a deck has to ride out about 139 nights a year below freezing and carry a design ground snow load of 40 pounds per square foot. Waterfront Construction builds decks here from Northborough, 14 miles away; framing and material choices are on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "PRISM climate normals for the town centre give Holliston 139 frost nights in an average year, ranging from 120 to 161, plus 23 days when the air never climbs above freezing. Ground that freezes and thaws that often heaves anything set too shallow. Deck footings belong below the frost depth the building official sets, on undisturbed soil, with posts on metal bases above the concrete rather than buried in it."
+   ]
+  },
+  {
+   "heading": "Snow on the boards",
+   "paragraphs": [
+    "The state code gives Holliston a ground snow load of 40 pounds per square foot. A deck is framed to carry that on top of people and furniture, which sets joist size and spacing. Where a roof sheds onto the deck, drifting adds weight in the spots below the eaves. Composite boards and pressure-treated lumber both handle snow; how each ages and how to clear it is explained on the service page."
+   ]
+  },
+  {
+   "heading": "Ledger and wetlands",
+   "paragraphs": [
+    "An attached deck needs a building permit, and the joint where its ledger meets the house matters most for safety: through-bolts or structural screws into the rim joist, flashing above, and nothing fastened through siding alone. On a split-level, the rim may sit high above grade, so that joint also carries a long stair. Lots near water add a step. Within 100 feet of a wetland, the Conservation Commission may need to review the work first (310 CMR 10.02). The [Holliston page](/service-areas/holliston) lists the town office that issues the permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we documented",
+  "text": "Our fullest deck record is from Salem, NH, 42 miles north: a pressure-treated frame around an above-ground pool, gray boards with a picture-frame border and white rails with black balusters. It is out of state, so it shows the build but not a Holliston permit."
+ },
+ "faqs": [
+  {
+   "q": "How deep do the footings go?",
+   "a": "To the frost depth the Holliston building official requires for the site. Ask that the plan state it."
+  },
+  {
+   "q": "Can I replace only the boards?",
+   "a": "If the frame and ledger are sound, yes. New decking is the time to check joists for rot and the ledger for flashing."
+  },
+  {
+   "q": "Does a freestanding deck need a permit?",
+   "a": "That depends on size and height, and the building official decides. The state rule is firm only for attached decks."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; 780 CMR 10th ed.; 310 CMR 10.02."
+}

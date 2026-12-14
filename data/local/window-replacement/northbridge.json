@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "northbridge",
+ "meta": "Window replacement in Northbridge, MA: oil heats 49% of homes, every pre-1978 window counts as lead work, and new units need a permit.",
+ "answer": "Oil heats 3,260 of the 6,710 occupied homes in Northbridge, or 49%, so a leaky sash costs money with every tank delivery. Waterfront Construction puts new windows into houses across Northbridge and Whitinsville; our [window page](/services/window-replacement) compares the types.",
+ "sections": [
+  {
+   "heading": "Glass for a house heated by delivery",
+   "paragraphs": [
+    "When the heat arrives by truck, a window that whistles in January shows up on the next fill. Low-e double glazing with a warm-edge spacer is where the money should go, and the NFRC sticker on each unit lists the U-factor to compare from one quote to the next.",
+    "Gas heats 29% of Northbridge homes and electricity 16%. In a house with electric baseboard, that same sticker matters just as much, because each lost degree is billed by the kilowatt-hour.",
+    "Triple glazing is sold as well. On a wall that takes the winter wind head-on it can earn back part of its price; on a sheltered side, a good double unit usually does the job."
+   ]
+  },
+  {
+   "heading": "Insert or full frame",
+   "paragraphs": [
+    "An insert unit slides inside the existing frame and leaves the interior casing alone. That works when the old frame is square, dry and solid. Tearing out to the rough opening is the better choice once a sill has rotted or the jambs have racked out of square.",
+    "Older double-hungs with sash weights leave hollow pockets on each side. A tear-out lets those cavities be packed with insulation before fresh casing goes on."
+   ]
+  },
+  {
+   "heading": "Lead rules and paperwork",
+   "paragraphs": [
+    "In Massachusetts, swapping any window in a house built before 1978 is lead work, no matter how little paint is disturbed, and more than half of Northbridge's homes are older than 1980. New windows also need a permit, filed with the office named on our [Northbridge page](/service-areas/northbridge).",
+    "Ask that the estimate show the lead-safe setup, the windows and the interior trim as separate lines, so you can see what each opening costs."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Openings we documented",
+  "text": "On the Lynnfield exterior remodel, about 41 miles northeast, black units went in, three with arched tops, while the second floor of the main house was wrapped. That is newer framing, not an older Northbridge house with weight pockets."
+ },
+ "faqs": [
+  {
+   "q": "Is every old window lead work?",
+   "a": "In a pre-1978 home, yes. Any paid replacement falls under the rule."
+  },
+  {
+   "q": "Will Northbridge want a permit for new windows?",
+   "a": "Yes. State code requires one for replacement units."
+  },
+  {
+   "q": "Can I still claim the federal tax credit for windows?",
+   "a": "No. The 25C credit ended for windows placed in service after December 31, 2025."
+  }
+ ],
+ "sources": "Census B25040; 454 CMR 22.00; IRS 25C.",
+ "derived": {}
+}

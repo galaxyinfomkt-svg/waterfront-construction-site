@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "leicester",
+ "meta": "Deck building in Leicester, MA: about 124 frost nights a year, a 50 psf ground snow figure, and a local wetland bylaw with a 100-foot buffer.",
+ "answer": "Leicester averages about 124 nights of frost a year, so a deck there is only as steady as the footings under it. Waterfront Construction designs and builds decks in Leicester, roughly 15 miles west of Northborough. Board, railing and stair options are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings and snow load",
+   "paragraphs": [
+    "The NOAA normals for the town center range from about 100 frost nights in a mild year to 143 in a hard one. Footings have to bottom out below the frost line on undisturbed soil, or the posts rise and settle with the ground every season.",
+    "The state code gives Leicester a ground snow load of 50 psf, and a deck under a roof edge also catches what slides off. Joists, beams and the ledger are sized for that weight, and the ledger is through-bolted to the house band with flashing lapped over it.",
+    "Stairs need the same care as the posts. A bottom step resting on loose gravel lifts while the deck holds still, and the last riser ends up a different height from the rest. Setting the stair on a footing or a thickened pad keeps every step even."
+   ]
+  },
+  {
+   "heading": "Ponds, brooks and the bylaw",
+   "paragraphs": [
+    "Leicester's Conservation Commission works under the state Wetlands Protection Act and a town wetland bylaw of its own. Digging footings within 100 feet of a wetland, pond or stream is work in the buffer zone and needs a filing with the commission before the building permit moves.",
+    "The town's pool permit checklist asks for a Conservation Commission affidavit, a sign that the town looks at wet ground before yard projects. If your lot falls toward water, talk to the commission first."
+   ]
+  },
+  {
+   "heading": "Permit",
+   "paragraphs": [
+    "Every attached deck needs a building permit. How Leicester's building office takes applications is on our [Leicester page](/service-areas/leicester).",
+    "Bring a plot plan to the first conversation. It should show the house, the lot lines, any well or septic area and the edge of wet ground, because each of those can shift where the deck is allowed to stand."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "Our above-ground pool deck in Salem, NH, about 52 miles northeast, shows a pressure-treated frame, gray decking with a picture-frame border, and white rails with black balusters."
+ },
+ "faqs": [
+  {
+   "q": "Pressure-treated or composite boards?",
+   "a": "Treated boards need stain every few seasons; composite needs washing. The frame under either one is treated lumber."
+  },
+  {
+   "q": "Can a deck wrap around an above-ground pool?",
+   "a": "Yes. The pool also needs its own barrier and gate, and Leicester has a separate pool permit checklist."
+  },
+  {
+   "q": "Does a low deck near the ground need real footings?",
+   "a": "Yes. A low deck resting on surface blocks moves with frost just like a tall one."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR; 310 CMR 10.02; Leicester Conservation Commission.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "milford",
+ "meta": "Bathroom remodeling in Milford, MA for apartments, condos and stacked baths: shutoffs, drains, fans and waterproofing. Free itemized estimate.",
+ "answer": "With 1,628 Milford homes in buildings of five units or more, plenty of bathrooms in town have someone living directly underneath. Waterfront Construction remodels bathrooms in Milford, and in that setting keeping water where it belongs comes ahead of tile color; see the [bathroom remodeling page](/services/bathroom-remodeling) for the full scope.",
+ "sections": [
+  {
+   "heading": "When another home is below yours",
+   "paragraphs": [
+    "A leak in a detached house stains your own ceiling. In a condo or apartment it stains someone else's. Before demolition, find the shutoff that serves only your unit, and have the plumber prove it holds. Many older buildings have a valve for the whole riser and nothing closer, which means scheduling an outage with the association or the landlord.",
+    "Ask for the shower floor to be flood tested: the drain is plugged, the pan is filled and left to stand, and the ceiling beneath is checked before any tile goes down. Put that line into the written scope. Also ask which layer is the waterproof one, because grout and cement board are not."
+   ]
+  },
+  {
+   "heading": "Pipes that rise in a straight line",
+   "paragraphs": [
+    "Two-family and larger buildings tend to place baths one above another along a common stack. The toilet wants to remain close to it. Moving the bowl means a longer drain with enough slope, cut through joists that also hold the neighbor's ceiling. Reversing the vanity and the tub can give a better room while leaving the toilet alone.",
+    "Cast-iron stacks in pre-war buildings may be thin at the back, where nobody looks. If the wall is open, tap along the pipe and look for rust trails. Replacing one floor's section while access is free costs less trouble than returning later through finished tile.",
+    "Drain changes require a plumbing permit taken out by the plumber doing the work. New tile over the same fixtures does not call for a building permit."
+   ]
+  },
+  {
+   "heading": "Air, outlets and small rooms",
+   "paragraphs": [
+    "Interior baths without a window depend wholly on the fan. It should blow to the outdoors through its own duct. In multi-unit buildings a shared shaft may exist, and connecting a stronger fan to it can push damp air into another apartment, so ask the building manager what the shaft was designed to take.",
+    "All outlets in the room need GFCI protection. In a tight plan, a pocket or outward-swinging door, a wall-mounted faucet and a glass panel in place of a curtain each give back a few inches."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Glass and tile up close",
+  "text": "The gallery covers several Massachusetts baths, with tiled walk-in showers, neo-angle enclosures and a hinged panel on a tub. Towns are withheld, and we cannot tell you from the photos that any of them was in an apartment building."
+ },
+ "faqs": [
+  {
+   "q": "Does my condo board have to approve a bath remodel?",
+   "a": "Often, where drains, vents or floors are common property. Read the master deed and send the board the scope before you sign."
+  },
+  {
+   "q": "Can I keep the only bathroom usable?",
+   "a": "Not at every stage. Agree on when the toilet goes back each evening, or arrange the use of another bath for the tile phase."
+  },
+  {
+   "q": "Does Milford have public sewer?",
+   "a": "The town runs a Sewer Department and its own treatment plant. Check that your street is connected; the [Milford page](/service-areas/milford) has more."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Town of Milford Sewer Department, checked 2026-12-14; state plumbing permit rule."
+}

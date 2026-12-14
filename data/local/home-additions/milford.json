@@ -1,0 +1,55 @@
+{
+ "service": "home-additions",
+ "town": "milford",
+ "meta": "Home additions in Milford, MA: setbacks, sewer or septic, accessory units and tying new framing to an old house. Free itemized estimate.",
+ "answer": "An addition in Milford begins with two questions for the town: how close to the lot line can it go, and what does the house drain into? Waterfront Construction builds additions in Milford, and the stages from sketch to final inspection are described on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "One office for zoning and structure",
+   "paragraphs": [
+    "Milford's Building Commissioner serves as Zoning Officer too. That is convenient, since a plan that fails on setbacks never reaches the question of beams. Bring a plot plan showing the house, the garage, the driveway and the proposed corner closest to each boundary. On a narrow lot, going up over an existing room or filling an inside corner may pass where a wing to the side would not.",
+    "Should the plan miss the rule by a little, the next stop is a zoning board and not a building permit. Find that out while the drawing is still a sketch."
+   ]
+  },
+  {
+   "heading": "Sewer changes the bedroom question",
+   "paragraphs": [
+    "The town operates a sewer system with its own treatment plant. For a house tied into it, an extra bedroom raises no septic review, which removes a step that owners in unsewered towns face. Do not assume, though. An address that still relies on a tank goes to the Board of Health before a bedroom is added. A sewer bill, or a call to the department, settles it.",
+    "Adding a bath to the new wing also means checking that the drain can run downhill to the existing line. If it cannot, a pump is the fallback, and its noise and power supply belong in the plan."
+   ]
+  },
+  {
+   "heading": "Accessory units on a single-family lot",
+   "paragraphs": [
+    "Since early 2025, Massachusetts has allowed one accessory unit by right in single-family zones, capped at 900 square feet or half the size of the main house, whichever is less. Milford has 6,454 detached houses, so the rule could reach many owners here. We have not confirmed how the town's own zoning text treats parking or placement for these units; ask before paying for drawings.",
+    "A unit above a garage needs its own stairs and fire separation from the cars. One attached to the house shares a wall that should be built for sound as well as fire."
+   ]
+  },
+  {
+   "heading": "Joining new to old",
+   "paragraphs": [
+    "The seam is where additions fail. Foundations poured decades apart settle at different rates, so the joint needs pins or a clean break that is flashed and allowed to move. Line up floor heights early, because half an inch becomes a lip in the doorway. Milford follows the base state energy code, yet insulating above the minimum while walls are open is cheap compared with doing it afterward."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Foundation work in pictures",
+  "text": "Needham, 18 miles northeast, is the site of a front porch we added to a two-story colonial. Excavation, fresh concrete and the porch frame are all visible. It added covered space and not heated rooms."
+ },
+ "faqs": [
+  {
+   "q": "Can a two-family add an accessory unit under the same rule?",
+   "a": "That depends on the zoning district and the building. Put the question to the Zoning Officer in writing."
+  },
+  {
+   "q": "Will my heating system carry the new rooms?",
+   "a": "Only a load calculation can say. A separate heat pump for the addition is one way to leave the old boiler alone."
+  },
+  {
+   "q": "Whom do I call about setbacks?",
+   "a": "Building & Inspections; the number is on the [Milford page](/service-areas/milford)."
+  }
+ ],
+ "sources": "Town of Milford pages, checked 2026-12-14; state ADU rule (2025); Title 5; Census ACS 2020-24; DOER list."
+}

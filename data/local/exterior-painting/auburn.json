@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "auburn",
+ "meta": "Exterior painting in Auburn, MA: Victorian trim, 207 houses on the state inventory, wood repair before paint and lead-safe scraping.",
+ "answer": "The state's historic inventory lists 207 properties in Auburn, and Victorian Eclectic is the label it uses most, and houses of that kind come with porches, brackets and shingle bands that ask for a patient brush. Waterfront Construction paints those houses and the plainer ones around them. Coatings and sequence are covered on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a house with a lot of trim",
+   "paragraphs": [
+    "On a Victorian the body is the quick part. Turned posts, spindles, brackets and window hoods hold most of the edges, and edges are where paint fails first, since a coat pulls thin around a sharp corner. Easing those edges slightly with sandpaper lets the primer build up where it is needed.",
+    "Before any color goes on, walk the trim with an awl. Soft spots at the foot of a post or the end of a sill can be dug out and filled with a two-part epoxy when they are shallow. Deeper rot wants a new piece, shaped to match and primed on all six sides, including the cut ends.",
+    "Three colors are plenty for most such houses: body, trim and a dark accent for sash and doors. Test them on a board you can carry from the sunny side to the shady one."
+   ]
+  },
+  {
+   "heading": "What the listing means for you",
+   "paragraphs": [
+    "Of the inventoried places, 156 carry dates in the 1800s and 25 are older still; the earliest is put at 1729. Being on that list records a building's history. It does not add a paint review, and a 2024 town plan reports no local historic district in Auburn, so no board approves your palette.",
+    "The age does matter for safety. Scraping or sanding more than 20 square feet of exterior paint on a pre-1978 house is regulated lead work, with ground covers, wet methods and a documented cleanup. Ask who will do that part and how the debris leaves the site."
+   ]
+  },
+  {
+   "heading": "Picking the weeks",
+   "paragraphs": [
+    "Auburn gets about 49 inches of rain and melted snow in an average year, spread through every season. Wood needs time to dry after a wash or a storm, and a moisture meter is a better judge than the calendar. Work in the shade where possible, following the sun around the house.",
+    "Evenings count as well. When dew arrives early in fall, the last coat should be on by mid-afternoon. No building permit is involved in painting; for projects that need one, the [Auburn page](/service-areas/auburn) has the address."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I have to repaint every side at once?",
+   "a": "No. South and west walls wear out sooner, and painting two sides now and two later is a fair plan if the color is recorded."
+  },
+  {
+   "q": "Can a pressure washer speed up the prep?",
+   "a": "Use it gently, if at all. A strong jet drives water behind clapboards and can raise the grain. A brush, mild cleaner and a garden hose do the job."
+  },
+  {
+   "q": "Why do nail heads show rust through new paint?",
+   "a": "Old steel nails bleed. Each one is sanded, sunk a little, spot-primed with a rust-blocking primer and filled before the finish coat."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; 2024 housing plan; PRISM precipitation average; 454 CMR 22.00.",
+ "derived": {}
+}
