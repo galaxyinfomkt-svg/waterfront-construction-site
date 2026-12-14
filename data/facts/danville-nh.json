@@ -167,17 +167,125 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 203,
+  "housing": {
+   "homes": 1906,
+   "typicalYearBuilt": 1993,
+   "pctBuiltBefore1940": 7,
+   "pctBuiltBefore1960": 9,
+   "pctBuiltBefore1980": 15,
+   "pctOwnerOccupied": 97,
+   "pctRenterOccupied": 3,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 7,
+    "1940s": 0,
+    "1950s": 2,
+    "1960s": 0,
+    "1970s": 6,
+    "1980s": 27,
+    "1990s": 30,
+    "2000s": 12,
+    "2010s": 10,
+    "2020s": 5
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Danville town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1596,
+   "attached": 59,
+   "two": 42,
+   "threeFour": 20,
+   "fivePlus": 0,
+   "mobile": 189,
+   "total": 1906
+  },
+  "heating": {
+   "occupiedHomes": 1804,
+   "homes": {
+    "gas": 15,
+    "bottled": 630,
+    "electric": 22,
+    "oil": 961,
+    "wood": 130,
+    "other": 46
+   },
+   "pct": {
+    "gas": 1,
+    "bottled": 35,
+    "electric": 1,
+    "oil": 53,
+    "wood": 7,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 437600,
+  "climate": {
+   "frostNightsPerYear": 141,
+   "frostNightsRange": [
+    123,
+    156
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
   "4",
   "5",
+  "6",
   "7",
   "9",
   "10",
+  "12",
+  "15",
+  "20",
+  "22",
   "26",
+  "27",
+  "30",
+  "33",
+  "35",
+  "42",
   "44",
+  "46",
+  "47",
   "49",
   "52",
-  "61"
+  "53",
+  "59",
+  "61",
+  "84",
+  "97",
+  "123",
+  "130",
+  "141",
+  "156",
+  "189",
+  "203",
+  "630",
+  "961",
+  "1596",
+  "1804",
+  "1906",
+  "1991",
+  "1993",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "437600"
  ]
 }

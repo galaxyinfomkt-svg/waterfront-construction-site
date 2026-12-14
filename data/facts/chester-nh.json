@@ -167,17 +167,120 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 456,
+  "housing": {
+   "homes": 1850,
+   "typicalYearBuilt": 1991,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 36,
+   "pctOwnerOccupied": 98,
+   "pctRenterOccupied": 2,
+   "pctSingleFamily": 88,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 1,
+    "1950s": 6,
+    "1960s": 5,
+    "1970s": 8,
+    "1980s": 12,
+    "1990s": 16,
+    "2000s": 23,
+    "2010s": 12,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Chester town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1634,
+   "attached": 112,
+   "two": 80,
+   "threeFour": 0,
+   "fivePlus": 8,
+   "mobile": 16,
+   "total": 1850
+  },
+  "heating": {
+   "occupiedHomes": 1850,
+   "homes": {
+    "gas": 44,
+    "bottled": 413,
+    "electric": 144,
+    "oil": 1108,
+    "wood": 112,
+    "other": 29
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 22,
+    "electric": 8,
+    "oil": 60,
+    "wood": 6,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 552300,
+  "climate": {
+   "frostNightsPerYear": 145,
+   "frostNightsRange": [
+    128,
+    161
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "4",
+  "5",
   "6",
   "7",
+  "8",
   "9",
   "10",
   "12",
+  "16",
+  "22",
+  "23",
+  "29",
   "31",
+  "36",
+  "44",
+  "46",
   "47",
   "48",
   "52",
-  "64"
+  "60",
+  "64",
+  "80",
+  "88",
+  "98",
+  "112",
+  "128",
+  "144",
+  "145",
+  "161",
+  "413",
+  "456",
+  "1108",
+  "1634",
+  "1850",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "552300"
  ]
 }

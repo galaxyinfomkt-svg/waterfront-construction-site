@@ -167,16 +167,171 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 111,
+  "housing": {
+   "homes": 3275,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 33,
+   "pctBuiltBefore1980": 59,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 3,
+    "1950s": 14,
+    "1960s": 12,
+    "1970s": 14,
+    "1980s": 5,
+    "1990s": 17,
+    "2000s": 15,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Georgetown town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2668,
+   "attached": 125,
+   "two": 91,
+   "threeFour": 107,
+   "fivePlus": 284,
+   "mobile": 0,
+   "total": 3275
+  },
+  "heating": {
+   "occupiedHomes": 3227,
+   "homes": {
+    "gas": 1799,
+    "bottled": 286,
+    "electric": 179,
+    "oil": 884,
+    "wood": 28,
+    "other": 51
+   },
+   "pct": {
+    "gas": 56,
+    "bottled": 9,
+    "electric": 6,
+    "oil": 27,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 651200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 323,
+   "datedBefore1800": 31,
+   "dated1800s": 272,
+   "dated1900to1949": 17,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     66
+    ],
+    [
+     "Federal",
+     64
+    ],
+    [
+     "Italianate",
+     27
+    ],
+    [
+     "Victorian Eclectic",
+     26
+    ],
+    [
+     "Altered beyond recognition",
+     14
+    ],
+    [
+     "Second Empire",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 128,
+   "frostNightsRange": [
+    103,
+    147
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
   "5",
   "6",
   "8",
   "9",
+  "10",
   "12",
   "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "26",
+  "27",
+  "28",
+  "29",
+  "31",
   "33",
   "44",
+  "48",
   "49",
-  "52"
+  "51",
+  "52",
+  "56",
+  "59",
+  "64",
+  "66",
+  "81",
+  "84",
+  "91",
+  "103",
+  "107",
+  "111",
+  "125",
+  "128",
+  "147",
+  "179",
+  "272",
+  "284",
+  "286",
+  "323",
+  "884",
+  "1670",
+  "1799",
+  "1974",
+  "1991",
+  "2020",
+  "2024",
+  "2668",
+  "3227",
+  "3275",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "651200"
  ]
 }

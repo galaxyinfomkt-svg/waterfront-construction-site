@@ -167,17 +167,189 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 15,
+  "housing": {
+   "homes": 25188,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 46,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 62,
+   "pctRenterOccupied": 38,
+   "pctSingleFamily": 45,
+   "pctIn2to4FamilyBuildings": 29,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 4,
+    "1950s": 7,
+    "1960s": 8,
+    "1970s": 11,
+    "1980s": 16,
+    "1990s": 12,
+    "2000s": 5,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Taunton city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11281,
+   "attached": 1706,
+   "two": 3476,
+   "threeFour": 3823,
+   "fivePlus": 4024,
+   "mobile": 870,
+   "total": 25188
+  },
+  "heating": {
+   "occupiedHomes": 24063,
+   "homes": {
+    "gas": 11923,
+    "bottled": 1162,
+    "electric": 4078,
+    "oil": 6419,
+    "wood": 225,
+    "other": 227
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 5,
+    "electric": 17,
+    "oil": 27,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 422800,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1067,
+   "datedBefore1800": 47,
+   "dated1800s": 679,
+   "dated1900to1949": 240,
+   "oldestDatedYear": 1688,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     175
+    ],
+    [
+     "Greek Revival",
+     127
+    ],
+    [
+     "Queen Anne",
+     94
+    ],
+    [
+     "Colonial Revival",
+     92
+    ],
+    [
+     "Federal",
+     74
+    ],
+    [
+     "Colonial",
+     62
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Church Green Local Historic District",
+    "Neck of Land Cemetery"
+   ],
+   "nationalRegisterDistricts": [
+    "Bristol County Courthouse Complex",
+    "Church Green Historic District",
+    "Hopewell Mills District",
+    "Old Colony Iron Works - Nemasket Mill Complex",
+    "Reed and Barton Complex",
+    "Saint Mary's Complex",
+    "Taunton Green Historic District",
+    "Taunton State Hospital",
+    "Whittenton Mills Complex"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 123,
+   "frostNightsRange": [
+    97,
+    136
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "2",
   "3",
+  "4",
+  "5",
   "7",
+  "8",
   "9",
   "11",
+  "12",
   "13",
   "14",
+  "15",
+  "16",
+  "17",
+  "20",
   "27",
+  "29",
+  "35",
+  "38",
   "40",
   "44",
+  "45",
+  "46",
+  "47",
+  "50",
   "52",
-  "62"
+  "62",
+  "64",
+  "74",
+  "92",
+  "94",
+  "97",
+  "123",
+  "127",
+  "136",
+  "175",
+  "225",
+  "227",
+  "240",
+  "679",
+  "870",
+  "1067",
+  "1162",
+  "1688",
+  "1706",
+  "1965",
+  "1991",
+  "2020",
+  "2024",
+  "3476",
+  "3823",
+  "4024",
+  "4078",
+  "6419",
+  "11281",
+  "11923",
+  "24063",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "25188",
+  "422800"
  ]
 }

@@ -167,19 +167,173 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 631,
+  "housing": {
+   "homes": 2329,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 31,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 64,
+   "pctRenterOccupied": 36,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 15,
+   "pctByDecade": {
+    "pre1940": 31,
+    "1940s": 5,
+    "1950s": 5,
+    "1960s": 4,
+    "1970s": 9,
+    "1980s": 19,
+    "1990s": 11,
+    "2000s": 13,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Warren town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1321,
+   "attached": 22,
+   "two": 150,
+   "threeFour": 202,
+   "fivePlus": 467,
+   "mobile": 167,
+   "total": 2329
+  },
+  "heating": {
+   "occupiedHomes": 2176,
+   "homes": {
+    "gas": 450,
+    "bottled": 157,
+    "electric": 638,
+    "oil": 592,
+    "wood": 288,
+    "other": 51
+   },
+   "pct": {
+    "gas": 21,
+    "bottled": 7,
+    "electric": 29,
+    "oil": 27,
+    "wood": 13,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 333700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 267,
+   "datedBefore1800": 17,
+   "dated1800s": 231,
+   "dated1900to1949": 19,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     71
+    ],
+    [
+     "Victorian Eclectic",
+     39
+    ],
+    [
+     "Italianate",
+     23
+    ],
+    [
+     "Queen Anne",
+     21
+    ],
+    [
+     "Federal",
+     13
+    ],
+    [
+     "Altered beyond recognition",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 143,
+   "frostNightsRange": [
+    123,
+    162
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "2",
   "3",
   "4",
   "5",
+  "6",
   "7",
   "8",
   "9",
   "10",
+  "11",
+  "13",
+  "15",
+  "17",
+  "19",
+  "21",
+  "22",
+  "23",
+  "27",
   "29",
+  "31",
+  "36",
+  "39",
+  "41",
+  "48",
   "49",
   "51",
   "52",
+  "54",
+  "57",
   "63",
-  "64"
+  "64",
+  "71",
+  "123",
+  "143",
+  "150",
+  "157",
+  "162",
+  "167",
+  "202",
+  "231",
+  "267",
+  "288",
+  "450",
+  "467",
+  "592",
+  "631",
+  "638",
+  "1321",
+  "1720",
+  "1975",
+  "1991",
+  "2020",
+  "2024",
+  "2176",
+  "2329",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "333700"
  ]
 }

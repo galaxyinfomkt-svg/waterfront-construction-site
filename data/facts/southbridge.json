@@ -167,18 +167,187 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 497,
+  "housing": {
+   "homes": 7599,
+   "typicalYearBuilt": 1956,
+   "pctBuiltBefore1940": 33,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 43,
+   "pctRenterOccupied": 57,
+   "pctSingleFamily": 38,
+   "pctIn2to4FamilyBuildings": 39,
+   "pctByDecade": {
+    "pre1940": 33,
+    "1940s": 9,
+    "1950s": 13,
+    "1960s": 10,
+    "1970s": 12,
+    "1980s": 11,
+    "1990s": 7,
+    "2000s": 4,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Southbridge Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2899,
+   "attached": 135,
+   "two": 1163,
+   "threeFour": 1825,
+   "fivePlus": 1568,
+   "mobile": 9,
+   "total": 7599
+  },
+  "heating": {
+   "occupiedHomes": 7260,
+   "homes": {
+    "gas": 2852,
+    "bottled": 219,
+    "electric": 1871,
+    "oil": 2086,
+    "wood": 55,
+    "other": 171
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 3,
+    "electric": 26,
+    "oil": 29,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 294800,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 362,
+   "datedBefore1800": 11,
+   "dated1800s": 222,
+   "dated1900to1949": 117,
+   "oldestDatedYear": 1730,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     67
+    ],
+    [
+     "Colonial Revival",
+     59
+    ],
+    [
+     "Victorian Eclectic",
+     43
+    ],
+    [
+     "Italianate",
+     21
+    ],
+    [
+     "Queen Anne",
+     19
+    ],
+    [
+     "Federal",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "American Optical Company Historic District",
+    "Bacon - Morse Historic District",
+    "Central Mills Historic District",
+    "Centre Village Historic District",
+    "Glover Street Historic District",
+    "Hamilton Woolen Company Historic District",
+    "High - School Streets Historic District",
+    "Maple Street Historic District",
+    "Sacred Heart Church Historic District",
+    "Twinehurst American Optical Company Neighborhood",
+    "Upper Chapin Street Historic District",
+    "Windsor Court Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    122,
+    161
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
+  "4",
   "5",
   "6",
+  "7",
   "8",
   "9",
+  "10",
   "11",
+  "12",
+  "13",
+  "19",
+  "21",
   "26",
+  "29",
+  "32",
+  "33",
+  "38",
+  "39",
   "42",
   "43",
+  "50",
   "52",
+  "55",
+  "57",
+  "59",
   "60",
-  "65"
+  "65",
+  "67",
+  "76",
+  "117",
+  "122",
+  "135",
+  "144",
+  "161",
+  "171",
+  "219",
+  "222",
+  "362",
+  "497",
+  "1163",
+  "1568",
+  "1730",
+  "1825",
+  "1871",
+  "1956",
+  "1991",
+  "2020",
+  "2024",
+  "2086",
+  "2852",
+  "2899",
+  "7260",
+  "7599",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "294800"
  ]
 }

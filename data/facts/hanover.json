@@ -167,19 +167,171 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 50,
+  "housing": {
+   "homes": 5131,
+   "typicalYearBuilt": 1978,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 19,
+   "pctBuiltBefore1980": 52,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 2,
+    "1950s": 8,
+    "1960s": 24,
+    "1970s": 9,
+    "1980s": 16,
+    "1990s": 11,
+    "2000s": 9,
+    "2010s": 8,
+    "2020s": 5
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hanover town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4112,
+   "attached": 246,
+   "two": 45,
+   "threeFour": 176,
+   "fivePlus": 552,
+   "mobile": 0,
+   "total": 5131
+  },
+  "heating": {
+   "occupiedHomes": 5015,
+   "homes": {
+    "gas": 2523,
+    "bottled": 106,
+    "electric": 482,
+    "oil": 1818,
+    "wood": 22,
+    "other": 22
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 2,
+    "electric": 10,
+    "oil": 36,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 755400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 479,
+   "datedBefore1800": 88,
+   "dated1800s": 297,
+   "dated1900to1949": 63,
+   "oldestDatedYear": 1693,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     81
+    ],
+    [
+     "Federal",
+     52
+    ],
+    [
+     "Colonial",
+     31
+    ],
+    [
+     "Altered beyond recognition",
+     26
+    ],
+    [
+     "Italianate",
+     26
+    ],
+    [
+     "Queen Anne",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hanover Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 109,
+   "frostNightsRange": [
+    82,
+    126
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
+  "4",
   "5",
   "6",
   "7",
+  "8",
+  "9",
   "10",
   "11",
   "12",
+  "16",
+  "19",
+  "20",
   "22",
+  "24",
   "25",
+  "26",
+  "31",
   "32",
+  "36",
   "45",
+  "50",
   "51",
-  "52"
+  "52",
+  "63",
+  "80",
+  "81",
+  "82",
+  "84",
+  "88",
+  "106",
+  "109",
+  "126",
+  "176",
+  "246",
+  "297",
+  "479",
+  "482",
+  "552",
+  "1693",
+  "1818",
+  "1978",
+  "1991",
+  "2020",
+  "2024",
+  "2523",
+  "4112",
+  "5015",
+  "5131",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "755400"
  ]
 }

@@ -167,16 +167,173 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 82,
+  "housing": {
+   "homes": 1814,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 53,
+   "pctBuiltBefore1960": 75,
+   "pctBuiltBefore1980": 88,
+   "pctOwnerOccupied": 79,
+   "pctRenterOccupied": 21,
+   "pctSingleFamily": 71,
+   "pctIn2to4FamilyBuildings": 15,
+   "pctByDecade": {
+    "pre1940": 53,
+    "1940s": 8,
+    "1950s": 15,
+    "1960s": 5,
+    "1970s": 8,
+    "1980s": 4,
+    "1990s": 4,
+    "2000s": 3,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Nahant town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1280,
+   "attached": 62,
+   "two": 151,
+   "threeFour": 127,
+   "fivePlus": 194,
+   "mobile": 0,
+   "total": 1814
+  },
+  "heating": {
+   "occupiedHomes": 1589,
+   "homes": {
+    "gas": 1152,
+    "bottled": 0,
+    "electric": 226,
+    "oil": 197,
+    "wood": 14,
+    "other": 0
+   },
+   "pct": {
+    "gas": 72,
+    "bottled": 0,
+    "electric": 14,
+    "oil": 12,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 748800,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 193,
+   "datedBefore1800": 1,
+   "dated1800s": 122,
+   "dated1900to1949": 68,
+   "oldestDatedYear": 1775,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     42
+    ],
+    [
+     "Craftsman",
+     26
+    ],
+    [
+     "Greek Revival",
+     16
+    ],
+    [
+     "Second Empire",
+     16
+    ],
+    [
+     "Queen Anne",
+     14
+    ],
+    [
+     "Shingle Style",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Greenlawn Cemetery",
+    "Nahant Beach Boulevard",
+    "Nahant Civic Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 93,
+   "frostNightsRange": [
+    62,
+    111
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
+  "4",
   "5",
   "6",
   "7",
+  "8",
   "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
   "19",
+  "21",
+  "23",
+  "26",
   "29",
   "31",
   "38",
-  "52"
+  "42",
+  "47",
+  "52",
+  "53",
+  "62",
+  "68",
+  "71",
+  "72",
+  "75",
+  "79",
+  "82",
+  "88",
+  "93",
+  "111",
+  "122",
+  "127",
+  "151",
+  "193",
+  "194",
+  "197",
+  "226",
+  "1152",
+  "1280",
+  "1589",
+  "1775",
+  "1814",
+  "1938",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "748800"
  ]
 }

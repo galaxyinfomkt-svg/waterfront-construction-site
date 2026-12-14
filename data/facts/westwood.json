@@ -167,16 +167,173 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 231,
+  "housing": {
+   "homes": 5796,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 17,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 17,
+    "1940s": 10,
+    "1950s": 13,
+    "1960s": 12,
+    "1970s": 13,
+    "1980s": 8,
+    "1990s": 12,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Westwood town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4570,
+   "attached": 96,
+   "two": 76,
+   "threeFour": 9,
+   "fivePlus": 1037,
+   "mobile": 8,
+   "total": 5796
+  },
+  "heating": {
+   "occupiedHomes": 5592,
+   "homes": {
+    "gas": 2855,
+    "bottled": 385,
+    "electric": 469,
+    "oil": 1788,
+    "wood": 63,
+    "other": 32
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 7,
+    "electric": 8,
+    "oil": 32,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1041500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 533,
+   "datedBefore1800": 31,
+   "dated1800s": 136,
+   "dated1900to1949": 296,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     127
+    ],
+    [
+     "Cape",
+     101
+    ],
+    [
+     "Bungalow",
+     58
+    ],
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Federal",
+     26
+    ],
+    [
+     "Postwar Traditional",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Colburn School - High Street District",
+    "Fisher School - High Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    105,
+    149
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
   "2",
   "4",
   "5",
   "6",
   "7",
+  "8",
+  "9",
+  "10",
   "12",
+  "13",
+  "15",
+  "17",
   "23",
   "24",
+  "25",
+  "26",
+  "31",
+  "32",
   "40",
-  "52"
+  "42",
+  "49",
+  "51",
+  "52",
+  "58",
+  "63",
+  "64",
+  "76",
+  "79",
+  "87",
+  "96",
+  "101",
+  "105",
+  "127",
+  "129",
+  "136",
+  "149",
+  "231",
+  "296",
+  "385",
+  "469",
+  "533",
+  "1037",
+  "1680",
+  "1788",
+  "1968",
+  "1991",
+  "2020",
+  "2024",
+  "2855",
+  "4570",
+  "5592",
+  "5796",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "1041500"
  ]
 }

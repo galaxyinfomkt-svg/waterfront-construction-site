@@ -167,16 +167,177 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 79,
+  "housing": {
+   "homes": 3827,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 18,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 91,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 18,
+    "1940s": 3,
+    "1950s": 14,
+    "1960s": 18,
+    "1970s": 15,
+    "1980s": 8,
+    "1990s": 7,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Norwell town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3489,
+   "attached": 96,
+   "two": 47,
+   "threeFour": 36,
+   "fivePlus": 128,
+   "mobile": 31,
+   "total": 3827
+  },
+  "heating": {
+   "occupiedHomes": 3685,
+   "homes": {
+    "gas": 1427,
+    "bottled": 259,
+    "electric": 215,
+    "oil": 1718,
+    "wood": 32,
+    "other": 34
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 7,
+    "electric": 6,
+    "oil": 47,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 865700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 510,
+   "datedBefore1800": 122,
+   "dated1800s": 256,
+   "dated1900to1949": 106,
+   "oldestDatedYear": 1674,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     97
+    ],
+    [
+     "Federal",
+     70
+    ],
+    [
+     "Colonial Revival",
+     43
+    ],
+    [
+     "Colonial",
+     26
+    ],
+    [
+     "Victorian Eclectic",
+     24
+    ],
+    [
+     "Cape",
+     21
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Norwell Village Area"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 103,
+   "frostNightsRange": [
+    78,
+    120
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
+  "5",
+  "6",
   "7",
+  "8",
   "9",
+  "10",
   "11",
   "12",
+  "14",
+  "15",
+  "18",
+  "21",
   "24",
+  "26",
   "29",
+  "31",
+  "32",
+  "34",
+  "35",
+  "36",
+  "39",
+  "43",
   "45",
+  "47",
   "48",
-  "52"
+  "51",
+  "52",
+  "68",
+  "70",
+  "78",
+  "79",
+  "91",
+  "92",
+  "96",
+  "97",
+  "103",
+  "106",
+  "120",
+  "122",
+  "128",
+  "215",
+  "256",
+  "259",
+  "510",
+  "1427",
+  "1674",
+  "1718",
+  "1968",
+  "1991",
+  "2020",
+  "2024",
+  "3489",
+  "3685",
+  "3827",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "865700"
  ]
 }

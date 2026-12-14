@@ -167,15 +167,177 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 38,
+  "housing": {
+   "homes": 14165,
+   "typicalYearBuilt": 1941,
+   "pctBuiltBefore1940": 50,
+   "pctBuiltBefore1960": 59,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 26,
+   "pctRenterOccupied": 74,
+   "pctSingleFamily": 8,
+   "pctIn2to4FamilyBuildings": 43,
+   "pctByDecade": {
+    "pre1940": 50,
+    "1940s": 5,
+    "1950s": 4,
+    "1960s": 5,
+    "1970s": 5,
+    "1980s": 7,
+    "1990s": 5,
+    "2000s": 8,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Chelsea city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1194,
+   "attached": 626,
+   "two": 2278,
+   "threeFour": 3871,
+   "fivePlus": 6182,
+   "mobile": 14,
+   "total": 14165
+  },
+  "heating": {
+   "occupiedHomes": 13716,
+   "homes": {
+    "gas": 8340,
+    "bottled": 252,
+    "electric": 4169,
+    "oil": 781,
+    "wood": 0,
+    "other": 104
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 2,
+    "electric": 30,
+    "oil": 6,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 493500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 740,
+   "datedBefore1800": 1,
+   "dated1800s": 339,
+   "dated1900to1949": 345,
+   "oldestDatedYear": 1724,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     154
+    ],
+    [
+     "Italianate",
+     78
+    ],
+    [
+     "Row House",
+     69
+    ],
+    [
+     "Classical Revival",
+     67
+    ],
+    [
+     "Second Empire",
+     34
+    ],
+    [
+     "Greek Revival",
+     29
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Bellingham Square District",
+    "Chelsea Square Historic District",
+    "Downtown Chelsea Residential District",
+    "Naval Hospital, Boston Historic District",
+    "Revere Beach Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 91,
+   "frostNightsRange": [
+    64,
+    110
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "3",
   "4",
+  "5",
+  "6",
+  "7",
+  "8",
   "10",
   "13",
+  "14",
+  "23",
+  "26",
   "27",
   "29",
+  "30",
   "31",
-  "52"
+  "34",
+  "38",
+  "43",
+  "49",
+  "50",
+  "52",
+  "59",
+  "61",
+  "64",
+  "67",
+  "69",
+  "74",
+  "78",
+  "91",
+  "104",
+  "110",
+  "154",
+  "252",
+  "339",
+  "345",
+  "626",
+  "740",
+  "781",
+  "1194",
+  "1724",
+  "1941",
+  "1991",
+  "2020",
+  "2024",
+  "2278",
+  "3871",
+  "4169",
+  "6182",
+  "8340",
+  "13716",
+  "14165",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "493500"
  ]
 }

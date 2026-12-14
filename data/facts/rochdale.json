@@ -167,17 +167,125 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 701,
+  "geography": "Census designated place ZIP Code Tabulation Area 01542 (Rochdale post office area, inside the town of Leicester): a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 1088,
+   "typicalYearBuilt": 1969,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 9,
+    "1950s": 19,
+    "1960s": 7,
+    "1970s": 10,
+    "1980s": 7,
+    "1990s": 15,
+    "2000s": 11,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, ZIP Code Tabulation Area 01542 (Rochdale post office area (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 893,
+   "attached": 63,
+   "two": 61,
+   "threeFour": 58,
+   "fivePlus": 13,
+   "mobile": 0,
+   "total": 1088
+  },
+  "heating": {
+   "occupiedHomes": 1082,
+   "homes": {
+    "gas": 38,
+    "bottled": 111,
+    "electric": 121,
+    "oil": 757,
+    "wood": 16,
+    "other": 39
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 10,
+    "electric": 11,
+    "oil": 70,
+    "wood": 1,
+    "other": 4
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 405100,
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    111,
+    152
+   ],
+   "daysNeverAboveFreezing": 40,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "3",
   "4",
   "5",
   "6",
   "7",
+  "9",
+  "10",
+  "11",
+  "13",
+  "15",
   "16",
+  "19",
   "35",
   "37",
+  "38",
+  "39",
+  "40",
+  "44",
+  "49",
   "50",
   "52",
-  "54"
+  "54",
+  "58",
+  "61",
+  "63",
+  "70",
+  "82",
+  "85",
+  "111",
+  "121",
+  "131",
+  "152",
+  "701",
+  "757",
+  "893",
+  "1082",
+  "1088",
+  "1969",
+  "1991",
+  "2020",
+  "2024",
+  "01542",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "405100"
  ]
 }

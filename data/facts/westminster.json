@@ -167,18 +167,171 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 1067,
+  "housing": {
+   "homes": 3499,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 37,
+   "pctBuiltBefore1980": 55,
+   "pctOwnerOccupied": 88,
+   "pctRenterOccupied": 12,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 7,
+    "1950s": 10,
+    "1960s": 4,
+    "1970s": 14,
+    "1980s": 12,
+    "1990s": 13,
+    "2000s": 10,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Westminster town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3110,
+   "attached": 117,
+   "two": 176,
+   "threeFour": 40,
+   "fivePlus": 42,
+   "mobile": 14,
+   "total": 3499
+  },
+  "heating": {
+   "occupiedHomes": 3295,
+   "homes": {
+    "gas": 534,
+    "bottled": 425,
+    "electric": 202,
+    "oil": 1711,
+    "wood": 238,
+    "other": 185
+   },
+   "pct": {
+    "gas": 16,
+    "bottled": 13,
+    "electric": 6,
+    "oil": 52,
+    "wood": 7,
+    "other": 6
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 422000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 216,
+   "datedBefore1800": 65,
+   "dated1800s": 132,
+   "dated1900to1949": 16,
+   "oldestDatedYear": 1741,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     56
+    ],
+    [
+     "Federal",
+     50
+    ],
+    [
+     "Colonial",
+     27
+    ],
+    [
+     "Italianate",
+     8
+    ],
+    [
+     "Georgian",
+     8
+    ],
+    [
+     "Altered beyond recognition",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Westminster Village - Academy Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 151,
+   "frostNightsRange": [
+    133,
+    166
+   ],
+   "daysNeverAboveFreezing": 45,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "4",
+  "5",
   "6",
   "7",
   "8",
   "9",
   "10",
   "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "20",
   "21",
+  "27",
+  "37",
   "39",
   "40",
+  "42",
   "44",
+  "45",
+  "49",
   "50",
-  "52"
+  "52",
+  "55",
+  "56",
+  "65",
+  "88",
+  "89",
+  "117",
+  "132",
+  "133",
+  "151",
+  "166",
+  "176",
+  "185",
+  "202",
+  "216",
+  "238",
+  "425",
+  "534",
+  "1067",
+  "1711",
+  "1741",
+  "1977",
+  "1991",
+  "2020",
+  "2024",
+  "3110",
+  "3295",
+  "3499",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "422000"
  ]
 }

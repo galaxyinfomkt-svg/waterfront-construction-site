@@ -167,15 +167,186 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 119,
+  "housing": {
+   "homes": 9382,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 82,
+   "pctRenterOccupied": 18,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 8,
+    "1970s": 20,
+    "1980s": 22,
+    "1990s": 11,
+    "2000s": 7,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Easton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6039,
+   "attached": 1332,
+   "two": 231,
+   "threeFour": 251,
+   "fivePlus": 1346,
+   "mobile": 171,
+   "total": 9382
+  },
+  "heating": {
+   "occupiedHomes": 9322,
+   "homes": {
+    "gas": 4036,
+    "bottled": 556,
+    "electric": 1923,
+    "oil": 2684,
+    "wood": 47,
+    "other": 30
+   },
+   "pct": {
+    "gas": 43,
+    "bottled": 6,
+    "electric": 21,
+    "oil": 29,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 581200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1034,
+   "datedBefore1800": 32,
+   "dated1800s": 621,
+   "dated1900to1949": 304,
+   "oldestDatedYear": 1717,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     139
+    ],
+    [
+     "Queen Anne",
+     78
+    ],
+    [
+     "Colonial Revival",
+     64
+    ],
+    [
+     "Greek Revival",
+     55
+    ],
+    [
+     "Cape",
+     49
+    ],
+    [
+     "Federal",
+     43
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Ames Historic District",
+    "Ames Shovel Works",
+    "Hayward Pool Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Ames Historic District",
+    "Ames Shovel Works",
+    "Bay Road",
+    "Borderland Historic District",
+    "Furnace Village Historic District",
+    "H. H. Richardson Historic District of North Easton",
+    "North Easton Historic District",
+    "Wayside"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    103,
+    141
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 52,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "3",
   "5",
   "6",
   "7",
   "8",
+  "11",
+  "16",
+  "18",
   "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "29",
+  "30",
+  "32",
   "33",
   "36",
+  "43",
+  "47",
+  "49",
+  "51",
   "52",
-  "53"
+  "53",
+  "55",
+  "64",
+  "78",
+  "82",
+  "103",
+  "119",
+  "127",
+  "139",
+  "141",
+  "171",
+  "231",
+  "251",
+  "304",
+  "556",
+  "621",
+  "1034",
+  "1332",
+  "1346",
+  "1717",
+  "1923",
+  "1979",
+  "1991",
+  "2020",
+  "2024",
+  "2684",
+  "4036",
+  "6039",
+  "9322",
+  "9382",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "581200"
  ]
 }

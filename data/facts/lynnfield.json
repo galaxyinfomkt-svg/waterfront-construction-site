@@ -170,16 +170,171 @@
   "home-addition-exterior-lynnfield-ma",
   "home-addition-framing-lynnfield-ma"
  ],
+ "measured": {
+  "elevationFt": 90,
+  "housing": {
+   "homes": 4597,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 73,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 8,
+    "1950s": 22,
+    "1960s": 17,
+    "1970s": 12,
+    "1980s": 6,
+    "1990s": 5,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Lynnfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3759,
+   "attached": 221,
+   "two": 87,
+   "threeFour": 72,
+   "fivePlus": 458,
+   "mobile": 0,
+   "total": 4597
+  },
+  "heating": {
+   "occupiedHomes": 4502,
+   "homes": {
+    "gas": 2447,
+    "bottled": 82,
+    "electric": 271,
+    "oil": 1684,
+    "wood": 0,
+    "other": 18
+   },
+   "pct": {
+    "gas": 54,
+    "bottled": 2,
+    "electric": 6,
+    "oil": 37,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 917600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 631,
+   "datedBefore1800": 20,
+   "dated1800s": 70,
+   "dated1900to1949": 167,
+   "oldestDatedYear": 1665,
+   "stylesMostRecorded": [
+    [
+     "Contemporary",
+     102
+    ],
+    [
+     "Postwar Traditional",
+     71
+    ],
+    [
+     "Cape",
+     70
+    ],
+    [
+     "Colonial Revival",
+     60
+    ],
+    [
+     "Queen Anne",
+     22
+    ],
+    [
+     "Federal",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Meetinghouse Common District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 118,
+   "frostNightsRange": [
+    94,
+    135
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
   "0",
+  "1",
+  "2",
   "3",
   "4",
   "5",
   "6",
+  "8",
+  "10",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
   "19",
   "20",
+  "22",
+  "27",
   "34",
   "36",
-  "52"
+  "37",
+  "43",
+  "48",
+  "52",
+  "54",
+  "60",
+  "70",
+  "71",
+  "72",
+  "73",
+  "82",
+  "87",
+  "90",
+  "94",
+  "102",
+  "118",
+  "135",
+  "167",
+  "221",
+  "271",
+  "458",
+  "631",
+  "1665",
+  "1684",
+  "1964",
+  "1991",
+  "2020",
+  "2024",
+  "2447",
+  "3759",
+  "4502",
+  "4597",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "917600"
  ]
 }

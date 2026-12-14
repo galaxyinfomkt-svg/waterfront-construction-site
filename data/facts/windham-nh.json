@@ -167,15 +167,121 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 200,
+  "housing": {
+   "homes": 5589,
+   "typicalYearBuilt": 1996,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 9,
+   "pctBuiltBefore1980": 28,
+   "pctOwnerOccupied": 94,
+   "pctRenterOccupied": 6,
+   "pctSingleFamily": 90,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 1,
+    "1950s": 2,
+    "1960s": 8,
+    "1970s": 11,
+    "1980s": 14,
+    "1990s": 14,
+    "2000s": 28,
+    "2010s": 15,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Windham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5058,
+   "attached": 415,
+   "two": 46,
+   "threeFour": 42,
+   "fivePlus": 28,
+   "mobile": 0,
+   "total": 5589
+  },
+  "heating": {
+   "occupiedHomes": 5280,
+   "homes": {
+    "gas": 216,
+    "bottled": 2221,
+    "electric": 217,
+    "oil": 2435,
+    "wood": 54,
+    "other": 82
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 42,
+    "electric": 4,
+    "oil": 46,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 723300,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    124,
+    161
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "4",
   "5",
   "6",
   "7",
   "8",
+  "9",
+  "11",
+  "14",
+  "15",
   "22",
+  "28",
+  "32",
   "36",
   "37",
+  "42",
+  "46",
   "52",
-  "53"
+  "53",
+  "54",
+  "82",
+  "90",
+  "94",
+  "124",
+  "144",
+  "161",
+  "200",
+  "216",
+  "217",
+  "415",
+  "1991",
+  "1996",
+  "2020",
+  "2024",
+  "2221",
+  "2435",
+  "5058",
+  "5280",
+  "5589",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "723300"
  ]
 }

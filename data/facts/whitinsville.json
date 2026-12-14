@@ -167,15 +167,122 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 321,
+  "geography": "Census designated place Whitinsville CDP, Massachusetts: a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 3142,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 49,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 59,
+   "pctRenterOccupied": 41,
+   "pctSingleFamily": 44,
+   "pctIn2to4FamilyBuildings": 25,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 6,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 6,
+    "1980s": 12,
+    "1990s": 14,
+    "2000s": 8,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Whitinsville CDP (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1371,
+   "attached": 667,
+   "two": 378,
+   "threeFour": 402,
+   "fivePlus": 324,
+   "mobile": 0,
+   "total": 3142
+  },
+  "heating": {
+   "occupiedHomes": 2906,
+   "homes": {
+    "gas": 1061,
+    "bottled": 76,
+    "electric": 450,
+    "oil": 1307,
+    "wood": 0,
+    "other": 12
+   },
+   "pct": {
+    "gas": 37,
+    "bottled": 3,
+    "electric": 15,
+    "oil": 45,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 449600,
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    115,
+    156
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
   "3",
+  "4",
   "5",
   "6",
   "7",
+  "8",
+  "12",
   "14",
+  "15",
   "24",
   "25",
+  "28",
+  "37",
+  "41",
   "43",
-  "52"
+  "44",
+  "45",
+  "49",
+  "52",
+  "59",
+  "60",
+  "76",
+  "115",
+  "135",
+  "156",
+  "321",
+  "324",
+  "378",
+  "402",
+  "450",
+  "667",
+  "1061",
+  "1307",
+  "1371",
+  "1962",
+  "1991",
+  "2020",
+  "2024",
+  "2906",
+  "3142",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "449600"
  ]
 }

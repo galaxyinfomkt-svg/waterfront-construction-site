@@ -167,18 +167,172 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 112,
+  "housing": {
+   "homes": 6479,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 63,
+   "pctOwnerOccupied": 73,
+   "pctRenterOccupied": 27,
+   "pctSingleFamily": 63,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 5,
+    "1950s": 15,
+    "1960s": 8,
+    "1970s": 14,
+    "1980s": 9,
+    "1990s": 8,
+    "2000s": 13,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Abington town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4095,
+   "attached": 493,
+   "two": 359,
+   "threeFour": 362,
+   "fivePlus": 1170,
+   "mobile": 0,
+   "total": 6479
+  },
+  "heating": {
+   "occupiedHomes": 6388,
+   "homes": {
+    "gas": 2923,
+    "bottled": 136,
+    "electric": 988,
+    "oil": 2214,
+    "wood": 63,
+    "other": 64
+   },
+   "pct": {
+    "gas": 46,
+    "bottled": 2,
+    "electric": 15,
+    "oil": 35,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 539600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 202,
+   "datedBefore1800": 23,
+   "dated1800s": 156,
+   "dated1900to1949": 18,
+   "oldestDatedYear": 1735,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     36
+    ],
+    [
+     "Greek Revival",
+     29
+    ],
+    [
+     "Queen Anne",
+     19
+    ],
+    [
+     "Altered beyond recognition",
+     14
+    ],
+    [
+     "Colonial Revival",
+     11
+    ],
+    [
+     "Italianate",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Island Grove Park National Register District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 118,
+   "frostNightsRange": [
+    98,
+    133
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "4",
   "5",
   "6",
   "7",
   "8",
+  "9",
+  "11",
+  "13",
+  "14",
   "15",
+  "18",
   "19",
+  "21",
+  "23",
+  "27",
+  "29",
   "30",
+  "35",
+  "36",
   "39",
+  "41",
+  "46",
   "49",
-  "52"
+  "50",
+  "52",
+  "63",
+  "64",
+  "73",
+  "98",
+  "112",
+  "118",
+  "133",
+  "136",
+  "156",
+  "202",
+  "359",
+  "362",
+  "493",
+  "988",
+  "1170",
+  "1735",
+  "1970",
+  "1991",
+  "2020",
+  "2024",
+  "2214",
+  "2923",
+  "4095",
+  "6388",
+  "6479",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "539600"
  ]
 }

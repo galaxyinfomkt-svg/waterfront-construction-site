@@ -167,18 +167,167 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 868,
+  "housing": {
+   "homes": 2151,
+   "typicalYearBuilt": 1953,
+   "pctBuiltBefore1940": 44,
+   "pctBuiltBefore1960": 56,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 69,
+   "pctRenterOccupied": 31,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 29,
+   "pctByDecade": {
+    "pre1940": 44,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 7,
+    "1970s": 8,
+    "1980s": 10,
+    "1990s": 6,
+    "2000s": 8,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Brookfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1275,
+   "attached": 35,
+   "two": 113,
+   "threeFour": 518,
+   "fivePlus": 210,
+   "mobile": 0,
+   "total": 2151
+  },
+  "heating": {
+   "occupiedHomes": 1869,
+   "homes": {
+    "gas": 585,
+    "bottled": 127,
+    "electric": 172,
+    "oil": 869,
+    "wood": 116,
+    "other": 0
+   },
+   "pct": {
+    "gas": 31,
+    "bottled": 7,
+    "electric": 9,
+    "oil": 46,
+    "wood": 6,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 359100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 63,
+   "datedBefore1800": 3,
+   "dated1800s": 23,
+   "dated1900to1949": 23,
+   "oldestDatedYear": 1744,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     5
+    ],
+    [
+     "Greek Revival",
+     4
+    ],
+    [
+     "Federal",
+     3
+    ],
+    [
+     "Victorian Eclectic",
+     2
+    ],
+    [
+     "Neo Gothic Revival",
+     1
+    ],
+    [
+     "Gothic Revival",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Camp Atwater"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    125,
+    162
+   ],
+   "daysNeverAboveFreezing": 38,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
   "4",
   "5",
   "6",
   "7",
   "8",
+  "9",
+  "10",
   "23",
+  "29",
+  "31",
+  "35",
+  "38",
   "43",
+  "44",
+  "46",
   "47",
+  "48",
   "52",
   "56",
-  "58"
+  "58",
+  "59",
+  "63",
+  "69",
+  "72",
+  "113",
+  "116",
+  "125",
+  "127",
+  "144",
+  "162",
+  "172",
+  "210",
+  "518",
+  "585",
+  "868",
+  "869",
+  "1275",
+  "1744",
+  "1869",
+  "1953",
+  "1991",
+  "2020",
+  "2024",
+  "2151",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "359100"
  ]
 }

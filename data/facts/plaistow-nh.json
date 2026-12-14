@@ -167,17 +167,126 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 97,
+  "housing": {
+   "homes": 3213,
+   "typicalYearBuilt": 1978,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 53,
+   "pctOwnerOccupied": 78,
+   "pctRenterOccupied": 22,
+   "pctSingleFamily": 61,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 1,
+    "1950s": 11,
+    "1960s": 14,
+    "1970s": 14,
+    "1980s": 28,
+    "1990s": 11,
+    "2000s": 5,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Plaistow town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1961,
+   "attached": 367,
+   "two": 151,
+   "threeFour": 259,
+   "fivePlus": 469,
+   "mobile": 6,
+   "total": 3213
+  },
+  "heating": {
+   "occupiedHomes": 3185,
+   "homes": {
+    "gas": 1240,
+    "bottled": 339,
+    "electric": 231,
+    "oil": 1302,
+    "wood": 73,
+    "other": 0
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 11,
+    "electric": 7,
+    "oil": 41,
+    "wood": 2,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 404500,
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    154
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
   "4",
   "5",
   "6",
   "7",
   "8",
+  "11",
+  "13",
+  "14",
   "21",
+  "22",
+  "25",
+  "28",
+  "30",
   "39",
+  "41",
   "45",
+  "48",
   "52",
-  "56"
+  "53",
+  "56",
+  "61",
+  "73",
+  "78",
+  "97",
+  "115",
+  "136",
+  "151",
+  "154",
+  "231",
+  "259",
+  "339",
+  "367",
+  "469",
+  "1240",
+  "1302",
+  "1961",
+  "1978",
+  "1991",
+  "2020",
+  "2024",
+  "3185",
+  "3213",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "404500"
  ]
 }

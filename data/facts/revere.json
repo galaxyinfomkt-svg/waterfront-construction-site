@@ -167,15 +167,179 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 14,
+  "housing": {
+   "homes": 24139,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 26,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 46,
+   "pctRenterOccupied": 54,
+   "pctSingleFamily": 25,
+   "pctIn2to4FamilyBuildings": 35,
+   "pctByDecade": {
+    "pre1940": 26,
+    "1940s": 7,
+    "1950s": 12,
+    "1960s": 11,
+    "1970s": 10,
+    "1980s": 13,
+    "1990s": 4,
+    "2000s": 6,
+    "2010s": 9,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Revere city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6139,
+   "attached": 1998,
+   "two": 5707,
+   "threeFour": 2786,
+   "fivePlus": 7440,
+   "mobile": 69,
+   "total": 24139
+  },
+  "heating": {
+   "occupiedHomes": 22178,
+   "homes": {
+    "gas": 12785,
+    "bottled": 654,
+    "electric": 5574,
+    "oil": 2769,
+    "wood": 0,
+    "other": 240
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 3,
+    "electric": 25,
+    "oil": 12,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 597400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 662,
+   "datedBefore1800": 3,
+   "dated1800s": 34,
+   "dated1900to1949": 429,
+   "oldestDatedYear": 1690,
+   "stylesMostRecorded": [
+    [
+     "Bungalow",
+     93
+    ],
+    [
+     "Cape",
+     82
+    ],
+    [
+     "Colonial Revival",
+     70
+    ],
+    [
+     "Four-square",
+     37
+    ],
+    [
+     "Contemporary",
+     19
+    ],
+    [
+     "Craftsman",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Revere Beach Boulevard",
+    "Revere Beach Parkway",
+    "Revere Beach Reservation Historic District",
+    "Winthrop Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 91,
+   "frostNightsRange": [
+    62,
+    108
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "3",
   "4",
   "5",
+  "6",
+  "7",
   "9",
+  "10",
+  "11",
+  "12",
+  "13",
   "14",
+  "16",
+  "19",
+  "24",
+  "25",
+  "26",
   "28",
   "33",
-  "52"
+  "34",
+  "35",
+  "37",
+  "45",
+  "46",
+  "48",
+  "52",
+  "54",
+  "58",
+  "62",
+  "65",
+  "69",
+  "70",
+  "82",
+  "91",
+  "93",
+  "108",
+  "240",
+  "429",
+  "654",
+  "662",
+  "1690",
+  "1965",
+  "1991",
+  "1998",
+  "2020",
+  "2024",
+  "2769",
+  "2786",
+  "5574",
+  "5707",
+  "6139",
+  "7440",
+  "12785",
+  "22178",
+  "24139",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "597400"
  ]
 }

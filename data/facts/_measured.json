@@ -1,5 +1,5 @@
 {
- "_note": "Copied 2026-12-10 from the measured town sheets built for another client (Maia Construction, data/facts). Every block carries its own public source: US Census ACS 2020-2024 5-year, MassGIS utility layers, 780 CMR 10th ed. Table 301.2(2), MHC MACRIS via MassGIS, NOAA RCC-ACIS PRISM 1991-2020, USGS elevation. Only the 109 of our 201 places that the other sheets cover are here.",
+ "_note": "Copied 2026-12-10 from the measured town sheets built for another client (Maia Construction, data/facts). Every block carries its own public source: US Census ACS 2020-2024 5-year, MassGIS utility layers, 780 CMR 10th ed. Table 301.2(2), MHC MACRIS via MassGIS, NOAA RCC-ACIS PRISM 1991-2020, USGS elevation. Only the 109 of our 201 places that the other sheets cover are here. On 2026-12-14 the remaining places were added from the ACS 2020-2024 summary file (www2.census.gov), the MHC inventory on MassGIS (buildings only), NOAA RCC-ACIS and USGS elevation.",
  "acton": {
   "elevationFt": 267,
   "milesFromCoast": 26,
@@ -14208,5 +14208,8828 @@
   },
   "medianHomeValue": 359800,
   "medianHomeValueSource": "ACS 2020-2024, ZCTA 01611 (B25077)"
+ },
+ "abington": {
+  "elevationFt": 112,
+  "housing": {
+   "homes": 6479,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 63,
+   "pctOwnerOccupied": 73,
+   "pctRenterOccupied": 27,
+   "pctSingleFamily": 63,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 5,
+    "1950s": 15,
+    "1960s": 8,
+    "1970s": 14,
+    "1980s": 9,
+    "1990s": 8,
+    "2000s": 13,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Abington town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4095,
+   "attached": 493,
+   "two": 359,
+   "threeFour": 362,
+   "fivePlus": 1170,
+   "mobile": 0,
+   "total": 6479
+  },
+  "heating": {
+   "occupiedHomes": 6388,
+   "homes": {
+    "gas": 2923,
+    "bottled": 136,
+    "electric": 988,
+    "oil": 2214,
+    "wood": 63,
+    "other": 64
+   },
+   "pct": {
+    "gas": 46,
+    "bottled": 2,
+    "electric": 15,
+    "oil": 35,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 539600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 202,
+   "datedBefore1800": 23,
+   "dated1800s": 156,
+   "dated1900to1949": 18,
+   "oldestDatedYear": 1735,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     36
+    ],
+    [
+     "Greek Revival",
+     29
+    ],
+    [
+     "Queen Anne",
+     19
+    ],
+    [
+     "Altered beyond recognition",
+     14
+    ],
+    [
+     "Colonial Revival",
+     11
+    ],
+    [
+     "Italianate",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Island Grove Park National Register District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 118,
+   "frostNightsRange": [
+    98,
+    133
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "amesbury": {
+  "elevationFt": 48,
+  "housing": {
+   "homes": 7923,
+   "typicalYearBuilt": 1969,
+   "pctBuiltBefore1940": 36,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 67,
+   "pctOwnerOccupied": 69,
+   "pctRenterOccupied": 31,
+   "pctSingleFamily": 48,
+   "pctIn2to4FamilyBuildings": 15,
+   "pctByDecade": {
+    "pre1940": 36,
+    "1940s": 2,
+    "1950s": 6,
+    "1960s": 8,
+    "1970s": 16,
+    "1980s": 10,
+    "1990s": 11,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Amesbury city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3771,
+   "attached": 835,
+   "two": 648,
+   "threeFour": 537,
+   "fivePlus": 2108,
+   "mobile": 14,
+   "total": 7923
+  },
+  "heating": {
+   "occupiedHomes": 7586,
+   "homes": {
+    "gas": 4401,
+    "bottled": 173,
+    "electric": 1491,
+    "oil": 1363,
+    "wood": 88,
+    "other": 30
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 2,
+    "electric": 20,
+    "oil": 18,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 519300,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 539,
+   "datedBefore1800": 56,
+   "dated1800s": 372,
+   "dated1900to1949": 93,
+   "oldestDatedYear": 1665,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     79
+    ],
+    [
+     "Federal",
+     68
+    ],
+    [
+     "Greek Revival",
+     61
+    ],
+    [
+     "Queen Anne",
+     55
+    ],
+    [
+     "Georgian",
+     35
+    ],
+    [
+     "Victorian Eclectic",
+     31
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Amesbury and Salisbury Mills Village Historic"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 133,
+   "frostNightsRange": [
+    111,
+    147
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "amherst-nh": {
+  "elevationFt": 344,
+  "housing": {
+   "homes": 4584,
+   "typicalYearBuilt": 1978,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 16,
+   "pctBuiltBefore1980": 55,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 86,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 1,
+    "1950s": 4,
+    "1960s": 15,
+    "1970s": 25,
+    "1980s": 19,
+    "1990s": 11,
+    "2000s": 10,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Amherst town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3930,
+   "attached": 316,
+   "two": 35,
+   "threeFour": 95,
+   "fivePlus": 157,
+   "mobile": 51,
+   "total": 4584
+  },
+  "heating": {
+   "occupiedHomes": 4569,
+   "homes": {
+    "gas": 518,
+    "bottled": 1313,
+    "electric": 224,
+    "oil": 2290,
+    "wood": 105,
+    "other": 104
+   },
+   "pct": {
+    "gas": 11,
+    "bottled": 29,
+    "electric": 5,
+    "oil": 50,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 537600,
+  "climate": {
+   "frostNightsPerYear": 149,
+   "frostNightsRange": [
+    130,
+    162
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "andover": {
+  "elevationFt": 184,
+  "housing": {
+   "homes": 13899,
+   "typicalYearBuilt": 1973,
+   "pctBuiltBefore1940": 23,
+   "pctBuiltBefore1960": 36,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 80,
+   "pctRenterOccupied": 20,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 23,
+    "1940s": 2,
+    "1950s": 11,
+    "1960s": 10,
+    "1970s": 14,
+    "1980s": 14,
+    "1990s": 10,
+    "2000s": 7,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Andover town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9493,
+   "attached": 751,
+   "two": 301,
+   "threeFour": 605,
+   "fivePlus": 2715,
+   "mobile": 34,
+   "total": 13899
+  },
+  "heating": {
+   "occupiedHomes": 13298,
+   "homes": {
+    "gas": 8341,
+    "bottled": 536,
+    "electric": 1416,
+    "oil": 2829,
+    "wood": 23,
+    "other": 78
+   },
+   "pct": {
+    "gas": 63,
+    "bottled": 4,
+    "electric": 11,
+    "oil": 21,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 855600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1117,
+   "datedBefore1800": 65,
+   "dated1800s": 535,
+   "dated1900to1949": 117,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     185
+    ],
+    [
+     "Greek Revival",
+     128
+    ],
+    [
+     "Federal",
+     111
+    ],
+    [
+     "Queen Anne",
+     52
+    ],
+    [
+     "Italianate",
+     51
+    ],
+    [
+     "Victorian Eclectic",
+     29
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Ballardvale Historic District",
+    "Central Street Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Academy Hill Historic District",
+    "Andover Village Industrial District",
+    "Ballardvale Historic District",
+    "Central Street Historic District",
+    "Main Street - Locke Street Historic District",
+    "Shawsheen Village Historic District",
+    "West Parish Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    106,
+    149
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "atkinson-nh": {
+  "elevationFt": 305,
+  "housing": {
+   "homes": 3024,
+   "typicalYearBuilt": 1980,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 11,
+   "pctBuiltBefore1980": 50,
+   "pctOwnerOccupied": 93,
+   "pctRenterOccupied": 7,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 1,
+    "1950s": 5,
+    "1960s": 12,
+    "1970s": 27,
+    "1980s": 15,
+    "1990s": 16,
+    "2000s": 9,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Atkinson town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2093,
+   "attached": 428,
+   "two": 254,
+   "threeFour": 32,
+   "fivePlus": 217,
+   "mobile": 0,
+   "total": 3024
+  },
+  "heating": {
+   "occupiedHomes": 2945,
+   "homes": {
+    "gas": 331,
+    "bottled": 747,
+    "electric": 172,
+    "oil": 1355,
+    "wood": 48,
+    "other": 292
+   },
+   "pct": {
+    "gas": 11,
+    "bottled": 25,
+    "electric": 6,
+    "oil": 46,
+    "wood": 2,
+    "other": 10
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 555200,
+  "climate": {
+   "frostNightsPerYear": 143,
+   "frostNightsRange": [
+    122,
+    160
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "attleboro": {
+  "elevationFt": 114,
+  "housing": {
+   "homes": 19121,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 24,
+   "pctBuiltBefore1960": 37,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 66,
+   "pctRenterOccupied": 34,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 20,
+   "pctByDecade": {
+    "pre1940": 24,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 11,
+    "1970s": 13,
+    "1980s": 14,
+    "1990s": 10,
+    "2000s": 9,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Attleboro city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 10396,
+   "attached": 1257,
+   "two": 1438,
+   "threeFour": 2311,
+   "fivePlus": 2953,
+   "mobile": 766,
+   "total": 19121
+  },
+  "heating": {
+   "occupiedHomes": 17933,
+   "homes": {
+    "gas": 6299,
+    "bottled": 975,
+    "electric": 3629,
+    "oil": 6583,
+    "wood": 70,
+    "other": 350
+   },
+   "pct": {
+    "gas": 35,
+    "bottled": 5,
+    "electric": 20,
+    "oil": 37,
+    "wood": 0,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 448100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 636,
+   "datedBefore1800": 45,
+   "dated1800s": 327,
+   "dated1900to1949": 252,
+   "oldestDatedYear": 1718,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     124
+    ],
+    [
+     "Colonial Revival",
+     86
+    ],
+    [
+     "Italianate",
+     51
+    ],
+    [
+     "Victorian Eclectic",
+     47
+    ],
+    [
+     "Greek Revival",
+     44
+    ],
+    [
+     "Federal",
+     19
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Attleboro Jewelry Industry Historic District",
+    "Blackinton Houses and Park",
+    "Dodgeville Mill",
+    "Hebronville Mill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 124,
+   "frostNightsRange": [
+    103,
+    138
+   ],
+   "daysNeverAboveFreezing": 22,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "avon": {
+  "elevationFt": 213,
+  "housing": {
+   "homes": 1724,
+   "typicalYearBuilt": 1954,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 64,
+   "pctBuiltBefore1980": 77,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 61,
+   "pctIn2to4FamilyBuildings": 31,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 3,
+    "1950s": 24,
+    "1960s": 7,
+    "1970s": 6,
+    "1980s": 8,
+    "1990s": 4,
+    "2000s": 2,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Avon town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1050,
+   "attached": 93,
+   "two": 264,
+   "threeFour": 271,
+   "fivePlus": 46,
+   "mobile": 0,
+   "total": 1724
+  },
+  "heating": {
+   "occupiedHomes": 1717,
+   "homes": {
+    "gas": 823,
+    "bottled": 50,
+    "electric": 204,
+    "oil": 593,
+    "wood": 0,
+    "other": 47
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 3,
+    "electric": 12,
+    "oil": 35,
+    "wood": 0,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 509600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 137,
+   "datedBefore1800": 9,
+   "dated1800s": 105,
+   "dated1900to1949": 21,
+   "oldestDatedYear": 1745,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     14
+    ],
+    [
+     "Italianate",
+     11
+    ],
+    [
+     "Queen Anne",
+     9
+    ],
+    [
+     "Victorian Eclectic",
+     8
+    ],
+    [
+     "Altered beyond recognition",
+     6
+    ],
+    [
+     "Bungalow",
+     3
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 119,
+   "frostNightsRange": [
+    99,
+    135
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "baldwinville": {
+  "elevationFt": 892,
+  "geography": "Census designated place Baldwinville CDP, Massachusetts: a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 948,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 57,
+   "pctBuiltBefore1960": 70,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 78,
+   "pctRenterOccupied": 22,
+   "pctSingleFamily": 66,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 57,
+    "1940s": 3,
+    "1950s": 9,
+    "1960s": 2,
+    "1970s": 3,
+    "1980s": 4,
+    "1990s": 6,
+    "2000s": 10,
+    "2010s": 4,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Baldwinville CDP (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 627,
+   "attached": 100,
+   "two": 38,
+   "threeFour": 54,
+   "fivePlus": 117,
+   "mobile": 12,
+   "total": 948
+  },
+  "heating": {
+   "occupiedHomes": 923,
+   "homes": {
+    "gas": 62,
+    "bottled": 62,
+    "electric": 58,
+    "oil": 505,
+    "wood": 217,
+    "other": 19
+   },
+   "pct": {
+    "gas": 7,
+    "bottled": 7,
+    "electric": 6,
+    "oil": 55,
+    "wood": 24,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 328900,
+  "climate": {
+   "frostNightsPerYear": 163,
+   "frostNightsRange": [
+    147,
+    179
+   ],
+   "daysNeverAboveFreezing": 43,
+   "nightsAtOrBelowZeroF": 14,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "barre": {
+  "elevationFt": 907,
+  "housing": {
+   "homes": 2249,
+   "typicalYearBuilt": 1971,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 75,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 5,
+    "1950s": 6,
+    "1960s": 3,
+    "1970s": 12,
+    "1980s": 6,
+    "1990s": 9,
+    "2000s": 16,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Barre town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1687,
+   "attached": 103,
+   "two": 152,
+   "threeFour": 49,
+   "fivePlus": 195,
+   "mobile": 63,
+   "total": 2249
+  },
+  "heating": {
+   "occupiedHomes": 2024,
+   "homes": {
+    "gas": 81,
+    "bottled": 152,
+    "electric": 146,
+    "oil": 1146,
+    "wood": 321,
+    "other": 178
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 8,
+    "electric": 7,
+    "oil": 57,
+    "wood": 16,
+    "other": 9
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 394300,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 254,
+   "datedBefore1800": 48,
+   "dated1800s": 197,
+   "dated1900to1949": 7,
+   "oldestDatedYear": 1740,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     88
+    ],
+    [
+     "Colonial",
+     79
+    ],
+    [
+     "Federal",
+     21
+    ],
+    [
+     "Italianate",
+     15
+    ],
+    [
+     "Colonial Revival",
+     8
+    ],
+    [
+     "Queen Anne",
+     4
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Barre Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 149,
+   "frostNightsRange": [
+    131,
+    164
+   ],
+   "daysNeverAboveFreezing": 42,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "bedford-nh": {
+  "elevationFt": 303,
+  "housing": {
+   "homes": 8387,
+   "typicalYearBuilt": 1990,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 10,
+   "pctBuiltBefore1980": 30,
+   "pctOwnerOccupied": 83,
+   "pctRenterOccupied": 17,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 0,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 15,
+    "1980s": 20,
+    "1990s": 24,
+    "2000s": 16,
+    "2010s": 9,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Bedford town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6650,
+   "attached": 389,
+   "two": 53,
+   "threeFour": 46,
+   "fivePlus": 1249,
+   "mobile": 0,
+   "total": 8387
+  },
+  "heating": {
+   "occupiedHomes": 8176,
+   "homes": {
+    "gas": 1685,
+    "bottled": 1483,
+    "electric": 656,
+    "oil": 4125,
+    "wood": 150,
+    "other": 77
+   },
+   "pct": {
+    "gas": 21,
+    "bottled": 18,
+    "electric": 8,
+    "oil": 50,
+    "wood": 2,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 612100,
+  "climate": {
+   "frostNightsPerYear": 142,
+   "frostNightsRange": [
+    125,
+    159
+   ],
+   "daysNeverAboveFreezing": 37,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 45,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "billerica": {
+  "elevationFt": 251,
+  "housing": {
+   "homes": 15632,
+   "typicalYearBuilt": 1973,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 62,
+   "pctOwnerOccupied": 79,
+   "pctRenterOccupied": 21,
+   "pctSingleFamily": 73,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 9,
+    "1960s": 22,
+    "1970s": 17,
+    "1980s": 8,
+    "1990s": 11,
+    "2000s": 10,
+    "2010s": 7,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Billerica town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11460,
+   "attached": 905,
+   "two": 366,
+   "threeFour": 269,
+   "fivePlus": 2554,
+   "mobile": 78,
+   "total": 15632
+  },
+  "heating": {
+   "occupiedHomes": 15502,
+   "homes": {
+    "gas": 11040,
+    "bottled": 553,
+    "electric": 1200,
+    "oil": 2448,
+    "wood": 51,
+    "other": 200
+   },
+   "pct": {
+    "gas": 71,
+    "bottled": 4,
+    "electric": 8,
+    "oil": 16,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 612000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 373,
+   "datedBefore1800": 34,
+   "dated1800s": 219,
+   "dated1900to1949": 57,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     45
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Federal",
+     36
+    ],
+    [
+     "Colonial",
+     32
+    ],
+    [
+     "Colonial Revival",
+     27
+    ],
+    [
+     "Cape",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Billerica Center Historic District",
+    "Billerica Mills Historic District",
+    "Corner Historic District",
+    "Richardson's Mill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Billerica Mills Historic District",
+    "Billerica Town Common Historic District",
+    "Middlesex Canal",
+    "Middlesex Canal Historic and Archaeological District",
+    "Two Brothers Rocks - Dudley Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    107,
+    151
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "boston": {
+  "elevationFt": 48,
+  "housing": {
+   "homes": 310625,
+   "typicalYearBuilt": 1947,
+   "pctBuiltBefore1940": 47,
+   "pctBuiltBefore1960": 58,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 36,
+   "pctRenterOccupied": 64,
+   "pctSingleFamily": 12,
+   "pctIn2to4FamilyBuildings": 35,
+   "pctByDecade": {
+    "pre1940": 47,
+    "1940s": 5,
+    "1950s": 7,
+    "1960s": 7,
+    "1970s": 7,
+    "1980s": 6,
+    "1990s": 4,
+    "2000s": 7,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Boston city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 36948,
+   "attached": 19760,
+   "two": 36175,
+   "threeFour": 73073,
+   "fivePlus": 143986,
+   "mobile": 601,
+   "total": 310625
+  },
+  "heating": {
+   "occupiedHomes": 283374,
+   "homes": {
+    "gas": 159877,
+    "bottled": 7812,
+    "electric": 89631,
+    "oil": 19065,
+    "wood": 167,
+    "other": 2334
+   },
+   "pct": {
+    "gas": 56,
+    "bottled": 3,
+    "electric": 32,
+    "oil": 7,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 731700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 16552,
+   "datedBefore1800": 80,
+   "dated1800s": 9876,
+   "dated1900to1949": 4676,
+   "oldestDatedYear": 1661,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     2539
+    ],
+    [
+     "Italianate",
+     2294
+    ],
+    [
+     "Queen Anne",
+     1548
+    ],
+    [
+     "Greek Revival",
+     1436
+    ],
+    [
+     "Classical Revival",
+     1267
+    ],
+    [
+     "Second Empire",
+     723
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Aberdeen Architectural Conservation District",
+    "Back Bay Architectural District",
+    "Bay State Road - Back Bay West Architectural",
+    "Bay Village Historic District",
+    "Beacon Hill Historic District (2024 Boundary Increase)",
+    "Commonwealth Avenue Mall",
+    "Eliot Burying Ground",
+    "Eliot, John Square Historic District",
+    "Emmanuel Church",
+    "Eustis Street Architectural Conservation District",
+    "Fort Point Channel Landmark District",
+    "Highland Park Architectural Conservation District",
+    "Lawrence Model Lodging Houses",
+    "Mission Hill Triangle Historic District",
+    "Princeton Street Architectural Conservation",
+    "Saint Botolph Street Area Architectural",
+    "Saint John The Evangelist Mission Church and Rectory",
+    "South End District Boundary Increase I",
+    "South End Landmark District"
+   ],
+   "nationalRegisterDistricts": [
+    "Adams - Nervine Asylum",
+    "Anderson, Larz Park Historic District",
+    "Ascension - Caproni Historic District",
+    "Back Bay Fens, Sections of",
+    "Back Bay Historic District",
+    "Beach - Knapp District",
+    "Beacon Hill Historic District",
+    "Blackstone Block Historic District",
+    "Blackstone Block Street Network",
+    "Blue Hills Parkway",
+    "Boston Common",
+    "Boston Common and Public Garden",
+    "Boston Consumptives Hospital",
+    "Boston Fish Pier Historic District",
+    "Boston National Historical Park",
+    "Boston Naval Shipyard",
+    "Boston Public Garden",
+    "Brighton Center Historic District",
+    "Brighton Evangelical Congregational Church",
+    "Bulfinch Triangle Historic District",
+    "Bunker Hill Monument",
+    "Camden Street Development Historic District",
+    "Cathedral of Saint George Historic District",
+    "Charles River Basin Historic District",
+    "Charles River Esplanade",
+    "Charles River Reservation Parkways",
+    "Charlestown Heights",
+    "Charlestown Navy Yard",
+    "Charlotte Street - Esmond Street Historic District",
+    "Chestnut Hill Reservoir Historic District",
+    "Chestnut Hill Reservoir and Pumping Stations",
+    "Chestnut Hill Waterworks",
+    "Church Green Buildings Historic District",
+    "Cochituate Aqueduct Linear District",
+    "Codman Square District",
+    "Columbia Road - Bellevue Street Historic District",
+    "Columbia Road - Devon Street Historic District",
+    "Columbia Road - Strathcona Road Historic District",
+    "Columbus Avenue and Bragdon Street Historic District",
+    "Commonwealth Avenue Mall",
+    "Crawford Street Historic District",
+    "Custom House District",
+    "Custom House District (1996 Amendment)",
+    "Dixwell Street Apartments Historic District",
+    "Dorchester Heights Historic District",
+    "Dorchester Heights National Historic Site",
+    "Dorchester North Burying Ground",
+    "Dorchester-Milton Lower Mills Industrial District",
+    "Douglass, Frederick Square Historic District",
+    "Dudley Station Historic District",
+    "Dudley Terrace - Dudley Street Historic District",
+    "Eagle Hill Historic District",
+    "Eliot, John Square Historic District",
+    "Elm Hill Avenue - Georgia Street - Cheney Street Historic District",
+    "Elm Hill Park Historic District",
+    "Emerald Necklace Parks",
+    "Emmanuel Church",
+    "Esmond Street Historic District",
+    "Fenway - Boylston Street Historic District",
+    "First Church of Jamaica Plain",
+    "Fort Point Channel Historic District",
+    "Fort Warren",
+    "Francis Street - Fenwood Road District",
+    "Franklin Park",
+    "Fulton - Commercial Streets District",
+    "Governor Shirley Square Historic District",
+    "Greenville Street Historic District",
+    "Gridley Street Historic District",
+    "Harrison Square Historic District",
+    "Harvard Avenue Historic District",
+    "Homestead Street Apartments Historic District",
+    "Hoosac Stores 1, 2 and 3",
+    "Humboldt Avenue Historic District",
+    "India St, 25-27",
+    "Intervale Street - Blue Hill Avenue Historic District",
+    "Intervale Street - Columbia Road Historic District",
+    "Lawrence Avenue Historic District",
+    "Leather District",
+    "Lenox Street Apartments Historic District",
+    "Liberty Tree District",
+    "Long Wharf and Custom House Block",
+    "Lower Roxbury Historic District",
+    "Massachusetts Mental Health Center",
+    "Middlesex Canal Historic and Archaeological District",
+    "Mission Hill Triangle Historic District",
+    "Monument Square Historic District",
+    "Moreland Street Historic District",
+    "Morton Street",
+    "Mount Pleasant Historic District",
+    "Neponset Valley Parkway",
+    "New England Hospital for Women and Children",
+    "Newspaper Row",
+    "Old Harbor Reservation Parkways",
+    "Old North Church",
+    "Olmsted Park System",
+    "Park Street District",
+    "Piano Row Historic District",
+    "Quincy Market",
+    "Richardson Block",
+    "Roxbury Highlands Historic District",
+    "Russia Wharf Buildings",
+    "Saint John The Evangelist Mission Church and Rectory",
+    "Saint Joseph's Roman Catholic Church Complex",
+    "Savin Hill Historic District",
+    "Sherman Apartments Historic District",
+    "South Boston Boat Clubs Historic District",
+    "South Boston Naval Annex Historic District",
+    "South End District",
+    "South End District Boundary Increase I",
+    "South End District Boundary Increase II",
+    "Stony Brook Reservation Parkways",
+    "Sudbury Aqueduct Linear District",
+    "Sumner Hill Historic District",
+    "Temple Place Historic District",
+    "Terminal Storage Warehouse District",
+    "Textile District",
+    "Thane Street Historic District",
+    "Town Hill Historic District",
+    "Tremont Street block between Avery and Boylston",
+    "Truman Parkway",
+    "Uphams Corner Historic District",
+    "VFW Parkway",
+    "Walnut Park Historic District",
+    "Washington Street Theatre District",
+    "West Roxbury Parkway",
+    "West Street Historic District",
+    "Woodbourne Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 91,
+   "frostNightsRange": [
+    64,
+    110
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "boxford": {
+  "elevationFt": 108,
+  "housing": {
+   "homes": 2889,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 95,
+   "pctRenterOccupied": 5,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 11,
+    "1960s": 16,
+    "1970s": 12,
+    "1980s": 22,
+    "1990s": 16,
+    "2000s": 8,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Boxford town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2562,
+   "attached": 126,
+   "two": 20,
+   "threeFour": 80,
+   "fivePlus": 101,
+   "mobile": 0,
+   "total": 2889
+  },
+  "heating": {
+   "occupiedHomes": 2762,
+   "homes": {
+    "gas": 1254,
+    "bottled": 285,
+    "electric": 169,
+    "oil": 981,
+    "wood": 51,
+    "other": 22
+   },
+   "pct": {
+    "gas": 45,
+    "bottled": 10,
+    "electric": 6,
+    "oil": 36,
+    "wood": 2,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 907000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 70,
+   "datedBefore1800": 37,
+   "dated1800s": 30,
+   "dated1900to1949": 2,
+   "oldestDatedYear": 1683,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     18
+    ],
+    [
+     "Greek Revival",
+     15
+    ],
+    [
+     "Colonial",
+     12
+    ],
+    [
+     "Georgian",
+     4
+    ],
+    [
+     "First Period",
+     3
+    ],
+    [
+     "Colonial Revival",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Boxford Village Historic District",
+    "Howe Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Boxford Village Historic District",
+    "Howe Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    103,
+    144
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "bridgewater": {
+  "elevationFt": 88,
+  "housing": {
+   "homes": 9429,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 20,
+   "pctBuiltBefore1980": 45,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 6,
+    "1970s": 18,
+    "1980s": 14,
+    "1990s": 17,
+    "2000s": 9,
+    "2010s": 10,
+    "2020s": 6
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Bridgewater Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5990,
+   "attached": 711,
+   "two": 526,
+   "threeFour": 301,
+   "fivePlus": 1672,
+   "mobile": 202,
+   "total": 9429
+  },
+  "heating": {
+   "occupiedHomes": 9100,
+   "homes": {
+    "gas": 3571,
+    "bottled": 566,
+    "electric": 1402,
+    "oil": 3393,
+    "wood": 46,
+    "other": 74
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 6,
+    "electric": 15,
+    "oil": 37,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 533100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 325,
+   "datedBefore1800": 41,
+   "dated1800s": 253,
+   "dated1900to1949": 25,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     77
+    ],
+    [
+     "Greek Revival",
+     74
+    ],
+    [
+     "Federal",
+     48
+    ],
+    [
+     "Colonial",
+     24
+    ],
+    [
+     "Queen Anne",
+     13
+    ],
+    [
+     "Colonial Revival",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bridgewater Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Bridgewater Iron Works"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 126,
+   "frostNightsRange": [
+    103,
+    143
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "brockton": {
+  "elevationFt": 113,
+  "housing": {
+   "homes": 37730,
+   "typicalYearBuilt": 1960,
+   "pctBuiltBefore1940": 32,
+   "pctBuiltBefore1960": 50,
+   "pctBuiltBefore1980": 81,
+   "pctOwnerOccupied": 57,
+   "pctRenterOccupied": 43,
+   "pctSingleFamily": 47,
+   "pctIn2to4FamilyBuildings": 27,
+   "pctByDecade": {
+    "pre1940": 32,
+    "1940s": 6,
+    "1950s": 12,
+    "1960s": 18,
+    "1970s": 14,
+    "1980s": 7,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Brockton city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 17901,
+   "attached": 1287,
+   "two": 4196,
+   "threeFour": 6160,
+   "fivePlus": 8054,
+   "mobile": 111,
+   "total": 37730
+  },
+  "heating": {
+   "occupiedHomes": 36042,
+   "homes": {
+    "gas": 19260,
+    "bottled": 1003,
+    "electric": 7015,
+    "oil": 8339,
+    "wood": 57,
+    "other": 228
+   },
+   "pct": {
+    "gas": 53,
+    "bottled": 3,
+    "electric": 19,
+    "oil": 23,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 437500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 563,
+   "datedBefore1800": 13,
+   "dated1800s": 253,
+   "dated1900to1949": 207,
+   "oldestDatedYear": 1703,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     72
+    ],
+    [
+     "Italianate",
+     47
+    ],
+    [
+     "Queen Anne",
+     33
+    ],
+    [
+     "Classical Revival",
+     28
+    ],
+    [
+     "Craftsman",
+     25
+    ],
+    [
+     "Greek Revival",
+     23
+    ]
+   ],
+   "localHistoricDistricts": [
+    "South Street Historic District",
+    "South Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Blanchard Plat Historic District",
+    "Brockton VA Hospital Historic District",
+    "Centre and Montello Streets Historic District",
+    "North Downtown Historic District",
+    "School Street - Main Street Historic District",
+    "South Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 122,
+   "frostNightsRange": [
+    103,
+    136
+   ],
+   "daysNeverAboveFreezing": 22,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "brookfield": {
+  "elevationFt": 641,
+  "housing": {
+   "homes": 1620,
+   "typicalYearBuilt": 1982,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 36,
+   "pctBuiltBefore1980": 48,
+   "pctOwnerOccupied": 88,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 4,
+    "1950s": 10,
+    "1960s": 1,
+    "1970s": 11,
+    "1980s": 9,
+    "1990s": 13,
+    "2000s": 21,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Brookfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1122,
+   "attached": 0,
+   "two": 76,
+   "threeFour": 14,
+   "fivePlus": 81,
+   "mobile": 327,
+   "total": 1620
+  },
+  "heating": {
+   "occupiedHomes": 1504,
+   "homes": {
+    "gas": 157,
+    "bottled": 118,
+    "electric": 305,
+    "oil": 860,
+    "wood": 56,
+    "other": 8
+   },
+   "pct": {
+    "gas": 10,
+    "bottled": 8,
+    "electric": 20,
+    "oil": 57,
+    "wood": 4,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 341900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 279,
+   "datedBefore1800": 20,
+   "dated1800s": 220,
+   "dated1900to1949": 17,
+   "oldestDatedYear": 1702,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     57
+    ],
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Federal",
+     20
+    ],
+    [
+     "Victorian Eclectic",
+     11
+    ],
+    [
+     "Colonial",
+     8
+    ],
+    [
+     "Queen Anne",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Brookfield Common Historic District",
+    "Elm Hill Farm Historic District",
+    "Evangelical Congregational Church"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    126,
+    163
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "chelsea": {
+  "elevationFt": 38,
+  "housing": {
+   "homes": 14165,
+   "typicalYearBuilt": 1941,
+   "pctBuiltBefore1940": 50,
+   "pctBuiltBefore1960": 59,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 26,
+   "pctRenterOccupied": 74,
+   "pctSingleFamily": 8,
+   "pctIn2to4FamilyBuildings": 43,
+   "pctByDecade": {
+    "pre1940": 50,
+    "1940s": 5,
+    "1950s": 4,
+    "1960s": 5,
+    "1970s": 5,
+    "1980s": 7,
+    "1990s": 5,
+    "2000s": 8,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Chelsea city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1194,
+   "attached": 626,
+   "two": 2278,
+   "threeFour": 3871,
+   "fivePlus": 6182,
+   "mobile": 14,
+   "total": 14165
+  },
+  "heating": {
+   "occupiedHomes": 13716,
+   "homes": {
+    "gas": 8340,
+    "bottled": 252,
+    "electric": 4169,
+    "oil": 781,
+    "wood": 0,
+    "other": 104
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 2,
+    "electric": 30,
+    "oil": 6,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 493500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 740,
+   "datedBefore1800": 1,
+   "dated1800s": 339,
+   "dated1900to1949": 345,
+   "oldestDatedYear": 1724,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     154
+    ],
+    [
+     "Italianate",
+     78
+    ],
+    [
+     "Row House",
+     69
+    ],
+    [
+     "Classical Revival",
+     67
+    ],
+    [
+     "Second Empire",
+     34
+    ],
+    [
+     "Greek Revival",
+     29
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Bellingham Square District",
+    "Chelsea Square Historic District",
+    "Downtown Chelsea Residential District",
+    "Naval Hospital, Boston Historic District",
+    "Revere Beach Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 91,
+   "frostNightsRange": [
+    64,
+    110
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "chester-nh": {
+  "elevationFt": 456,
+  "housing": {
+   "homes": 1850,
+   "typicalYearBuilt": 1991,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 36,
+   "pctOwnerOccupied": 98,
+   "pctRenterOccupied": 2,
+   "pctSingleFamily": 88,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 1,
+    "1950s": 6,
+    "1960s": 5,
+    "1970s": 8,
+    "1980s": 12,
+    "1990s": 16,
+    "2000s": 23,
+    "2010s": 12,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Chester town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1634,
+   "attached": 112,
+   "two": 80,
+   "threeFour": 0,
+   "fivePlus": 8,
+   "mobile": 16,
+   "total": 1850
+  },
+  "heating": {
+   "occupiedHomes": 1850,
+   "homes": {
+    "gas": 44,
+    "bottled": 413,
+    "electric": 144,
+    "oil": 1108,
+    "wood": 112,
+    "other": 29
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 22,
+    "electric": 8,
+    "oil": 60,
+    "wood": 6,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 552300,
+  "climate": {
+   "frostNightsPerYear": 145,
+   "frostNightsRange": [
+    128,
+    161
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "danville-nh": {
+  "elevationFt": 203,
+  "housing": {
+   "homes": 1906,
+   "typicalYearBuilt": 1993,
+   "pctBuiltBefore1940": 7,
+   "pctBuiltBefore1960": 9,
+   "pctBuiltBefore1980": 15,
+   "pctOwnerOccupied": 97,
+   "pctRenterOccupied": 3,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 7,
+    "1940s": 0,
+    "1950s": 2,
+    "1960s": 0,
+    "1970s": 6,
+    "1980s": 27,
+    "1990s": 30,
+    "2000s": 12,
+    "2010s": 10,
+    "2020s": 5
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Danville town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1596,
+   "attached": 59,
+   "two": 42,
+   "threeFour": 20,
+   "fivePlus": 0,
+   "mobile": 189,
+   "total": 1906
+  },
+  "heating": {
+   "occupiedHomes": 1804,
+   "homes": {
+    "gas": 15,
+    "bottled": 630,
+    "electric": 22,
+    "oil": 961,
+    "wood": 130,
+    "other": 46
+   },
+   "pct": {
+    "gas": 1,
+    "bottled": 35,
+    "electric": 1,
+    "oil": 53,
+    "wood": 7,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 437600,
+  "climate": {
+   "frostNightsPerYear": 141,
+   "frostNightsRange": [
+    123,
+    156
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "derry-nh": {
+  "elevationFt": 280,
+  "housing": {
+   "homes": 14322,
+   "typicalYearBuilt": 1983,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 14,
+   "pctBuiltBefore1980": 40,
+   "pctOwnerOccupied": 70,
+   "pctRenterOccupied": 30,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 3,
+    "1950s": 4,
+    "1960s": 6,
+    "1970s": 20,
+    "1980s": 32,
+    "1990s": 15,
+    "2000s": 7,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Derry town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7719,
+   "attached": 1622,
+   "two": 769,
+   "threeFour": 312,
+   "fivePlus": 3571,
+   "mobile": 329,
+   "total": 14322
+  },
+  "heating": {
+   "occupiedHomes": 12970,
+   "homes": {
+    "gas": 1005,
+    "bottled": 3141,
+    "electric": 2273,
+    "oil": 5564,
+    "wood": 488,
+    "other": 350
+   },
+   "pct": {
+    "gas": 8,
+    "bottled": 24,
+    "electric": 18,
+    "oil": 43,
+    "wood": 4,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 432000,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    126,
+    159
+   ],
+   "daysNeverAboveFreezing": 35,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "devens": {
+  "elevationFt": 265,
+  "geography": "Census designated place Devens CDP, Massachusetts: a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 273,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 39,
+   "pctBuiltBefore1960": 53,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 79,
+   "pctRenterOccupied": 21,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 0,
+   "pctByDecade": {
+    "pre1940": 39,
+    "1940s": 11,
+    "1950s": 3,
+    "1960s": 0,
+    "1970s": 1,
+    "1980s": 0,
+    "1990s": 0,
+    "2000s": 4,
+    "2010s": 23,
+    "2020s": 19
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Devens CDP (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 189,
+   "attached": 16,
+   "two": 0,
+   "threeFour": 0,
+   "fivePlus": 68,
+   "mobile": 0,
+   "total": 273
+  },
+  "heating": {
+   "occupiedHomes": 232,
+   "homes": {
+    "gas": 172,
+    "bottled": 0,
+    "electric": 60,
+    "oil": 0,
+    "wood": 0,
+    "other": 0
+   },
+   "pct": {
+    "gas": 74,
+    "bottled": 0,
+    "electric": 26,
+    "oil": 0,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 556800,
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    115,
+    158
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "east-brookfield": {
+  "elevationFt": 613,
+  "housing": {
+   "homes": 1002,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 83,
+   "pctRenterOccupied": 17,
+   "pctSingleFamily": 85,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 7,
+    "1950s": 9,
+    "1960s": 7,
+    "1970s": 9,
+    "1980s": 6,
+    "1990s": 9,
+    "2000s": 13,
+    "2010s": 10,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, East Brookfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 856,
+   "attached": 4,
+   "two": 120,
+   "threeFour": 0,
+   "fivePlus": 22,
+   "mobile": 0,
+   "total": 1002
+  },
+  "heating": {
+   "occupiedHomes": 918,
+   "homes": {
+    "gas": 81,
+    "bottled": 112,
+    "electric": 60,
+    "oil": 614,
+    "wood": 39,
+    "other": 12
+   },
+   "pct": {
+    "gas": 9,
+    "bottled": 12,
+    "electric": 7,
+    "oil": 67,
+    "wood": 4,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 381200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 3,
+   "datedBefore1800": 0,
+   "dated1800s": 3,
+   "dated1900to1949": 0,
+   "oldestDatedYear": 1860,
+   "stylesMostRecorded": [
+    [
+     "Richardsonian Romanesque",
+     1
+    ],
+    [
+     "Victorian Eclectic",
+     1
+    ],
+    [
+     "Greek Revival",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    124,
+    161
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "easton": {
+  "elevationFt": 119,
+  "housing": {
+   "homes": 9382,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 82,
+   "pctRenterOccupied": 18,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 8,
+    "1970s": 20,
+    "1980s": 22,
+    "1990s": 11,
+    "2000s": 7,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Easton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6039,
+   "attached": 1332,
+   "two": 231,
+   "threeFour": 251,
+   "fivePlus": 1346,
+   "mobile": 171,
+   "total": 9382
+  },
+  "heating": {
+   "occupiedHomes": 9322,
+   "homes": {
+    "gas": 4036,
+    "bottled": 556,
+    "electric": 1923,
+    "oil": 2684,
+    "wood": 47,
+    "other": 30
+   },
+   "pct": {
+    "gas": 43,
+    "bottled": 6,
+    "electric": 21,
+    "oil": 29,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 581200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1034,
+   "datedBefore1800": 32,
+   "dated1800s": 621,
+   "dated1900to1949": 304,
+   "oldestDatedYear": 1717,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     139
+    ],
+    [
+     "Queen Anne",
+     78
+    ],
+    [
+     "Colonial Revival",
+     64
+    ],
+    [
+     "Greek Revival",
+     55
+    ],
+    [
+     "Cape",
+     49
+    ],
+    [
+     "Federal",
+     43
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Ames Historic District",
+    "Ames Shovel Works",
+    "Hayward Pool Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Ames Historic District",
+    "Ames Shovel Works",
+    "Bay Road",
+    "Borderland Historic District",
+    "Furnace Village Historic District",
+    "H. H. Richardson Historic District of North Easton",
+    "North Easton Historic District",
+    "Wayside"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    103,
+    141
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 52,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "everett": {
+  "elevationFt": 62,
+  "housing": {
+   "homes": 18827,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 53,
+   "pctBuiltBefore1960": 67,
+   "pctBuiltBefore1980": 77,
+   "pctOwnerOccupied": 37,
+   "pctRenterOccupied": 63,
+   "pctSingleFamily": 20,
+   "pctIn2to4FamilyBuildings": 53,
+   "pctByDecade": {
+    "pre1940": 53,
+    "1940s": 6,
+    "1950s": 8,
+    "1960s": 6,
+    "1970s": 5,
+    "1980s": 9,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Everett city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3692,
+   "attached": 1157,
+   "two": 4839,
+   "threeFour": 5049,
+   "fivePlus": 4090,
+   "mobile": 0,
+   "total": 18827
+  },
+  "heating": {
+   "occupiedHomes": 17466,
+   "homes": {
+    "gas": 11633,
+    "bottled": 500,
+    "electric": 3154,
+    "oil": 2098,
+    "wood": 0,
+    "other": 69
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 3,
+    "electric": 18,
+    "oil": 12,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 610000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 289,
+   "datedBefore1800": 1,
+   "dated1800s": 120,
+   "dated1900to1949": 139,
+   "oldestDatedYear": 1715,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     40
+    ],
+    [
+     "Queen Anne",
+     31
+    ],
+    [
+     "Classical Revival",
+     30
+    ],
+    [
+     "Italianate",
+     18
+    ],
+    [
+     "Second Empire",
+     13
+    ],
+    [
+     "Altered beyond recognition",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Revere Beach Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 96,
+   "frostNightsRange": [
+    69,
+    113
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "fiskdale": {
+  "elevationFt": 613,
+  "geography": "Census designated place Fiskdale CDP, Massachusetts: a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 1123,
+   "typicalYearBuilt": 1985,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 44,
+   "pctOwnerOccupied": 70,
+   "pctRenterOccupied": 30,
+   "pctSingleFamily": 61,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 8,
+    "1950s": 7,
+    "1960s": 13,
+    "1970s": 7,
+    "1980s": 12,
+    "1990s": 14,
+    "2000s": 22,
+    "2010s": 8,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Fiskdale CDP (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 684,
+   "attached": 9,
+   "two": 78,
+   "threeFour": 6,
+   "fivePlus": 330,
+   "mobile": 16,
+   "total": 1123
+  },
+  "heating": {
+   "occupiedHomes": 1042,
+   "homes": {
+    "gas": 46,
+    "bottled": 73,
+    "electric": 296,
+    "oil": 559,
+    "wood": 17,
+    "other": 51
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 7,
+    "electric": 28,
+    "oil": 54,
+    "wood": 2,
+    "other": 5
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 409300,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    125,
+    163
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "georgetown": {
+  "elevationFt": 111,
+  "housing": {
+   "homes": 3275,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 33,
+   "pctBuiltBefore1980": 59,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 3,
+    "1950s": 14,
+    "1960s": 12,
+    "1970s": 14,
+    "1980s": 5,
+    "1990s": 17,
+    "2000s": 15,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Georgetown town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2668,
+   "attached": 125,
+   "two": 91,
+   "threeFour": 107,
+   "fivePlus": 284,
+   "mobile": 0,
+   "total": 3275
+  },
+  "heating": {
+   "occupiedHomes": 3227,
+   "homes": {
+    "gas": 1799,
+    "bottled": 286,
+    "electric": 179,
+    "oil": 884,
+    "wood": 28,
+    "other": 51
+   },
+   "pct": {
+    "gas": 56,
+    "bottled": 9,
+    "electric": 6,
+    "oil": 27,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 651200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 323,
+   "datedBefore1800": 31,
+   "dated1800s": 272,
+   "dated1900to1949": 17,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     66
+    ],
+    [
+     "Federal",
+     64
+    ],
+    [
+     "Italianate",
+     27
+    ],
+    [
+     "Victorian Eclectic",
+     26
+    ],
+    [
+     "Altered beyond recognition",
+     14
+    ],
+    [
+     "Second Empire",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 128,
+   "frostNightsRange": [
+    103,
+    147
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "gloucester": {
+  "elevationFt": 49,
+  "housing": {
+   "homes": 14867,
+   "typicalYearBuilt": 1946,
+   "pctBuiltBefore1940": 47,
+   "pctBuiltBefore1960": 61,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 64,
+   "pctRenterOccupied": 36,
+   "pctSingleFamily": 49,
+   "pctIn2to4FamilyBuildings": 33,
+   "pctByDecade": {
+    "pre1940": 47,
+    "1940s": 5,
+    "1950s": 9,
+    "1960s": 6,
+    "1970s": 9,
+    "1980s": 8,
+    "1990s": 5,
+    "2000s": 5,
+    "2010s": 4,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Gloucester city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7348,
+   "attached": 805,
+   "two": 2439,
+   "threeFour": 2534,
+   "fivePlus": 1712,
+   "mobile": 29,
+   "total": 14867
+  },
+  "heating": {
+   "occupiedHomes": 13444,
+   "homes": {
+    "gas": 5422,
+    "bottled": 715,
+    "electric": 2769,
+    "oil": 4030,
+    "wood": 195,
+    "other": 270
+   },
+   "pct": {
+    "gas": 40,
+    "bottled": 5,
+    "electric": 21,
+    "oil": 30,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 600600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1671,
+   "datedBefore1800": 147,
+   "dated1800s": 975,
+   "dated1900to1949": 351,
+   "oldestDatedYear": 1656,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     212
+    ],
+    [
+     "Greek Revival",
+     185
+    ],
+    [
+     "Colonial Revival",
+     183
+    ],
+    [
+     "Queen Anne",
+     121
+    ],
+    [
+     "Federal",
+     116
+    ],
+    [
+     "Colonial",
+     79
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Central Gloucester Historic District",
+    "Front Street Block"
+   ],
+   "nationalRegisterDistricts": [
+    "Annisquam Harbor Light Station",
+    "Central Gloucester Historic District",
+    "East Gloucester Square Historic District",
+    "Eastern Point Light Station",
+    "Front Street Block",
+    "Rocky Neck Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 100,
+   "frostNightsRange": [
+    69,
+    118
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "hamilton": {
+  "elevationFt": 47,
+  "housing": {
+   "homes": 2830,
+   "typicalYearBuilt": 1958,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 54,
+   "pctBuiltBefore1980": 79,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 8,
+    "1950s": 26,
+    "1960s": 15,
+    "1970s": 10,
+    "1980s": 8,
+    "1990s": 7,
+    "2000s": 2,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hamilton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2377,
+   "attached": 72,
+   "two": 127,
+   "threeFour": 47,
+   "fivePlus": 207,
+   "mobile": 0,
+   "total": 2830
+  },
+  "heating": {
+   "occupiedHomes": 2644,
+   "homes": {
+    "gas": 758,
+    "bottled": 244,
+    "electric": 179,
+    "oil": 1414,
+    "wood": 30,
+    "other": 19
+   },
+   "pct": {
+    "gas": 29,
+    "bottled": 9,
+    "electric": 7,
+    "oil": 53,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 720000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 240,
+   "datedBefore1800": 19,
+   "dated1800s": 151,
+   "dated1900to1949": 19,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Victorian Gothic",
+     60
+    ],
+    [
+     "Italianate",
+     23
+    ],
+    [
+     "Greek Revival",
+     14
+    ],
+    [
+     "Federal",
+     13
+    ],
+    [
+     "Altered beyond recognition",
+     12
+    ],
+    [
+     "Colonial",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Hamilton Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Asbury Grove Historic District",
+    "Hamilton Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    95,
+    140
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "hampstead-nh": {
+  "elevationFt": 322,
+  "housing": {
+   "homes": 3976,
+   "typicalYearBuilt": 1988,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 18,
+   "pctBuiltBefore1980": 34,
+   "pctOwnerOccupied": 82,
+   "pctRenterOccupied": 18,
+   "pctSingleFamily": 66,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 6,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 12,
+    "1980s": 21,
+    "1990s": 16,
+    "2000s": 19,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hampstead town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2620,
+   "attached": 322,
+   "two": 85,
+   "threeFour": 144,
+   "fivePlus": 374,
+   "mobile": 431,
+   "total": 3976
+  },
+  "heating": {
+   "occupiedHomes": 3639,
+   "homes": {
+    "gas": 150,
+    "bottled": 1203,
+    "electric": 267,
+    "oil": 1873,
+    "wood": 29,
+    "other": 105
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 33,
+    "electric": 7,
+    "oil": 51,
+    "wood": 1,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 521100,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    124,
+    161
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "hanover": {
+  "elevationFt": 50,
+  "housing": {
+   "homes": 5131,
+   "typicalYearBuilt": 1978,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 19,
+   "pctBuiltBefore1980": 52,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 2,
+    "1950s": 8,
+    "1960s": 24,
+    "1970s": 9,
+    "1980s": 16,
+    "1990s": 11,
+    "2000s": 9,
+    "2010s": 8,
+    "2020s": 5
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hanover town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4112,
+   "attached": 246,
+   "two": 45,
+   "threeFour": 176,
+   "fivePlus": 552,
+   "mobile": 0,
+   "total": 5131
+  },
+  "heating": {
+   "occupiedHomes": 5015,
+   "homes": {
+    "gas": 2523,
+    "bottled": 106,
+    "electric": 482,
+    "oil": 1818,
+    "wood": 22,
+    "other": 22
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 2,
+    "electric": 10,
+    "oil": 36,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 755400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 479,
+   "datedBefore1800": 88,
+   "dated1800s": 297,
+   "dated1900to1949": 63,
+   "oldestDatedYear": 1693,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     81
+    ],
+    [
+     "Federal",
+     52
+    ],
+    [
+     "Colonial",
+     31
+    ],
+    [
+     "Altered beyond recognition",
+     26
+    ],
+    [
+     "Italianate",
+     26
+    ],
+    [
+     "Queen Anne",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hanover Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 109,
+   "frostNightsRange": [
+    82,
+    126
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "haverhill": {
+  "elevationFt": 44,
+  "housing": {
+   "homes": 27892,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 38,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 63,
+   "pctOwnerOccupied": 63,
+   "pctRenterOccupied": 37,
+   "pctSingleFamily": 41,
+   "pctIn2to4FamilyBuildings": 25,
+   "pctByDecade": {
+    "pre1940": 38,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 9,
+    "1980s": 17,
+    "1990s": 9,
+    "2000s": 7,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Haverhill city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11442,
+   "attached": 2858,
+   "two": 3878,
+   "threeFour": 3191,
+   "fivePlus": 6502,
+   "mobile": 21,
+   "total": 27892
+  },
+  "heating": {
+   "occupiedHomes": 26545,
+   "homes": {
+    "gas": 17668,
+    "bottled": 949,
+    "electric": 4450,
+    "oil": 2936,
+    "wood": 213,
+    "other": 209
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 4,
+    "electric": 17,
+    "oil": 11,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 453900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 788,
+   "datedBefore1800": 38,
+   "dated1800s": 529,
+   "dated1900to1949": 187,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     118
+    ],
+    [
+     "Queen Anne",
+     111
+    ],
+    [
+     "Colonial Revival",
+     88
+    ],
+    [
+     "Victorian Eclectic",
+     60
+    ],
+    [
+     "Second Empire",
+     48
+    ],
+    [
+     "Greek Revival",
+     35
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bradford Common Local Historic District",
+    "Rocks Village Historic District",
+    "Washington Street Shoe Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Bradford Common Historic District",
+    "Hamel, L. H. Leather Company Historic District",
+    "Haverhill Historical Society Historic District",
+    "Main Street Historic District",
+    "Rocks Village Historic District",
+    "Washington Street Shoe District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    111,
+    151
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "holbrook": {
+  "elevationFt": 204,
+  "housing": {
+   "homes": 4398,
+   "typicalYearBuilt": 1957,
+   "pctBuiltBefore1940": 19,
+   "pctBuiltBefore1960": 62,
+   "pctBuiltBefore1980": 79,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 19,
+    "1940s": 7,
+    "1950s": 36,
+    "1960s": 10,
+    "1970s": 8,
+    "1980s": 16,
+    "1990s": 0,
+    "2000s": 2,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Holbrook town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3699,
+   "attached": 67,
+   "two": 127,
+   "threeFour": 76,
+   "fivePlus": 351,
+   "mobile": 78,
+   "total": 4398
+  },
+  "heating": {
+   "occupiedHomes": 4384,
+   "homes": {
+    "gas": 1815,
+    "bottled": 197,
+    "electric": 496,
+    "oil": 1784,
+    "wood": 4,
+    "other": 88
+   },
+   "pct": {
+    "gas": 41,
+    "bottled": 4,
+    "electric": 11,
+    "oil": 41,
+    "wood": 0,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 465400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 352,
+   "datedBefore1800": 21,
+   "dated1800s": 194,
+   "dated1900to1949": 98,
+   "oldestDatedYear": 1729,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     57
+    ],
+    [
+     "Colonial Revival",
+     51
+    ],
+    [
+     "Greek Revival",
+     50
+    ],
+    [
+     "Federal",
+     27
+    ],
+    [
+     "Cape",
+     19
+    ],
+    [
+     "Italianate",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Holbrook Square Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 114,
+   "frostNightsRange": [
+    89,
+    129
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "hollis-nh": {
+  "elevationFt": 404,
+  "housing": {
+   "homes": 3409,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 52,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 12,
+    "1970s": 18,
+    "1980s": 12,
+    "1990s": 18,
+    "2000s": 9,
+    "2010s": 6,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hollis town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3027,
+   "attached": 114,
+   "two": 142,
+   "threeFour": 41,
+   "fivePlus": 53,
+   "mobile": 22,
+   "total": 3409
+  },
+  "heating": {
+   "occupiedHomes": 3355,
+   "homes": {
+    "gas": 147,
+    "bottled": 1234,
+    "electric": 172,
+    "oil": 1608,
+    "wood": 122,
+    "other": 57
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 37,
+    "electric": 5,
+    "oil": 48,
+    "wood": 4,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 675900,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    126,
+    163
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "hooksett-nh": {
+  "elevationFt": 213,
+  "housing": {
+   "homes": 5721,
+   "typicalYearBuilt": 1988,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 12,
+   "pctBuiltBefore1980": 33,
+   "pctOwnerOccupied": 81,
+   "pctRenterOccupied": 19,
+   "pctSingleFamily": 60,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 1,
+    "1950s": 5,
+    "1960s": 7,
+    "1970s": 14,
+    "1980s": 20,
+    "1990s": 16,
+    "2000s": 14,
+    "2010s": 14,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hooksett town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3441,
+   "attached": 631,
+   "two": 116,
+   "threeFour": 271,
+   "fivePlus": 844,
+   "mobile": 418,
+   "total": 5721
+  },
+  "heating": {
+   "occupiedHomes": 5500,
+   "homes": {
+    "gas": 2004,
+    "bottled": 795,
+    "electric": 662,
+    "oil": 1756,
+    "wood": 83,
+    "other": 142
+   },
+   "pct": {
+    "gas": 36,
+    "bottled": 14,
+    "electric": 12,
+    "oil": 32,
+    "wood": 2,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 407000,
+  "climate": {
+   "frostNightsPerYear": 148,
+   "frostNightsRange": [
+    131,
+    165
+   ],
+   "daysNeverAboveFreezing": 39,
+   "nightsAtOrBelowZeroF": 9,
+   "precipitationInches": 45,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "hubbardston": {
+  "elevationFt": 978,
+  "housing": {
+   "homes": 1686,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 19,
+   "pctBuiltBefore1980": 35,
+   "pctOwnerOccupied": 93,
+   "pctRenterOccupied": 7,
+   "pctSingleFamily": 88,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 1,
+    "1950s": 2,
+    "1960s": 4,
+    "1970s": 12,
+    "1980s": 25,
+    "1990s": 22,
+    "2000s": 17,
+    "2010s": 1,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hubbardston town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1487,
+   "attached": 105,
+   "two": 10,
+   "threeFour": 71,
+   "fivePlus": 13,
+   "mobile": 0,
+   "total": 1686
+  },
+  "heating": {
+   "occupiedHomes": 1686,
+   "homes": {
+    "gas": 42,
+    "bottled": 128,
+    "electric": 115,
+    "oil": 1222,
+    "wood": 117,
+    "other": 62
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 8,
+    "electric": 7,
+    "oil": 72,
+    "wood": 7,
+    "other": 4
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 371600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 210,
+   "datedBefore1800": 9,
+   "dated1800s": 147,
+   "dated1900to1949": 26,
+   "oldestDatedYear": 1750,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     57
+    ],
+    [
+     "Federal",
+     47
+    ],
+    [
+     "Victorian Eclectic",
+     13
+    ],
+    [
+     "Colonial Revival",
+     10
+    ],
+    [
+     "Italianate",
+     8
+    ],
+    [
+     "Queen Anne",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hubbardston Town Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 163,
+   "frostNightsRange": [
+    142,
+    176
+   ],
+   "daysNeverAboveFreezing": 40,
+   "nightsAtOrBelowZeroF": 12,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "hudson-nh": {
+  "elevationFt": 156,
+  "housing": {
+   "homes": 10217,
+   "typicalYearBuilt": 1983,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 9,
+   "pctBuiltBefore1980": 43,
+   "pctOwnerOccupied": 83,
+   "pctRenterOccupied": 17,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 1,
+    "1950s": 3,
+    "1960s": 14,
+    "1970s": 19,
+    "1980s": 23,
+    "1990s": 15,
+    "2000s": 9,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hudson town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7083,
+   "attached": 1309,
+   "two": 558,
+   "threeFour": 287,
+   "fivePlus": 823,
+   "mobile": 157,
+   "total": 10217
+  },
+  "heating": {
+   "occupiedHomes": 9930,
+   "homes": {
+    "gas": 4512,
+    "bottled": 1746,
+    "electric": 953,
+    "oil": 2317,
+    "wood": 209,
+    "other": 92
+   },
+   "pct": {
+    "gas": 45,
+    "bottled": 18,
+    "electric": 10,
+    "oil": 23,
+    "wood": 2,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 438900,
+  "climate": {
+   "frostNightsPerYear": 147,
+   "frostNightsRange": [
+    132,
+    164
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "ipswich": {
+  "elevationFt": 26,
+  "housing": {
+   "homes": 6224,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 46,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 74,
+   "pctRenterOccupied": 26,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 16,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 6,
+    "1950s": 12,
+    "1960s": 9,
+    "1970s": 9,
+    "1980s": 12,
+    "1990s": 10,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Ipswich town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3696,
+   "attached": 738,
+   "two": 363,
+   "threeFour": 611,
+   "fivePlus": 816,
+   "mobile": 0,
+   "total": 6224
+  },
+  "heating": {
+   "occupiedHomes": 5709,
+   "homes": {
+    "gas": 2376,
+    "bottled": 391,
+    "electric": 876,
+    "oil": 1847,
+    "wood": 82,
+    "other": 137
+   },
+   "pct": {
+    "gas": 42,
+    "bottled": 7,
+    "electric": 15,
+    "oil": 32,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 745400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 780,
+   "datedBefore1800": 131,
+   "dated1800s": 344,
+   "dated1900to1949": 274,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial",
+     51
+    ],
+    [
+     "Federal",
+     46
+    ],
+    [
+     "Colonial Revival",
+     42
+    ],
+    [
+     "Greek Revival",
+     37
+    ],
+    [
+     "Italianate",
+     32
+    ],
+    [
+     "Queen Anne",
+     24
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Brown Stocking Mill Historic District",
+    "East End District",
+    "High Street District",
+    "Ipswich Mills Historic District",
+    "Meeting House Green District",
+    "South Green District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    94,
+    137
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "kingston-nh": {
+  "elevationFt": 131,
+  "housing": {
+   "homes": 2802,
+   "typicalYearBuilt": 1982,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 19,
+   "pctBuiltBefore1980": 45,
+   "pctOwnerOccupied": 74,
+   "pctRenterOccupied": 26,
+   "pctSingleFamily": 73,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 12,
+    "1970s": 13,
+    "1980s": 23,
+    "1990s": 11,
+    "2000s": 16,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Kingston town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2038,
+   "attached": 297,
+   "two": 23,
+   "threeFour": 90,
+   "fivePlus": 330,
+   "mobile": 24,
+   "total": 2802
+  },
+  "heating": {
+   "occupiedHomes": 2715,
+   "homes": {
+    "gas": 21,
+    "bottled": 1185,
+    "electric": 81,
+    "oil": 1350,
+    "wood": 27,
+    "other": 51
+   },
+   "pct": {
+    "gas": 1,
+    "bottled": 44,
+    "electric": 3,
+    "oil": 50,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 492900,
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    121,
+    154
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "lawrence": {
+  "elevationFt": 44,
+  "housing": {
+   "homes": 31845,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 44,
+   "pctBuiltBefore1960": 59,
+   "pctBuiltBefore1980": 77,
+   "pctOwnerOccupied": 28,
+   "pctRenterOccupied": 72,
+   "pctSingleFamily": 19,
+   "pctIn2to4FamilyBuildings": 44,
+   "pctByDecade": {
+    "pre1940": 44,
+    "1940s": 5,
+    "1950s": 10,
+    "1960s": 10,
+    "1970s": 8,
+    "1980s": 8,
+    "1990s": 4,
+    "2000s": 5,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Lawrence city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6095,
+   "attached": 2446,
+   "two": 4943,
+   "threeFour": 9092,
+   "fivePlus": 9210,
+   "mobile": 59,
+   "total": 31845
+  },
+  "heating": {
+   "occupiedHomes": 31142,
+   "homes": {
+    "gas": 21769,
+    "bottled": 779,
+    "electric": 6929,
+    "oil": 1421,
+    "wood": 7,
+    "other": 41
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 3,
+    "electric": 22,
+    "oil": 5,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 415200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 733,
+   "datedBefore1800": 1,
+   "dated1800s": 384,
+   "dated1900to1949": 296,
+   "oldestDatedYear": 1687,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     122
+    ],
+    [
+     "Triple-decker",
+     89
+    ],
+    [
+     "Greek Revival",
+     76
+    ],
+    [
+     "Italianate",
+     71
+    ],
+    [
+     "Queen Anne",
+     44
+    ],
+    [
+     "Second Empire",
+     39
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Jackson Terrace Local Historic District",
+    "Mechanics Block Local Historic District",
+    "North Common Local Historic District",
+    "Prospect Hill Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "American Woolen Company Townhouses",
+    "American Woolen Mill Housing District",
+    "Arlington - Basswood District",
+    "Arlington Mills Historic District",
+    "Downtown Lawrence Historic District",
+    "Jackson Terrace Historic District",
+    "Jackson Terrace Local Historic District",
+    "Mechanics Block Historic District",
+    "Mechanics Block Historic District (Enlarged)",
+    "North Canal Historic District",
+    "North Canal Historic District (Boundary Increase)",
+    "Sacred Heart Parish Complex"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 126,
+   "frostNightsRange": [
+    106,
+    147
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "litchfield-nh": {
+  "elevationFt": 126,
+  "housing": {
+   "homes": 3070,
+   "typicalYearBuilt": 1987,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 10,
+   "pctBuiltBefore1980": 36,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 0,
+    "1950s": 5,
+    "1960s": 3,
+    "1970s": 23,
+    "1980s": 20,
+    "1990s": 14,
+    "2000s": 20,
+    "2010s": 9,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Litchfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2582,
+   "attached": 216,
+   "two": 38,
+   "threeFour": 33,
+   "fivePlus": 124,
+   "mobile": 77,
+   "total": 3070
+  },
+  "heating": {
+   "occupiedHomes": 3023,
+   "homes": {
+    "gas": 179,
+    "bottled": 1149,
+    "electric": 215,
+    "oil": 1272,
+    "wood": 72,
+    "other": 75
+   },
+   "pct": {
+    "gas": 6,
+    "bottled": 38,
+    "electric": 7,
+    "oil": 42,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 485000,
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    130,
+    161
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "londonderry-nh": {
+  "elevationFt": 414,
+  "housing": {
+   "homes": 10197,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 3,
+   "pctBuiltBefore1960": 6,
+   "pctBuiltBefore1980": 38,
+   "pctOwnerOccupied": 86,
+   "pctRenterOccupied": 14,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 3,
+    "1940s": 1,
+    "1950s": 2,
+    "1960s": 8,
+    "1970s": 24,
+    "1980s": 23,
+    "1990s": 13,
+    "2000s": 11,
+    "2010s": 12,
+    "2020s": 4
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Londonderry town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7008,
+   "attached": 1185,
+   "two": 251,
+   "threeFour": 114,
+   "fivePlus": 1362,
+   "mobile": 277,
+   "total": 10197
+  },
+  "heating": {
+   "occupiedHomes": 9879,
+   "homes": {
+    "gas": 1637,
+    "bottled": 2360,
+    "electric": 1032,
+    "oil": 4419,
+    "wood": 124,
+    "other": 260
+   },
+   "pct": {
+    "gas": 17,
+    "bottled": 24,
+    "electric": 10,
+    "oil": 45,
+    "wood": 1,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 505200,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    127,
+    161
+   ],
+   "daysNeverAboveFreezing": 37,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "lynnfield": {
+  "elevationFt": 90,
+  "housing": {
+   "homes": 4597,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 73,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 8,
+    "1950s": 22,
+    "1960s": 17,
+    "1970s": 12,
+    "1980s": 6,
+    "1990s": 5,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Lynnfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3759,
+   "attached": 221,
+   "two": 87,
+   "threeFour": 72,
+   "fivePlus": 458,
+   "mobile": 0,
+   "total": 4597
+  },
+  "heating": {
+   "occupiedHomes": 4502,
+   "homes": {
+    "gas": 2447,
+    "bottled": 82,
+    "electric": 271,
+    "oil": 1684,
+    "wood": 0,
+    "other": 18
+   },
+   "pct": {
+    "gas": 54,
+    "bottled": 2,
+    "electric": 6,
+    "oil": 37,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 917600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 631,
+   "datedBefore1800": 20,
+   "dated1800s": 70,
+   "dated1900to1949": 167,
+   "oldestDatedYear": 1665,
+   "stylesMostRecorded": [
+    [
+     "Contemporary",
+     102
+    ],
+    [
+     "Postwar Traditional",
+     71
+    ],
+    [
+     "Cape",
+     70
+    ],
+    [
+     "Colonial Revival",
+     60
+    ],
+    [
+     "Queen Anne",
+     22
+    ],
+    [
+     "Federal",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Meetinghouse Common District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 118,
+   "frostNightsRange": [
+    94,
+    135
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "manchester-by-the-sea": {
+  "elevationFt": 15,
+  "housing": {
+   "homes": 2226,
+   "typicalYearBuilt": 1955,
+   "pctBuiltBefore1940": 41,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 74,
+   "pctOwnerOccupied": 75,
+   "pctRenterOccupied": 25,
+   "pctSingleFamily": 73,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 41,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 11,
+    "1970s": 7,
+    "1980s": 6,
+    "1990s": 4,
+    "2000s": 13,
+    "2010s": 4,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Manchester-by-the-Sea town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1635,
+   "attached": 119,
+   "two": 113,
+   "threeFour": 155,
+   "fivePlus": 204,
+   "mobile": 0,
+   "total": 2226
+  },
+  "heating": {
+   "occupiedHomes": 2156,
+   "homes": {
+    "gas": 1189,
+    "bottled": 90,
+    "electric": 82,
+    "oil": 735,
+    "wood": 49,
+    "other": 0
+   },
+   "pct": {
+    "gas": 55,
+    "bottled": 4,
+    "electric": 4,
+    "oil": 34,
+    "wood": 2,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 942000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 338,
+   "datedBefore1800": 32,
+   "dated1800s": 211,
+   "dated1900to1949": 63,
+   "oldestDatedYear": 1635,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     41
+    ],
+    [
+     "Greek Revival",
+     37
+    ],
+    [
+     "Victorian Eclectic",
+     36
+    ],
+    [
+     "Queen Anne",
+     33
+    ],
+    [
+     "Colonial Revival",
+     32
+    ],
+    [
+     "Georgian",
+     18
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Manchester Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Manchester Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 102,
+   "frostNightsRange": [
+    69,
+    122
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "manchester-nh": {
+  "elevationFt": 254,
+  "housing": {
+   "homes": 52108,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 49,
+   "pctRenterOccupied": 51,
+   "pctSingleFamily": 36,
+   "pctIn2to4FamilyBuildings": 26,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 7,
+    "1950s": 11,
+    "1960s": 8,
+    "1970s": 12,
+    "1980s": 16,
+    "1990s": 7,
+    "2000s": 7,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Manchester city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 18618,
+   "attached": 2512,
+   "two": 6478,
+   "threeFour": 7074,
+   "fivePlus": 17081,
+   "mobile": 345,
+   "total": 52108
+  },
+  "heating": {
+   "occupiedHomes": 49162,
+   "homes": {
+    "gas": 24532,
+    "bottled": 2311,
+    "electric": 8219,
+    "oil": 12585,
+    "wood": 395,
+    "other": 676
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 5,
+    "electric": 17,
+    "oil": 26,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 365600,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    126,
+    164
+   ],
+   "daysNeverAboveFreezing": 37,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 44,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "mansfield": {
+  "elevationFt": 168,
+  "housing": {
+   "homes": 9315,
+   "typicalYearBuilt": 1980,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 49,
+   "pctOwnerOccupied": 73,
+   "pctRenterOccupied": 27,
+   "pctSingleFamily": 60,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 17,
+    "1980s": 20,
+    "1990s": 16,
+    "2000s": 10,
+    "2010s": 4,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Mansfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5583,
+   "attached": 541,
+   "two": 668,
+   "threeFour": 282,
+   "fivePlus": 2159,
+   "mobile": 0,
+   "total": 9315
+  },
+  "heating": {
+   "occupiedHomes": 9146,
+   "homes": {
+    "gas": 4592,
+    "bottled": 270,
+    "electric": 2138,
+    "oil": 1969,
+    "wood": 80,
+    "other": 72
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 3,
+    "electric": 23,
+    "oil": 22,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 603500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 200,
+   "datedBefore1800": 28,
+   "dated1800s": 135,
+   "dated1900to1949": 23,
+   "oldestDatedYear": 1710,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     36
+    ],
+    [
+     "Federal",
+     27
+    ],
+    [
+     "Colonial",
+     13
+    ],
+    [
+     "Victorian Eclectic",
+     12
+    ],
+    [
+     "Colonial Revival",
+     11
+    ],
+    [
+     "Queen Anne",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 130,
+   "frostNightsRange": [
+    112,
+    144
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "marblehead": {
+  "elevationFt": 61,
+  "housing": {
+   "homes": 9095,
+   "typicalYearBuilt": 1944,
+   "pctBuiltBefore1940": 46,
+   "pctBuiltBefore1960": 67,
+   "pctBuiltBefore1980": 87,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 77,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 46,
+    "1940s": 8,
+    "1950s": 12,
+    "1960s": 13,
+    "1970s": 8,
+    "1980s": 6,
+    "1990s": 2,
+    "2000s": 3,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Marblehead town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6991,
+   "attached": 331,
+   "two": 460,
+   "threeFour": 711,
+   "fivePlus": 577,
+   "mobile": 0,
+   "total": 9095
+  },
+  "heating": {
+   "occupiedHomes": 8289,
+   "homes": {
+    "gas": 6106,
+    "bottled": 154,
+    "electric": 586,
+    "oil": 1420,
+    "wood": 23,
+    "other": 0
+   },
+   "pct": {
+    "gas": 74,
+    "bottled": 2,
+    "electric": 7,
+    "oil": 17,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 943900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 2753,
+   "datedBefore1800": 375,
+   "dated1800s": 946,
+   "dated1900to1949": 859,
+   "oldestDatedYear": 1663,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     371
+    ],
+    [
+     "Colonial",
+     246
+    ],
+    [
+     "Greek Revival",
+     147
+    ],
+    [
+     "Queen Anne",
+     133
+    ],
+    [
+     "Contemporary",
+     133
+    ],
+    [
+     "Italianate",
+     123
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Gingerbread Hill Historic District",
+    "Glover, Col. Jonathan House and Outbuilding",
+    "Old Town Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Glover, Col. Jonathan House and Outbuilding",
+    "Marblehead Historic District",
+    "Marblehead Light"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 101,
+   "frostNightsRange": [
+    69,
+    116
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "marshfield": {
+  "elevationFt": 16,
+  "housing": {
+   "homes": 11813,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 66,
+   "pctOwnerOccupied": 81,
+   "pctRenterOccupied": 19,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 8,
+    "1950s": 19,
+    "1960s": 13,
+    "1970s": 13,
+    "1980s": 10,
+    "1990s": 9,
+    "2000s": 5,
+    "2010s": 6,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Marshfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9426,
+   "attached": 458,
+   "two": 219,
+   "threeFour": 381,
+   "fivePlus": 1329,
+   "mobile": 0,
+   "total": 11813
+  },
+  "heating": {
+   "occupiedHomes": 10416,
+   "homes": {
+    "gas": 6386,
+    "bottled": 154,
+    "electric": 1437,
+    "oil": 2358,
+    "wood": 15,
+    "other": 12
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 1,
+    "electric": 14,
+    "oil": 23,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 680300,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 283,
+   "datedBefore1800": 54,
+   "dated1800s": 158,
+   "dated1900to1949": 58,
+   "oldestDatedYear": 1637,
+   "stylesMostRecorded": [
+    [
+     "Colonial",
+     61
+    ],
+    [
+     "Greek Revival",
+     50
+    ],
+    [
+     "Queen Anne",
+     30
+    ],
+    [
+     "Federal",
+     30
+    ],
+    [
+     "Colonial Revival",
+     15
+    ],
+    [
+     "Cape",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hatch Homestead and Mill Historic District",
+    "Hatch Mill",
+    "Marshfield Hills Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 106,
+   "frostNightsRange": [
+    78,
+    129
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "merrimack-nh": {
+  "elevationFt": 156,
+  "housing": {
+   "homes": 11145,
+   "typicalYearBuilt": 1985,
+   "pctBuiltBefore1940": 4,
+   "pctBuiltBefore1960": 8,
+   "pctBuiltBefore1980": 33,
+   "pctOwnerOccupied": 89,
+   "pctRenterOccupied": 11,
+   "pctSingleFamily": 67,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 4,
+    "1940s": 2,
+    "1950s": 2,
+    "1960s": 9,
+    "1970s": 17,
+    "1980s": 35,
+    "1990s": 16,
+    "2000s": 8,
+    "2010s": 5,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Merrimack town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7421,
+   "attached": 1931,
+   "two": 79,
+   "threeFour": 150,
+   "fivePlus": 1425,
+   "mobile": 129,
+   "total": 11145
+  },
+  "heating": {
+   "occupiedHomes": 10844,
+   "homes": {
+    "gas": 3939,
+    "bottled": 2029,
+    "electric": 1140,
+    "oil": 3260,
+    "wood": 282,
+    "other": 94
+   },
+   "pct": {
+    "gas": 36,
+    "bottled": 19,
+    "electric": 11,
+    "oil": 30,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 458600,
+  "climate": {
+   "frostNightsPerYear": 142,
+   "frostNightsRange": [
+    124,
+    159
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "methuen": {
+  "elevationFt": 123,
+  "housing": {
+   "homes": 19191,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 26,
+   "pctBuiltBefore1960": 42,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 72,
+   "pctRenterOccupied": 28,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 17,
+   "pctByDecade": {
+    "pre1940": 26,
+    "1940s": 4,
+    "1950s": 11,
+    "1960s": 11,
+    "1970s": 12,
+    "1980s": 12,
+    "1990s": 8,
+    "2000s": 9,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Methuen city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11331,
+   "attached": 1500,
+   "two": 1527,
+   "threeFour": 1650,
+   "fivePlus": 3170,
+   "mobile": 0,
+   "total": 19191
+  },
+  "heating": {
+   "occupiedHomes": 18691,
+   "homes": {
+    "gas": 11514,
+    "bottled": 974,
+    "electric": 2546,
+    "oil": 3340,
+    "wood": 11,
+    "other": 187
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 5,
+    "electric": 14,
+    "oil": 18,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 499700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1496,
+   "datedBefore1800": 20,
+   "dated1800s": 447,
+   "dated1900to1949": 795,
+   "oldestDatedYear": 1708,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     177
+    ],
+    [
+     "Colonial Revival",
+     172
+    ],
+    [
+     "Cape",
+     92
+    ],
+    [
+     "Greek Revival",
+     61
+    ],
+    [
+     "Queen Anne",
+     56
+    ],
+    [
+     "Bungalow",
+     52
+    ]
+   ],
+   "localHistoricDistricts": [
+    "First Baptist Church and Parsonage",
+    "Searles, Tenney Nevins Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Arlington Mills Historic District",
+    "Pleasant - High Street Historic District",
+    "Spicket Falls Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    112,
+    153
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "middleton": {
+  "elevationFt": 101,
+  "housing": {
+   "homes": 3300,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 93,
+   "pctRenterOccupied": 7,
+   "pctSingleFamily": 75,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 4,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 10,
+    "1980s": 13,
+    "1990s": 18,
+    "2000s": 16,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Middleton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2468,
+   "attached": 331,
+   "two": 114,
+   "threeFour": 91,
+   "fivePlus": 289,
+   "mobile": 7,
+   "total": 3300
+  },
+  "heating": {
+   "occupiedHomes": 3172,
+   "homes": {
+    "gas": 1093,
+    "bottled": 356,
+    "electric": 259,
+    "oil": 1424,
+    "wood": 11,
+    "other": 0
+   },
+   "pct": {
+    "gas": 34,
+    "bottled": 11,
+    "electric": 8,
+    "oil": 45,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 742700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 30,
+   "datedBefore1800": 21,
+   "dated1800s": 9,
+   "dated1900to1949": 0,
+   "oldestDatedYear": 1684,
+   "stylesMostRecorded": [
+    [
+     "Colonial",
+     13
+    ],
+    [
+     "Federal",
+     4
+    ],
+    [
+     "Greek Revival",
+     3
+    ],
+    [
+     "First Period",
+     1
+    ],
+    [
+     "Georgian",
+     1
+    ],
+    [
+     "Altered beyond recognition",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 122,
+   "frostNightsRange": [
+    97,
+    138
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "millville": {
+  "elevationFt": 228,
+  "housing": {
+   "homes": 1202,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 30,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 16,
+   "pctByDecade": {
+    "pre1940": 30,
+    "1940s": 9,
+    "1950s": 4,
+    "1960s": 2,
+    "1970s": 12,
+    "1980s": 16,
+    "1990s": 8,
+    "2000s": 16,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Millville town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 835,
+   "attached": 153,
+   "two": 113,
+   "threeFour": 80,
+   "fivePlus": 21,
+   "mobile": 0,
+   "total": 1202
+  },
+  "heating": {
+   "occupiedHomes": 1188,
+   "homes": {
+    "gas": 43,
+    "bottled": 79,
+    "electric": 65,
+    "oil": 965,
+    "wood": 15,
+    "other": 21
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 7,
+    "electric": 5,
+    "oil": 81,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 444600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 242,
+   "datedBefore1800": 3,
+   "dated1800s": 190,
+   "dated1900to1949": 29,
+   "oldestDatedYear": 1750,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     43
+    ],
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Victorian Eclectic",
+     36
+    ],
+    [
+     "Italianate",
+     9
+    ],
+    [
+     "Federal",
+     8
+    ],
+    [
+     "Colonial Revival",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District",
+    "Central Street Historic District",
+    "Main Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    112,
+    153
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "nahant": {
+  "elevationFt": 82,
+  "housing": {
+   "homes": 1814,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 53,
+   "pctBuiltBefore1960": 75,
+   "pctBuiltBefore1980": 88,
+   "pctOwnerOccupied": 79,
+   "pctRenterOccupied": 21,
+   "pctSingleFamily": 71,
+   "pctIn2to4FamilyBuildings": 15,
+   "pctByDecade": {
+    "pre1940": 53,
+    "1940s": 8,
+    "1950s": 15,
+    "1960s": 5,
+    "1970s": 8,
+    "1980s": 4,
+    "1990s": 4,
+    "2000s": 3,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Nahant town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1280,
+   "attached": 62,
+   "two": 151,
+   "threeFour": 127,
+   "fivePlus": 194,
+   "mobile": 0,
+   "total": 1814
+  },
+  "heating": {
+   "occupiedHomes": 1589,
+   "homes": {
+    "gas": 1152,
+    "bottled": 0,
+    "electric": 226,
+    "oil": 197,
+    "wood": 14,
+    "other": 0
+   },
+   "pct": {
+    "gas": 72,
+    "bottled": 0,
+    "electric": 14,
+    "oil": 12,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 748800,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 193,
+   "datedBefore1800": 1,
+   "dated1800s": 122,
+   "dated1900to1949": 68,
+   "oldestDatedYear": 1775,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     42
+    ],
+    [
+     "Craftsman",
+     26
+    ],
+    [
+     "Greek Revival",
+     16
+    ],
+    [
+     "Second Empire",
+     16
+    ],
+    [
+     "Queen Anne",
+     14
+    ],
+    [
+     "Shingle Style",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Greenlawn Cemetery",
+    "Nahant Beach Boulevard",
+    "Nahant Civic Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 93,
+   "frostNightsRange": [
+    62,
+    111
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "nashua-nh": {
+  "elevationFt": 160,
+  "housing": {
+   "homes": 38760,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 29,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 56,
+   "pctRenterOccupied": 44,
+   "pctSingleFamily": 45,
+   "pctIn2to4FamilyBuildings": 16,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 3,
+    "1950s": 7,
+    "1960s": 12,
+    "1970s": 19,
+    "1980s": 20,
+    "1990s": 6,
+    "2000s": 7,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Nashua city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 17438,
+   "attached": 2053,
+   "two": 3149,
+   "threeFour": 3165,
+   "fivePlus": 12156,
+   "mobile": 780,
+   "total": 38760
+  },
+  "heating": {
+   "occupiedHomes": 37134,
+   "homes": {
+    "gas": 26135,
+    "bottled": 2224,
+    "electric": 4762,
+    "oil": 3126,
+    "wood": 254,
+    "other": 392
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 6,
+    "electric": 13,
+    "oil": 8,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 403900,
+  "climate": {
+   "frostNightsPerYear": 147,
+   "frostNightsRange": [
+    132,
+    164
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "newburyport": {
+  "elevationFt": 37,
+  "housing": {
+   "homes": 8710,
+   "typicalYearBuilt": 1954,
+   "pctBuiltBefore1940": 45,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 70,
+   "pctOwnerOccupied": 77,
+   "pctRenterOccupied": 23,
+   "pctSingleFamily": 51,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 45,
+    "1940s": 2,
+    "1950s": 8,
+    "1960s": 8,
+    "1970s": 7,
+    "1980s": 11,
+    "1990s": 6,
+    "2000s": 6,
+    "2010s": 5,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Newburyport city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4475,
+   "attached": 1274,
+   "two": 793,
+   "threeFour": 828,
+   "fivePlus": 1340,
+   "mobile": 0,
+   "total": 8710
+  },
+  "heating": {
+   "occupiedHomes": 8107,
+   "homes": {
+    "gas": 5620,
+    "bottled": 362,
+    "electric": 1035,
+    "oil": 961,
+    "wood": 54,
+    "other": 75
+   },
+   "pct": {
+    "gas": 69,
+    "bottled": 4,
+    "electric": 13,
+    "oil": 12,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 834000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 2645,
+   "datedBefore1800": 394,
+   "dated1800s": 1848,
+   "dated1900to1949": 210,
+   "oldestDatedYear": 1649,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     499
+    ],
+    [
+     "Federal",
+     409
+    ],
+    [
+     "Greek Revival",
+     390
+    ],
+    [
+     "Victorian Eclectic",
+     184
+    ],
+    [
+     "Georgian",
+     156
+    ],
+    [
+     "Queen Anne",
+     141
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fruit Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Market Square Historic District",
+    "Newburyport Historic District",
+    "Superior Courthouse and Bartlett Mall"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 130,
+   "frostNightsRange": [
+    110,
+    144
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "north-andover": {
+  "elevationFt": 98,
+  "housing": {
+   "homes": 12115,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 70,
+   "pctRenterOccupied": 30,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 4,
+    "1950s": 7,
+    "1960s": 12,
+    "1970s": 14,
+    "1980s": 19,
+    "1990s": 11,
+    "2000s": 8,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Andover town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6469,
+   "attached": 1374,
+   "two": 604,
+   "threeFour": 625,
+   "fivePlus": 3033,
+   "mobile": 0,
+   "total": 12115
+  },
+  "heating": {
+   "occupiedHomes": 11546,
+   "homes": {
+    "gas": 6682,
+    "bottled": 568,
+    "electric": 2294,
+    "oil": 1766,
+    "wood": 42,
+    "other": 149
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 5,
+    "electric": 20,
+    "oil": 15,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 732900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 346,
+   "datedBefore1800": 27,
+   "dated1800s": 115,
+   "dated1900to1949": 51,
+   "oldestDatedYear": 1690,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     40
+    ],
+    [
+     "Federal",
+     26
+    ],
+    [
+     "Greek Revival",
+     22
+    ],
+    [
+     "Queen Anne",
+     14
+    ],
+    [
+     "Colonial",
+     14
+    ],
+    [
+     "Georgian",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Kittredge Mansion",
+    "North Andover Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Kittredge Mansion",
+    "Machine Shop Village Historic District",
+    "North Andover Center Historic District",
+    "Tavern Acres Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 123,
+   "frostNightsRange": [
+    104,
+    146
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "north-attleborough": {
+  "elevationFt": 180,
+  "housing": {
+   "homes": 13190,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 36,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 72,
+   "pctRenterOccupied": 28,
+   "pctSingleFamily": 56,
+   "pctIn2to4FamilyBuildings": 16,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 3,
+    "1950s": 12,
+    "1960s": 8,
+    "1970s": 13,
+    "1980s": 18,
+    "1990s": 8,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Attleborough Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7434,
+   "attached": 1136,
+   "two": 752,
+   "threeFour": 1377,
+   "fivePlus": 2093,
+   "mobile": 398,
+   "total": 13190
+  },
+  "heating": {
+   "occupiedHomes": 12984,
+   "homes": {
+    "gas": 4086,
+    "bottled": 377,
+    "electric": 2928,
+    "oil": 5371,
+    "wood": 55,
+    "other": 167
+   },
+   "pct": {
+    "gas": 31,
+    "bottled": 3,
+    "electric": 23,
+    "oil": 41,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 482200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 405,
+   "datedBefore1800": 16,
+   "dated1800s": 240,
+   "dated1900to1949": 107,
+   "oldestDatedYear": 1710,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     57
+    ],
+    [
+     "Queen Anne",
+     51
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Italianate",
+     36
+    ],
+    [
+     "Victorian Eclectic",
+     24
+    ],
+    [
+     "Second Empire",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Attleborough Falls Historic District",
+    "Commonwealth Avenue Historic District",
+    "Cottage - Freeman Historic District",
+    "High, Church and Gould Streets Historic District",
+    "Holmes School Historic District",
+    "North Attleborough Town Center Historic District",
+    "Old Town Historic District",
+    "South Washington Street Historic District",
+    "Towne Street Historic District",
+    "Woodcock - Hatch - Maxcy House Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    105,
+    144
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "north-brookfield": {
+  "elevationFt": 868,
+  "housing": {
+   "homes": 2151,
+   "typicalYearBuilt": 1953,
+   "pctBuiltBefore1940": 44,
+   "pctBuiltBefore1960": 56,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 69,
+   "pctRenterOccupied": 31,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 29,
+   "pctByDecade": {
+    "pre1940": 44,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 7,
+    "1970s": 8,
+    "1980s": 10,
+    "1990s": 6,
+    "2000s": 8,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Brookfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1275,
+   "attached": 35,
+   "two": 113,
+   "threeFour": 518,
+   "fivePlus": 210,
+   "mobile": 0,
+   "total": 2151
+  },
+  "heating": {
+   "occupiedHomes": 1869,
+   "homes": {
+    "gas": 585,
+    "bottled": 127,
+    "electric": 172,
+    "oil": 869,
+    "wood": 116,
+    "other": 0
+   },
+   "pct": {
+    "gas": 31,
+    "bottled": 7,
+    "electric": 9,
+    "oil": 46,
+    "wood": 6,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 359100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 63,
+   "datedBefore1800": 3,
+   "dated1800s": 23,
+   "dated1900to1949": 23,
+   "oldestDatedYear": 1744,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     5
+    ],
+    [
+     "Greek Revival",
+     4
+    ],
+    [
+     "Federal",
+     3
+    ],
+    [
+     "Victorian Eclectic",
+     2
+    ],
+    [
+     "Neo Gothic Revival",
+     1
+    ],
+    [
+     "Gothic Revival",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Camp Atwater"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    125,
+    162
+   ],
+   "daysNeverAboveFreezing": 38,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "north-reading": {
+  "elevationFt": 92,
+  "housing": {
+   "homes": 5933,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 28,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 74,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 15,
+    "1960s": 14,
+    "1970s": 15,
+    "1980s": 13,
+    "1990s": 13,
+    "2000s": 9,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Reading town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4371,
+   "attached": 340,
+   "two": 90,
+   "threeFour": 53,
+   "fivePlus": 1040,
+   "mobile": 39,
+   "total": 5933
+  },
+  "heating": {
+   "occupiedHomes": 5825,
+   "homes": {
+    "gas": 2944,
+    "bottled": 254,
+    "electric": 438,
+    "oil": 2024,
+    "wood": 23,
+    "other": 95
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 4,
+    "electric": 8,
+    "oil": 35,
+    "wood": 0,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 710500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 195,
+   "datedBefore1800": 34,
+   "dated1800s": 107,
+   "dated1900to1949": 35,
+   "oldestDatedYear": 1685,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     37
+    ],
+    [
+     "Victorian Eclectic",
+     16
+    ],
+    [
+     "Federal",
+     15
+    ],
+    [
+     "Colonial Revival",
+     12
+    ],
+    [
+     "Georgian",
+     11
+    ],
+    [
+     "Italianate",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Center Village Historic District"
+   ],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 126,
+   "frostNightsRange": [
+    102,
+    145
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "norton": {
+  "elevationFt": 106,
+  "housing": {
+   "homes": 6791,
+   "typicalYearBuilt": 1982,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 46,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 3,
+    "1950s": 9,
+    "1960s": 8,
+    "1970s": 14,
+    "1980s": 19,
+    "1990s": 16,
+    "2000s": 11,
+    "2010s": 8,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Norton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4712,
+   "attached": 798,
+   "two": 206,
+   "threeFour": 129,
+   "fivePlus": 845,
+   "mobile": 88,
+   "total": 6791
+  },
+  "heating": {
+   "occupiedHomes": 6650,
+   "homes": {
+    "gas": 3507,
+    "bottled": 336,
+    "electric": 655,
+    "oil": 1866,
+    "wood": 192,
+    "other": 82
+   },
+   "pct": {
+    "gas": 53,
+    "bottled": 5,
+    "electric": 10,
+    "oil": 28,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 501400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 292,
+   "datedBefore1800": 34,
+   "dated1800s": 202,
+   "dated1900to1949": 22,
+   "oldestDatedYear": 1697,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     49
+    ],
+    [
+     "Victorian Eclectic",
+     33
+    ],
+    [
+     "Federal",
+     20
+    ],
+    [
+     "Italianate",
+     10
+    ],
+    [
+     "Colonial",
+     9
+    ],
+    [
+     "Colonial Revival",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Norton Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Norton Center Historic District",
+    "Old Bay Road"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    103,
+    141
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "norwell": {
+  "elevationFt": 79,
+  "housing": {
+   "homes": 3827,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 18,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 91,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 18,
+    "1940s": 3,
+    "1950s": 14,
+    "1960s": 18,
+    "1970s": 15,
+    "1980s": 8,
+    "1990s": 7,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Norwell town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3489,
+   "attached": 96,
+   "two": 47,
+   "threeFour": 36,
+   "fivePlus": 128,
+   "mobile": 31,
+   "total": 3827
+  },
+  "heating": {
+   "occupiedHomes": 3685,
+   "homes": {
+    "gas": 1427,
+    "bottled": 259,
+    "electric": 215,
+    "oil": 1718,
+    "wood": 32,
+    "other": 34
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 7,
+    "electric": 6,
+    "oil": 47,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 865700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 510,
+   "datedBefore1800": 122,
+   "dated1800s": 256,
+   "dated1900to1949": 106,
+   "oldestDatedYear": 1674,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     97
+    ],
+    [
+     "Federal",
+     70
+    ],
+    [
+     "Colonial Revival",
+     43
+    ],
+    [
+     "Colonial",
+     26
+    ],
+    [
+     "Victorian Eclectic",
+     24
+    ],
+    [
+     "Cape",
+     21
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Norwell Village Area"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 103,
+   "frostNightsRange": [
+    78,
+    120
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "oakham": {
+  "elevationFt": 1081,
+  "housing": {
+   "homes": 687,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 18,
+   "pctBuiltBefore1960": 28,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 95,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 18,
+    "1940s": 5,
+    "1950s": 6,
+    "1960s": 11,
+    "1970s": 12,
+    "1980s": 22,
+    "1990s": 12,
+    "2000s": 12,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Oakham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 651,
+   "attached": 18,
+   "two": 14,
+   "threeFour": 0,
+   "fivePlus": 0,
+   "mobile": 4,
+   "total": 687
+  },
+  "heating": {
+   "occupiedHomes": 628,
+   "homes": {
+    "gas": 7,
+    "bottled": 64,
+    "electric": 51,
+    "oil": 377,
+    "wood": 81,
+    "other": 41
+   },
+   "pct": {
+    "gas": 1,
+    "bottled": 10,
+    "electric": 8,
+    "oil": 60,
+    "wood": 13,
+    "other": 7
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 420100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 89,
+   "datedBefore1800": 39,
+   "dated1800s": 45,
+   "dated1900to1949": 3,
+   "oldestDatedYear": 1750,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     17
+    ],
+    [
+     "Greek Revival",
+     16
+    ],
+    [
+     "Colonial",
+     2
+    ],
+    [
+     "Cape",
+     2
+    ],
+    [
+     "Victorian Eclectic",
+     1
+    ],
+    [
+     "English Revival",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Oakham Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 145,
+   "frostNightsRange": [
+    127,
+    161
+   ],
+   "daysNeverAboveFreezing": 40,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "pelham-nh": {
+  "elevationFt": 149,
+  "housing": {
+   "homes": 5092,
+   "typicalYearBuilt": 1987,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 14,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 13,
+    "1970s": 14,
+    "1980s": 13,
+    "1990s": 11,
+    "2000s": 18,
+    "2010s": 14,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Pelham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4276,
+   "attached": 313,
+   "two": 174,
+   "threeFour": 23,
+   "fivePlus": 268,
+   "mobile": 38,
+   "total": 5092
+  },
+  "heating": {
+   "occupiedHomes": 4971,
+   "homes": {
+    "gas": 168,
+    "bottled": 1835,
+    "electric": 492,
+    "oil": 2215,
+    "wood": 89,
+    "other": 143
+   },
+   "pct": {
+    "gas": 3,
+    "bottled": 37,
+    "electric": 10,
+    "oil": 45,
+    "wood": 2,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 552600,
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    130,
+    163
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "phillipston": {
+  "elevationFt": 1164,
+  "housing": {
+   "homes": 855,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 40,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 0,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 6,
+    "1950s": 4,
+    "1960s": 9,
+    "1970s": 10,
+    "1980s": 22,
+    "1990s": 17,
+    "2000s": 17,
+    "2010s": 2,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Phillipston town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 765,
+   "attached": 53,
+   "two": 4,
+   "threeFour": 0,
+   "fivePlus": 4,
+   "mobile": 29,
+   "total": 855
+  },
+  "heating": {
+   "occupiedHomes": 682,
+   "homes": {
+    "gas": 3,
+    "bottled": 76,
+    "electric": 72,
+    "oil": 344,
+    "wood": 111,
+    "other": 76
+   },
+   "pct": {
+    "gas": 0,
+    "bottled": 11,
+    "electric": 11,
+    "oil": 50,
+    "wood": 16,
+    "other": 11
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 372400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 63,
+   "datedBefore1800": 4,
+   "dated1800s": 34,
+   "dated1900to1949": 12,
+   "oldestDatedYear": 1760,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     18
+    ],
+    [
+     "Greek Revival",
+     7
+    ],
+    [
+     "Craftsman",
+     3
+    ],
+    [
+     "Postwar Traditional",
+     2
+    ],
+    [
+     "Colonial Revival",
+     2
+    ],
+    [
+     "Italianate",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Phillipston Center Historic District",
+    "Templeton Farm Colony"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 157,
+   "frostNightsRange": [
+    143,
+    172
+   ],
+   "daysNeverAboveFreezing": 45,
+   "nightsAtOrBelowZeroF": 11,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "plainville": {
+  "elevationFt": 236,
+  "housing": {
+   "homes": 4470,
+   "typicalYearBuilt": 1978,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 53,
+   "pctOwnerOccupied": 70,
+   "pctRenterOccupied": 30,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 2,
+    "1950s": 10,
+    "1960s": 12,
+    "1970s": 16,
+    "1980s": 13,
+    "1990s": 12,
+    "2000s": 12,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Plainville town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2407,
+   "attached": 316,
+   "two": 263,
+   "threeFour": 327,
+   "fivePlus": 824,
+   "mobile": 333,
+   "total": 4470
+  },
+  "heating": {
+   "occupiedHomes": 4196,
+   "homes": {
+    "gas": 956,
+    "bottled": 230,
+    "electric": 791,
+    "oil": 2130,
+    "wood": 21,
+    "other": 52
+   },
+   "pct": {
+    "gas": 23,
+    "bottled": 5,
+    "electric": 19,
+    "oil": 51,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 476000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 205,
+   "datedBefore1800": 7,
+   "dated1800s": 144,
+   "dated1900to1949": 40,
+   "oldestDatedYear": 1710,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     51
+    ],
+    [
+     "Greek Revival",
+     22
+    ],
+    [
+     "Italianate",
+     21
+    ],
+    [
+     "Colonial Revival",
+     15
+    ],
+    [
+     "Queen Anne",
+     9
+    ],
+    [
+     "Altered beyond recognition",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    105,
+    144
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "plaistow-nh": {
+  "elevationFt": 97,
+  "housing": {
+   "homes": 3213,
+   "typicalYearBuilt": 1978,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 53,
+   "pctOwnerOccupied": 78,
+   "pctRenterOccupied": 22,
+   "pctSingleFamily": 61,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 1,
+    "1950s": 11,
+    "1960s": 14,
+    "1970s": 14,
+    "1980s": 28,
+    "1990s": 11,
+    "2000s": 5,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Plaistow town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1961,
+   "attached": 367,
+   "two": 151,
+   "threeFour": 259,
+   "fivePlus": 469,
+   "mobile": 6,
+   "total": 3213
+  },
+  "heating": {
+   "occupiedHomes": 3185,
+   "homes": {
+    "gas": 1240,
+    "bottled": 339,
+    "electric": 231,
+    "oil": 1302,
+    "wood": 73,
+    "other": 0
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 11,
+    "electric": 7,
+    "oil": 41,
+    "wood": 2,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 404500,
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    154
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "raynham": {
+  "elevationFt": 80,
+  "housing": {
+   "homes": 6229,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 18,
+   "pctBuiltBefore1980": 42,
+   "pctOwnerOccupied": 78,
+   "pctRenterOccupied": 22,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 9,
+    "1970s": 16,
+    "1980s": 13,
+    "1990s": 19,
+    "2000s": 12,
+    "2010s": 13,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Raynham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4227,
+   "attached": 39,
+   "two": 126,
+   "threeFour": 141,
+   "fivePlus": 1249,
+   "mobile": 447,
+   "total": 6229
+  },
+  "heating": {
+   "occupiedHomes": 5990,
+   "homes": {
+    "gas": 1990,
+    "bottled": 713,
+    "electric": 627,
+    "oil": 2437,
+    "wood": 49,
+    "other": 130
+   },
+   "pct": {
+    "gas": 33,
+    "bottled": 12,
+    "electric": 10,
+    "oil": 41,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 524400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 39,
+   "datedBefore1800": 6,
+   "dated1800s": 15,
+   "dated1900to1949": 16,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     8
+    ],
+    [
+     "Bungalow",
+     5
+    ],
+    [
+     "Federal",
+     3
+    ],
+    [
+     "Colonial Revival",
+     3
+    ],
+    [
+     "Four-square",
+     2
+    ],
+    [
+     "Colonial",
+     2
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    102,
+    142
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "revere": {
+  "elevationFt": 14,
+  "housing": {
+   "homes": 24139,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 26,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 46,
+   "pctRenterOccupied": 54,
+   "pctSingleFamily": 25,
+   "pctIn2to4FamilyBuildings": 35,
+   "pctByDecade": {
+    "pre1940": 26,
+    "1940s": 7,
+    "1950s": 12,
+    "1960s": 11,
+    "1970s": 10,
+    "1980s": 13,
+    "1990s": 4,
+    "2000s": 6,
+    "2010s": 9,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Revere city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6139,
+   "attached": 1998,
+   "two": 5707,
+   "threeFour": 2786,
+   "fivePlus": 7440,
+   "mobile": 69,
+   "total": 24139
+  },
+  "heating": {
+   "occupiedHomes": 22178,
+   "homes": {
+    "gas": 12785,
+    "bottled": 654,
+    "electric": 5574,
+    "oil": 2769,
+    "wood": 0,
+    "other": 240
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 3,
+    "electric": 25,
+    "oil": 12,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 597400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 662,
+   "datedBefore1800": 3,
+   "dated1800s": 34,
+   "dated1900to1949": 429,
+   "oldestDatedYear": 1690,
+   "stylesMostRecorded": [
+    [
+     "Bungalow",
+     93
+    ],
+    [
+     "Cape",
+     82
+    ],
+    [
+     "Colonial Revival",
+     70
+    ],
+    [
+     "Four-square",
+     37
+    ],
+    [
+     "Contemporary",
+     19
+    ],
+    [
+     "Craftsman",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Revere Beach Boulevard",
+    "Revere Beach Parkway",
+    "Revere Beach Reservation Historic District",
+    "Winthrop Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 91,
+   "frostNightsRange": [
+    62,
+    108
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "rochdale": {
+  "elevationFt": 701,
+  "geography": "Census designated place ZIP Code Tabulation Area 01542 (Rochdale post office area, inside the town of Leicester): a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 1088,
+   "typicalYearBuilt": 1969,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 9,
+    "1950s": 19,
+    "1960s": 7,
+    "1970s": 10,
+    "1980s": 7,
+    "1990s": 15,
+    "2000s": 11,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, ZIP Code Tabulation Area 01542 (Rochdale post office area (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 893,
+   "attached": 63,
+   "two": 61,
+   "threeFour": 58,
+   "fivePlus": 13,
+   "mobile": 0,
+   "total": 1088
+  },
+  "heating": {
+   "occupiedHomes": 1082,
+   "homes": {
+    "gas": 38,
+    "bottled": 111,
+    "electric": 121,
+    "oil": 757,
+    "wood": 16,
+    "other": 39
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 10,
+    "electric": 11,
+    "oil": 70,
+    "wood": 1,
+    "other": 4
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 405100,
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    111,
+    152
+   ],
+   "daysNeverAboveFreezing": 40,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "rockland": {
+  "elevationFt": 161,
+  "housing": {
+   "homes": 7136,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 30,
+   "pctBuiltBefore1960": 48,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 21,
+   "pctByDecade": {
+    "pre1940": 30,
+    "1940s": 4,
+    "1950s": 14,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 12,
+    "1990s": 11,
+    "2000s": 5,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Rockland town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3887,
+   "attached": 753,
+   "two": 876,
+   "threeFour": 592,
+   "fivePlus": 661,
+   "mobile": 367,
+   "total": 7136
+  },
+  "heating": {
+   "occupiedHomes": 6897,
+   "homes": {
+    "gas": 3991,
+    "bottled": 98,
+    "electric": 709,
+    "oil": 2008,
+    "wood": 0,
+    "other": 72
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 1,
+    "electric": 10,
+    "oil": 29,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 472900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 308,
+   "datedBefore1800": 20,
+   "dated1800s": 246,
+   "dated1900to1949": 37,
+   "oldestDatedYear": 1745,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     91
+    ],
+    [
+     "Queen Anne",
+     33
+    ],
+    [
+     "Italianate",
+     29
+    ],
+    [
+     "Federal",
+     24
+    ],
+    [
+     "Colonial Revival",
+     17
+    ],
+    [
+     "Victorian Eclectic",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Holy Family Roman Catholic Church Complex Historic District",
+    "Lower Union Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 117,
+   "frostNightsRange": [
+    93,
+    133
+   ],
+   "daysNeverAboveFreezing": 22,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "rockport": {
+  "elevationFt": 53,
+  "housing": {
+   "homes": 4140,
+   "typicalYearBuilt": 1951,
+   "pctBuiltBefore1940": 46,
+   "pctBuiltBefore1960": 61,
+   "pctBuiltBefore1980": 80,
+   "pctOwnerOccupied": 68,
+   "pctRenterOccupied": 32,
+   "pctSingleFamily": 66,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 46,
+    "1940s": 2,
+    "1950s": 13,
+    "1960s": 9,
+    "1970s": 10,
+    "1980s": 7,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Rockport town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2731,
+   "attached": 223,
+   "two": 374,
+   "threeFour": 405,
+   "fivePlus": 386,
+   "mobile": 21,
+   "total": 4140
+  },
+  "heating": {
+   "occupiedHomes": 3238,
+   "homes": {
+    "gas": 65,
+    "bottled": 412,
+    "electric": 682,
+    "oil": 1905,
+    "wood": 95,
+    "other": 79
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 13,
+    "electric": 21,
+    "oil": 59,
+    "wood": 3,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 746100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 601,
+   "datedBefore1800": 66,
+   "dated1800s": 297,
+   "dated1900to1949": 103,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     95
+    ],
+    [
+     "Federal",
+     56
+    ],
+    [
+     "Colonial Revival",
+     33
+    ],
+    [
+     "Italianate",
+     30
+    ],
+    [
+     "Colonial",
+     30
+    ],
+    [
+     "Victorian Eclectic",
+     27
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Broadway Historic District",
+    "Downtown Historic District",
+    "Main Street Historic District",
+    "Mount Pleasant - South Street Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Rockport Downtown Main Street Historic District",
+    "Straightsmouth Island Light",
+    "Thacher's Island Light",
+    "Twin Lights Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 96,
+   "frostNightsRange": [
+    65,
+    113
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "salem-nh": {
+  "elevationFt": 129,
+  "housing": {
+   "homes": 13737,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 4,
+   "pctBuiltBefore1960": 17,
+   "pctBuiltBefore1980": 56,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 4,
+    "1940s": 4,
+    "1950s": 8,
+    "1960s": 20,
+    "1970s": 19,
+    "1980s": 16,
+    "1990s": 9,
+    "2000s": 7,
+    "2010s": 9,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Salem town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8772,
+   "attached": 590,
+   "two": 334,
+   "threeFour": 137,
+   "fivePlus": 2954,
+   "mobile": 938,
+   "total": 13737
+  },
+  "heating": {
+   "occupiedHomes": 12618,
+   "homes": {
+    "gas": 1849,
+    "bottled": 2624,
+    "electric": 1471,
+    "oil": 6083,
+    "wood": 234,
+    "other": 284
+   },
+   "pct": {
+    "gas": 15,
+    "bottled": 21,
+    "electric": 12,
+    "oil": 48,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 473300,
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    118,
+    157
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sandown-nh": {
+  "elevationFt": 227,
+  "housing": {
+   "homes": 2398,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 16,
+   "pctBuiltBefore1980": 35,
+   "pctOwnerOccupied": 83,
+   "pctRenterOccupied": 17,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 4,
+    "1950s": 1,
+    "1960s": 4,
+    "1970s": 15,
+    "1980s": 25,
+    "1990s": 10,
+    "2000s": 26,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Sandown town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1944,
+   "attached": 60,
+   "two": 39,
+   "threeFour": 245,
+   "fivePlus": 48,
+   "mobile": 48,
+   "total": 2398
+  },
+  "heating": {
+   "occupiedHomes": 2348,
+   "homes": {
+    "gas": 14,
+    "bottled": 845,
+    "electric": 258,
+    "oil": 1054,
+    "wood": 114,
+    "other": 49
+   },
+   "pct": {
+    "gas": 1,
+    "bottled": 36,
+    "electric": 11,
+    "oil": 45,
+    "wood": 5,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 483400,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    124,
+    160
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "southbridge": {
+  "elevationFt": 497,
+  "housing": {
+   "homes": 7599,
+   "typicalYearBuilt": 1956,
+   "pctBuiltBefore1940": 33,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 43,
+   "pctRenterOccupied": 57,
+   "pctSingleFamily": 38,
+   "pctIn2to4FamilyBuildings": 39,
+   "pctByDecade": {
+    "pre1940": 33,
+    "1940s": 9,
+    "1950s": 13,
+    "1960s": 10,
+    "1970s": 12,
+    "1980s": 11,
+    "1990s": 7,
+    "2000s": 4,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Southbridge Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2899,
+   "attached": 135,
+   "two": 1163,
+   "threeFour": 1825,
+   "fivePlus": 1568,
+   "mobile": 9,
+   "total": 7599
+  },
+  "heating": {
+   "occupiedHomes": 7260,
+   "homes": {
+    "gas": 2852,
+    "bottled": 219,
+    "electric": 1871,
+    "oil": 2086,
+    "wood": 55,
+    "other": 171
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 3,
+    "electric": 26,
+    "oil": 29,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 294800,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 362,
+   "datedBefore1800": 11,
+   "dated1800s": 222,
+   "dated1900to1949": 117,
+   "oldestDatedYear": 1730,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     67
+    ],
+    [
+     "Colonial Revival",
+     59
+    ],
+    [
+     "Victorian Eclectic",
+     43
+    ],
+    [
+     "Italianate",
+     21
+    ],
+    [
+     "Queen Anne",
+     19
+    ],
+    [
+     "Federal",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "American Optical Company Historic District",
+    "Bacon - Morse Historic District",
+    "Central Mills Historic District",
+    "Centre Village Historic District",
+    "Glover Street Historic District",
+    "Hamilton Woolen Company Historic District",
+    "High - School Streets Historic District",
+    "Maple Street Historic District",
+    "Sacred Heart Church Historic District",
+    "Twinehurst American Optical Company Neighborhood",
+    "Upper Chapin Street Historic District",
+    "Windsor Court Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    122,
+    161
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sturbridge": {
+  "elevationFt": 588,
+  "housing": {
+   "homes": 4405,
+   "typicalYearBuilt": 1982,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 47,
+   "pctOwnerOccupied": 86,
+   "pctRenterOccupied": 14,
+   "pctSingleFamily": 78,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 6,
+    "1950s": 9,
+    "1960s": 10,
+    "1970s": 12,
+    "1980s": 18,
+    "1990s": 11,
+    "2000s": 19,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Sturbridge town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3457,
+   "attached": 151,
+   "two": 94,
+   "threeFour": 13,
+   "fivePlus": 515,
+   "mobile": 175,
+   "total": 4405
+  },
+  "heating": {
+   "occupiedHomes": 4072,
+   "homes": {
+    "gas": 125,
+    "bottled": 459,
+    "electric": 866,
+    "oil": 2404,
+    "wood": 76,
+    "other": 132
+   },
+   "pct": {
+    "gas": 3,
+    "bottled": 11,
+    "electric": 21,
+    "oil": 59,
+    "wood": 2,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 425800,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 337,
+   "datedBefore1800": 20,
+   "dated1800s": 182,
+   "dated1900to1949": 51,
+   "oldestDatedYear": 1755,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     40
+    ],
+    [
+     "Federal",
+     23
+    ],
+    [
+     "Colonial Revival",
+     19
+    ],
+    [
+     "Postwar Traditional",
+     11
+    ],
+    [
+     "Victorian Eclectic",
+     10
+    ],
+    [
+     "Italianate",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Sturbridge Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    125,
+    162
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "swampscott": {
+  "elevationFt": 24,
+  "housing": {
+   "homes": 6593,
+   "typicalYearBuilt": 1955,
+   "pctBuiltBefore1940": 41,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 23,
+   "pctByDecade": {
+    "pre1940": 41,
+    "1940s": 3,
+    "1950s": 11,
+    "1960s": 8,
+    "1970s": 12,
+    "1980s": 10,
+    "1990s": 1,
+    "2000s": 4,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Swampscott town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3468,
+   "attached": 353,
+   "two": 1122,
+   "threeFour": 423,
+   "fivePlus": 1227,
+   "mobile": 0,
+   "total": 6593
+  },
+  "heating": {
+   "occupiedHomes": 6155,
+   "homes": {
+    "gas": 3743,
+    "bottled": 413,
+    "electric": 927,
+    "oil": 1042,
+    "wood": 0,
+    "other": 30
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 7,
+    "electric": 15,
+    "oil": 17,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 771100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1449,
+   "datedBefore1800": 4,
+   "dated1800s": 446,
+   "dated1900to1949": 910,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     462
+    ],
+    [
+     "Queen Anne",
+     243
+    ],
+    [
+     "Bungalow",
+     100
+    ],
+    [
+     "Craftsman",
+     86
+    ],
+    [
+     "Shingle Style",
+     49
+    ],
+    [
+     "Altered beyond recognition",
+     45
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Olmsted Subdivision Historic District",
+    "Olmsted, Frederick Law Historic District",
+    "Swampscott Cemetery"
+   ],
+   "nationalRegisterDistricts": [
+    "Olmsted Subdivision Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 96,
+   "frostNightsRange": [
+    67,
+    113
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "taunton": {
+  "elevationFt": 15,
+  "housing": {
+   "homes": 25188,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 46,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 62,
+   "pctRenterOccupied": 38,
+   "pctSingleFamily": 45,
+   "pctIn2to4FamilyBuildings": 29,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 4,
+    "1950s": 7,
+    "1960s": 8,
+    "1970s": 11,
+    "1980s": 16,
+    "1990s": 12,
+    "2000s": 5,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Taunton city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11281,
+   "attached": 1706,
+   "two": 3476,
+   "threeFour": 3823,
+   "fivePlus": 4024,
+   "mobile": 870,
+   "total": 25188
+  },
+  "heating": {
+   "occupiedHomes": 24063,
+   "homes": {
+    "gas": 11923,
+    "bottled": 1162,
+    "electric": 4078,
+    "oil": 6419,
+    "wood": 225,
+    "other": 227
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 5,
+    "electric": 17,
+    "oil": 27,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 422800,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1067,
+   "datedBefore1800": 47,
+   "dated1800s": 679,
+   "dated1900to1949": 240,
+   "oldestDatedYear": 1688,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     175
+    ],
+    [
+     "Greek Revival",
+     127
+    ],
+    [
+     "Queen Anne",
+     94
+    ],
+    [
+     "Colonial Revival",
+     92
+    ],
+    [
+     "Federal",
+     74
+    ],
+    [
+     "Colonial",
+     62
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Church Green Local Historic District",
+    "Neck of Land Cemetery"
+   ],
+   "nationalRegisterDistricts": [
+    "Bristol County Courthouse Complex",
+    "Church Green Historic District",
+    "Hopewell Mills District",
+    "Old Colony Iron Works - Nemasket Mill Complex",
+    "Reed and Barton Complex",
+    "Saint Mary's Complex",
+    "Taunton Green Historic District",
+    "Taunton State Hospital",
+    "Whittenton Mills Complex"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 123,
+   "frostNightsRange": [
+    97,
+    136
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "templeton": {
+  "elevationFt": 1137,
+  "housing": {
+   "homes": 3527,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 29,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 77,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 29,
+    "1940s": 6,
+    "1950s": 9,
+    "1960s": 5,
+    "1970s": 5,
+    "1980s": 8,
+    "1990s": 11,
+    "2000s": 19,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Templeton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2716,
+   "attached": 214,
+   "two": 236,
+   "threeFour": 105,
+   "fivePlus": 177,
+   "mobile": 79,
+   "total": 3527
+  },
+  "heating": {
+   "occupiedHomes": 3224,
+   "homes": {
+    "gas": 165,
+    "bottled": 334,
+    "electric": 262,
+    "oil": 2071,
+    "wood": 344,
+    "other": 48
+   },
+   "pct": {
+    "gas": 5,
+    "bottled": 10,
+    "electric": 8,
+    "oil": 64,
+    "wood": 11,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 358500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 328,
+   "datedBefore1800": 25,
+   "dated1800s": 216,
+   "dated1900to1949": 54,
+   "oldestDatedYear": 1760,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     65
+    ],
+    [
+     "Victorian Eclectic",
+     39
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Colonial Revival",
+     14
+    ],
+    [
+     "Queen Anne",
+     12
+    ],
+    [
+     "Italianate",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Baldwinville Village Historic District",
+    "Templeton Common Historic District",
+    "Templeton Farm Colony"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 162,
+   "frostNightsRange": [
+    145,
+    176
+   ],
+   "daysNeverAboveFreezing": 44,
+   "nightsAtOrBelowZeroF": 12,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "tewksbury": {
+  "elevationFt": 121,
+  "housing": {
+   "homes": 11974,
+   "typicalYearBuilt": 1981,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 48,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 3,
+    "1950s": 15,
+    "1960s": 10,
+    "1970s": 14,
+    "1980s": 20,
+    "1990s": 13,
+    "2000s": 10,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Tewksbury town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8119,
+   "attached": 1607,
+   "two": 90,
+   "threeFour": 234,
+   "fivePlus": 1740,
+   "mobile": 174,
+   "total": 11974
+  },
+  "heating": {
+   "occupiedHomes": 11709,
+   "homes": {
+    "gas": 7826,
+    "bottled": 360,
+    "electric": 1185,
+    "oil": 2237,
+    "wood": 6,
+    "other": 75
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 3,
+    "electric": 10,
+    "oil": 19,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 573600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 276,
+   "datedBefore1800": 17,
+   "dated1800s": 108,
+   "dated1900to1949": 108,
+   "oldestDatedYear": 1728,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     44
+    ],
+    [
+     "Queen Anne",
+     21
+    ],
+    [
+     "Italianate",
+     20
+    ],
+    [
+     "Federal",
+     17
+    ],
+    [
+     "Victorian Eclectic",
+     11
+    ],
+    [
+     "Craftsman",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Tewksbury State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    113,
+    153
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "topsfield": {
+  "elevationFt": 60,
+  "housing": {
+   "homes": 2263,
+   "typicalYearBuilt": 1969,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 90,
+   "pctRenterOccupied": 10,
+   "pctSingleFamily": 86,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 3,
+    "1950s": 12,
+    "1960s": 26,
+    "1970s": 15,
+    "1980s": 3,
+    "1990s": 15,
+    "2000s": 2,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Topsfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1942,
+   "attached": 133,
+   "two": 0,
+   "threeFour": 131,
+   "fivePlus": 57,
+   "mobile": 0,
+   "total": 2263
+  },
+  "heating": {
+   "occupiedHomes": 2186,
+   "homes": {
+    "gas": 886,
+    "bottled": 119,
+    "electric": 201,
+    "oil": 952,
+    "wood": 0,
+    "other": 28
+   },
+   "pct": {
+    "gas": 41,
+    "bottled": 5,
+    "electric": 9,
+    "oil": 44,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 853400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 346,
+   "datedBefore1800": 40,
+   "dated1800s": 128,
+   "dated1900to1949": 120,
+   "oldestDatedYear": 1668,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     50
+    ],
+    [
+     "Greek Revival",
+     50
+    ],
+    [
+     "Federal",
+     28
+    ],
+    [
+     "Colonial",
+     14
+    ],
+    [
+     "Italianate",
+     13
+    ],
+    [
+     "Craftsman",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Topsfield Common Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "River Road - Cross Street Historic District",
+    "Topsfield Town Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 123,
+   "frostNightsRange": [
+    98,
+    141
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "ware": {
+  "elevationFt": 424,
+  "housing": {
+   "homes": 4843,
+   "typicalYearBuilt": 1960,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 50,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 72,
+   "pctRenterOccupied": 28,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 27,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 5,
+    "1950s": 8,
+    "1960s": 10,
+    "1970s": 11,
+    "1980s": 10,
+    "1990s": 3,
+    "2000s": 10,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Ware town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2739,
+   "attached": 226,
+   "two": 587,
+   "threeFour": 722,
+   "fivePlus": 352,
+   "mobile": 217,
+   "total": 4843
+  },
+  "heating": {
+   "occupiedHomes": 4439,
+   "homes": {
+    "gas": 293,
+    "bottled": 516,
+    "electric": 721,
+    "oil": 2210,
+    "wood": 391,
+    "other": 296
+   },
+   "pct": {
+    "gas": 7,
+    "bottled": 12,
+    "electric": 16,
+    "oil": 50,
+    "wood": 9,
+    "other": 7
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 289700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 228,
+   "datedBefore1800": 11,
+   "dated1800s": 171,
+   "dated1900to1949": 38,
+   "oldestDatedYear": 1750,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     51
+    ],
+    [
+     "Colonial Revival",
+     25
+    ],
+    [
+     "Queen Anne",
+     22
+    ],
+    [
+     "Federal",
+     13
+    ],
+    [
+     "Italianate",
+     9
+    ],
+    [
+     "Second Empire",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Church Street Historic District",
+    "Ware Center Historic District",
+    "Ware Millyard Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 142,
+   "frostNightsRange": [
+    119,
+    161
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "warren": {
+  "elevationFt": 631,
+  "housing": {
+   "homes": 2329,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 31,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 64,
+   "pctRenterOccupied": 36,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 15,
+   "pctByDecade": {
+    "pre1940": 31,
+    "1940s": 5,
+    "1950s": 5,
+    "1960s": 4,
+    "1970s": 9,
+    "1980s": 19,
+    "1990s": 11,
+    "2000s": 13,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Warren town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1321,
+   "attached": 22,
+   "two": 150,
+   "threeFour": 202,
+   "fivePlus": 467,
+   "mobile": 167,
+   "total": 2329
+  },
+  "heating": {
+   "occupiedHomes": 2176,
+   "homes": {
+    "gas": 450,
+    "bottled": 157,
+    "electric": 638,
+    "oil": 592,
+    "wood": 288,
+    "other": 51
+   },
+   "pct": {
+    "gas": 21,
+    "bottled": 7,
+    "electric": 29,
+    "oil": 27,
+    "wood": 13,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 333700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 267,
+   "datedBefore1800": 17,
+   "dated1800s": 231,
+   "dated1900to1949": 19,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     71
+    ],
+    [
+     "Victorian Eclectic",
+     39
+    ],
+    [
+     "Italianate",
+     23
+    ],
+    [
+     "Queen Anne",
+     21
+    ],
+    [
+     "Federal",
+     13
+    ],
+    [
+     "Altered beyond recognition",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 143,
+   "frostNightsRange": [
+    123,
+    162
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "wenham": {
+  "elevationFt": 62,
+  "housing": {
+   "homes": 1334,
+   "typicalYearBuilt": 1961,
+   "pctBuiltBefore1940": 17,
+   "pctBuiltBefore1960": 49,
+   "pctBuiltBefore1980": 73,
+   "pctOwnerOccupied": 86,
+   "pctRenterOccupied": 14,
+   "pctSingleFamily": 78,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 17,
+    "1940s": 10,
+    "1950s": 22,
+    "1960s": 12,
+    "1970s": 12,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 5,
+    "2010s": 8,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Wenham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1046,
+   "attached": 80,
+   "two": 53,
+   "threeFour": 24,
+   "fivePlus": 131,
+   "mobile": 0,
+   "total": 1334
+  },
+  "heating": {
+   "occupiedHomes": 1279,
+   "homes": {
+    "gas": 465,
+    "bottled": 156,
+    "electric": 153,
+    "oil": 505,
+    "wood": 0,
+    "other": 0
+   },
+   "pct": {
+    "gas": 36,
+    "bottled": 12,
+    "electric": 12,
+    "oil": 39,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 885400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 213,
+   "datedBefore1800": 23,
+   "dated1800s": 110,
+   "dated1900to1949": 58,
+   "oldestDatedYear": 1658,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     30
+    ],
+    [
+     "Colonial Revival",
+     30
+    ],
+    [
+     "Victorian Eclectic",
+     16
+    ],
+    [
+     "Queen Anne",
+     12
+    ],
+    [
+     "Federal",
+     8
+    ],
+    [
+     "Italianate",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Wenham Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Wenham Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    95,
+    140
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "west-brookfield": {
+  "elevationFt": 630,
+  "housing": {
+   "homes": 1879,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 81,
+   "pctRenterOccupied": 19,
+   "pctSingleFamily": 83,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 13,
+    "1970s": 11,
+    "1980s": 12,
+    "1990s": 8,
+    "2000s": 9,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, West Brookfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1565,
+   "attached": 41,
+   "two": 80,
+   "threeFour": 94,
+   "fivePlus": 90,
+   "mobile": 9,
+   "total": 1879
+  },
+  "heating": {
+   "occupiedHomes": 1675,
+   "homes": {
+    "gas": 287,
+    "bottled": 172,
+    "electric": 212,
+    "oil": 922,
+    "wood": 58,
+    "other": 24
+   },
+   "pct": {
+    "gas": 17,
+    "bottled": 10,
+    "electric": 13,
+    "oil": 55,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 354000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 283,
+   "datedBefore1800": 20,
+   "dated1800s": 219,
+   "dated1900to1949": 20,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     98
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Victorian Eclectic",
+     19
+    ],
+    [
+     "Italianate",
+     12
+    ],
+    [
+     "Colonial",
+     11
+    ],
+    [
+     "Colonial Revival",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "West Brookfield Center Historic District",
+    "Wickaboag Valley Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    125,
+    164
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "westminster": {
+  "elevationFt": 1067,
+  "housing": {
+   "homes": 3499,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 37,
+   "pctBuiltBefore1980": 55,
+   "pctOwnerOccupied": 88,
+   "pctRenterOccupied": 12,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 7,
+    "1950s": 10,
+    "1960s": 4,
+    "1970s": 14,
+    "1980s": 12,
+    "1990s": 13,
+    "2000s": 10,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Westminster town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3110,
+   "attached": 117,
+   "two": 176,
+   "threeFour": 40,
+   "fivePlus": 42,
+   "mobile": 14,
+   "total": 3499
+  },
+  "heating": {
+   "occupiedHomes": 3295,
+   "homes": {
+    "gas": 534,
+    "bottled": 425,
+    "electric": 202,
+    "oil": 1711,
+    "wood": 238,
+    "other": 185
+   },
+   "pct": {
+    "gas": 16,
+    "bottled": 13,
+    "electric": 6,
+    "oil": 52,
+    "wood": 7,
+    "other": 6
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 422000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 216,
+   "datedBefore1800": 65,
+   "dated1800s": 132,
+   "dated1900to1949": 16,
+   "oldestDatedYear": 1741,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     56
+    ],
+    [
+     "Federal",
+     50
+    ],
+    [
+     "Colonial",
+     27
+    ],
+    [
+     "Italianate",
+     8
+    ],
+    [
+     "Georgian",
+     8
+    ],
+    [
+     "Altered beyond recognition",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Westminster Village - Academy Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 151,
+   "frostNightsRange": [
+    133,
+    166
+   ],
+   "daysNeverAboveFreezing": 45,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "westwood": {
+  "elevationFt": 231,
+  "housing": {
+   "homes": 5796,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 17,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 17,
+    "1940s": 10,
+    "1950s": 13,
+    "1960s": 12,
+    "1970s": 13,
+    "1980s": 8,
+    "1990s": 12,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Westwood town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4570,
+   "attached": 96,
+   "two": 76,
+   "threeFour": 9,
+   "fivePlus": 1037,
+   "mobile": 8,
+   "total": 5796
+  },
+  "heating": {
+   "occupiedHomes": 5592,
+   "homes": {
+    "gas": 2855,
+    "bottled": 385,
+    "electric": 469,
+    "oil": 1788,
+    "wood": 63,
+    "other": 32
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 7,
+    "electric": 8,
+    "oil": 32,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1041500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 533,
+   "datedBefore1800": 31,
+   "dated1800s": 136,
+   "dated1900to1949": 296,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     127
+    ],
+    [
+     "Cape",
+     101
+    ],
+    [
+     "Bungalow",
+     58
+    ],
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Federal",
+     26
+    ],
+    [
+     "Postwar Traditional",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Colburn School - High Street District",
+    "Fisher School - High Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    105,
+    149
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "whitinsville": {
+  "elevationFt": 321,
+  "geography": "Census designated place Whitinsville CDP, Massachusetts: a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 3142,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 49,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 59,
+   "pctRenterOccupied": 41,
+   "pctSingleFamily": 44,
+   "pctIn2to4FamilyBuildings": 25,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 6,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 6,
+    "1980s": 12,
+    "1990s": 14,
+    "2000s": 8,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Whitinsville CDP (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1371,
+   "attached": 667,
+   "two": 378,
+   "threeFour": 402,
+   "fivePlus": 324,
+   "mobile": 0,
+   "total": 3142
+  },
+  "heating": {
+   "occupiedHomes": 2906,
+   "homes": {
+    "gas": 1061,
+    "bottled": 76,
+    "electric": 450,
+    "oil": 1307,
+    "wood": 0,
+    "other": 12
+   },
+   "pct": {
+    "gas": 37,
+    "bottled": 3,
+    "electric": 15,
+    "oil": 45,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 449600,
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    115,
+    156
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "wilmington": {
+  "elevationFt": 105,
+  "housing": {
+   "homes": 8077,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 29,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 88,
+   "pctRenterOccupied": 12,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 6,
+    "1950s": 16,
+    "1960s": 13,
+    "1970s": 9,
+    "1980s": 11,
+    "1990s": 19,
+    "2000s": 12,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Wilmington town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6822,
+   "attached": 255,
+   "two": 86,
+   "threeFour": 114,
+   "fivePlus": 800,
+   "mobile": 0,
+   "total": 8077
+  },
+  "heating": {
+   "occupiedHomes": 7926,
+   "homes": {
+    "gas": 2540,
+    "bottled": 669,
+    "electric": 390,
+    "oil": 4209,
+    "wood": 59,
+    "other": 37
+   },
+   "pct": {
+    "gas": 32,
+    "bottled": 8,
+    "electric": 5,
+    "oil": 53,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 680500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 165,
+   "datedBefore1800": 17,
+   "dated1800s": 95,
+   "dated1900to1949": 22,
+   "oldestDatedYear": 1704,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     24
+    ],
+    [
+     "Greek Revival",
+     22
+    ],
+    [
+     "Federal",
+     21
+    ],
+    [
+     "Colonial Revival",
+     16
+    ],
+    [
+     "Italianate",
+     13
+    ],
+    [
+     "Colonial",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Buck's Corner Historic District",
+    "Church Street Historic District",
+    "Gowing - Sheldon Historic District",
+    "High Street Historic District",
+    "Middlesex Canal",
+    "Middlesex Canal Historic and Archaeological District",
+    "Wilmington Center Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    102,
+    144
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "windham-nh": {
+  "elevationFt": 200,
+  "housing": {
+   "homes": 5589,
+   "typicalYearBuilt": 1996,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 9,
+   "pctBuiltBefore1980": 28,
+   "pctOwnerOccupied": 94,
+   "pctRenterOccupied": 6,
+   "pctSingleFamily": 90,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 1,
+    "1950s": 2,
+    "1960s": 8,
+    "1970s": 11,
+    "1980s": 14,
+    "1990s": 14,
+    "2000s": 28,
+    "2010s": 15,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Windham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5058,
+   "attached": 415,
+   "two": 46,
+   "threeFour": 42,
+   "fivePlus": 28,
+   "mobile": 0,
+   "total": 5589
+  },
+  "heating": {
+   "occupiedHomes": 5280,
+   "homes": {
+    "gas": 216,
+    "bottled": 2221,
+    "electric": 217,
+    "oil": 2435,
+    "wood": 54,
+    "other": 82
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 42,
+    "electric": 4,
+    "oil": 46,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 723300,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    124,
+    161
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "winthrop": {
+  "elevationFt": 37,
+  "housing": {
+   "homes": 8361,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 55,
+   "pctBuiltBefore1960": 71,
+   "pctBuiltBefore1980": 87,
+   "pctOwnerOccupied": 57,
+   "pctRenterOccupied": 43,
+   "pctSingleFamily": 31,
+   "pctIn2to4FamilyBuildings": 37,
+   "pctByDecade": {
+    "pre1940": 55,
+    "1940s": 7,
+    "1950s": 9,
+    "1960s": 6,
+    "1970s": 10,
+    "1980s": 5,
+    "1990s": 3,
+    "2000s": 3,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Winthrop Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2606,
+   "attached": 308,
+   "two": 2088,
+   "threeFour": 990,
+   "fivePlus": 2343,
+   "mobile": 0,
+   "total": 8361
+  },
+  "heating": {
+   "occupiedHomes": 7899,
+   "homes": {
+    "gas": 5043,
+    "bottled": 192,
+    "electric": 1480,
+    "oil": 1005,
+    "wood": 0,
+    "other": 93
+   },
+   "pct": {
+    "gas": 64,
+    "bottled": 2,
+    "electric": 19,
+    "oil": 13,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 649600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 414,
+   "datedBefore1800": 4,
+   "dated1800s": 199,
+   "dated1900to1949": 203,
+   "oldestDatedYear": 1675,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     108
+    ],
+    [
+     "Colonial Revival",
+     108
+    ],
+    [
+     "Victorian Eclectic",
+     47
+    ],
+    [
+     "Italianate",
+     21
+    ],
+    [
+     "Shingle Style",
+     19
+    ],
+    [
+     "Altered beyond recognition",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Winthrop Center - Metcalf Square Historic District",
+    "Winthrop Shore Drive"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 87,
+   "frostNightsRange": [
+    62,
+    103
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
  }
 }

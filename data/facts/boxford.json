@@ -167,15 +167,175 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 108,
+  "housing": {
+   "homes": 2889,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 95,
+   "pctRenterOccupied": 5,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 11,
+    "1960s": 16,
+    "1970s": 12,
+    "1980s": 22,
+    "1990s": 16,
+    "2000s": 8,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Boxford town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2562,
+   "attached": 126,
+   "two": 20,
+   "threeFour": 80,
+   "fivePlus": 101,
+   "mobile": 0,
+   "total": 2889
+  },
+  "heating": {
+   "occupiedHomes": 2762,
+   "homes": {
+    "gas": 1254,
+    "bottled": 285,
+    "electric": 169,
+    "oil": 981,
+    "wood": 51,
+    "other": 22
+   },
+   "pct": {
+    "gas": 45,
+    "bottled": 10,
+    "electric": 6,
+    "oil": 36,
+    "wood": 2,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 907000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 70,
+   "datedBefore1800": 37,
+   "dated1800s": 30,
+   "dated1900to1949": 2,
+   "oldestDatedYear": 1683,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     18
+    ],
+    [
+     "Greek Revival",
+     15
+    ],
+    [
+     "Colonial",
+     12
+    ],
+    [
+     "Georgian",
+     4
+    ],
+    [
+     "First Period",
+     3
+    ],
+    [
+     "Colonial Revival",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Boxford Village Historic District",
+    "Howe Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Boxford Village Historic District",
+    "Howe Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    103,
+    144
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
+  "4",
   "5",
+  "6",
   "7",
+  "8",
   "9",
+  "10",
+  "11",
+  "12",
   "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "24",
+  "28",
   "29",
+  "30",
+  "36",
+  "37",
   "40",
   "45",
-  "52"
+  "48",
+  "51",
+  "52",
+  "70",
+  "80",
+  "89",
+  "95",
+  "101",
+  "103",
+  "108",
+  "125",
+  "126",
+  "144",
+  "169",
+  "285",
+  "981",
+  "1254",
+  "1683",
+  "1979",
+  "1991",
+  "2020",
+  "2024",
+  "2562",
+  "2762",
+  "2889",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "907000"
  ]
 }

@@ -167,17 +167,124 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 322,
+  "housing": {
+   "homes": 3976,
+   "typicalYearBuilt": 1988,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 18,
+   "pctBuiltBefore1980": 34,
+   "pctOwnerOccupied": 82,
+   "pctRenterOccupied": 18,
+   "pctSingleFamily": 66,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 6,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 12,
+    "1980s": 21,
+    "1990s": 16,
+    "2000s": 19,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hampstead town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2620,
+   "attached": 322,
+   "two": 85,
+   "threeFour": 144,
+   "fivePlus": 374,
+   "mobile": 431,
+   "total": 3976
+  },
+  "heating": {
+   "occupiedHomes": 3639,
+   "homes": {
+    "gas": 150,
+    "bottled": 1203,
+    "electric": 267,
+    "oil": 1873,
+    "wood": 29,
+    "other": 105
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 33,
+    "electric": 7,
+    "oil": 51,
+    "wood": 1,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 521100,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    124,
+    161
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "2",
   "3",
   "4",
   "5",
   "6",
   "7",
   "8",
+  "12",
+  "16",
+  "18",
+  "19",
+  "21",
   "24",
+  "29",
+  "33",
+  "34",
   "41",
   "45",
+  "46",
+  "51",
   "52",
-  "58"
+  "58",
+  "66",
+  "82",
+  "85",
+  "105",
+  "124",
+  "144",
+  "150",
+  "161",
+  "267",
+  "322",
+  "374",
+  "431",
+  "1203",
+  "1873",
+  "1988",
+  "1991",
+  "2020",
+  "2024",
+  "2620",
+  "3639",
+  "3976",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "521100"
  ]
 }

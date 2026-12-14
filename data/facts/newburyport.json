@@ -167,8 +167,126 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 37,
+  "housing": {
+   "homes": 8710,
+   "typicalYearBuilt": 1954,
+   "pctBuiltBefore1940": 45,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 70,
+   "pctOwnerOccupied": 77,
+   "pctRenterOccupied": 23,
+   "pctSingleFamily": 51,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 45,
+    "1940s": 2,
+    "1950s": 8,
+    "1960s": 8,
+    "1970s": 7,
+    "1980s": 11,
+    "1990s": 6,
+    "2000s": 6,
+    "2010s": 5,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Newburyport city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4475,
+   "attached": 1274,
+   "two": 793,
+   "threeFour": 828,
+   "fivePlus": 1340,
+   "mobile": 0,
+   "total": 8710
+  },
+  "heating": {
+   "occupiedHomes": 8107,
+   "homes": {
+    "gas": 5620,
+    "bottled": 362,
+    "electric": 1035,
+    "oil": 961,
+    "wood": 54,
+    "other": 75
+   },
+   "pct": {
+    "gas": 69,
+    "bottled": 4,
+    "electric": 13,
+    "oil": 12,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 834000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 2645,
+   "datedBefore1800": 394,
+   "dated1800s": 1848,
+   "dated1900to1949": 210,
+   "oldestDatedYear": 1649,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     499
+    ],
+    [
+     "Federal",
+     409
+    ],
+    [
+     "Greek Revival",
+     390
+    ],
+    [
+     "Victorian Eclectic",
+     184
+    ],
+    [
+     "Georgian",
+     156
+    ],
+    [
+     "Queen Anne",
+     141
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fruit Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Market Square Historic District",
+    "Newburyport Historic District",
+    "Superior Courthouse and Bartlett Mall"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 130,
+   "frostNightsRange": [
+    110,
+    144
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
   "4",
+  "5",
+  "6",
+  "7",
   "8",
   "9",
   "10",
@@ -176,9 +294,57 @@
   "12",
   "13",
   "16",
+  "19",
   "21",
+  "23",
+  "30",
+  "37",
   "41",
+  "45",
+  "49",
+  "51",
   "52",
-  "57"
+  "54",
+  "55",
+  "57",
+  "69",
+  "70",
+  "75",
+  "77",
+  "110",
+  "130",
+  "141",
+  "144",
+  "156",
+  "184",
+  "210",
+  "362",
+  "390",
+  "394",
+  "409",
+  "499",
+  "793",
+  "828",
+  "961",
+  "1035",
+  "1274",
+  "1340",
+  "1649",
+  "1848",
+  "1954",
+  "1991",
+  "2020",
+  "2024",
+  "2645",
+  "4475",
+  "5620",
+  "8107",
+  "8710",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "834000"
  ]
 }

@@ -167,16 +167,175 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 47,
+  "housing": {
+   "homes": 2830,
+   "typicalYearBuilt": 1958,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 54,
+   "pctBuiltBefore1980": 79,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 8,
+    "1950s": 26,
+    "1960s": 15,
+    "1970s": 10,
+    "1980s": 8,
+    "1990s": 7,
+    "2000s": 2,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hamilton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2377,
+   "attached": 72,
+   "two": 127,
+   "threeFour": 47,
+   "fivePlus": 207,
+   "mobile": 0,
+   "total": 2830
+  },
+  "heating": {
+   "occupiedHomes": 2644,
+   "homes": {
+    "gas": 758,
+    "bottled": 244,
+    "electric": 179,
+    "oil": 1414,
+    "wood": 30,
+    "other": 19
+   },
+   "pct": {
+    "gas": 29,
+    "bottled": 9,
+    "electric": 7,
+    "oil": 53,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 720000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 240,
+   "datedBefore1800": 19,
+   "dated1800s": 151,
+   "dated1900to1949": 19,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Victorian Gothic",
+     60
+    ],
+    [
+     "Italianate",
+     23
+    ],
+    [
+     "Greek Revival",
+     14
+    ],
+    [
+     "Federal",
+     13
+    ],
+    [
+     "Altered beyond recognition",
+     12
+    ],
+    [
+     "Colonial",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Hamilton Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Asbury Grove Historic District",
+    "Hamilton Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    95,
+    140
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "4",
   "5",
+  "6",
   "7",
+  "8",
+  "9",
+  "10",
   "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
   "21",
+  "23",
+  "26",
+  "27",
+  "29",
   "30",
   "44",
   "45",
-  "52"
+  "47",
+  "49",
+  "52",
+  "53",
+  "54",
+  "60",
+  "72",
+  "79",
+  "84",
+  "85",
+  "95",
+  "120",
+  "127",
+  "140",
+  "151",
+  "179",
+  "207",
+  "240",
+  "244",
+  "758",
+  "1414",
+  "1670",
+  "1958",
+  "1991",
+  "2020",
+  "2024",
+  "2377",
+  "2644",
+  "2830",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "720000"
  ]
 }

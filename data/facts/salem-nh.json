@@ -169,15 +169,127 @@
  "jobsInThisTown": [
   "pool-deck-salem-nh"
  ],
+ "measured": {
+  "elevationFt": 129,
+  "housing": {
+   "homes": 13737,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 4,
+   "pctBuiltBefore1960": 17,
+   "pctBuiltBefore1980": 56,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 4,
+    "1940s": 4,
+    "1950s": 8,
+    "1960s": 20,
+    "1970s": 19,
+    "1980s": 16,
+    "1990s": 9,
+    "2000s": 7,
+    "2010s": 9,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Salem town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8772,
+   "attached": 590,
+   "two": 334,
+   "threeFour": 137,
+   "fivePlus": 2954,
+   "mobile": 938,
+   "total": 13737
+  },
+  "heating": {
+   "occupiedHomes": 12618,
+   "homes": {
+    "gas": 1849,
+    "bottled": 2624,
+    "electric": 1471,
+    "oil": 6083,
+    "wood": 234,
+    "other": 284
+   },
+   "pct": {
+    "gas": 15,
+    "bottled": 21,
+    "electric": 12,
+    "oil": 48,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 473300,
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    118,
+    157
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
   "0",
+  "2",
+  "3",
   "4",
   "5",
   "6",
   "7",
+  "8",
+  "9",
+  "12",
+  "15",
+  "16",
+  "17",
   "19",
+  "20",
+  "21",
+  "24",
+  "31",
   "35",
   "39",
-  "52"
+  "46",
+  "48",
+  "52",
+  "56",
+  "64",
+  "76",
+  "118",
+  "129",
+  "137",
+  "157",
+  "234",
+  "284",
+  "334",
+  "590",
+  "938",
+  "1471",
+  "1849",
+  "1977",
+  "1991",
+  "2020",
+  "2024",
+  "2624",
+  "2954",
+  "6083",
+  "8772",
+  "12618",
+  "13737",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "473300"
  ]
 }

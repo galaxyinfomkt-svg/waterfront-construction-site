@@ -167,16 +167,176 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 48,
+  "housing": {
+   "homes": 7923,
+   "typicalYearBuilt": 1969,
+   "pctBuiltBefore1940": 36,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 67,
+   "pctOwnerOccupied": 69,
+   "pctRenterOccupied": 31,
+   "pctSingleFamily": 48,
+   "pctIn2to4FamilyBuildings": 15,
+   "pctByDecade": {
+    "pre1940": 36,
+    "1940s": 2,
+    "1950s": 6,
+    "1960s": 8,
+    "1970s": 16,
+    "1980s": 10,
+    "1990s": 11,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Amesbury city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3771,
+   "attached": 835,
+   "two": 648,
+   "threeFour": 537,
+   "fivePlus": 2108,
+   "mobile": 14,
+   "total": 7923
+  },
+  "heating": {
+   "occupiedHomes": 7586,
+   "homes": {
+    "gas": 4401,
+    "bottled": 173,
+    "electric": 1491,
+    "oil": 1363,
+    "wood": 88,
+    "other": 30
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 2,
+    "electric": 20,
+    "oil": 18,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 519300,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 539,
+   "datedBefore1800": 56,
+   "dated1800s": 372,
+   "dated1900to1949": 93,
+   "oldestDatedYear": 1665,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     79
+    ],
+    [
+     "Federal",
+     68
+    ],
+    [
+     "Greek Revival",
+     61
+    ],
+    [
+     "Queen Anne",
+     55
+    ],
+    [
+     "Georgian",
+     35
+    ],
+    [
+     "Victorian Eclectic",
+     31
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Amesbury and Salisbury Mills Village Historic"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 133,
+   "frostNightsRange": [
+    111,
+    147
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "4",
+  "5",
+  "6",
   "8",
   "9",
+  "10",
   "11",
   "13",
+  "14",
   "15",
+  "16",
+  "18",
+  "20",
   "23",
+  "30",
+  "31",
+  "35",
+  "36",
   "43",
+  "48",
+  "50",
   "52",
-  "59"
+  "55",
+  "56",
+  "58",
+  "59",
+  "61",
+  "67",
+  "68",
+  "69",
+  "79",
+  "88",
+  "93",
+  "111",
+  "133",
+  "147",
+  "173",
+  "372",
+  "537",
+  "539",
+  "648",
+  "835",
+  "1363",
+  "1491",
+  "1665",
+  "1969",
+  "1991",
+  "2020",
+  "2024",
+  "2108",
+  "3771",
+  "4401",
+  "7586",
+  "7923",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "519300"
  ]
 }

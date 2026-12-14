@@ -167,17 +167,121 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 265,
+  "geography": "Census designated place Devens CDP, Massachusetts: a village area drawn by the Census, not a town with its own government; margins of error are wide.",
+  "housing": {
+   "homes": 273,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 39,
+   "pctBuiltBefore1960": 53,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 79,
+   "pctRenterOccupied": 21,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 0,
+   "pctByDecade": {
+    "pre1940": 39,
+    "1940s": 11,
+    "1950s": 3,
+    "1960s": 0,
+    "1970s": 1,
+    "1980s": 0,
+    "1990s": 0,
+    "2000s": 4,
+    "2010s": 23,
+    "2020s": 19
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Devens CDP (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 189,
+   "attached": 16,
+   "two": 0,
+   "threeFour": 0,
+   "fivePlus": 68,
+   "mobile": 0,
+   "total": 273
+  },
+  "heating": {
+   "occupiedHomes": 232,
+   "homes": {
+    "gas": 172,
+    "bottled": 0,
+    "electric": 60,
+    "oil": 0,
+    "wood": 0,
+    "other": 0
+   },
+   "pct": {
+    "gas": 74,
+    "bottled": 0,
+    "electric": 26,
+    "oil": 0,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 556800,
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    115,
+    158
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "3",
   "4",
   "5",
   "6",
   "7",
+  "11",
   "16",
+  "19",
+  "21",
+  "23",
+  "26",
   "27",
   "29",
+  "31",
+  "39",
   "41",
-  "52"
+  "47",
+  "52",
+  "53",
+  "54",
+  "60",
+  "68",
+  "69",
+  "74",
+  "79",
+  "115",
+  "137",
+  "158",
+  "172",
+  "189",
+  "232",
+  "265",
+  "273",
+  "1950",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "556800"
  ]
 }

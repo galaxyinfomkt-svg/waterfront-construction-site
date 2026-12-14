@@ -167,16 +167,179 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 26,
+  "housing": {
+   "homes": 6224,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 46,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 74,
+   "pctRenterOccupied": 26,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 16,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 6,
+    "1950s": 12,
+    "1960s": 9,
+    "1970s": 9,
+    "1980s": 12,
+    "1990s": 10,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Ipswich town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3696,
+   "attached": 738,
+   "two": 363,
+   "threeFour": 611,
+   "fivePlus": 816,
+   "mobile": 0,
+   "total": 6224
+  },
+  "heating": {
+   "occupiedHomes": 5709,
+   "homes": {
+    "gas": 2376,
+    "bottled": 391,
+    "electric": 876,
+    "oil": 1847,
+    "wood": 82,
+    "other": 137
+   },
+   "pct": {
+    "gas": 42,
+    "bottled": 7,
+    "electric": 15,
+    "oil": 32,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 745400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 780,
+   "datedBefore1800": 131,
+   "dated1800s": 344,
+   "dated1900to1949": 274,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial",
+     51
+    ],
+    [
+     "Federal",
+     46
+    ],
+    [
+     "Colonial Revival",
+     42
+    ],
+    [
+     "Greek Revival",
+     37
+    ],
+    [
+     "Italianate",
+     32
+    ],
+    [
+     "Queen Anne",
+     24
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Brown Stocking Mill Historic District",
+    "East End District",
+    "High Street District",
+    "Ipswich Mills Historic District",
+    "Meeting House Green District",
+    "South Green District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    94,
+    137
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "4",
+  "5",
   "6",
+  "7",
   "8",
   "9",
+  "10",
+  "12",
   "14",
+  "15",
+  "16",
   "20",
+  "24",
+  "26",
+  "27",
+  "28",
+  "32",
   "34",
+  "37",
+  "42",
+  "46",
   "48",
   "49",
-  "52"
+  "51",
+  "52",
+  "59",
+  "64",
+  "74",
+  "82",
+  "94",
+  "120",
+  "131",
+  "137",
+  "274",
+  "344",
+  "363",
+  "391",
+  "611",
+  "738",
+  "780",
+  "816",
+  "876",
+  "1650",
+  "1847",
+  "1964",
+  "1991",
+  "2020",
+  "2024",
+  "2376",
+  "3696",
+  "5709",
+  "6224",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "745400"
  ]
 }

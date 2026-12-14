@@ -167,17 +167,172 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 630,
+  "housing": {
+   "homes": 1879,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 81,
+   "pctRenterOccupied": 19,
+   "pctSingleFamily": 83,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 13,
+    "1970s": 11,
+    "1980s": 12,
+    "1990s": 8,
+    "2000s": 9,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, West Brookfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1565,
+   "attached": 41,
+   "two": 80,
+   "threeFour": 94,
+   "fivePlus": 90,
+   "mobile": 9,
+   "total": 1879
+  },
+  "heating": {
+   "occupiedHomes": 1675,
+   "homes": {
+    "gas": 287,
+    "bottled": 172,
+    "electric": 212,
+    "oil": 922,
+    "wood": 58,
+    "other": 24
+   },
+   "pct": {
+    "gas": 17,
+    "bottled": 10,
+    "electric": 13,
+    "oil": 55,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 354000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 283,
+   "datedBefore1800": 20,
+   "dated1800s": 219,
+   "dated1900to1949": 20,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     98
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Victorian Eclectic",
+     19
+    ],
+    [
+     "Italianate",
+     12
+    ],
+    [
+     "Colonial",
+     11
+    ],
+    [
+     "Colonial Revival",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "West Brookfield Center Historic District",
+    "Wickaboag Valley Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    125,
+    164
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
   "3",
   "4",
   "5",
   "8",
   "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "17",
+  "19",
+  "20",
+  "24",
   "26",
+  "28",
+  "33",
+  "36",
+  "41",
   "47",
+  "48",
   "49",
   "52",
+  "55",
+  "58",
   "60",
-  "61"
+  "61",
+  "65",
+  "80",
+  "81",
+  "83",
+  "90",
+  "94",
+  "98",
+  "125",
+  "146",
+  "164",
+  "172",
+  "212",
+  "219",
+  "283",
+  "287",
+  "630",
+  "922",
+  "1565",
+  "1675",
+  "1680",
+  "1879",
+  "1967",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "354000"
  ]
 }

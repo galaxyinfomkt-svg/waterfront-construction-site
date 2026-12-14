@@ -167,15 +167,172 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 204,
+  "housing": {
+   "homes": 4398,
+   "typicalYearBuilt": 1957,
+   "pctBuiltBefore1940": 19,
+   "pctBuiltBefore1960": 62,
+   "pctBuiltBefore1980": 79,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 19,
+    "1940s": 7,
+    "1950s": 36,
+    "1960s": 10,
+    "1970s": 8,
+    "1980s": 16,
+    "1990s": 0,
+    "2000s": 2,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Holbrook town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3699,
+   "attached": 67,
+   "two": 127,
+   "threeFour": 76,
+   "fivePlus": 351,
+   "mobile": 78,
+   "total": 4398
+  },
+  "heating": {
+   "occupiedHomes": 4384,
+   "homes": {
+    "gas": 1815,
+    "bottled": 197,
+    "electric": 496,
+    "oil": 1784,
+    "wood": 4,
+    "other": 88
+   },
+   "pct": {
+    "gas": 41,
+    "bottled": 4,
+    "electric": 11,
+    "oil": 41,
+    "wood": 0,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 465400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 352,
+   "datedBefore1800": 21,
+   "dated1800s": 194,
+   "dated1900to1949": 98,
+   "oldestDatedYear": 1729,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     57
+    ],
+    [
+     "Colonial Revival",
+     51
+    ],
+    [
+     "Greek Revival",
+     50
+    ],
+    [
+     "Federal",
+     27
+    ],
+    [
+     "Cape",
+     19
+    ],
+    [
+     "Italianate",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Holbrook Square Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 114,
+   "frostNightsRange": [
+    89,
+    129
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
   "2",
   "3",
+  "4",
   "5",
   "6",
+  "7",
+  "8",
+  "10",
+  "11",
   "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "24",
   "27",
   "34",
+  "36",
+  "41",
   "45",
-  "52"
+  "50",
+  "51",
+  "52",
+  "57",
+  "62",
+  "67",
+  "76",
+  "78",
+  "79",
+  "84",
+  "88",
+  "89",
+  "98",
+  "114",
+  "127",
+  "129",
+  "194",
+  "197",
+  "204",
+  "351",
+  "352",
+  "496",
+  "1729",
+  "1784",
+  "1815",
+  "1957",
+  "1991",
+  "2020",
+  "2024",
+  "3699",
+  "4384",
+  "4398",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "465400"
  ]
 }

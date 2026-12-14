@@ -167,16 +167,180 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 98,
+  "housing": {
+   "homes": 12115,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 70,
+   "pctRenterOccupied": 30,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 4,
+    "1950s": 7,
+    "1960s": 12,
+    "1970s": 14,
+    "1980s": 19,
+    "1990s": 11,
+    "2000s": 8,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Andover town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6469,
+   "attached": 1374,
+   "two": 604,
+   "threeFour": 625,
+   "fivePlus": 3033,
+   "mobile": 0,
+   "total": 12115
+  },
+  "heating": {
+   "occupiedHomes": 11546,
+   "homes": {
+    "gas": 6682,
+    "bottled": 568,
+    "electric": 2294,
+    "oil": 1766,
+    "wood": 42,
+    "other": 149
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 5,
+    "electric": 20,
+    "oil": 15,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 732900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 346,
+   "datedBefore1800": 27,
+   "dated1800s": 115,
+   "dated1900to1949": 51,
+   "oldestDatedYear": 1690,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     40
+    ],
+    [
+     "Federal",
+     26
+    ],
+    [
+     "Greek Revival",
+     22
+    ],
+    [
+     "Queen Anne",
+     14
+    ],
+    [
+     "Colonial",
+     14
+    ],
+    [
+     "Georgian",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Kittredge Mansion",
+    "North Andover Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Kittredge Mansion",
+    "Machine Shop Village Historic District",
+    "North Andover Center Historic District",
+    "Tavern Acres Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 123,
+   "frostNightsRange": [
+    104,
+    146
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "3",
+  "4",
+  "5",
   "6",
   "7",
   "8",
+  "10",
+  "11",
   "12",
+  "14",
+  "15",
+  "19",
+  "20",
+  "22",
+  "25",
+  "26",
+  "27",
   "29",
+  "30",
   "37",
+  "40",
+  "42",
   "46",
-  "52"
+  "47",
+  "51",
+  "52",
+  "53",
+  "58",
+  "70",
+  "98",
+  "104",
+  "115",
+  "123",
+  "146",
+  "149",
+  "346",
+  "568",
+  "604",
+  "625",
+  "1374",
+  "1690",
+  "1766",
+  "1979",
+  "1991",
+  "2020",
+  "2024",
+  "2294",
+  "3033",
+  "6469",
+  "6682",
+  "11546",
+  "12115",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "732900"
  ]
 }

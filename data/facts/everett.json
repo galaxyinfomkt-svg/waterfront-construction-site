@@ -167,15 +167,167 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 62,
+  "housing": {
+   "homes": 18827,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 53,
+   "pctBuiltBefore1960": 67,
+   "pctBuiltBefore1980": 77,
+   "pctOwnerOccupied": 37,
+   "pctRenterOccupied": 63,
+   "pctSingleFamily": 20,
+   "pctIn2to4FamilyBuildings": 53,
+   "pctByDecade": {
+    "pre1940": 53,
+    "1940s": 6,
+    "1950s": 8,
+    "1960s": 6,
+    "1970s": 5,
+    "1980s": 9,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Everett city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3692,
+   "attached": 1157,
+   "two": 4839,
+   "threeFour": 5049,
+   "fivePlus": 4090,
+   "mobile": 0,
+   "total": 18827
+  },
+  "heating": {
+   "occupiedHomes": 17466,
+   "homes": {
+    "gas": 11633,
+    "bottled": 500,
+    "electric": 3154,
+    "oil": 2098,
+    "wood": 0,
+    "other": 69
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 3,
+    "electric": 18,
+    "oil": 12,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 610000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 289,
+   "datedBefore1800": 1,
+   "dated1800s": 120,
+   "dated1900to1949": 139,
+   "oldestDatedYear": 1715,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     40
+    ],
+    [
+     "Queen Anne",
+     31
+    ],
+    [
+     "Classical Revival",
+     30
+    ],
+    [
+     "Italianate",
+     18
+    ],
+    [
+     "Second Empire",
+     13
+    ],
+    [
+     "Altered beyond recognition",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Revere Beach Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 96,
+   "frostNightsRange": [
+    69,
+    113
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
   "1",
   "2",
   "3",
   "4",
+  "5",
+  "6",
+  "8",
   "9",
+  "12",
   "13",
+  "18",
+  "20",
+  "25",
   "27",
+  "30",
   "31",
-  "52"
+  "37",
+  "40",
+  "49",
+  "52",
+  "53",
+  "62",
+  "63",
+  "67",
+  "69",
+  "77",
+  "96",
+  "113",
+  "120",
+  "139",
+  "289",
+  "500",
+  "1157",
+  "1715",
+  "1938",
+  "1991",
+  "2020",
+  "2024",
+  "2098",
+  "3154",
+  "3692",
+  "4090",
+  "4839",
+  "5049",
+  "11633",
+  "17466",
+  "18827",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "610000"
  ]
 }

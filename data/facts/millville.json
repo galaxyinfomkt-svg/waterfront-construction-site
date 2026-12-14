@@ -167,17 +167,172 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 228,
+  "housing": {
+   "homes": 1202,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 30,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 16,
+   "pctByDecade": {
+    "pre1940": 30,
+    "1940s": 9,
+    "1950s": 4,
+    "1960s": 2,
+    "1970s": 12,
+    "1980s": 16,
+    "1990s": 8,
+    "2000s": 16,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Millville town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 835,
+   "attached": 153,
+   "two": 113,
+   "threeFour": 80,
+   "fivePlus": 21,
+   "mobile": 0,
+   "total": 1202
+  },
+  "heating": {
+   "occupiedHomes": 1188,
+   "homes": {
+    "gas": 43,
+    "bottled": 79,
+    "electric": 65,
+    "oil": 965,
+    "wood": 15,
+    "other": 21
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 7,
+    "electric": 5,
+    "oil": 81,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 444600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 242,
+   "datedBefore1800": 3,
+   "dated1800s": 190,
+   "dated1900to1949": 29,
+   "oldestDatedYear": 1750,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     43
+    ],
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Victorian Eclectic",
+     36
+    ],
+    [
+     "Italianate",
+     9
+    ],
+    [
+     "Federal",
+     8
+    ],
+    [
+     "Colonial Revival",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District",
+    "Central Street Historic District",
+    "Main Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    112,
+    153
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
+  "3",
   "4",
+  "5",
   "6",
   "7",
   "8",
+  "9",
+  "12",
+  "13",
+  "15",
+  "16",
   "19",
   "20",
+  "21",
   "25",
+  "26",
+  "29",
+  "30",
+  "36",
+  "42",
+  "43",
   "45",
+  "50",
   "52",
-  "56"
+  "56",
+  "57",
+  "65",
+  "69",
+  "79",
+  "80",
+  "81",
+  "87",
+  "112",
+  "113",
+  "132",
+  "153",
+  "190",
+  "228",
+  "242",
+  "835",
+  "965",
+  "1188",
+  "1202",
+  "1750",
+  "1974",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "444600"
  ]
 }

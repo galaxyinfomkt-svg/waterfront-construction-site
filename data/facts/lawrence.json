@@ -167,16 +167,187 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 44,
+  "housing": {
+   "homes": 31845,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 44,
+   "pctBuiltBefore1960": 59,
+   "pctBuiltBefore1980": 77,
+   "pctOwnerOccupied": 28,
+   "pctRenterOccupied": 72,
+   "pctSingleFamily": 19,
+   "pctIn2to4FamilyBuildings": 44,
+   "pctByDecade": {
+    "pre1940": 44,
+    "1940s": 5,
+    "1950s": 10,
+    "1960s": 10,
+    "1970s": 8,
+    "1980s": 8,
+    "1990s": 4,
+    "2000s": 5,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Lawrence city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6095,
+   "attached": 2446,
+   "two": 4943,
+   "threeFour": 9092,
+   "fivePlus": 9210,
+   "mobile": 59,
+   "total": 31845
+  },
+  "heating": {
+   "occupiedHomes": 31142,
+   "homes": {
+    "gas": 21769,
+    "bottled": 779,
+    "electric": 6929,
+    "oil": 1421,
+    "wood": 7,
+    "other": 41
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 3,
+    "electric": 22,
+    "oil": 5,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 415200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 733,
+   "datedBefore1800": 1,
+   "dated1800s": 384,
+   "dated1900to1949": 296,
+   "oldestDatedYear": 1687,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     122
+    ],
+    [
+     "Triple-decker",
+     89
+    ],
+    [
+     "Greek Revival",
+     76
+    ],
+    [
+     "Italianate",
+     71
+    ],
+    [
+     "Queen Anne",
+     44
+    ],
+    [
+     "Second Empire",
+     39
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Jackson Terrace Local Historic District",
+    "Mechanics Block Local Historic District",
+    "North Common Local Historic District",
+    "Prospect Hill Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "American Woolen Company Townhouses",
+    "American Woolen Mill Housing District",
+    "Arlington - Basswood District",
+    "Arlington Mills Historic District",
+    "Downtown Lawrence Historic District",
+    "Jackson Terrace Historic District",
+    "Jackson Terrace Local Historic District",
+    "Mechanics Block Historic District",
+    "Mechanics Block Historic District (Enlarged)",
+    "North Canal Historic District",
+    "North Canal Historic District (Boundary Increase)",
+    "Sacred Heart Parish Complex"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 126,
+   "frostNightsRange": [
+    106,
+    147
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
+  "3",
   "4",
+  "5",
   "6",
+  "7",
   "8",
   "9",
+  "10",
   "13",
+  "19",
+  "22",
+  "28",
   "29",
   "36",
+  "39",
+  "41",
+  "44",
   "47",
-  "52"
+  "52",
+  "59",
+  "70",
+  "71",
+  "72",
+  "76",
+  "77",
+  "89",
+  "106",
+  "122",
+  "126",
+  "147",
+  "296",
+  "384",
+  "733",
+  "779",
+  "1421",
+  "1687",
+  "1950",
+  "1991",
+  "2020",
+  "2024",
+  "2446",
+  "4943",
+  "6095",
+  "6929",
+  "9092",
+  "9210",
+  "21769",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "31142",
+  "31845",
+  "415200"
  ]
 }

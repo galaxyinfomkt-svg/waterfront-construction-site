@@ -167,18 +167,126 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 126,
+  "housing": {
+   "homes": 3070,
+   "typicalYearBuilt": 1987,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 10,
+   "pctBuiltBefore1980": 36,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 0,
+    "1950s": 5,
+    "1960s": 3,
+    "1970s": 23,
+    "1980s": 20,
+    "1990s": 14,
+    "2000s": 20,
+    "2010s": 9,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Litchfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2582,
+   "attached": 216,
+   "two": 38,
+   "threeFour": 33,
+   "fivePlus": 124,
+   "mobile": 77,
+   "total": 3070
+  },
+  "heating": {
+   "occupiedHomes": 3023,
+   "homes": {
+    "gas": 179,
+    "bottled": 1149,
+    "electric": 215,
+    "oil": 1272,
+    "wood": 72,
+    "other": 75
+   },
+   "pct": {
+    "gas": 6,
+    "bottled": 38,
+    "electric": 7,
+    "oil": 42,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 485000,
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    130,
+    161
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
   "2",
+  "3",
   "5",
   "6",
   "7",
   "8",
   "9",
+  "10",
+  "13",
+  "14",
   "15",
+  "20",
+  "23",
   "30",
+  "33",
+  "36",
   "37",
+  "38",
   "41",
+  "42",
+  "47",
   "52",
-  "58"
+  "58",
+  "72",
+  "75",
+  "77",
+  "84",
+  "87",
+  "124",
+  "126",
+  "130",
+  "146",
+  "161",
+  "179",
+  "215",
+  "216",
+  "1149",
+  "1272",
+  "1987",
+  "1991",
+  "2020",
+  "2024",
+  "2582",
+  "3023",
+  "3070",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "485000"
  ]
 }

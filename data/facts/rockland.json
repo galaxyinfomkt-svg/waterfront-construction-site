@@ -167,16 +167,175 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 161,
+  "housing": {
+   "homes": 7136,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 30,
+   "pctBuiltBefore1960": 48,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 21,
+   "pctByDecade": {
+    "pre1940": 30,
+    "1940s": 4,
+    "1950s": 14,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 12,
+    "1990s": 11,
+    "2000s": 5,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Rockland town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3887,
+   "attached": 753,
+   "two": 876,
+   "threeFour": 592,
+   "fivePlus": 661,
+   "mobile": 367,
+   "total": 7136
+  },
+  "heating": {
+   "occupiedHomes": 6897,
+   "homes": {
+    "gas": 3991,
+    "bottled": 98,
+    "electric": 709,
+    "oil": 2008,
+    "wood": 0,
+    "other": 72
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 1,
+    "electric": 10,
+    "oil": 29,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 472900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 308,
+   "datedBefore1800": 20,
+   "dated1800s": 246,
+   "dated1900to1949": 37,
+   "oldestDatedYear": 1745,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     91
+    ],
+    [
+     "Queen Anne",
+     33
+    ],
+    [
+     "Italianate",
+     29
+    ],
+    [
+     "Federal",
+     24
+    ],
+    [
+     "Colonial Revival",
+     17
+    ],
+    [
+     "Victorian Eclectic",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Holy Family Roman Catholic Church Complex Historic District",
+    "Lower Union Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 117,
+   "frostNightsRange": [
+    93,
+    133
+   ],
+   "daysNeverAboveFreezing": 22,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
+  "3",
+  "4",
   "5",
   "6",
   "7",
+  "10",
+  "11",
+  "12",
+  "14",
   "17",
   "19",
+  "20",
+  "21",
+  "22",
+  "24",
   "29",
+  "30",
+  "33",
+  "37",
   "39",
   "48",
-  "52"
+  "51",
+  "52",
+  "54",
+  "58",
+  "68",
+  "72",
+  "76",
+  "91",
+  "93",
+  "98",
+  "117",
+  "133",
+  "161",
+  "246",
+  "308",
+  "367",
+  "592",
+  "661",
+  "709",
+  "753",
+  "876",
+  "1745",
+  "1962",
+  "1991",
+  "2008",
+  "2020",
+  "2024",
+  "3887",
+  "3991",
+  "6897",
+  "7136",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "472900"
  ]
 }

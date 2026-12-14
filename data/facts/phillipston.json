@@ -167,20 +167,170 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 1164,
+  "housing": {
+   "homes": 855,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 40,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 0,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 6,
+    "1950s": 4,
+    "1960s": 9,
+    "1970s": 10,
+    "1980s": 22,
+    "1990s": 17,
+    "2000s": 17,
+    "2010s": 2,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Phillipston town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 765,
+   "attached": 53,
+   "two": 4,
+   "threeFour": 0,
+   "fivePlus": 4,
+   "mobile": 29,
+   "total": 855
+  },
+  "heating": {
+   "occupiedHomes": 682,
+   "homes": {
+    "gas": 3,
+    "bottled": 76,
+    "electric": 72,
+    "oil": 344,
+    "wood": 111,
+    "other": 76
+   },
+   "pct": {
+    "gas": 0,
+    "bottled": 11,
+    "electric": 11,
+    "oil": 50,
+    "wood": 16,
+    "other": 11
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 372400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 63,
+   "datedBefore1800": 4,
+   "dated1800s": 34,
+   "dated1900to1949": 12,
+   "oldestDatedYear": 1760,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     18
+    ],
+    [
+     "Greek Revival",
+     7
+    ],
+    [
+     "Craftsman",
+     3
+    ],
+    [
+     "Postwar Traditional",
+     2
+    ],
+    [
+     "Colonial Revival",
+     2
+    ],
+    [
+     "Italianate",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Phillipston Center Historic District",
+    "Templeton Farm Colony"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 157,
+   "frostNightsRange": [
+    143,
+    172
+   ],
+   "daysNeverAboveFreezing": 45,
+   "nightsAtOrBelowZeroF": 11,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
+  "4",
   "5",
+  "6",
+  "7",
   "8",
   "9",
+  "10",
   "11",
+  "12",
   "14",
   "15",
   "16",
+  "17",
+  "18",
+  "22",
+  "29",
   "30",
+  "34",
+  "40",
+  "45",
+  "47",
   "49",
   "50",
   "52",
+  "53",
   "55",
-  "59"
+  "59",
+  "63",
+  "72",
+  "76",
+  "89",
+  "92",
+  "111",
+  "143",
+  "157",
+  "172",
+  "344",
+  "682",
+  "765",
+  "855",
+  "1164",
+  "1760",
+  "1984",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "372400"
  ]
 }

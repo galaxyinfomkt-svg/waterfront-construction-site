@@ -167,17 +167,170 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 978,
+  "housing": {
+   "homes": 1686,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 19,
+   "pctBuiltBefore1980": 35,
+   "pctOwnerOccupied": 93,
+   "pctRenterOccupied": 7,
+   "pctSingleFamily": 88,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 1,
+    "1950s": 2,
+    "1960s": 4,
+    "1970s": 12,
+    "1980s": 25,
+    "1990s": 22,
+    "2000s": 17,
+    "2010s": 1,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hubbardston town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1487,
+   "attached": 105,
+   "two": 10,
+   "threeFour": 71,
+   "fivePlus": 13,
+   "mobile": 0,
+   "total": 1686
+  },
+  "heating": {
+   "occupiedHomes": 1686,
+   "homes": {
+    "gas": 42,
+    "bottled": 128,
+    "electric": 115,
+    "oil": 1222,
+    "wood": 117,
+    "other": 62
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 8,
+    "electric": 7,
+    "oil": 72,
+    "wood": 7,
+    "other": 4
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 371600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 210,
+   "datedBefore1800": 9,
+   "dated1800s": 147,
+   "dated1900to1949": 26,
+   "oldestDatedYear": 1750,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     57
+    ],
+    [
+     "Federal",
+     47
+    ],
+    [
+     "Victorian Eclectic",
+     13
+    ],
+    [
+     "Colonial Revival",
+     10
+    ],
+    [
+     "Italianate",
+     8
+    ],
+    [
+     "Queen Anne",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hubbardston Town Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 163,
+   "frostNightsRange": [
+    142,
+    176
+   ],
+   "daysNeverAboveFreezing": 40,
+   "nightsAtOrBelowZeroF": 12,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "4",
+  "5",
   "6",
   "7",
   "8",
   "9",
   "10",
+  "12",
+  "13",
+  "15",
+  "17",
+  "19",
   "21",
+  "22",
+  "25",
+  "26",
+  "35",
+  "40",
   "42",
   "46",
+  "47",
   "49",
   "50",
-  "52"
+  "52",
+  "57",
+  "62",
+  "71",
+  "72",
+  "88",
+  "93",
+  "105",
+  "115",
+  "117",
+  "128",
+  "142",
+  "147",
+  "163",
+  "176",
+  "210",
+  "978",
+  "1222",
+  "1487",
+  "1686",
+  "1750",
+  "1986",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "371600"
  ]
 }

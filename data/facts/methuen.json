@@ -167,17 +167,181 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 123,
+  "housing": {
+   "homes": 19191,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 26,
+   "pctBuiltBefore1960": 42,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 72,
+   "pctRenterOccupied": 28,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 17,
+   "pctByDecade": {
+    "pre1940": 26,
+    "1940s": 4,
+    "1950s": 11,
+    "1960s": 11,
+    "1970s": 12,
+    "1980s": 12,
+    "1990s": 8,
+    "2000s": 9,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Methuen city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11331,
+   "attached": 1500,
+   "two": 1527,
+   "threeFour": 1650,
+   "fivePlus": 3170,
+   "mobile": 0,
+   "total": 19191
+  },
+  "heating": {
+   "occupiedHomes": 18691,
+   "homes": {
+    "gas": 11514,
+    "bottled": 974,
+    "electric": 2546,
+    "oil": 3340,
+    "wood": 11,
+    "other": 187
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 5,
+    "electric": 14,
+    "oil": 18,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 499700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1496,
+   "datedBefore1800": 20,
+   "dated1800s": 447,
+   "dated1900to1949": 795,
+   "oldestDatedYear": 1708,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     177
+    ],
+    [
+     "Colonial Revival",
+     172
+    ],
+    [
+     "Cape",
+     92
+    ],
+    [
+     "Greek Revival",
+     61
+    ],
+    [
+     "Queen Anne",
+     56
+    ],
+    [
+     "Bungalow",
+     52
+    ]
+   ],
+   "localHistoricDistricts": [
+    "First Baptist Church and Parsonage",
+    "Searles, Tenney Nevins Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Arlington Mills Historic District",
+    "Pleasant - High Street Historic District",
+    "Spicket Falls Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    112,
+    153
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "3",
   "4",
   "5",
   "7",
   "8",
+  "9",
+  "11",
+  "12",
+  "14",
   "15",
+  "17",
+  "18",
+  "20",
+  "26",
+  "28",
   "31",
   "36",
+  "42",
+  "47",
   "48",
-  "52"
+  "52",
+  "56",
+  "59",
+  "61",
+  "62",
+  "64",
+  "72",
+  "92",
+  "112",
+  "123",
+  "132",
+  "153",
+  "172",
+  "177",
+  "187",
+  "447",
+  "795",
+  "974",
+  "1496",
+  "1500",
+  "1527",
+  "1650",
+  "1708",
+  "1968",
+  "1991",
+  "2020",
+  "2024",
+  "2546",
+  "3170",
+  "3340",
+  "11331",
+  "11514",
+  "18691",
+  "19191",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "499700"
  ]
 }

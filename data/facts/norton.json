@@ -167,15 +167,176 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 106,
+  "housing": {
+   "homes": 6791,
+   "typicalYearBuilt": 1982,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 46,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 69,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 3,
+    "1950s": 9,
+    "1960s": 8,
+    "1970s": 14,
+    "1980s": 19,
+    "1990s": 16,
+    "2000s": 11,
+    "2010s": 8,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Norton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4712,
+   "attached": 798,
+   "two": 206,
+   "threeFour": 129,
+   "fivePlus": 845,
+   "mobile": 88,
+   "total": 6791
+  },
+  "heating": {
+   "occupiedHomes": 6650,
+   "homes": {
+    "gas": 3507,
+    "bottled": 336,
+    "electric": 655,
+    "oil": 1866,
+    "wood": 192,
+    "other": 82
+   },
+   "pct": {
+    "gas": 53,
+    "bottled": 5,
+    "electric": 10,
+    "oil": 28,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 501400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 292,
+   "datedBefore1800": 34,
+   "dated1800s": 202,
+   "dated1900to1949": 22,
+   "oldestDatedYear": 1697,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     49
+    ],
+    [
+     "Victorian Eclectic",
+     33
+    ],
+    [
+     "Federal",
+     20
+    ],
+    [
+     "Italianate",
+     10
+    ],
+    [
+     "Colonial",
+     9
+    ],
+    [
+     "Colonial Revival",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Norton Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Norton Center Historic District",
+    "Old Bay Road"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    103,
+    141
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "3",
   "5",
   "6",
   "7",
   "8",
+  "9",
+  "10",
+  "11",
+  "14",
+  "16",
+  "19",
+  "20",
+  "21",
   "22",
+  "23",
+  "28",
+  "33",
   "34",
   "40",
+  "46",
+  "49",
+  "51",
   "52",
-  "57"
+  "53",
+  "57",
+  "69",
+  "82",
+  "84",
+  "88",
+  "103",
+  "106",
+  "127",
+  "129",
+  "141",
+  "192",
+  "202",
+  "206",
+  "292",
+  "336",
+  "655",
+  "798",
+  "845",
+  "1697",
+  "1866",
+  "1982",
+  "1991",
+  "2020",
+  "2024",
+  "3507",
+  "4712",
+  "6650",
+  "6791",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "501400"
  ]
 }

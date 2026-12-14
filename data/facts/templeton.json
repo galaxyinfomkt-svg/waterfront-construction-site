@@ -167,17 +167,174 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 1137,
+  "housing": {
+   "homes": 3527,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 29,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 77,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 29,
+    "1940s": 6,
+    "1950s": 9,
+    "1960s": 5,
+    "1970s": 5,
+    "1980s": 8,
+    "1990s": 11,
+    "2000s": 19,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Templeton town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2716,
+   "attached": 214,
+   "two": 236,
+   "threeFour": 105,
+   "fivePlus": 177,
+   "mobile": 79,
+   "total": 3527
+  },
+  "heating": {
+   "occupiedHomes": 3224,
+   "homes": {
+    "gas": 165,
+    "bottled": 334,
+    "electric": 262,
+    "oil": 2071,
+    "wood": 344,
+    "other": 48
+   },
+   "pct": {
+    "gas": 5,
+    "bottled": 10,
+    "electric": 8,
+    "oil": 64,
+    "wood": 11,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 358500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 328,
+   "datedBefore1800": 25,
+   "dated1800s": 216,
+   "dated1900to1949": 54,
+   "oldestDatedYear": 1760,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     65
+    ],
+    [
+     "Victorian Eclectic",
+     39
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Colonial Revival",
+     14
+    ],
+    [
+     "Queen Anne",
+     12
+    ],
+    [
+     "Italianate",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Baldwinville Village Historic District",
+    "Templeton Common Historic District",
+    "Templeton Farm Colony"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 162,
+   "frostNightsRange": [
+    145,
+    176
+   ],
+   "daysNeverAboveFreezing": 44,
+   "nightsAtOrBelowZeroF": 12,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
   "3",
   "4",
+  "5",
   "6",
+  "7",
   "8",
   "9",
+  "10",
+  "11",
   "12",
   "14",
+  "15",
+  "19",
+  "25",
   "27",
+  "29",
+  "33",
+  "39",
+  "44",
   "47",
+  "48",
   "52",
-  "56"
+  "54",
+  "56",
+  "64",
+  "65",
+  "77",
+  "79",
+  "85",
+  "105",
+  "145",
+  "162",
+  "165",
+  "176",
+  "177",
+  "214",
+  "216",
+  "236",
+  "262",
+  "328",
+  "334",
+  "344",
+  "1137",
+  "1760",
+  "1972",
+  "1991",
+  "2020",
+  "2024",
+  "2071",
+  "2716",
+  "3224",
+  "3527",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "358500"
  ]
 }

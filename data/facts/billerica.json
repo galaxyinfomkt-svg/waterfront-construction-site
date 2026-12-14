@@ -167,16 +167,184 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 251,
+  "housing": {
+   "homes": 15632,
+   "typicalYearBuilt": 1973,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 62,
+   "pctOwnerOccupied": 79,
+   "pctRenterOccupied": 21,
+   "pctSingleFamily": 73,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 9,
+    "1960s": 22,
+    "1970s": 17,
+    "1980s": 8,
+    "1990s": 11,
+    "2000s": 10,
+    "2010s": 7,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Billerica town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11460,
+   "attached": 905,
+   "two": 366,
+   "threeFour": 269,
+   "fivePlus": 2554,
+   "mobile": 78,
+   "total": 15632
+  },
+  "heating": {
+   "occupiedHomes": 15502,
+   "homes": {
+    "gas": 11040,
+    "bottled": 553,
+    "electric": 1200,
+    "oil": 2448,
+    "wood": 51,
+    "other": 200
+   },
+   "pct": {
+    "gas": 71,
+    "bottled": 4,
+    "electric": 8,
+    "oil": 16,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 612000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 373,
+   "datedBefore1800": 34,
+   "dated1800s": 219,
+   "dated1900to1949": 57,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     45
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Federal",
+     36
+    ],
+    [
+     "Colonial",
+     32
+    ],
+    [
+     "Colonial Revival",
+     27
+    ],
+    [
+     "Cape",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Billerica Center Historic District",
+    "Billerica Mills Historic District",
+    "Corner Historic District",
+    "Richardson's Mill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Billerica Mills Historic District",
+    "Billerica Town Common Historic District",
+    "Middlesex Canal",
+    "Middlesex Canal Historic and Archaeological District",
+    "Two Brothers Rocks - Dudley Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    107,
+    151
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "3",
   "4",
   "5",
   "6",
+  "7",
   "8",
+  "9",
+  "10",
   "11",
   "16",
+  "17",
   "19",
+  "21",
+  "22",
   "25",
+  "27",
+  "29",
+  "32",
+  "34",
   "36",
-  "52"
+  "39",
+  "45",
+  "48",
+  "51",
+  "52",
+  "57",
+  "62",
+  "71",
+  "73",
+  "78",
+  "79",
+  "107",
+  "131",
+  "151",
+  "200",
+  "219",
+  "251",
+  "269",
+  "366",
+  "373",
+  "553",
+  "905",
+  "1200",
+  "1680",
+  "1973",
+  "1991",
+  "2020",
+  "2024",
+  "2448",
+  "2554",
+  "11040",
+  "11460",
+  "15502",
+  "15632",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "612000"
  ]
 }

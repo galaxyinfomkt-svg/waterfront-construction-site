@@ -167,16 +167,127 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 131,
+  "housing": {
+   "homes": 2802,
+   "typicalYearBuilt": 1982,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 19,
+   "pctBuiltBefore1980": 45,
+   "pctOwnerOccupied": 74,
+   "pctRenterOccupied": 26,
+   "pctSingleFamily": 73,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 12,
+    "1970s": 13,
+    "1980s": 23,
+    "1990s": 11,
+    "2000s": 16,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Kingston town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2038,
+   "attached": 297,
+   "two": 23,
+   "threeFour": 90,
+   "fivePlus": 330,
+   "mobile": 24,
+   "total": 2802
+  },
+  "heating": {
+   "occupiedHomes": 2715,
+   "homes": {
+    "gas": 21,
+    "bottled": 1185,
+    "electric": 81,
+    "oil": 1350,
+    "wood": 27,
+    "other": 51
+   },
+   "pct": {
+    "gas": 1,
+    "bottled": 44,
+    "electric": 3,
+    "oil": 50,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 492900,
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    121,
+    154
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "3",
   "4",
+  "5",
   "7",
   "8",
   "10",
   "11",
+  "12",
   "13",
+  "16",
+  "19",
+  "21",
+  "23",
+  "24",
+  "26",
   "27",
+  "32",
+  "44",
+  "45",
   "46",
+  "48",
+  "50",
+  "51",
   "52",
-  "63"
+  "63",
+  "73",
+  "74",
+  "81",
+  "90",
+  "121",
+  "131",
+  "139",
+  "154",
+  "297",
+  "330",
+  "1185",
+  "1350",
+  "1982",
+  "1991",
+  "2020",
+  "2024",
+  "2038",
+  "2715",
+  "2802",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "492900"
  ]
 }

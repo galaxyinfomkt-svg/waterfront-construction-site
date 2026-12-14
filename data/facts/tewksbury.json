@@ -167,17 +167,173 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 121,
+  "housing": {
+   "homes": 11974,
+   "typicalYearBuilt": 1981,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 48,
+   "pctOwnerOccupied": 85,
+   "pctRenterOccupied": 15,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 3,
+    "1950s": 15,
+    "1960s": 10,
+    "1970s": 14,
+    "1980s": 20,
+    "1990s": 13,
+    "2000s": 10,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Tewksbury town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8119,
+   "attached": 1607,
+   "two": 90,
+   "threeFour": 234,
+   "fivePlus": 1740,
+   "mobile": 174,
+   "total": 11974
+  },
+  "heating": {
+   "occupiedHomes": 11709,
+   "homes": {
+    "gas": 7826,
+    "bottled": 360,
+    "electric": 1185,
+    "oil": 2237,
+    "wood": 6,
+    "other": 75
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 3,
+    "electric": 10,
+    "oil": 19,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 573600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 276,
+   "datedBefore1800": 17,
+   "dated1800s": 108,
+   "dated1900to1949": 108,
+   "oldestDatedYear": 1728,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     44
+    ],
+    [
+     "Queen Anne",
+     21
+    ],
+    [
+     "Italianate",
+     20
+    ],
+    [
+     "Federal",
+     17
+    ],
+    [
+     "Victorian Eclectic",
+     11
+    ],
+    [
+     "Craftsman",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Tewksbury State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    113,
+    153
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "3",
   "4",
   "5",
   "6",
   "7",
   "8",
+  "10",
   "11",
   "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "21",
   "23",
+  "24",
+  "28",
   "29",
   "40",
-  "52"
+  "44",
+  "47",
+  "48",
+  "52",
+  "67",
+  "68",
+  "75",
+  "85",
+  "90",
+  "108",
+  "113",
+  "121",
+  "134",
+  "153",
+  "174",
+  "234",
+  "276",
+  "360",
+  "1185",
+  "1607",
+  "1728",
+  "1740",
+  "1981",
+  "1991",
+  "2020",
+  "2024",
+  "2237",
+  "7826",
+  "8119",
+  "11709",
+  "11974",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "573600"
  ]
 }

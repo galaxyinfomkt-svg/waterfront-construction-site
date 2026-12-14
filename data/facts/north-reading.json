@@ -167,16 +167,171 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 92,
+  "housing": {
+   "homes": 5933,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 28,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 84,
+   "pctRenterOccupied": 16,
+   "pctSingleFamily": 74,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 15,
+    "1960s": 14,
+    "1970s": 15,
+    "1980s": 13,
+    "1990s": 13,
+    "2000s": 9,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Reading town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4371,
+   "attached": 340,
+   "two": 90,
+   "threeFour": 53,
+   "fivePlus": 1040,
+   "mobile": 39,
+   "total": 5933
+  },
+  "heating": {
+   "occupiedHomes": 5825,
+   "homes": {
+    "gas": 2944,
+    "bottled": 254,
+    "electric": 438,
+    "oil": 2024,
+    "wood": 23,
+    "other": 95
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 4,
+    "electric": 8,
+    "oil": 35,
+    "wood": 0,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 710500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 195,
+   "datedBefore1800": 34,
+   "dated1800s": 107,
+   "dated1900to1949": 35,
+   "oldestDatedYear": 1685,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     37
+    ],
+    [
+     "Victorian Eclectic",
+     16
+    ],
+    [
+     "Federal",
+     15
+    ],
+    [
+     "Colonial Revival",
+     12
+    ],
+    [
+     "Georgian",
+     11
+    ],
+    [
+     "Italianate",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Center Village Historic District"
+   ],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 126,
+   "frostNightsRange": [
+    102,
+    145
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "2",
   "3",
   "4",
   "5",
   "6",
   "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
   "16",
   "22",
+  "23",
+  "28",
   "34",
+  "35",
+  "37",
   "38",
-  "52"
+  "39",
+  "48",
+  "51",
+  "52",
+  "53",
+  "57",
+  "74",
+  "84",
+  "90",
+  "92",
+  "95",
+  "102",
+  "107",
+  "126",
+  "145",
+  "195",
+  "254",
+  "340",
+  "438",
+  "1040",
+  "1685",
+  "1975",
+  "1991",
+  "2020",
+  "2024",
+  "2944",
+  "4371",
+  "5825",
+  "5933",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "710500"
  ]
 }

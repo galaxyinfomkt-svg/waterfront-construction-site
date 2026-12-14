@@ -167,16 +167,171 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 37,
+  "housing": {
+   "homes": 8361,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 55,
+   "pctBuiltBefore1960": 71,
+   "pctBuiltBefore1980": 87,
+   "pctOwnerOccupied": 57,
+   "pctRenterOccupied": 43,
+   "pctSingleFamily": 31,
+   "pctIn2to4FamilyBuildings": 37,
+   "pctByDecade": {
+    "pre1940": 55,
+    "1940s": 7,
+    "1950s": 9,
+    "1960s": 6,
+    "1970s": 10,
+    "1980s": 5,
+    "1990s": 3,
+    "2000s": 3,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Winthrop Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2606,
+   "attached": 308,
+   "two": 2088,
+   "threeFour": 990,
+   "fivePlus": 2343,
+   "mobile": 0,
+   "total": 8361
+  },
+  "heating": {
+   "occupiedHomes": 7899,
+   "homes": {
+    "gas": 5043,
+    "bottled": 192,
+    "electric": 1480,
+    "oil": 1005,
+    "wood": 0,
+    "other": 93
+   },
+   "pct": {
+    "gas": 64,
+    "bottled": 2,
+    "electric": 19,
+    "oil": 13,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 649600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 414,
+   "datedBefore1800": 4,
+   "dated1800s": 199,
+   "dated1900to1949": 203,
+   "oldestDatedYear": 1675,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     108
+    ],
+    [
+     "Colonial Revival",
+     108
+    ],
+    [
+     "Victorian Eclectic",
+     47
+    ],
+    [
+     "Italianate",
+     21
+    ],
+    [
+     "Shingle Style",
+     19
+    ],
+    [
+     "Altered beyond recognition",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Winthrop Center - Metcalf Square Historic District",
+    "Winthrop Shore Drive"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 87,
+   "frostNightsRange": [
+    62,
+    103
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
   "4",
   "5",
   "6",
+  "7",
+  "9",
+  "10",
   "12",
+  "13",
   "14",
+  "19",
+  "21",
+  "23",
   "27",
   "31",
   "34",
-  "52"
+  "37",
+  "43",
+  "47",
+  "52",
+  "55",
+  "57",
+  "62",
+  "64",
+  "71",
+  "87",
+  "93",
+  "103",
+  "108",
+  "192",
+  "199",
+  "203",
+  "308",
+  "414",
+  "990",
+  "1005",
+  "1480",
+  "1675",
+  "1938",
+  "1991",
+  "2020",
+  "2024",
+  "2088",
+  "2343",
+  "2606",
+  "5043",
+  "7899",
+  "8361",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "649600"
  ]
 }

@@ -167,16 +167,175 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 424,
+  "housing": {
+   "homes": 4843,
+   "typicalYearBuilt": 1960,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 50,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 72,
+   "pctRenterOccupied": 28,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 27,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 5,
+    "1950s": 8,
+    "1960s": 10,
+    "1970s": 11,
+    "1980s": 10,
+    "1990s": 3,
+    "2000s": 10,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Ware town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2739,
+   "attached": 226,
+   "two": 587,
+   "threeFour": 722,
+   "fivePlus": 352,
+   "mobile": 217,
+   "total": 4843
+  },
+  "heating": {
+   "occupiedHomes": 4439,
+   "homes": {
+    "gas": 293,
+    "bottled": 516,
+    "electric": 721,
+    "oil": 2210,
+    "wood": 391,
+    "other": 296
+   },
+   "pct": {
+    "gas": 7,
+    "bottled": 12,
+    "electric": 16,
+    "oil": 50,
+    "wood": 9,
+    "other": 7
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 289700,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 228,
+   "datedBefore1800": 11,
+   "dated1800s": 171,
+   "dated1900to1949": 38,
+   "oldestDatedYear": 1750,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     51
+    ],
+    [
+     "Colonial Revival",
+     25
+    ],
+    [
+     "Queen Anne",
+     22
+    ],
+    [
+     "Federal",
+     13
+    ],
+    [
+     "Italianate",
+     9
+    ],
+    [
+     "Second Empire",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Church Street Historic District",
+    "Ware Center Historic District",
+    "Ware Millyard Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 142,
+   "frostNightsRange": [
+    119,
+    161
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "3",
   "4",
   "5",
+  "7",
   "8",
+  "9",
   "10",
+  "11",
   "12",
   "13",
+  "16",
+  "22",
+  "25",
+  "27",
+  "28",
   "31",
+  "34",
+  "37",
+  "38",
+  "48",
+  "50",
+  "51",
   "52",
   "55",
-  "64"
+  "57",
+  "64",
+  "71",
+  "72",
+  "119",
+  "142",
+  "161",
+  "171",
+  "217",
+  "226",
+  "228",
+  "293",
+  "296",
+  "352",
+  "391",
+  "424",
+  "516",
+  "587",
+  "721",
+  "722",
+  "1750",
+  "1960",
+  "1991",
+  "2020",
+  "2024",
+  "2210",
+  "2739",
+  "4439",
+  "4843",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "289700"
  ]
 }

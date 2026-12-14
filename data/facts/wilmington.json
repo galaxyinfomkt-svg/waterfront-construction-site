@@ -167,15 +167,179 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 105,
+  "housing": {
+   "homes": 8077,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 29,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 88,
+   "pctRenterOccupied": 12,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 6,
+    "1950s": 16,
+    "1960s": 13,
+    "1970s": 9,
+    "1980s": 11,
+    "1990s": 19,
+    "2000s": 12,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Wilmington town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6822,
+   "attached": 255,
+   "two": 86,
+   "threeFour": 114,
+   "fivePlus": 800,
+   "mobile": 0,
+   "total": 8077
+  },
+  "heating": {
+   "occupiedHomes": 7926,
+   "homes": {
+    "gas": 2540,
+    "bottled": 669,
+    "electric": 390,
+    "oil": 4209,
+    "wood": 59,
+    "other": 37
+   },
+   "pct": {
+    "gas": 32,
+    "bottled": 8,
+    "electric": 5,
+    "oil": 53,
+    "wood": 1,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 680500,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 165,
+   "datedBefore1800": 17,
+   "dated1800s": 95,
+   "dated1900to1949": 22,
+   "oldestDatedYear": 1704,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     24
+    ],
+    [
+     "Greek Revival",
+     22
+    ],
+    [
+     "Federal",
+     21
+    ],
+    [
+     "Colonial Revival",
+     16
+    ],
+    [
+     "Italianate",
+     13
+    ],
+    [
+     "Colonial",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Buck's Corner Historic District",
+    "Church Street Historic District",
+    "Gowing - Sheldon Historic District",
+    "High Street Historic District",
+    "Middlesex Canal",
+    "Middlesex Canal Historic and Archaeological District",
+    "Wilmington Center Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    102,
+    144
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
   "4",
   "5",
   "6",
+  "7",
+  "8",
+  "9",
+  "11",
+  "12",
+  "13",
+  "16",
   "17",
   "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "28",
   "29",
+  "32",
   "36",
-  "52"
+  "37",
+  "49",
+  "51",
+  "52",
+  "53",
+  "59",
+  "84",
+  "86",
+  "88",
+  "95",
+  "102",
+  "105",
+  "114",
+  "125",
+  "144",
+  "165",
+  "255",
+  "390",
+  "669",
+  "800",
+  "1704",
+  "1979",
+  "1991",
+  "2020",
+  "2024",
+  "2540",
+  "4209",
+  "6822",
+  "7926",
+  "8077",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "680500"
  ]
 }

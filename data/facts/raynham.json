@@ -167,16 +167,167 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 80,
+  "housing": {
+   "homes": 6229,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 18,
+   "pctBuiltBefore1980": 42,
+   "pctOwnerOccupied": 78,
+   "pctRenterOccupied": 22,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 9,
+    "1970s": 16,
+    "1980s": 13,
+    "1990s": 19,
+    "2000s": 12,
+    "2010s": 13,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Raynham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4227,
+   "attached": 39,
+   "two": 126,
+   "threeFour": 141,
+   "fivePlus": 1249,
+   "mobile": 447,
+   "total": 6229
+  },
+  "heating": {
+   "occupiedHomes": 5990,
+   "homes": {
+    "gas": 1990,
+    "bottled": 713,
+    "electric": 627,
+    "oil": 2437,
+    "wood": 49,
+    "other": 130
+   },
+   "pct": {
+    "gas": 33,
+    "bottled": 12,
+    "electric": 10,
+    "oil": 41,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 524400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 39,
+   "datedBefore1800": 6,
+   "dated1800s": 15,
+   "dated1900to1949": 16,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     8
+    ],
+    [
+     "Bungalow",
+     5
+    ],
+    [
+     "Federal",
+     3
+    ],
+    [
+     "Colonial Revival",
+     3
+    ],
+    [
+     "Four-square",
+     2
+    ],
+    [
+     "Colonial",
+     2
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    102,
+    142
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "2",
   "3",
+  "4",
+  "5",
   "6",
+  "8",
+  "9",
   "10",
   "11",
   "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "22",
   "25",
+  "33",
   "39",
   "41",
+  "42",
+  "49",
+  "51",
   "52",
-  "58"
+  "58",
+  "68",
+  "78",
+  "80",
+  "102",
+  "125",
+  "126",
+  "130",
+  "141",
+  "142",
+  "447",
+  "627",
+  "713",
+  "1249",
+  "1700",
+  "1986",
+  "1990",
+  "1991",
+  "2020",
+  "2024",
+  "2437",
+  "4227",
+  "5990",
+  "6229",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "524400"
  ]
 }

@@ -167,20 +167,186 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 53,
+  "housing": {
+   "homes": 4140,
+   "typicalYearBuilt": 1951,
+   "pctBuiltBefore1940": 46,
+   "pctBuiltBefore1960": 61,
+   "pctBuiltBefore1980": 80,
+   "pctOwnerOccupied": 68,
+   "pctRenterOccupied": 32,
+   "pctSingleFamily": 66,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 46,
+    "1940s": 2,
+    "1950s": 13,
+    "1960s": 9,
+    "1970s": 10,
+    "1980s": 7,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Rockport town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2731,
+   "attached": 223,
+   "two": 374,
+   "threeFour": 405,
+   "fivePlus": 386,
+   "mobile": 21,
+   "total": 4140
+  },
+  "heating": {
+   "occupiedHomes": 3238,
+   "homes": {
+    "gas": 65,
+    "bottled": 412,
+    "electric": 682,
+    "oil": 1905,
+    "wood": 95,
+    "other": 79
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 13,
+    "electric": 21,
+    "oil": 59,
+    "wood": 3,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 746100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 601,
+   "datedBefore1800": 66,
+   "dated1800s": 297,
+   "dated1900to1949": 103,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     95
+    ],
+    [
+     "Federal",
+     56
+    ],
+    [
+     "Colonial Revival",
+     33
+    ],
+    [
+     "Italianate",
+     30
+    ],
+    [
+     "Colonial",
+     30
+    ],
+    [
+     "Victorian Eclectic",
+     27
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Broadway Historic District",
+    "Downtown Historic District",
+    "Main Street Historic District",
+    "Mount Pleasant - South Street Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Rockport Downtown Main Street Historic District",
+    "Straightsmouth Island Light",
+    "Thacher's Island Light",
+    "Twin Lights Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 96,
+   "frostNightsRange": [
+    65,
+    113
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
   "4",
+  "5",
+  "7",
   "9",
+  "10",
   "11",
   "12",
+  "13",
   "14",
   "15",
   "16",
   "17",
+  "19",
+  "21",
   "23",
+  "26",
+  "27",
+  "30",
   "31",
+  "32",
+  "33",
   "40",
+  "46",
+  "49",
   "52",
   "53",
-  "57"
+  "56",
+  "57",
+  "59",
+  "61",
+  "65",
+  "66",
+  "68",
+  "79",
+  "80",
+  "95",
+  "96",
+  "103",
+  "113",
+  "223",
+  "297",
+  "374",
+  "386",
+  "405",
+  "412",
+  "601",
+  "682",
+  "1670",
+  "1905",
+  "1951",
+  "1991",
+  "2020",
+  "2024",
+  "2731",
+  "3238",
+  "4140",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "746100"
  ]
 }

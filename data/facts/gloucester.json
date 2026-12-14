@@ -167,18 +167,185 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 49,
+  "housing": {
+   "homes": 14867,
+   "typicalYearBuilt": 1946,
+   "pctBuiltBefore1940": 47,
+   "pctBuiltBefore1960": 61,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 64,
+   "pctRenterOccupied": 36,
+   "pctSingleFamily": 49,
+   "pctIn2to4FamilyBuildings": 33,
+   "pctByDecade": {
+    "pre1940": 47,
+    "1940s": 5,
+    "1950s": 9,
+    "1960s": 6,
+    "1970s": 9,
+    "1980s": 8,
+    "1990s": 5,
+    "2000s": 5,
+    "2010s": 4,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Gloucester city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7348,
+   "attached": 805,
+   "two": 2439,
+   "threeFour": 2534,
+   "fivePlus": 1712,
+   "mobile": 29,
+   "total": 14867
+  },
+  "heating": {
+   "occupiedHomes": 13444,
+   "homes": {
+    "gas": 5422,
+    "bottled": 715,
+    "electric": 2769,
+    "oil": 4030,
+    "wood": 195,
+    "other": 270
+   },
+   "pct": {
+    "gas": 40,
+    "bottled": 5,
+    "electric": 21,
+    "oil": 30,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 600600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1671,
+   "datedBefore1800": 147,
+   "dated1800s": 975,
+   "dated1900to1949": 351,
+   "oldestDatedYear": 1656,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     212
+    ],
+    [
+     "Greek Revival",
+     185
+    ],
+    [
+     "Colonial Revival",
+     183
+    ],
+    [
+     "Queen Anne",
+     121
+    ],
+    [
+     "Federal",
+     116
+    ],
+    [
+     "Colonial",
+     79
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Central Gloucester Historic District",
+    "Front Street Block"
+   ],
+   "nationalRegisterDistricts": [
+    "Annisquam Harbor Light Station",
+    "Central Gloucester Historic District",
+    "East Gloucester Square Historic District",
+    "Eastern Point Light Station",
+    "Front Street Block",
+    "Rocky Neck Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 100,
+   "frostNightsRange": [
+    69,
+    118
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "2",
   "4",
+  "5",
   "6",
+  "8",
+  "9",
   "10",
   "12",
   "13",
   "14",
   "20",
+  "21",
+  "25",
+  "29",
   "30",
+  "33",
+  "36",
   "37",
+  "40",
+  "47",
   "49",
   "52",
-  "54"
+  "54",
+  "61",
+  "64",
+  "69",
+  "76",
+  "79",
+  "100",
+  "116",
+  "118",
+  "121",
+  "147",
+  "183",
+  "185",
+  "195",
+  "212",
+  "270",
+  "351",
+  "715",
+  "805",
+  "975",
+  "1656",
+  "1671",
+  "1712",
+  "1946",
+  "1991",
+  "2020",
+  "2024",
+  "2439",
+  "2534",
+  "2769",
+  "4030",
+  "5422",
+  "7348",
+  "13444",
+  "14867",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "600600"
  ]
 }

@@ -167,15 +167,171 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 907,
+  "housing": {
+   "homes": 2249,
+   "typicalYearBuilt": 1971,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 75,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 5,
+    "1950s": 6,
+    "1960s": 3,
+    "1970s": 12,
+    "1980s": 6,
+    "1990s": 9,
+    "2000s": 16,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Barre town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1687,
+   "attached": 103,
+   "two": 152,
+   "threeFour": 49,
+   "fivePlus": 195,
+   "mobile": 63,
+   "total": 2249
+  },
+  "heating": {
+   "occupiedHomes": 2024,
+   "homes": {
+    "gas": 81,
+    "bottled": 152,
+    "electric": 146,
+    "oil": 1146,
+    "wood": 321,
+    "other": 178
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 8,
+    "electric": 7,
+    "oil": 57,
+    "wood": 16,
+    "other": 9
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 394300,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 254,
+   "datedBefore1800": 48,
+   "dated1800s": 197,
+   "dated1900to1949": 7,
+   "oldestDatedYear": 1740,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     88
+    ],
+    [
+     "Colonial",
+     79
+    ],
+    [
+     "Federal",
+     21
+    ],
+    [
+     "Italianate",
+     15
+    ],
+    [
+     "Colonial Revival",
+     8
+    ],
+    [
+     "Queen Anne",
+     4
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Barre Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 149,
+   "frostNightsRange": [
+    131,
+    164
+   ],
+   "daysNeverAboveFreezing": 42,
+   "nightsAtOrBelowZeroF": 8,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "3",
+  "4",
+  "5",
   "6",
+  "7",
+  "8",
   "9",
   "11",
   "12",
+  "15",
+  "16",
+  "21",
+  "24",
   "25",
+  "35",
+  "42",
+  "45",
   "46",
+  "48",
+  "49",
   "52",
   "53",
-  "54"
+  "54",
+  "57",
+  "60",
+  "63",
+  "75",
+  "76",
+  "79",
+  "81",
+  "88",
+  "103",
+  "131",
+  "146",
+  "149",
+  "152",
+  "164",
+  "178",
+  "195",
+  "197",
+  "254",
+  "321",
+  "907",
+  "1146",
+  "1687",
+  "1740",
+  "1971",
+  "1991",
+  "2020",
+  "2024",
+  "2249",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "394300"
  ]
 }

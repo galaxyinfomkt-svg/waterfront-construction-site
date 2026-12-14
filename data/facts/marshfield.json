@@ -167,18 +167,173 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 16,
+  "housing": {
+   "homes": 11813,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 66,
+   "pctOwnerOccupied": 81,
+   "pctRenterOccupied": 19,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 8,
+    "1950s": 19,
+    "1960s": 13,
+    "1970s": 13,
+    "1980s": 10,
+    "1990s": 9,
+    "2000s": 5,
+    "2010s": 6,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Marshfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9426,
+   "attached": 458,
+   "two": 219,
+   "threeFour": 381,
+   "fivePlus": 1329,
+   "mobile": 0,
+   "total": 11813
+  },
+  "heating": {
+   "occupiedHomes": 10416,
+   "homes": {
+    "gas": 6386,
+    "bottled": 154,
+    "electric": 1437,
+    "oil": 2358,
+    "wood": 15,
+    "other": 12
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 1,
+    "electric": 14,
+    "oil": 23,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 680300,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 283,
+   "datedBefore1800": 54,
+   "dated1800s": 158,
+   "dated1900to1949": 58,
+   "oldestDatedYear": 1637,
+   "stylesMostRecorded": [
+    [
+     "Colonial",
+     61
+    ],
+    [
+     "Greek Revival",
+     50
+    ],
+    [
+     "Queen Anne",
+     30
+    ],
+    [
+     "Federal",
+     30
+    ],
+    [
+     "Colonial Revival",
+     15
+    ],
+    [
+     "Cape",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hatch Homestead and Mill Historic District",
+    "Hatch Mill",
+    "Marshfield Hills Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 106,
+   "frostNightsRange": [
+    78,
+    129
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "5",
   "6",
   "7",
+  "8",
+  "9",
+  "10",
   "11",
   "12",
+  "13",
+  "14",
   "15",
   "16",
+  "19",
+  "20",
+  "23",
   "27",
   "30",
   "36",
+  "40",
   "50",
+  "51",
   "52",
-  "54"
+  "54",
+  "58",
+  "61",
+  "66",
+  "78",
+  "80",
+  "81",
+  "106",
+  "129",
+  "154",
+  "158",
+  "219",
+  "283",
+  "381",
+  "458",
+  "1329",
+  "1437",
+  "1637",
+  "1968",
+  "1991",
+  "2020",
+  "2024",
+  "2358",
+  "6386",
+  "9426",
+  "10416",
+  "11813",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "680300"
  ]
 }

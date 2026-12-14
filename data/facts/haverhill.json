@@ -167,14 +167,181 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 44,
+  "housing": {
+   "homes": 27892,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 38,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 63,
+   "pctOwnerOccupied": 63,
+   "pctRenterOccupied": 37,
+   "pctSingleFamily": 41,
+   "pctIn2to4FamilyBuildings": 25,
+   "pctByDecade": {
+    "pre1940": 38,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 9,
+    "1980s": 17,
+    "1990s": 9,
+    "2000s": 7,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Haverhill city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11442,
+   "attached": 2858,
+   "two": 3878,
+   "threeFour": 3191,
+   "fivePlus": 6502,
+   "mobile": 21,
+   "total": 27892
+  },
+  "heating": {
+   "occupiedHomes": 26545,
+   "homes": {
+    "gas": 17668,
+    "bottled": 949,
+    "electric": 4450,
+    "oil": 2936,
+    "wood": 213,
+    "other": 209
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 4,
+    "electric": 17,
+    "oil": 11,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 453900,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 788,
+   "datedBefore1800": 38,
+   "dated1800s": 529,
+   "dated1900to1949": 187,
+   "oldestDatedYear": 1670,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     118
+    ],
+    [
+     "Queen Anne",
+     111
+    ],
+    [
+     "Colonial Revival",
+     88
+    ],
+    [
+     "Victorian Eclectic",
+     60
+    ],
+    [
+     "Second Empire",
+     48
+    ],
+    [
+     "Greek Revival",
+     35
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bradford Common Local Historic District",
+    "Rocks Village Historic District",
+    "Washington Street Shoe Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Bradford Common Historic District",
+    "Hamel, L. H. Leather Company Historic District",
+    "Haverhill Historical Society Historic District",
+    "Main Street Historic District",
+    "Rocks Village Historic District",
+    "Washington Street Shoe District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    111,
+    151
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "3",
   "4",
+  "5",
   "6",
   "7",
   "9",
+  "11",
   "16",
+  "17",
+  "21",
+  "25",
+  "29",
   "35",
+  "37",
+  "38",
+  "41",
   "43",
-  "52"
+  "44",
+  "47",
+  "48",
+  "49",
+  "52",
+  "60",
+  "63",
+  "67",
+  "88",
+  "111",
+  "118",
+  "134",
+  "151",
+  "187",
+  "209",
+  "213",
+  "529",
+  "788",
+  "949",
+  "1670",
+  "1964",
+  "1991",
+  "2020",
+  "2024",
+  "2858",
+  "2936",
+  "3191",
+  "3878",
+  "4450",
+  "6502",
+  "11442",
+  "17668",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "26545",
+  "27892",
+  "453900"
  ]
 }

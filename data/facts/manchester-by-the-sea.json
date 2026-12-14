@@ -167,16 +167,175 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 15,
+  "housing": {
+   "homes": 2226,
+   "typicalYearBuilt": 1955,
+   "pctBuiltBefore1940": 41,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 74,
+   "pctOwnerOccupied": 75,
+   "pctRenterOccupied": 25,
+   "pctSingleFamily": 73,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 41,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 11,
+    "1970s": 7,
+    "1980s": 6,
+    "1990s": 4,
+    "2000s": 13,
+    "2010s": 4,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Manchester-by-the-Sea town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1635,
+   "attached": 119,
+   "two": 113,
+   "threeFour": 155,
+   "fivePlus": 204,
+   "mobile": 0,
+   "total": 2226
+  },
+  "heating": {
+   "occupiedHomes": 2156,
+   "homes": {
+    "gas": 1189,
+    "bottled": 90,
+    "electric": 82,
+    "oil": 735,
+    "wood": 49,
+    "other": 0
+   },
+   "pct": {
+    "gas": 55,
+    "bottled": 4,
+    "electric": 4,
+    "oil": 34,
+    "wood": 2,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 942000,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 338,
+   "datedBefore1800": 32,
+   "dated1800s": 211,
+   "dated1900to1949": 63,
+   "oldestDatedYear": 1635,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     41
+    ],
+    [
+     "Greek Revival",
+     37
+    ],
+    [
+     "Victorian Eclectic",
+     36
+    ],
+    [
+     "Queen Anne",
+     33
+    ],
+    [
+     "Colonial Revival",
+     32
+    ],
+    [
+     "Georgian",
+     18
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Manchester Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Manchester Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 102,
+   "frostNightsRange": [
+    69,
+    122
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
+  "4",
   "5",
   "6",
   "7",
   "8",
+  "9",
+  "11",
+  "12",
+  "13",
   "14",
+  "15",
+  "18",
+  "24",
+  "25",
   "26",
   "31",
+  "32",
+  "33",
+  "34",
+  "36",
+  "37",
+  "41",
   "44",
   "48",
-  "52"
+  "49",
+  "52",
+  "55",
+  "63",
+  "69",
+  "73",
+  "74",
+  "75",
+  "82",
+  "90",
+  "102",
+  "113",
+  "119",
+  "122",
+  "155",
+  "204",
+  "211",
+  "338",
+  "735",
+  "1189",
+  "1635",
+  "1955",
+  "1991",
+  "2020",
+  "2024",
+  "2156",
+  "2226",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "942000"
  ]
 }

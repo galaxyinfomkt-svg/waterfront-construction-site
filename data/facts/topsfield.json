@@ -167,17 +167,173 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 60,
+  "housing": {
+   "homes": 2263,
+   "typicalYearBuilt": 1969,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 90,
+   "pctRenterOccupied": 10,
+   "pctSingleFamily": 86,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 3,
+    "1950s": 12,
+    "1960s": 26,
+    "1970s": 15,
+    "1980s": 3,
+    "1990s": 15,
+    "2000s": 2,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Topsfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1942,
+   "attached": 133,
+   "two": 0,
+   "threeFour": 131,
+   "fivePlus": 57,
+   "mobile": 0,
+   "total": 2263
+  },
+  "heating": {
+   "occupiedHomes": 2186,
+   "homes": {
+    "gas": 886,
+    "bottled": 119,
+    "electric": 201,
+    "oil": 952,
+    "wood": 0,
+    "other": 28
+   },
+   "pct": {
+    "gas": 41,
+    "bottled": 5,
+    "electric": 9,
+    "oil": 44,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 853400,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 346,
+   "datedBefore1800": 40,
+   "dated1800s": 128,
+   "dated1900to1949": 120,
+   "oldestDatedYear": 1668,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     50
+    ],
+    [
+     "Greek Revival",
+     50
+    ],
+    [
+     "Federal",
+     28
+    ],
+    [
+     "Colonial",
+     14
+    ],
+    [
+     "Italianate",
+     13
+    ],
+    [
+     "Craftsman",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Topsfield Common Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "River Road - Cross Street Historic District",
+    "Topsfield Town Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 123,
+   "frostNightsRange": [
+    98,
+    141
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
+  "2",
   "3",
   "4",
   "5",
   "6",
   "7",
   "8",
+  "9",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
   "16",
+  "26",
+  "27",
   "28",
+  "40",
+  "41",
   "42",
   "44",
-  "52"
+  "48",
+  "50",
+  "52",
+  "57",
+  "60",
+  "69",
+  "86",
+  "90",
+  "98",
+  "119",
+  "120",
+  "123",
+  "128",
+  "131",
+  "133",
+  "141",
+  "201",
+  "346",
+  "886",
+  "952",
+  "1668",
+  "1942",
+  "1969",
+  "1991",
+  "2020",
+  "2024",
+  "2186",
+  "2263",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "853400"
  ]
 }

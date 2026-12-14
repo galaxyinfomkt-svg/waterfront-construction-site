@@ -167,16 +167,166 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 213,
+  "housing": {
+   "homes": 1724,
+   "typicalYearBuilt": 1954,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 64,
+   "pctBuiltBefore1980": 77,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 61,
+   "pctIn2to4FamilyBuildings": 31,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 3,
+    "1950s": 24,
+    "1960s": 7,
+    "1970s": 6,
+    "1980s": 8,
+    "1990s": 4,
+    "2000s": 2,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Avon town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1050,
+   "attached": 93,
+   "two": 264,
+   "threeFour": 271,
+   "fivePlus": 46,
+   "mobile": 0,
+   "total": 1724
+  },
+  "heating": {
+   "occupiedHomes": 1717,
+   "homes": {
+    "gas": 823,
+    "bottled": 50,
+    "electric": 204,
+    "oil": 593,
+    "wood": 0,
+    "other": 47
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 3,
+    "electric": 12,
+    "oil": 35,
+    "wood": 0,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 509600,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 137,
+   "datedBefore1800": 9,
+   "dated1800s": 105,
+   "dated1900to1949": 21,
+   "oldestDatedYear": 1745,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     14
+    ],
+    [
+     "Italianate",
+     11
+    ],
+    [
+     "Queen Anne",
+     9
+    ],
+    [
+     "Victorian Eclectic",
+     8
+    ],
+    [
+     "Altered beyond recognition",
+     6
+    ],
+    [
+     "Bungalow",
+     3
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 119,
+   "frostNightsRange": [
+    99,
+    135
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
   "2",
   "3",
+  "4",
   "5",
   "6",
+  "7",
+  "8",
+  "9",
   "11",
+  "12",
   "14",
+  "21",
+  "24",
   "28",
+  "31",
   "33",
+  "35",
+  "37",
   "46",
-  "52"
+  "47",
+  "48",
+  "50",
+  "51",
+  "52",
+  "61",
+  "64",
+  "76",
+  "77",
+  "93",
+  "99",
+  "105",
+  "119",
+  "135",
+  "137",
+  "204",
+  "213",
+  "264",
+  "271",
+  "593",
+  "823",
+  "1050",
+  "1717",
+  "1724",
+  "1745",
+  "1954",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "509600"
  ]
 }

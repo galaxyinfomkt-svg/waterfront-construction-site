@@ -167,18 +167,177 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 88,
+  "housing": {
+   "homes": 9429,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 20,
+   "pctBuiltBefore1980": 45,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 6,
+    "1970s": 18,
+    "1980s": 14,
+    "1990s": 17,
+    "2000s": 9,
+    "2010s": 10,
+    "2020s": 6
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Bridgewater Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5990,
+   "attached": 711,
+   "two": 526,
+   "threeFour": 301,
+   "fivePlus": 1672,
+   "mobile": 202,
+   "total": 9429
+  },
+  "heating": {
+   "occupiedHomes": 9100,
+   "homes": {
+    "gas": 3571,
+    "bottled": 566,
+    "electric": 1402,
+    "oil": 3393,
+    "wood": 46,
+    "other": 74
+   },
+   "pct": {
+    "gas": 39,
+    "bottled": 6,
+    "electric": 15,
+    "oil": 37,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 533100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 325,
+   "datedBefore1800": 41,
+   "dated1800s": 253,
+   "dated1900to1949": 25,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     77
+    ],
+    [
+     "Greek Revival",
+     74
+    ],
+    [
+     "Federal",
+     48
+    ],
+    [
+     "Colonial",
+     24
+    ],
+    [
+     "Queen Anne",
+     13
+    ],
+    [
+     "Colonial Revival",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bridgewater Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Bridgewater Iron Works"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 126,
+   "frostNightsRange": [
+    103,
+    143
+   ],
+   "daysNeverAboveFreezing": 20,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "2",
+  "3",
+  "5",
   "6",
   "7",
   "8",
   "9",
   "10",
   "11",
+  "12",
   "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
   "24",
+  "25",
+  "37",
   "38",
+  "39",
   "41",
+  "45",
+  "46",
+  "48",
+  "51",
   "52",
-  "56"
+  "56",
+  "64",
+  "74",
+  "76",
+  "77",
+  "88",
+  "103",
+  "126",
+  "143",
+  "202",
+  "253",
+  "301",
+  "325",
+  "526",
+  "566",
+  "711",
+  "1402",
+  "1672",
+  "1700",
+  "1984",
+  "1991",
+  "2020",
+  "2024",
+  "3393",
+  "3571",
+  "5990",
+  "9100",
+  "9429",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "533100"
  ]
 }

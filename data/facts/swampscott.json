@@ -167,17 +167,180 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 24,
+  "housing": {
+   "homes": 6593,
+   "typicalYearBuilt": 1955,
+   "pctBuiltBefore1940": 41,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 76,
+   "pctRenterOccupied": 24,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 23,
+   "pctByDecade": {
+    "pre1940": 41,
+    "1940s": 3,
+    "1950s": 11,
+    "1960s": 8,
+    "1970s": 12,
+    "1980s": 10,
+    "1990s": 1,
+    "2000s": 4,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Swampscott town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3468,
+   "attached": 353,
+   "two": 1122,
+   "threeFour": 423,
+   "fivePlus": 1227,
+   "mobile": 0,
+   "total": 6593
+  },
+  "heating": {
+   "occupiedHomes": 6155,
+   "homes": {
+    "gas": 3743,
+    "bottled": 413,
+    "electric": 927,
+    "oil": 1042,
+    "wood": 0,
+    "other": 30
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 7,
+    "electric": 15,
+    "oil": 17,
+    "wood": 0,
+    "other": 0
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 771100,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 1449,
+   "datedBefore1800": 4,
+   "dated1800s": 446,
+   "dated1900to1949": 910,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     462
+    ],
+    [
+     "Queen Anne",
+     243
+    ],
+    [
+     "Bungalow",
+     100
+    ],
+    [
+     "Craftsman",
+     86
+    ],
+    [
+     "Shingle Style",
+     49
+    ],
+    [
+     "Altered beyond recognition",
+     45
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Olmsted Subdivision Historic District",
+    "Olmsted, Frederick Law Historic District",
+    "Swampscott Cemetery"
+   ],
+   "nationalRegisterDistricts": [
+    "Olmsted Subdivision Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 96,
+   "frostNightsRange": [
+    67,
+    113
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "3",
   "4",
   "5",
   "6",
+  "7",
   "8",
+  "10",
+  "11",
+  "12",
+  "15",
+  "17",
   "21",
+  "23",
+  "24",
   "26",
+  "30",
   "34",
   "38",
-  "52"
+  "41",
+  "45",
+  "48",
+  "49",
+  "52",
+  "53",
+  "55",
+  "61",
+  "67",
+  "75",
+  "76",
+  "86",
+  "96",
+  "100",
+  "113",
+  "243",
+  "353",
+  "413",
+  "423",
+  "446",
+  "462",
+  "910",
+  "927",
+  "1042",
+  "1122",
+  "1227",
+  "1449",
+  "1700",
+  "1955",
+  "1991",
+  "2020",
+  "2024",
+  "3468",
+  "3743",
+  "6155",
+  "6593",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "771100"
  ]
 }

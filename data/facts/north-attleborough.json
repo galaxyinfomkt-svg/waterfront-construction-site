@@ -167,17 +167,182 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 180,
+  "housing": {
+   "homes": 13190,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 36,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 72,
+   "pctRenterOccupied": 28,
+   "pctSingleFamily": 56,
+   "pctIn2to4FamilyBuildings": 16,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 3,
+    "1950s": 12,
+    "1960s": 8,
+    "1970s": 13,
+    "1980s": 18,
+    "1990s": 8,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, North Attleborough Town city (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7434,
+   "attached": 1136,
+   "two": 752,
+   "threeFour": 1377,
+   "fivePlus": 2093,
+   "mobile": 398,
+   "total": 13190
+  },
+  "heating": {
+   "occupiedHomes": 12984,
+   "homes": {
+    "gas": 4086,
+    "bottled": 377,
+    "electric": 2928,
+    "oil": 5371,
+    "wood": 55,
+    "other": 167
+   },
+   "pct": {
+    "gas": 31,
+    "bottled": 3,
+    "electric": 23,
+    "oil": 41,
+    "wood": 0,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 482200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 405,
+   "datedBefore1800": 16,
+   "dated1800s": 240,
+   "dated1900to1949": 107,
+   "oldestDatedYear": 1710,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     57
+    ],
+    [
+     "Queen Anne",
+     51
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Italianate",
+     36
+    ],
+    [
+     "Victorian Eclectic",
+     24
+    ],
+    [
+     "Second Empire",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Attleborough Falls Historic District",
+    "Commonwealth Avenue Historic District",
+    "Cottage - Freeman Historic District",
+    "High, Church and Gould Streets Historic District",
+    "Holmes School Historic District",
+    "North Attleborough Town Center Historic District",
+    "Old Town Historic District",
+    "South Washington Street Historic District",
+    "Towne Street Historic District",
+    "Woodcock - Hatch - Maxcy House Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    105,
+    144
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "2",
   "3",
+  "5",
   "6",
   "7",
   "8",
   "10",
+  "12",
+  "13",
+  "16",
+  "18",
+  "21",
   "22",
+  "23",
+  "24",
   "28",
+  "31",
+  "36",
+  "39",
   "41",
+  "50",
+  "51",
   "52",
-  "56"
+  "55",
+  "56",
+  "57",
+  "72",
+  "105",
+  "107",
+  "127",
+  "144",
+  "167",
+  "180",
+  "240",
+  "377",
+  "398",
+  "405",
+  "752",
+  "1136",
+  "1377",
+  "1710",
+  "1974",
+  "1991",
+  "2020",
+  "2024",
+  "2093",
+  "2928",
+  "4086",
+  "5371",
+  "7434",
+  "12984",
+  "13190",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "482200"
  ]
 }

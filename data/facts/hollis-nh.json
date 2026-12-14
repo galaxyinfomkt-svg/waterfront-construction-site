@@ -167,18 +167,125 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 404,
+  "housing": {
+   "homes": 3409,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 52,
+   "pctOwnerOccupied": 92,
+   "pctRenterOccupied": 8,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 12,
+    "1970s": 18,
+    "1980s": 12,
+    "1990s": 18,
+    "2000s": 9,
+    "2010s": 6,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Hollis town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3027,
+   "attached": 114,
+   "two": 142,
+   "threeFour": 41,
+   "fivePlus": 53,
+   "mobile": 22,
+   "total": 3409
+  },
+  "heating": {
+   "occupiedHomes": 3355,
+   "homes": {
+    "gas": 147,
+    "bottled": 1234,
+    "electric": 172,
+    "oil": 1608,
+    "wood": 122,
+    "other": 57
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 37,
+    "electric": 5,
+    "oil": 48,
+    "wood": 4,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 675900,
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    126,
+    163
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "1",
+  "2",
+  "4",
+  "5",
   "6",
+  "7",
   "8",
   "9",
   "10",
   "12",
   "13",
+  "14",
+  "18",
   "20",
+  "22",
   "29",
   "31",
+  "33",
   "37",
+  "41",
+  "47",
+  "48",
   "52",
-  "53"
+  "53",
+  "57",
+  "89",
+  "92",
+  "114",
+  "122",
+  "126",
+  "142",
+  "144",
+  "147",
+  "163",
+  "172",
+  "404",
+  "1234",
+  "1608",
+  "1979",
+  "1991",
+  "2020",
+  "2024",
+  "3027",
+  "3355",
+  "3409",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "675900"
  ]
 }

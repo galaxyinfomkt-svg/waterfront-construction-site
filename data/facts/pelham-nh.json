@@ -167,17 +167,127 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 149,
+  "housing": {
+   "homes": 5092,
+   "typicalYearBuilt": 1987,
+   "pctBuiltBefore1940": 5,
+   "pctBuiltBefore1960": 14,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 87,
+   "pctRenterOccupied": 13,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 5,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 13,
+    "1970s": 14,
+    "1980s": 13,
+    "1990s": 11,
+    "2000s": 18,
+    "2010s": 14,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, Pelham town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4276,
+   "attached": 313,
+   "two": 174,
+   "threeFour": 23,
+   "fivePlus": 268,
+   "mobile": 38,
+   "total": 5092
+  },
+  "heating": {
+   "occupiedHomes": 4971,
+   "homes": {
+    "gas": 168,
+    "bottled": 1835,
+    "electric": 492,
+    "oil": 2215,
+    "wood": 89,
+    "other": 143
+   },
+   "pct": {
+    "gas": 3,
+    "bottled": 37,
+    "electric": 10,
+    "oil": 45,
+    "wood": 2,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 552600,
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    130,
+    163
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "2",
+  "3",
+  "4",
   "5",
   "6",
   "7",
   "8",
   "9",
   "10",
+  "11",
+  "13",
+  "14",
+  "18",
   "19",
+  "23",
+  "31",
   "32",
   "33",
+  "37",
+  "38",
+  "41",
+  "45",
+  "46",
   "49",
-  "52"
+  "52",
+  "84",
+  "87",
+  "89",
+  "130",
+  "143",
+  "146",
+  "149",
+  "163",
+  "168",
+  "174",
+  "268",
+  "313",
+  "492",
+  "1835",
+  "1987",
+  "1991",
+  "2020",
+  "2024",
+  "2215",
+  "4276",
+  "4971",
+  "5092",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "552600"
  ]
 }

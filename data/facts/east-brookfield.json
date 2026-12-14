@@ -167,15 +167,147 @@
   }
  ],
  "jobsInThisTown": [],
+ "measured": {
+  "elevationFt": 613,
+  "housing": {
+   "homes": 1002,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 83,
+   "pctRenterOccupied": 17,
+   "pctSingleFamily": 85,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 7,
+    "1950s": 9,
+    "1960s": 7,
+    "1970s": 9,
+    "1980s": 6,
+    "1990s": 9,
+    "2000s": 13,
+    "2010s": 10,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year, East Brookfield town (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 856,
+   "attached": 4,
+   "two": 120,
+   "threeFour": 0,
+   "fivePlus": 22,
+   "mobile": 0,
+   "total": 1002
+  },
+  "heating": {
+   "occupiedHomes": 918,
+   "homes": {
+    "gas": 81,
+    "bottled": 112,
+    "electric": 60,
+    "oil": 614,
+    "wood": 39,
+    "other": 12
+   },
+   "pct": {
+    "gas": 9,
+    "bottled": 12,
+    "electric": 7,
+    "oil": 67,
+    "wood": 4,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 381200,
+  "historic": {
+   "countsBuildingsOnly": true,
+   "inventoried": 3,
+   "datedBefore1800": 0,
+   "dated1800s": 3,
+   "dated1900to1949": 0,
+   "oldestDatedYear": 1860,
+   "stylesMostRecorded": [
+    [
+     "Richardsonian Romanesque",
+     1
+    ],
+    [
+     "Victorian Eclectic",
+     1
+    ],
+    [
+     "Greek Revival",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 146,
+   "frostNightsRange": [
+    124,
+    161
+   ],
+   "daysNeverAboveFreezing": 36,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
  "_allowedNumbers": [
+  "0",
+  "1",
   "3",
+  "4",
   "5",
+  "6",
   "7",
+  "9",
+  "10",
+  "12",
+  "13",
+  "17",
   "22",
+  "28",
+  "36",
+  "39",
   "42",
   "44",
+  "48",
   "52",
   "55",
-  "58"
+  "58",
+  "60",
+  "67",
+  "81",
+  "83",
+  "85",
+  "112",
+  "120",
+  "124",
+  "146",
+  "161",
+  "613",
+  "614",
+  "856",
+  "918",
+  "1002",
+  "1860",
+  "1968",
+  "1991",
+  "2020",
+  "2024",
+  "25003",
+  "25024",
+  "25034",
+  "25035",
+  "25040",
+  "381200"
  ]
 }
