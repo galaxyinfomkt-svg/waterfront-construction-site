@@ -178,7 +178,7 @@
    "pctBuiltBefore1980": 54,
    "pctOwnerOccupied": 80,
    "pctSingleFamily": 62,
-   "pctIn2to4FamilyBuildings": 24,
+   "pctIn2to4FamilyBuildings": 18,
    "pctByDecade": {
     "pre1940": 31,
     "1940s": 3,
@@ -301,6 +301,18 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Uxbridge Building Department, Town Hall, 21 South Main Street. Since June 10, 2026 the town uses a new online permitting system for residential, sheet metal, plumbing, gas and electrical permits and for inspection requests; a paper application carries an extra administration fee.",
+  "permitSource": "https://www.uxbridge-ma.gov/building-department (search engine copy; uxbridge-ma.gov refused the connection on 2026-12-14)",
+  "historicDistrictRule": "The Uxbridge Historic District Commission protects the exterior of properties in the district that are visible from any public way. The bylaw provides certificates of appropriateness, non-applicability and hardship; the owner files an application with the commission.",
+  "historicSource": "https://www.uxbridge-ma.gov/historic-district-commission ; https://ecode360.com/26807992 (search engine copy, 2026-12-14)",
+  "wetlandsRule": "The Uxbridge Conservation Commission has administered the state Wetlands Protection Act since 1972.",
+  "wetlandsSource": "https://www.uxbridge-ma.gov/conservation-commission (search engine copy, 2026-12-14)",
+  "history": "Incorporated 1727 from part of Mendon. First woolen mill 1809; about twenty mills by 1855. The Blackstone Canal ran through town until 1848. Villages include North Uxbridge, Ironstone, Wheelockville, Hecla and Rogerson's Village. Blanchard's quarry supplied granite for the region. About 30 square miles; Route 146 crosses the town; it borders Rhode Island.",
+  "historySource": "https://en.wikipedia.org/wiki/Uxbridge,_Massachusetts (read 2026-12-14; secondary source)",
+  "checked": "2026-12-14",
+  "notConfirmed": "zoning lot sizes and setbacks, sewer and water coverage, local wetlands bylaw, whether the district commission reviews paint colour"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -317,12 +329,15 @@
   "10",
   "11",
   "12",
+  "14",
   "15",
   "17",
+  "18",
   "19",
   "21",
   "24",
   "25",
+  "30",
   "31",
   "32",
   "34",
@@ -341,12 +356,14 @@
   "118",
   "120",
   "136",
+  "146",
   "157",
   "188",
   "229",
   "248",
   "304",
   "322",
+  "360",
   "457",
   "469",
   "533",
@@ -354,7 +371,12 @@
   "643",
   "780",
   "1720",
+  "1727",
+  "1809",
+  "1848",
+  "1855",
   "1862",
+  "1972",
   "1976",
   "1991",
   "2018",
@@ -371,6 +393,7 @@
   "25035",
   "25040",
   "301.2",
-  "441100"
+  "441100",
+  "26807992"
  ]
 }

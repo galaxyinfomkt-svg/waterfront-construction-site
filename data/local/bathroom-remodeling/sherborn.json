@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "sherborn",
+ "meta": "Bathroom remodeling in Sherborn, MA: well pump pressure, septic limits, iron stains, big tubs and sound waterproofing. Free itemized estimate.",
+ "answer": "A shower in Sherborn can only deliver what the well pump and pressure tank behind it supply. Have that equipment checked before buying a wall of body sprays. Waterfront Construction remodels bathrooms in Sherborn, and tile, glass and shower bases are covered on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Pressure, flow and stains",
+   "paragraphs": [
+    "City water arrives at a steady push. A well system cycles: pressure climbs, the pump rests, pressure falls, the pump kicks in. A pressure-balanced or thermostatic valve keeps the temperature even through that swing. Two shower heads running together need a pump that can keep up, so have the flow measured at the tank.",
+    "Iron turns grout orange and etches a brown line under the faucet. If your lab sheet shows it, choose darker grout or an epoxy type, skip white matte fixtures, and treat the water before the new tile goes in. Glass doors on hard water want a squeegee or a coating."
+   ]
+  },
+  {
+   "heading": "What the septic system accepts",
+   "paragraphs": [
+    "Remodeling a bathroom in the same place, with the same number of bedrooms, does not ordinarily raise the septic question. A new bath often rides along with a new bedroom, and the bedroom does. Tell the Board of Health what you plan when the count could change.",
+    "Water use still matters to the leaching field. A toilet that runs silently can flood it. Modern low-flow toilets, a shower head with a lower rating and a tub that is filled on weekends and not nightly all help an older field survive. A very large soaking tub sends its whole volume down at once, so mention it early."
+   ]
+  },
+  {
+   "heading": "Behind the tile",
+   "paragraphs": [
+    "Homes from the 1950s through the 1970s make up about half the town. Baths of that age tend to have a tub set into a mortar bed or early drywall, with galvanized pipe or copper joined by lead solder. Opening the wall is the time to replace supply lines back to the main run.",
+    "Build the shower from the framing out: solid blocking for grab bars and glass hinges, a continuous membrane joined to the drain, then tile. Vent the fan through the roof or a wall with a short, smooth duct. Receptacles get GFCI protection. A licensed plumber files for relocated drains. Read more about the town on the [Sherborn page](/service-areas/sherborn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Glass corners and walk-in tile",
+  "text": "Our bathroom photos include corner showers with angled glass, tiled walk-ins and one tub behind a hinged panel. They come from several houses whose towns are not listed. None is labeled as a home on a well."
+ },
+ "faqs": [
+  {
+   "q": "Will a rain head work on well water?",
+   "a": "Usually, if the rest of the house is quiet. Have flow measured first, and pick a head rated low."
+  },
+  {
+   "q": "Do I shock the well after plumbing work?",
+   "a": "Ask the plumber and the Board of Health. Disinfecting new lines is a normal step when pipe has been opened."
+  },
+  {
+   "q": "Can a first-floor closet become a half bath?",
+   "a": "Often, if a drain in the basement below can be reached with enough slope. Measure that before planning the sink."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Sherborn Board of Health pages (search copies, 2026-12-14); MA plumbing and electrical rules."
+}

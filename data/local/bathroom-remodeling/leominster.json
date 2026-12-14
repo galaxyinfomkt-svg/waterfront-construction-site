@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "leominster",
+ "meta": "Adding a second bathroom in an older Leominster, MA home: finding the drain stack, venting, floor framing and the permits involved.",
+ "answer": "Houses from before 1940 were commonly built with a single bath, and 23% of Leominster's homes are that old. Fitting in a second one is mostly a hunt for the drain. Waterfront Construction plans that kind of project across the city; tile and fixture choices are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Follow the stack",
+   "paragraphs": [
+    "Somewhere in the house a large vertical pipe runs from the basement to the roof. The closer a new toilet sits to it, the less floor has to come up. Closets that back onto the existing bath, the space over the kitchen, and the end of an upstairs hall are the first places to look.",
+    "A toilet line has to fall steadily toward the stack, and it is too wide to cross most joists without weakening them. Running in the same direction as the joists avoids the conflict. When it cannot, a raised floor or a dropped ceiling below hides the pipe honestly."
+   ]
+  },
+  {
+   "heading": "Vents are half the plumbing",
+   "paragraphs": [
+    "Each fixture needs air behind the water or its trap will siphon dry and let sewer smell in. In an old house the new vent can climb inside a closet and join the main one in the attic. A licensed plumber draws this route on the permit, and the inspector wants to see it before walls close."
+   ]
+  },
+  {
+   "heading": "A room where none was planned",
+   "paragraphs": [
+    "A powder room can work in a space about 3 feet wide. A full bath needs more, plus a door that does not hit the toilet. Old floors also sag, so the framing is checked for the weight of a filled tub and stiffened before tile backer goes down.",
+    "Air and light come next. A fan ducted to the outside handles steam where there is no window, and outlets in the room need GFCI protection. Plaster that comes down in a house this old is treated as lead-painted until proven otherwise.",
+    "Since the city asks for a permit on nearly all residential work, expect one for the room itself beside the plumbing and electrical filings. Our [Leominster page](/service-areas/leominster) has the address."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished baths we can show",
+  "text": "The bath album on this site is a set of completed rooms: tiled walk-ins, two corner showers with angled glass and a tub behind a hinged panel. Towns are not listed, and none is labeled as an added second bath."
+ },
+ "faqs": [
+  {
+   "q": "Can a bath go in the basement?",
+   "a": "Yes, though the drain may sit higher than the new floor. Then a sealed pump unit lifts the waste to the sewer line."
+  },
+  {
+   "q": "Is a pocket door a good idea?",
+   "a": "It frees up swing space in a tight room. The wall it slides into cannot hold pipes or switches."
+  },
+  {
+   "q": "Will a second bath need a bigger water heater?",
+   "a": "Possibly. If two showers will run at once, have the plumber compare the heater's recovery with the new demand."
+  }
+ ],
+ "sources": "ACS B25034; City of Leominster residential permit page; state plumbing and electrical permit rules.",
+ "derived": {}
+}

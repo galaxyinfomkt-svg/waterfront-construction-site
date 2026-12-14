@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "paxton",
+ "meta": "Attic and upper-floor remodeling in Paxton, MA capes: knee walls, stairs, rafters, insulation and what the building permit covers.",
+ "answer": "A cape hides a surprising amount of room under its roof, and postwar houses of that shape are common across New England. In Paxton, 26% of homes date from the 1940s and 1950s. Waterfront Construction remodels upper floors and other interiors, described more broadly on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Does the space qualify?",
+   "paragraphs": [
+    "Two measurements decide most attic projects. The first is headroom: the code wants a minimum ceiling height over a good part of the floor, and sloped ceilings count only above a certain line. The second is the stair. A steep, narrow flight that served a storage attic may not be accepted for a new bedroom, and a legal one takes floor from the rooms below.",
+    "The floor is next. Joists sized to hold a ceiling and some boxes are too light for beds and people. Adding deeper joists beside the old ones is the usual remedy, and it costs a little headroom."
+   ]
+  },
+  {
+   "heading": "Knee walls, drafts and ice",
+   "paragraphs": [
+    "The triangular space behind a knee wall is where capes lose heat. Insulating the short wall alone leaves the floor behind it open to outdoor air, so the rooms stay cold and the roof edge grows icicles. Carry insulation down the slope of the rafters to the eave, or block and seal the floor bays directly beneath the knee wall.",
+    "Collar ties and knee walls may also be helping to hold up the roof. With a ground snow load of 50 psf in Paxton, nobody should cut them for a taller ceiling until the framing has been worked out on paper. A shed dormer toward the back is often the better way to gain standing room."
+   ]
+  },
+  {
+   "heading": "Rules for the new rooms",
+   "paragraphs": [
+    "A bedroom needs an escape window of the required size with a sill low enough to climb through. Alarms have to be linked on each level. In a home with septic, the Board of Health counts bedrooms, and an upstairs study with a closet may be counted as one.",
+    "All of this falls under a building permit, with separate ones for wiring and pipes. Plaster or trim from before 1978 brings lead precautions in. You will find the department on the [Paxton page](/service-areas/paxton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the second floor have its own heating zone?",
+   "a": "It usually makes sense. Upper rooms gain and lose heat at a different pace from the first floor."
+  },
+  {
+   "q": "Can a bathroom fit under the slope?",
+   "a": "Yes. Put the tub or the toilet on the low side and keep the standing spots near the center."
+  },
+  {
+   "q": "Is spray foam the only way to insulate a thin rafter?",
+   "a": "No. Deeper framing, rigid board below the rafters or a mix can reach the needed value with an air gap where required."
+  }
+ ],
+ "sources": "ACS B25034; 780 CMR snow table; IRC R310; 310 CMR 15.000.",
+ "derived": {
+  "26": "8+18"
+ }
+}

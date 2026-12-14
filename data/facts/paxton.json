@@ -295,6 +295,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Paxton Building Department, Public Safety Complex, 576 Pleasant Street, Paxton, MA 01612. Building permits can be applied for online through the department's page. The department also publishes a deck construction page for single-level wood decks that points to the DCA 6 guide.",
+  "localRules": "The Board of Health's Sanitary Inspector observes percolation tests, reviews and approves septic plans and says whether a plan needs a local or state variance. The town's boards list includes a Historic District Committee. The Conservation Commission decides whether the Wetlands Protection Act applies to a project.",
+  "permitSource": "https://www.townofpaxton.net/building-department ; https://www.townofpaxton.net/building-department/pages/deck-construction ; https://www.townofpaxton.net/board-health ; https://www.townofpaxton.net/boards ; https://www.townofpaxton.net/conservation-commission (read through the search engine copy)",
+  "checked": "2026-12-14",
+  "notConfirmed": "Text of the historic district bylaw (what is reviewed, paint colour), demolition delay, whether any part of town has public sewer."
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -309,6 +316,7 @@
   "10",
   "11",
   "12",
+  "14",
   "15",
   "18",
   "21",
@@ -335,6 +343,7 @@
   "146",
   "200",
   "204",
+  "576",
   "780",
   "1129",
   "1173",
@@ -346,6 +355,7 @@
   "2020",
   "2024",
   "2026",
+  "01612",
   "25003",
   "25024",
   "25034",

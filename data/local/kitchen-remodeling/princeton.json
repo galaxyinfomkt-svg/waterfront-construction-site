@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "princeton",
+ "meta": "Kitchen remodeling in Princeton, MA: no gas main, town-owned electric service, cooking in an outage, well water and permits.",
+ "answer": "No pipeline gas reaches Princeton, so every kitchen here begins with a choice between electricity and a propane tank. Waterfront Construction remodels kitchens in town and draws the room around that choice. Cabinets, counters and sequence are covered on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Range first, then the rest",
+   "paragraphs": [
+    "An electric or induction range needs a heavy circuit and room in the panel. A propane range needs a tank outdoors with clearances, a line through the wall and a fitter's permit. Bottled gas is the main heat in 107 local homes, and in those houses the tank is already standing.",
+    "Think about a January outage before deciding. Many propane cooktops can be lit by hand when the power is off, while ovens with electronic controls often cannot. If a generator feeds the house, ask the electrician which kitchen circuits it will carry. An induction range may be too much for a small one; a refrigerator, a few lights and a hot plate are not.",
+    "Service upgrades go through the Princeton Municipal Light Department. Call it early, since its rules and any rebates are its own."
+   ]
+  },
+  {
+   "heading": "Water from your own well",
+   "paragraphs": [
+    "Most well owners know their water by its stains. Iron leaves orange marks in a white sink, hardness leaves scale on a glass cooktop, and acidity can pit copper. Have the water tested before choosing finishes, and treat the cause in the basement, not at the faucet.",
+    "The state also publishes a map on naturally occurring uranium in bedrock wells in Princeton. Ask the laboratory which tests suit a drilled well here. If a drinking-water filter is the answer, leave space, a shutoff and an outlet in the sink cabinet."
+   ]
+  },
+  {
+   "heading": "Farm kitchens and colonial kitchens",
+   "paragraphs": [
+    "In an old farmhouse the kitchen often fills an ell with a low floor, a chimney stack and walls without insulation. In a colonial from the 1980s it is a plain rectangle at the back. The first needs carpentry before cabinets. The second may need only one wall opened toward the family room, which takes a permit and usually a beam.",
+    "Plumbing, gas and wiring each have a separate permit. Local contacts are listed on the [Princeton page](/service-areas/princeton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen from our portfolio",
+  "text": "The published example is in Mansfield, 44 miles southeast: light shaker doors, a dark stone island that drops to the floor, gray tile and pendants. The range fuel is not mentioned there, and the house is not a rural one on a well."
+ },
+ "faqs": [
+  {
+   "q": "Can a wood cookstove stay?",
+   "a": "Often, with correct clearances and a sound flue. Have the chimney inspected before cabinets are designed around it."
+  },
+  {
+   "q": "Will a bigger sink strain the septic?",
+   "a": "The sink will not. A garbage disposal can, because it sends solids to the tank."
+  },
+  {
+   "q": "Does induction work on uneven power?",
+   "a": "It works on normal service. If lights dim when motors start, have the electrician look at the panel and the feed."
+  }
+ ],
+ "sources": "ACS B25040; MassGIS utility layers; MassDEP bedrock water map for Princeton; state permit rules.",
+ "derived": {}
+}

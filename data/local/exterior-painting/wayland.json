@@ -1,0 +1,48 @@
+{
+ "service": "exterior-painting",
+ "town": "wayland",
+ "meta": "Exterior painting in Wayland, MA: when a paint color needs Historic District Commission approval, how to apply, and lead-safe prep on old wood.",
+ "answer": "In most of Wayland you may paint your house any color you like. In the local historic districts you may not, because the town's rules name paint color outright. Waterfront Construction paints exteriors in Wayland, and the coating steps are described on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Getting a color approved",
+   "paragraphs": [
+    "The Historic District Commission asks for an application whenever a feature visible from a public street, way, park or body of water will change, and it counts the color of paint as a feature. Repainting in the same shade is maintenance and is left alone. The bylaw gives the Commission 45 days from a complete application to hold its hearing and 60 to decide, unless you agree to more.",
+    "Work backward from that. Someone hoping to paint in June should file while snow is on the ground. Send brushed samples on a board instead of a printed chip, name the body, trim, sash and door colors one by one, and include a photo taken from the road. Small shifts may be handled more simply; a near-identical gray was treated as minor at a 2020 meeting, though each case is its own.",
+    "Bow Road and Wayland Center are two of the districts. The [Wayland page](/service-areas/wayland) lists the office to ask."
+   ]
+  },
+  {
+   "heading": "What the old wood needs",
+   "paragraphs": [
+    "State records list 267 older buildings in Wayland. Of those, 169 date from the 1800s and 26 from before 1800, the earliest given as 1645. Italianate and Federal houses are well represented, which means deep cornices, paneled corner boards and flat board walls that show every flaw.",
+    "On trim like that, paint usually fails at the joints. Open miters and the top edges of moldings drink rain. Rake them clean, let them dry, prime the raw wood and then caulk, in that order. Caulk over bare wood lets go early.",
+    "Gutters built into an Italianate cornice deserve a look before any ladder work. If the lining leaks, the soffit will peel again whatever paint goes on it."
+   ]
+  },
+  {
+   "heading": "Lead, plainly",
+   "paragraphs": [
+    "Paint on a nineteenth-century house nearly always has lead somewhere in its layers. Past 20 square feet of disturbed exterior paint, state rules require trained workers, ground sheets and cleanup that leaves no chips in the beds. Open-flame burning is out. If children play along the foundation, ask where the plastic will go and when the beds can be used again.",
+    "Painting by itself needs no building permit, inside a district or out."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What if I already painted a visible wall without asking?",
+   "a": "Call the Commission and explain. An application after the fact is awkward, though better than waiting for a letter."
+  },
+  {
+   "q": "Do white houses need approval to stay white?",
+   "a": "Not if the color truly stays the same. Going from white to cream is a change."
+  },
+  {
+   "q": "Can a solid stain replace paint on old clapboard?",
+   "a": "Only on bare or previously stained wood. Over old paint it will peel with the layer beneath it."
+  }
+ ],
+ "sources": "Wayland HDC rules and Chapter 196, checked 2026-12-14; MHC inventory (MACRIS) via MassGIS; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "littleton",
+ "meta": "Bathroom remodeling in Littleton, MA: adding laundry to an upstairs bath, pans and drains, vibration, dryer vents and permits. Free estimate.",
+ "answer": "If a bathroom in Littleton is being opened anyway, it is the cheapest moment to bring the washer up from the basement. Waterfront Construction remodels bathrooms in Littleton, and this page looks at fitting laundry into that room. Showers, tile and ventilation are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Will it fit?",
+   "paragraphs": [
+    "A stacked pair takes about the floor of a small shower, plus room behind for hoses and the duct. Swapping a tub nobody uses for a shower can free the space. So can a linen closet that backs onto the bath.",
+    "Leave the doors room to open, and plan a shelf at folding height. A machine behind a folding door looks tidy, though it needs air; louvered doors or a gap at the bottom provide it."
+   ]
+  },
+  {
+   "heading": "Water where there was none",
+   "paragraphs": [
+    "A washer empties fast. It wants its own standpipe and trap sized for that flow, tied in with a proper vent. Feeding it into the sink drain makes the sink gurgle or overflow.",
+    "Assume that a hose will burst one day. Put the machine in a pan with a drain, fit a valve that shuts off when it senses water and use braided hoses. The tile floor can slope slightly to a drain, with the membrane turned up at the walls, so that the ceiling below never hears about it.",
+    "The drain and supply lines call for a plumbing permit, filed by the plumber. If the house has its own septic system, ask the Board of Health how it looks at laundry on that system."
+   ]
+  },
+  {
+   "heading": "Noise, heat and lint",
+   "paragraphs": [
+    "Spinning shakes a floor. Joists in a 1950s house may be small or long, and adding blocking or a second joist beneath the machine is easy while the floor is open. Place it near a bearing wall and not in the middle of the span.",
+    "A vented dryer needs a short metal duct to the outside, separate from the bath fan. Lint and steam must never share a pipe. If the run would be long, a heat-pump dryer needs no duct at all, only a drain and an ordinary circuit.",
+    "Littleton sees 29 days a year that stay below freezing, so keep supply pipes in inside walls. Outlets near water have ground-fault protection. The building office handles any wall changes; see the [Littleton page](/service-areas/littleton). When the house predates 1978, find out if the trim and walls hold lead before they are cut."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms, without the laundry",
+  "text": "The photo album shows tiled showers and clear glass from several homes, including two corner units with an angled door. None of the pictures has a washer in it, and the towns are not given."
+ },
+ "faqs": [
+  {
+   "q": "Is upstairs laundry risky?",
+   "a": "It carries more risk than a basement one. A pan, a leak shutoff and good hoses reduce it to a level most owners accept."
+  },
+  {
+   "q": "Can I put a washer in a half bath?",
+   "a": "Often, as the supply and drain are near. Check the width with the doors open and the trap size."
+  },
+  {
+   "q": "Will the old basement hookup stay?",
+   "a": "It can be capped or kept as a spare. Keep the valve reachable either way."
+  }
+ ],
+ "sources": "NOAA 1991-2020 normals; Census ACS 2020-24 (B25034); MA plumbing code; Town of Littleton, checked 2026-12-14.",
+ "derived": {}
+}

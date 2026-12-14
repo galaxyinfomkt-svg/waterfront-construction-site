@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "leominster",
+ "meta": "Painting Victorian-era houses in Leominster, MA: shingles, brackets and porches from the 1800s, color placement and lead-safe prep.",
+ "answer": "Leominster has a deep record of houses built when trim was cheap and carpenters used plenty of it. Waterfront Construction paints those as well as plainer ones, driving up from Northborough. Products and prep stages are set out on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "A lot of surface in a small space",
+   "paragraphs": [
+    "The state's historic inventory dates 206 Leominster entries to the 1800s. Its two most common style labels are Victorian Eclectic, with 54, and Queen Anne, with 50; Second Empire adds 23. These are houses where one wall can hold clapboard, cut shingles, a belt course, brackets and a turned porch.",
+    "Every change of material is a joint, and joints are where paint fails first. The end grain of a shingle or bracket drinks water, so it gets primer on the cut edge as well as the face. Flat tops on window hoods and water tables should be checked for a slope; where they hold a puddle, a coat of paint will not last."
+   ]
+  },
+  {
+   "heading": "Scraping by hand",
+   "paragraphs": [
+    "Round and carved parts cannot be run over with a disc sander. They are scraped with shaped tools, softened with a low-heat plate or an approved stripper, and washed. Open-flame burning is out of the question on lead paint, and so is dry machine sanding without a vacuum.",
+    "Leominster houses of this age should be assumed to carry lead until a test says otherwise. Paid work that breaks more than 20 square feet of old coating outdoors has to follow the Massachusetts lead regulation. Keep children, pets and vegetable beds away from the drop zone."
+   ]
+  },
+  {
+   "heading": "Deciding where the colors go",
+   "paragraphs": [
+    "Three tones are usually enough: body, trim and a darker accent on sash or brackets. Put the accent on parts that stand out from the wall, since picking out every bead makes a facade look busy. Sample boards propped on the shaded side tell more than a chip held in sunlight.",
+    "There is no local historic district on the state list for Leominster, so the palette should be the owner's decision. Painting is also one of the few jobs the city leaves off its permit list. More about Leominster is on the [city page](/service-areas/leominster)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the cut shingles be painted or stained?",
+   "a": "If they already carry paint, stay with paint. Stain soaks into bare wood and will not bond over an old film."
+  },
+  {
+   "q": "How do I know a bracket is rotten under the paint?",
+   "a": "Press it with a screwdriver near the top, where water enters. A firm tip that sinks in means the wood needs repair first."
+  },
+  {
+   "q": "Can the porch floor be done in the same paint?",
+   "a": "No. Floors need a porch enamel made for foot traffic, and a dry spell long enough for it to harden."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; City of Leominster residential permit page; 454 CMR 22.00.",
+ "derived": {}
+}

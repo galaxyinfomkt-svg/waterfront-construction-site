@@ -1,0 +1,48 @@
+{
+ "service": "exterior-painting",
+ "town": "sherborn",
+ "meta": "Exterior painting in Sherborn, MA: old clapboards and barns, catching paint chips near a private well, and lead-safe prep. Free written estimate.",
+ "answer": "When a Sherborn house is scraped, what falls off lands on ground that feeds a private well. That makes containment the first topic of an exterior paint job here, ahead of color. Waterfront Construction paints house exteriors in Sherborn, and the stages of a job are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Chips stay on the sheet",
+   "paragraphs": [
+    "Around a third of the town's homes, 35%, were built before 1960, when lead was a common ingredient of house paint. State lead-safe rules apply to a pre-1978 exterior once more than 20 square feet of coating will be disturbed, and prepping one weathered wall passes that quickly.",
+    "In practice that means plastic on the ground running well out from the foundation, weighted at the edges, with chips collected daily and no open-flame burning. Ask where the sheets go when the painters reach the wall nearest the wellhead, the vegetable garden and the play area. Pressure washing deserves a question too: it can drive water behind clapboards and scatter flakes far across the lawn. Hand washing with a soft brush is slower and keeps debris in one place."
+   ]
+  },
+  {
+   "heading": "Why paint fails on an old wall",
+   "paragraphs": [
+    "The inventory lists 199 Sherborn properties dated before 1900. Walls of that age have a long stack of coatings, and the bottom layer lets go first. New paint on top only adds weight. When flakes come off down to bare wood in patches bigger than a hand, spot priming will not hold and the wall needs stripping back.",
+    "Peeling that keeps coming back outside a bathroom or kitchen points to steam moving through the wall. Solve the venting first. Dark spots on the north side may be mildew, which wants a cleaner and drying time before primer."
+   ]
+  },
+  {
+   "heading": "Barns, sheds and fences",
+   "paragraphs": [
+    "Old farm parcels can have outbuildings whose rough boards were never primed. A penetrating stain suits that surface better than film paint, because it wears away instead of peeling. List each outbuilding on its own line so you can drop or delay one.",
+    "Painting requires no building permit. If the property lies in the Sherborn Center district, ask the Historic District Commission if a new color needs its review before buying paint, since we could not confirm the answer. The district is described on our [Sherborn page](/service-areas/sherborn)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "When is the right season?",
+   "a": "Late spring into early fall, with mild nights. Paint needs the surface above the label's minimum until it dries, and dew counts against you as much as cold."
+  },
+  {
+   "q": "Solid stain or paint on cedar?",
+   "a": "If it has been painted before, stay with paint. On bare or stained cedar, solid stain is easier to renew."
+  },
+  {
+   "q": "Should window putty be done at the same time?",
+   "a": "Yes. Loose putty lets water into the sash, and fresh paint over it fails in the same place."
+  }
+ ],
+ "sources": "Census ACS 2020-24; MACRIS dates; 454 CMR 22.00; Sherborn Board of Health and historic pages (search copies, 2026-12-14).",
+ "derived": {
+  "199": "59+140"
+ }
+}

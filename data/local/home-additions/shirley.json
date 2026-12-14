@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "shirley",
+ "meta": "Home additions in Shirley, MA: sewer or septic, the Sewer Commission's 45-day filing, historic district sightlines and matching the house.",
+ "answer": "The first question for an addition in Shirley is underground: does the house drain to a public sewer or to its own septic system? The answer picks which board you see. Waterfront Construction builds additions here, and the [home additions page](/services/home-additions) walks through design and construction.",
+ "sections": [
+  {
+   "heading": "If the house is on sewer",
+   "paragraphs": [
+    "Shirley's Sewer Commission, separate from the building office, controls every connection. Its rules, dated January 2021, bar anyone from tying into a public sewer or altering that tie without its written permit, and they ask for building sewer applications 45 days ahead of the planned installation. A new bathroom on the far side of the house may connect to the existing indoor drain and avoid that step. A new line out to the street will not.",
+    "Have the plumber check the depth of the drain before the floor height of the addition is fixed. Waste has to run downhill, and a slab poured too low forces a pump."
+   ]
+  },
+  {
+   "heading": "If it has a septic system",
+   "paragraphs": [
+    "Here the count that matters is bedrooms. Adding one sends the plan to the Board of Health under Title 5, and the existing tank and field may need enlarging. A family room, a sunroom or a larger kitchen normally does not raise the count, as long as it cannot pass for a bedroom on the drawing."
+   ]
+  },
+  {
+   "heading": "What can be seen from the road",
+   "paragraphs": [
+    "In the Shirley Center district, an addition that shows from a public way needs the commission's certificate. Set it to the rear, keep its ridge lower than the main roof and step the wall in at the joint so the original corner remains readable. Those moves also make good sense on an old house nobody regulates.",
+    "The structure is designed for a ground snow load of 60 psf. Shirley has followed the stretch energy code since 2012, which raises the target for windows, insulation and leakage testing. The addresses you will need are on our [Shirley page](/service-areas/shirley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Foundation to frame, in pictures",
+  "text": "In Needham, 28 miles southeast, we dug beside a colonial, poured the foundation and raised the posts and roof of a front porch. A porch has no plumbing, so the sewer side of an addition is not part of that record."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if I am on sewer?",
+   "a": "Look for a sewer charge among your town bills, or ask the Sewer Commission with your address."
+  },
+  {
+   "q": "Is a small in-law unit allowed?",
+   "a": "State law permits one accessory unit by right in single-family zones, with a cap of 900 square feet or half the main house. Sewer or septic approval still applies."
+  },
+  {
+   "q": "Does an older house with a stone foundation limit an addition?",
+   "a": "It shapes the joint. New concrete is placed beside the stone without undermining it, and the two are left free to settle separately."
+  }
+ ],
+ "sources": "Town of Shirley Sewer Use Rules, 2021; historic district bylaw; DOER code list; 780 CMR snow table.",
+ "derived": {}
+}

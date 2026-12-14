@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "wayland",
+ "meta": "Kitchen remodeling in Wayland, MA: dropped soffits, tight 1950s layouts, gas or induction, two gas companies and who files permits.",
+ "answer": "The soffit above the cabinets is the first thing to question in a midcentury Wayland kitchen. It may be empty, and it may be carrying the upstairs bath drain. Waterfront Construction remodels kitchens in Wayland; the stages of a project are laid out on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Looking inside the soffit",
+   "paragraphs": [
+    "Builders in the 1950s boxed in the space over wall cabinets to save on cabinetry. Cut a small inspection hole at each end before the new layout is drawn. If it is empty, it can go, and cabinets can run to the ceiling. If a pipe or duct runs through, that has to be rerouted or disguised, and the decision changes the cabinet order.",
+    "The same hole tells you about the ceiling. If the soffit was framed first, there may be no plaster above it, so removing it leaves a strip to patch across the whole room. Put that strip in the price."
+   ]
+  },
+  {
+   "heading": "A room drawn for one cook",
+   "paragraphs": [
+    "Kitchens of that age were sized for a range, a small refrigerator and a table in the corner. A modern refrigerator is deeper than the counters and wider than the old alcove. Measure the doorways it has to travel through as well as the place where it will stand.",
+    "An island needs clear floor on every side, and many of these rooms cannot give it. A peninsula, or a counter that runs through an opened doorway, can supply the same work surface. Where a closet or back hall adjoins, borrowing it often does more than taking down the dining room wall."
+   ]
+  },
+  {
+   "heading": "Cooking fuel and the permits that follow",
+   "paragraphs": [
+    "Gas heats a majority of Wayland homes, 3,168 of the 5,062 occupied, and the pipes belong to one of two companies depending on the street. Find the name on your bill before asking about a larger meter. A house heated by oil may have no gas service, and there an induction range avoids a propane tank in the yard.",
+    "Induction wants its own heavy circuit. On an older panel with every slot full, the electrician should run a load calculation first. A range hood, the dishwasher and counter outlets each add to the list.",
+    "Finishes and cabinets go in without a building permit. Structural changes need one, and the plumber, the gas fitter and the electrician file for their own parts. Where to send them is on the [Wayland page](/service-areas/wayland)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "White shaker cabinets in Mansfield",
+  "text": "One completed kitchen is in our gallery: white cabinets, a dark island with a waterfall side and a gray tile wall. It is 24 miles south of Wayland. The pictures are of the finished room, so the old soffits and pipes are not in them."
+ },
+ "faqs": [
+  {
+   "q": "Can the sink move to the window wall?",
+   "a": "Usually. The drain needs slope and a vent, and an outside wall needs the pipes kept on the warm side."
+  },
+  {
+   "q": "Is it worth saving plywood cabinets from 1960?",
+   "a": "If the boxes are square and dry, new doors and drawer hardware can work. They rarely fit today's appliances."
+  },
+  {
+   "q": "Does old flooring need testing?",
+   "a": "Sheet goods and tile from that period can contain asbestos. Test before sanding or scraping, and leave sound layers covered."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; Town of Wayland, checked 2026-12-14.",
+ "derived": {}
+}

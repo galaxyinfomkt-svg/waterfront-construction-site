@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "princeton",
+ "meta": "Decks in Princeton, MA: 50 psf ground snow, ledge under thin soil, septic setbacks and wide joist sizing for hill-town winters.",
+ "answer": "Snow is the heaviest guest a Princeton deck will ever hold. The state code lists 50 psf on the ground here, more than a summer crowd weighs on most days. Waterfront Construction builds decks in town to carry it, and the [deck page](/services/decks) describes boards, rails and stairs.",
+ "sections": [
+  {
+   "heading": "Size the frame for February",
+   "paragraphs": [
+    "A drift against the house can pile twice as deep as the snow in the yard, and a wet March fall weighs far more than powder. That is why the load on the drawing matters more than the species of the boards. Ask to see the figure written on the plan beside the joist size and the beam span.",
+    "Closer joists also suit composite boards, which soften in sun and need more support. Solid skirting looks tidy but holds damp under the frame, so leave openings on two sides."
+   ]
+  },
+  {
+   "heading": "When the shovel hits rock",
+   "paragraphs": [
+    "Ground near a mountain is uneven, and a post hole can stop at stone well above frost depth. Dig test holes with a bar before the layout is fixed. A thin loose slab can be broken out. Solid ledge is a fine thing to stand on, provided the post base is anchored into drilled holes and the inspector has approved that detail.",
+    "Boulders are the in-between case. One that could shift with frost is not a footing. Move the post, or cantilever the beam a little further if the numbers allow."
+   ]
+  },
+  {
+   "heading": "Where the septic system lies",
+   "paragraphs": [
+    "Wells and leaching fields occupy part of the yard on lots without public utilities, and the Planning Board itself calls them hard to site in this town. Footings and machines must stay off the tank, the pipes and the field. Find the as-built sketch at the Board of Health before choosing a corner of the house.",
+    "A building permit is required for an attached deck, and wetlands within 100 feet may bring in the Conservation Commission. Contacts are gathered on our [Princeton page](/service-areas/princeton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "One of our decks on film",
+  "text": "A 52-second clip on our site walks around a finished deck with treated rails, gray boards, white risers and lattice below. The town is not named and no snow is in sight. Use it to judge railing and stair work."
+ },
+ "faqs": [
+  {
+   "q": "Should I shovel the deck?",
+   "a": "After a heavy storm, yes, with a plastic blade and along the boards. Keep metal edges and rock salt off composite."
+  },
+  {
+   "q": "Can the deck be freestanding?",
+   "a": "It can. Posts on both sides avoid bolting to an old or stone-backed wall, at the price of more footings."
+  },
+  {
+   "q": "Do I need stairs to grade?",
+   "a": "Plan at least one set, placed where roof snow does not land, so the door stays usable as an exit."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); Princeton Planning Board minutes 2025 (search copy); 310 CMR 10.02.",
+ "derived": {}
+}

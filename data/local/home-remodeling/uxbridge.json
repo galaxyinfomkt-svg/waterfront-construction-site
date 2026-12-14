@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "uxbridge",
+ "meta": "Home remodeling in Uxbridge, MA: two- to four-family houses, joining or separating units, fire barriers, mill-era layouts and permits.",
+ "answer": "There are 990 homes in two- to four-family buildings in Uxbridge, many owners of which face the same question: keep the units, join two, or rework one. Waterfront Construction remodels multi-unit and single houses in town, and the [home remodeling page](/services/home-remodeling) sets out how a project runs.",
+ "sections": [
+  {
+   "heading": "Joining two flats into one home",
+   "paragraphs": [
+    "Going from two units to one sounds like simple subtraction. The second kitchen comes out, its gas and water are capped at the source, one meter is closed and an inside stair replaces the shared hall. Do it under a building permit that states the new number of units, or the assessor and a later buyer will see a mismatch.",
+    "Think before giving up the legal second unit. Under many zoning rules a use that has lapsed cannot simply be revived. Ask the town in writing how Uxbridge treats that."
+   ]
+  },
+  {
+   "heading": "Keeping them separate, and safer",
+   "paragraphs": [
+    "When ceilings and walls between units are open, close them to fire and noise at the same time. That means the right layers of drywall, sealed holes around every pipe, and doors to the hall that shut on their own. Alarm wiring should be brought up to the current rule for the building's size.",
+    "Each household must keep a way out during construction. Work on one stair at a time and leave the hall lit."
+   ]
+  },
+  {
+   "heading": "Rooms laid out for mill families",
+   "paragraphs": [
+    "Workers' houses from the mill period may have small square rooms in a row, each opening into the next, with a chimney in the center. Widening one doorway in line with the windows gives light to the whole depth without taking a wall. If the chimney no longer serves anything, removing it from the roof down can free a closet or a bath on every floor.",
+    "Lead rules apply to demolition of painted parts in pre-1978 buildings, with tenants at home or not. The town's Building Department accepts trade permits through one online system, introduced in June 2026 and linked on our [Uxbridge page](/service-areas/uxbridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can tenants stay while a unit is joined?",
+   "a": "Only those in units you are not touching, with water and exits maintained. Read the lease and state notice rules first."
+  },
+  {
+   "q": "Do I need separate heating for each unit?",
+   "a": "It makes billing simple. Shared boilers are legal, but then the owner normally pays for heat."
+  },
+  {
+   "q": "Is a finished attic another unit?",
+   "a": "No. Extra rooms may be fine; a third kitchen needs zoning approval and a second exit."
+  }
+ ],
+ "sources": "ACS B25024; Uxbridge Building Department page (search copy); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "990": "457+533"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "rutland",
+ "meta": "Kitchen remodeling in Rutland, MA: 1990s oak kitchens, no gas main, propane or induction, pantry space and permits at 246 Main Street.",
+ "answer": "No gas utility is mapped for Rutland, so a new range here runs on electricity or on a propane tank in the yard. Waterfront Construction remodels kitchens in Rutland, and that choice is a sensible place to begin. Cabinet construction, counters and the order of work are discussed on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Tank or breaker",
+   "paragraphs": [
+    "Bottled gas already heats 408 occupied homes in town. If yours is one, adding a range may take only a longer line, installed by a gas fitter with a state license. If not, the dealer has to set a tank at a legal distance from doors and windows, and someone must keep the path to it clear of snow.",
+    "Induction skips all that. It needs a large circuit, pans a magnet sticks to and a plan for storms. When the power fails on the hill, a propane burner can often be lit with a match and an induction top cannot. Households with a generator should check that it can carry the load."
+   ]
+  },
+  {
+   "heading": "The builder's kitchen",
+   "paragraphs": [
+    "Half the town's houses were built after 1990, a period that favored an open kitchen already joined to a family room. Walls are seldom the complaint. The usual faults are a short peninsula that blocks traffic, a corner cabinet nobody can reach into, a microwave doubling as the only vent and one ceiling light.",
+    "These can be solved without moving structure. Swap the peninsula for an island with clear space all around. Use drawers in place of base cabinets with doors. Put the fan on a duct that goes outdoors. Add task lights under the wall units. Cabinets, counters and flooring alone do not need a building permit, though new circuits and a relocated sink bring in the electrician and the plumber."
+   ]
+  },
+  {
+   "heading": "Storage for a hill town",
+   "paragraphs": [
+    "Fewer trips to the store matter when the roads are white. A full-height pantry, a spot for a second freezer and a bench by the side door earn their space. If the mudroom and laundry sit beside the kitchen, plan all three rooms together so the floor runs through.",
+    "Homes on a private well should have the water tested before choosing a faucet finish or a filter. The building office and the town's water sources are described on the [Rutland page](/service-areas/rutland)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Island, pendants and backsplash",
+  "text": "The kitchen on our projects page is 44 miles off in Mansfield: white cabinets, a dark island with a waterfall side, gray tile and three pendant lights. The photos are of the finished room, and do not say how it was heated or vented."
+ },
+ "faqs": [
+  {
+   "q": "Can old oak cabinets be kept?",
+   "a": "If the boxes are solid, new doors or paint will change the look. Open grain needs filling for a smooth finish."
+  },
+  {
+   "q": "Will stone counters need a stronger floor?",
+   "a": "Standard slabs on base cabinets rarely do. A very large island should have the joists checked."
+  },
+  {
+   "q": "How much room goes around an island?",
+   "a": "Enough to open the dishwasher and still pass. Tape it on the floor and live with it for a few days."
+  }
+ ],
+ "sources": "MassGIS utility layers; Census ACS 2020-24 (B25034, B25040); 248 CMR; Rutland Master Plan 2023."
+}

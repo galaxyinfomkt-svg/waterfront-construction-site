@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "paxton",
+ "meta": "Additions in Paxton, MA: garage and mudroom wings, rooms above a garage, septic clearances, snow drift and the base energy code.",
+ "answer": "A Paxton winter makes a strong case for a garage, a mudroom and a short indoor walk between them. Waterfront Construction builds that sort of wing as well as bedrooms and porches; the general process is on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Place it around what is buried",
+   "paragraphs": [
+    "Before sketching, find out what lies under the lawn. A house with a private septic system has a tank, a distribution box and a leaching field, plus a reserve area on many plans, and a foundation has to keep its distance from each. A well has clearances too. The Board of Health file for the address should hold the as-built drawing.",
+    "A garage or mudroom adds no bedroom, so it normally leaves the design flow alone. A room over the garage is another matter. If it can be read as a bedroom, Paxton's sanitary inspector will want to look at the system before the building permit moves."
+   ]
+  },
+  {
+   "heading": "The joint with the old house",
+   "paragraphs": [
+    "The new slab, the old floor and the driveway seldom line up by themselves. Decide the garage floor height first, then the number of steps inside, then the grade outside. Pouring new footings beside an old foundation also means digging no deeper than its base, or supporting it.",
+    "Snow complicates the roof. The table for Paxton gives 50 psf on the ground. A lower roof against a taller wall collects the drift from above, so the rafters nearest the house are sized for more than that."
+   ]
+  },
+  {
+   "heading": "Heat, or no heat",
+   "paragraphs": [
+    "An unheated garage and a heated mudroom are treated differently. The wall and ceiling between them need insulation, an air seal and gypsum board as a fire separation. A bedroom above needs its floor insulated with particular care, or it will be the coldest room in the house.",
+    "Paxton is among the Massachusetts towns still on the base energy code, not the stretch version, as of the state's November 2026 list. Have the designer confirm that on the day of filing. Office addresses are on the [Paxton page](/service-areas/paxton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the ground up",
+  "text": "At a Needham colonial, 36 miles east, we excavated along the front wall, poured a foundation and framed a covered porch. It shows new footings meeting an old house. It includes no garage and no heated room."
+ },
+ "faqs": [
+  {
+   "q": "Can the space over the garage be an apartment?",
+   "a": "Possibly. State law allows one accessory unit by right in single-family zones, up to 900 square feet or half the main house. Septic capacity still has to support it."
+  },
+  {
+   "q": "How far from the lot line must a garage be?",
+   "a": "That is set by the zoning district. Ask the Building Department for your lot's setbacks before drawing."
+  },
+  {
+   "q": "Will a breezeway count as an addition?",
+   "a": "If it has a foundation, a roof and a tie to the house, plan on a building permit."
+  }
+ ],
+ "sources": "780 CMR snow table; DOER code list 2026-11-03; Town of Paxton Board of Health page; 310 CMR 15.000.",
+ "derived": {}
+}

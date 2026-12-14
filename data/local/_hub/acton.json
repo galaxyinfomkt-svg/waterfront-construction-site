@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "acton",
+ "meta": "Waterfront Construction in Acton, MA: three village historic districts, condos and postwar splits, town sewer in one area, permits in OpenGov.",
+ "answer": "Acton is three old villages with a large postwar suburb built around them, and 9,575 homes that range from Greek Revival houses to big condominium buildings. Waterfront Construction serves the town from Northborough, 16 miles to the southwest. Which rules apply to a project depends a good deal on the street and on the type of building.",
+ "sections": [
+  {
+   "heading": "Three village centers",
+   "paragraphs": [
+    "Acton Centre, South Acton and West Acton each have a local historic district. For a property inside one, the Historic District Commission comes first: other town offices, the Building Division among them, wait for its certificate before they approve anything. There are two kinds. Appropriateness is for real exterior changes, and Non-Applicability is for work the commission does not need to judge, such as ordinary upkeep.",
+    "The commission suggests getting in touch ahead of any outside work, at 978-929-6633 or hdc@acton-ma.gov. The state's inventory for the whole town runs to 822 entries. Colonial Revival leads with 112, followed by Greek Revival with 105 and Italianate with 100."
+   ]
+  },
+  {
+   "heading": "The suburb and the condominiums",
+   "paragraphs": [
+    "Half the housing was built in the 1950s, 1960s and 1970s. The middle year for the whole town is 1974. Alongside 6,061 detached houses, the Census finds 790 attached homes and 2,254 units in buildings of five or more.",
+    "That last group changes who has to say yes. A unit owner controls paint, cabinets and floors. Windows, siding, decks and anything that passes through a shared wall usually belong to the association, and its approval letter should be in hand before a permit application goes in. Renters live in 25% of occupied homes, so a landlord's calendar can matter as well."
+   ]
+  },
+  {
+   "heading": "Sewer for some, septic for others",
+   "paragraphs": [
+    "Town sewer reaches only the Middle Fort Pond Brook area, which has its own treatment plant. A house there with a failed septic system has to connect. Everywhere else, find out what serves the property before you plan a bedroom or an extra bath. When a house does connect, the old system is inspected and taken out of service.",
+    "Electricity comes from Eversource and gas from National Grid, which heats 52% of occupied homes."
+   ]
+  },
+  {
+   "heading": "Where permits go",
+   "paragraphs": [
+    "Applications are filed online in OpenGov, using a free account. The Building Division is at Town Hall, 472 Main Street. Acton applies the specialized energy code, the strictest of the state's three levels, to new construction since 2024."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest photographed job",
+  "text": "No Acton address appears in our case studies yet. Needham, 17 miles southeast, is the closest, with a front porch addition. The Lynnfield exterior and the Salem, NH, pool deck are 20 and 24 miles out."
+ },
+ "faqs": [
+  {
+   "q": "Which neighboring towns do you serve?",
+   "a": "Maynard, Concord, Littleton, Boxborough, Stow, Carlisle, Westford and Sudbury."
+  },
+  {
+   "q": "Is every old house in Acton in a historic district?",
+   "a": "No. The inventory is a survey, and the three districts are mapped areas. Give the commission your address and it can tell you."
+  },
+  {
+   "q": "What should a condo owner send with a request?",
+   "a": "The unit number, photos, and the association's rules on renovation, so the estimate includes what they require."
+  }
+ ],
+ "sources": "Census ACS 2020-24; MACRIS; Town of Acton building, historic district and sewer pages (search copies, 2026-12-14); Mass. DOER; MassGIS.",
+ "derived": {
+  "25": "100-75"
+ }
+}

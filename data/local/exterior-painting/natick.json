@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "natick",
+ "meta": "Exterior painting in Natick, MA: multi-color Victorian schemes, porches, mansards, three local historic districts and lead-safe prep.",
+ "answer": "Victorian Eclectic, Colonial Revival and Queen Anne houses fill much of Natick's historic inventory, and each was designed to be painted differently. Waterfront Construction paints exteriors in Natick, with preparation steps described on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "How many colors does the house need?",
+   "paragraphs": [
+    "A Queen Anne front has several surfaces on purpose: clapboard below, patterned shingles above, brackets, spindles and panels. Three or four tones separate them. A Colonial Revival facade was meant to be quiet, and two colors with a darker door suit it. Count the surfaces first, then the colors.",
+    "Put the lightest shade where the light should catch, usually the projecting trim, and the deepest on sash or doors. Every extra color adds cutting-in by brush, which is what an owner is really paying for. An honest estimate lists body, trim, accent and sash as separate lines, so that you can drop one without redoing the math."
+   ]
+  },
+  {
+   "heading": "Porches, where paint fails first",
+   "paragraphs": [
+    "Rain lands on the rail, sits on the floor and wicks into the ends of the balusters. Prime end grain before assembly, or brush primer into the joint if it cannot be taken apart. Porch floors need a coating made to be walked on, and a slope that sheds water.",
+    "Ceilings under the porch roof hold paint for a long time. If one is peeling, suspect the roof above it. On a mansard, the painted cornice and dormer cheeks are reached over slate, so access has to be planned with ladders or staging that does not stand on the roof."
+   ]
+  },
+  {
+   "heading": "Districts and lead",
+   "paragraphs": [
+    "The John Eliot, Henry Wilson and Clark Houses districts are local ones with a commission. We could not confirm if it has a say over paint color, so write to it with your address before buying gallons. National Register listing alone, as around Natick Center, does not bring color review.",
+    "Nothing in the state building code asks for a permit to paint. Lead is the rule that counts: 45% of homes in town were built before 1960, and disturbing over 20 square feet of old paint outdoors brings containment and cleanup duties. More about the districts is on our [Natick page](/service-areas/natick)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can vinyl shutters be painted to match?",
+   "a": "Yes, with a bonding paint made for plastic, in a shade no darker than the maker allows."
+  },
+  {
+   "q": "How can I find the original colors?",
+   "a": "Scrape a small crater with fine sandpaper in a sheltered spot and read the rings, after testing for lead."
+  },
+  {
+   "q": "Is it worth painting only the front?",
+   "a": "Sun and rain wear sides unevenly, so a rotation by elevation makes sense. Keep the color formula on file."
+  }
+ ],
+ "sources": "MACRIS styles and districts via MassGIS; ACS B25034; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

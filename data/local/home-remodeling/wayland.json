@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "wayland",
+ "meta": "Home remodeling in Wayland, MA: home offices and the closet rule, breezeways and dens, old floor tile, walls and permits. Free estimate.",
+ "answer": "People remodel to make an older plan do things it was never asked to do: hold two desks, host a grandparent, let the cook see the yard. Waterfront Construction handles this kind of interior change in Wayland from Northborough. Scope and sequence are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "An office the Board of Health will call an office",
+   "paragraphs": [
+    "Turning a den, dining room or basement corner into a workroom sounds harmless, and on septic it can still raise a question. Wayland presumes that a room which fits the state's bedroom definition and has a closet is a bedroom. Leave the closet out, label the plan honestly and ask the Board early.",
+    "The reverse also catches people. A house listed with four bedrooms may have a septic permit for three. Pull that record before you build the layout around a number in a sales listing.",
+    "For the desk itself, plan wiring and quiet. A dedicated circuit, a data line in the wall and insulation in the partition cost little while the studs are bare."
+   ]
+  },
+  {
+   "heading": "Reclaiming the breezeway",
+   "paragraphs": [
+    "Houses from the 1950s and 1960s may have a roofed passage between kitchen and garage. Enclosing it makes a fine mudroom or laundry, but the slab often sits low, thin and uninsulated, and the roof was framed for shade. Dig a test hole beside it to see whether the footing goes below frost. If it does not, treat the job as a small addition and price it that way.",
+    "Where the slab is sound, build the floor up with insulation between sleepers so it meets the kitchen level. That also clears the step."
+   ]
+  },
+  {
+   "heading": "Old finishes, new walls",
+   "paragraphs": [
+    "Square floor tiles from those years, with the black adhesive under them, often contain asbestos. So can pipe wrap on an old boiler. Have suspect material sampled before demolition is scheduled, as a positive test changes both the method and the order of work.",
+    "To join two rooms, trace what the wall holds up. In a Cape or ranch, the center wall commonly takes the ceiling joists from both sides. Altering it needs a building permit and a beam sized by someone who will put their name on it.",
+    "With 69% of Wayland homes built before 1980, most projects of this kind also touch old paint, which brings in lead-safe handling for pre-1978 rooms. The town office is on the [Wayland page](/service-areas/wayland)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the basement hold a bedroom?",
+   "a": "It needs an escape window or door, enough ceiling height and, on septic, health approval for one more bedroom."
+  },
+  {
+   "q": "Is open plan always worth it?",
+   "a": "No. A wide cased opening often gives the view you want, keeps wall space for furniture and costs less."
+  },
+  {
+   "q": "What gets decided first?",
+   "a": "Whatever takes longest to arrive or to approve. With a septic system that may be the health review, then windows and cabinets."
+  }
+ ],
+ "sources": "Wayland Board of Health guide, checked 2026-12-14; Census ACS 2020-24 (B25034); IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

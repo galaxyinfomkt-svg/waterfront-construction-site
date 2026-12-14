@@ -1,0 +1,54 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "paxton",
+ "meta": "Kitchen remodeling in Paxton, MA, off the utility gas map: induction or propane, panel capacity, hood make-up air and the permits involved.",
+ "answer": "The state utility map shows no gas company serving Paxton, so a kitchen here usually starts with a choice between electricity and a propane tank. Waterfront Construction remodels kitchens in town and settles that point first, since it shapes the wiring, the hood and one wall of cabinets. Storage and layout ideas are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Electric cooking on a town-owned grid",
+   "paragraphs": [
+    "Paxton has its own electric company, the Municipal Light Department. If a new kitchen needs a larger service, the meter side of that work is arranged with the department and the panel side with a licensed electrician. Ask both early. Any rebate on induction equipment would also come from that office, so put the question to them directly instead of relying on statewide ads.",
+    "Induction heats the pan and leaves the room cooler than flame does. It does need a heavy circuit and a pan with a magnetic base. If the range sits on an island, the cable comes up through the floor, which is far easier over an unfinished basement than over a finished one."
+   ]
+  },
+  {
+   "heading": "Propane as the other road",
+   "paragraphs": [
+    "Bottled gas already heats 12% of occupied homes in town. A house with a tank may only need a branch line, run by a licensed gas fitter under a permit. Without one, figure in a place for the cylinder outdoors, away from windows and openings, and a path the delivery driver can reach in snow."
+   ]
+  },
+  {
+   "heading": "Big hoods need air",
+   "paragraphs": [
+    "A strong exhaust hood pulls air out, and the same amount has to come in from somewhere. In a tight house it may come down the flue of an oil boiler, bringing combustion gases along. Above a certain fan size the code asks for make-up air. A moderate, well-shaped hood mounted at the right height often does the job without it."
+   ]
+  },
+  {
+   "heading": "Walls and finishes",
+   "paragraphs": [
+    "Cabinets, counters and tile alone do not call for a building permit. Opening the room to the next one does, and so does shifting a window. With a typical Paxton house dating from 1967, have the old floor covering checked for asbestos before anybody pulls it up. Permit contacts are on our [Paxton page](/service-areas/paxton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One finished kitchen",
+  "text": "Our photographed kitchen is in Mansfield, 41 miles southeast. Look at it for cabinet style, the waterfall island and lighting. How it cooks, by gas or by wire, is not something the photos settle."
+ },
+ "faqs": [
+  {
+   "q": "Will an induction range work in a power cut?",
+   "a": "No, and neither will the igniter or hood on many gas ranges. A generator circuit for the kitchen can be planned now."
+  },
+  {
+   "q": "Can an oil boiler stay if I go electric in the kitchen?",
+   "a": "Yes. Heating and cooking are separate systems."
+  },
+  {
+   "q": "Where does the microwave go if the hood is ducted?",
+   "a": "A drawer unit, a shelf in the pantry or a wall cabinet at elbow height all work."
+  }
+ ],
+ "sources": "MassGIS utility layers; ACS B25040 and B25035; state plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

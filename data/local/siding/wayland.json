@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "wayland",
+ "meta": "Siding in Wayland, MA for 1950s and 1960s houses: garrison overhangs, board sheathing, cedar or fiber cement, 119 mph design wind. Free estimate.",
+ "answer": "A good share of Wayland was framed in the 1950s and 1960s, 35% of all homes by Census count. Waterfront Construction re-sides houses in Wayland, and walls of that age have a few habits of their own, described here; the materials themselves are compared on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "The overhang on a garrison colonial",
+   "paragraphs": [
+    "Many colonials of those decades push the second floor out over the first by a foot or so. It looks like trim, yet it is a cantilevered floor, with joist ends and a soffit hanging in the weather. Cold air gets into that pocket, and rain running off the upper wall drips from its lower edge.",
+    "A re-side is the one chance to fix it cheaply. Have the soffit opened in one or two spots, the joist bays packed and air-sealed, and a metal drip edge set where the upper wall ends. Without the drip edge, water curls under and stains the new siding below it."
+   ]
+  },
+  {
+   "heading": "Boards under the shingles",
+   "paragraphs": [
+    "Before plywood took over, carpenters sheathed walls with planks, often laid on a diagonal, and covered them in felt or rosin paper. Planks hold nails well where the nail finds wood. They hold nothing where it finds a gap. Long vinyl panels and fiber cement therefore need to be fastened into studs, and the studs have to be marked before the first course.",
+    "Old paper turns brittle and tears as the shingles come off. Plan on new house wrap over the whole wall, lapped shingle-fashion and taped to the window flanges or trim.",
+    "The garage wall is often a special case. Some midcentury garages were left without sheathing, so look there for bare studs behind the cladding."
+   ]
+  },
+  {
+   "heading": "Choosing what goes back on",
+   "paragraphs": [
+    "White cedar shingles suit these houses and can be left to gray. Fiber cement gives a crisp painted line and stands up to woodpeckers. Vinyl needs the least upkeep and moves the most with temperature. Whichever you pick, match its tested wind rating against 119 mph, the design speed the state code assigns to Wayland.",
+    "Streets inside a local historic district are a different conversation, since swapping wood for another material is a visible change the Commission reviews. The [Wayland page](/service-areas/wayland) explains where that applies. Everywhere else in town the choice rests with you, and a building permit covers the work."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Wrap, windows and white siding in Lynnfield",
+  "text": "These photos show the sequence on a real wall: wrap on the second floor, windows in, then white siding. The house is 20 miles northeast of Wayland, and an addition went up at the same time."
+ },
+ "faqs": [
+  {
+   "q": "Do shingles have to come off before vinyl goes on?",
+   "a": "They should. A flat, dry wall lets you see rot and flash the windows correctly, and the trim keeps its depth."
+  },
+  {
+   "q": "How can I tell cedar from asbestos-cement shingles?",
+   "a": "Asbestos-cement is hard, gray and brittle, with a wavy edge and nail holes near the bottom. Have a lab test it before anyone breaks a piece."
+  },
+  {
+   "q": "Is lead paint a concern on a 1950s house?",
+   "a": "Assume so until tested. Scraping or tearing off more than 20 square feet of painted exterior puts the job under the state's lead-safe rules."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 780 CMR Table 301.2(2); Wayland HDC rules, checked 2026-12-14; 454 CMR 22.00.",
+ "derived": {
+  "35": "20+15"
+ }
+}

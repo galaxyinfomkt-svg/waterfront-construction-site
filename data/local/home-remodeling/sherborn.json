@@ -1,0 +1,52 @@
+{
+ "service": "home-remodeling",
+ "town": "sherborn",
+ "meta": "Home remodeling in Sherborn, MA: rework a 1950s to 1970s house, check the basement for damp and the bedroom count for septic. Free estimate.",
+ "answer": "Just over half of Sherborn's homes, 52%, date from the 1950s, 1960s and 1970s. Their rooms were arranged for another way of living. Waterfront Construction changes layouts in Sherborn without adding to the footprint, and the steps of a whole-house project are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Read the house from the basement up",
+   "paragraphs": [
+    "Stand in the basement and look at the main beam. The walls upstairs that sit over it are likely carrying load, and walls that run the same way as the joists often are not. Follow the pipes and ducts too, since a wall that holds up nothing may still hide the only route for a bathroom drain.",
+    "When a bearing wall goes, its replacement is a system: beam, posts, and footings under the posts. A flush beam hidden in the ceiling looks cleaner and takes more labor than one that drops below it. Have an engineer size it and put the drawing with the permit application."
+   ]
+  },
+  {
+   "heading": "A drier lower level",
+   "paragraphs": [
+    "A house with its own well and septic depends on the ground to take water away. After a wet spring, look for white powder on the block, rust on the feet of the furnace and a tide line on stored boxes. Regrading, gutters and downspouts that discharge well away from the wall come before any studs.",
+    "If the furnace burns oil, note where the tank and its line run. An older tank on legs should be inspected before a finished wall boxes it in, and the room must leave space to service both. An unused tank gets removed by a trade that does that work, with paperwork to show for it."
+   ]
+  },
+  {
+   "heading": "Be careful what you call a bedroom",
+   "paragraphs": [
+    "Dividing one large room into two, or finishing a lower-level space with a closet, can raise the bedroom count that the septic design was based on. The Board of Health is the place to ask. A study with a wide cased opening and no door reads differently from a room with both.",
+    "Any sleeping room below grade needs an escape window. Wall changes call for a building permit, and wiring and pipes are filed for by their own trades, all through the town portal. Our [Sherborn page](/service-areas/sherborn) covers well rules and the historic center."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "The broadest job we have photographed",
+  "text": "No interior layout change has a page of its own in our case studies. The Lynnfield job covers the most ground: framing, windows, porch and siding on one address, 26 miles northeast. It is not a layout remodel, so judge only the framing from it."
+ },
+ "faqs": [
+  {
+   "q": "Is an open plan always the better choice?",
+   "a": "No. Sound and cooking smells travel. A wide doorway or a half wall can give light and still leave a room to close."
+  },
+  {
+   "q": "Can two small bathrooms become one?",
+   "a": "Yes, and the septic design does not mind. Keep at least one toilet working while the other is torn out."
+  },
+  {
+   "q": "Should windows be done in the same project?",
+   "a": "If walls are being opened anyway, yes. The trim and paint around them get done one time."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Title 5; IRC R310; Sherborn building and health pages (search copies, 2026-12-14).",
+ "derived": {
+  "52": "14+18+20"
+ }
+}

@@ -178,7 +178,7 @@
    "pctBuiltBefore1980": 45,
    "pctOwnerOccupied": 86,
    "pctSingleFamily": 79,
-   "pctIn2to4FamilyBuildings": 5,
+   "pctIn2to4FamilyBuildings": 3,
    "pctByDecade": {
     "pre1940": 16,
     "1940s": 1,
@@ -298,6 +298,7 @@
  "_allowedNumbers": [
   "1",
   "2",
+  "3",
   "4",
   "5",
   "6",

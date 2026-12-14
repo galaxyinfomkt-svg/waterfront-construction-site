@@ -1,0 +1,54 @@
+{
+ "service": "door-installation",
+ "town": "ayer",
+ "meta": "Door installation in Ayer, MA: apartment and hallway doors, cellar bulkheads, old openings with transoms, thresholds in snow. Free estimate.",
+ "answer": "An older two-family can have a street door, two apartment doors, a back porch door and a steel hatch to the cellar. Waterfront Construction fits doors in Ayer for owner-occupied houses and rental buildings. Entry and patio styles are shown on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Doors inside a shared entry",
+   "paragraphs": [
+    "The street door keeps out weather and strangers. The apartment doors behind it have another duty, slowing smoke and fire between homes, and they must shut and latch without help. If yours is a thin panel slab with a gap you can slide a magazine under, replace the frame along with it, since a rated door in a loose frame does nothing.",
+    "Ask the building office what rating your building needs before buying. With 777 Ayer homes in buildings of two to four units, the question is a fair one.",
+    "Locks deserve a rule of their own: people must be able to get out without a key. A double-cylinder deadbolt beside the glass looks safer than it is."
+   ]
+  },
+  {
+   "heading": "The cellar hatch",
+   "paragraphs": [
+    "Steel bulkhead doors rust at the hinge side first, then leak onto the steps and into the cellar. Scrape the base and look at the concrete it is bolted to. If the top of the wall has crumbled, new steel on it will leak within a season or two, so repair the masonry first.",
+    "The vertical door at the foot of those steps is where the heat gets out. An insulated exterior slab with a sweep, set in a treated frame, does more for a cold first floor than most owners expect."
+   ]
+  },
+  {
+   "heading": "Old openings, new units",
+   "paragraphs": [
+    "A house from the early 1900s may have a wide front door under a transom, with narrow glass to one side. Stock units are smaller. You can order the size, rebuild the opening to take a standard door, or repair what is there and add weatherstripping. Filling a transom with plywood is the choice people regret.",
+    "Northern Massachusetts winters bring snow against the stoop. Keep a small step down from the sill to the landing, flash under it, and pitch the landing away.",
+    "Permits for a like-for-like door are decided by the local official, so ask; a changed opening needs one. See the [Ayer page](/service-areas/ayer) for the office. Where the old paint dates from before 1978, the lead rules depend on how much of it the work disturbs."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Entry work in our gallery",
+  "text": "A Lynnfield exterior project, 28 miles away, includes new doors and a front porch. There is no hallway door or bulkhead in those photos, and the building is not a multi-family."
+ },
+ "faqs": [
+  {
+   "q": "Can I put a smart lock on a tenant's door?",
+   "a": "Yes, if it opens by hand from inside at all times and still works when the battery dies. Keep a keyed backup."
+  },
+  {
+   "q": "My back porch door is out of square. Trim it or replace it?",
+   "a": "Find out why first. A porch that has dropped pulls the frame with it, and a new door will bind too."
+  },
+  {
+   "q": "Is steel acceptable for an old house front?",
+   "a": "It is sturdy and takes paint. Dents show, though, and the raised panels are shallower than on wood or fiberglass."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Town of Ayer Building Dept., checked 2026-12-14; 780 CMR; 454 CMR 22.00.",
+ "derived": {
+  "777": "368+409"
+ }
+}

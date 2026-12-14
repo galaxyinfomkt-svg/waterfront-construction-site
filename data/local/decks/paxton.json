@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "paxton",
+ "meta": "Deck building in Paxton, MA: the town's own deck page and the DCA 6 guide, frost, guard posts and stairs an inspector will check.",
+ "answer": "Paxton gives decks a page of their own on the town website. The Building Department points owners of single-level wood decks to a national framing guide called DCA 6, so anyone can check a plan against it. Waterfront Construction builds decks in Paxton too, with board and rail choices on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Using the guide before you sign",
+   "paragraphs": [
+    "DCA 6 is a set of tables and drawings. Pick a joist size, spacing and lumber species and it gives the longest allowed span; pick a deck size and it gives the footing. Bring those pages to the estimate meeting. If a proposal shows longer spans or fewer posts than the table, ask why.",
+    "The guide covers a common case. Roofs, hot tubs, second levels and odd shapes go beyond it and may need an engineer. The town's page refers to earlier code editions as well, so confirm with the department which edition applies now."
+   ]
+  },
+  {
+   "heading": "The connections that get looked at",
+   "paragraphs": [
+    "Guards fail at the post. A notched post with two screws at the rim can fold outward under a leaning crowd, which is why current details use through-bolts and metal tension hardware tied back into the joists. Stairs come next: even risers, a graspable rail and stringers that land on something solid.",
+    "Then the house side. Lateral connectors tie the deck to the floor framing inside, and a ledger should never be fastened through siding or into a cantilevered floor without a special design. On a cantilever, a freestanding deck with its own row of posts is the cleaner answer."
+   ]
+  },
+  {
+   "heading": "Winters on a hill",
+   "paragraphs": [
+    "Paxton records frost on roughly 125 nights a year, with a spread from 102 to 146. Footings go below the frost depth the building official uses, and the hole should be wider at the bottom than at the top so ice cannot grip and lift the concrete.",
+    "Attached decks need a permit, which the town takes online. If there is a brook, pond edge or wet meadow within 100 feet, let the Conservation Commission say whether the wetlands act applies. Contacts are on our [Paxton page](/service-areas/paxton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck on video",
+  "text": "One of our own decks appears in a 52-second clip: treated railings, gray boards, steps with white risers and lattice around the base. We have not published the location, and the footings are already buried."
+ },
+ "faqs": [
+  {
+   "q": "Does a low platform need a permit too?",
+   "a": "Attached to the house, yes. For a small freestanding platform near the ground, ask the department, since the answer depends on height and size."
+  },
+  {
+   "q": "How should snow come off the deck?",
+   "a": "With a plastic shovel pushed along the boards. Metal edges and rock salt scar wood and composite alike."
+  },
+  {
+   "q": "My old deck has no metal connectors. Replace it all?",
+   "a": "Have it inspected first. Sound framing can often be upgraded with bolts and tension ties."
+  }
+ ],
+ "sources": "Town of Paxton deck construction page; NOAA frost normals 1991-2020; 310 CMR 10.02.",
+ "derived": {}
+}

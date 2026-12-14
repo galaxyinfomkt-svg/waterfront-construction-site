@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "acton",
+ "meta": "Bathroom remodeling in Acton, MA: add a lower-level bath in a raised ranch, stacked condo baths, pumps, venting and permits. Free estimate.",
+ "answer": "The lower level of an Acton raised ranch is an obvious place for a second full bath, and the drain is the hard part. Waterfront Construction remodels bathrooms in Acton and adds new ones where the plumbing allows. Shower types and tile options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A bath below the main drain",
+   "paragraphs": [
+    "Find where the house drain leaves through the foundation. If it passes out at knee height, a toilet on the slab beneath it cannot empty by gravity. Two answers exist. A sewage ejector sits in a sealed pit under the floor and pumps up to the pipe. A macerating unit sits behind the toilet on top of the slab and avoids breaking concrete.",
+    "The pit is quieter and takes a shower and sink too. It needs a vent to the roof, an alarm and a lid that can be opened for service, so do not tile over it. Remember that a pump does nothing in a power cut."
+   ]
+  },
+  {
+   "heading": "Cold slabs and low ceilings",
+   "paragraphs": [
+    "Tile on concrete at that level is cold all winter. A thin insulating mat with electric heat wire, or a raised subfloor of foam and plywood, fixes it, at the price of some headroom. Measure from the slab to the lowest duct before falling in love with a rain shower.",
+    "Walls against the foundation should have rigid foam next to the concrete, with no fiberglass touching it. Use a fan on a humidity switch, ducted outside."
+   ]
+  },
+  {
+   "heading": "Stacked baths in condominiums",
+   "paragraphs": [
+    "Acton has 2,254 homes in buildings with five or more units. Bathrooms there sit one above another on a shared riser. Swapping a tub for a shower keeps the drain nearly in place; moving the toilet means opening the slab or a neighbor's ceiling. Expect the association to ask for a plumber's permit, a water shutoff notice and a waterproof membrane under the whole floor, beyond the shower itself.",
+    "Outside condos, learn if the house is on town sewer or septic before adding a bath with a new bedroom, since the second case brings in the Board of Health. Local detail is on our [Acton page](/service-areas/acton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Several showers, one page",
+  "text": "The photo set gathers walk-in tile showers, two corner units cut at an angle and a tub fitted with a swinging glass panel. No towns are given, and none of the pictures shows a pump or a basement bath."
+ },
+ "faqs": [
+  {
+   "q": "Does a basement bath need a window?",
+   "a": "No, if it has a fan ducted outdoors. A bedroom beside it does need an escape opening."
+  },
+  {
+   "q": "Is a curbless shower possible on a slab?",
+   "a": "Yes, by cutting the concrete to recess the pan, or by raising the floor around it."
+  },
+  {
+   "q": "How loud is an ejector pump?",
+   "a": "You hear a hum for a few seconds. Put the pit in a closet and use rubber couplings on the pipe."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Town of Acton sewer pages (search copies, 2026-12-14); MA plumbing code; 310 CMR 15.000."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "uxbridge",
+ "meta": "Decks in Uxbridge, MA: river and flood zone lots, conservation review, raised ground-level designs, attached homes and frost depth.",
+ "answer": "The Blackstone River and its tributaries run through Uxbridge, and a yard near any of them has a second map to consult besides the plot plan. Waterfront Construction builds decks in town. Boards, rails and the general process are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Look up the flood map first",
+   "paragraphs": [
+    "The federal flood map is public and free. Type in your address and see if the yard touches a shaded zone. If it does, ask the Building Department what elevation applies and whether the structure must be anchored or left open below. A lender or insurer may ask the same thing afterwards.",
+    "Decks in such places should let water pass. Open posts, no solid skirting, fasteners rated for wet use, and nothing stored beneath that could float away. Bolt stairs at the top and anchor them at the bottom, because they are the first piece to go."
+   ]
+  },
+  {
+   "heading": "Conservation review by the river",
+   "paragraphs": [
+    "The town's Conservation Commission has run the state wetlands law here since 1972. Its review reaches 100 feet from a wetland or bank, and more along a river that flows all year. An old mill pond or raceway can count as well, even when it looks abandoned.",
+    "Mark the top of the bank with stakes and measure from there, not from the water's edge in August. Bring photos taken in March. A commission can decide faster on a drawing that shows the wet season honestly."
+   ]
+  },
+  {
+   "heading": "Ordinary lots, frost and shared walls",
+   "paragraphs": [
+    "For the rest of town the work is simpler. Frost comes on 136 nights in an average year, from 118 to 157 across the record, and footings have to rest below the depth it reaches. River gravel digs fast and caves in fast; tube forms keep the concrete clean.",
+    "Owners of attached houses should settle privacy screens, stairs and the shared line with the association before the plans are drawn. An attached deck requires a permit, filed through the online system linked from the [Uxbridge page](/service-areas/uxbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A pool deck across the state line",
+  "text": "Salem, NH is 54 miles northeast, and the deck we built there circles an above-ground pool. Picture-frame boards and white railings are easy to see. It was not a riverside lot, so flood details are absent."
+ },
+ "faqs": [
+  {
+   "q": "Can I build over the river bank itself?",
+   "a": "Expect a hard no or a long process. Set the deck back and let a mown path reach the water."
+  },
+  {
+   "q": "What lumber suits a damp yard?",
+   "a": "Treated posts rated for ground contact, and hot-dipped or stainless hardware. Ordinary zinc screws corrode in treated wood."
+  },
+  {
+   "q": "Is a ground-level platform simpler?",
+   "a": "Less railing, yes. It still needs air beneath it, and on wet soil that air space is hard to get."
+  }
+ ],
+ "sources": "Uxbridge Conservation Commission page (search copy); 310 CMR 10.02; NOAA normals; FEMA map service for flood zones.",
+ "derived": {}
+}

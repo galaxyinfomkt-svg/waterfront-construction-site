@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "shirley",
+ "meta": "Home remodeling in Shirley, MA houses built after 1980: trusses, I-joists, steel beams, open plans and when the framing plan is needed.",
+ "answer": "A newer house is not always the easier one to change. Homes from the 1980s onward, more than half of Shirley's stock, may be framed with factory-made parts that cannot be cut on site. Anyone pricing a new layout should look for them first. Waterfront Construction's services are described on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Know what is holding the house up",
+   "paragraphs": [
+    "Go to the attic. If you see a web of thin lumber joined by toothed metal plates, those are trusses. Each one works as a unit, and removing a single web to make storage room can drop the roof load onto a ceiling. Raising that ceiling or adding a room up there calls for an engineer and sometimes new framing altogether.",
+    "Now the basement. Joists shaped like a capital I, with a thin panel between two flanges, accept round holes only in certain zones and no notches in the flanges at all. Plumbers used to solid lumber have ruined many of them. The manufacturer's chart, often still stapled to a joist, shows where a drain may pass."
+   ]
+  },
+  {
+   "heading": "The upside of newer framing",
+   "paragraphs": [
+    "Trusses usually span from outside wall to outside wall. That can leave the second-floor partitions carrying nothing, so a bedroom and a hall may be rearranged freely. On the first floor the story reverses: an engineered or steel beam is often hiding in the ceiling, and the posts inside the walls below it must stay or be replaced by design.",
+    "Ask Inspection Services if the original plans are on file. A framing sheet can save opening ceilings to look, and it tells an engineer in minutes what would otherwise take a site visit to work out."
+   ]
+  },
+  {
+   "heading": "Older houses follow other rules",
+   "paragraphs": [
+    "In the 20% built before 1940, expect full-size timbers, floors out of level and walls that bear where you would not guess. Before removing large portions of such a house, ask about the town bylaw that lets officials hold a demolition permit for six months when a building is found significant and worth preserving.",
+    "Moving walls takes a building permit in either case. The office is listed on our [Shirley page](/service-areas/shirley)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I finish the attic over my garage if it has trusses?",
+   "a": "Only if they were designed for a room, a type known as attic trusses. The label on the truss or an engineer can tell you."
+  },
+  {
+   "q": "How do I spot a bearing wall without plans?",
+   "a": "Find the joints where floor joists overlap, and the posts and footings below. A contractor confirms it before any stud is cut."
+  },
+  {
+   "q": "Are attached homes different to remodel?",
+   "a": "Yes. The party wall is a fire barrier and may belong partly to a neighbor or an association."
+  }
+ ],
+ "sources": "ACS B25034; Town of Shirley General Bylaws, 2023 copy; Massachusetts building code.",
+ "derived": {
+  "57": "17+13+18+8+1"
+ }
+}

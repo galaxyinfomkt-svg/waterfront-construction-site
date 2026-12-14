@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "wayland",
+ "meta": "Interior painting in Wayland, MA: flat walls beside big windows, skim coats, painted baseboard heat and lead-safe prep in pre-1978 rooms.",
+ "answer": "Big windows are kind to a room and cruel to its walls. Waterfront Construction paints interiors in Wayland, where a postwar living room may have one long wall lit from the side all afternoon. General steps and finishes are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Why flaws show after painting",
+   "paragraphs": [
+    "Light that skims along a surface throws a shadow from every ridge, and a fresh coat makes it plainer. Old roller texture, taped joints and patched nail holes that vanished at noon reappear by four. The cure is in the prep.",
+    "Hold a work lamp flat against the wall and circle what you see with pencil. A few marks mean spot filling. If the pencil never stops, ask for a thin skim of compound over the entire wall, sanded and primed. Keep that work to the wall the sun hits, and the rest of the room can have ordinary patching.",
+    "Sheen matters as much. A true flat or matte hides flaws. Save satin for trim."
+   ]
+  },
+  {
+   "heading": "Heaters, grilles and trim",
+   "paragraphs": [
+    "Where hot-water baseboard runs along the outside walls, its covers rust near baths and kitchens and look tired against new paint. Slip them off, sand, use a metal primer and a heat-tolerant enamel, and never coat the fins. If covers are bent beyond saving, replacements are sold separately from the heater.",
+    "Baseboards and casings in older rooms usually wear oil enamel. Wipe a hidden spot with denatured alcohol. If no color comes off, the old coat is oil and needs dulling and a bonding primer before any water-based topcoat.",
+    "Spray or roll the radiator-facing side of doors last, after the heat has been off long enough for the metal to cool."
+   ]
+  },
+  {
+   "heading": "Lead indoors",
+   "paragraphs": [
+    "Nearly half the town's homes, 47%, went up before 1960, when lead paint was ordinary in kitchens, baths and on woodwork. State rules for pre-1978 homes apply once a paid job disturbs over 6 square feet of old paint in a room. Sanding one window wall can pass that.",
+    "Ask for testing first. If the paint is positive, the room is sealed, the sanding is done wet or with a filtered vacuum, and children stay elsewhere until cleaning is checked.",
+    "Nothing here needs a building permit. If the painting follows other work, the [Wayland page](/service-areas/wayland) tells you where to ask about those jobs."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should ceilings be painted too?",
+   "a": "Look at the ceiling beside a fresh white card. If it reads yellow, paint it, and do it before the walls."
+  },
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It can be done on tight, smooth paper with an oil or shellac primer. Seams tend to show in strong side light."
+  },
+  {
+   "q": "How should I test a color in a bright room?",
+   "a": "Brush it on two boards and move them around through the day. A wall opposite the glass and a wall beside it will look like different paints."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00.",
+ "derived": {}
+}

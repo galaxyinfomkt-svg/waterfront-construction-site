@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "natick",
+ "meta": "Decks in Natick, MA: building near Lake Cochituate, the Charles or a wetland, conservation filings, footings and 135 frost nights.",
+ "answer": "A deck that overlooks water is the one people picture in Natick, and it is also the one with the most paperwork. Waterfront Construction builds attached and freestanding decks here. Framing and surface options are laid out on the [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Two kinds of conservation filing",
+   "paragraphs": [
+    "Anything within 100 feet of a wetland, pond edge or stream bank most likely needs a decision from the Natick Conservation Commission, in the town's own words. It works under the state act and a local bylaw, Article 79. Ground beside a year-round river such as the Charles is regulated across a wider strip.",
+    "The lighter filing is a request for determination: you describe the work and the commission says whether the law applies. The fuller one is a notice of intent, with a plan, abutter letters and a hearing, ending in an order of conditions. That order has to be recorded at the registry of deeds, and it must be closed out when the deck is finished. An open order can surface years later when the house is sold."
+   ]
+  },
+  {
+   "heading": "Designs that make the hearing easier",
+   "paragraphs": [
+    "Distance helps, and so does a small footprint on the soil. Fewer, larger footings disturb less ground than many small ones. Boards spaced for drainage over a bed of stone let rain soak in where it falls. Hand digging avoids a machine track across the buffer, and a straw barrier between the work and the water is normally expected.",
+    "Part of Natick sits in an aquifer protection district, where the town wants rain returned to the ground. Keep downspouts off the new stairs and aim them at a planted area."
+   ]
+  },
+  {
+   "heading": "Cold, then the building permit",
+   "paragraphs": [
+    "The town center averages 135 nights below freezing a year, with 114 in a mild winter and 155 in a hard one. Footings go below frost depth, in wet shoreline soil above all, because saturated ground lifts more. The ledger needs flashing where it meets the house.",
+    "An attached deck also takes a building permit, a separate approval from conservation. Apply to conservation first, as its conditions may move a post. Addresses are on our [Natick page](/service-areas/natick)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Deck around a pool",
+  "text": "The deck we framed in Salem, NH, 36 miles north, wraps an above-ground pool and has two runs of stairs. The rules there are another state's, so it illustrates carpentry and railings only."
+ },
+ "faqs": [
+  {
+   "q": "How do I find out if an old order is still open?",
+   "a": "Search your address at the registry of deeds, or ask the commission's office for the file. Closing one needs a certificate of compliance."
+  },
+  {
+   "q": "Does a patio avoid all this?",
+   "a": "No. Stone or pavers inside the buffer count as work too, and solid paving sheds more water than a deck."
+  },
+  {
+   "q": "Can I clear brush for the view first?",
+   "a": "Not before asking. Cutting vegetation near the bank is itself regulated."
+  }
+ ],
+ "sources": "Natick conservation FAQ and stormwater bylaw (search copy); NOAA normals 1991-2020; 310 CMR 10.02.",
+ "derived": {}
+}

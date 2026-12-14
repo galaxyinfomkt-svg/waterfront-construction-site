@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "uxbridge",
+ "meta": "Waterfront Construction in Uxbridge, MA: 5,588 homes, mill villages on the Blackstone, the new online permit system and the Common's historic district.",
+ "answer": "From our base in Northborough it is 17 miles south to Uxbridge, a Blackstone Valley town of mill villages, farms and newer subdivisions. Waterfront Construction handles siding, windows, doors, decks, painting, kitchens, baths, additions and remodeling there. The owner, Ernando Nunes, leads the work, and estimates are itemized, written and free.",
+ "sections": [
+  {
+   "heading": "Villages that grew around water",
+   "paragraphs": [
+    "Uxbridge separated from Mendon in 1727. Its first woolen mill opened in 1809, and by 1855 about twenty mills were running along the Blackstone and its tributaries. North Uxbridge, Wheelockville, Hecla, Ironstone and Rogerson's Village each grew up beside one. The canal to Providence carried freight past them until 1848.",
+    "That history is still on the ground. The state inventory has 322 entries for the town, 229 of them dated to the 1800s, and seven districts are on the National Register, several named for mill complexes. Local granite went into foundations, steps and curbs."
+   ]
+  },
+  {
+   "heading": "Housing by the numbers",
+   "paragraphs": [
+    "The Census finds 5,588 homes. A shade under a third, 31%, were built before 1940. After that the busiest decade was the 1990s at 15%, ahead of the 1980s at 12%. A street with a Federal house at one end and vinyl-clad colonials at the other is a fair portrait.",
+    "Building types are mixed too: 3,486 detached houses, 643 attached ones, 990 units in two- to four-family buildings and 469 in larger ones. Owners occupy 80%, and the median value is $441,100. Oil is the leading heating fuel at 44%, with gas at 34% and electricity at 12%."
+   ]
+  },
+  {
+   "heading": "Filing for work in 2026",
+   "paragraphs": [
+    "The Building Department is in Town Hall, 21 South Main Street. On June 10, 2026 the town switched to a new online permitting system, which takes residential building, plumbing, gas, electrical and sheet metal applications as well as inspection requests. Paper is still accepted with an added administration fee.",
+    "Two other offices matter to some owners. The Historic District Commission reviews exteriors visible from a public way inside its district around the Common. The Conservation Commission has applied the state wetlands act since 1972, and the rivers give it plenty to look at."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The closest project we have published",
+  "text": "Mansfield, 21 miles east, is where our nearest documented job stands, a kitchen with a dark stone island. Nothing from Uxbridge itself is on the site yet. See the rest under [projects](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "My contractor started on the old permit system. What now?",
+   "a": "Call the Building Department with the permit number and ask which system holds the inspections. Do this before anything is covered."
+  },
+  {
+   "q": "Which neighboring towns are near enough?",
+   "a": "Whitinsville is 3 miles away, Millville and Mendon 4, Northbridge 5, Hopedale, Douglas and Blackstone 6, and Upton 7."
+  },
+  {
+   "q": "Is the company registered in Massachusetts?",
+   "a": "Yes, as Home Improvement Contractor #196540, valid into June 2028. The state's lookup tool confirms it."
+  }
+ ],
+ "sources": "ACS 2020-24; MACRIS via MassGIS; uxbridge-ma.gov building, historic and conservation pages (search copy); Wikipedia for history.",
+ "derived": {
+  "990": "457+533"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "service": "home-remodeling",
+ "town": "acton",
+ "meta": "Home remodeling in Acton, MA: open up a split-level or garrison, use the lower level and plan stairs, beams and permits. Free written estimate.",
+ "answer": "Fifty percent of Acton's homes were built across three decades, the 1950s through the 1970s, and split-levels, raised ranches and garrison colonials belong to exactly that period. Waterfront Construction remodels houses like these in Acton. What whole-home work includes is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "How a split-level holds itself up",
+   "paragraphs": [
+    "A split has short floors at different heights, so its loads come down in places you would not guess. The wall beside the half flight of stairs often supports two floor edges at once. The one between kitchen and living room may hold the ridge of the ceiling. Neither should be touched on a hunch.",
+    "Open a small hole in the ceiling on each side and see which way the framing runs. From that, an engineer can draw a beam and the posts under it. In a garrison, the second floor hangs out past the first, and the front wall below it is doing heavy work, so widening a picture window there needs a proper header."
+   ]
+  },
+  {
+   "heading": "Make the lower level count",
+   "paragraphs": [
+    "Raised ranches have big windows down there already, which gives them an advantage over a buried basement. Typical trouble is cold floors, one lonely heat register and a ceiling full of pipes. Solve heat and floor insulation before choosing carpet.",
+    "Move the laundry if it blocks the largest window. A bedroom on that level needs an opening large enough to climb out of, and existing sash may be too small or too high. A family room has no such test."
+   ]
+  },
+  {
+   "heading": "Stairs, railings and order",
+   "paragraphs": [
+    "Open railings with wide gaps were normal in those years. A remodel that changes the stairs will be measured against today's code, so put new balusters in the estimate. Popcorn ceilings and old floor tile from the period can hold asbestos; have a sample tested before sanding or scraping.",
+    "Wall and layout changes require a building permit, and each trade files its own. In Acton all of it goes through OpenGov. In a condominium, structural walls are shared property, and no unit owner can remove one alone. The [Acton page](/service-areas/acton) has addresses and contacts."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "What our photos can prove",
+  "text": "Walls rebuilt around an existing house can be seen at the Lynnfield project, 20 miles away. It was exterior work and an addition, not an interior layout change, so ask us to walk you through yours in person."
+ },
+ "faqs": [
+  {
+   "q": "Can the half flight of stairs be removed?",
+   "a": "Not in practice. The floors really are at different levels. Opening the sides and adding light gives a better return."
+  },
+  {
+   "q": "Is a load-bearing wall in a condo off limits?",
+   "a": "Treat it that way until the association and an engineer agree in writing."
+  },
+  {
+   "q": "Do we have to move out?",
+   "a": "It depends on the kitchen and the only bathroom. If both close together, plan on being elsewhere for that stretch."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); IRC R310; 780 CMR; Town of Acton OpenGov page (search copy, 2026-12-14).",
+ "derived": {
+  "50": "13+18+19"
+ }
+}

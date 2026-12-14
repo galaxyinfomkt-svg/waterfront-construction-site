@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "littleton",
+ "meta": "Kitchen remodeling in Littleton, MA: town-owned electric service, panel capacity, induction, propane ranges and online trade permits. Free estimate.",
+ "answer": "Ask two questions before choosing appliances for a Littleton kitchen: what fuel reaches the house, and how much room is left in the electrical panel. Waterfront Construction remodels kitchens in Littleton. Cabinets, counters and the stages of the work are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Start in the basement",
+   "paragraphs": [
+    "Open the door of the electrical panel and read the number on the main breaker. Then list what is electric now and what you want to add. A wall oven, an induction cooktop, a heat pump and a car charger can each be reasonable alone and too much together.",
+    "An electrician turns that list into a load calculation. Sometimes the answer is a device that pauses the car charger while the oven runs, and no larger service is needed. If a larger one is, the request goes to the Littleton Electric Light and Water Department, the town's own utility. Ask about its lead time and any rebate before ordering, because what a neighboring town's supplier offers will not carry over.",
+    "Old cable deserves a look. In a 1950s house the outlets may have two slots and no ground."
+   ]
+  },
+  {
+   "heading": "Fuel by the street",
+   "paragraphs": [
+    "Among 3,804 occupied homes, gas mains heat 1,638 and bottled gas another 473. If you have neither, adding propane for a range alone means a tank outside, a trench and a regulator. Put that total beside the cost of a circuit for induction, and the comparison is often closer than expected.",
+    "A propane range is the natural-gas model with different orifices. Make sure the conversion kit is fitted and the flame is checked, or the burners will soot the pans.",
+    "Whatever burns in the room needs a hood that vents outdoors."
+   ]
+  },
+  {
+   "heading": "Newer rooms, too",
+   "paragraphs": [
+    "In homes finished after 2000 the wiring and layout are often fine, and the weak point is cabinets with paper-thin finish. Test a door edge by the dishwasher for swelling. If the boxes are solid plywood, new fronts and a counter can be enough. If they are swollen particleboard, replace them.",
+    "Finishes like these need no building permit, while a relocated wall does. The town lets only contractors file the electrical, gas and plumbing applications online, so those names go on the project before the first inspection. The [Littleton page](/service-areas/littleton) has the office address."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "What a finished one looks like",
+  "text": "Our gallery kitchen is in Mansfield, 38 miles south: white shaker cabinets, glass pendants and a dark island whose counter runs down the side. The photos do not record the panel or the cooking fuel."
+ },
+ "faqs": [
+  {
+   "q": "Will induction work with my old pans?",
+   "a": "If a magnet sticks firmly to the base, yes. Plain aluminum and copper will not heat."
+  },
+  {
+   "q": "Does a new kitchen trigger other wiring work?",
+   "a": "Counter and appliance circuits have to meet the current electrical code. The rest of the house is usually left as it is."
+  },
+  {
+   "q": "Where should the microwave go?",
+   "a": "In a drawer or on a shelf below the counter frees the space over the range for a real hood."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS; Town of Littleton Building Dept., checked 2026-12-14.",
+ "derived": {}
+}

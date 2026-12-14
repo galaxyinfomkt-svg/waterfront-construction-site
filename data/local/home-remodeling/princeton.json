@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "princeton",
+ "meta": "Home remodeling in Princeton, MA: turning a large old house into two or three units on 3 acres, farmhouse structure, exits and permits.",
+ "answer": "Princeton does not allow new multi-family buildings, yet it leaves one door open: an existing house on 3 acres or more can be remodeled into two or three units, according to the town's housing page. Waterfront Construction remodels houses here for that purpose and for single households. The stages are on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Is your house a candidate?",
+   "paragraphs": [
+    "Check acreage on the deed, then the zoning text itself, because a summary page can lag behind the bylaw. Next comes the waste system, sized by bedroom count. After that, look at the building: two stairs, or room for a second, make a division far simpler.",
+    "Detached single houses are 1,325 of the town's 1,417 homes. Two-family and three- or four-family buildings add up to only 71, so neighbors may have questions. Talk with them early."
+   ]
+  },
+  {
+   "heading": "What dividing a house involves",
+   "paragraphs": [
+    "Units must be separated by walls and floors that resist fire, sealed at each pipe and wire. Every bedroom needs a way out. Alarms have to sound in the right places. Heat, hot water and electricity can be shared or split, and splitting them while the walls are open costs less than doing it later.",
+    "Sound travels through old plank floors. Mineral wool in the joists and a ceiling hung on resilient channels cut voices and footsteps. Put bedrooms over bedrooms and kitchens over kitchens, which shortens the pipes as well."
+   ]
+  },
+  {
+   "heading": "Frames from the farm years",
+   "paragraphs": [
+    "Nearly three homes in ten here were built before 1940, and the inventory dates 128 places to the 1800s. Houses of that age may be held up by heavy timbers with joints, not by studs. Cutting a brace to fit a doorway weakens the frame in a way no one sees until a door sticks. An engineer should mark which pieces are untouchable.",
+    "Floors that slope are not all failing. Measure them, wait a season and measure again. Movement needs posts and footings; old settled slope can be shimmed or enjoyed. Structural work, plumbing and wiring take their own permits, with contacts on the [Princeton page](/service-areas/princeton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Would it be simpler to add an accessory unit?",
+   "a": "For one small apartment, perhaps. That route has its own review at the Planning Board, so compare both before drawing."
+  },
+  {
+   "q": "Can we remodel one floor at a time?",
+   "a": "Yes, if bearing walls and main pipes are dealt with in the first phase."
+  },
+  {
+   "q": "Will a chimney have to go?",
+   "a": "Not necessarily. An unused stack can carry a liner or serve as a chase, but have its brickwork checked in the attic and cellar."
+  }
+ ],
+ "sources": "Princeton housing options page (search copy); ACS B25024 and B25034; MACRIS dates.",
+ "derived": {
+  "71": "33+38"
+ }
+}

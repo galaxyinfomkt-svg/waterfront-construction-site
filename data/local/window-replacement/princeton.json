@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "princeton",
+ "meta": "Window replacement in Princeton, MA: winter condensation, wood and oil heat, glass ratings for long cold spells, lead and permit rules.",
+ "answer": "Water running down the inside of the glass is the window complaint a cold hill town produces. Princeton has about 45 days a year when the air never gets above freezing, so it pays to know why that happens before buying. Waterfront Construction replaces windows here; frame and glass types are on the [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Where the water comes from",
+   "paragraphs": [
+    "Indoor air holds moisture from cooking, showers, drying firewood and people. When it meets a surface cold enough, the moisture turns to liquid. On single panes that surface is the whole sash. On older double panes it is the rim, where a metal spacer carries the cold around the edge.",
+    "Buy a cheap humidity gauge and write down the reading on frosty mornings. If it is high, new glass will help and will not cure it. A vented bath fan, a lid on the kettle, and firewood stacked outside will do part of the work for free."
+   ]
+  },
+  {
+   "heading": "What to read on the label",
+   "paragraphs": [
+    "U-factor tells how fast heat leaves; lower is better. A warm-edge spacer and gas fill keep the rim of the glass closer to room temperature, and some makers publish a condensation rating. For the long cold spells up here, compare triple glazing on the north and west sides with good double glazing elsewhere.",
+    "Wood stoves complicate matters. In the 140 Princeton homes heated mainly by wood, the stove room is warm and dry while far bedrooms are chilly and damp, so the worst windows will be the ones farthest from the fire. Start there."
+   ]
+  },
+  {
+   "heading": "Measuring, permits and lead",
+   "paragraphs": [
+    "Houses from the 1970s and 1980s make up 40% of the town, and their openings tend to be square enough for inserts. Earlier frames can be out of true by a finger's width, which means trim off and a full unit in.",
+    "Replacement windows are permit work in Massachusetts. For a house from before 1978, state lead-safe practice covers the job from the first sash removed. If you burn oil, as 943 households in town do, keep two winters of delivery slips; they are the only fair test of the result. The [Princeton page](/service-areas/princeton) covers the permit contact."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "New units on one of our jobs",
+  "text": "In Lynnfield, 43 miles east, we set dark-framed windows into a new wing and the upper floor of the original house. The photographs record frames and flashing. They cannot tell you about condensation in a January cold snap."
+ },
+ "faqs": [
+  {
+   "q": "Is moisture between the panes the same problem?",
+   "a": "No. That is a failed seal, and the glass unit has to be replaced."
+  },
+  {
+   "q": "Will plastic film over the inside help?",
+   "a": "For a season, yes. It makes a still air layer and keeps room air off the cold glass."
+  },
+  {
+   "q": "Do skylights sweat more?",
+   "a": "They do, since warm air collects at the ceiling. Choose an insulated curb and keep snow guards in mind on the roof above."
+  }
+ ],
+ "sources": "NOAA 1991-2020; ACS B25040 and B25034; 454 CMR 22.00.",
+ "derived": {
+  "40": "17+23"
+ }
+}

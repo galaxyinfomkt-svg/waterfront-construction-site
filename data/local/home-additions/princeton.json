@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "princeton",
+ "meta": "Home additions in Princeton, MA: accessory units need site plan review, older buildings go to the Historical Commission, plus wells and septic.",
+ "answer": "Adding a small apartment to a Princeton property follows a path the town has written down, and it starts at the Planning Board. Waterfront Construction builds additions and attached units here. General types and stages are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The order of approvals for an accessory unit",
+   "paragraphs": [
+    "The town's guidance says a permit from the Building Inspector is required, and that it will not be issued until the Planning Board has made a Site Plan Review decision. If the building is over 100 years old, the Historical Commission joins in. Put those steps on the calendar before talking to lenders or movers.",
+    "State law since February 2, 2025 allows one unit by right on single-family lots, within 900 square feet or half of the principal house. By right does not mean without review. A site plan shows where cars, the entrance, the well and the waste system go."
+   ]
+  },
+  {
+   "heading": "Ground that has to do several jobs",
+   "paragraphs": [
+    "Large lots look generous until you draw circles around the well, the tank and the leaching field. The Planning Board calls siting them a challenge in any development in town. Ask the Board of Health for the septic record first. Bedrooms, not square feet, are what Title 5 counts, so a new bedroom may mean a bigger system and a family room may not.",
+    "Soil tests depend on season and an engineer's schedule. Rock can turn up in the trench for the foundation too, and breaking it is priced by volume, so ask for a unit rate in the contract."
+   ]
+  },
+  {
+   "heading": "Joining a high, cold house",
+   "paragraphs": [
+    "A lower roof meeting a taller wall collects drifted snow. At 50 psf on the ground, that corner needs its own line in the structural notes, along with a membrane that runs well up the slope. A gentle pitch beside a steep one is where ice starts.",
+    "For farmhouses, connect through a narrow link instead of burying the old gable. Floors rarely align, and a step inside the link hides the difference honestly. Princeton has used the stretch energy code since 2020, which sets insulation and air sealing for new space. More town notes are on the [Princeton page](/service-areas/princeton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition framed in cold weather",
+  "text": "The site clips from Lynnfield, 43 miles east, were shot in winter with walls up and the roof partly sheathed. They show framing carrying on in the cold. They do not cover septic, site plan review or a detached unit."
+ },
+ "faqs": [
+  {
+   "q": "Can a barn become the apartment?",
+   "a": "Possibly. It needs a foundation, insulation, exits and approvals like any dwelling, and its age may bring in the Historical Commission."
+  },
+  {
+   "q": "Do I need a new well for a second unit?",
+   "a": "Not always. The Board of Health can say what yield and quality it wants to see."
+  },
+  {
+   "q": "When should digging start?",
+   "a": "Plan for the ground to be open and closed again before hard frost, and work back from that date."
+  }
+ ],
+ "sources": "Princeton ADU guidance and Planning Board minutes (search copy); 310 CMR 15.000; 780 CMR; DOER adoption list.",
+ "derived": {}
+}

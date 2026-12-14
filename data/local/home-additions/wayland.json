@@ -1,0 +1,53 @@
+{
+ "service": "home-additions",
+ "town": "wayland",
+ "meta": "Home additions in Wayland, MA: the 60% living-area rule, bedrooms and septic, Zone II land area, zoning and the 2025 energy code.",
+ "answer": "An addition in Wayland is often decided at the Board of Health before it reaches the drawing board. Waterfront Construction builds additions in Wayland, and this page explains the local septic thresholds that set their size. Foundations, framing and stages are on our [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The 60% line",
+   "paragraphs": [
+    "The town publishes a guide for owners planning to build. It says the Board reviews building permits to judge the effect on a septic system, and it treats new finished, heated space above 60% of the existing living area as added flow. Cross that line and the system may have to be upgraded, even with no new bedroom.",
+    "Only finished, heated floor area counts in the sum. An open porch or an unheated garage does not. So do the arithmetic early: take the living area from the assessor's card, work out the limit, and see whether your plan sits well under it or right at the edge.",
+    "Ask the health office how earlier additions to your house are treated, since several small ones can add up."
+   ]
+  },
+  {
+   "heading": "Bedrooms, closets and land",
+   "paragraphs": [
+    "A new bedroom is judged under the septic rules for new construction. In a Zone II area, mapped as sensitive to nitrogen, the guide calls for 10,000 square feet of land for each bedroom. A large old house on a small lot can already be at its limit.",
+    "What you call the room matters less than how it is built. If it meets the Title 5 definition and has a closet, it is presumed to be a bedroom. A study without a closet may be accepted as a study in some cases. Get that answer in writing while the plan is still in pencil.",
+    "The state now lets one accessory unit of up to 900 square feet go on a single-family lot, or half the house where that is smaller. The wastewater has to go somewhere too, so start with the same office."
+   ]
+  },
+  {
+   "heading": "Then zoning, then structure",
+   "paragraphs": [
+    "With wastewater settled, check the setbacks on a surveyed plot plan. Corner lots and narrow lots leave the least to work with.",
+    "Wayland has enforced the specialized energy code since the start of 2025. Ask the designer early how it will affect heating equipment, wiring and insulation in a large addition. The roof is drawn for 35 pounds per square foot of snow, more where a lower roof meets a tall wall and drifts pile up.",
+    "The permit office and its hours are on the [Wayland page](/service-areas/wayland)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "A porch that adds no heated space",
+  "text": "The front porch in our Needham photos, 9 miles away, has its own foundation, posts and roof. An open porch is the sort of project that stays out of the living-area sum, though zoning setbacks still apply to it."
+ },
+ "faqs": [
+  {
+   "q": "Does a house on town water still have septic limits?",
+   "a": "Yes, if it has a septic system. Water supply and wastewater are separate questions."
+  },
+  {
+   "q": "What if my system was replaced recently?",
+   "a": "Bring the paperwork. Local rules treat newer systems more gently when the approved capacity is not exceeded."
+  },
+  {
+   "q": "Can I finish the space later to stay under the line?",
+   "a": "Tell the Board your full plan. Finishing it afterward is judged by the same sum."
+  }
+ ],
+ "sources": "Wayland Board of Health additions guide, checked 2026-12-14; 310 CMR 15.000; MA ADU law (2025); DOER; 780 CMR Table 301.2(2).",
+ "derived": {}
+}

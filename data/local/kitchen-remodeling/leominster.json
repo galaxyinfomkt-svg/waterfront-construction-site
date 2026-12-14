@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "leominster",
+ "meta": "Kitchen remodeling in Leominster, MA: gas, electric or induction cooking, the circuits each one needs, and permits the city asks for.",
+ "answer": "Choosing the range early settles half the utility work in a Leominster kitchen. Gas, plain electric and induction each ask for a different line in the wall, and Waterfront Construction needs to know which before cabinets are drawn. Layouts and finishes are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What the house already has",
+   "paragraphs": [
+    "Fuel use in Leominster is split. Oil heats 36% of occupied homes, utility gas 34% and electricity 24%. A house on oil may have no gas service at all even though National Grid supplies gas in the city, and bringing a line in from the street is the utility's job with its own lead time.",
+    "Look in the basement before falling for a gas range. A meter and a nearby branch make it simple. No meter means weighing a new service against an electric or induction range on a heavy circuit."
+   ]
+  },
+  {
+   "heading": "Three ranges, three rough-ins",
+   "paragraphs": [
+    "Gas wants a pipe sized for the burner load, a shutoff that can be reached, and a hood ducted outdoors. Electric and induction both want a dedicated large-amperage circuit; older panels may have no room for one. Induction also needs pans a magnet will stick to, which is worth testing at home with the ones you own.",
+    "The rest of the room adds demand. Dishwasher, disposal, microwave and the counter outlets each need their share of capacity, and a panel that was fine in 1967, Leominster's typical construction year, can come up short. An electrician's load calculation answers it on paper."
+   ]
+  },
+  {
+   "heading": "Where the permits land",
+   "paragraphs": [
+    "Leominster's rule for homes is broad, with only paint, wallpaper and flooring excused. The state treats cabinets and counters as finish work, so ask the Building Department how it handles a straight swap. Moving a wall is clearly a permit. So are the pipe and the wiring, filed by tradespeople who hold Massachusetts licenses. The office is listed on our [Leominster page](/service-areas/leominster).",
+    "One scheduling point: a stone top is measured after base cabinets are fixed, so there is a gap without a sink. A utility tub or a bathroom basin gets a household through it."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The kitchen in our portfolio",
+  "text": "White shaker-style doors, a waterfall island and gray tile make up the Mansfield kitchen we photographed, 44 miles southeast. It shows the finished room. What sits behind the range is out of view."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my range and change the rest?",
+   "a": "Yes. Measure it now, including the handle depth, so the new cabinets and walkway fit around it."
+  },
+  {
+   "q": "Is a ducted hood worth opening a wall?",
+   "a": "For gas, yes. A recirculating hood catches grease but leaves moisture and combustion gases in the room."
+  },
+  {
+   "q": "Does switching off gas save money?",
+   "a": "That depends on your rates and cooking habits. Ask for both rough-ins on the estimate so the building cost, at least, is clear."
+  }
+ ],
+ "sources": "ACS B25040 and B25035; MassGIS utility layers; City of Leominster permit pages.",
+ "derived": {}
+}

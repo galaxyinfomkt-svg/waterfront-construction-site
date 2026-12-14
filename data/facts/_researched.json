@@ -331,5 +331,131 @@
   "planSource": "https://cmrpc.org/wp-content/uploads/2024/01/Auburn-2019-Master-Plan.pdf (read 2026-12-14) ; https://www.mass.gov/doc/auburn-housing-production-plan-2024/download (search engine copy)",
   "checked": "2026-12-14",
   "notConfirmed": "Whether a demolition delay bylaw exists; whether the town's accessory apartment bylaw (special permit) was updated after the 2025 state ADU rule; whether the 2019 zoning table was amended since; the page that names permits does not list window replacement."
+ },
+ "wayland": {
+  "permitOffice": "Wayland Building Department, Town Building, 41 Cochituate Road, Wayland, MA 01778. Hours shown: Monday 8am-7pm, Tuesday to Thursday 8am-4pm, Friday 8am-12:30pm. The department points to an online permitting system for most inspection requests; portal link and whether every building application is filed online not confirmed (older how-to pages describe filing by mail).",
+  "permitSource": "https://www.wayland.ma.us/node/22 ; https://www.wayland.ma.us/building-department/pages/how-do-i-submit-building-permit-application (search engine copies)",
+  "historicDistrictRule": "Wayland Historic District Commission, town code Chapter 196: an application is required for changes to exterior features open to view from a public street, way, park or body of water, including the colour of paint. Ordinary maintenance or repair with no change in design, material, colour or outward appearance is not regulated. The Commission holds a public hearing within 45 days of a complete application and decides within 60 days unless the applicant agrees to more time. At an August 2020 meeting it found that a door hidden from the public way by a porch, a fence and a tower was outside its jurisdiction. Demolition delay: not confirmed.",
+  "historicSource": "https://www.wayland.ma.us/historic-district-commission/pages/rules-and-regulations ; https://ecode360.com/12285746 ; https://www.wayland.ma.us/sites/g/files/vyhlif9231/f/minutes/whdc_2020-08-11.pdf (search engine copies)",
+  "wetlandsRule": "Wayland has its own Wetlands and Water Resources Protection bylaw, Chapter 194, described by the town as giving wetlands and buffer zones more protection than the state Act. The Conservation Commission reviews work within 100 feet of wetlands, ponds or intermittent streams and within 200 feet of perennial streams, including construction, cutting, grading and landscaping. It also administers Chapter 193, Stormwater and Land Disturbance.",
+  "wetlandsSource": "https://www.wayland.ma.us/print/742 ; https://www.wayland.ma.us/node/760 (search engine copies)",
+  "septicRule": "Wayland Board of Health guide for additions and renovations: the Board reviews building permits to see whether an addition affects the septic system. Added finished, heated living space above 60% of the existing living area is treated as an increase in flow. Adding a bedroom brings in the septic rules for new construction. In a Zone II nitrogen-sensitive area a bedroom needs 10,000 square feet of land. A room that meets the Title 5 bedroom definition and has a closet is presumed to be a bedroom; a home office without a closet may be allowed in some cases.",
+  "septicSource": "https://www.wayland.ma.us/sites/g/files/vyhlif9231/f/uploads/homeowners_guide_for_building_approvals_of_additions_renovations_or_new_construction.pdf ; https://www.wayland.ma.us/DocumentCenter/View/13398 (search engine copies)",
+  "checked": "2026-12-14"
+ },
+ "ayer": {
+  "permitOffice": "Ayer Building Department, Town Hall, 1 Main Street, Ayer, MA 01432. Hours in the staff directory: Monday, Wednesday and Thursday 8am-4pm, Tuesday 8am-6pm, Friday 8am-2pm; walk-ins are welcome but the town encourages calling ahead for an appointment. Building, electrical, gas and plumbing applications come as printable or interactive forms and fees can be paid online. Additions, renovations, detached garages, re-roofing and sheds are on the list of building permits; only new construction needs several department signatures. Full online filing not confirmed.",
+  "permitSource": "https://www.ayer.ma.us/255/Building-Department ; https://www.ayer.ma.us/275/Permit-Applications ; https://www.ayer.ma.us/414/Online-Payments (search engine copies)",
+  "zoningRule": "Ayer's zoning bylaw (2018, amended since) defines an accessory apartment as a subordinate unit to a detached single-family home, inside the house or in an accessory structure such as a garage or barn. Clearing more than 10,000 square feet of land goes to the Planning Board for site plan review. Current ADU text after the 2025 state law not confirmed.",
+  "zoningSource": "https://www.ayer.ma.us/sites/g/files/vyhlif2756/f/uploads/ayer_zoning_bylaw_with_october_22_stm_amendments_included_0.pdf ; https://www.ayer.ma.us/node/210363 (search engine copies)",
+  "wetlandsRule": "Ayer has its own Wetlands Protection Bylaw (cited as Chapter 300 in 2026 minutes). The Conservation Commission has five volunteer members and a full-time agent and reviews work in wetland buffer zones and riverfront areas under both the state Act and the bylaw. A 2021 administrator's report names a 50-foot no-touch zone; the regulations were being revised in 2025 and 2026, so current setbacks are not confirmed.",
+  "wetlandsSource": "https://www.ayer.ma.us/439/Conservation-Commission ; https://www.ayer.ma.us/sites/g/files/vyhlif2756/f/uploads/2021-01conservation.pdf (search engine copies)",
+  "checked": "2026-12-14"
+ },
+ "littleton": {
+  "permitOffice": "Littleton Building Department, 37 Shattuck Street, 1st Floor, Room B100, Littleton, MA 01460. Homeowners and contractors can apply for building permits online (a ViewPoint Cloud login from another town works). Approval comes by email, but the permit card is picked up at the office and posted on site. Gas, plumbing, mechanical and electrical permits can be applied for online only by contractors.",
+  "permitSource": "https://littletonma.org/178/Building-Department (search engine copy)",
+  "demolitionDelay": "Littleton Chapter 65, Building Demolition: covers buildings on the National or State Register, in the state inventory, or within 200 feet of a historic district. The Building Commissioner forwards a demolition application to the Historical Commission within five days; the Commission has 20 days to decide whether the building is historically significant. If it finds the building preferably preserved, no demolition permit is issued for 12 months (raised from six in 2018) unless conditions are met. Whether partial demolition is covered not confirmed.",
+  "demolitionSource": "https://ecode360.com/32928437 ; https://www.littletonma.org/533/May-7-2018-Annual-Town-Meeting (search engine copies)",
+  "wetlandsRule": "The Littleton Conservation Commission keeps a 50-foot No Disturb Area next to water resources, inside the 100-foot buffer zone; work inside the 50 feet needs a waiver. A 2025 filing counted the deck and porch with the house as impervious cover in the buffer.",
+  "wetlandsSource": "https://www.littletonma.org/DocumentCenter/View/10421 ; https://www.littletonma.org/DocumentCenter/View/6368 (search engine copies of filings, not the regulation itself)",
+  "checked": "2026-12-14"
+ },
+ "leominster": {
+  "permitOffice": "Leominster Building Department, 25 West Street, Room 8, Leominster, MA 01453. The city says a building permit is required for all work done to a home except paint, wallpaper and flooring; that a homeowner may apply personally only if named on the deed, living there, and the house is a one- or two-family; that it has 30 days to review a completed application.",
+  "localRules": "Applications ask for the owner's original signature. For new construction or additions the file should include the water/sewer connection or additional flow paperwork, or septic/well approval.",
+  "permitSource": "https://leominster-ma.gov/247/Building-Department ; https://www.leominster-ma.gov/255/Residential-Permits ; https://www.leominster-ma.gov/252/General-Information ; https://leominster-ma.gov/DocumentCenter/View/855/Approval-Checklist-PDF (site refused automated reading on 2026-12-14; read through the search engine copy)",
+  "checked": "2026-12-14",
+  "notConfirmed": "Demolition delay: council records of 2006 and 2010 show proposals only; not used. Online filing: a third-party guide names a platform, not confirmed by the city; not used. Office hours and payment method: the page is old; not used. ADU ordinance: not found."
+ },
+ "paxton": {
+  "permitOffice": "Paxton Building Department, Public Safety Complex, 576 Pleasant Street, Paxton, MA 01612. Building permits can be applied for online through the department's page. The department also publishes a deck construction page for single-level wood decks that points to the DCA 6 guide.",
+  "localRules": "The Board of Health's Sanitary Inspector observes percolation tests, reviews and approves septic plans and says whether a plan needs a local or state variance. The town's boards list includes a Historic District Committee. The Conservation Commission decides whether the Wetlands Protection Act applies to a project.",
+  "permitSource": "https://www.townofpaxton.net/building-department ; https://www.townofpaxton.net/building-department/pages/deck-construction ; https://www.townofpaxton.net/board-health ; https://www.townofpaxton.net/boards ; https://www.townofpaxton.net/conservation-commission (read through the search engine copy)",
+  "checked": "2026-12-14",
+  "notConfirmed": "Text of the historic district bylaw (what is reviewed, paint colour), demolition delay, whether any part of town has public sewer."
+ },
+ "shirley": {
+  "permitOffice": "Shirley Inspection Services, town offices, 7 Keady Way, Shirley, MA 01464.",
+  "localRules": "The Historical Commission also serves as the Shirley Center Historic District Commission; it reviews exterior features visible from a public way and must decide on a certificate of appropriateness within 45 days of filing unless the applicant agrees to more time; ordinary maintenance that does not change design, material, color or outward appearance is outside the review. Under the town bylaws a demolition permit for a building found historically significant and preferably preserved can be held for six months. Connecting to or altering the public sewer needs a written permit from the Sewer Commission, with building sewer applications due 45 days before the planned installation (rules of January 2021). Work near wetlands or water bodies needs a Conservation Commission permit before it starts.",
+  "permitSource": "https://www.shirley-ma.gov/224/Inspection-Services ; https://www.shirley-ma.gov/428/Historical-Commission ; https://shirley-ma.gov/DocumentCenter/View/370/Shirley-General-Town-Bylaws-Without-Maps-07-24-2023-PDF ; https://www.shirley-ma.gov/DocumentCenter/View/572/Sewer-Use-Rules-and-Regulations-PDF (site refused automated reading on 2026-12-14; read through the search engine copy); address also at https://permitsaige.com/directory/ma/shirley-ma",
+  "checked": "2026-12-14",
+  "notConfirmed": "How building permits are filed (online or paper), office hours, which streets have public sewer, text of the wetland bylaw."
+ },
+ "sherborn": {
+  "permitOffice": "Sherborn Building Department (town website page 'Building Inspector'). Building, electrical, plumbing, gas and sheet metal permit applications may now be made online through the town's permit portal. The fee schedule in effect since April 1, 2023 says work started without a permit is charged double the fee.",
+  "permitSource": "https://sherbornma.org/439/Building-Inspector ; https://sherbornma.org/203/Permit-Fees-as-of-April-1-2023-PDF (search-engine copies, 2026-12-14; site refused the connection)",
+  "zoning": "Residential districts by minimum lot size: RA 1 acre, RB 2 acres, RC 3 acres (Groundwater Protection Committee table).",
+  "zoningSource": "https://sherbornma.org/DocumentCenter/View/3533/ (search-engine copy, 2026-12-14)",
+  "wellsAndSeptic": "Sherborn is nearly all private wells and private septic systems (Board of Health memo, September 2025); each residential parcel holds its own well and septic. Board of Health well regulations: a private well is to be no less than 25 feet from any lot line, 75 feet from any adjacent well, 10 feet from any building or projection of it, and 50 feet from any part of the septic system. A 2022 study of 41 private wells in town found detectable PFAS6 in 62 percent of them.",
+  "wellsSource": "https://sherbornma.org/DocumentCenter/View/3777/Article-II-Water-Supply ; https://sherbornma.org/DocumentCenter/View/3695/ ; https://sherbornma.org/DocumentCenter/View/3533/ (search-engine copies, 2026-12-14)",
+  "historicDistrictRule": "Sherborn Center Local Historic District, with design review guidelines from 2007: exterior construction on a building in the district that is visible from a public way or place requires review by the Sherborn Historic District Commission.",
+  "historicSource": "https://www.sherbornma.org/DocumentCenter/View/483/ (search-engine copy, 2026-12-14)",
+  "notConfirmed": "Street address, phone and hours of the Building Department; whether paint color is exempt from district review and how fast the commission must answer (code text at https://ecode360.com/38074557 could not be tied to Sherborn with certainty); whether a demolition delay bylaw exists.",
+  "checked": "2026-12-14"
+ },
+ "acton": {
+  "permitOffice": "Acton Building Division, 472 Main Street, Acton, MA 01720 (Town Hall; the Building Commissioner and the Historic District Commission share the address). Permit applications are filed online in OpenGov with a free account.",
+  "permitSource": "https://actonma.gov/m/faq?cat=13 ; https://actonma.gov/101 (search-engine copies, 2026-12-14; site refused the connection)",
+  "historicDistrictRule": "Three local districts: Acton Centre, South Acton and West Acton. Before another town office issues an approval such as a building permit for a property in a district, the owner needs a Certificate of Appropriateness or of Non-Applicability from the Historic District Commission. A March 2025 commission letter lists paint color among work that typically needs no Certificate of Appropriateness; routine maintenance usually goes through as Non-Applicability. The design guidelines call windows one of the most important elements of a building and prefer wood; commissioners have said in meetings that restoring old sash is often preferable to replacing it. Minutes from 2024 discuss J-channel and casing depth at windows on a vinyl-sided building. Demolition Guidelines were adopted June 14, 2022. Contact: 978-929-6633, hdc@acton-ma.gov.",
+  "historicSource": "https://actonma.gov/114 ; https://www.acton-ma.gov/DocumentCenter/View/1026 ; https://www.acton-ma.gov/DocumentCenter/View/6976/ ; https://actonma.gov/DocumentCenter/View/8047/ ; https://actonma.gov/Archive.aspx?ADID=20797 (search-engine copies, 2026-12-14)",
+  "sewer": "Town sewer serves the Middle Fort Pond Brook sewer area only; it has its own treatment facility. A Sewer Commissioners record of September 2023 says homes in the sewer district whose septic system fails are required to connect. When a property connects, the old septic system is inspected and abandoned. Fort Pond Brook is one of two main tributaries that cross Acton to the Assabet River.",
+  "sewerSource": "https://actonma.gov/778/WWTF-Rehab-Project ; https://actonma.gov/DocumentCenter/View/5003/ ; https://actonma.gov/DocumentCenter/View/5488/ (search-engine copies, 2026-12-14)",
+  "notConfirmed": "Share of homes on septic; local wetlands setback; demolition delay bylaw; zoning lot sizes; phone of the Building Division.",
+  "checked": "2026-12-14"
+ },
+ "rutland": {
+  "permitOffice": "Rutland Building Department, 246 Main Street (the Annex Building), Rutland, MA 01543. The department has a part-time building inspector and a part-time assistant, plus two on-call inspectors.",
+  "permitSource": "https://cmrpc.org/wp-content/uploads/2024/01/Rutland-Master-Plan-072723-.pdf (Rutland Master Plan, adopted August 31, 2023; read 2026-12-14)",
+  "zoning": "Master Plan 2023: R60 is by far the largest district, meant for single-family homes without public water or sewer, minimum lot one and one-half acres. R40, centered on the Town Center, is for single-family homes with public water and sewer, minimum lot one acre. An accessory dwelling unit bylaw passed at the Fall 2021 Town Meeting allows a unit by special permit in R-40 and R-60, up to 1,000 square feet or 40 percent of the existing floor area, with three on-site parking spaces, the owner living on site at least 6 months a year and any outside entrance on the side or rear.",
+  "waterSewer": "Master Plan 2023: town water comes from Muschopauge Pond alone, under a state withdrawal permit. In 2018 the town imposed a moratorium on new water and sewer hookups. In a 2022 town survey 42 percent of respondents had a private well serving their own property and 56 percent town water; close to half had private septic. Around Sandy Beach, lots laid out as summer camps before zoning became year-round houses and their septic systems and water supply proved too small.",
+  "historicDistrictRule": "Master Plan 2023: Rutland has no historic district and no demolition delay bylaw; the plan suggests studying both.",
+  "history": "Master Plan 2023: a red maple in the town marks the center of the state. The state tuberculosis sanitarium and a Veterans hospital (opened 1923) brought houses to Maple Street and the town center. The Rutland Heights hospital buildings were demolished in 2005. First zoning districts date from 1962. Finnish families bought and revived old farms after World War I.",
+  "planSource": "https://cmrpc.org/wp-content/uploads/2024/01/Rutland-Master-Plan-072723-.pdf (read 2026-12-14)",
+  "notConfirmed": "Whether the 2018 hookup moratorium is still in force; whether the 2021 ADU bylaw was updated after the 2025 state rule; phone, hours and online portal (a third-party directory lists them; not used).",
+  "checked": "2026-12-14"
+ },
+ "natick": {
+  "permitOffice": "Natick Building Department. A town checklist says permit applications can be filed at Natick Town Hall, 13 East Central Street, and recommends talking to the building commissioner before applying.",
+  "permitSource": "https://www.natickma.gov/DocumentCenter/View/4584/Natick-Solar-Permitting-Checklist (search engine copy; natickma.gov refused the connection on 2026-12-14)",
+  "wetlandsRule": "The Natick Conservation Commission applies the state Wetlands Protection Act and the town's own Wetland Protection By-law (Article 79, Section 2). The town FAQ says a home improvement project inside the 100-foot buffer zone most likely needs the commission's approval.",
+  "wetlandsSource": "https://natickma.gov/FAQ.aspx?TID=28 (search engine copy, 2026-12-14)",
+  "aquifer": "The town stormwater bylaw (October 2019) refers to a Natick Aquifer Protection District where groundwater recharge is to be maximized.",
+  "aquiferSource": "https://www.mass.gov/doc/natick-stormwater-bylaw-approved-october-2019/download (search engine copy, 2026-12-14)",
+  "demolitionDelay": "A Massachusetts Historical Commission map of towns with a demolition delay bylaw lists Natick. Length and building age not confirmed.",
+  "demolitionSource": "https://www.somervillema.gov/sites/default/files/documents/historic/hpc-map-of-demolition-delays-07-10-2014.pdf (search engine copy)",
+  "plan": "Natick 2030+ master plan, executive summary: one land use goal is to maintain the character of the neighborhoods and limit the aesthetic impacts of tear downs. Maps from 1877 and 1899 show a well developed Town Center.",
+  "planSource": "https://natickma.gov/DocumentCenter/View/7928/Executive-Summary ; https://natickma.gov/DocumentCenter/View/7885/Chapter-3-Existing-Conditions (search engine copy)",
+  "history": "Settled 1651 by John Eliot as a praying town; incorporated 1781. 23 shoe factories by 1880. An 1874 fire burned 18 downtown business blocks. South Natick lies on the Charles River; Lake Cochituate and Dug Pond are in town. Walnut Hill has Victorian houses north of downtown; Wethersfield is a 1950s ranch-house development; Oak Street grew from summer cottages around Jennings Pond. Routes 9, 16, 27 and 135 cross the town, about 16 square miles.",
+  "historySource": "https://en.wikipedia.org/wiki/Natick,_Massachusetts (read 2026-12-14; secondary source)",
+  "checked": "2026-12-14",
+  "notConfirmed": "online filing, demolition delay length, zoning setbacks, sewer coverage, paint colour review in the three local historic districts"
+ },
+ "princeton": {
+  "permitOffice": "Permits come from the town's Building Inspector. Office address and online filing not confirmed.",
+  "permitSource": "https://princeton-ma.proudcity.com/guidance-and-requirements-for-accessory-dwelling-units (search engine copy; the site returned 403 on 2026-12-14)",
+  "adu": "The town's accessory dwelling unit page says a building permit from the Building Inspector is needed and will not be issued without a Planning Board Site Plan Review decision. The Historical Commission is involved if the building is over 100 years old.",
+  "housingRule": "The town's housing options page says the zoning by-laws do not permit new multi-family construction, that almost all housing is single-family homes on large lots, and that an existing house on a parcel of 3 acres or more can be remodeled into a 2- or 3-family.",
+  "housingSource": "https://princeton-ma.proudcity.com/overview-of-housing-options (search engine copy, 2026-12-14)",
+  "septic": "The Planning Board notes in 2025 minutes that siting septic systems and wells is a challenge in any development in Princeton.",
+  "septicSource": "https://princeton-ma.proudcity.com/meetings/planning-board-meeting-november-19-2025-2 (search engine copy, 2026-12-14)",
+  "wells": "MassDEP publishes a bedrock water quality map (uranium probability) for Princeton based on a USGS study of private wells.",
+  "wellsSource": "https://www.mass.gov/doc/bedrock-water-quality-map-uranium-probability-princeton/download",
+  "history": "Settled 1743, incorporated 1759 from land that had been part of Rutland; took in part of Westminster in 1870. Mount Wachusett stands on the Princeton-Westminster line with its entrance in Princeton. About 35 square miles of land.",
+  "historySource": "https://en.wikipedia.org/wiki/Princeton,_Massachusetts (read 2026-12-14; secondary source)",
+  "checked": "2026-12-14",
+  "notConfirmed": "office address, online filing, lot size and setbacks, local wetlands bylaw, demolition delay"
+ },
+ "uxbridge": {
+  "permitOffice": "Uxbridge Building Department, Town Hall, 21 South Main Street. Since June 10, 2026 the town uses a new online permitting system for residential, sheet metal, plumbing, gas and electrical permits and for inspection requests; a paper application carries an extra administration fee.",
+  "permitSource": "https://www.uxbridge-ma.gov/building-department (search engine copy; uxbridge-ma.gov refused the connection on 2026-12-14)",
+  "historicDistrictRule": "The Uxbridge Historic District Commission protects the exterior of properties in the district that are visible from any public way. The bylaw provides certificates of appropriateness, non-applicability and hardship; the owner files an application with the commission.",
+  "historicSource": "https://www.uxbridge-ma.gov/historic-district-commission ; https://ecode360.com/26807992 (search engine copy, 2026-12-14)",
+  "wetlandsRule": "The Uxbridge Conservation Commission has administered the state Wetlands Protection Act since 1972.",
+  "wetlandsSource": "https://www.uxbridge-ma.gov/conservation-commission (search engine copy, 2026-12-14)",
+  "history": "Incorporated 1727 from part of Mendon. First woolen mill 1809; about twenty mills by 1855. The Blackstone Canal ran through town until 1848. Villages include North Uxbridge, Ironstone, Wheelockville, Hecla and Rogerson's Village. Blanchard's quarry supplied granite for the region. About 30 square miles; Route 146 crosses the town; it borders Rhode Island.",
+  "historySource": "https://en.wikipedia.org/wiki/Uxbridge,_Massachusetts (read 2026-12-14; secondary source)",
+  "checked": "2026-12-14",
+  "notConfirmed": "zoning lot sizes and setbacks, sewer and water coverage, local wetlands bylaw, whether the district commission reviews paint colour"
  }
 }

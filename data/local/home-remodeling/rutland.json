@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "rutland",
+ "meta": "Home remodeling in Rutland, MA: finish a full basement, warm the bonus room, rework a 1990s or 2000s colonial. Permits explained. Free estimate.",
+ "answer": "Newer colonials fill much of Rutland, and the cheapest extra room in one of them is often already built: a full basement or a raw space over the garage. Waterfront Construction remodels Rutland houses from the inside, and the [home remodeling page](/services/home-remodeling) shows how a larger project is organized.",
+ "sections": [
+  {
+   "heading": "A basement that behaves like a room",
+   "paragraphs": [
+    "Of the town's homes, 48% came in the 1990s, 2000s and 2010s, years when poured concrete walls were the standard. Concrete that looks dry still gives off moisture. Tape a square of clear plastic to the wall and the floor, wait two days, and look for beads on the back.",
+    "If it stays dry, glue rigid foam to the wall, frame inside it and keep wood off the slab. Leave the main valve, the cleanout, the panel and the well tank reachable behind doors. Plan the ceiling around the beam and the ducts, since dropping all of it to the lowest point makes a tall basement feel short."
+   ]
+  },
+  {
+   "heading": "The cold room upstairs",
+   "paragraphs": [
+    "A bonus room over the garage has five outside surfaces: floor, three walls and roof. At 1,122 feet that is hard on a room fed by one long duct. Adding heat alone seldom satisfies. Open the knee walls, block the air running under the floor, fill the garage ceiling, and then decide on a small heat pump head.",
+    "Doors matter too. If the only way in is through a bedroom, a short new hall can turn a spare space into an office or a guest room people will use."
+   ]
+  },
+  {
+   "heading": "Formal rooms nobody sits in",
+   "paragraphs": [
+    "Plans from the 1990s saved the front of the house for a dining room and a living room. Combining them, or giving one to a home office with glass doors, keeps the disruption to two rooms and leaves the kitchen alone. Floor joists in those years were often wood I-beams. They must never be notched, and holes are allowed only where the maker's chart says.",
+    "Layout changes need a building permit and an inspection before drywall goes up. A bedroom in the basement must have an escape opening, and on a septic lot it raises the question of capacity as well. The Building Department's address is on our [Rutland page](/service-areas/rutland)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is an egress window possible in a poured wall?",
+   "a": "Yes. The concrete is saw-cut and a well with a drain is set outside. Price it before drawing a bedroom there."
+  },
+  {
+   "q": "Can I move the basement stairs?",
+   "a": "It means new framing around the opening on the first floor. If the stairs are only ugly, refinishing them is far cheaper."
+  },
+  {
+   "q": "Who files for wiring and heat?",
+   "a": "Each trade files its own permit, under its own Massachusetts license. The building permit covers walls and structure."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); USGS elevation; IRC R310; Rutland Master Plan 2023.",
+ "derived": {
+  "48": "18+17+13"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "acton",
+ "meta": "Kitchen remodeling in Acton, MA: gas or induction, a hood that really vents, split-level walls and condo rules. Free itemized estimate.",
+ "answer": "Pick the stove first and an Acton kitchen plan gets simpler, because the fuel settles the hood, the wiring and part of the permit list. Waterfront Construction remodels kitchens in Acton, in single houses and in condominiums. Cabinet grades, counters and the usual sequence are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas range or induction top",
+   "paragraphs": [
+    "Pipeline gas from National Grid already warms 52% of occupied homes, so a gas range is often an easy connection. A gas fitter with a state license extends the line and files for it. Induction needs none of that, but it wants a heavy dedicated circuit, and an older electrical panel may have no room left. Count the open breaker spaces before choosing.",
+    "If you are undecided, have the electrician run the cable while the walls are open and cap it. The next owner, or you in a few years, can switch fuels without cutting tile."
+   ]
+  },
+  {
+   "heading": "A hood that leaves the house",
+   "paragraphs": [
+    "A fan that filters air and blows it back into the room removes some grease and no moisture. The better path is a short metal duct straight out through a wall or the roof, with few elbows. On an inside wall that duct needs a route, and in a house with trusses or a finished room above, the route shapes the layout.",
+    "Bigger is not always wiser. A very strong hood in a tight house pulls air down the flue of a water heater. Ask about makeup air when the fan is large."
+   ]
+  },
+  {
+   "heading": "Splits, colonials and condos",
+   "paragraphs": [
+    "The half wall or full wall between kitchen and living room in a split-level is the usual candidate for removal. It may help hold the roof, so the beam above it should be sized by an engineer, and that part requires a building permit. Cabinets and counters alone do not.",
+    "In the 2,254 units of Acton's larger buildings, drains stack floor over floor. Shifting a sink across the room can be impossible without opening a neighbor's ceiling. Read the association's rules on work hours, water shutoffs and hood vents first. Filing steps are on our [Acton page](/service-areas/acton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "White cabinets, dark island",
+  "text": "Our finished kitchen is in Mansfield, 33 miles south: shaker-style doors, three glass pendants, gray tile and a veined island top that folds down one end. The page does not say which fuel the range uses or how the hood is vented."
+ },
+ "faqs": [
+  {
+   "q": "Is a downdraft vent as good as a hood?",
+   "a": "Seldom. Steam rises, and a downdraft has to pull it the wrong way. It suits an island where a hood would block the view."
+  },
+  {
+   "q": "Where should outlets go on an island?",
+   "a": "Plan them with the electrician and the stone shop together. Side panels or pop-up units avoid a cut in the main surface."
+  },
+  {
+   "q": "Can old cabinets be refaced?",
+   "a": "If the boxes are square and dry, yes. It saves the layout, so do it only if you like where things are."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25040); MassGIS utility layers; 780 CMR; 248 CMR."
+}

@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "wayland",
+ "meta": "Bathroom remodeling in Wayland, MA: keep or replace pastel tile, fit a second bath, move the baseboard heat. Plumbing permits explained.",
+ "answer": "Wayland's median home dates from 1962, an era that often gave several bedrooms one full bath to share. Waterfront Construction remodels bathrooms in Wayland, and the question is often whether to redo that room or make a second one. The wet-wall details live on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Keep the pink tile?",
+   "paragraphs": [
+    "Some owners love it. Tile from that era was often set by hand in thick mortar, and if it sounds solid when tapped it may outlast its replacement. A sensible middle course is to keep the walls, regrout, and change the vanity, light, toilet and fan.",
+    "It stops being sensible when the valve behind the tub fails, since reaching it means breaking tile nobody makes anymore. See if the valve can be opened from the closet on the other side. A neat access panel there has saved many an old bathroom.",
+    "Cracked grout along the tub, a soft spot by the toilet or a stain on the ceiling below are signs that water has already got through. Then the room comes apart."
+   ]
+  },
+  {
+   "heading": "Finding room for a second bath",
+   "paragraphs": [
+    "Look for space beside or above plumbing that exists. Two back-to-back closets can become a shower room. A wide hall linen closet may take a half bath. Every foot farther from the main stack makes the drain harder to slope inside the joists.",
+    "Because Wayland's septic review looks at bedrooms and living area, a bath carved out of existing space is a different question from a new bedroom. Mention it to the Board of Health anyway if the house has its own system. The office is listed on the [Wayland page](/service-areas/wayland).",
+    "New or relocated drains mean a plumbing permit, taken out by the plumber. New walls add a building permit."
+   ]
+  },
+  {
+   "heading": "Heat and steam",
+   "paragraphs": [
+    "Where a boiler feeds hot-water baseboard, the heater in a small bath often sits exactly where the new vanity or shower should go. It can be swapped for a tall panel radiator or moved to another wall. Do it while the boiler is off and the floor is open.",
+    "Steam is the other half. With 27 days a year that stay below freezing, moist air pushed into a cold attic turns to frost and then drips. The fan duct has to run all the way outdoors, insulated, with as few bends as the framing allows. Outlets in the room get ground-fault protection as part of the work."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have built",
+  "text": "The bathroom album mixes several homes: walk-in showers in tile, a pair of corner units with angled fronts and clear glass panels. No locations are given, and none is presented as a Wayland house."
+ },
+ "faqs": [
+  {
+   "q": "Can I swap the tub for a shower if it is the only one?",
+   "a": "You can. Families with small children, and future buyers, often want one tub in the house, so decide with that in mind."
+  },
+  {
+   "q": "Why is my bathroom floor so high?",
+   "a": "The mortar bed under old tile is thick. Taking it out can bring the floor level with the hall."
+  },
+  {
+   "q": "Do I need a permit to retile?",
+   "a": "No. The plumbing permit starts when a drain moves."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035); NOAA 1991-2020 normals; Wayland Board of Health guide, checked 2026-12-14.",
+ "derived": {}
+}

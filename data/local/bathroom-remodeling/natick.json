@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "natick",
+ "meta": "Bathroom remodeling in Natick, MA condos and houses: shared pipes, water shutoffs, sound underlay, plumbing permits and fans.",
+ "answer": "Of Natick's 15,777 homes, 4,455 are in buildings with five or more units, where a bathroom shares its pipes, its floor and its noise with other people. Waterfront Construction remodels baths in those buildings and in single-family houses. Tile, showers and fixtures are on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Before the first tile comes off",
+   "paragraphs": [
+    "Ask the property manager four things. Who shuts the water, and does one valve cover the whole stack? Which hours allow demolition? Where can debris go, and may the elevator be used? What does the association want to see from the contractor and the plumber?",
+    "Read the unit deed for the line between your property and the common pipes. A drain inside your wall may serve three floors. Touching it without consent can leave you responsible for a neighbor's ceiling."
+   ]
+  },
+  {
+   "heading": "Moving a drain through a concrete floor",
+   "paragraphs": [
+    "In a concrete building the toilet stays where it is, more or less. Coring a slab needs an engineer and the association's approval, and some slabs contain cables that must never be cut. Wood-framed buildings allow more, but the pipe drops into the ceiling of the unit below.",
+    "Good results come from working with the fixed points. A wall-hung vanity frees floor, a tub swapped for a shower on the same drain widens the room, and a pocket door removes the swing. Curbless showers are difficult without depth to recess the pan, so ask early."
+   ]
+  },
+  {
+   "heading": "Noise, steam and permits",
+   "paragraphs": [
+    "Tile transmits footsteps. Many associations name a minimum sound rating for hard floors, and an underlay under the tile is the usual answer. Get the number in writing and keep the product sheet.",
+    "Fans in multi-unit buildings often join a shared duct, where a stronger motor could push damp air into another unit. Have the duct inspected before changing the fan; code wants it to end outdoors. Receptacles in the room need ground-fault protection. Relocated drains call for a plumbing permit, and structural work for a building permit; filing details are on the [Natick page](/service-areas/natick)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers in our album",
+  "text": "Our bathroom photos cover walk-in tile showers, two corner units with angled glass and one tub with a hinged panel. Towns are not given for any of them, and we cannot tell you that one was in a condominium building."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace a tub without the association?",
+   "a": "A like-for-like swap may be allowed by your rules, yet the water shutoff still involves the building. Send a short notice either way."
+  },
+  {
+   "q": "Where should the shutoff valves go?",
+   "a": "Behind a labeled access panel inside your unit, so the next repair does not need the whole stack drained."
+  },
+  {
+   "q": "Is a heated floor possible in a condo?",
+   "a": "Electric mats add little height and suit small baths. Check that your panel has a free circuit."
+  }
+ ],
+ "sources": "ACS B25024; IRC M1501.1; 527 CMR 12.00; 248 CMR 3.00.",
+ "derived": {}
+}

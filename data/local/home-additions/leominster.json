@@ -1,0 +1,55 @@
+{
+ "service": "home-additions",
+ "town": "leominster",
+ "meta": "Home additions in Leominster, MA: building up on a tight city lot, what the existing walls must carry, and the sewer form the city asks for.",
+ "answer": "When a Leominster lot has no yard to spare, the spare room is overhead. Waterfront Construction builds additions upward and outward from its Northborough base, and the sequence from drawings to finish is described on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Up or out",
+   "paragraphs": [
+    "Zoning setbacks decide how far a house may spread, and on a narrow lot they may leave only a strip at the rear. A second story or a long dormer keeps the footprint. It is still subject to height limits, and a house that already stands too near a lot line can need zoning relief even to go straight up. Ask for that reading before paying for full drawings."
+   ]
+  },
+  {
+   "heading": "What holds the new floor",
+   "paragraphs": [
+    "Going up adds a floor, its furniture and a new roof to walls and footings that were sized for less. The structural review begins in the basement: footing width, the condition of the foundation, the center beam and its posts. New posts and pads under the beam are a common answer.",
+    "Snow is part of the sum. Leominster's ground snow load is 60 psf in the state table, and a dormer creates a valley and a step where drifting snow piles up. Those rafters are figured separately from the rest."
+   ]
+  },
+  {
+   "heading": "Energy and sewer paperwork",
+   "paragraphs": [
+    "Leominster follows the stretch energy code, adopted in 2013, so insulation, window ratings and air sealing in the new space aim higher than the base code. The designer should state which compliance path is used on the plans.",
+    "The city's checklist for new construction and additions asks for water and sewer connection or added-flow paperwork, or septic or well approval where a property is off the mains. A new bathroom or bedroom makes that form relevant, and it is easier to start early than to chase while framing waits. Contact details sit on the [Leominster page](/service-areas/leominster)."
+   ]
+  },
+  {
+   "heading": "Living under construction",
+   "paragraphs": [
+    "Opening a roof exposes the rooms below. The order of work matters: frame and sheathe the new walls, cover them, and leave the stair opening for last, so dust and weather stay out of the occupied floor."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Winter framing on video",
+  "text": "Our Lynnfield winter clips, 36 miles east, catch green-sheathed walls standing on top of a gray-sided first floor while roof framing goes on. They stop before the inside was finished."
+ },
+ "faqs": [
+  {
+   "q": "Can I add an accessory apartment instead?",
+   "a": "State law permits one by right in single-family zones, capped at 900 square feet or half the main house, whichever is less. Ask Leominster's planners about parking and setbacks."
+  },
+  {
+   "q": "Do we have to move out during a second-story job?",
+   "a": "Often for part of it, mainly while the roof is off and when stairs, water or power are cut over."
+  },
+  {
+   "q": "Is a dormer cheaper than a full second floor?",
+   "a": "It usually involves less demolition and less new framing. The estimate should price them side by side."
+  }
+ ],
+ "sources": "780 CMR snow table; DOER code list; City of Leominster approval checklist; MA ADU rules (2025).",
+ "derived": {}
+}
