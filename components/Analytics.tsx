@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import Script from "next/script";
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-WRN1P8CLYL";
 const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID;
 
 /** True when the estimate CTA was clicked: the on-page form anchor or the contact page. */
