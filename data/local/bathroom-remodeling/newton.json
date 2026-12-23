@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "newton",
+ "meta": "Bathroom remodeling in Newton, MA: small baths in houses 80% built before 1980, old drains, heavy tile floors, outside venting and work in rented units.",
+ "answer": "Bathrooms in Newton tend to be small rooms carved into houses that were planned with one bath or none, so a remodel works around old drains, tight joists and walls never meant to stay wet. Waterfront Construction remodels baths here, from retiling to moving fixtures; what a full remodel covers in general is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What an older Newton bath is built on",
+   "paragraphs": [
+    "Census data date 80% of Newton homes to before 1980, and a large share far earlier. A bath from the first half of the last century commonly has its floor tile laid on two or three inches of cement over plank subflooring, wall tile on wire lath, and an enameled iron tub heavy enough to need several people to carry out. Tearing that out is slow, dusty work, and once the cement is gone the subfloor often sits below the hallway. Leveling or sistering comes before any new tile.",
+    "Joists near an old toilet flange have often been notched or cut for the drain, and decades of small leaks soften the boards around it. Opening the floor tells whether the framing needs reinforcement. When a fixture drain moves, a Massachusetts-licensed plumber pulls the permit, and the new pipe must keep its pitch inside the joist depth, which in a narrow room can fix the toilet location more firmly than the drawing does."
+   ]
+  },
+  {
+   "heading": "Water, air and the walls",
+   "paragraphs": [
+    "Inside a shower, tile and grout shed water but do not stop it. A sheet or liquid membrane, or a sloped liner under the shower floor, keeps the framing dry, and a flood test with the drain plugged should happen before setting tile. In an older house with plaster on the far side of the shower wall, a slow leak shows up years later as a brown ring on the dining room ceiling.",
+    "Many prewar Newton baths relied on a window for air. State rules call for an exhaust fan whose duct ends outdoors, never in the attic space, and ground-fault protection on each outlet in the room. Routing that duct through a finished attic or a balloon-framed wall is often the hardest part of the job, so the path should be chosen before demolition.",
+    "New tile on the same layout does not call for a building permit. Relocating a wall does, and relocating a drain takes a plumbing permit."
+   ]
+  },
+  {
+   "heading": "Rented units and multi-family buildings",
+   "paragraphs": [
+    "Owners occupy 70% of Newton's occupied homes, so roughly 30% are rented, and 21% of the city's homes are in buildings of two to four units. Redoing a bath in an occupied rental means agreeing on water shutoffs with the tenant, keeping a toilet usable each night, and, in a pre-1978 building where painted trim or walls are disturbed past the small per-room threshold, lead-safe work. In a stacked two-family, a bath above a neighbor's ceiling deserves extra care at the membrane and the drain. The [Newton city page](/service-areas/newton) covers the permit office and how applications are filed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photos",
+  "text": "The gallery gathers finished bathrooms from several of our jobs: walk-in showers in tile, neo-angle enclosures, a tub with a hinged glass panel, all with frameless glass. Their towns are left unpublished, so the photos show completed rooms, not a Newton house or the framing found under its floor."
+ },
+ "faqs": [
+  {
+   "q": "Can my old iron tub stay?",
+   "a": "Often, and it can be reglazed. Keeping it spares the carry-out, but its drain and overflow deserve replacement while the wall is open."
+  },
+  {
+   "q": "Why does my bathroom floor sit higher than the hall?",
+   "a": "Older baths were tiled over a thick layer of cement. Removing it can leave the subfloor lower, so the new floor has to be built back up."
+  },
+  {
+   "q": "Can the fan vent into the attic?",
+   "a": "No. Its duct has to run all the way outside."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003, B25024); 454 CMR 22.00; state plumbing and wiring codes.",
+ "derived": {
+  "30": "100-70"
+ }
+}

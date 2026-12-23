@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "norwood",
+ "meta": "Door installation in Norwood, MA: 976 attached homes with shared stoops, sill pans for 49 inches of yearly rain, threshold height and the permit question.",
+ "answer": "Norwood, MA counts 976 attached single-family homes, the townhouse type where an entry can sit close to the next one. Waterfront Construction hangs front, side and sliding patio doors on those and on freestanding houses; units and hardware are covered on our [door page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "The sill is where doors fail",
+   "paragraphs": [
+    "NOAA normals give the town center about 49 inches of precipitation a year. Water that runs off a door and gets past the threshold soaks the subfloor and rim joist below, which is usually the first thing found when an old entry door is pulled. The new door should sit on a sloped sill pan, formed or prefabricated, with the back edge turned up and the front draining to the outside, and the threshold sealed to the pan, rather than caulked to the floor.",
+    "If the rot extends into the rim, the estimate needs a line for replacing it; setting a new door on a punky floor only moves the problem."
+   ]
+  },
+  {
+   "heading": "Swing, height and the weather side",
+   "paragraphs": [
+    "On an attached home the stoop is often shared or small, and the door's swing has to clear a storm door, a railing and the neighbor's path. An inswing door is easier to weatherstrip against wind; an outswing door seals tighter under driven rain but needs room on the landing. Measure the step from the stoop to the threshold too. If the slab has settled, the new threshold can leave a high step, and the answer may be a new landing rather than a lower door.",
+    "Patio sliders on the back of the house face the same water at the bottom track. Check that the track drains outward and that the frame is flashed at the head under the siding."
+   ]
+  },
+  {
+   "heading": "Associations, permits and lead",
+   "paragraphs": [
+    "In a townhouse association, the entry door, its color and the storm door are often controlled by the rules, so get the approved model before ordering. The state permit table lists a like-for-like exterior door as a maybe and leaves the call to the town's building official. Ask the Norwood Building Department, which takes applications online, as listed on the [Norwood page](/service-areas/norwood).",
+    "For doors, the state lead rule applies only above its size limits for disturbed paint, so removing a single painted door and casing in a pre-1978 house may or may not cross the line. The contractor should say which."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors on a documented job",
+  "text": "The case study that lists door installation is the exterior remodel in Lynnfield, about 25 miles north, which includes a new front porch and entry on a single house. It shows the finished exterior; it does not show a sill pan being set, an attached home or Norwood's permit decision."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel for a front door?",
+   "a": "Both work. Steel dents and can sweat in cold; fiberglass resists dents and can be stained. The frame and sill matter more than the slab."
+  },
+  {
+   "q": "Can a new slab go in my old frame?",
+   "a": "When the jamb is plumb and the sill solid, it can. If the sill is rotted or the frame has racked, a prehung door is the cleaner fix."
+  },
+  {
+   "q": "Why is there a draft under my door?",
+   "a": "Most often a worn sweep, or a threshold sitting too low. An adjustable threshold and fresh weatherstrip can close it on a square frame."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA PRISM normals 1991-2020; state permit table.",
+ "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "webster",
+ "meta": "Bathroom remodeling in Webster, MA: small baths in pre-1960 houses, mortar-bed floors, drains and venting, shower waterproofing, rented units.",
+ "answer": "Bathrooms are among the rooms Waterfront Construction remodels in Webster, MA. Nearly half the houses in town predate 1960, so the typical bath here is small, sits on old framing and drains through old pipe. Our bathroom process from demolition to glass is on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms on old framing",
+   "paragraphs": [
+    "In Census figures, 48% of Webster's homes were built before 1960. A bath from those years is often barely wider than its tub, with a cast-iron tub, a pedestal or wall-hung sink and tile set in a thick mortar bed. That bed is heavy to break out and haul, and under it there are sometimes joists notched or cut for a drain decades ago. Ask that the estimate say how the floor will be brought flat and whether sistering or replacing joists is priced or left as an allowance.",
+    "Keeping the toilet, tub and sink where they are is the cheapest layout. Moving the toilet even a short distance means a plumbing permit and a new path for its drain through the floor framing, and in a small room that path decides what is possible. Plan the drains first, then the tile."
+   ]
+  },
+  {
+   "heading": "Water behind the tile, air out of the room",
+   "paragraphs": [
+    "Tile is not a waterproof layer, and neither is the board behind it. A sheet membrane set in thin-set or a liquid coating carried over the curb, into any niche and down to a drain made for it keeps water out of the wall. Cement board by itself lets water through. Ask which system is used and whether it gets a flood test before tile goes on.",
+    "Massachusetts requires the bath fan to discharge all the way outdoors, not into an attic or soffit, and GFCI protection on all bathroom outlets. In an old house with an attic over the bath, keep the duct short and insulated so condensation does not run back into the fan. A fan sized for the room and run on a timer clears steam that a window alone does not."
+   ]
+  },
+  {
+   "heading": "Remodeling a rented unit",
+   "paragraphs": [
+    "About 40% of Webster's occupied homes are rented. A bath remodel in a rental runs on the tenant's calendar: how many days without a working toilet, whether the unit has a second bath, and when water is shut off. In a building with several units, closing one riser may cut water to the neighbors too, so the estimate should state how long and on which days.",
+    "On a pre-1978 building, tearing out painted walls or trim can bring the Massachusetts lead-safe rules into play. Filing details for Webster are on the [Webster page](/service-areas/webster)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have finished",
+  "text": "We have photos from several bath jobs whose towns are unpublished: walk-in showers finished in tile, a pair of neo-angle glass enclosures, a tub with a hinged glass panel, all with frameless glass. Webster is not among them."
+ },
+ "faqs": [
+  {
+   "q": "Can an old cast-iron tub stay?",
+   "a": "Yes, if the finish is sound or worth reglazing. It is very heavy, so keeping it in place often saves demolition and protects the floor around it."
+  },
+  {
+   "q": "Can a tub be swapped for a walk-in shower?",
+   "a": "Usually. The drain may need to move and grow, and a curbless shower needs the floor recessed, which old joists may not allow."
+  },
+  {
+   "q": "Do tenants need to leave during a bath remodel?",
+   "a": "Only if the unit has no other bathroom for the days the toilet is out. Otherwise a schedule agreed in writing is enough."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25003); 454 CMR 22.00.",
+ "derived": {
+  "40": "100-60"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "bedford",
+ "meta": "Whole-house remodeling in Bedford, MA: layout and bearing walls, newer houses from 1990 on, basement bedrooms and egress, and condo buildings.",
+ "answer": "Waterfront Construction handles layout changes and whole-floor remodels in Bedford, about 22 miles northeast of Northborough. More than a third of the town's homes were built in 1990 or later, so a Bedford remodel is as likely to rework the formal rooms of a 1990s colonial as to open up an older house. The general sequence is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling a newer house",
+   "paragraphs": [
+    "The Census shows 13% of Bedford homes built in the 1990s, 13% in the 2000s and 12% in the 2010s: 38% in thirty years. Houses from those decades were often framed with engineered lumber, I-joists or trusses, and many have a formal living and dining room that sees little use. Turning those rooms into an office, a family room or a first-floor bedroom for someone who can no longer manage stairs is the kind of brief these houses produce.",
+    "Engineered framing changes the rules. I-joists cannot be notched or drilled except where the manufacturer allows, and a truss cannot be cut at all without an engineer's repair detail. Before a partition is removed, someone should look at the framing from the basement and the attic and work out which members carry what. The permit drawings should show any new beam and the posts that take it down to the foundation."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Finishing a basement adds living space inside walls that already exist, but a room meant for sleeping needs a way out in a fire under IRC R310: an opening big enough for an adult to climb through, with a well dug outside if the sill is below grade. Cutting that hole in a poured wall takes a concrete saw and a plan for the header above it.",
+    "Moisture comes first. Look for efflorescence on the walls, stains at the base, or a sump that runs in spring. Insulating with rigid foam against the concrete, rather than fiberglass in a stud wall touching it, keeps condensation off the framing. New plumbing for a basement bath and new circuits need permits from licensed trades."
+   ]
+  },
+  {
+   "heading": "Condos and multi-unit buildings",
+   "paragraphs": [
+    "Bedford has 1,013 homes in buildings with five units or more. Remodeling one of them is usually limited by the association and the building: which walls are common, where the plumbing stacks run, and whether fire separations between units can be touched. Bring the master deed's alteration rules and get the board's approval on paper before design. Anything that moves a wall needs a building permit; the town office is on our [Bedford page](/service-areas/bedford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a wall come out of my 1990s colonial?",
+   "a": "Often, once what it carries is known. Trusses and I-joists need a manufacturer or engineer detail before any cut is made."
+  },
+  {
+   "q": "What makes a basement room a legal bedroom?",
+   "a": "An escape opening that meets the code size, plus working smoke and carbon monoxide alarms."
+  },
+  {
+   "q": "Does remodeling inside my condo need a permit?",
+   "a": "Structural, plumbing or electrical changes do, and the association usually has to sign off too."
+  }
+ ],
+ "sources": "ACS year built and units in structure; IRC R310.",
+ "derived": {
+  "38": "13+13+12"
+ }
+}

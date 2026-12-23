@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "newton",
+ "meta": "Exterior painting in Newton, MA: 1,906 recorded Colonial Revival houses, Italianate trim, lead-safe prep on old wood, color review in village districts.",
+ "answer": "Painting the outside of a Newton house usually means working on wood that has carried paint for a century, across Colonial Revival cornices and Italianate brackets. Waterfront Construction prepares and repaints existing siding and trim here; preparation, primers and coatings in general are covered on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The houses on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has recorded 7,333 buildings and sites in Newton. Of the dated ones, 3,433 come from the nineteenth century and 2,819 from the first half of the twentieth century. Colonial Revival is the style recorded most often, with 1,906 entries, followed by Queen Anne and, further down, 388 Italianate buildings.",
+    "Each style puts the painter's time in a different place. A Colonial Revival house has broad flat clapboard, but its cornice, dentils, pilasters and door surround take as long as a wall. Italianate houses have paired brackets under deep eaves, tall window hoods and porch columns with turned details, all hard to reach and full of joints where water sits. Pricing by wall area alone misses most of that; ask for trim to be counted and priced on its own line."
+   ]
+  },
+  {
+   "heading": "Prep on old wood",
+   "paragraphs": [
+    "Paint fails on old houses for reasons that sit under the paint. Peeling that comes back in the same spot each year often traces to moisture: a bathroom without an exhaust fan behind that wall, a gutter spilling over a window head, a roof that lets ice dam water run down inside the cavity. Repainting without fixing the source wastes the job. A walk-around before pricing should note where the failures cluster and why.",
+    "On sound wood, the work is scraping to a firm edge, sanding feathered, spot-priming bare wood, filling cracks with a paintable sealant, and two finish coats. Rotted sills, clapboard ends and the bottoms of porch columns get replaced or consolidated before primer, and that carpentry should be priced separately from the paint.",
+    "Paint applied on top of many old layers may fail by peeling off in sheets. In that case partial removal down to a stable layer, under lead-safe controls, is the honest scope."
+   ]
+  },
+  {
+   "heading": "Lead and color review",
+   "paragraphs": [
+    "In a pre-1978 house, disturbing more than 20 square feet of painted exterior surface brings in the state lead-safe rules: ground covered, debris contained, no open-flame burning or power sanding without a HEPA shroud, and a full cleanup. Scraping a whole Newton house goes well past that line. Painting itself needs no building permit.",
+    "In the village historic districts, exterior changes visible from the street need a certificate. Whether a color change counts depends on the district, and our research did not confirm which of them review color, so ask the preservation planner before picking. District lines and the review office are on the [Newton city page](/service-areas/newton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need permission to repaint in a historic district?",
+   "a": "Repainting in the same color is generally simple; a new color may or may not be reviewed depending on the district. Ask the preservation planner before choosing."
+  },
+  {
+   "q": "Why does paint keep peeling in the same place?",
+   "a": "Usually moisture behind the wood, from inside the house or from a gutter, roof or window head outside. Find the source before repainting."
+  },
+  {
+   "q": "Is all the old paint removed before repainting?",
+   "a": "Only where it no longer holds. Sound paint is scraped to a firm edge and primed; full stripping is for areas where the layers are lifting."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; City of Newton historic preservation pages, search copies.",
+ "derived": {}
+}

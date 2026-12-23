@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "norwood",
+ "meta": "Norwood, MA home improvement: 13,815 homes, many in two- to four-unit buildings, permits filed online with Town Hall, and a porch job 6 miles north.",
+ "answer": "Norwood is about 24 miles east of our shop at 44 Bearfoot Road in Northborough, and Waterfront Construction takes siding, window, door, deck, paint, kitchen, bath, addition and remodeling work here. The company has been run by its founder, Ernando Nunes, since 2017, and a Norwood estimate comes in writing, priced line by line, at no charge.",
+ "sections": [
+  {
+   "heading": "A housing stock split between single houses and small apartment buildings",
+   "paragraphs": [
+    "The Census Bureau puts the town at 13,815 homes. Only 6,460 of them are detached houses, and single-family homes make up 47% of the total. Another 2,660 homes sit in buildings of two to four units, about 19% of the stock, and 3,710 are in buildings with five or more. Of the 13,259 occupied homes, owners live in 54%; the rest are rented.",
+    "That mix decides who signs the contract. In a two-family where the owner lives downstairs, the person paying for new windows is also the landlord of the unit above, and the work has to be scheduled around a tenant. In a condominium, the association, not the unit owner, usually controls the outside walls, roof and shared pipes, so its approval comes before the estimate is worth much. The state registration rule for home-improvement contractors covers owner-occupied buildings of one to four units, which reaches Norwood's two- and three-family houses whenever the owner lives in one of the units; ours is #196540 and can be checked in the state's public lookup.",
+    "The middle home value in the same survey is $651,700. At that value a defect hidden under new finishes, a soft sill or a drain with no slope, is paid for again at sale. A written scope should say what gets opened and looked at before anything is closed up."
+   ]
+  },
+  {
+   "heading": "How Norwood permits are filed",
+   "paragraphs": [
+    "The Building Department is on the ground floor of Town Hall, Room 8, at 566 Washington Street, open weekdays from 8 a.m. to 4 p.m. It enforces the state building, electrical, plumbing and gas codes along with the Norwood Zoning By-Law. Applications go through the town's online system, EnerGov Citizen Self Service: the applicant registers an account, uploads the application, pays the fee and prints the issued permit from the same portal.",
+    "Two questions settle most permit confusion before work starts: whose account the application is filed under, and when the owner will see the printed permit. Electrical, plumbing and gas work are permitted to the tradesperson holding the state license for that work, not to the general contractor.",
+    "One detail is particular to this town. Electricity comes from the Norwood Municipal Light Department, a town-owned light plant, and gas from National Grid. A meter move or service upgrade that a kitchen or addition needs is arranged with the light department."
+   ]
+  },
+  {
+   "heading": "Age of the houses and the historic record",
+   "paragraphs": [
+    "The median Norwood home was built in 1960. A quarter of the stock predates 1940, and 71% was built before 1980, so on most houses the old paint has to be presumed to contain lead until a test says otherwise. Each service page explains where the state lead-safe rule starts for that trade.",
+    "The Massachusetts Historical Commission inventory lists 303 buildings and sites in town; 194 are dated to the 1800s and the oldest to 1680. The state data show no local historic district and no National Register district here, so there is no district commission reviewing exterior changes. Before taking down an old barn, ell or porch, ask the Building Department whether any town review applies. The [exterior painting page for Norwood](/services/exterior-painting/norwood) covers the house styles that inventory records."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The closest job we have documented",
+  "text": "Our nearest published case study is in Needham, about 6 miles north: a covered porch built across the front of a two-story colonial. Its photos cover the excavation along the house, the new concrete foundation, and the framing for posts and roof with house wrap on the wall behind. They end at framing, so the finished trim and paint are not shown, and it is not a Norwood house."
+ },
+ "faqs": [
+  {
+   "q": "How far is Norwood from your shop?",
+   "a": "About 24 miles, measured in a straight line from our office in Northborough. Call (508) 816-2726, Monday to Saturday, 7am to 6pm."
+  },
+  {
+   "q": "Which nearby towns do you also cover?",
+   "a": "Westwood is about 2 miles northwest; Dedham, Canton and Walpole are near 4; Sharon and Medfield about 5; Dover and Needham about 6."
+  },
+  {
+   "q": "Does Norwood have a historic district that reviews exterior work?",
+   "a": "The state's historic data list none, local or National Register. Demolition of an old building is a separate question to put to the Building Department."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25035, B25034); MHC MACRIS via MassGIS; MassGIS utility layers; Town of Norwood building and permitting pages, search copies read 2026-12-23.",
+ "derived": {
+  "2660": "1199+1461"
+ }
+}

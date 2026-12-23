@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "webster",
+ "meta": "Interior painting in Webster, MA: plaster repair, lead-safe prep once a room passes 6 sq ft, old oil trim, and painting occupied homes and rentals.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Webster homes. The housing here is old enough that most rooms involve plaster, layers of old paint and, often, lead rules, so preparation sets the price. Products and our sequence for a room are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "The lead line inside a room",
+   "paragraphs": [
+    "Census decades do not split at 1978, but 66% of Webster's homes were built before 1980, and only part of the 1970s group, 7% of all homes, can fall after the cutoff. So at least 59% of the town's housing is old enough for Massachusetts lead-safe rules. Inside, those rules apply once paid work disturbs more than 6 square feet of painted surface in one room.",
+    "That line is crossed quickly. Scraping a window stool, sanding a stair rail, cutting out a cracked ceiling patch or stripping a door frame each counts. Then the room is set up with plastic, the work is done with low-dust methods, and cleanup is checked before the room is used again. Ask how the painter decides which rooms are covered, and get it in writing."
+   ]
+  },
+  {
+   "heading": "Plaster and old trim",
+   "paragraphs": [
+    "Plaster walls move a little with the seasons, and hairline cracks along corners come back if they are only filled. Taping them with mesh and skim-coating, or setting the plaster back onto the lath with washers where it has come loose, lasts longer. A ceiling that has sagged away from its lath may need to come down, which is a different job.",
+    "Old trim is often oil paint under newer coats. Latex laid straight over glossy oil peels off in strips. A quick test with rubbing alcohol on a hidden spot tells which is which; oil gets a light scuff and a bonding primer first. Some older ceilings carry calcimine, a chalky coating that new paint will not grip until it is washed off or sealed."
+   ]
+  },
+  {
+   "heading": "Painting with people at home",
+   "paragraphs": [
+    "About 40% of Webster's occupied homes are rented, so painting may have to fit between one lease and the next, or go on with a household still living in the rooms. Furniture moved to the middle and covered, one or two rooms at a time, and walls that can be touched by evening are a reasonable plan to agree on. In a rental the turnover window is short, so ask for a start and finish written down.",
+    "Painting needs no building permit. More about housing in town is on the [Webster page](/service-areas/webster)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "Sometimes, if it is tight and sealed with a primer made for it. Loose or layered paper is better stripped, since seams show through paint."
+  },
+  {
+   "q": "Why do my ceiling cracks keep returning?",
+   "a": "Plaster that has let go of its lath moves with every footstep above. It needs reattaching; filler alone cracks again."
+  },
+  {
+   "q": "Does lead testing come before the estimate?",
+   "a": "On a pre-1978 house the safe assumption is that old coats contain lead. A test can rule it out for a given surface."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "59": "66-7",
+  "40": "100-60"
+ }
+}

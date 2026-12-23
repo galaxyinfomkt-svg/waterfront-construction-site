@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "dudley",
+ "meta": "Kitchen remodeling in Dudley, MA: 1950s and 1960s houses, wiring and pipes behind the walls, gas or propane for the range, trade permits. Free estimate.",
+ "answer": "Some 26% of Dudley houses were framed in the two postwar decades, and the kitchens in them tend to conceal original cable and pipe. Waterfront Construction plans Dudley kitchen jobs expecting the walls to be opened. Layouts, cabinets and counters are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What a mid-century kitchen hides",
+   "paragraphs": [
+    "By the survey, 14% of the stock dates to the Fifties and 12% to the Sixties. A cook's room of that period was compact and shut off, finished in plaster over rock lath or first-generation wallboard, fed by a couple of circuits it shared with the dining room, and plumbed in galvanized pipe that closes up from the inside as it rusts.",
+    "Pull the old boxes off the wall and the usual finds are cloth or two-wire cable with no ground, splices taped in open cavities, and a sink waste that somebody rerouted in a later update. A modern kitchen needs dedicated circuits for the refrigerator, dishwasher, disposal and microwave, plus counter outlets with GFCI protection, so the electrical line is often bigger than owners expect. Ask the estimate to separate the cabinet and finish work from the electrical, plumbing and wall repair, so each can be compared."
+   ]
+  },
+  {
+   "heading": "Removing the partition to the dining room",
+   "paragraphs": [
+    "On a single-story house from those years, that partition often holds up the ceiling joists, and sometimes the roof itself. Clearing it calls for a header or flush beam calculated for the opening, posts that carry the weight down to real bearing, and a building permit. Before you sign, find out who did the beam calculation and whether each post sits on a cellar footing or merely on floor joists.",
+    "Cabinets, counters, flooring and paint alone need no building permit in Massachusetts; the permit comes with structure, or when the sink moves or new circuits go in, which a licensed plumber or electrician files."
+   ]
+  },
+  {
+   "heading": "Gas, propane or induction",
+   "paragraphs": [
+    "Only 18% of occupied Dudley homes heat with piped gas from National Grid, and 4% use bottled propane, so many kitchens have no gas line at all. A new gas run is permitted work for a licensed fitter, and off the main it also means siting a propane tank at the clearances the code sets. Induction needs only a dedicated heavy-duty electric circuit and is often the simpler route in an oil-heated house. Inspections run through the town office listed on our [Dudley page](/service-areas/dudley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we have photographed",
+  "text": "Our one recorded kitchen job is in Mansfield, roughly 37 miles east. The pictures show painted cabinets with recessed-panel doors, an island in dark stone whose veining continues down the sides to the floor, glass pendants hung above it and a gray tiled wall behind the counter. They were taken at the end, so none of the rough wiring or framing is visible."
+ },
+ "faqs": [
+  {
+   "q": "What if the layout stays and only the cabinets change?",
+   "a": "Then the sink, range and pipes stay put, and with no new circuits or moved fixtures the trade permits usually drop away."
+  },
+  {
+   "q": "Is an island possible in a small 1950s kitchen?",
+   "a": "Only with roughly 3 feet of clear floor on each working side. Otherwise a peninsula usually fits better."
+  },
+  {
+   "q": "Does the hood have to exhaust outdoors?",
+   "a": "An exterior-ducted hood removes grease and moisture that a recirculating fan just filters and blows back, so pick the duct path while the cabinet order is still open."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MassGIS utilities.",
+ "derived": {
+  "26": "14+12"
+ }
+}

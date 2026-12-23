@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "belmont",
+ "meta": "Bathroom remodels in Belmont, MA: mortar-bed tile and cast-iron drains in prewar baths, pipes in cold outside walls, fan venting, stacked two-family baths.",
+ "answer": "Bathrooms in Belmont's older houses tend to be small, tiled on a thick mortar bed and drained through cast iron, and taking one apart is heavier work than the size suggests. We rebuild Belmont baths from the subfloor up when the room calls for it; the [bathroom page](/services/bathroom-remodeling) walks through fixtures, shower systems and waterproofing, and the [Belmont page](/service-areas/belmont) has the permit details.",
+ "sections": [
+  {
+   "heading": "Demolition in a prewar bath",
+   "paragraphs": [
+    "Tile set before the Second World War was often laid over a mortar bed an inch or more thick, sometimes with wire lath, on floors and walls alike. It comes out in heavy pieces and adds weight to the debris count, and Belmont's online applications ask for a debris disposal form. Under the floor, the joists may have been notched for the original drain, and a cast-iron tub weighing several hundred pounds may have sat on them for decades. Both get checked once the floor is open.",
+    "The drain stack in a house this age is often cast iron with lead-caulked joints, and branch lines may be galvanized steel that has narrowed inside. Tying new PVC into old iron is routine, but how far back to replace is a decision for the estimate, made with the plumber, not after the walls are closed."
+   ]
+  },
+  {
+   "heading": "Cold walls and water lines",
+   "paragraphs": [
+    "Belmont averages 26 days a year when the temperature never climbs above freezing and about three nights at or below zero. A supply line in an uninsulated exterior wall, common under a bathroom window in an older house, is the pipe most likely to freeze. When the wall is open, move supplies to an interior wall if the layout allows, or insulate the cavity on the cold side of the pipe.",
+    "Waterproofing decides how long the room lasts. Behind shower tile there has to be an unbroken barrier from the pan up the walls, whether that is a sheet membrane set in thinset or a liquid coat rolled over cementitious backer. Moisture-resistant drywall alone behind a tiled shower will not hold up."
+   ]
+  },
+  {
+   "heading": "Stacked baths and the rules",
+   "paragraphs": [
+    "In a two-family where the second-floor bath sits over the first, a leak upstairs shows up on the tenant's ceiling. Testing the new shower pan with water before tile goes on is a simple way to avoid that.",
+    "Swapping tile by itself is not permit work under the state code. Relocating the drain for the toilet, the shower or the sink brings in a plumber with a Massachusetts license and a plumbing permit, and shifting a wall adds a building permit. Belmont lists bathroom work with no structural change among the applications it takes online. Ducting for the fan must end at an exterior hood rather than in the attic space, and receptacles in the bath all need ground-fault protection."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "This gallery gathers several of our finished baths, and their towns were left off: walk-in showers lined with tile, a pair of neo-angle enclosures, one tub-shower closed off by a hinged pane, and glass without frames in every case. No photo is tied to a Belmont address, and all of them show completed rooms rather than a mortar floor being broken out."
+ },
+ "faqs": [
+  {
+   "q": "Is the old cast-iron tub worth keeping?",
+   "a": "If the enamel is in decent shape, reglazing is an option, and the tub can stay put while the surrounding walls are rebuilt. Expect extra care where new tile meets its rim."
+  },
+  {
+   "q": "Can an old house take a zero-threshold shower?",
+   "a": "Sometimes. The floor has to drop between joists at the shower, or the rest of the room has to come up, and the framing decides which."
+  },
+  {
+   "q": "Replacing a vanity in the same spot: permit or not?",
+   "a": "No building permit, but hooking up the supply and drain is plumber's work and can still need a plumbing permit."
+  }
+ ],
+ "sources": "NOAA PRISM normals 1991-2020; Belmont online permitting (search-engine copy); Massachusetts plumbing code and electrical code.",
+ "derived": {}
+}

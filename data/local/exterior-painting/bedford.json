@@ -1,0 +1,39 @@
+{
+ "service": "exterior-painting",
+ "town": "bedford",
+ "meta": "Exterior painting in Bedford, MA: prep on old wood clapboard and trim, the lead-safe threshold, and the Historic District's review of any color but white.",
+ "answer": "Waterfront Construction paints house exteriors and trim in Bedford, 22 miles northeast of Northborough. Two local facts shape the job: about a third of the town's homes went up before 1960, and inside the Bedford Historic District a color other than white goes to the Historic District Commission before the first coat. Our [exterior painting page](/services/exterior-painting) covers products and process in general.",
+ "sections": [
+  {
+   "heading": "Color review in the Historic District",
+   "paragraphs": [
+    "The town's Historic District Commission page lists paint color, with white excepted, among the exterior changes that need an application and a public hearing. Repainting a white house white is outside that list; going from white to a gray body with black shutters, or changing a door to red, is inside it. The application asks for a written description, so it helps to bring the actual paint chips, the manufacturer's color names and a marked-up photo showing body, trim, sash and door.",
+    "Plan the calendar around the hearing, not the other way round. Exterior paint in Massachusetts needs dry wood and mild temperatures to cure, so a hearing that lands in late fall can push the job to spring. If the house is outside the local district, color is the owner's call, even on a street that appears on the National Register list. The [Bedford page](/service-areas/bedford) explains that difference."
+   ]
+  },
+  {
+   "heading": "Prep on older wood",
+   "paragraphs": [
+    "Bedford's housing stock includes 32% of homes built before 1960. Clapboard and trim of that age can carry many layers of paint, and the bottom layers on anything older than 1978 may contain lead. Disturbing more than 20 square feet of painted surface outside a pre-1978 house brings in the state's lead-safe rules: ground covers, containment, no open-flame burning or dry power sanding without collection, and a documented cleanup. Scraping a whole elevation crosses that threshold fast.",
+    "The paint will only last as long as what is under it. The proposal should say how loose paint comes off (hand scraping, a HEPA-shrouded sander), what happens at bare wood (an oil or bonding primer), and which wood gets replaced instead of filled. Rot shows first at window sills, the bottom courses of clapboard near grade, and the ends of corner boards. Ask for that carpentry to be priced as separate lines so it can be seen and approved.",
+    "Caulk goes in vertical joints and around trim, never into the horizontal lap of clapboard, which has to breathe and drain. A house painted shut at every lap traps moisture and starts peeling again early."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to paint my house in Bedford?",
+   "a": "Not a building permit. If the house is in the local Historic District and the color is changing from white, the commission's approval comes first."
+  },
+  {
+   "q": "How can I tell if my old paint has lead?",
+   "a": "A certified inspector or lead test kit can confirm it. For a pre-1978 house, assume it does and plan the prep that way."
+  },
+  {
+   "q": "Should the trim and body be done at the same time?",
+   "a": "Usually, since the staging and prep are shared. Sash and doors can be done separately if the budget is split."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Bedford Historic District Commission page, search copy 2026-12-23; 454 CMR 22.00; 780 CMR."
+}

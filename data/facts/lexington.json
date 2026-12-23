@@ -307,6 +307,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "demolitionDelay": "Code of Lexington, Chapter 19 (demolition of significant buildings): when a demolition permit is sought for a significant building, the Building Commissioner forwards the application to the Lexington Historical Commission and no demolition permit is issued at that time; if the Commission finds the demolition would be detrimental to the town's historical or architectural heritage, the building becomes a 'preferably-preserved significant building'. Buildings inside Historic Districts or Neighborhood Conservation Districts are handled by those districts' own rules (Historic Districts Commission) instead.",
+  "demolitionSource": "https://ecode360.com/10420969 ; https://ecode360.com/10420955 (ecode360 refused automated reading on 2026-12-23; read through the search engine copy)",
+  "notConfirmed": "Building Office street address and how permits are filed: lexingtonma.gov refused connections on 2026-12-23. Search copies show the town offices at 1625 Massachusetts Avenue and a Building and Zoning Office inside the Department of Land Use, Health and Development, but no official page placing the Building Office there or naming its portal was read; not used. Length of the demolition delay: Historical Commission minutes describe a Town Meeting article raising it from 12 to 21 months for buildings listed as historically significant; codified text not read; not used.",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -321,9 +327,11 @@
   "03",
   "10",
   "11",
+  "12",
   "14",
   "15",
   "17",
+  "19",
   "21",
   "23",
   "24",
@@ -351,6 +359,7 @@
   "219",
   "267",
   "320",
+  "360",
   "390",
   "514",
   "607",
@@ -358,6 +367,7 @@
   "780",
   "964",
   "1138",
+  "1625",
   "1635",
   "1636",
   "1762",
@@ -379,6 +389,8 @@
   "25035",
   "25040",
   "301.2",
-  "1203100"
+  "1203100",
+  "10420955",
+  "10420969"
  ]
 }

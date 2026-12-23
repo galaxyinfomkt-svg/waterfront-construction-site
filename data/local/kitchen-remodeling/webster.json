@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "webster",
+ "meta": "Kitchen remodeling in Webster, MA: what a 1950s or 1960s kitchen hides behind plaster, opening walls, and gas, plumbing and wiring permits.",
+ "answer": "Webster's median house dates from 1962, and its kitchen was laid out and wired for a toaster, a range and a refrigerator, not today's row of appliances. Waterfront Construction remodels kitchens in town with that in mind. How we plan and run a kitchen project is on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Mid-century rooms and what is in their walls",
+   "paragraphs": [
+    "Census counts put 7% of Webster's homes in the 1940s, 11% in the 1950s and 12% in the 1960s. A kitchen built in those decades tends to be its own room, entered by a doorway or two, lit by a single sink window, with cabinets along a wall or an L. Taking down the partition toward the dining area is the moment a cosmetic refresh turns into a building permit, because that partition may support ceiling joists or a post from upstairs. Trace the load from the attic or basement before the new plan assumes the wall is gone.",
+    "The plaster conceals more. Budget room for two-wire or early grounded wiring, sometimes the whole kitchen on a pair of breakers, galvanized or early copper water lines, cast-iron waste pipe, and an outside wall with little insulation. Nobody knows for sure until it is open, so read how the contract handles a hidden condition: a set allowance, or a change order priced in writing before that part goes ahead."
+   ]
+  },
+  {
+   "heading": "Trades and permits",
+   "paragraphs": [
+    "Swapping cabinets, countertops, flooring and paint is permit-free under Massachusetts rules. Shifting the sink brings a plumbing permit, relocating a gas range a gas permit, and each is filed by a plumber or gas fitter licensed in Massachusetts. Dedicated circuits for the dishwasher, the microwave and the counter receptacles are filed by a licensed electrician.",
+    "Webster's electric and gas service both come from National Grid. Going from an electric cooktop to a gas one, or adding a heavy induction or double-oven circuit, may mean a request to the utility about the meter or the service size. Make that request early; the utility's calendar does not bend to the contractor's.",
+    "Fix the layout before choosing finishes. Where the sink, cooking surface and refrigerator land decides which trades and permits are involved, and with them most of the budget. For Webster's permit office, see the [Webster page](/service-areas/webster)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One kitchen we finished",
+  "text": "Our documented kitchen is in Mansfield, 34 miles east: white shaker-style doors, an island in a dark veined stone that drops to the floor at the end, three glass pendant lamps, gray backsplash tile. The pictures are of the completed room, so the framing and wiring work is not visible."
+ },
+ "faqs": [
+  {
+   "q": "Can the old floor stay under new cabinets?",
+   "a": "If it is flat and solid, yes. Kitchens of this age often have several floor layers, and their added height can lock a dishwasher in under the counter, so measure first."
+  },
+  {
+   "q": "Will the whole house need rewiring?",
+   "a": "Not necessarily. The kitchen almost always needs its own new circuits, and the electrician will tell you if the panel can take them."
+  },
+  {
+   "q": "Can we stay in the house during the work?",
+   "a": "Usually, yes, with a makeshift sink and a folding table in the dining room or the basement. Expect a stretch with no kitchen water while the plumbing moves."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25035, B25034); MassGIS utility map."
+}

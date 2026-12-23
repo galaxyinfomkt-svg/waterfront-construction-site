@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "chelmsford",
+ "meta": "Bathroom remodeling in Chelmsford, MA: small pre-1940 baths, pipes on cold outside walls, exhaust venting, waterproofing and plumbing permits.",
+ "answer": "About 15% of Chelmsford's homes were built before 1940, and their bathrooms were fitted into rooms never planned for one. In Chelmsford we take on anything from a fresh tile surround to a bath stripped to the studs and replumbed. Fixtures, membranes and the order of trades are covered under [bathroom remodeling](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The small bath in an old house",
+   "paragraphs": [
+    "Census counts put 15% of Chelmsford housing before 1940, roughly one house in seven. In houses that old, indoor bathrooms were often added later into a bedroom corner, a hall or under the eaves, which leaves low ceilings over the tub, a window inside the shower and floor joists notched deeply for the drain.",
+    "Lift the floor before committing to a plan. Framing that was hacked to clear a waste line may need new lumber bolted alongside, and any lead or iron bend found under the bowl should go while it is reachable. Even a few inches of toilet relocation is decided by the route the pipe can take through the framing.",
+    "A window in the shower can stay if it is replaced with a vinyl or fiberglass unit, its sill sloped and its opening wrapped into the waterproofing. Otherwise it is better framed in or raised above the spray line."
+   ]
+  },
+  {
+   "heading": "Pipes on a cold wall",
+   "paragraphs": [
+    "Chelmsford averages about 5 nights a year at or below zero degrees Fahrenheit. In an older house, supply lines run up an outside wall with little or no insulation behind them, and those are the nights they freeze. When the wall is open, move the supply lines to an interior wall if the layout allows, or insulate between the pipe and the cold side, never between the pipe and the warm room.",
+    "The exhaust fan is the other cold-weather detail. Massachusetts requires it to vent straight outdoors, not into the attic, and a duct running through a cold attic should be insulated and pitched so condensation drains out rather than back down into the fan."
+   ]
+  },
+  {
+   "heading": "Waterproofing and the permits",
+   "paragraphs": [
+    "Tile and grout shed water but do not stop it. Under them, a membrane, rolled on or sheet-applied over cement backer, or a foam-panel kit, has to run unbroken from the drain flange up past the shower head. Ask for the product name and for the pan to be plugged and filled for a day before any tile is set.",
+    "New tile over the same layout is permit-free. Shifting where a toilet, shower or sink drains brings in a plumber licensed by the state and a plumbing permit, framing a new wall brings a building permit, and all outlets in the room must be ground-fault protected. Chelmsford receives these filings online, described on our [Chelmsford page](/service-areas/chelmsford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "The bathroom photo set",
+  "text": "The bath pictures we publish gather several Massachusetts jobs whose towns are left off. You will see curbed and open tile showers, a pair of five-sided glass corner units, a bathtub fitted with one swinging glass screen, and no metal framing on any of the glass. Nothing behind the tile is visible in them."
+ },
+ "faqs": [
+  {
+   "q": "Can a tiny Chelmsford bathroom get a walk-in shower?",
+   "a": "Often, by taking out the tub. The drain location and the joists under it decide whether a curbless floor is possible or a low curb is needed."
+  },
+  {
+   "q": "Why did my bathroom pipes freeze?",
+   "a": "Most likely they run in an uninsulated outside wall. Rerouting them inside or insulating on the cold side is done while the wall is open."
+  },
+  {
+   "q": "Is a plumbing permit needed to replace a vanity?",
+   "a": "Not if the drain and supplies stay where they are. Moving them needs a licensed plumber and a permit."
+  }
+ ],
+ "sources": "ACS B25034; NOAA 1991-2020 normals; state plumbing code."
+}

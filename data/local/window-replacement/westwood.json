@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "westwood",
+ "meta": "Replacing windows in Westwood, MA: insert or full-frame, the lead rule on 64% of homes, and glass chosen for a town split between gas and oil heat.",
+ "answer": "In Westwood, a window replacement starts with two questions: will the old frame stay, and how does the house get its heat. Waterfront Construction installs insert and full-frame replacement units in town; how each type goes in is on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heat source and glass",
+   "paragraphs": [
+    "Census counts show 51% of occupied Westwood homes heating with utility gas and 32% with fuel oil, with bottled gas and electricity well behind. Oil prices swing more from winter to winter than gas, so an oil-heated house gets more back from a lower U-factor than its neighbor on a gas line does. That is a reason to compare the NFRC labels on two or three glass packages rather than accept a single option.",
+    "Low-e coatings are tuned. A coating that blocks more solar heat helps a west-facing family room in July and costs some free warmth on a south wall in January. On a house with a big south exposure, ask whether the coating can differ by elevation. Argon fill and warm-edge spacers come standard on most current units; triple glazing adds weight that older sash pockets and hinges may not carry."
+   ]
+  },
+  {
+   "heading": "Insert or full frame",
+   "paragraphs": [
+    "A pocket or insert window slides into the old jamb and leaves the inside trim and wall alone, which makes for a short, clean install. That only pays off if the existing frame is plumb, dry and firm. Push a screwdriver into the sill and the bottom of the brick mold: if it sinks in, an insert just traps the rot.",
+    "Taking the whole frame out down to the studs and header means more labor and new casing inside, yet it is the one method that lets the opening be reflashed, insulated around and resized a little. With 64% of the town's homes built before 1980, many openings still hide counterweight cavities on both sides of the sash. Empty, those cavities pull cold air into the wall, so they get packed with insulation under either method."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "On a house built before 1978, Massachusetts treats every window replacement as lead-safe work under 454 CMR 22.00, regardless of how little paint is disturbed. The crew must use a certified renovator, contain the work area and clean to a verified standard. The estimate should name the certification and describe the setup.",
+    "Replacement windows need a building permit in the state, and in town it is filed online. The [Westwood page](/service-areas/westwood) gives the office and how it takes applications. Egress matters too: a bedroom window that is replaced with a smaller insert can fall below the clear opening the code expects, so measure it before ordering."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in a documented job",
+  "text": "Our photographed window work is part of the Lynnfield addition and exterior remodel, 24 miles north: black units, three of them arched at the top, set in the new addition and in the second floor of the original house after it was wrapped. Those are new-construction openings, so the photos do not show an insert going into an old frame or lead containment."
+ },
+ "faqs": [
+  {
+   "q": "Should all the windows be done at once?",
+   "a": "Not necessarily. Doing one elevation at a time works, though the lead setup and the permit are repeated each round, which adds cost."
+  },
+  {
+   "q": "What about restoring the original sash?",
+   "a": "Where the frames are solid it is a real option. New glazing, weatherstrip and a tight storm window can come close in comfort, and the profile stays original."
+  },
+  {
+   "q": "What does a U-factor tell me?",
+   "a": "How fast heat moves through the whole unit. Lower is better. Compare the whole-unit figure printed on each NFRC label, since a glass-only number looks better."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

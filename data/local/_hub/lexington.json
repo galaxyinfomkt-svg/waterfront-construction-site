@@ -1,0 +1,50 @@
+{
+ "service": "_hub",
+ "town": "lexington",
+ "meta": "Home improvement in Lexington, MA, 23 miles northeast of our Northborough shop: housing data, local historic districts, the demolition bylaw.",
+ "answer": "Lexington lies roughly 23 miles northeast of 44 Bearfoot Road in Northborough, the address Waterfront Construction has worked from since 2017 under its owner, Ernando Nunes. Our crews handle the shell and the rooms of Lexington houses: cladding, glass, entry and patio openings, decks, paint inside and out, kitchens, baths, added space and layout changes. Each estimate is free and arrives on paper, broken down item by item.",
+ "sections": [
+  {
+   "heading": "The housing stock in numbers",
+   "paragraphs": [
+    "The Census Bureau's five-year survey counts 12,754 dwellings in Lexington, and it puts the median year of construction at 1965. Owners live in 80% of them. Freestanding houses account for 9,394 of the total, and 74% of all homes are single-family.",
+    "Age is spread wide. About 21% of the housing went up before 1940, and by 1960 the share already standing reached 43%. The 1950s on their own contributed 17% of today's homes, more than any later decade, so a large slice of the town was framed, wired and plumbed with the materials and habits of the postwar building boom.",
+    "The survey's median value estimate is $1,203,100. On a house worth that much, a vague scope is the expensive part of a project, so a written estimate here should name each material, give quantities, and say in advance how hidden rot or old wiring will be priced once a wall is open. Each Lexington service page on this site picks up one piece of this profile and follows it into the job."
+   ]
+  },
+  {
+   "heading": "Recorded buildings and local districts",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 2,192 Lexington buildings and sites. The earliest carries a date of 1636, and the single most recorded style is Colonial Revival, with 514 entries.",
+    "Some of the town sits inside local historic districts created under the state's Chapter 40C, among them the Battle Green, East Village, Hancock-Clarke and Munroe Tavern districts. Inside one of those, an exterior change that can be seen from a public way waits for the district commission's approval before work begins. Listing on the National Register is a separate matter and, for a privately funded project, does not on its own bring that review."
+   ]
+  },
+  {
+   "heading": "Taking down a significant building",
+   "paragraphs": [
+    "Lexington's general bylaw on significant buildings adds a step to demolition. When someone applies to demolish a building the Historical Commission considers significant, the Building Commissioner sends the application to the Commission and holds the permit. If the Commission decides that losing the building would harm the town's historical or architectural heritage, it is classed as preferably preserved and the delay set by the bylaw begins. Houses inside a historic district follow that district's own rules instead.",
+    "For most renovation work this never comes up. It matters when a plan removes an old garage, a rear ell or most of a wing to make room for an addition. Ask the building department early whether the property is on the Commission's list, before design money is spent. We have not confirmed the current address or online filing method of Lexington's building office for this page, so check those directly with the town."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our nearest documented project",
+  "text": "We have no published case study inside Lexington. The closest, about 11 miles northeast in Lynnfield, is a two-story addition with an exterior remodel: the new wing sheathed in ZIP System panels, the main house rewrapped and refitted with black windows, three of them arched at the top, plus a front porch and white siding."
+ },
+ "faqs": [
+  {
+   "q": "How far do you travel to reach Lexington?",
+   "a": "Our base is 44 Bearfoot Road in Northborough, about 23 miles to the southwest. The phone, (508) 816-2726, is staffed Monday through Saturday from 7am to 6pm."
+  },
+  {
+   "q": "Which towns around Lexington do you also serve?",
+   "a": "Bedford, Burlington, Woburn, Winchester, Arlington, Belmont and Lincoln, each about 4 miles from the town centre, and Waltham at about 5."
+  },
+  {
+   "q": "How do I find out whether my house is in a historic district?",
+   "a": "Look the address up in the state inventory, MACRIS, or ask the town's Historic Districts Commission. Do it before choosing materials, since approval in a district comes ahead of the building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Code of Lexington, significant buildings bylaw (ecode360, search copy, 2026-12-23)."
+}

@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "norwood",
+ "meta": "Home remodeling in Norwood, MA: 3,710 homes in larger buildings, layout and wall changes, basement bedrooms, and condo rules before you start.",
+ "answer": "Remodeling in Norwood, MA covers single houses and condominiums alike: 3,710 of the town's homes are in buildings of five or more units, where walls and pipes are often shared. Waterfront Construction changes layouts, opens walls and finishes basements, and our [remodeling page](/services/home-remodeling) describes the process.",
+ "sections": [
+  {
+   "heading": "Walls, beams and the layout",
+   "paragraphs": [
+    "Taking out a wall to join a kitchen and dining room starts with one question: is it load-bearing? A wall under a ceiling joist splice or carrying a floor above has to be replaced by a beam with posts down to a footing, sized by someone who has run the numbers. Open walls also tend to contain pipes, ducts and wires, and rerouting them is part of the job, not a surprise.",
+    "Changes to layout and walls need a building permit; new or moved plumbing, gas and wiring each need permits from the licensed trade doing them. In Norwood those are filed online, as the [Norwood page](/service-areas/norwood) explains."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Finishing a basement adds space without adding to the footprint. Before any framing, deal with water: check for seepage after a heavy rain, slope the soil and gutters away, and consider a dehumidifier. A bedroom in a basement must have an emergency escape opening that meets code, usually a large window with a well outside or a door to grade.",
+    "Insulate foundation walls with rigid foam against the concrete rather than fiberglass, which holds moisture. Leave the furnace, water heater and electrical panel accessible.",
+    "Low ceilings are the other limit. Ductwork and beams under the floor joists set the finished height, and a soffit to box them in is usually simpler than moving them. Measure clear height at the lowest duct before planning a room around it."
+   ]
+  },
+  {
+   "heading": "Condominiums and older multi-unit buildings",
+   "paragraphs": [
+    "In a building of five or more units, the association usually owns the structure, the plumbing stacks and the fire separation between units. Moving a bathroom or removing a wall needs its approval first, sometimes with drawings from an engineer. Work hours and elevator or hallway use may also be set by the rules.",
+    "Inside a two- or three-unit house the separation between units matters as well; holes cut for ducts or wires through a fire-rated ceiling have to be sealed to the same rating."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at what sits above it and which way the joists run. A contractor or engineer should confirm before any cutting."
+  },
+  {
+   "q": "Can I add a bathroom in the basement?",
+   "a": "Usually, but the drain may sit below the sewer line, which calls for an ejector pump. That needs a plumbing permit."
+  },
+  {
+   "q": "Does a condo remodel need a permit?",
+   "a": "Yes, if walls, plumbing or wiring change. The association approval is separate from the town permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); state building code (IRC R310) and trade permit rules.",
+ "derived": {}
+}

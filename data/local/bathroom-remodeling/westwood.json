@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "westwood",
+ "meta": "Westwood, MA bathroom remodels: mid-century mud-set tile, old drains and traps, shower waterproofing, exhaust and GFCI, and when a plumber files a permit.",
+ "answer": "Houses from the 1950s and 1960s are a large part of Westwood's stock, so a bath remodel there can begin by breaking out heavy mud-set tile and finding out what the old drains look like. Waterfront Construction tears out and rebuilds baths in town; the full order of a bath project is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar baths, from the tile down",
+   "paragraphs": [
+    "According to the Census estimates, 13% of local houses went up in the 1950s and 12% in the 1960s. Bathrooms of those decades were typically mud-set: ceramic on wire mesh over an inch or more of cement, a steel or cast-iron tub, and galvanized water lines. Breaking that out is slow, loud and heavy, and the dumpster and labor lines in the estimate should allow for it.",
+    "Once the subfloor is exposed, expect an older toilet connection, sometimes a lead bend, and under the tub perhaps a drum trap, which current code no longer accepts. Both get replaced while everything is open. Probe the joists around the toilet as well. Years of slow seepage soften the wood there, and joists that flex need sistering before the new floor, or the grout lines crack."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout lets moisture through, and so does most tile over time. What actually keeps a shower dry is the layer behind it: a pre-sloped pan or mortar bed under a fully adhered membrane, with the membrane carried up the walls past the showerhead and lapped at every seam, the drain flange, the mixing valve and any niche. Cement board by itself holds tile but does not stop water. The estimate should name the membrane product and say if the pan is filled and left to stand for a leak check before tiling.",
+    "A zero-threshold shower needs the subfloor dropped between the joists or the joists notched and reinforced so the floor can slope to a drain. On older framing that is a structural detail to settle on paper first."
+   ]
+  },
+  {
+   "heading": "Air, electricity and who pulls the permit",
+   "paragraphs": [
+    "The exhaust fan has to vent through the roof or a wall to the outside; ending a duct in the attic just moves the moisture to the roof sheathing. Rooms built in that period frequently relied on an operable window instead of a fan. A fan sized for the room, run by a humidity sensor or timer, stops ceiling paint from blistering. State code also calls for GFCI protection on each outlet in the room.",
+    "New tile on the same layout requires no building permit. Relocating the toilet, tub, shower or sink drain is plumbing work, filed by the licensed plumber, and taking down or adding a wall goes on a building permit; Westwood takes both through its online portal, as the [Westwood page](/service-areas/westwood) describes. Owners occupy 87% of local homes, so the job is usually done around a working household; a second bathroom, or a short-term plan for one, belongs in the schedule."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom work in our photo set",
+  "text": "Our published bath photos come from a number of Massachusetts jobs whose towns are not listed. They include walk-in tiled showers, a pair of corner neo-angle enclosures, a tub with one hinged glass panel, and glass without frames in each. What they show is the finished surface; the waterproofing, plumbing and floor framing are hidden, and no photo is tied to Westwood."
+ },
+ "faqs": [
+  {
+   "q": "Is the old cast-iron tub worth keeping?",
+   "a": "If its enamel has no chips through to the iron, it can stay or be reglazed. Getting it out usually means breaking it up with a sledge."
+  },
+  {
+   "q": "Which tile works on a sloped floor?",
+   "a": "Mosaics about two inches or smaller bend to a four-way slope. Large-format tile pairs with a linear drain and a floor pitched one way."
+  },
+  {
+   "q": "Will the sink plumbing change?",
+   "a": "Only when the vanity moves or the trap arm turns out too small or rusted. Leaving the sink where it is keeps the plumber's work short."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 780 CMR; state plumbing and electrical codes.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "westwood",
+ "meta": "Home additions in Westwood, MA: zoning setbacks, sewer or septic, the 900 sq ft ADU rule, the 1910 demolition bylaw, and matching an older house.",
+ "answer": "Adding space to a Westwood house is first a zoning and site question, then a framing one. Waterfront Construction takes on new wings, porches and raised second floors in town; what such a project includes, start to finish, is explained under [home additions](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What the lot allows",
+   "paragraphs": [
+    "Every addition needs a building permit and has to fit the zoning bylaw: front, side and rear setbacks, height, and in some districts how much of the lot can be covered. A certified plot plan showing the existing house and the proposed footprint is normally the first drawing the Building Division wants, and it settles whether the plan is buildable before anyone pays for full design.",
+    "Wastewater is the next filter. A property served by a private leach field must take any added bedroom to the local health board, which applies the state's Title 5 code, and a field sized for fewer bedrooms can stop the plan. A lot tied into municipal sewer skips that step, though the lateral is worth a camera look. We did not confirm which Westwood streets have sewer, so find out for the specific address first.",
+    "State law changed on February 2, 2025: on a lot zoned for one family, a single ADU may now be built without a special permit, capped at 900 square feet or 50 percent of the primary dwelling's floor area when that is less. The town can still apply reasonable site and dimensional standards, which is why the Westwood zoning text deserves a read before design."
+   ]
+  },
+  {
+   "heading": "Older houses and the demolition bylaw",
+   "paragraphs": [
+    "Westwood's Chapter 250A lets the Historical Commission review demolition of structures built on or before December 31, 1910, and it has imposed six-month delays. An addition that removes a back ell, a porch or a whole rear wall of a house from that era can count as partial demolition. Ask the Commission early; a delay discovered after the permit is filed stalls the schedule.",
+    "Matching the old house is the craft part. Roof pitch, eave depth, siding exposure and window proportions decide whether an addition looks planned or tacked on. Floor heights rarely line up between old and new framing, so the step at the connection should be drawn, not improvised on site."
+   ]
+  },
+  {
+   "heading": "Value and the newer houses in town",
+   "paragraphs": [
+    "Houses from the 2010s make up 10% of Westwood's homes, so additions here are not only for old buildings; a newer colonial may need a mudroom or a first-floor suite. With a median value over a million dollars, the addition is held to the standard of the house around it, and a mismatch in trim or a cold, under-insulated bump-out shows. The [Westwood service area page](/service-areas/westwood) explains how permits are filed online."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition five miles away",
+  "text": "Our nearest photographed addition is just over the line in Needham, about 5 miles north, where a roofed porch was built along the front of a colonial. The images cover digging beside the foundation wall, pouring new concrete, standing the posts and framing the roof, with Tyvek visible on the siding behind. Nothing past framing is shown, and an open porch is not a heated, closed-in room."
+ },
+ "faqs": [
+  {
+   "q": "Going up or going out: which costs less?",
+   "a": "Building up avoids a new foundation, but the old studs and footings must be checked for the added weight, and the roof comes off, often forcing a move-out."
+  },
+  {
+   "q": "Can an ADU be rented?",
+   "a": "The state rule allows it by right in single-family zones. Local rules on parking and site plans still apply; check before designing."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "The permit needs a full drawing set, sometimes stamped by a designer or engineer. The estimate should name who prepares it and what it costs."
+  }
+ ],
+ "sources": "780 CMR; 310 CMR 15.000; state ADU law; Westwood bylaw Ch. 250A (search copy read 2026-12-23); Census ACS 2020-24 (B25034).",
+ "derived": {}
+}

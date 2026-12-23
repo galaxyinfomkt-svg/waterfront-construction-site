@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "newton",
+ "meta": "Decks in Newton, MA: frost-depth footings, a 40 psf ground snow load, ledgers on balloon-framed walls, and wetland review near ponds and streams.",
+ "answer": "A deck in Newton is built on small, often sloping city lots behind old houses, close to neighbors and sometimes within reach of a pond or brook. Waterfront Construction frames and builds decks here starting from the footings up; materials and the general build order are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings, frost and snow",
+   "paragraphs": [
+    "Normals for the town center show about 26 days a year that never rise above freezing and 3 nights that fall to zero or colder. Frost heave lifts any post set on a shallow pad or a precast block sitting on the lawn, and the lift is uneven, so the deck racks and the ledger pulls. Each footing has to bottom out under the frost line, on soil nobody has dug before, sized for the load each post carries. On an old Newton lot, digging may turn up fill, a buried foundation or ledge; each changes the footing plan, and the estimate should say how a surprise in the hole is handled.",
+    "Code gives Newton a ground snow load of 40 pounds per square foot. A deck sheltered by the house collects drift against the wall, and a deck under a roof valley takes the slide. Joist size and spacing are set for that load plus people and furniture, and a spa adds a concentrated weight that calls for its own engineered support."
+   ]
+  },
+  {
+   "heading": "The ledger on an old house",
+   "paragraphs": [
+    "Attaching a deck to a prewar house is where things go wrong. Many have balloon framing, where the studs run past the floor without a solid rim joist to bolt into, and some have stone or brick foundations that will not take a lag. Before designing the ledger, open the wall at the attachment line and look. Where there is no sound rim, a freestanding deck on its own beam and posts at the house side avoids the problem altogether.",
+    "When the ledger does go on, the siding comes off behind it, flashing laps over the top and down the face, and through-bolts or approved structural screws go in at the spacing the design calls for. Nails alone are not an attachment. An attached deck needs a building permit in Massachusetts, and the drawings submitted should show the ledger detail."
+   ]
+  },
+  {
+   "heading": "Water, wetlands and the lot",
+   "paragraphs": [
+    "The Newton Conservation Commission reviews work within 100 feet of a vegetated wetland, pond or intermittent stream, within 200 feet of a perennial stream, and in the federal or city floodplain. A back yard near Crystal Lake, a brook or the Charles can fall inside those lines even when no water is visible from the house. The Commission also keeps a policy favoring a 25-foot strip of native vegetation along wetland edges. A call to the conservation office before design costs nothing; finding out after the footings are dug costs a stop order.",
+    "On a narrow lot, setbacks and the neighbor's windows shape the size and height of a deck as much as budget. A raised deck off a second-floor kitchen looks into adjoining yards, and in a village historic district a deck visible from the street may need a certificate. The [Newton city page](/service-areas/newton) lists the districts and permit office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we documented",
+  "text": "Our clearest deck example is a pool deck in Salem, New Hampshire, about 31 miles north of Newton and across the state line: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters and two sets of stairs. It shows framing and railing details; it was not built under Newton's rules or near a wetland."
+ },
+ "faqs": [
+  {
+   "q": "Can my deck sit on precast blocks?",
+   "a": "Not for an attached deck under a Massachusetts permit. Frost lifts the blocks unevenly; footings have to go below frost depth."
+  },
+  {
+   "q": "My house has no rim joist. Can I still have a deck?",
+   "a": "Yes. A freestanding design with a beam and posts along the house carries the load without bolting into the wall."
+  },
+  {
+   "q": "How do I know if Conservation Commission review applies?",
+   "a": "Ask the city's conservation office before design. Within 100 feet of a wetland or pond, or 200 feet of a year-round stream, it does."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed. Table 301.2(2); City of Newton conservation pages, search copies read 2026-12-23.",
+ "derived": {}
+}

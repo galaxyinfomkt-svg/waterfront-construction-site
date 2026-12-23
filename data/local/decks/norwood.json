@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "norwood",
+ "meta": "Decks in Norwood, MA: footings set for up to 149 frost nights a year, a 40 psf ground snow load, ledger flashing, and decks on two-family houses.",
+ "answer": "A deck in Norwood, MA has to ride out an average of 129 frost nights each winter, so the depth of its footings and the way it is fastened to the house matter more than the boards. Waterfront Construction builds attached and freestanding decks in town, and our [deck page](/services/decks) explains the framing and materials.",
+ "sections": [
+  {
+   "heading": "Footings and frost",
+   "paragraphs": [
+    "The PRISM grid at the town center, 1991 to 2020, averages 129 nights below freezing a year, ranging from 105 in a mild winter to 149 in a hard one. On about 25 days it never gets above freezing, and about 4 nights a year reach zero Fahrenheit or colder. Ground that freezes wet expands and lifts any pier that does not reach below the frost line, and a lifted pier rarely settles back where it started.",
+    "Each footing belongs on undisturbed soil below frost depth. The ground within a few feet of a foundation is backfill and can keep settling, so piers near the house deserve a closer look at inspection, when the holes are open and the inspector can see the bottom. Steel post bases that lift the post off the concrete keep the end grain dry, and every hanger and screw in treated lumber needs a coating rated for that wood."
+   ]
+  },
+  {
+   "heading": "Ledger, snow and upper-floor decks",
+   "paragraphs": [
+    "An attached deck hangs from a ledger bolted to the house's rim joist. The siding comes off at that line, a self-adhered membrane goes on the sheathing, and a metal flashing laps over the ledger so water runs out, not in. The fasteners are through-bolts or structural screws on the code spacing; nails do not count.",
+    "The state code sets Norwood's ground snow load at 40 psf. A deck under the eave of a steep roof catches what slides off, and the joists in that strip should be sized for it. In a two-family house the upper unit may want its own deck, which means tall posts, bracing against sway and stairs that land on a separate footing. Plans should show all of that before a permit is issued."
+   ]
+  },
+  {
+   "heading": "Wet ground and the permit",
+   "paragraphs": [
+    "Any deck fastened to the house needs a building permit, which Norwood takes online; filing steps are on the [Norwood page](/service-areas/norwood). Where the yard comes within 100 feet of a wetland, the state wetland regulations can require the Conservation Commission to review the plan before building. We did not confirm whether Norwood has its own wetland by-law, so ask the town before the layout is fixed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck in our project videos",
+  "text": "A 52-second video in our project pages walks around one finished deck and its stairs: treated rails and balusters, white lattice closing in the underside, gray decking and treads with white risers, beside a house clad in gray. Because its town is not published, it tells you nothing about Norwood soil, footing depth or the local permit."
+ },
+ "faqs": [
+  {
+   "q": "Can a deck sit on precast blocks?",
+   "a": "Not if it is attached to the house. Blocks on the surface move with frost; an attached deck needs footings below frost depth."
+  },
+  {
+   "q": "Do I need railings on a low deck?",
+   "a": "Guards are required once the walking surface is more than 30 inches above grade. Lower decks may still want them near steps."
+  },
+  {
+   "q": "How do I keep the space under the deck dry?",
+   "a": "Slope the ground away from the house, add drainage stone and leave gaps in the skirting so air moves."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid 1991-2020; 780 CMR Table 301.2(2); 310 CMR 10.02.",
+ "derived": {}
+}

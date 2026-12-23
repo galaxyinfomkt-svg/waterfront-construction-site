@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "newton",
+ "meta": "Home additions in Newton, MA: zoning on tight village lots, demolition review for old rear walls, the ADU rule, snow loads, and matching a prewar house.",
+ "answer": "Adding space to a Newton house usually means building on a narrow lot behind or above a house that is old enough for the city's demolition review to reach it. Waterfront Construction takes these projects from porch footings to second-story framing, and the general order of an addition is laid out on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Demolition review before the addition",
+   "paragraphs": [
+    "Newton's Demolition Review Ordinance covers partial demolition, not only full teardowns, for buildings 50 years old or older. Removing a rear wall, a back porch or a roof section to tie in an addition can count. The Preservation Planner or the Newton Historical Commission signs off first, and a building found preferably preserved can be held up for a year, or eighteen months if eligible for the National Register. The city's material says partial demolitions are often granted a waiver of the remaining delay. Starting that review early, with drawings that show exactly which parts of the old house come out, keeps the schedule honest.",
+    "In one of the village historic districts, an addition seen from a public way also needs a certificate from the district commission. A rear addition hidden from the street may be simpler than a dormer on the front slope."
+   ]
+  },
+  {
+   "heading": "Zoning, lots and the ADU rule",
+   "paragraphs": [
+    "Single-family houses are 55% of Newton's housing, and on many village streets the lots are small enough that setbacks, height and lot coverage decide what can be built before design starts. A zoning check with a plot plan is the first step; we did not confirm Newton's setback figures, so ask the zoning office or a surveyor for the numbers that apply to the lot.",
+    "Massachusetts changed the in-law question on February 2, 2025: a single-family lot may now hold one accessory dwelling without a special permit, capped at 900 square feet, or at half the floor area of the principal dwelling when that is smaller. For a Newton family planning room for a parent or a tenant, the issue becomes how to fit it, though the unit still goes through a building permit and the lot rules."
+   ]
+  },
+  {
+   "heading": "Building onto an old house",
+   "paragraphs": [
+    "Code tables set a 30 psf design snow load on flat roofs in Newton, and where a new roof meets an old one the valley between them gathers drift and ice. That joint needs ice barrier, careful flashing and rafters or joists sized for the extra weight. Floors raise a similar issue: prewar floors are rarely level, and a new floor framed dead flat meets the old one with a step unless the transition is planned.",
+    "Foundations deserve the same attention. Old houses on fieldstone or brick often sit beside an addition on poured concrete, and the two settle differently, so the connection between them must allow for it. Carrying the old siding exposure, trim profile and window proportions onto the new walls is what makes the two read as one house. The [Newton city page](/service-areas/newton) lists the permit office and districts."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The closest addition we documented",
+  "text": "Four miles south, in Needham, we documented a covered porch built onto the front of a two-story colonial. The pictures run from the trench dug beside the house and its fresh concrete footing to the posts and rafters going up, with wrap already on the wall. Nothing past framing is shown, nor any Newton review, second story or finished trim."
+ },
+ "faqs": [
+  {
+   "q": "Does an addition trigger demolition review?",
+   "a": "It can, if part of a house 50 years old or older is removed to connect it. Ask the preservation planner before finishing the drawings."
+  },
+  {
+   "q": "Can I build an in-law apartment on my lot?",
+   "a": "Since February 2, 2025, one accessory unit within the state size limits is allowed by right on a single-family lot. A permit and the lot rules still apply."
+  },
+  {
+   "q": "Should I add a second floor or extend at the back?",
+   "a": "On a small lot, going higher avoids setbacks but needs the existing walls and foundation to carry a new floor. An engineer should confirm that first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR snow table; City of Newton demolition review, search copy 2026-12-23; Mass. ADU statute.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "westminster",
+ "meta": "Bathroom remodeling in Westminster, MA: small mid-century baths, a fan duct that survives a cold attic, drains, waterproofing and permits.",
+ "answer": "Waterfront Construction takes on bathroom remodels in Westminster, about 21 miles northwest of our Northborough office. Up in these hills the exhaust duct and the layer sealed under the tile decide how many years a bath holds up, more than the faucet or vanity picked out first.",
+ "sections": [
+  {
+   "heading": "Baths from the 1940s and 1950s",
+   "paragraphs": [
+    "Roughly 17% of the town's housing went up in those two decades. Rooms of that period tend to be tight, with an enameled iron tub running wall to wall between two partitions. Getting it out generally means breaking it with a sledge under a tarp, because it will not turn through the door. Once it is gone, look at what it drained into: an old lead bend or a drum trap belongs in the dumpster while the floor is already open.",
+    "Tile floors then were frequently laid on a heavy mud bed over plank subfloor. Cracked grout lines running across the room, or joists cut deep to pass the waste pipe, are signs the floor needs to come out down to sound wood and be sistered where weak. The estimate should explain how that will be judged and priced if it turns up."
+   ]
+  },
+  {
+   "heading": "Venting through a cold roof",
+   "paragraphs": [
+    "Code requires the fan to discharge outside the building. Dumping it into attic air or aiming it at a soffit sends moisture into the roof framing. Over a cold ceiling, steam condenses inside a bare flex duct and trickles back to the grille, so the run should be insulated, kept short, pitched to the exterior and ended at a dampered cap through the roof or gable.",
+    "Pick fan capacity for the room's volume and put it on a humidity sensor or a countdown timer so it keeps pulling after the shower is off. Outlets in a bath all need ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout and ceramic shed splashes but let water through over time. What actually stops it is the layer behind: a sheet membrane thinset over backer, a brushed-on liquid coating in two coats, or a sealed foam panel system, carried into the niche and around the valve. The pan has to slope evenly toward the drain, and filling it with water overnight before any tile is set proves it holds.",
+    "Swapping fixtures on the existing pipes and retiling need no building permit. Relocating a toilet flange, a vanity drain or a shower drain is plumbing-permit work done by a licensed plumber, and shifting a partition brings a building permit. Where to file is on our [Westminster page](/service-areas/westminster); the general scope sits on the [bathroom remodeling page](/services/bathroom-remodeling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Photos from our bathroom jobs",
+  "text": "This set gathers several Massachusetts bathroom projects without naming their towns. It includes tile showers with no step-in tub, corner units on an angled base, a bathtub fitted with one swinging glass screen, and glass with no metal frame. It does not include a Westminster house."
+ },
+ "faqs": [
+  {
+   "q": "Could the old tub space become a shower?",
+   "a": "In most cases, and keeping the drain where it is saves plumbing work. A zero-threshold entry means lowering the subfloor or raising the rest of the room."
+  },
+  {
+   "q": "Is radiant floor heat worth adding?",
+   "a": "A thin electric mat under the tile helps most when the bath sits above a crawlspace or garage. It wants its own circuit and a protected thermostat."
+  },
+  {
+   "q": "Why does mildew keep coming back on the ceiling?",
+   "a": "Usually the fan is too small, vents nowhere useful, or is shut off too soon. Fix the duct first, then repaint with a finish made for damp rooms."
+  }
+ ],
+ "derived": {"17": "7+10"},
+ "sources": "US Census ACS 2020-2024 (B25034); MA plumbing code (248 CMR); 780 CMR."
+}

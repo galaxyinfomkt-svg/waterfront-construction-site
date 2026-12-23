@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "chelmsford",
+ "meta": "Kitchen remodeling in Chelmsford, MA: 1950s and 1960s kitchens, gas ranges, which trades pull which permits, and what older walls hold.",
+ "answer": "Close to four in ten Chelmsford houses went up in the 1950s and 1960s, so a kitchen torn out here is often the cramped original of a ranch or cape. Our crews rebuild Chelmsford kitchens at either scale: fresh cabinetry on the old footprint, or a plan redrawn around new walls. The steps and choices are explained on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The postwar kitchen",
+   "paragraphs": [
+    "By the Census count, 14% of the town's dwellings are 1950s construction and 25% are 1960s, 39% together. Builders of that period kept the kitchen tight: one run of base cabinets or two meeting at a corner, the sink under a small window, a door at either end and often a chimney or a stair wall boxing in one side. The common wish is to open the wall to the dining or living room, and on a ranch that wall may be a bearing wall carrying ceiling joists or the roof.",
+    "Before you settle on a design, have someone look in the attic or basement to see which way the joists run and what rests on the wall. Taking a load-carrying wall out calls for an engineered header or flush beam, posts that land on real footings, and a building permit. Keeping the wall and widening the doorway is a smaller job that changes the feel of the room less."
+   ]
+  },
+  {
+   "heading": "What older walls hold",
+   "paragraphs": [
+    "Kitchens from the 1950s and 1960s often still run on two-prong outlets, an electric service sized for far fewer appliances and ungrounded cable inside the walls. Current code wants the refrigerator, dishwasher, disposal and microwave each on its own run, at least two GFCI-protected countertop circuits, and that can outgrow the old panel. Plumbing can be galvanized steel supply lines that have narrowed inside and a cast iron drain stack worth inspecting once the wall is open.",
+    "Plaster on wood lath is common in the older half of that era, drywall in the newer. Neither is a problem, but plaster demolition makes more dust and weight, and it changes the patching method where new and old walls meet. Any painted surface in a pre-1978 kitchen that gets disturbed past six square feet triggers the state's lead-safe practices."
+   ]
+  },
+  {
+   "heading": "Gas lines and the permits behind each trade",
+   "paragraphs": [
+    "Utility gas heats 77% of the occupied homes in town, and where a gas service already enters the house, a gas range is worth pricing. Only a gas fitter holding a Massachusetts license may run or relocate that pipe, under a gas permit in the fitter's name. A relocated sink brings in a plumber with a state license and a plumbing permit, and added circuits an electrician with a wiring permit. Swapping cabinets, tops and surfaces requires no building permit at all; moving walls does.",
+    "A good estimate lists each trade and each permit as separate lines. In Chelmsford those permits are all filed through the town's online system; the office is described on our [Chelmsford page](/service-areas/chelmsford). A range hood vented outdoors needs a make-up air check when it is large, so ask about the fan size early."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The one kitchen in our photo record",
+  "text": "The one kitchen we have published is in Mansfield, roughly 40 miles to the south. Its pictures are of the completed space, white shaker doors, an island in dark stone whose veining carries down the end panel, a row of three glass pendant lamps and gray backsplash tile, and none of the tear-out or rough wiring."
+ },
+ "faqs": [
+  {
+   "q": "Can I open the wall between my Chelmsford kitchen and living room?",
+   "a": "Often, yes. If the wall is bearing, it needs a sized beam, posts down to footings and a building permit before work starts."
+  },
+  {
+   "q": "Will I need a new electrical panel?",
+   "a": "Possibly. A kitchen adds several dedicated circuits, and an older, smaller service may not have the room or the capacity for them."
+  },
+  {
+   "q": "Do I need permits just for cabinets and counters?",
+   "a": "No building permit for that. Any change to pipes, gas or wiring is permitted separately by the trade doing it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 780 CMR; 454 CMR 22.00; Chelmsford permit procedures, read 2026-12-23.",
+ "derived": {
+  "39": "14+25"
+ }
+}

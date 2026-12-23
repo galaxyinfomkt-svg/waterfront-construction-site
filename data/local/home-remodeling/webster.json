@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "webster",
+ "meta": "Home remodeling in Webster, MA: bearing walls in pre-1980 houses, balloon framing, multi-unit buildings, basement bedrooms and the demolition delay.",
+ "answer": "Waterfront Construction takes on layout changes in Webster, MA: walls moved or removed, floors reorganized, basements finished. Two thirds of the houses in town are older than 1980 and many hold several households, so structure and shared systems drive the plan. Our remodeling process in general is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls that carry more than they seem",
+   "paragraphs": [
+    "Census data put 66% of Webster's homes before 1980. In the oldest of them the frame may be balloon-built, with studs running unbroken from the sill to the roof and no blocking between floors. Opening a first-floor wall in that kind of house can mean the wall above is carried on the same studs, and the open cavities let fire and air travel from basement to attic, so blocking is added while the walls are open.",
+    "Before a wall comes out, someone should trace what sits on it from the attic down to the basement. A beam sized by an engineer, posts carried to a real footing, and a plan for patching plaster or switching to drywall all belong in the scope. Plaster walls also hide what the estimate should allow for: old wiring, abandoned pipes and ductwork that may need rerouting."
+   ]
+  },
+  {
+   "heading": "Working inside a multi-unit building",
+   "paragraphs": [
+    "Webster has 1,461 homes in three- and four-unit buildings and 1,087 in buildings of five units or more. A remodel in one unit shares plumbing stacks, heating lines and fire separations with the others. The wall or floor between units is often required to resist fire, and cutting into it for a new bath or a recessed light has to keep that rating.",
+    "Changing how many units a building has, combining two into one or splitting one into two, is a zoning question first and a construction question second. If units are condominiums, the association's rules and its approval come before any permit."
+   ]
+  },
+  {
+   "heading": "Basements and demolition",
+   "paragraphs": [
+    "A finished basement with a bedroom needs an emergency escape opening, a window or door large enough and low enough to climb out, and a dry basement before any framing goes up. Water stains on the foundation, efflorescence or a musty smell call for drainage work first.",
+    "Taking down a whole structure, such as a garage, a barn or a large ell, needs a demolition permit, and Webster's general bylaws give the Historical Commission a role in advising the Building Commissioner on those applications. We could not confirm which buildings the delay covers or how long it runs, so ask early. Office details are on the [Webster page](/service-areas/webster)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Interior work in photos",
+  "text": "The interior job we can show is a kitchen remodel in Mansfield, 34 miles east, finished with white shaker cabinets and a dark waterfall island. It shows one finished room, not a whole-house layout change or a wall removal."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Walls running across the floor joists near the middle of the house usually are, but only a look from above and below settles it. An engineer confirms the beam."
+  },
+  {
+   "q": "Can I remodel my unit without my neighbors' consent?",
+   "a": "Inside your own unit, often yes, but anything touching shared walls, stacks or the exterior usually needs the owner or association to agree."
+  },
+  {
+   "q": "Does finishing a basement need a permit?",
+   "a": "Yes, for the framing, wiring and any plumbing, and a bedroom down there needs the escape opening."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25024); IRC R310; Webster Demolition Delay page, read 2026-12-23."
+}

@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "dudley",
+ "meta": "Home additions in Dudley, MA: zoning setbacks, septic review for a new bedroom, the ADU rule, the stretch energy code and snow load. Free estimate.",
+ "answer": "Very little new housing has gone up in Dudley lately, just 2% of homes in the 2010s, so most extra space here comes from adding onto an existing house. Waterfront Construction plans additions in Dudley around zoning, wastewater and the house it joins. The general process, from design to framing, is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning, septic and the new bedroom",
+   "paragraphs": [
+    "The Census counts 3,128 detached houses in town, and each one sits on a lot with setbacks that limit how far it can grow toward the side and rear lines. Before any drawing, get a plot plan with the lot lines and existing structures, and ask the town what setbacks apply.",
+    "Where wastewater goes to a leach field, Title 5 sizes the system by bedrooms, so one more bedroom sends the plans to the Board of Health. A tank and field designed around three bedrooms can stand in the way of a fourth until it is enlarged. Which Dudley roads are sewered is something we could not confirm, so put that question to the Board of Health for your street before design money is spent.",
+    "State law changed on February 2, 2025: a lot zoned single-family may now carry one ADU of no more than 900 square feet, or half the main house's floor area when that is less, without a special permit. Building code review and a permit apply to it as to any other new space."
+   ]
+  },
+  {
+   "heading": "Energy code and snow on the new roof",
+   "paragraphs": [
+    "The town has been on the stretch version of the energy code since July 2012. New exterior walls, the roof and the glazing of an addition are inspected against it, which in practice pushes toward 2x6 walls or foam board outside the sheathing, careful taping of every seam, and possibly a blower-door reading at the end.",
+    "Dudley's ground snow figure in the state code is 50 psf. A lower roof tucked against a taller wall, or a new valley where two roofs join, gathers drift on top of that, so framing at those spots should be designed for the drift on top of the base load."
+   ]
+  },
+  {
+   "heading": "Making it look like it belongs",
+   "paragraphs": [
+    "An addition looks original when the details line up: the new floor meets the old one with no step, the eaves continue at the same height, the roof slope repeats the main roof, and the clapboard reveal and corner boards copy what is already there. Put those items on the drawings so they are priced rather than improvised. Our [Dudley page](/service-areas/dudley) has the housing and permit facts for the town."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "Our Needham job, roughly 39 miles northeast, put a roofed porch along the front of a colonial; the record runs from the trench by the house and the poured foundation up to the posts and rafters. Because a porch is unheated, it documents digging, concrete and framing, not the insulated walls an addition under the stretch code would need."
+ },
+ "faqs": [
+  {
+   "q": "Is it cheaper to build up or out?",
+   "a": "Building up avoids a new foundation but needs the old walls and footings checked for the added load. Neither is cheaper in every case."
+  },
+  {
+   "q": "Can I live in the house during the work?",
+   "a": "Usually yes; the point where new meets old is opened late, after the addition is closed in."
+  },
+  {
+   "q": "Does a garage addition face the same rules?",
+   "a": "It needs a building permit and must meet setbacks, but it is not a bedroom, so Title 5 does not come into it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); Mass. DOER; 780 CMR 10th ed. Table 301.2(2); 310 CMR 15.000."
+}

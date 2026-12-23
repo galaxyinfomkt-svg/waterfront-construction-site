@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "newton",
+ "meta": "Newton, MA home improvement: 33,959 homes, half built before 1940, NewGov permits at City Hall, four village historic districts and the demolition review.",
+ "answer": "Newton is a city of villages about 22 miles east of our Northborough shop, and its housing is both old and expensive, which shapes every job here. Waterfront Construction, run by its founder Ernando Nunes since 2017, writes a free estimate for Newton work in itemized lines, covering exteriors, kitchens, baths, additions, remodels and paint.",
+ "sections": [
+  {
+   "heading": "A city of 33,959 homes, half of them prewar",
+   "paragraphs": [
+    "Census figures put the housing count at 33,959. Of those, 49% were standing before 1940, and the middle house dates to 1942. That is an unusually old stock for a city this size, and it decides more about a renovation than any finish choice: balloon framing with open stud bays from sill to rafter, plaster on wood lath, knob-and-tube wiring that may survive in a ceiling nobody has opened, and cast-iron waste lines.",
+    "Ownership is mixed. Owners occupy 70% of the occupied units, so roughly three in ten are rented. Single-family houses are 55% of the total, 18,620 of them detached, while 21% of homes sit in buildings of two to four units and 5,783 are in buildings of five or more. A two-family on a side street in Newtonville and a condominium building call for different conversations: in the first the owner may also be a landlord, in the second an association signs off on anything outside the unit.",
+    "The survey's median home value is $1,264,900. At that price, the cost of opening a wall to check what is inside is small next to what a concealed problem does to a sale. Our trade pages for Newton each take one slice of these figures and explain what it changes on that job."
+   ]
+  },
+  {
+   "heading": "Inspectional Services and the NewGov portal",
+   "paragraphs": [
+    "Building permits in Newton come from the Inspectional Services Department, Room 202 of City Hall, 1000 Commonwealth Avenue, Newton, MA 02459. Applications are filed online in NewGov, the city's permitting system, which the city says went live in May 2022; applying needs a user account, though looking up existing records does not. Historic district and wetland applications run through the same portal, handled by other departments.",
+    "Before work starts, settle in writing whose account files the application and who meets the inspector. Massachusetts also registers home improvement contractors who work on owner-occupied houses of one to four units; our number is #196540, searchable on the state's public lookup."
+   ]
+  },
+  {
+   "heading": "Village districts, demolition review and wet ground",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory holds 7,333 Newton buildings and sites, the oldest dated 1650. The city runs local historic district commissions for Upper Falls, Chestnut Hill, Newtonville and Auburndale, and the state data add the Lasell Neighborhood and the Dupee Estate. Inside those lines, exterior work seen from a street needs a certificate before it begins, and the city's guidance says that reaches ordinary repairs such as windows and siding. Some requests are approved by the preservation planner; others wait for a commission meeting.",
+    "Outside the districts, the Demolition Review Ordinance still applies. Under Section 22-50, tearing down all or part of a building at least 50 years old needs sign-off from the Preservation Planner or the Newton Historical Commission, and a building the Commission finds worth keeping can be held for one year, or eighteen months if it is eligible for the National Register. With most of the city past that age, a rear wall removed for an addition can trigger review; the [Newton additions page](/services/home-additions/newton) covers that case.",
+    "Newton is bounded on three sides by the Charles River, and Crystal Lake and Hammond Pond lie inside it. The Conservation Commission reviews work within 100 feet of a vegetated wetland, pond or intermittent stream, within 200 feet of a perennial stream, and in the federal or city floodplain."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest documented job",
+  "text": "We have no published job inside Newton yet. The closest is in Needham, about 4 miles south: a covered porch built across the front of a two-story colonial, photographed from the excavation and new concrete foundation through the post and roof framing, with house wrap on the wall behind. The photos end before trim and paint, and they show a Needham house, not a Newton one."
+ },
+ "faqs": [
+  {
+   "q": "How far is Newton from your office?",
+   "a": "About 22 miles east of 44 Bearfoot Road in Northborough, measured in a straight line. Call (508) 816-2726, Monday to Saturday, 7am to 6pm."
+  },
+  {
+   "q": "Which nearby towns do you also cover?",
+   "a": "Watertown and Waltham at about 3 miles, Needham and Belmont at 4, Brookline, Wellesley and Weston at 5, and Cambridge at 6."
+  },
+  {
+   "q": "My house is in a village district. Does that stop a project?",
+   "a": "No, but it adds a step. The district commission or the preservation planner must issue a certificate before exterior work visible from the street begins, so that review belongs at the start of the schedule."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; City of Newton ISD, historic preservation and conservation pages, search copies read 2026-12-23.",
+ "derived": {}
+}

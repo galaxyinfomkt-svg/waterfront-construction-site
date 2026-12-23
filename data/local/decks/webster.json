@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "webster",
+ "meta": "Decks in Webster, MA: 143 freezing nights each year, deep footings, a flashed ledger, a 50 psf snow figure and conservation review close to wetlands.",
+ "answer": "New decks and rebuilt ones in Webster, MA are part of Waterfront Construction's work. What makes a deck here last is mostly out of sight: footings that bear below the frost, a ledger that keeps water out of the house, and joists sized for the snow that lands on them. Boards, railings and stairs are covered on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost works on every footing",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals count 143 nights a year below freezing at Webster's town centre, and from year to year the figure swings between 119 and 160. Each cycle of freezing and thawing pushes on the soil around a post. Posts resting on precast pier blocks, or on concrete that stops short of frost depth, rise in winter and settle in spring, and the stairs and railings show it before the boards do.",
+    "Each footing belongs under the frost line, poured on soil nobody has dug before, with a bearing area sized to the load each post carries. Ask that the footing depth, diameter and spacing appear on the plan, not only the decking. Next to an old foundation, where the backfill is loose or a stone wall makes digging hard, helical piles are an option worth pricing."
+   ]
+  },
+  {
+   "heading": "Snow load and the ledger",
+   "paragraphs": [
+    "For snow on the ground, the state code gives Webster 50 psf. Under an eave or a valley, a deck also catches whatever the roof sheds, so joists and beam in that zone deserve their own sizing instead of a number from a generic span chart.",
+    "The ledger, the board fastened to the house, is where old decks most often let go. It wants through-bolts or rated ledger screws driven into a sound rim joist, never nails alone, with flashing over its top edge and the siding cut back so water drains past instead of sitting behind it. On older houses the wall behind the deck may be stone or brick foundation rather than a wood rim. Then a self-supporting deck, on a second beam and its own posts a few inches off the house, is often cleaner than bolting into masonry."
+   ]
+  },
+  {
+   "heading": "Permit and wetlands",
+   "paragraphs": [
+    "Decks fastened to a house are permitted by Webster's Building Department in Town Hall at 350 Main Street. With a pond, brook or marsh inside 100 feet of the digging, the town's conservation board may need to see the plan first under the state wetlands rules, and that review can take longer than the permit itself. Check this before the design is final.",
+    "Zoning setbacks from property lines also apply to decks, and on a small lot they decide how far the deck can extend. The [Webster page](/service-areas/webster) has the office details and hours."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "The deck we have documented wraps an above-ground pool in Salem, NH, 62 miles northeast. Its frame is pressure-treated; gray boards are edged with a border course, the white rails carry black balusters, and one stair comes down from the house while another climbs from the lawn."
+ },
+ "faqs": [
+  {
+   "q": "Is my old deck frame good enough for new boards?",
+   "a": "Only if the frame passes a close look: no soft joists, sound footings, and a ledger that is bolted and flashed. Many old decks fail on the ledger, not the boards."
+  },
+  {
+   "q": "Composite boards or treated wood?",
+   "a": "Composite runs higher at the start and asks for less care later; treated lumber costs less and needs stain on a regular cycle. Either one sits on a pressure-treated frame."
+  },
+  {
+   "q": "Do I need a permit to replace a deck that is already there?",
+   "a": "Rebuilding an attached deck generally needs one. The Building Department can say for a given job."
+  }
+ ],
+ "sources": "NOAA PRISM normals; 780 CMR Table 301.2(2); 310 CMR 10.02; Webster Building Dept., read 2026-12-23."
+}

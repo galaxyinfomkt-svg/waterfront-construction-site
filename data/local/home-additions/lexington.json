@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "lexington",
+ "meta": "Home additions in Lexington, MA: setbacks and survey, the specialized energy code since 2024, accessory apartments, and low roofs under snow.",
+ "answer": "Adding floor area to a Lexington house is work Waterfront Construction plans from Northborough, some 23 miles to the southwest. Three limits shape the drawing before style does: how far the lot lets the footprint spread, which energy rules the town has chosen for new space, and how a new roofline will tie into the old one. Our general walkthrough of the process is under [additions](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Where the lot lets the house grow",
+   "paragraphs": [
+    "Zoning draws the envelope. Front, side and rear setbacks, plus any cap on how much of the lot buildings may cover, decide whether new rooms go behind the house, over the garage or up a story. Start from a fresh survey that locates the existing walls and lot lines; a design based on an old mortgage plot plan can be off by enough to matter.",
+    "For an in-law suite or a unit for a grown child, Massachusetts changed the ground rules in 2025. In single-family zones a town now has to allow one accessory apartment without a special permit, capped at 900 square feet or half the main house's floor area if that is smaller. Lexington may still apply its own dimensional limits, so ask the building department how its bylaw treats such a unit before paying for design.",
+    "On a lot with a septic system, each new bedroom raises the system's design flow, and the Board of Health has to look at the plan under the state's Title 5 rules before the permit issues."
+   ]
+  },
+  {
+   "heading": "The energy code the town chose",
+   "paragraphs": [
+    "Lexington signed on to the state stretch code on January 1, 2011, and to the specialized opt-in code on January 1, 2024. Those choices drive the insulation, air sealing and possibly the testing asked of the new walls and roof, although exactly which provisions reach an addition, as opposed to a new house, is for the designer and the building department to settle. Ask early whether a HERS rater or a blower-door test will be needed, and see that cost on the estimate instead of at the end."
+   ]
+  },
+  {
+   "heading": "Snow on a low roof, and tying in",
+   "paragraphs": [
+    "A shed dormer or a shallow roof over a family room is where the snow question bites. The state code assigns Lexington a flat-roof snow load of 30 psf, and wind piles extra snow against any taller wall the new roof abuts, so rafter depth and the ledger or beam at the old wall should come from calculation.",
+    "Matching the original is a matter of lines more than materials: carry the eave height, roof pitch, window head line and siding exposure across from the old house, and the addition reads as part of it. If a rear ell, a mudroom or an old garage has to come down to clear the site, find out first whether the town's demolition review for significant buildings applies; that rule is summarized on the [Lexington page](/service-areas/lexington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest documented addition",
+  "text": "Closest to Lexington among the additions we have documented is a front porch in Needham, roughly 11 miles to the south. The pictures run from digging and pouring a foundation beside a two-story colonial to framing its posts and roof. Because a porch is unheated, they say nothing about insulation or energy-code compliance."
+ },
+ "faqs": [
+  {
+   "q": "Can the new rooms run off my existing heating system?",
+   "a": "Sometimes. A boiler or furnace sized for the original house may fall short, and ductwork rarely stretches far. Ask for the heat-loss figure behind whatever system is proposed."
+  },
+  {
+   "q": "How is the new floor lined up with the old one?",
+   "a": "Floor heights are taken from the existing first floor, and the foundation and joist depth are chosen so the two land flush. Where the old floor sags, decide in advance whether to follow it or level it."
+  },
+  {
+   "q": "Will a second story need a new foundation?",
+   "a": "The existing footings and walls have to be checked for the added weight. An engineer's review, and sometimes new posts or footings in the basement, comes before any framing."
+  }
+ ],
+ "sources": "DOER energy code adoptions; 780 CMR snow table; Title 5 (310 CMR 15.000); state accessory dwelling law."
+}

@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "westwood",
+ "meta": "Westwood, MA kitchen remodels: layout, which trades file permits, propane in 385 homes, and what 1940s and 1950s walls hold behind old cabinets.",
+ "answer": "A Westwood kitchen remodel is decided by the layout and by what the old walls are carrying: pipes, wires, a gas line, sometimes a bearing wall. Waterfront Construction rebuilds kitchens in town, and the scope of a kitchen job in general is described on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Layout before finishes",
+   "paragraphs": [
+    "Cabinets and counters are the visible part, but the plan is set by three fixed points: the sink drain, the range's gas or power supply and the exhaust route. Keeping the sink on the same wall saves a plumbing reroute; moving it to an island means a vented drain run under the floor, which in a slab or a finished basement ceiling is real work.",
+    "Range hoods deserve a line of their own on the estimate. A hood that recirculates through a filter does little for grease and moisture. Ducting one outside needs a path through a wall or roof, a damper, and, for large hoods, make-up air so the fan does not pull exhaust down a chimney or a water heater flue.",
+    "Clearances matter in daily use: about four feet of aisle where two people cook, a landing surface on each side of the cooktop, and a dishwasher placed so its open door does not block the sink."
+   ]
+  },
+  {
+   "heading": "Gas, propane and the trades",
+   "paragraphs": [
+    "In the Census heating data, 385 Westwood homes run on bottled gas. On a propane house, a gas range uses different orifices than one on a utility line, so the appliance must be converted or ordered for propane, and the regulator and tank capacity checked if the new range has more burners. Any change to gas piping, propane or utility, is permitted and done by a gas fitter holding a state license.",
+    "Water and drain changes are filed by a licensed plumber and added wiring by a licensed electrician. Swapping cabinets, tops and surfaces is exempt from a building permit, while removing or cutting into a wall is not; Westwood accepts those filings only online. The [Westwood page](/service-areas/westwood) gives the office."
+   ]
+  },
+  {
+   "heading": "What 1940s and 1950s walls tend to hide",
+   "paragraphs": [
+    "Houses from the 1940s make up 10% of the town's stock and the 1950s another 13%. Kitchens of that age commonly hide steel water pipe choked with scale, ungrounded two-prong wiring that also feeds the next room, and iron drain lines rusting at the joints. Plaster on wood lath or early gypsum lath comes down in sheets once cabinets are pulled.",
+    "Exact pricing of hidden conditions waits for demolition. A careful estimate carries allowances with unit prices for new supply piping, the number of separate appliance circuits code calls for, and wall patching or new board, and gives the owner a look before anything is closed up. Painted surfaces in a house older than 1978 also bring the lead-safe rules into demolition."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The one kitchen in our case studies sits roughly 12 miles south of town, in Mansfield. Its pictures show the completed space: painted shaker-style boxes in white, an island topped in dark stone with veining that runs down the side to the floor, a row of three glass pendant lamps, and gray tile behind the counters. Pipe, wire and framing behind those finishes never appear, and it is not a Westwood house."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen stay usable during the work?",
+   "a": "Rarely. Plan a temporary setup elsewhere with a microwave, a coffee maker and a utility sink if possible."
+  },
+  {
+   "q": "Is an island always possible?",
+   "a": "It needs roughly four feet of clearance on the working sides. Smaller rooms often do better with a peninsula."
+  },
+  {
+   "q": "Should the floor go in before or after cabinets?",
+   "a": "Either works. Running the floor under the cabinets makes future changes easier; stopping at the cabinet base saves material."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "bedford",
+ "meta": "Bedford, MA home projects from Waterfront Construction: the town's housing mix, Code Enforcement at 10 Mudge Way, the historic district, and nearby work.",
+ "answer": "Bedford sits about 22 miles northeast of our Northborough office, between Lexington, Concord, Carlisle and Billerica. Waterfront Construction takes on exterior and interior projects there, from siding and windows to kitchens and additions, and each one starts with a written, itemized estimate at no charge.",
+ "sections": [
+  {
+   "heading": "What Bedford's housing looks like on paper",
+   "paragraphs": [
+    "Census tables put Bedford at 5,970 homes. The median year built is 1976, so the middle of the stock is a house about fifty years old, an age when original windows, siding and kitchens are commonly up for replacement. Owners live in 69% of the homes.",
+    "The building mix is wider than in many suburbs this size. Detached single-family houses account for 3,810 homes, 64% of the total. Another 652 are attached units, 495 sit in buildings of two to four homes, and 1,013 are in buildings of five or more. That last group matters for planning: a condo owner usually needs the association's written approval before anyone touches an exterior wall, a window or a door, and the association's rules can be stricter than the town's.",
+    "The Census median home value is $898,500. At that level, a proposal that breaks the work into separate lines (demolition, framing, trim, finish, permit fees) is far easier to compare against a second bid than a single lump sum."
+   ]
+  },
+  {
+   "heading": "Permits, and the two kinds of historic district",
+   "paragraphs": [
+    "Permits in Bedford are handled by Code Enforcement, which serves as the town's building department, at 10 Mudge Way (781-275-7446). Applications are filed online through the town's Permit Eyes system; anyone paying by cash or paper check is asked to call the office first. The same office fields zoning and conservation questions, which helps when a deck or an addition is close to a lot line or to wet ground. We read these details from a search-engine copy of the town site on 2026-12-23, so confirm them by phone before filing.",
+    "Bedford has a local Historic District under the state's c.40C, governed by a Historic District Commission. According to the town's page, an owner inside it applies for a public hearing before making external changes, and the list includes additions, demolition, roofing and paint color other than white. The Old Burying Ground is also mapped as a local district.",
+    "The National Register list is longer: Old Bedford Center, Bedford Depot Park, Old Billerica Road, the Wilson Mill area on Old Burlington Road, Two Brothers Rocks along Dudley Road, and the Veterans Administration hospital campus, among others. A National Register listing on its own does not add a local review step for a private owner. A local district does. Before a design is drawn, find out which kind covers the street."
+   ]
+  },
+  {
+   "heading": "Older houses on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory holds 686 Bedford entries. Of the dated ones, 41 are from before 1800 and the oldest goes back to 1638. Colonial Revival is the style recorded most often, followed by Greek Revival and Victorian Eclectic. Being on the inventory is a record, not a restriction, but it often means the house has a file worth reading before a project changes its outside, and Bedford's Historic Preservation Commission administers a demolition delay bylaw that can apply before an older building comes down; ask the commission whether it covers your house."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "The closest work we have documented",
+  "text": "No Bedford project is published yet. The nearest one with photos is in Lynnfield, about 12 miles east: a two-story addition framed and sheathed in ZIP System panels, new black windows including three arched-top units, a front porch and white siding. It shows how we stage an addition next to a lived-in house; it does not show a Bedford permit or a historic-district review."
+ },
+ "faqs": [
+  {
+   "q": "Which towns near Bedford do you also work in?",
+   "a": "Lexington and Burlington are about 4 miles away, as is Concord. Carlisle, Billerica and Lincoln are about 5 miles out, and Woburn and Wilmington about 6."
+  },
+  {
+   "q": "How do I find out if my house is in the Bedford Historic District?",
+   "a": "Ask Code Enforcement or the Historic District Commission before design starts. A National Register listing alone is a different thing and does not trigger the local hearing."
+  },
+  {
+   "q": "Is Waterfront Construction registered with Massachusetts?",
+   "a": "Yes, as a Home Improvement Contractor, registration #196540, active through 2028. The state's contractor lookup shows it under owner Ernando Nunes."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25003, B25024); MHC MACRIS via MassGIS; Bedford Code Enforcement and Historic District Commission pages, search copy read 2026-12-23.",
+ "derived": {"495": "226+269"}
+}

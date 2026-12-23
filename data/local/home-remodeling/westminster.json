@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "westminster",
+ "meta": "Home remodeling in Westminster, MA: opening walls in 3,110 detached houses, two-family layouts, basements with egress, and the permits each change needs.",
+ "answer": "Waterfront Construction remodels whole floors and reworks layouts in Westminster, a 21-mile trip from our Northborough base. Almost every house here stands alone on its lot, so most remodels are about one family rearranging its own rooms, with a small share of two-family and larger buildings that bring extra rules.",
+ "sections": [
+  {
+   "heading": "What kind of building it is",
+   "paragraphs": [
+    "Census tables split Westminster's 3,499 units this way: 3,110 detached houses, 117 attached single-family units, 176 units inside two-family buildings, 40 in three- and four-unit buildings, 42 in complexes with five or more, and 14 manufactured homes.",
+    "With a stand-alone house the first structural question is load. Joining a kitchen to the next room typically calls for a header or flush beam, specified by an engineer or by code span tables, with its weight brought to the basement on posts over proper footings. In a two-family, the wall or floor between units is also a fire separation; cutting through it, or adding a stair between units, changes what the building is and must be cleared with the building official first."
+   ]
+  },
+  {
+   "heading": "Reading the house before opening it",
+   "paragraphs": [
+    "Before demolition, a careful remodeler looks from below and above: the basement to see joist direction, beams and posts; the attic to see whether ceiling joists or a ridge beam carry the roof. A wall under a joint in the floor joists is almost certainly bearing. Plumbing vents and ducts in a wall often decide where an opening can go more than the structure does.",
+    "Expect plaster and lath in an older house to crack beyond the cut line. Ask whether the estimate covers patching adjacent walls or skim-coating, and what is assumed about the wiring in walls that are opened."
+   ]
+  },
+  {
+   "heading": "Basements, permits and egress",
+   "paragraphs": [
+    "Turning a cellar into living space starts with keeping it dry through April melt: grading, gutters, a sump that runs if there is one, and foam against the concrete rather than fibreglass that holds damp. Any sleeping room below grade must have a way out under IRC R310, meaning an egress window with a dug well outside or an exterior door.",
+    "Moving partitions takes a building permit; relocated pipes, gas lines and circuits each take a separate permit from the licensed trade doing them. Where to file in Westminster is on our [Westminster page](/service-areas/westminster); the remodeling process as a whole is on our [home remodeling page](/services/home-remodeling)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we have to move out?",
+   "a": "Not usually, as long as a toilet, a shower and somewhere to make meals keep working. Plastic dust partitions with zippered doors and a fan exhausting the work area protect the lived-in rooms."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "For moving walls and stairs, a drawing is needed for the permit. A designer or architect helps when the layout itself is the question; an engineer is needed for beams."
+  },
+  {
+   "q": "Can a two-family be turned back into one house?",
+   "a": "It is a change of use that needs a building permit and zoning review. Ask the building department before design starts."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024); 780 CMR; IRC R310."
+}

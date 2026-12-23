@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "westminster",
+ "meta": "Kitchen remodeling in Westminster, MA: propane or electric cooking where few homes have utility gas, the trades and permits, and what the walls hide.",
+ "answer": "Waterfront Construction plans and builds kitchen remodels in Westminster, 21 miles northwest of Northborough. Few houses in town have a utility gas line, so the cooking fuel is one of the first decisions, because it settles which trades and which permits the job will need.",
+ "sections": [
+  {
+   "heading": "Cooking without a gas main",
+   "paragraphs": [
+    "The Census counts 425 Westminster homes heated mainly with bottled gas, and many more on oil. In a house without a gas main, a gas range runs on propane from a tank outside, and the appliance has to be set up for it: most ranges ship for natural gas and need the conversion orifices fitted by the installer. Any new or moved gas line, regulator or appliance connection is work for a Massachusetts-licensed gas fitter under a gas permit.",
+    "Switching to an electric or induction range avoids the tank but adds a heavy circuit. Before choosing, have the electrician look at the panel. An older service with no spare capacity may need an upgrade, and that cost belongs on the estimate from day one, not as a surprise during rough-in. Range hoods that move a lot of air can also pull combustion gases back down a chimney, so ask whether makeup air is required with the hood chosen."
+   ]
+  },
+  {
+   "heading": "Layout and the trades it calls in",
+   "paragraphs": [
+    "New cabinets, counters, flooring and lighting fixtures on existing circuits are finish work with no building permit. The moment a wall moves, a beam changes or a window grows, a building permit is required. Moving the sink calls in a licensed plumber with a plumbing permit, and every new circuit calls in a licensed electrician with an electrical permit. In Westminster, plumbing, gas and electrical permits can be filed online; see our [Westminster page](/service-areas/westminster).",
+    "A good estimate lays the job out in that order: demolition, framing changes, rough plumbing and wiring, inspections, insulation and drywall, then cabinets, counter template, counters, backsplash and trim. Counters are measured after the base cabinets are set, which is why template day matters to the schedule."
+   ]
+  },
+  {
+   "heading": "What an older kitchen wall can hold",
+   "paragraphs": [
+    "Open a kitchen wall in a pre-1940 house and you may meet ceramic-insulator knob-and-tube circuits, galvanized water lines, iron waste pipe and lath behind the plaster. Later houses tend to hide less, but a kitchen redone in the 1970s or 1980s may have a dropped soffit over the cabinets full of ductwork or a vent stack that cannot simply be removed. Ask what allowance the estimate carries for what is found behind the walls. The full process is on our [kitchen remodeling page](/services/kitchen-remodeling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we documented",
+  "text": "The kitchen we have on file is in Mansfield, roughly 50 miles southeast. Painted white shaker doors surround an island topped in dark stone with veining that drops to the floor at one end, under a row of three glass lights, with gray tile on the wall. Only the completed room is pictured; walls and wiring before closing are not."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen stay usable during the work?",
+   "a": "Rarely for long. Plan a temporary kitchen in another room with the refrigerator and a microwave, and ask the estimate which stages leave the room fully out of use."
+  },
+  {
+   "q": "Do I need a new window over the sink?",
+   "a": "Only if the opening changes size or is rotten. A larger opening means a new header and a building permit."
+  },
+  {
+   "q": "Is an island always possible?",
+   "a": "It needs room to walk around it and, if it holds a sink or cooktop, a way to bring drains, vents and power through the floor."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040); MA plumbing and gas code (248 CMR); 780 CMR."
+}

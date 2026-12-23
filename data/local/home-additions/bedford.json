@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "bedford",
+ "meta": "Home additions in Bedford, MA: zoning setbacks, sewer or septic, the ADU rule, Bedford's specialized energy code since 2024, and roof snow load.",
+ "answer": "New rooms, second stories and in-law wings are part of what Waterfront Construction takes on in Bedford, roughly 22 miles northeast of Northborough. Bedford opted into the state's stricter 'specialized' energy rules, in force since July 1, 2024, so the energy path is a design question to settle with the drawings, alongside setbacks and roof loads. How an addition goes from plan to finish is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Before anything is drawn",
+   "paragraphs": [
+    "Start with the plot plan. Zoning sets how close the addition can come to each lot line, how much of the lot can be covered and how tall it can be. An addition that fits on paper but needs a variance adds a hearing before the Zoning Board of Appeals to the schedule. Bedford's Code Enforcement office answers zoning questions as well as building ones; contact details are on our [Bedford page](/service-areas/bedford).",
+    "Next, find out how the house is served. On town sewer, a new bedroom is mostly a plumbing question. A house on a private septic system is different: its tank and leach field were sized by number of bedrooms, so one more bedroom sends the plan to the local health board under the state's Title 5 code (310 CMR 15.000), and a system that is too small may have to be enlarged first.",
+    "For a parent or a grown child, state law changed on February 2, 2025: in single-family zoning, one ADU no larger than 900 square feet, or than half of the existing home when that is less, no longer needs a special permit. It still needs a building permit, still has to respect setbacks, and on septic it still counts as bedrooms."
+   ]
+  },
+  {
+   "heading": "Energy code, roof load and framing",
+   "paragraphs": [
+    "The DOER adoption list shows Bedford on the stretch code since 2012 and on the specialized code from mid-2024. Ask the designer which energy path the addition is being drawn to, what insulation levels and air-sealing test that path requires, and whether the heating plan for the new space works under it. Getting that answer before framing starts avoids redrawing walls later.",
+    "The code puts Bedford's flat-roof snow load at 30 pounds per square foot. A low-slope roof on a one-story addition, or one that sits below the main roof where snow slides down onto it, is framed for that load plus drift. The rafter or truss size on the drawings should show it.",
+    "Where the new wall meets the old one, the floor heights, siding reveal and roof pitch are what make an addition look like it was always there. On a house in the local Historic District, an addition seen from the street goes to the Historic District Commission before a building permit can be used."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "An addition we documented",
+  "text": "In Lynnfield, roughly 12 miles east of Bedford, our photos follow an addition of two floors: green ZIP System sheathing, then black windows with three arched tops, a front porch, and white siding carried across the old house's upper floor as well. Neither that job nor the winter framing videos from the same town involve a historic district or Bedford's energy rules."
+ },
+ "faqs": [
+  {
+   "q": "My house has septic. Can the addition include a bedroom?",
+   "a": "Possibly. The health board checks the system's design capacity first, and that answer can set how big the addition can be."
+  },
+  {
+   "q": "Could I build an in-law unit on my Bedford lot?",
+   "a": "Since early 2025 state law allows one ADU per single-family lot without a special permit, within the size cap. A building permit is still required."
+  },
+  {
+   "q": "Will the energy rules change how my addition is built?",
+   "a": "Ask the town and the designer before drawings are final. The answer can change wall insulation, air-sealing tests and the heating plan."
+  }
+ ],
+ "sources": "DOER energy code list (2026-11-03); 780 CMR snow table; Title 5; state ADU statute."
+}

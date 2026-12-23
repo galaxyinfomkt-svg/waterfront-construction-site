@@ -1,0 +1,45 @@
+{
+ "service": "window-replacement",
+ "town": "belmont",
+ "meta": "Window replacement in Belmont, MA: prewar sash and weight pockets, glass for a 70% gas town with a municipal light plant, lead rules, online permit.",
+ "answer": "Most Belmont windows being replaced are in prewar frames, and the house behind them is most likely heated with gas. Waterfront Construction replaces windows in Belmont and lays out each opening separately on the estimate. Unit types and installation steps are on the [window replacement page](/services/window-replacement); the [Belmont page](/service-areas/belmont) covers the town offices.",
+ "sections": [
+  {
+   "heading": "Fuel, electricity and the glass you pick",
+   "paragraphs": [
+    "Of 10,412 occupied homes, 7,240 burn utility gas, which is 70%. Fuel oil heats 1,921 homes, or 18%, and electricity 1,052, about 10%. In an oil house, each window that leaks heat is paid for at the oil price, so a low U-factor package earns its cost sooner. On gas, the case for premium glass rests more on comfort and less on the bill.",
+    "Belmont also buys its power from the Belmont Municipal Light Department rather than an investor-owned utility. If a heat pump is part of the plan, ask the light department directly what it offers, since its programs are its own, and size the glazing for the lower supply temperatures a heat pump runs at. National Grid supplies the gas.",
+    "On the order sheet, look for the U-factor and the solar heat gain coefficient for each window, not one figure for the whole house. Sun-facing rooms can take more solar gain; west windows on a top-floor unit of a two-family that cook in August want less."
+   ]
+  },
+  {
+   "heading": "Inserts in old frames, or down to the studs",
+   "paragraphs": [
+    "In a prewar Belmont house the opening is often a double-hung wood frame with sash weights hanging in hollow pockets on each side. An insert unit slides into that frame, keeps the plaster returns and interior casing, and gives up some glass. It works when the sill is solid, the jambs are close to square and the weight pockets get packed with insulation once the cords are cut.",
+    "Full-frame replacement removes the old frame to the rough opening. It is the better choice where the sill has rotted, where the frame has racked out of square, or where the wall is being re-sided anyway, because then the new window can be lapped into the water barrier with a sill pan and tape.",
+    "In a house painted before 1978, every window replacement is covered by the state lead-safe rule, regardless of the area disturbed, because sash and stops rub old paint into dust. Containment, cleanup and the work practice should be spelled out in the bid. Massachusetts requires a permit for replacement windows, and Belmont lists windows among the jobs that can be filed online."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our window photos",
+  "text": "In Lynnfield, about 12 miles northeast of Belmont, black windows went into a new two-story addition, three of them with arched tops, and the main house's wrapped second floor got new units as well. The photos show new construction openings and a re-wrapped wall, not an insert fitted into an old weighted sash frame."
+ },
+ "faqs": [
+  {
+   "q": "Are original wood sash in Belmont worth saving?",
+   "a": "Sometimes. In a historic district, restoring sash and adding interior storms can be easier to approve than new units. Elsewhere it depends on the wood."
+  },
+  {
+   "q": "Does the federal tax credit still cover windows?",
+   "a": "No. The 25C credit stopped for anything put in service after December 31, 2025."
+  },
+  {
+   "q": "Can windows in one unit of a two-family be done alone?",
+   "a": "Yes, but record the maker, model and exterior color so the other unit can match from the street later."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25035); MassGIS utility layers; 454 CMR 22.00; Belmont Building Division via search-engine copy.",
+ "derived": {}
+}

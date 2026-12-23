@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "chelmsford",
+ "meta": "Whole-house remodeling in Chelmsford, MA: condo units in large complexes, two- to four-family buildings, bearing walls, basements and permits.",
+ "answer": "Chelmsford has 2,652 homes in buildings of five or more units, and remodeling one of those condos runs on different rules than reworking a detached house. Waterfront Construction changes layouts in Chelmsford homes: walls moved, rooms combined, basements finished. How a remodel is planned and sequenced is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a condominium",
+   "paragraphs": [
+    "That count of 2,652 apartments and condos in large complexes is close to one dwelling in five townwide. A unit owner decides on finishes inside the unit; the frame, exterior shell, shared risers and frequently the floor-ceiling assembly are common property. Pull the condominium documents and the alteration policy first. Expect a signed board approval, contractor paperwork the manager keeps on file, set work hours and, under tile or wood floors, an acoustic mat.",
+    "Moving walls in a unit means finding which ones are structural or fire-rated. Walls separating your unit from the neighbors, and those enclosing stairwells and halls, are almost always off limits. Plumbing stacks shared with the units above and below limit where a kitchen or bath can move, and any work on them needs the association to plan a shut-off."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "Another 595 homes sit in two-, three- and four-unit buildings, 376 in two-families and 219 in three- and four-unit houses, about 4% of the total. Remodeling one unit while tenants or a relative live in the other means planning dust walls, shut-offs and access to shared basements and stairs, and any change to the exits or fire separation between units is reviewed closely by the building official.",
+    "On a detached house the main structural question is the bearing wall. Opening a kitchen to a living room, removing a hall or raising a ceiling means sizing a beam, carrying the load down to footings, and showing that on drawings for the permit."
+   ]
+  },
+  {
+   "heading": "Basements, permits and demolition",
+   "paragraphs": [
+    "A finished basement is often where new space is easiest to get. Anyone sleeping below grade needs a way out besides the stairs, so a basement bedroom means sawing the concrete for a large window with a dug-out well, or a door straight out to the yard. Water comes first: white mineral bloom on the block, a musty smell or a stain line from past leaks means drainage before framing.",
+    "Rearranging walls is permitted through the Building Department, while each relocated pipe, gas run or circuit gets its own permit pulled by the licensed trade. If a remodel removes a large part of an older building, check first with the Historical Commission, which can delay a demolition permit for up to 12 months. Our [Chelmsford page](/service-areas/chelmsford) covers the online filing and the historic review."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need my condo association's approval to remodel a Chelmsford unit?",
+   "a": "For most work past paint, yes. Read your condo documents and have the board's consent on paper before anything is ordered."
+  },
+  {
+   "q": "Can I add a bedroom in my basement?",
+   "a": "It can be, given an escape opening that meets code, enough headroom and a dry floor, all under a building permit."
+  },
+  {
+   "q": "Do you have remodel photos?",
+   "a": "Our published case studies cover additions, a kitchen and bathrooms. We do not yet have a whole-house remodel published."
+  }
+ ],
+ "sources": "ACS structure table B25024; IRC R310; town demolition bylaw.",
+ "derived": {
+  "595": "376+219"
+ }
+}

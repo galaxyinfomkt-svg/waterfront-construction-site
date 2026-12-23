@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "dudley",
+ "meta": "Interior painting in Dudley, MA: rentals, wood-stove soot on ceilings, plaster repair and lead-safe rules room by room. Free written estimate.",
+ "answer": "Renters occupy 27% of Dudley's homes, and in those units interior painting is often done between tenants on a tight turnover. Waterfront Construction paints walls, ceilings and trim inside Dudley homes and apartments, with lead-safe rules applied room by room on older buildings. Paints, sheens and steps are covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Turnovers in rented units",
+   "paragraphs": [
+    "With owners in 73% of homes, the rest are rented, many in the town's two- to four-family buildings. A turnover repaint means walls patched, nail holes filled, ceilings rolled and trim refreshed in a short window, often while the next tenant waits.",
+    "On a building from before 1978, interior work that disturbs more than 6 square feet of painted surface in a room falls under the state's lead-safe rules. That changes how the prep is done: plastic and sealed doorways, wet scraping, a HEPA vacuum and a cleaning check at the end. Ask the estimate to say which rooms cross that line and how each is handled, so the cost is clear before the unit is empty."
+   ]
+  },
+  {
+   "heading": "Wood smoke and old plaster",
+   "paragraphs": [
+    "The Census counts 132 Dudley homes heated mainly with wood. Wood smoke leaves a thin, greasy film on ceilings and upper walls that new paint will not stick to. The surface needs washing with a degreasing cleaner, then a stain-blocking primer, or the soot will bleed through the finish coat.",
+    "Older houses have plaster walls with cracks that open with the seasons. Spackle alone comes back; a lasting repair cuts out the crack, tapes it with mesh and skims it with setting compound. Ask whether plaster repair is priced by the hour or by the room, and how much is included."
+   ]
+  },
+  {
+   "heading": "Living in the house while it is painted",
+   "paragraphs": [
+    "Painting room by room lets a household stay at home. Low-odor, low-VOC paint helps, as does a plan that keeps one bedroom and the kitchen usable each day. Furniture gets pulled to the centre and covered rather than carried out, outlet plates come off and are bagged with their screws, and the floor gets a taped drop, not a loose sheet that slides underfoot on stairs. In a pre-1978 room crossing the lead threshold, the household stays out of that room until cleanup passes. Ceilings go first, then walls, then trim and doors, so drips land on surfaces not yet finished. No building permit is needed for painting. More on the town is on our [Dudley page](/service-areas/dudley)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat or eggshell for a rental?",
+   "a": "Eggshell or satin washes better on walls; flat suits ceilings. Keeping one colour and sheen across units makes touch-ups simple."
+  },
+  {
+   "q": "How do I know if old paint has lead?",
+   "a": "A certified inspector or a test kit can check. In a pre-1978 building, plan as if it does until a test says otherwise."
+  },
+  {
+   "q": "Can paneling be painted?",
+   "a": "Yes, after cleaning, a light scuff and a bonding primer. Filling the grooves first gives a flat wall look."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25040); 454 CMR 22.00.",
+ "derived": {
+  "27": "100-73"
+ }
+}

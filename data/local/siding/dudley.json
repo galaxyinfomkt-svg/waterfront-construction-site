@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "dudley",
+ "meta": "Siding in Dudley, MA: tall two- to four-family walls, the 119 mph design wind, sheathing checks and the re-siding permit at Town Hall. Written estimate.",
+ "answer": "In Dudley a re-siding job is as likely to be a three-story multi-family wall as a single-family cape: the Census puts 21% of the town's homes in buildings of two to four units. Waterfront Construction prices both kinds with the state's 119 mph design wind for the town in mind. Materials, profiles and the full install sequence are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Multi-family walls need a different plan",
+   "paragraphs": [
+    "The survey counts 369 homes in two-family buildings and 574 in buildings with three or four units, 943 homes in all. Those buildings are tall and wide, often with stacked front porches, rear stair towers and several electric meters on one wall. Siding them from ladders is slow and unsafe; the estimate should say whether the work runs from pump jacks, pipe staging or a lift, and who sets it up.",
+    "Porches decide much of the cost. Every porch ceiling, beam wrap and column base is trim that has to be removed, checked and returned, and the upper decks usually hide rot where the floor meets the wall. Ask for porch trim to be priced line by line so it does not surface later as an extra.",
+    "With tenants in the building, entrances and parking come into play. A written plan that names which door stays open each day, and how debris is kept off walkways, avoids most of the friction."
+   ]
+  },
+  {
+   "heading": "What comes off before anything goes on",
+   "paragraphs": [
+    "An older wall can carry two or three layers: original clapboard, then asbestos cement shingle or aluminum, then vinyl. Hard, brittle cement shingles should be sampled and tested before anyone breaks them, and removal of asbestos material belongs to a contractor who handles it legally. On a house built before 1978, stripping painted clapboard or trim beyond the state's small exterior threshold is lead-safe work and should be its own line.",
+    "Once the wall is bare, look at the sheathing under the windows and along the sill above the foundation. Board sheathing with soft edges gets replaced; sound boards get a taped water-resistive barrier lapped over the window flanges, with new head flashing."
+   ]
+  },
+  {
+   "heading": "Wind exposure and the permit",
+   "paragraphs": [
+    "Dudley sits about 53 miles inland, yet the building code still assigns it a 119 mph design wind. A three-story gable catches far more of that than a one-story ranch, so ask whether the vinyl quoted carries a published wind rating, whether nails sit in the centre of each slot with the panel free to slide, and how starter strips and corners are fastened at the top of the wall. Fiber cement holds up to gusts better but needs blind nailing, sealed cut ends and paint on schedule.",
+    "Massachusetts requires a building permit to re-side a house. Dudley's inspections office and its hours are listed on our [Dudley page](/service-areas/dudley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding we have photographed",
+  "text": "Our only siding record is an exterior remodel in Lynnfield, about 57 miles northeast. It shows the main house's second floor wrapped before white siding went up, beside an addition sheathed in ZIP System panels. That house is single-family, so it does not show the staging a Dudley multi-family wall needs."
+ },
+ "faqs": [
+  {
+   "q": "Can one side of a two-family be re-sided at a time?",
+   "a": "It can, but matching colour and profile years later is hard. If budget forces phases, buy enough panels for the whole building in one lot."
+  },
+  {
+   "q": "Is aluminum siding worth keeping?",
+   "a": "If it is tight and only faded, paint can extend it. Dented, loose or chalking panels usually mean it is time to strip it."
+  },
+  {
+   "q": "Does wood clapboard still make sense?",
+   "a": "On a single-family house kept on a paint cycle, yes, ideally primed on all sides and installed over a rain-screen gap."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); 454 CMR 22.00.",
+ "derived": {
+  "943": "369+574"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "westwood",
+ "meta": "Building a deck in Westwood, MA: piers below frost for 129 freezing nights, a flashed ledger, and the town wetlands bylaw if the yard runs to a stream.",
+ "answer": "Westwood yards freeze on roughly 129 nights a year, and a deck there fails first at the piers and the ledger. Waterfront Construction builds new decks and replaces worn ones in town; our general method for framing, boards and railings is described on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Piers and frost",
+   "paragraphs": [
+    "Westwood's frost count runs from 105 nights in a mild winter to 149 in a hard one, using the NOAA grid for 1991 to 2020. Saturated soil expands as it freezes and lifts what sits in it. A pier that stops above the frost line rises a little each winter and settles back crooked in spring; after a few seasons the joists hump and the stair pulls away from the landing.",
+    "Each pier should bear below frost depth on soil that has never been disturbed. Ground along the foundation is often backfill from construction and can settle even under a deep pier, so a footing next to the house may need to go deeper or move out. The plan should list the diameter and depth of every footing, and the building inspector looks at the holes before concrete goes in.",
+    "Helical piles are an option where digging is hard or roots and ledge get in the way. They are screwed down to a torque reading and need no curing time, which helps late in the season."
+   ]
+  },
+  {
+   "heading": "Where the deck meets the house",
+   "paragraphs": [
+    "On an attached deck the ledger board is bolted to the house rim. Water trapped behind it rots that rim from the inside, out of sight. The siding should come off along the ledger, a peel-and-stick membrane go on the sheathing, a metal or vinyl flashing lap over the ledger top, and the connection use through-bolts or rated structural screws at the spacing the code tables give. Nails alone do not qualify.",
+    "Ground-contact treated lumber eats ordinary steel. Hangers, post bases and screws should be hot-dip galvanized or stainless, matched to the treatment, and posts should sit on standoff bases so end grain stays dry."
+   ]
+  },
+  {
+   "heading": "Wetlands, slopes and the permit",
+   "paragraphs": [
+    "Westwood has its own wetlands bylaw, Chapter 392, enforced by the Conservation Commission alongside the state Wetlands Protection Act, and the Commission can regulate work under it that the state act would not reach. If a yard ends at a brook, a pond edge or a wet hollow, ask the Commission what applies before the footprint is drawn; within 100 feet of a wetland the state rules alone may call for its review.",
+    "A deck tied to the house always needs a building permit, filed online in this town. The [Westwood page](/service-areas/westwood) covers the office. On a sloped lot, a deck more than a few feet off grade needs diagonal bracing and taller guards, which the drawings should show."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we photographed",
+  "text": "The deck with the fullest photo record surrounds an above-ground pool in Salem, NH, about 40 miles north. The frame is pressure-treated, the surface is gray boards with a picture-frame border, the railings are white with black balusters, and stairs come down from the house and up from the yard. It stands free of the house and sits outside Massachusetts, so it shows nothing about ledger flashing or Westwood's conservation review."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated boards?",
+   "a": "Composite does not split or need sealing but expands in heat and needs its maker's joist spacing. Treated pine costs less and needs a sealer every few years."
+  },
+  {
+   "q": "Can I keep the old frame and change the boards?",
+   "a": "Only if the joists, ledger and piers are sound and the ledger is flashed. Probing for rot comes before reusing anything."
+  },
+  {
+   "q": "How far from the lot line can it go?",
+   "a": "That is set by the zoning district. The building division checks setbacks when it reviews the permit."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid 1991-2020; 310 CMR 10.02; Westwood Wetlands Bylaw Ch. 392 (search copy read 2026-12-23).",
+ "derived": {}
+}

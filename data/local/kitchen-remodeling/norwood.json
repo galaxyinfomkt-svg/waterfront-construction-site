@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "norwood",
+ "meta": "Norwood, MA kitchen remodels: postwar houses with a 1960 median build year, plaster and old wiring behind cabinets, gas and the town light plant.",
+ "answer": "The median house in Norwood, MA dates from 1960, and a fifth of the stock was put up during the 1950s, so a remodeled kitchen here is usually a postwar room being rebuilt. Waterfront Construction handles the layout, cabinets, counters and the licensed trades; the full scope is on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a 1950s house",
+   "paragraphs": [
+    "Census figures assign 20% of local homes to the 1950s and another 4% to the 1940s. Rooms built then were finished in plaster over gypsum lath, wired with a handful of outlets on one circuit, and drained through steel or cast-iron pipe that scales up inside over decades. Expect to find some of this on demolition day, and plan for it on paper first.",
+    "A useful estimate splits the job in two columns. One holds what is fixed: cabinets, tops, floor, lighting, paint. The other holds what can only be judged with the walls open: drain replacement, a new circuit run, sister joists under a sagging floor. Each item in that second column should carry its own line so it is a decision, not a surprise."
+   ]
+  },
+  {
+   "heading": "Moving things around: gas, water, power",
+   "paragraphs": [
+    "With 62% of households on utility gas, a supply pipe is often already near the range. Relocating the range or extending that pipe is a job for a gas fitter holding a state license, under a permit in that fitter's name. A sink on a new wall needs a plumber's permit, and the dedicated circuits a modern kitchen draws on, for the dishwasher, disposal, microwave and an induction cooktop, need an electrician's permit.",
+    "Power in town comes from the Norwood Municipal Light Department. When the new load exceeds what the existing panel or service drop can carry, the electrician has to line up the upgrade with that department, and the date it can happen belongs in the schedule. Swapping cabinets and counters requires no building permit; removing or relocating a wall does, and the [Norwood page](/service-areas/norwood) shows how the town takes applications online."
+   ]
+  },
+  {
+   "heading": "Old paint on demolition day",
+   "paragraphs": [
+    "Cabinets, casings and plaster in a house from before 1978 are presumed to carry lead paint. Once more than 6 square feet of painted surface in the kitchen is disturbed, the state lead-safe rules govern the tear-out: sheeting over floors and openings, wet methods, sealed bags and a verified cleanup before the room reopens."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "The kitchen in our project pages is in Mansfield, roughly 11 miles south. Cabinets are painted white in a shaker profile, the island is topped in a dark stone with veining that turns down to the floor at one end, three glass lamps hang above it and gray tile runs behind the counters. Only the completed room was photographed, so the walls behind it and the permits drawn are not part of the record."
+ },
+ "faqs": [
+  {
+   "q": "Is it cheaper to leave the sink and range where they are?",
+   "a": "Usually. Keeping water, drain and gas in place avoids those trade permits and the pipe work, so more of the budget goes to what you see."
+  },
+  {
+   "q": "What permit does a cabinet and counter swap take?",
+   "a": "None from the building department. A trade permit comes in only if plumbing, gas or wiring changes along with it."
+  },
+  {
+   "q": "Can I switch from gas cooking to induction?",
+   "a": "In most houses, once the panel has room for the large dedicated circuit an induction unit draws. Have the electrician check the service first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); MassGIS utility layers; 454 CMR 22.00.",
+ "derived": {}
+}

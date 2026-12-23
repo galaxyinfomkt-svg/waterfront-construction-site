@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "chelmsford",
+ "meta": "Replacement windows in Chelmsford, MA: insert or full-frame on older openings, glass for gas, oil and electric heat, lead-safe removal, building permit.",
+ "answer": "Natural gas heats 77% of Chelmsford's occupied homes, and that fuel mix decides how much the glass in new windows is worth. On Chelmsford houses we decide between pocket and full-frame units one opening at a time; frame materials and glass packages are compared under [window replacement](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Insert or full-frame on an older opening",
+   "paragraphs": [
+    "About 32% of Chelmsford's homes were standing before 1960, which means a lot of original double-hung openings with weight pockets, wood jambs and, often, aluminum storms screwed over the outside casing. A pocket insert drops inside the old jamb and leaves the interior trim and plaster alone. It works when the old frame is square, the sill is sound and the pockets can be filled with insulation once the weights come out.",
+    "A full-frame job strips the opening back to its framing. That means new casing on both faces and a higher price. It is the right call when a sill has gone punky, a jamb has twisted, or the walls are being re-clad anyway so the unit can be lapped into fresh housewrap. Have the estimator probe each sill with a pick, back of the house included.",
+    "Measure the glass you lose, too. An insert sits inside the old frame, so each sash shrinks by an inch or more on every side. On a small bedroom window that can matter for daylight and, if the room is a sleeping room, for the clear opening the code expects."
+   ]
+  },
+  {
+   "heading": "Glass for the fuel that heats the house",
+   "paragraphs": [
+    "The American Community Survey counts 10,367 Chelmsford homes on utility gas, 1,409 on electric heat and 1,062 on fuel oil, roughly 10% and 8% of the 13,450 occupied homes. Gas has generally cost less per unit of heat in Massachusetts than oil or electric resistance, so on a gas house the payback from a premium triple-pane package is slow, and a good double-pane low-e unit with warm-edge spacers is a sensible place to stop. On electric resistance or oil heat, every degree kept inside costs more, and an upgraded glass package earns back faster.",
+    "Get each unit's NFRC label figures, U-factor and solar heat gain, on paper. South and west windows can use a higher gain number to take in winter sun; a low number there matters more in rooms that overheat in summer. Leave the old federal 25C tax credit out of the budget; it does not cover windows installed after December 31, 2025."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "In a house built before 1978, Massachusetts lead-safe rules apply to every window replacement, no matter how small the job. Expect plastic sheeting inside and out, a HEPA vacuum, and the old sash bagged before it leaves the room. The state also requires a building permit for replacement windows, and Chelmsford takes that filing online, as our [Chelmsford page](/service-areas/chelmsford) explains."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Where our window photos come from",
+  "text": "Lynnfield, roughly 17 miles east, is where our window pictures were taken. Black frames fill the openings of a new addition, three with round tops, and the old house got fresh units in its upper story once that floor was wrapped. These are new-construction openings; no pocket insert into an aged frame appears."
+ },
+ "faqs": [
+  {
+   "q": "Are triple-pane windows worth it in a Chelmsford gas-heated house?",
+   "a": "Rarely on cost alone. On gas heat a strong double-pane low-e unit captures most of the saving; triple pane pays back better on oil or electric heat, or on a noisy road."
+  },
+  {
+   "q": "Can I keep my interior trim?",
+   "a": "With insert windows, yes, if the old frames are sound. Full-frame replacement usually means new casing inside."
+  },
+  {
+   "q": "Why does a single window need lead-safe work?",
+   "a": "Massachusetts counts every window replacement in a pre-1978 home as lead-safe work, because the friction surfaces and sills carry the most paint dust."
+  }
+ ],
+ "sources": "ACS tables B25034 and B25040; 454 CMR; IRS on 25C; town permit page, 2026-12-23.",
+ "derived": {}
+}

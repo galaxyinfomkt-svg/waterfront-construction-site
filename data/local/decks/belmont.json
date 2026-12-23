@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "belmont",
+ "meta": "Belmont, MA decks and stacked rear porches: framing for 40 psf snow, footings against frost heave, ledger flashing, wetland checks, paper filing.",
+ "answer": "A Belmont deck project is as likely to be a stacked rear porch on a two-family as a new platform off a kitchen. Waterfront Construction designs and builds decks in Belmont; framing, boards and rails in general are on the [deck service page](/services/decks), and town contacts are on the [Belmont page](/service-areas/belmont).",
+ "sections": [
+  {
+   "heading": "Snow and frost set the framing",
+   "paragraphs": [
+    "Belmont's design snow figure in the state code is 40 pounds on every square foot of open ground, reduced to 30 for a flat roof. The deck has to carry that weight and the people standing on it. Put the deck beneath the eave of a steep main roof and the snow that slides off lands on one strip of it, far above the code figure, so the joists and the beam on that side are sized for the pile.",
+    "Weather records for 1991-2020 average about 120 freezing nights per winter season in the centre of town, from 97 in an easy year up to 138 in a severe one. Each freeze can lift wet soil, and a pier sitting on a surface block rides up with it. Footings belong below frost depth, bearing on native soil that nobody has dug before. Behind older houses on small lots, earlier digging may have left fill, so ask what the hole looked like at the bottom before concrete goes in.",
+    "The ledger, where an attached deck bolts to the house, is a frequent failure point. On an older wall the rim joist behind the siding may be soft or undersized. The bid should say how the ledger is fastened (through-bolts or structural screws, not nails), and how flashing laps over it so water cannot reach the house framing."
+   ]
+  },
+  {
+   "heading": "Rear porches that two households use",
+   "paragraphs": [
+    "A Belmont two-family may carry a rear porch on each floor, stacked on shared posts, with a stair connecting them. Those porches are a second way out of the upper unit. When the decking on one level is replaced, look at the posts, the beams and the connections that carry both levels, and at the guards: an upper porch guard has to stop a fall, and older railings tend to be low and loose.",
+    "A stacked porch is usually treated as one structure, even if the owner only wants new boards on top. Splitting it by floor can leave new framing bearing on old posts."
+   ]
+  },
+  {
+   "heading": "Permits and wetlands",
+   "paragraphs": [
+    "Massachusetts treats a deck fastened to the house as permitted work. Belmont's online system does not take decks, so the application is filed on paper at the Homer Municipal Building. A yard that comes within 100 feet of a pond, brook or marsh can also need a look from the town's conservation board first, which can take longer than the building review."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our deck photos",
+  "text": "Our documented deck surrounds an above-ground pool across the state line in Salem, NH, roughly 27 miles north. Its framing is pressure-treated lumber, gray boards run inside a contrasting border, and the railings pair white posts with black balusters, with one stair to the house and another to the lawn. That deck stands near grade on its own piers; nothing in the photos shows a two-level porch or a ledger on an old wall."
+ },
+ "faqs": [
+  {
+   "q": "What should the boards be made of?",
+   "a": "Composite skips staining and does not rot; treated pine is cheaper to buy and wants a sealer every few seasons. The joists and beams are treated lumber under either."
+  },
+  {
+   "q": "Can a deck be built in winter?",
+   "a": "Framing can go on in cold weather once footings are poured, but concrete needs protection from freezing while it cures."
+  },
+  {
+   "q": "If the deck stands on its own posts, is it exempt?",
+   "a": "Not automatically. It has no ledger, but its piers and its size still put it in front of the building official."
+  }
+ ],
+ "sources": "780 CMR Table 301.2(2); NOAA PRISM normals 1991-2020; wetlands rule 310 CMR 10.02; Belmont permit pages (search-engine copy).",
+ "derived": {}
+}

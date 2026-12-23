@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "dudley",
+ "meta": "Home remodeling in Dudley, MA: moving walls, multi-unit buildings, finished basements with egress and the trade permits behind them. Free estimate.",
+ "answer": "Many Dudley homes came out of the 1970s and 1980s, 24% across the two decades, and their floor plans of closed rooms and half-finished basements are where most remodels begin. Waterfront Construction changes layouts in Dudley houses, including units in larger buildings. The full process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Raised ranches, split-levels and closed plans",
+   "paragraphs": [
+    "The Census attributes 13% of Dudley homes to the 1970s and 11% to the 1980s. That period built raised ranches, split-levels and garrisons with separate living, dining and kitchen rooms, and lower levels finished in paneling over block walls.",
+    "Opening a plan starts with knowing which walls carry load. In a raised ranch, the centre wall usually supports the floor or roof above it and lands on a beam in the basement. Removing it means a new beam, posts on proper footings and a building permit. Ask for an engineer's or designer's beam size in writing before work starts.",
+    "Moving a sink, a gas line or a circuit needs permits from licensed plumbers, gas fitters or electricians. Ask the estimate to list which trades are involved and who pulls each permit."
+   ]
+  },
+  {
+   "heading": "Basements that become living space",
+   "paragraphs": [
+    "A finished basement is often the cheapest square footage in a house, but it has rules. A basement bedroom needs an emergency escape opening, a window or door large enough to climb through, under the residential code. Before any stud goes up, tape a square of plastic to the block and the slab for a couple of days; droplets underneath mean the wall needs drainage or a vapor-tolerant insulation such as rigid foam glued to the masonry, not fiberglass batts against it. Carpet laid directly on a slab that sweats every August is the mistake most often torn out later. Ceiling height matters as well: ducts and beams that hang low may set the layout more than the wish list does."
+   ]
+  },
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "The Census counts 284 homes in buildings of five or more units in Dudley. Remodeling one of them usually needs the association's approval, and walls between units carry fire-separation and sound requirements that cannot be cut or weakened. Plumbing stacks are shared, so moving a kitchen or bath is limited by where the risers run. Confirm what the master deed allows before design starts.",
+    "In a two- to four-family house that one owner holds, the units can be reworked more freely, but separations between apartments and egress stairs still have to meet code. Permits in town go through the inspections office at Town Hall, listed on our [Dudley page](/service-areas/dudley)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a wall be removed without a permit?",
+   "a": "A non-bearing partition sometimes, but any wall carrying load needs one. Have it checked before deciding."
+  },
+  {
+   "q": "Is radon worth testing before finishing the basement?",
+   "a": "Yes. A test kit is inexpensive, and a mitigation pipe is easier to run before walls are closed."
+  },
+  {
+   "q": "Where should a remodel start in a split-level?",
+   "a": "Usually with the stairs and the kitchen, since they decide how the levels connect. Everything else follows that plan."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); IRC R310.",
+ "derived": {
+  "24": "13+11"
+ }
+}

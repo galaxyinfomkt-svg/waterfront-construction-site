@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "bedford",
+ "meta": "Kitchen remodeling in Bedford, MA: layout changes in 1950s and 1960s houses, which trades pull which permits, and what older walls tend to hide.",
+ "answer": "Waterfront Construction remodels kitchens in Bedford, about 22 miles northeast of our Northborough office. A third of the town's homes went up in the 1950s and 1960s, when kitchens were small and closed, so in Bedford a new kitchen often means moving or removing a wall and whatever runs inside it.",
+ "sections": [
+  {
+   "heading": "Ranches, capes and split-levels",
+   "paragraphs": [
+    "Bedford built hard after the war. Census tables date 20% of today's homes to the 1950s and 13% to the 1960s. In the ranches, capes and split-levels of those years, the kitchen is usually a closed room off the dining area with one window above the sink, and somewhere near the spot an island would go there is a bearing wall or a beam.",
+    "Sort out which walls carry load before anyone draws cabinets. In a one-story ranch, the partition between kitchen and living area often supports the ceiling joists halfway across the house. Removing it calls for a beam, posts that bring the load down to the footing, and a building permit. A beam set flush in the ceiling is more labor than one that hangs below it, so the plan should say which one is intended.",
+    "Behind the plaster or drywall of that era you may find two-wire circuits with no ground, galvanized supply pipe and a cast-iron waste stack. Replacing cabinets does not oblige anyone to replace those, but open walls are the cheap moment to do it. The estimate should say what gets inspected after demolition and how any change found there will be priced before it is done."
+   ]
+  },
+  {
+   "heading": "Trades, permits and the order of inspections",
+   "paragraphs": [
+    "Swapping cabinets, counters, floors and backsplash tile requires no building permit. Relocating a wall, widening a window or cutting a doorway does. A sink that moves takes a plumbing permit, and a relocated gas connection takes a gas permit, each pulled by a plumber or gas fitter holding a Massachusetts license. Fresh circuits for an induction cooktop, a wall oven or lighting under the uppers go under a licensed electrician's permit. Rough inspections come while the framing is still open; insulation and drywall wait for them, and finals come last.",
+    "National Grid supplies gas in Bedford. Going from a gas range to induction may call for a heavier circuit and a look at the panel's spare capacity, and adding gas cooking where the kitchen had none means running a new line sized for the appliance. Decide that before cabinets are ordered, since it changes outlet locations and the range opening.",
+    "For where to file and how the town takes applications, see our [Bedford page](/service-areas/bedford). Layout planning and the steps of a remodel in general are on our [kitchen remodeling page](/services/kitchen-remodeling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One of our kitchens",
+  "text": "Our documented kitchen is in Mansfield, roughly 32 miles south of Bedford. The pictures show it complete: painted shaker-style cabinetry, an island topped in dark veined stone that runs down to the floor at the end, glass pendants and gray backsplash tile. They do not show framing, wiring or plumbing."
+ },
+ "faqs": [
+  {
+   "q": "Could my ranch kitchen open into the living room?",
+   "a": "Often, though that partition is frequently load-bearing. It then needs a beam sized for the span, support carried to the foundation, and a building permit."
+  },
+  {
+   "q": "Does the whole kitchen need new wiring?",
+   "a": "New work needs dedicated appliance circuits and GFCI protection at counter receptacles. How much old wiring stays depends on what demolition uncovers."
+  },
+  {
+   "q": "Which permits does each trade pull?",
+   "a": "The general contractor files for the building permit. Plumbing, gas and electrical permits are taken out by the licensed trade doing that part."
+  }
+ ],
+ "sources": "ACS year built (B25034); MassGIS gas utility layer; state building, plumbing and wiring codes."
+}

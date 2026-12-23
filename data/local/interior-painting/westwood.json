@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "westwood",
+ "meta": "Interior painting in Westwood, MA: plaster and drywall prep, the 6 sq ft per room lead threshold, painting around occupied rooms, and rentals.",
+ "answer": "Inside a Westwood house, most of a paint job is getting old plaster, newer drywall and painted woodwork ready, usually with the family still at home. Waterfront Construction handles interior repainting in town; the general process is described on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Surfaces and their prep",
+   "paragraphs": [
+    "A house from the 1970s, the decade behind 13% of the town's homes, usually has drywall with taped seams that may have cracked at corners, nail pops in ceilings and flat latex walls that scuff easily. Prewar houses bring horsehair plaster on wood lath: hairline cracks, bulges where the keys have broken, and old calcimine on ceilings that flakes under new paint. Each needs a different fix.",
+    "Sagging plaster gets pinned back with screw-in washers or injected adhesive, cracks are taped with mesh and setting compound, and a calcimine ceiling must be washed off or sealed with an oil-based or shellac primer before latex goes on. Glossy oil trim needs a deglosser or light sanding and a bonding primer; latex over unprepared oil enamel peels in strips.",
+    "Woodwork is usually the slow part. Window sashes, stair balusters and paneled doors take far longer for their size than any wall, so an estimate that only quotes wall area leaves the real cost out."
+   ]
+  },
+  {
+   "heading": "The lead threshold room by room",
+   "paragraphs": [
+    "For pre-1978 homes, the state's lead-safe rules start once work disturbs over 6 square feet of old paint within one room. Scraping a single window with its trim can get there. The work then needs containment, a certified renovator, HEPA vacuums and a cleaning check, and dry sanding or heat guns above set temperatures are off the table.",
+    "The estimate should say which rooms cross the threshold and how dust is controlled. Keep children and pets out of a room under lead work until the cleanup passes."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "When the rooms are in daily use, a workable plan moves room by room, clears furniture to the center under plastic, and leaves bedrooms usable at night. Ventilation matters too: low-VOC paints reduce odor, but windows and fans still help.",
+    "About 13% of the town's occupied homes are rented. In a rental, the owner hires and the tenant lives with the work, so scheduling, notice and dust control are agreed in writing beforehand, and a pre-1978 unit with young children brings additional state lead duties for the owner. Painting needs no building permit; the [Westwood page](/service-areas/westwood) lists the town office for anything structural."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat, eggshell or satin for walls?",
+   "a": "Flat hides surface flaws and suits ceilings; eggshell or matte washable lines suit living areas; satin or semi-gloss holds up in baths and on trim."
+  },
+  {
+   "q": "Do ceilings get painted every time?",
+   "a": "Not always. A clean, unstained ceiling can stay; water stains need a stain-blocking primer first or they bleed through."
+  },
+  {
+   "q": "How many coats does a colour change need?",
+   "a": "Usually a primer and two finish coats, more when going from dark to light or to strong reds and yellows."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

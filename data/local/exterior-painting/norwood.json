@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "norwood",
+ "meta": "Exterior painting in Norwood, MA: 303 inventoried historic buildings, Italianate and Queen Anne trim, lead-safe prep and no district color review.",
+ "answer": "Exterior painting in Norwood, MA often means old wood with detail: the state inventory lists 303 historic buildings and sites in town, many Colonial Revival, Italianate and Queen Anne. Waterfront Construction scrapes, primes and repaints siding and trim, and our [painting page](/services/exterior-painting) describes the products and steps.",
+ "sections": [
+  {
+   "heading": "The styles on record and what they ask of the painter",
+   "paragraphs": [
+    "Of the 303 inventoried properties, 9 date from before 1800, 194 from the 1800s and 90 from the first half of the 1900s; the oldest is dated 1680. The styles recorded most often are Colonial Revival (51), Italianate (45), Victorian Eclectic (30), Queen Anne (27), Greek Revival (20) and Classical Revival (13). About a quarter of the whole housing stock predates 1940.",
+    "Each style brings its own prep work. Italianate houses carry brackets under deep eaves and heavy window caps, where water sits on top and paint fails first. Queen Anne houses mix clapboard with patterned shingles and turned porch parts that take hand scraping. Colonial Revival trim is flatter but has long cornices and corner boards that need caulking at every joint. An estimate should list these parts separately from the plain wall."
+   ]
+  },
+  {
+   "heading": "Prep, lead and the coating",
+   "paragraphs": [
+    "Paint lasts only as long as the surface under it. Loose and flaking paint comes off, bare wood is primed the same day it is exposed, cracked joints are filled with a paintable sealant, and rotten trim is replaced before any color goes on. Two finish coats over primer are the norm for siding and trim.",
+    "Siding that peels in sheets down to bare wood often points to moisture coming from inside, a bathroom with no fan or a wall with no vapor control, rather than bad paint. Repainting over it without fixing the source buys a season or two. Ask the painter to note where peeling clusters so the cause can be checked.",
+    "On a house built before 1978, disturbing more than 20 square feet of exterior paint falls under the state's lead-safe rules: ground sheeting, misting instead of dry scraping, no open-flame burning and daily cleanup. Ask who on the crew holds the lead-safe certification and how paint chips will be collected."
+   ]
+  },
+  {
+   "heading": "Color review and permits",
+   "paragraphs": [
+    "Massachusetts does not require a building permit to paint. The state historic data show no local historic district in Norwood, so a color change needs no commission approval, though a condominium association may still have rules. The [Norwood page](/service-areas/norwood) covers the town's offices and permits for other work."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "When is it too cold to paint outside?",
+   "a": "Each paint label gives a minimum temperature for air and surface. Watch the overnight low as well as the afternoon high, and stop early enough for the film to dry before dew."
+  },
+  {
+   "q": "Can you match an old color?",
+   "a": "A chip can be scanned and matched. Weathered paint is often lighter than the original, so test a small patch first."
+  },
+  {
+   "q": "Do I need to repaint the whole house at once?",
+   "a": "No. The south and west walls usually fail first, and those can be done on their own, with trim matched to the rest."
+  }
+ ],
+ "sources": "MHC MACRIS inventory via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

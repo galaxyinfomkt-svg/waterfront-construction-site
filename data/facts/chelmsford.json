@@ -297,6 +297,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Chelmsford Building Department (Inspector of Buildings), Town Offices, 50 Billerica Road, Chelmsford. Building, electrical, gas, plumbing, mechanical and sheet-metal permits are applied for and paid online through the town's Permit Eyes system after the applicant registers an account; required documents are uploaded with the application. A building permit for an exterior structure that the system flags for wetland proximity must be approved online by the Conservation Commission.",
+  "permitSource": "https://chelmsfordma.gov/1050/Procedures-for-Obtaining-a-Permit ; https://chelmsfordma.gov/1051/Online-Permitting ; https://chelmsfordma.gov/Directory.aspx?did=13 ; https://ecode360.com/8273640 (town site refused the connection and ecode360 returned 403 on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Chelmsford's demolition bylaw (Code chapter 16, amended October 2021) lets the Historical Commission impose a delay of up to 12 months on a building it finds preferably preserved before the Inspector of Buildings issues the demolition permit. MHC data list the Chelmsford Center Historic District as a local historic district (M.G.L. c.40C); exterior changes there visible from a public way need the district commission's approval.",
+  "checked": "2026-12-23",
+  "notConfirmed": "The age threshold that triggers demolition review (a 2021 mailing-list post says 75 years), office hours, the district commission's own procedure and whether it reviews paint colour, and one town guide that calls the online system ViewPermit."
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -312,6 +319,7 @@
   "07",
   "10",
   "11",
+  "12",
   "13",
   "14",
   "15",
@@ -336,6 +344,7 @@
   "52",
   "67",
   "68",
+  "75",
   "77",
   "82",
   "114",
@@ -350,8 +359,12 @@
   "265",
   "304",
   "345",
+  "360",
   "376",
+  "403",
   "780",
+  "1050",
+  "1051",
   "1062",
   "1114",
   "1409",
@@ -360,6 +373,7 @@
   "1991",
   "2011",
   "2020",
+  "2021",
   "2024",
   "2026",
   "2652",
@@ -373,6 +387,7 @@
   "25035",
   "25040",
   "301.2",
-  "593700"
+  "593700",
+  "8273640"
  ]
 }

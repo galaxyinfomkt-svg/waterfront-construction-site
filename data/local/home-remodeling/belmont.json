@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "belmont",
+ "meta": "Whole-house remodeling in Belmont, MA: reworking two-families and apartment buildings, bearing walls in old framing, basements, and paper permit filing.",
+ "answer": "Remodeling a Belmont house often means changing a multi-unit building, not a single home: less than half of the town's housing is detached. Waterfront Construction takes on layout changes and whole-floor renovations in Belmont; the [home remodeling page](/services/home-remodeling) explains scope and sequence, and the [Belmont page](/service-areas/belmont) lists the town offices.",
+ "sections": [
+  {
+   "heading": "Remodeling inside a multi-unit building",
+   "paragraphs": [
+    "The Census counts 1,125 Belmont homes in buildings of five or more units, on top of the two- to four-family stock. In a condominium, an association usually controls anything that touches structure, plumbing risers, exterior walls or shared floors, and its approval comes before the town's. Read the master deed and rules for working hours, elevator or stair protection and the paperwork it asks of contractors before asking for a price.",
+    "In a two- or three-family owned by one person, the question is the other units. Shared plumbing, a common heating plant or a single electric service tie the floors together, so a remodel on one floor may need a shutdown that affects the others. The written scope should list every shutdown and how long notice will be given to occupants."
+   ]
+  },
+  {
+   "heading": "Walls, framing and structure",
+   "paragraphs": [
+    "A prewar Belmont house may be balloon framed or early platform framed, with full-dimension lumber, plaster on wood or wire lath, and floors that have settled toward the chimney or a center bearing line. Opening a floor plan starts with finding which walls carry loads above, which ones hide plumbing vents or heating runs, and whether the floor joists were cut by earlier trades. In balloon framing, the open stud bays run from basement to attic, and fire blocking is added as walls are opened.",
+    "When a bearing wall comes out, the load goes onto a new beam and down through posts to footings. That is building permit work and often needs an engineer's stamp. Plan the order of work: structure first, then rough plumbing, gas and wiring by licensed trades, then insulation and inspection, then finishes."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "On a tight lot, the basement may be the last place left to gain finished space. A bedroom down there needs an emergency escape opening under the residential code, which on an old foundation can mean cutting a new egress window well. Moisture control comes first: grading, a vapor strategy at the foundation wall and a dehumidifier plan before drywall.",
+    "Layout and wall changes need a building permit, and new plumbing, gas or wiring are permitted separately by licensed trades. Belmont's online system takes only non-structural kitchen and bath work plus a few exterior jobs, so a remodel that moves walls is filed on paper at the Building Division. If any part of the work counts as demolition on a building on the town's significant-buildings list, the demolition delay bylaw may come into play."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing on video",
+  "text": "Our winter videos from Lynnfield, about 12 miles northeast, show an addition being framed: green ZIP System walls rising above a gray-sided first floor, with roof framing and red roof sheathing in progress. It is new framing on an existing house, not an interior remodel of a two-family."
+ },
+ "faqs": [
+  {
+   "q": "Can we stay in the house during a whole-floor remodel?",
+   "a": "In a two-family it is sometimes possible to move into the other unit. In a single house, living there through demolition and rough work is hard."
+  },
+  {
+   "q": "Does every wall removal need an engineer?",
+   "a": "A non-bearing partition does not. A bearing wall usually does, and the building inspector may ask for the calculation."
+  },
+  {
+   "q": "Can a basement apartment be added?",
+   "a": "Possibly, as an accessory unit, but egress, ceiling height and zoning all have to work."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; Belmont Building Division via search-engine copy, 2026-12-23.",
+ "derived": {}
+}

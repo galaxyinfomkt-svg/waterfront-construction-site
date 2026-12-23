@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "westwood",
+ "meta": "Remodeling a Westwood, MA house: taking out walls in pre-1960 framing, beams and posts to the footing, basement bedrooms, and condo units.",
+ "answer": "In Westwood, a remodel is about how the rooms connect: joining a closed kitchen to the room beside it, rearranging a split-level, or turning a cellar into living space. Waterfront Construction plans and builds layout changes in town; how a remodel is organized from survey to final inspection is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which walls can move",
+   "paragraphs": [
+    "In Westwood, 40% of homes were built before 1960. Framing from those decades used dimensional lumber that was often full-sized or close to it, but spans were set by the rules of the time, and later owners sometimes cut joists for ducts or pipes. Before a wall comes out, someone has to trace what it carries: joists lapped over it, a point load from a post upstairs, a chimney chase.",
+    "Where a load-carrying partition goes, a beam replaces it, either hidden flush with the joists or hung beneath them, sized from the span tables or by a structural engineer, with posts carrying its ends straight down to the footings. That last part is where shortcuts happen. A post set on a thin cellar slab with no pad under it sinks over time, so each new post needs its own footing marked on the plans."
+   ]
+  },
+  {
+   "heading": "Basements and split-levels",
+   "paragraphs": [
+    "Finishing a basement starts with water. Check for efflorescence on the walls, staining at the slab edge and how the grade outside drains. Foam board directly against the concrete, sealed at the seams, handles condensation better than fiberglass batts behind plastic sheeting, which traps moisture.",
+    "A new basement bedroom needs an emergency escape opening that meets IRC R310: a window or door of the required clear size with a sill low enough to climb out, and a window well with a ladder if it is deep. Split-levels from the 1960s and 1970s often have half-buried lower levels where that well is shallow and simpler to dig."
+   ]
+  },
+  {
+   "heading": "Single houses and big buildings",
+   "paragraphs": [
+    "Single-family houses make up 79% of the stock, and 2- to 4-unit buildings only 1%, so most remodels here involve one owner and one set of drawings. The exception is the 1,037 apartments and condos in complexes of five units and up. There, walls between units, structure and plumbing risers usually belong to the association, so a layout change needs board approval and may need the building's own engineer.",
+    "Any wall or layout change goes on a building permit; relocated pipes, gas lines and circuits are each permitted by the licensed plumber, gas fitter or electrician. In Westwood they are filed online; the [Westwood page](/service-areas/westwood) gives the office and how filings work. Paint disturbed in demolition on a house built before 1978 also falls under the lead-safe rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it possible to stay home while the work goes on?",
+   "a": "Usually, when the job runs in phases and a bathroom and some way to cook remain in service. Zip-door dust barriers and a fan exhausting the work area outside contain the mess."
+  },
+  {
+   "q": "Who decides if a wall is bearing?",
+   "a": "Tracing joists from the basement and attic is the first step. Where it is unclear, an engineer's letter goes with the permit."
+  },
+  {
+   "q": "Should heating ducts move with the walls?",
+   "a": "Usually yes. Supply and return locations should be redrawn with the new layout so rooms heat evenly."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; 780 CMR; 454 CMR 22.00.",
+ "derived": {}
+}

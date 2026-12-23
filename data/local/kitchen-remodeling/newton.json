@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "newton",
+ "meta": "Kitchen remodeling in Newton, MA: pantry-era and postwar kitchens, National Grid gas lines, plaster walls, and the trades and permits each change involves.",
+ "answer": "A Newton kitchen is often a closed room at the back of a prewar house or a compact galley in a postwar one, and opening it up touches structure, plumbing, gas and wiring at once. Waterfront Construction takes these rooms apart and rebuilds them, and the general process and what a full remodel includes are set out on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Pantry-era and postwar kitchens",
+   "paragraphs": [
+    "By Census count, about half of Newton's homes were built before the war, and 18% more went up in the 1940s and 1950s together. The prewar kitchen was a work room: a separate pantry, a back stair, a chimney for a coal or gas range, and a door on every wall. Making it open means deciding which of those to keep. Removing a pantry wall is usually simple; moving a back stair or a chimney is a structural project with its own engineering.",
+    "The state inventory records 704 Postwar Traditional houses and 522 ranches in Newton. Their kitchens are smaller and simpler, and a load-carrying partition often runs down the middle of the house. Opening that partition to the living room calls for a header engineered for the ceiling and roof it picks up, posts that land on proper footings below, and a building permit."
+   ]
+  },
+  {
+   "heading": "What the walls of a Newton kitchen hide",
+   "paragraphs": [
+    "Old lath-and-plaster walls are heavy, uneven and a poor base for tile; the usual choice is full removal to the studs, which also exposes the wiring and pipes. In a house from before the war, expect a mix of old cloth-covered wiring, ungrounded outlets and circuits shared with other rooms. Today's appliances each want a circuit of their own, and the countertop receptacles get separate protected circuits as well, which is why wiring tends to be one of the larger lines in an old-house kitchen bid.",
+    "Gas heats 22,758 Newton homes, supplied by National Grid, and a house heated with gas may well cook with it too. Moving a range across the room means rerouting pipe, work a gas fitter holding a Massachusetts license does under a gas permit, and a new range hood should vent outdoors, sized to the burners. Houses this old often still drain through iron and draw water through galvanized pipe; if the sink changes position, replacing the old pipe back to the main stack is cheaper now than after the cabinets are in.",
+    "Swapping cabinets, tops and surfaces involves no building permit under state rules. Changing walls or framing does, and each trade, plumber, gas fitter or electrician, files its own permit for its part of the work."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask which walls are bearing and how that was checked, who files each permit, whether the floor gets leveled ahead of the base cabinets, and what lead-safe setup applies when painted trim comes off in a pre-1978 house. The [Newton city page](/service-areas/newton) has the permit office and how applications are filed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "The one kitchen we have published is in Mansfield, roughly 21 miles south of Newton. Its photos show the room after completion: shaker cabinets painted white, an island topped in dark veined stone that drops to the floor at the end, a row of three glass pendant lights and gray backsplash tile. They do not cover demolition, framing or any of the trade rough-in."
+ },
+ "faqs": [
+  {
+   "q": "Can the wall between my kitchen and dining room come out?",
+   "a": "Often, after someone checks whether it holds up the floor or roof above. If it does, it is replaced by a header and posts, with a permit."
+  },
+  {
+   "q": "Do I need a new gas line for a new range?",
+   "a": "If the range moves, yes. A licensed gas fitter runs it under a gas permit."
+  },
+  {
+   "q": "Is plaster worth keeping in a kitchen?",
+   "a": "Rarely, because the walls need new wiring, outlets and plumbing behind them. Removing it to the studs makes that work easier."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MHC MACRIS via MassGIS; MassGIS utility layers; 454 CMR 22.00.",
+ "derived": {
+  "18": "6+12"
+ }
+}

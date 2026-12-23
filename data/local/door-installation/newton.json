@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "newton",
+ "meta": "Door installation in Newton, MA: two-family entries, 2,576 attached homes, old sills on porches, 127 frost nights a year, and when a permit is needed.",
+ "answer": "Many Newton doors open onto porches and shared stair halls, since 5,277 homes are in two-family buildings and 2,576 are attached houses. Waterfront Construction replaces entry, porch and patio doors with the sill, swing and threshold planned around that layout. Door types and the general installation sequence are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Front doors on two-families and attached houses",
+   "paragraphs": [
+    "A two-family usually has two entries at the front, often side by side under one porch roof, plus a rear door to a shared stair. Each door serves a different household, so the hardware, the lock and the weather seal are often replaced on one unit while the other stays. Matching the new door to its neighbor in height, panel layout and color keeps the porch looking like one house. On an attached house, the wall that holds the door may be shared at one jamb, and the trim on that side cannot be pulled without touching the next owner's siding.",
+    "Old entry openings are rarely standard. A door frame from the early twentieth century may be 2 inches taller or narrower than any stock prehung unit, and the opening may have settled out of square. The estimate should say whether the rough opening will be reframed to suit a stock size or whether a custom-sized unit is ordered, since each choice moves trim and siding differently."
+   ]
+  },
+  {
+   "heading": "Sills, thresholds and the freeze",
+   "paragraphs": [
+    "NOAA's normals give Newton about 127 nights a year at or below freezing, ranging from 102 to 144 across 1991-2020. Every one of those nights, water that has reached the sill freezes in place. Wooden porch decks in front of entries are often pitched toward the house after a century of settling, so meltwater runs straight at the threshold. Before setting a new door, check the slope of the porch floor, replace a rotted sill rather than shimming over it, and lay a pan flashing under the new sill that turns up at the back and the sides.",
+    "Threshold height is a trade-off. A low threshold is easier to step over and helps with accessibility, but on an exposed porch it lets drifting snow and driven rain under the sweep. On a protected entry under a deep roof, a lower sill is reasonable; on an open stoop facing a prevailing storm, a taller sill with a good sweep is safer.",
+    "Swing matters too. Exterior doors in New England almost always swing in, which protects the hinges and lets a storm door mount outside. Where a back door opens onto a narrow landing, an out-swing may be the only workable option, and then the hinges need security pins."
+   ]
+  },
+  {
+   "heading": "Permits, lead and district review",
+   "paragraphs": [
+    "Whether a straight door swap needs a building permit is a question for the Newton building official; the state table answers it with a maybe, and widening the opening or adding a new one clearly does. Disturbing old painted trim beyond the state thresholds brings in the lead-safe rules, and in a village historic district a visible new entry needs a certificate. The office and districts are on the [Newton city page](/service-areas/newton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work in our documented jobs",
+  "text": "The Lynnfield exterior remodel, about 16 miles northeast, is filed under door work alongside its addition, new windows, front porch and white siding. The photos center on the porch, the wrapped walls and the windows; they do not show a two-family entry, a door being hung or the repair of an old sill."
+ },
+ "faqs": [
+  {
+   "q": "Can one unit of a two-family replace its door alone?",
+   "a": "Yes, if the door is that unit's own. Where the porch or wall is shared, the other owner should agree on trim and color before work starts."
+  },
+  {
+   "q": "Why does water get under my front door?",
+   "a": "Usually a porch floor pitched toward the house, a rotted sill, or no pan flashing under the threshold. Each one should be checked before a new unit goes in."
+  },
+  {
+   "q": "Do I need a custom-sized door?",
+   "a": "In an older house, sometimes. The other option is reframing the opening to a stock size, which changes the trim and the siding around it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS 1991-2020; 780 CMR; 454 CMR 22.00.",
+ "derived": {}
+}

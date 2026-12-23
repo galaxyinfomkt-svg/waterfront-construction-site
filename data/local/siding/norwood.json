@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "norwood",
+ "meta": "Siding in Norwood, MA: 2,660 homes in two- to four-unit buildings, tall walls, a 121 mph design wind, and what stripping old clapboard uncovers.",
+ "answer": "A siding job in Norwood, MA is often a two-family or a three- or four-unit building, since 2,660 of the town's homes are in structures that size. Waterfront Construction removes and replaces cladding on those and on single houses; how we compare vinyl, fiber cement and wood is on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Bigger walls, more owners",
+   "paragraphs": [
+    "Census counts put 1,199 Norwood homes in two-unit buildings and 1,461 in buildings of three or four, together about 19% of the town. Buildings of that size are often taller and deeper than a single house, which changes the job in ways an estimate should spell out: staging or pump jacks instead of ladders on the upper courses, more square footage per elevation, and stacked rear porches whose roofs and posts die into the wall and need their own flashing.",
+    "Ownership matters too. If the units are condominiums, the cladding is usually common property and the association votes on material and color. If one owner holds the whole building, the tenants still need notice, because windows get trimmed out and porches are blocked while the wall is open."
+   ]
+  },
+  {
+   "heading": "What comes off before anything goes on",
+   "paragraphs": [
+    "On a house of this age, the vinyl or aluminum on the outside is often a second layer over the original wood clapboard. Tearing down to the sheathing shows the condition of the board sheathing, the sill plate along the foundation, and the window heads, which on older work were often trimmed with no metal head flashing at all. Rot at the bottom course and under windows is where water has been running for years.",
+    "Ask how damaged sheathing will be handled and noted, so you see it before it is covered. A water-resistive barrier lapped shingle-fashion, taped at seams and turned into each rough opening is the layer that keeps the wall dry; the siding only sheds the bulk of the rain.",
+    "Painted clapboard on a house built before 1978 is presumed to carry lead. Stripping more than 20 square feet of it outside brings in the state lead-safe work practices, with containment on the ground and cleanup at the end of each day."
+   ]
+  },
+  {
+   "heading": "Wind load, fastening and the permit",
+   "paragraphs": [
+    "The design wind speed set for Norwood in 780 CMR is 121 mph, and the town is roughly 15 miles from the coast. On a three-story wall the top courses and the corners see the strongest suction. Vinyl needs a product whose wind rating covers that figure, nailed in the center of the slot and left loose enough to slide; fiber cement needs the maker's nail type and spacing at the ends of each plank. Both details are easy to check on site before the next course hides them.",
+    "Replacing siding in Massachusetts takes a building permit, filed in Norwood through the town's online portal. The [Norwood service-area page](/service-areas/norwood) has the office and filing steps."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding on a documented job",
+  "text": "The case study closest to this subject is an addition and exterior remodel in Lynnfield, about 25 miles north of Norwood. The new walls are sheathed in ZIP System panels, the second floor of the main house is wrapped, and the finished house carries white siding. It is a single-family house, so it shows nothing about multi-unit staging or condo approvals."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old layer?",
+   "a": "Code may allow it on a sound, flat wall, but you lose the look at sheathing, sills and window heads. On an older house that inspection is the main reason to strip."
+  },
+  {
+   "q": "Which material holds up near the corners of a tall wall?",
+   "a": "Any rated product does if it is fastened as its maker requires. Ask for the wind rating and the fastening schedule in writing."
+  },
+  {
+   "q": "Do tenants have to leave during the work?",
+   "a": "Usually no, but they need notice, safe access past the staging, and windows kept closed while lead-safe stripping is under way."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); 454 CMR 22.00.",
+ "derived": {
+  "2660": "1199+1461"
+ }
+}

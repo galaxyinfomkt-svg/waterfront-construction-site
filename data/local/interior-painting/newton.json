@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "newton",
+ "meta": "Interior painting in Newton, MA: cracked plaster and sagging ceilings in houses from around 1942, the per-room lead threshold, and painting occupied rooms.",
+ "answer": "Inside a Newton house the painter is usually working on plaster, layered woodwork and ceilings that have moved for decades, in rooms the family is still living in. For these jobs Waterfront Construction handles walls, ceilings and trim, with the general prep and paint systems explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster and old trim",
+   "paragraphs": [
+    "The middle Newton home was built around 1942, and most rooms older than that were finished with three coats of plaster over strips of wood lath, or over expanded metal in later work. Plaster is harder than drywall and holds paint well, yet as the frame shifts with the seasons it splits in straight runs where the lath strips meet and in diagonals off the top corners of doors. A hairline split is opened with a blade, bridged with fiberglass mesh and skimmed flat; where the plaster keys behind the lath have snapped, the loose patch is pinned with plaster washers or glued back before any filling, or it lets go the next winter.",
+    "Ceilings are the hardest part. A ceiling that sags or sounds hollow when tapped has lost its grip on the lath, and painting it adds weight to a failing surface. The choice between reattaching, skimming or covering with a thin drywall layer belongs on the estimate.",
+    "Old woodwork often carries oil paint under later latex coats. Latex brushed over glossy oil peels off in strips unless the surface is washed, scuffed and given an adhesion primer. Rubbing a hidden spot with denatured alcohol tells which is which: latex softens, oil does not."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "The state lead-safe rules reach any paid job in a pre-1978 house that disturbs over 6 square feet of paint inside one room. Sanding a door, scraping a window stool and patching a cracked wall can reach that in an afternoon. Lead-safe work means plastic sheeting on the floor and across doorways, HEPA dust collection on any sander, misting before scraping, and a cleaning and verification step before the family uses the room again.",
+    "Because the count resets in each room, a whole-house job in an older Newton home is a lead job almost everywhere there is original trim. Ask that the plan name the containment room by room."
+   ]
+  },
+  {
+   "heading": "Painting where people live",
+   "paragraphs": [
+    "The Census counts 32,194 occupied homes in Newton, and nearly all interior painting happens in one of them, with people, pets and furniture in the next room. Finishing one room before opening the next, moving and covering furniture, keeping a bathroom and the kitchen usable, and agreeing on daily hours keep the house livable. In a rented apartment, notice to the tenant and lead-safe work are part of the job. Interior paint involves no building permit. For the permit office and city rules on larger projects, see the [Newton city page](/service-areas/newton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Why do the cracks in my plaster keep coming back?",
+   "a": "Because filling alone does not hold a moving crack. Cutting it open, taping with mesh and skimming over it lasts much longer."
+  },
+  {
+   "q": "Is my old trim painted with lead?",
+   "a": "In a house older than 1978, treat it as leaded until a test shows otherwise. Scraping or sanding it then follows the lead-safe rules."
+  },
+  {
+   "q": "Can the painting happen while we live there?",
+   "a": "Yes, if the work moves one room at a time, furniture is shifted and covered, and a bathroom and the kitchen stay in use."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

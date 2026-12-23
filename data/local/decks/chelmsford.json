@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "chelmsford",
+ "meta": "Building a deck in Chelmsford, MA: footings for 144 frost nights, a 50 psf ground snow load, the ledger, and the online wetland flag on permits.",
+ "answer": "Frost settles on Chelmsford 144 times in a normal year, and the town's online permit desk can send a deck file to the Conservation Commission ahead of building review. We lay out and frame Chelmsford decks from the concrete piers up to the rail caps. Decking, railing and stair options are compared on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Piers that stay put through the freeze",
+   "paragraphs": [
+    "Thirty years of NOAA gridded data, 1991 through 2020, put the count at 144 below-freezing nights, ranging from 119 in a soft winter up to 161 in a severe one. Soil that freezes and thaws that often lifts any footing set above the frost line, a little each year, until the beam is out of level and the stairs pull away from the landing.",
+    "Every pier has to bottom out deeper than the frost line the inspector holds you to, on soil nobody has dug before, and the open hole gets looked at before any concrete is poured. Ask the estimator how many piers the plan calls for, their diameter, and whether they use a flared footing form at the bottom, which spreads the load on softer ground. Precast blocks set on the lawn suit a small freestanding platform at most, and only if the building official agrees.",
+    "Post bases matter as much as the hole. A standoff base that holds the post off the concrete lets the end grain dry, while a post buried in the pour wicks water and rots at the line where nobody looks."
+   ]
+  },
+  {
+   "heading": "Snow on the frame and the ledger",
+   "paragraphs": [
+    "Under the state code Chelmsford carries 50 psf of ground snow, 30 psf on a flat roof. Framing is checked against that weight plus drifts, and a platform below an eave also takes the slab that slides down in a thaw. The drawings filed with the permit should show the joist dimension, the on-centre spacing and every beam span worked out for this deck alone.",
+    "Of every joint in the frame, the connection to the house deserves the most care. Cut the cladding back where the ledger lands, fix the board to the band joist with through-bolts or rated lag screws, and lap metal or peel-and-stick flashing up under the cladding above. A hanger at each joist end and the hold-down hardware the code names finish the path the load takes into the house."
+   ]
+  },
+  {
+   "heading": "Wetlands and the permit",
+   "paragraphs": [
+    "Any attached deck needs a building permit, and work within 100 feet of a wetland can fall under the Conservation Commission. Chelmsford builds that check into its online system: when a permit for an exterior structure is flagged for nearness to a wetland, the commission has to approve it online before the building permit goes ahead. Lots near brooks, ponds or the old canal line are the ones to ask about early. Filing details are on our [Chelmsford page](/service-areas/chelmsford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our photographed deck, over the state line",
+  "text": "Across the New Hampshire line in Salem, about 16 miles northeast, we built a deck that rings a pool standing on the lawn. The pictures show its treated framing, gray boards edged with a mitred border, white posts and rails with black spindles, and one stair coming off the house and another rising from the grass. No Massachusetts permit file or conservation review is part of that job."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if my Chelmsford lot will get the wetland flag?",
+   "a": "The town's online system raises it when the application is filed. If there is a brook, pond or wet area near the yard, assume a review and allow time for it."
+  },
+  {
+   "q": "Composite or pressure-treated boards?",
+   "a": "Plastic-wood boards cost more on day one and only want a scrub; treated pine starts cheaper, splits and cups as it ages and needs a fresh coat of sealer on a regular cycle. Either surface sits on a pressure-treated frame."
+  },
+  {
+   "q": "Can I skip the ledger and build freestanding?",
+   "a": "You can, by adding a beam on its own piers along the house wall. That leaves the cladding untouched and helps where the band joist sits behind brick or a high foundation."
+  }
+ ],
+ "sources": "NOAA PRISM normals; state building code snow table; wetlands regulation; town permit procedures."
+}

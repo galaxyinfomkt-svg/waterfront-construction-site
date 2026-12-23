@@ -290,6 +290,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Norwood Building Department, Town Hall, 566 Washington Street, Ground Floor, Room 8, Norwood, MA 02062; office hours Monday to Friday, 8:00 a.m. to 4:00 p.m. The department enforces the state building, electrical, plumbing and gas codes and the Town of Norwood Zoning By-Law. Permit applications are filed through the town online permitting system, EnerGov Citizen Self Service, after registering an account; fees can be paid and issued permits printed from the same portal.",
+  "permitSource": "https://www.norwoodma.gov/departments/building/ ; https://www.norwoodma.gov/government/committees_boards/zoning_board_of_appeals/ ; https://support.norwoodma.gov/portal/en/kb/articles/citizen-self-service-how-to-access-online-permit-licensing-page (norwoodma.gov returned 403 to automated reading on 2026-12-23; read through the search-engine copy)",
+  "checked": "2026-12-23",
+  "notConfirmed": "Whether paper applications are still accepted; a 2014 MHC map lists Norwood among towns with a demolition delay bylaw, but its threshold and length were not read (not used); wetlands bylaw, zoning setbacks, fees."
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -299,6 +305,7 @@
   "7",
   "8",
   "9",
+  "00",
   "01",
   "03",
   "07",
@@ -310,6 +317,7 @@
   "17",
   "19",
   "20",
+  "23",
   "24",
   "25",
   "27",
@@ -337,6 +345,8 @@
   "194",
   "265",
   "303",
+  "403",
+  "566",
   "780",
   "976",
   "1199",
@@ -344,6 +354,7 @@
   "1680",
   "1960",
   "1991",
+  "2014",
   "2019",
   "2020",
   "2024",
@@ -353,6 +364,7 @@
   "3710",
   "6460",
   "8215",
+  "02062",
   "13259",
   "13815",
   "25003",

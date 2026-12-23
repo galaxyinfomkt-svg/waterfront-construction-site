@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "newton",
+ "meta": "Home remodeling in Newton, MA: moving walls in balloon-framed houses, three- and four-unit buildings, condo rules, basements and their permits.",
+ "answer": "Remodeling in Newton often means changing the layout of a house built for another century, or reworking a unit inside a building shared with other owners. Waterfront Construction takes on whole-house and multi-room remodels here, including walls, structure and basements; the general approach and phases are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls and structure in old houses",
+   "paragraphs": [
+    "Balloon framing, common in Newton's older houses, sends studs from the sill up to the roof plate with the floors hung in between. Removing an interior wall in such a house needs the same check as in any other: is it carrying load from above. But in balloon frames the load path can be unexpected, with floors bearing on ribbons let into the studs instead of on top plates. Before a wall comes out, the framing above and below should be opened and an engineer or experienced framer should look.",
+    "Old houses also hide earlier remodels. A ceiling might have been dropped, a chimney cut back, a beam pieced together from two shorter ones. Each surprise in the walls moves cost and schedule, so a contract with a clear method for priced changes protects both sides. Moving walls or rearranging rooms is permitted work under the building code, and electricians, plumbers and gas fitters each carry their own permit for what they install."
+   ]
+  },
+  {
+   "heading": "Three-families, condos and shared buildings",
+   "paragraphs": [
+    "The Census counts 1,703 Newton homes in buildings of three or four units and 5,783 in buildings of five or more. In a three- or four-unit house owned by one landlord, a remodel of one apartment involves fire separation between units, shared plumbing stacks and sometimes tenants living above or below the work. In a condominium, the association controls common elements: structure, exterior walls, main pipes and often the windows. Its written approval, paperwork demands and work-hour limits belong in the plan before demolition is scheduled.",
+    "Noise and dust carry through old floors. Protecting a shared stair hall, sealing the work area and keeping water service running for the other units are parts of the scope, not courtesies."
+   ]
+  },
+  {
+   "heading": "Basements and attics",
+   "paragraphs": [
+    "Finishing a Newton basement starts with keeping it dry: grading that falls away from the house, gutters that discharge well clear, a wall that stays dry through a wet spring before any insulation goes on. A bedroom down there requires an emergency escape opening, a window or door sized to the residential code, and in a fieldstone foundation cutting one is serious masonry. Headroom under old beams and ducts decides whether the space can be habitable at all.",
+    "Attic conversions run into stairs, headroom and the floor joists, which in older houses were often sized only for storage. The [Newton city page](/service-areas/newton) covers the permit office, the village districts and demolition review that can apply to larger changes."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take out a wall in my older Newton house?",
+   "a": "Possibly, once the framing has been opened and someone has confirmed the load on it. In balloon-framed houses the load path can be unusual."
+  },
+  {
+   "q": "What does my condo association need to approve?",
+   "a": "Anything touching common elements: structure, exterior walls, shared pipes and often windows. Check the master deed and bylaws before planning."
+  },
+  {
+   "q": "Can my basement become a bedroom?",
+   "a": "Only if it stays dry, has the ceiling height the code asks for, and gets a code-sized escape window or door."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310 as adopted in 780 CMR.",
+ "derived": {}
+}

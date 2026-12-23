@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "norwood",
+ "meta": "Norwood, MA window replacement: 71% of homes predate 1980, sash-weight frames, how to choose glass when heat comes from gas, oil or the town light plant.",
+ "answer": "Seventy-one percent of Norwood, MA homes went up before 1980, so a replacement here usually begins at a wood frame with sash weights hanging in the wall cavities. Waterfront Construction fits new units either inside the old jamb or in place of it, and our [window page](/services/window-replacement) walks through products and steps.",
+ "sections": [
+  {
+   "heading": "Insert or full frame",
+   "paragraphs": [
+    "A pocket, or insert, unit slides into the old jamb and leaves casing and plaster untouched. The price is a narrower band of glass on all four sides and an old frame left in service as it is. Taking the window out down to the studs, the full-frame route, exposes the framing, lets the hollow weight boxes be packed with insulation, and gives a clean opening to flash before the new unit is set.",
+    "The sill tells you which one to choose. Push a screwdriver into the bottom of the exterior sill and the lower corners of the casing: if the wood is soft, an insert would be mounted on rot. A good estimate names the method per window, since a house may need both."
+   ]
+  },
+  {
+   "heading": "Glass and the way the house is heated",
+   "paragraphs": [
+    "Of Norwood's 13,259 occupied homes, the Census counts 8,215 heated with utility gas, 2,299 with fuel oil and 2,292 with electricity, roughly 62%, 17% and 17%. Electricity in town is sold by the Norwood Municipal Light Department rather than an investor-owned utility. The fuel does not change the window, but it changes how much a weak one costs to live with.",
+    "Compare windows by the U-factor and solar heat gain on the NFRC label, not by the number of panes. A lower U-factor holds more heat in winter; a low-e coat tuned for northern climates lets some sun in on the south side. In a home on electric baseboard or a heat pump, that number is worth reading closely, and in a bedroom ask whether the opening still meets egress size after the new frame."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Massachusetts treats every window swap in a home built before 1978 as lead-safe work, regardless of how little paint is disturbed, since sash, stops and parting beads all come out painted. Expect poly sheeting on both sides of the wall, misted surfaces, HEPA cleanup, and a crew holding the state's lead-safe renovator card.",
+    "A building permit is required for replacement windows in the state, and Norwood takes the application through its online portal; the [Norwood page](/service-areas/norwood) lists the office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows on a documented job",
+  "text": "In the Lynnfield case study, about 25 miles north, black units were installed in the new addition, three with arched tops, and the second story of the original house was wrapped and refitted with windows. You see the units and their wrapped openings. Old sash coming out, lead-safe containment and any Norwood house are outside what it records."
+ },
+ "faqs": [
+  {
+   "q": "Will an insert window fit an out-of-square opening?",
+   "a": "Only within the shimming room it allows. Measure the diagonals; a badly racked frame is a sign that full-frame is the better choice."
+  },
+  {
+   "q": "Do three panes beat two in this climate?",
+   "a": "Judge by the NFRC numbers. A well-made double-pane unit with a low-e coat can come close to a triple; put the U-factors next to each other."
+  },
+  {
+   "q": "Will my original casings survive?",
+   "a": "An insert leaves them in place. Full-frame work usually means pulling them, and brittle old trim can crack, so ask how it will be saved or copied."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MassGIS utility layers; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "westwood",
+ "meta": "Exterior painting in Westwood, MA: prep on old clapboard and trim, the outdoor lead threshold, 49 inches of yearly rain, and no local colour review.",
+ "answer": "Repainting a Westwood house is mostly prep: scraping, repairing and priming wood that has seen decades of weather. Waterfront Construction paints exterior siding and trim in town, and the stages a repaint involves are listed on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old wood, many coats",
+   "paragraphs": [
+    "Of the buildings in the state's historic inventory for Westwood, 31 are dated before 1800, 136 to the nineteenth century and 296 to the first half of the twentieth century. Greek Revival houses with wide corner pilasters account for 42 entries and Federal houses for 26. Clapboard on buildings like these may carry many layers of paint, the lower ones oil-based and very likely leaded. Each new coat adds stiffness, and once the stack is thick it cracks across the grain and lifts in sheets.",
+    "Paint that still grips the wood can stay; paint that lifts under a putty knife has to come off. Full stripping to bare wood is sometimes the right call on a badly alligatored wall, but it is slow and heavily regulated, so the estimate should state which surfaces get spot scraping, which get full removal and how."
+   ]
+  },
+  {
+   "heading": "Moisture and the order of work",
+   "paragraphs": [
+    "NOAA's grid puts the town's average yearly precipitation at 49 inches. Water is what pushes paint off wood: it gets in at an open joint, soaks the board, and blisters the film from behind. Before any brush goes on, the bottoms of clapboards and the end grain at corner boards and casings should be primed, failed caulk cut out and replaced, and rotted sill nosings or drip caps swapped for new stock.",
+    "The sequence matters. Wash, let the wood dry for at least a day of fair weather, scrape and sand, fill and replace wood, spot-prime bare areas with a primer the topcoat maker approves, caulk, then two finish coats. Painting in the cold or late in a damp afternoon leaves a film that never cures right, so read the can's minimum temperature and stop when dew is coming."
+   ]
+  },
+  {
+   "heading": "Lead and the rules that apply here",
+   "paragraphs": [
+    "On houses built before 1978, disturbing more than 20 square feet of exterior paint brings in the Massachusetts lead-safe rules. In practice that covers almost any full repaint: ground sheeting, misting or HEPA-shrouded sanders, no open burning or dry power sanding, and a cleanup at the end. Ask how the crew contains dust and chips near gardens and play areas.",
+    "Painting needs no building permit under the state code. The town has two National Register districts along High Street, but the state data show no local historic district, so colour choices are not reviewed by a commission. The [Westwood page](/service-areas/westwood) has the rest of the local rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is a stain better than paint on clapboard?",
+   "a": "A solid stain is thinner and peels less, but it hides fewer defects and needs more frequent recoating. Over old paint, paint usually bonds better."
+  },
+  {
+   "q": "Can you match the existing colour?",
+   "a": "Yes, a paint store can scan a chip cut from a protected spot. Faded sun sides will not match exactly, which is why whole elevations are painted."
+  },
+  {
+   "q": "What about the windows and storms?",
+   "a": "Sash and frames are part of the trim. Glazing putty that has cracked should be replaced and allowed to skin before paint."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA RCC-ACIS, PRISM grid 1991-2020; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

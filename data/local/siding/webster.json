@@ -1,0 +1,54 @@
+{
+ "service": "siding",
+ "town": "webster",
+ "meta": "Siding in Webster, MA: two- to four-unit buildings, tall gable walls, what an old wall hides, a 119 mph code wind and the re-siding permit.",
+ "answer": "Waterfront Construction re-sides houses and small apartment buildings in Webster, 22 miles southwest of our Northborough base. In this town the job is shaped by how many buildings hold two to four households and by the layers found once the first course comes off. Material comparisons and our install sequence are on the [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Buildings shared by several households",
+   "paragraphs": [
+    "Census tables place 2,529 Webster homes in buildings of two to four units: 1,068 in two-unit buildings and 1,461 in buildings with three or four. That is 31% of the town's housing, close to one home in three, and on those buildings re-siding is partly a logistics problem.",
+    "Height comes first. A building with stacked units has a gable end that may need pump jacks or a lift, and rear porches stacked one above another break the wall into short runs between posts and ceilings, which costs labor out of proportion to the square footage. A good estimate says how each elevation will be reached and whether porch ceilings, soffits and fascia are in or out.",
+    "Then the tenants. Every unit brings its own meter, dryer vent, hose bib and cable entry. Each of those needs a mounting block and flashing behind the new cladding, and each deserves a line on the quote, so the count is settled before the old material is in the dumpster."
+   ]
+  },
+  {
+   "heading": "What comes off the wall",
+   "paragraphs": [
+    "On an older Webster building the outer skin is often the second or third layer: wood clapboard first, sometimes cement-asbestos shingles over it, then aluminum or vinyl. Stripping to the sheathing is the only way to see rot at sills, window heads and porch roof lines, and the only way to lay a continuous water-resistive barrier and lapped flashing under the new material. Ask how rotted boards will be charged, per board or per sheet, before the first course comes down. Old shingles that may contain asbestos are tested and handled under their own rules, which the estimate should mention.",
+    "Where the clapboard under the newer layer still carries paint from before 1978, and the work disturbs more than 20 square feet of it, the Massachusetts lead-safe rules set how the tear-off is contained and how the ground is cleaned each day."
+   ]
+  },
+  {
+   "heading": "Wind on tall, open walls",
+   "paragraphs": [
+    "The state building code assigns Webster a 119 mph design wind speed, and the town centre sits about 457 feet above sea level, 51 miles from the coast. Inland is not the same as sheltered. A three-story wall facing an open lot catches gusts over its full height, and vinyl fails there in two ways: nailed hard against the wall it cannot slide as it heats and cools, so it buckles; nailed too far apart it lifts at the lock.",
+    "Ask which panel is proposed, what wind rating its maker publishes, and whether the crew will follow the maker's high-wind fastening pattern. Fiber cement and engineered wood both hold well when fastened that way and cost more to hang; the decision between them is mostly about painting cycles and budget.",
+    "Re-siding in Massachusetts needs a building permit. How Webster takes the application is on the [Webster page](/service-areas/webster)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding work in photos",
+  "text": "Our siding photos come from Lynnfield, 54 miles northeast: a two-story addition in ZIP System sheathing, the main house's upper floor wrapped, then white siding beside new black windows. It is a single-family house, so it does not show siding on a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Can one half of a two-family be re-sided without the other?",
+   "a": "It can, but the joint between old and new shows and is hard to flash well. If two owners share the building, agreeing on one scope and one color first avoids a patched look."
+  },
+  {
+   "q": "Is it fine to keep old aluminum siding and paint it?",
+   "a": "If it is tight and the wall behind it is dry, painting can buy years. Dents, open seams or stains under windows point to water behind it, and that wall should be opened first."
+  },
+  {
+   "q": "Do tenants have to move out?",
+   "a": "No. The work is outside. What they need is notice of which door, porch or parking spot is blocked on which day."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024); 780 CMR 10th ed., Table 301.2(2); USGS elevation; 454 CMR 22.00.",
+ "derived": {
+  "2529": "1068+1461"
+ }
+}

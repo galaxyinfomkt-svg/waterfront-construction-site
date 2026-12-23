@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "webster",
+ "meta": "Home additions in Webster, MA: setbacks on detached lots, septic or sewer, the 2025 ADU rule, stretch energy code since 2018 and roof snow.",
+ "answer": "Adding rooms to a Webster house, from a single bedroom to a full second floor, is work Waterfront Construction takes on. Four things decide it here: the lot, where the waste water goes, the energy code the town chose in 2018, and how new framing meets an old one. Design and construction stages in general are on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Start with the lot",
+   "paragraphs": [
+    "Webster has 4,329 detached single-family houses, 53% of its homes. Those yards are where extra floor area usually fits; on two- to four-unit buildings the zoning questions multiply. Before any sketch, measure the setbacks, frontage and easements against the zoning bylaw. Expect the permit application to include a plot plan with the new footprint drawn on it.",
+    "The state's accessory-apartment law, in force since February 2, 2025, lets one such unit go on a single-family lot without a special permit, capped at 900 square feet or half the main dwelling's area, whichever is less. For a Webster family that means a grandparent suite or a garage-top apartment can proceed as of right, with the ordinary building permit and setbacks.",
+    "Septic changes the order of work. Title 5 sizes a system by bedrooms, so on a house without sewer any added bedroom goes to the Board of Health before construction. We could not confirm which Webster streets are sewered; the town can say for a specific address."
+   ]
+  },
+  {
+   "heading": "New framing against old",
+   "paragraphs": [
+    "Webster took up the Massachusetts stretch energy code on January 1, 2018. Anything newly built follows it, so the new rooms will hold heat far better than the original house. That leaves a seam worth planning: the boiler or furnace may need another zone, or the addition may get its own heat pump, while drafts in the old part stay as they were.",
+    "The code's flat-roof snow figure for Webster is 35 psf. When a lower addition roof butts into a taller wall of the house, wind piles snow against that wall and more slides down from above, so rafters and headers along that line get sized for the heavier pile.",
+    "What people notice later is the match. Clapboard exposure, trim widths and roof pitch outside; inside, the floor height at the opening between rooms. A step down into the new space usually means nobody set the new floor framing against the existing sill before the foundation was poured."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition under construction",
+  "text": "The Needham case study, 37 miles northeast, adds a covered porch across the front of a two-story colonial. Photos run from digging beside the house and pouring the foundation to porch posts and roof framing, with house wrap on the wall behind. They cover structure only, no finished interior."
+ },
+ "faqs": [
+  {
+   "q": "Is building up cheaper than building out?",
+   "a": "Going up spares yard space and setbacks, but the old walls and foundation then carry a new floor, and on an older house an engineer has to check that."
+  },
+  {
+   "q": "May I rent the accessory apartment?",
+   "a": "The state allows the unit itself; use, parking and similar local rules still apply, so put the question to the building and zoning offices for your address."
+  },
+  {
+   "q": "What goes with the permit application?",
+   "a": "Usually drawings, the plot plan and, on septic, the Board of Health approval. The [Webster page](/service-areas/webster) gives the office."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024); DOER code adoption list; 780 CMR Table 301.2(2); Title 5 (310 CMR 15.000)."
+}

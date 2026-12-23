@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "belmont",
+ "meta": "Interior painting in Belmont, MA: plaster walls and old oil trim, the 6 sq ft lead threshold per room, and painting rented units between tenants.",
+ "answer": "Inside a Belmont home, painting usually means plaster walls, trim with decades of oil paint and, in about a third of the town's homes, a tenant. Waterfront Construction paints interiors in Belmont; surface prep and finishes are covered on the [interior painting page](/services/interior-painting), and the [Belmont page](/service-areas/belmont) has the town contacts.",
+ "sections": [
+  {
+   "heading": "Rented units and occupied rooms",
+   "paragraphs": [
+    "Owners live in 65% of Belmont homes, so about 35% are rented. Painting a rental is easiest between tenancies, when the rooms are empty and the lead work rules can be followed without moving furniture. In an occupied unit, the job is planned room by room, with the tenant told which rooms will be closed and for how long.",
+    "Massachusetts lead law has its own obligations for rental units where children under six live, separate from the work-practice rule a painter follows. A landlord should know the status of the unit before hiring anyone to disturb old paint."
+   ]
+  },
+  {
+   "heading": "Lead threshold and old surfaces",
+   "paragraphs": [
+    "In a house built before 1978, paid work that disturbs more than 6 square feet of painted surface in any one room falls under the state's lead-safe rule (454 CMR 22.00). That threshold is small: sanding a door and its casing can pass it. Above the line, the room is sealed with plastic, dust is controlled with misting and HEPA vacuums, and cleanup is checked before the room is reopened.",
+    "Plaster in an older house tends to show hairline cracks, nail pops where lath has moved and patches of different hardness from earlier repairs. Cracks are opened, taped or filled with setting compound, and loose plaster is reattached with washers or replaced before primer. Old ceilings may be finished with calcimine, a chalky paint that latex will not stick to; it has to be washed off or sealed with a primer made for it.",
+    "Trim in a house this age has layers of oil-based enamel. Latex will peel off glossy oil unless the surface is deglossed and primed with a bonding primer. A quick test with denatured alcohol on a hidden spot tells which kind is there."
+   ]
+  },
+  {
+   "heading": "What the estimate should spell out",
+   "paragraphs": [
+    "Ask for the number of coats, the primer used on patched plaster and on old oil trim, whether lead-safe practices are priced in for each room, and how furniture and floors will be protected. Painting needs no building permit under the state code, inside or out."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should old plaster be replaced with drywall?",
+   "a": "Rarely for paint alone. Sound plaster is harder and quieter than drywall; repairing cracks is far less work than tearing it out."
+  },
+  {
+   "q": "Can stairwells in a two-family be painted while both units are occupied?",
+   "a": "Yes, in stages, keeping one path open and drying times in mind."
+  },
+  {
+   "q": "Do you test for lead before painting?",
+   "a": "In a pre-1978 house, plan the work as if lead is present unless a test by a licensed inspector shows otherwise."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {"35": "100-65"}
+}

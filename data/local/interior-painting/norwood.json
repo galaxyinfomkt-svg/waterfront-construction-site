@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "norwood",
+ "meta": "Interior painting in Norwood, MA: about 46% of homes are rented, lead-safe prep per room, old plaster and oil trim, and work in occupied homes.",
+ "answer": "Interior painting in Norwood, MA often happens in rented units, since about 46% of the town's occupied homes are rentals, and a turnover between tenants is the usual window. Waterfront Construction paints walls, ceilings and trim in occupied and empty homes; our [interior painting page](/services/interior-painting) lists the prep and products.",
+ "sections": [
+  {
+   "heading": "Rentals and occupied homes",
+   "paragraphs": [
+    "With owners in 54% of homes, a large share of interior work is commissioned by a landlord for a unit someone else lives in. Painting between tenants is simpler: furniture is out and the work can run room after room. In an occupied unit, the crew moves furniture to the center, covers it, and finishes rooms in an order that leaves the bedroom usable at night. The schedule should say which rooms are closed on which days.",
+    "Ask what paint will be used and how long it should cure before rooms are back in use, and keep a record of the colors and sheen for the next turnover."
+   ]
+  },
+  {
+   "heading": "Lead per room",
+   "paragraphs": [
+    "In a home built before 1978, sanding or scraping more than 6 square feet of painted surface in a room falls under the state lead-safe rules. Windowsills, door frames and baseboards from that period are where lead paint is most often found. The rules mean plastic on the floor and doorways, no dry sanding, a HEPA vacuum, and cleanup checked before the family or tenant comes back in.",
+    "In a two-family, the hallway and stair shared by both units count as their own work area. Painting a stairwell while the upstairs tenant still uses it means a cleared path, a dust barrier at the landing and cleanup before the end of each day, so nobody tracks chips into the other unit."
+   ]
+  },
+  {
+   "heading": "Plaster, trim and the coating",
+   "paragraphs": [
+    "Older plaster cracks along lath lines and at corners. Cracks need cutting out and taping; filler alone lets them reopen. Loose plaster may need adhesive washers to reattach before patching. Trim that was painted with oil paint needs cleaning, scuffing and a bonding primer before latex will stick to it.",
+    "Stained woodwork is a separate decision. Once oak or fir trim is painted, getting back to bare wood means stripping, so ask before it is primed. Doors that stick after years of added coats may need their edges planed and sealed rather than another layer that makes the fit worse.",
+    "Ceilings take a flat paint to hide imperfections; kitchens and baths need a moisture-resistant finish. Painting needs no building permit in Massachusetts. The [Norwood page](/service-areas/norwood) covers the town's offices for other work."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell if old trim was painted with oil?",
+   "a": "Rub a cotton ball with rubbing alcohol on it. If the paint softens it is latex; if not, it is likely oil."
+  },
+  {
+   "q": "Can you paint while a tenant lives there?",
+   "a": "Yes, with notice and a room-by-room plan. Lead-safe rules still apply in a pre-1978 unit."
+  },
+  {
+   "q": "Will one coat cover?",
+   "a": "Rarely over a color change. Plan on a primer where needed and two finish coats."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "46": "100-54"
+ }
+}

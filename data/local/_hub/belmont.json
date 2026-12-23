@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "belmont",
+ "meta": "Contractor work in Belmont, MA: a prewar town of two-families and Colonial Revivals, the Moore Street permit counter, three local historic districts.",
+ "answer": "Belmont sits about 24 miles east of our Northborough shop, wedged between Cambridge, Arlington, Watertown and Waltham. Waterfront Construction, an owner-run company founded in 2017 by Ernando Nunes, takes on exterior and interior work on Belmont houses and writes up each estimate as an itemized sheet you keep, free of charge.",
+ "sections": [
+  {
+   "heading": "What the housing count says about Belmont",
+   "paragraphs": [
+    "The Census puts 10,881 homes in town, and the median year built is 1938. Owners live in 65% of them. Detached single houses are the smaller half of the picture at 45%; another 38% are in buildings of two to four units, and the two-family alone accounts for 3,228 structures. With a median of 1938, a typical project means opening a building that has had close to nine decades to collect other people's repairs.",
+    "Where one floor of a two-family is rented, owner and tenant share a single roof, and that shapes the paperwork and the calendar: the tenant needs notice before crews enter the unit, the shared stairs and porches stay usable while work goes on, and a permit is pulled for the whole building even when only one floor gets the new kitchen.",
+    "The Census estimate of the middle home value is $1,159,000. Each Belmont service page takes one slice of these numbers and works through what it means for that trade; this page only sets the scene."
+   ]
+  },
+  {
+   "heading": "Filing at the Homer Municipal Building",
+   "paragraphs": [
+    "Belmont's Building Division keeps its counter on the second floor of the Homer Municipal Building, 19 Moore Street, phone 617-993-2664. The posted counter hours are short: Monday 8 to 10 a.m. and again 4 to 6 p.m., Tuesday through Friday 8 to 10 a.m. Call ahead rather than drive over on a whim.",
+    "The town's online system takes a narrow list of jobs: kitchen and bath work with no structural change, insulation, roofing, siding and windows, filed by the owner of an owner-occupied one- or two-family home or by a contractor registered on the platform. Anything bigger, such as an addition, a new deck or moving a bearing wall, goes in on a paper application handed over in person. An online building file also asks for a debris disposal form, the workers' compensation affidavit and a signed contract, and a dumpster on the street is a separate Board of Health permit. We read these details from a search-engine copy of the town site, because the site refused our connection on December 23, 2026, so confirm them with the division."
+   ]
+  },
+  {
+   "heading": "Districts, demolition and old fabric",
+   "paragraphs": [
+    "Three areas carry local historic district status: Common Street, Pleasant Street and Richardson Farm. Inside them, the Historic District Commission issues a Certificate of Appropriateness before the building permit for any exterior change that can be seen from a public way. McLean Hospital and the Metropolitan State Hospital are National Register listings, which by themselves bring no local design review.",
+    "Outside the districts there is a second layer. Belmont's demolition delay bylaw lets the commission pause a demolition permit on buildings named on the town's list of significant historic buildings while alternatives are looked at. Taking down an old porch or a rear ell on a listed house is worth asking about before anything is designed around its removal. The state's inventory records 843 buildings and sites here; the painting page explains what those styles mean for trim and clapboard."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Nearest documented project",
+  "text": "We have no case study in Belmont to show. The closest one is about 8 miles south in Needham: a covered porch built across the front of a two-story colonial, photographed from the trench along the house and the new concrete foundation to the posts, roof framing and Tyvek on the wall. It shows porch construction on an older-style house, not work inside a two-family or in a historic district."
+ },
+ "faqs": [
+  {
+   "q": "Which towns around Belmont do you also work in?",
+   "a": "Watertown and Arlington, each roughly 2 miles off, Waltham at about 3, and Cambridge, Medford, Somerville, Lexington and Newton, all near 4 miles away."
+  },
+  {
+   "q": "How do I reach you to set up a visit?",
+   "a": "Call (508) 816-2726, Monday through Saturday, 7am to 6pm. The office is at 44 Bearfoot Road in Northborough."
+  },
+  {
+   "q": "Can I look up your home improvement registration?",
+   "a": "Yes. The state's HIC lookup shows #196540 under Waterfront Construction, Inc., valid until 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Belmont Building Division and HDC pages via search-engine copy, 2026-12-23.",
+ "derived": {}
+}

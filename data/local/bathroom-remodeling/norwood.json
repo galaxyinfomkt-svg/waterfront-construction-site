@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "norwood",
+ "meta": "Norwood, MA bathroom remodels: 49% of homes predate 1960, tight floor plans, worn drain lines, stacked baths in two-family houses, venting and permits.",
+ "answer": "Built before 1960 describes 49% of Norwood, MA's housing, which puts a lot of the town's baths in rooms sized and plumbed for that era. Waterfront Construction strips those rooms back to framing and rebuilds them; tile, glass and fixture options are on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a bath from the 1950s or earlier",
+   "paragraphs": [
+    "Old bathroom floors were often laid as a heavy bed of concrete topped with small tile, and the weight, plus a tub full of water, can leave the joists underneath sagging toward the fixture wall. Lift that floor and you usually reach drain lines of iron or galvanized steel, sometimes joined to the toilet with a soft lead bend. Replacing them while the room is bare is a fraction of the disruption it would be later.",
+    "What protects the house is the layer behind the finish. Wet walls around a shower call for cement board covered by a liquid or sheet waterproofing product, and drywall has no place there. The shower floor needs a pan pitched toward its drain. Ask the contractor to write down which waterproofing product is used and to fill the finished pan with water for a day, checking for leaks, before any tile is set."
+   ]
+  },
+  {
+   "heading": "Air, power and making a small room work",
+   "paragraphs": [
+    "A window was the only ventilation in many bathrooms of that age. The fan that replaces or supplements it must discharge to the outside air through its own duct, and a fan dumped into attic space only moves the moisture to the roof deck. Outlets anywhere in the room need ground-fault protection.",
+    "Space is the usual complaint. A floating vanity shows more floor, a pocket or barn-style door frees the swing area, and a shower with no curb lets the tile run through. Relocating the toilet flange or the shower drain is plumbing work under a licensed plumber's permit, and shifting a partition adds a building permit, which Norwood takes online as described on the [Norwood page](/service-areas/norwood). New tile on the same layout requires no building permit at all."
+   ]
+  },
+  {
+   "heading": "Stacked baths and tenants",
+   "paragraphs": [
+    "Owners live in 54% of Norwood's occupied homes, so about 46% are rented. Two-family houses often stack their bathrooms, with the upper drain and supply running down through the lower ceiling. Work on one can interrupt water to both, so agree on shutoff times with the other household in writing, and settle how the tenant will manage if their only toilet is out of service for part of the job."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photographs",
+  "text": "We keep one gallery for bathroom work, drawn from several jobs whose towns are left unpublished. It shows walk-in showers finished in tile, a pair of corner showers with angled glass, a tub combined with a shower behind one hinged pane, and glass without metal frames. It shows the finished rooms, not a house in Norwood and not the waterproofing under the surfaces."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub be swapped for a walk-in shower?",
+   "a": "Usually it can. Expect the drain to shift and the floor to be lowered or raised for the pan, and look for both in the estimate."
+  },
+  {
+   "q": "Is an old enameled tub worth keeping?",
+   "a": "If the finish is intact it can be reglazed, but moving it out and back is heavy work, so choose before demolition."
+  },
+  {
+   "q": "Can the window go once there is a fan?",
+   "a": "A fan ducted outdoors meets the code requirement for ventilation, so the window becomes a design choice."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); MA plumbing and electrical code.",
+ "derived": {
+  "46": "100-54"
+ }
+}

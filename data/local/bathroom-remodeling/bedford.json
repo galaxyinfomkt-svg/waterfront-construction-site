@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "bedford",
+ "meta": "Bathroom remodeling in Bedford, MA: waterproofing behind tile, fans vented outdoors, moving drains, small older baths, and condos stacked over others.",
+ "answer": "Waterfront Construction remodels bathrooms in Bedford, roughly 22 miles northeast of Northborough. With nearly a third of Bedford's homes rented and many units stacked over one another, a bath here is often judged by what it does to the ceiling below as much as by the tile. Our [bathroom remodeling page](/services/bathroom-remodeling) describes the work step by step.",
+ "sections": [
+  {
+   "heading": "Water stays in the shower or it ends up downstairs",
+   "paragraphs": [
+    "Water goes straight through grout over time. The framing is protected by what sits behind the finish: a sheet membrane set in thinset or a liquid-applied one over cement board, carried into the drain and lapped up the walls, or a foam shower kit that comes already pitched, with its own drain flange. Ask the proposal to name the system and to say whether the shower pan will be flood-tested before any tile is set. That test, a day with the drain plugged and water standing in the pan, catches a bad seam while it still costs almost nothing to fix.",
+    "In a condo or a two-family, a leak is a neighbor's ceiling. The association may want to know the waterproofing method, the hours of work and how water shut-offs will be handled before it approves. Get that approval in writing before demolition."
+   ]
+  },
+  {
+   "heading": "Five-by-seven rooms",
+   "paragraphs": [
+    "Bathrooms in houses built before the 1970s were often five by seven feet, with a tub against the back wall and the toilet tucked beside the vanity. Turning the tub into a walk-in shower, or swapping the vanity and toilet, usually means moving a drain. That takes a plumbing permit from a licensed plumber, and in a house on a slab or with joists running the wrong way, it can mean cutting into the floor framing. The estimate should say where the drain will run and whether any joist will be notched or headed off.",
+    "Older baths also tend to lack a real exhaust fan. Massachusetts requires the fan to vent straight to the outdoors, not into the attic or a soffit, and that every bathroom outlet be GFCI protected. Match the fan's airflow to the room's volume and wire it to a humidistat or a run-on control, so it keeps pulling moist air out after the water stops."
+   ]
+  },
+  {
+   "heading": "Rentals and owner-occupied homes",
+   "paragraphs": [
+    "Census figures show 31% of Bedford homes are not lived in by their owners. For a landlord, a bath built for turnover points toward a one-piece tub surround or large-format tile with fewer grout lines, a pressure-balanced valve, and shut-offs that a tenant can reach. An owner planning to stay may care more about a zero-step shower entry or a built-in seat. New tile on its own requires no building permit; relocating a wall does. The town office is listed on our [Bedford page](/service-areas/bedford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths we have photographed",
+  "text": "Our bathroom gallery collects several of our remodels in Massachusetts: tiled walk-in showers, two neo-angle glass showers and a tub-shower with a hinged glass panel. The town of each job is not published, so none of them is presented as a Bedford bath."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub become a walk-in shower?",
+   "a": "Usually. The drain often moves and the floor needs a slope to it, so ask how the framing under the tub will be handled."
+  },
+  {
+   "q": "Where can a bathroom fan vent?",
+   "a": "To the outside, through a wall hood or a roof jack. Venting into the attic or soffit is not allowed and leads to mold on the roof deck."
+  },
+  {
+   "q": "Does my condo association have to approve a bath remodel?",
+   "a": "Many require it when plumbing or waterproofing changes. Check the master deed and get written approval before work starts."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); Mass. plumbing code; Mass. electrical code (GFCI); IRC M1501.1.",
+ "derived": {"31": "100-69"}
+}

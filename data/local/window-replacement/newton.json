@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "newton",
+ "meta": "Window replacement in Newton, MA: weighted sash in prewar frames, gas heat in 71% of homes, lead-safe rules on every window, the specialized energy code.",
+ "answer": "Nearly half of Newton's houses predate 1940, so a window job here usually means taking out a double-hung sash that hangs on ropes and iron weights. Waterfront Construction replaces those units and the frames around them; how inserts and full-frame units differ in general is on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Inside an old Newton window opening",
+   "paragraphs": [
+    "With 49% of homes built before 1940 and 67% before 1960, a large share of Newton openings were framed for weighted sash. Each side of the frame hides a hollow pocket where the counterweight rides. Those pockets are uninsulated chimneys of cold air, and an insert window set inside the old jamb leaves them in place. A full-frame replacement removes the jamb, exposes the rough opening and lets the pockets be filled and air-sealed before the new unit goes in.",
+    "Insert units still make sense where the old frame is square, dry and sound and the interior casing is worth saving, as on a house with original molding the owner wants untouched. They cost glass area, though, because the new frame sits inside the old one. On narrow Victorian sash, that loss can be noticeable.",
+    "Two checks before choosing: probe the sill and the bottom of the brick mold with an awl for soft wood, and look at the exterior casing to see whether the siding will be disturbed. Full-frame work on a clapboard wall usually means cutting back and re-flashing the siding around the opening."
+   ]
+  },
+  {
+   "heading": "Glass for gas, oil and electric heat",
+   "paragraphs": [
+    "The Census counts gas as the heating fuel in 71% of occupied Newton homes, 22,758 of them, with oil and electricity at 13% each. Fuel cost shapes how much a better glass package pays back. A house on electric resistance heat or oil recovers the price of a lower U-factor faster than one on gas, and in a heat pump conversion the windows can decide whether a smaller unit carries the coldest nights.",
+    "Newton adopted the state's specialized energy code on January 1, 2024, after taking the stretch code in 2010. Like-for-like window replacement in an existing wall is generally treated differently from new construction, but new openings in an addition or a gut renovation fall under the stricter path; confirm which applies with the building inspector at permit time. Massachusetts requires a building permit for replacement windows."
+   ]
+  },
+  {
+   "heading": "Lead and historic review",
+   "paragraphs": [
+    "In a house built before 1978, removing a window is covered by the state lead-safe rules regardless of size: plastic inside and out, careful removal, HEPA cleanup and a check before the area is reopened. In Newton that is most windows in the city. Ask that the lead-safe steps appear by name in the scope.",
+    "In one of the village historic districts, new windows seen from the street need a certificate before ordering. Profile, muntin pattern and material are the usual questions, so gather the maker's drawings early. The [Newton city page](/service-areas/newton) has the districts and the permit office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work in our photos",
+  "text": "In the Lynnfield exterior remodel, about 16 miles northeast, the main house's second floor was wrapped and fitted with new black windows, and the addition received black units including three arched-top windows. The photos show new units in wrapped openings; they do not show a weighted-sash frame being removed or a lead-safe setup."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the old sash weights and pulleys?",
+   "a": "Only if the old sash stays and is restored. A replacement window has its own balance system, so the weights come out and their pockets should be filled."
+  },
+  {
+   "q": "Is an insert window wrong for an old Newton house?",
+   "a": "Not always. If the frame is sound and the trim matters, an insert can fit, but the weight pockets stay empty and some glass is lost."
+  },
+  {
+   "q": "Do storm windows still make sense?",
+   "a": "Over restored original sash in a district, a good exterior storm can be the easier path through review. Over new double-glazed units, it adds little."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); Mass. DOER energy code list; 454 CMR 22.00; City of Newton historic preservation pages.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "dudley",
+ "meta": "Bathroom remodeling in Dudley, MA: small older baths, cast iron drains, waterproofing, fans vented outdoors and plumbing permits. Free estimate.",
+ "answer": "Census figures put 42% of Dudley houses ahead of 1960, an age when a bath was a cramped room plumbed in heavy cast iron, its walls tiled over a thick mortar bed. Waterfront Construction rebuilds bathrooms in Dudley by starting with what such rooms conceal: the waste line, the subfloor beneath the bowl and how the shower walls keep water out. Fixtures and layouts are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The small older bath",
+   "paragraphs": [
+    "Picture a footprint of roughly five by eight feet: an enamelled iron tub along the back, the toilet bolted to an iron flange, a pedestal basin by the door. Old wall tile in rooms like this usually rides on an inch or more of mortar over wire lath, sound as a rock and slow, dusty work to break out.",
+    "Tear-out in a room of that vintage keeps turning up a familiar list: soft plywood or planking around the bowl, a hairline split in the iron stack, rusted galvanized feeds, and a fan duct dead-ending above the ceiling. Get a written allowance for subfloor and waste-line repair, with a unit rate, so nobody argues over it once the floor is up.",
+    "Leaving the tub in its spot is the biggest single saving. Swapping it for a stand-up shower can shift the trap, and joists sometimes have to be notched, sistered or furred so the base gets its pitch."
+   ]
+  },
+  {
+   "heading": "Keeping the shower walls dry",
+   "paragraphs": [
+    "Grout soaks up water and tile lets it through at every joint, so the real barrier sits behind them. That can be a sheet membrane set in thinset or a painted-on one over cementitious backer, or lightweight foam panels whose joints are banded and sealed, lapped into the shower base. A zero-threshold entry raises the stakes: the whole floor slopes and the membrane must climb the walls.",
+    "Three questions are worth asking: which barrier product goes on the walls, whether the base gets a flood test overnight before any tile is set, and how the niche and seat corners are detailed. The answers predict the life of the shower better than the tile catalogue does."
+   ]
+  },
+  {
+   "heading": "Fan, outlets and paperwork",
+   "paragraphs": [
+    "State rules send the exhaust duct all the way outside, ending at a roof jack or wall hood, and put ground-fault protection on each bathroom outlet. New tile on its own is permit-free. Relocate the toilet, shower or vanity drain and a licensed plumber files for the plumbing work; shift a wall and the building permit follows. Contact details for Dudley's inspectors sit on our [Dudley page](/service-areas/dudley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo set",
+  "text": "What we can show for baths is a gallery gathered from several jobs, with the towns left off: tiled stand-up showers, corner enclosures in glass and one tub with a swinging glass screen. We cannot say any of those rooms is in Dudley, and the photos show finished surfaces, not the membranes behind them."
+ },
+ "faqs": [
+  {
+   "q": "Is refinishing the old iron tub an option?",
+   "a": "Yes, if the tub is sound and only the finish is worn. Reglazing does not fix the wall behind it or the drain below."
+  },
+  {
+   "q": "What size fan does a small bath need?",
+   "a": "Fans are rated by airflow; a small bath needs a modest unit, but the duct run and the outdoor cap matter as much as the rating."
+  },
+  {
+   "q": "Could a 1950s house take a second bath?",
+   "a": "Frequently, if it can sit close to the existing stack. Let a plumber trace the waste and vent path before anyone sketches fixtures."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing and electrical rules."
+}

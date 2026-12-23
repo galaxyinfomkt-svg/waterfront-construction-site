@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "chelmsford",
+ "meta": "Interior painting in Chelmsford, MA: prep on plaster and drywall, lead rules past 6 sq ft per room in pre-1978 homes, painting occupied houses and rentals.",
+ "answer": "Built before 1980, 68% of Chelmsford's homes fall in the age range where old interior paint can contain lead. Our painters take on plaster, drywall, ceilings and woodwork inside Chelmsford houses, and the prep is scoped for each space separately. Products and sheens are compared under [interior painting](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Prep on plaster and drywall",
+   "paragraphs": [
+    "Most of a good paint job happens before the first coat. On plaster, the usual faults are hairline cracks, loose keys near ceilings and doorways, and old wallpaper painted over. A crack gets widened a hair, bridged with fiberglass tape and buried in compound; a bulging section is pinned back to the lath with plaster washers first. On drywall from the later decades, the common work is nail pops, dented corners and seams that show through glossy paint.",
+    "Woodwork in an older house is often coated in alkyd enamel, and acrylic laid straight over it lifts in strips. Degloss it, scuff it and put an adhesion primer down first. To tell the two apart, rub a spot with denatured alcohol on a rag: water-based paint smears, alkyd stays hard.",
+    "The order runs top down, ceiling, walls, woodwork, and every patch is spot-primed so it does not flash through. Settle the sheens in writing: dead flat overhead, a low lustre on walls, and a harder, shinier finish on doors, casings and wet rooms."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "Massachusetts sets the line at six square feet per room: when a paid job on pre-1978 paint disturbs more than that in a single room, lead-safe practice is required. One stripped sill plus a sanded handrail and a few casing repairs will pass it. Then the doorway gets sheeted, the floor is covered, surfaces are misted rather than dry-sanded, dust is collected with HEPA equipment, and the room is wiped and verified clean before it is used again.",
+    "Ask how the painter decides which rooms cross the threshold, and expect those rooms to cost more because the setup and cleanup take time. A child under six in the house makes these steps more important, not less."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in home or a rental",
+   "paragraphs": [
+    "Owners occupy 82% of Chelmsford homes, so a lot of interior work happens while the family is living in the house. Plan for one or two rooms at a time, furniture moved to the centre and covered, and a clear daily stopping point so bedrooms are usable at night. Low-odor, low-VOC paints shorten the time a room needs to air out.",
+    "The other 18% are rented. Painting a rental between tenants is the simplest case. With tenants in place, they need notice, and if the unit is pre-1978, the lead rules protect them during the work. No building permit applies to painting indoors; the town's housing figures are on our [Chelmsford page](/service-areas/chelmsford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my Chelmsford walls have lead paint?",
+   "a": "Treat original paint in a pre-1978 house as suspect. An inspector's XRF reading or an approved test kit settles it surface by surface."
+  },
+  {
+   "q": "Can we keep living there during the work?",
+   "a": "Yes. Work moves one space at a time, and any lead-safe room stays shut until its cleanup passes."
+  },
+  {
+   "q": "Do you have interior painting photos?",
+   "a": "Not as a published case study yet. The estimate lists each room, its prep and its finish in writing."
+  }
+ ],
+ "sources": "ACS B25034 and B25003; state lead regulation.",
+ "derived": {
+  "18": "100-82"
+ }
+}

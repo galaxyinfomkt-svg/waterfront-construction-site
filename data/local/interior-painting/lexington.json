@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "lexington",
+ "meta": "Interior painting in Lexington, MA: cracked plaster, oil enamel on trim, the 6 sq ft lead rule per room, and working around tenants and families.",
+ "answer": "Inside an older Lexington house, painting is mostly surface repair with a finish coat at the end. Waterfront Construction takes on walls, ceilings and woodwork there, about 23 miles from our Northborough office, and the year the house was built decides whether state lead-safe rules govern the prep. What a typical interior job includes is listed under [interior painting](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Walls of plaster, trim of enamel",
+   "paragraphs": [
+    "Prewar rooms were generally finished in plaster over wood or metal lath; postwar houses moved to blueboard with a thin veneer coat, then to drywall. Plaster gives a hard, flat surface but cracks as a house settles and swells with the seasons. A crack that keeps coming back can be opened into a shallow V, packed with setting-type compound and bridged with mesh tape. Where a section flexes when pressed, the keys behind it have broken, and plaster buttons screwed into the lath must pull it tight before any patching.",
+    "Baseboards, casings and doors in those houses usually wear several layers of alkyd enamel. Water-based paint will lift off that glossy film unless it is degreased, dulled with sandpaper and coated with an adhesion primer. To tell what is on the trim, rub a hidden spot with a rag dampened in denatured alcohol: latex goes soft and comes off on the cloth, alkyd stays put."
+   ]
+  },
+  {
+   "heading": "The lead threshold inside",
+   "paragraphs": [
+    "About 65% of Lexington's housing was built before 1980. For paid work in a home built before 1978, Massachusetts lead-safe rules start once more than 6 square feet of painted surface is disturbed in any one room. Scraping a set of sashes, stripping a stair rail or sanding a run of baseboard gets there fast. From that point the room is sealed with plastic, sanding is done wet or with a HEPA-vacuum sander, and cleanup follows the state procedure. Ask how each room will be closed off and what check confirms it is clean before furniture comes back."
+   ]
+  },
+  {
+   "heading": "Paint while people live there",
+   "paragraphs": [
+    "Owners occupy 80% of Lexington's homes, so about 20% are rented, and in either case the rooms are often painted with someone still living there. Agree on the room order in advance, with furniture moved and covered as each room comes up, the kitchen and one bath kept usable, and low-odor products in any bedroom that will be slept in that night. A landlord should give tenants a written schedule. More about the town is on the [Lexington page](/service-areas/lexington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen suits old plaster walls?",
+   "a": "Flat paint hides the ripples of hand-troweled plaster but scuffs in busy rooms. A washable matte splits the difference for halls and kitchens. Ceilings stay flat."
+  },
+  {
+   "q": "Is it worth painting knotty pine or other stained paneling?",
+   "a": "It can be done after a cleaning and a shellac-based primer that stops knots and tannins from bleeding through. Going back to bare wood afterward is a big job, so decide with that in mind."
+  },
+  {
+   "q": "Do ceilings need special treatment?",
+   "a": "Water stains and old smoke marks come back through ordinary paint, so they get a stain-blocking primer first. Textured or sand-finish ceilings may need patching to match before the final coat."
+  }
+ ],
+ "sources": "Census five-year survey, year built and tenure; 454 CMR 22.00.",
+ "derived": {
+  "20": "100-80"
+ }
+}

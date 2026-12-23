@@ -297,6 +297,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Bedford Code Enforcement (the town's Building Department), 10 Mudge Way, Bedford, MA 01730, phone 781-275-7446. Building permits, inspections, zoning and conservation questions go to this office. Permit applications are filed online through the town's Permit Eyes permitting software; to pay by cash or paper check the applicant calls the office to arrange it.",
+  "permitSource": "https://bedfordma.gov/172/Online-Permitting ; https://bedfordma.gov/Directory.aspx?DID=7 ; https://bedfordma.gov/Directory.aspx?DID=43 (town site refused automated fetch on 2026-12-23; read from the search-engine copy)",
+  "historicDistrictRule": "Bedford has a Historic District Commission (five members and two alternates appointed by the Select Board). Its town page says an application for review at a public hearing must be made to the Commission before external changes are made to properties in the Historic District, including paint colour (white excepted), additions, demolitions and roofing. The town code asks for a narrative description and drawings with the application. Bedford also has a separate Historic Preservation Commission that administers a demolition delay bylaw (bylaw text not read).",
+  "historicSource": "https://www.bedfordma.gov/649/Historic-District-Commission ; https://www.bedfordma.gov/363/Historic-Preservation-Commission ; https://ecode360.com/14331477 (search-engine copy, 2026-12-23)",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -320,12 +327,14 @@
   "20",
   "21",
   "22",
+  "23",
   "29",
   "30",
   "32",
   "33",
   "37",
   "41",
+  "43",
   "48",
   "50",
   "52",
@@ -339,15 +348,21 @@
   "132",
   "134",
   "152",
+  "172",
   "174",
   "226",
   "235",
   "250",
   "269",
+  "275",
   "279",
+  "360",
+  "363",
+  "649",
   "652",
   "686",
   "780",
+  "781",
   "784",
   "1013",
   "1288",
@@ -362,12 +377,15 @@
   "3810",
   "5869",
   "5970",
+  "7446",
+  "01730",
   "25003",
   "25024",
   "25034",
   "25035",
   "25040",
   "301.2",
-  "898500"
+  "898500",
+  "14331477"
  ]
 }

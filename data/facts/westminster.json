@@ -274,6 +274,16 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Building / Zoning Department at Town Hall, 11 South Street, Westminster, MA 01473, phone (978) 874-7407; the Building Commissioner also serves as Zoning Enforcement Officer. General construction uses the town Building Permit Application Packet plus a Building Department cover sheet that is mandatory for every application (forms under Downloadable Forms on the department page or at the office). Plumbing, gas and electrical permits can be applied for online through the town ViewPoint portal; paper filing is still accepted. Town Hall hours: Monday 7:00 am to 7:00 pm, Tuesday to Thursday 7:30 am to 4:30 pm, closed Friday.",
+  "permitSource": "https://www.westminster-ma.gov/building-zoning-department (search engine copy; the site refused the connection on 2026-12-23)",
+  "streetNumberRule": "The town code says the Board of Assessors assigns a street number to each building permit before it is issued.",
+  "streetNumberSource": "Westminster town code on ecode360, https://ecode360.com/10451031 (search engine copy; ecode360 returned 403 on 2026-12-23)",
+  "wetlandsRule": "Westminster has a local General Wetlands Protection Bylaw that adds protection beyond the state Wetlands Protection Act and gives the Conservation Commission authority to regulate work that could affect wetland resource areas; the stormwater bylaw says projects must meet each bylaw separately.",
+  "wetlandsSource": "Westminster code on ecode360, https://ecode360.com/36667229 and https://ecode360.com/10451608 (search engine copy, 2026-12-23)",
+  "checked": "2026-12-23",
+  "notConfirmed": "whether general building permits can be filed on ViewPoint; local wetland buffer distances; demolition delay bylaw (none found); which streets have town sewer; setbacks; local historic district commission (MACRIS lists only a National Register district)"
+ },
  "_allowedNumbers": [
   "0",
   "4",
@@ -282,6 +292,7 @@
   "7",
   "8",
   "9",
+  "00",
   "10",
   "11",
   "12",
@@ -290,7 +301,9 @@
   "16",
   "20",
   "21",
+  "23",
   "27",
+  "30",
   "37",
   "39",
   "40",
@@ -315,8 +328,12 @@
   "202",
   "216",
   "238",
+  "360",
+  "403",
   "425",
   "534",
+  "874",
+  "978",
   "1067",
   "1711",
   "1741",
@@ -324,14 +341,20 @@
   "1991",
   "2020",
   "2024",
+  "2026",
   "3110",
   "3295",
   "3499",
+  "7407",
+  "01473",
   "25003",
   "25024",
   "25034",
   "25035",
   "25040",
-  "422000"
+  "422000",
+  "10451031",
+  "10451608",
+  "36667229"
  ]
 }
