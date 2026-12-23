@@ -1,49 +1,50 @@
 {
  "service": "home-additions",
  "town": "berlin",
- "meta": "Home additions in Berlin, MA: zoning, Title 5 on septic, the ADU rule, the stretch code adopted in 2012 and the demolition delay on old barns.",
- "answer": "Additions in Berlin are priced and built from our Northborough base, about 4 miles south of the town centre. An addition here starts with Inspectional Services and zoning, may involve the Board of Health if the house is on septic, and is built to the stretch energy code the town adopted in 2012. Our [home additions page](/services/home-additions) explains each stage.",
+ "meta": "Berlin, MA home additions: zoning review, septic bedroom limits, accessory apartments, the 2012 stretch code and the demolition delay on old barns.",
+ "answer": "An addition in Berlin passes through Inspectional Services on Linden Street, may need a Board of Health sign-off when the lot has a septic system, and is built to the stretch energy code the town took on in 2012. Waterfront Construction designs and builds additions here from Northborough, about 4 miles south. Each phase is laid out on the [home additions service page](/services/home-additions).",
  "sections": [
   {
-   "heading": "Rules that come first",
+   "heading": "Approvals in the order they happen",
    "paragraphs": [
-    "Berlin's Inspectional Services checks an addition against both the zoning bylaw and the state building code, so the distance to each lot line is worked out before anyone finalizes plans.",
-    "For a house served by a septic system, each added bedroom goes past the Board of Health under Title 5, the state septic code. A system designed for three bedrooms may need work before a fourth is allowed.",
-    "The state ADU law, in force from February 2, 2025, lets an owner in a single-family zone build one accessory apartment without a special permit, capped at 900 square feet or half the size of the main house, whichever is less. For an in-law suite that is now the shorter path."
+    "Berlin's Inspectional Services reads every addition plan twice over: once against the town zoning bylaw, once against the state building code. Setbacks, height and lot coverage are settled on the site plan first, because a wing that crowds a side line has to be redrawn no matter how good the framing is.",
+    "Where the house drains to a septic system, the bedroom count is the number to watch. The state septic code sizes a system by bedrooms, so turning an addition into a fourth bedroom on a three-bedroom design brings the Board of Health in, and the system may need an upgrade before the building permit is issued.",
+    "Since early 2025 Massachusetts allows one accessory apartment by right on a lot zoned for a single family. It can be no larger than 900 square feet, or half the living area of the main house if that figure is smaller. For a parent or grown child moving in, that route usually avoids a special permit hearing."
    ]
   },
   {
-   "heading": "Old barns and the demolition delay",
+   "heading": "Barns, ells and the six-month pause",
    "paragraphs": [
-    "Some additions replace an old shed, ell or barn. In Berlin the Historical Commission can delay the demolition of a building 50 years old or older for 6 months, so raise it before the schedule is set."
+    "Berlin is still farm country in places, and a lot of additions begin by taking down an attached shed, a sagging ell or a small barn. The town Historical Commission can hold the demolition of any building 50 years old or more for 6 months. Asking the Commission before the design is final keeps that delay from landing in the middle of a schedule."
    ]
   },
   {
-   "heading": "Built for Berlin winters",
+   "heading": "Energy code, snow and the look of the old house",
    "paragraphs": [
-    "Because Berlin adopted the stretch energy code in 2012, a new addition is designed and inspected to it, from insulation levels to air sealing.",
-    "Its roof also has to carry the design snow load, 35 pounds per square foot on a flat roof, and a low roof set against a taller wall can collect drifts on top of that. Matching a farmhouse means matching roof pitch, trim depth and window proportions, or the new part reads as an afterthought. More on the town is on our [Berlin page](/service-areas/berlin)."
+    "With the stretch code in force since 2012, the addition's walls, roof and air barrier are inspected to that standard, and a blower-door style test of the new space may be part of the final sign-off.",
+    "The state code sets the town's flat-roof snow load at 35 pounds per square foot. A low shed roof tucked against a two-story wall collects drifted snow on top of that, so its rafters are sized for the drift, not only for the base number.",
+    "Matching an older Berlin farmhouse is mostly a matter of proportion: the same roof pitch, trim boards of the same width, clapboard laid to the same exposure and windows of similar height. Get those right and the new wing looks as if it was always there. Town facts are collected on our [Berlin service area page](/service-areas/berlin)."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-framing-lynnfield-ma",
-  "heading": "An addition during framing",
-  "text": "Our winter videos from Lynnfield, about 32 miles east of Berlin, show an addition being framed: green ZIP System sheathing above a gray-sided first floor, with roof framing under way."
+  "heading": "An addition caught mid-framing",
+  "text": "Winter site videos from Lynnfield, roughly 32 miles east of Berlin, follow an addition while it was framed: green ZIP System panels rise above the gray first floor and the roof is being built."
  },
  "faqs": [
   {
-   "q": "Is an in-law unit allowed in Berlin?",
-   "a": "Yes, one, under the state ADU law: no larger than 900 square feet, or half of the house when that is less, in single-family zoning."
+   "q": "Can I add an in-law apartment in Berlin?",
+   "a": "One is allowed by right under the state accessory apartment law, capped at 900 square feet or half the main home, whichever comes out smaller, on single-family zoning."
   },
   {
-   "q": "We have a septic system. What changes?",
-   "a": "A new bedroom sends the plan to the Board of Health for a Title 5 review, and that comes before the building permit."
+   "q": "How does a septic system affect the plan?",
+   "a": "Any extra bedroom goes to the Board of Health for review under the state septic code, and that approval comes ahead of the building permit."
   },
   {
-   "q": "Will the addition match the house?",
-   "a": "It should be drawn to. Roof pitch, siding exposure and window sizes are the details that make it match."
+   "q": "How do you keep the new part from looking tacked on?",
+   "a": "By drawing it to the old house: matching roof slope, siding exposure, trim width and window proportions."
   }
  ],
- "sources": "Mass. DOER stretch code list; 780 CMR 10th ed. Table 301.2(2); 310 CMR 15.000; state ADU law; Berlin Historical Commission page."
+ "sources": "Mass. DOER stretch code list; 780 CMR Table 301.2(2); 310 CMR 15.000; state ADU law; Berlin Inspectional Services and Historical Commission pages."
 }

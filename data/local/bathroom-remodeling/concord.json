@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "concord",
+ "meta": "Bathroom remodeling in Concord, MA: small baths in pre-1960 houses, drains, venting, shower waterproofing and the permits involved. Free estimate.",
+ "answer": "Bathroom projects in Concord, about 18 miles northeast of our Northborough office, are part of what Waterfront Construction does. Most of the decisions that make a bathroom last are hidden once the tile is up: the slope of the drain, where the fan exhausts, and the membrane behind the shower walls. The overall scope is laid out on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms in older houses",
+   "paragraphs": [
+    "Over a third of Concord's homes, 36%, were built before 1960. A bath of that vintage is often about five by eight feet or close to it, with a tub along the back wall, a toilet beside it and a vanity squeezed in by the door. Often there is a window inside the tub surround, which is the classic source of rot in the wall and sill below.",
+    "In a room that size, an inch matters. Floating the vanity off the floor or dropping the shower curb makes the room read bigger, and a sliding pocket unit gives back the floor a swinging door uses. Before choosing fixtures, check what is under the floor: old baths sometimes sit on a thick mortar bed over cut-down joists, and removing it can leave the floor lower than the hallway or show framing that needs to be sistered.",
+    "Keep that tub window only if it is swapped for a unit made for a wet location and flashed into the shower waterproofing; otherwise close the opening."
+   ]
+  },
+  {
+   "heading": "What the plumbing permit covers",
+   "paragraphs": [
+    "New tile and like-for-like fixtures can go in without a building permit. Relocate the toilet flange, the shower outlet or the sink waste and a licensed plumber has to file for it, which in Concord happens through the town's online permit system. Shifting a partition adds a building permit on top.",
+    "Waste lines must fall evenly and be vented, and joists limit where they can run. On the second floor of an older colonial, sliding a toilet even a short distance can mean notching joists, which an inspector will question. Ask early whether the planned layout keeps drains running with the joists, not across them.",
+    "Every bathroom receptacle needs ground-fault protection, and the fan's duct must end at an exterior hood, never in the attic or a soffit where moist air settles on the roof deck. Size the fan to the room, run the duct short and insulated, and put it on a timer or humidity control."
+   ]
+  },
+  {
+   "heading": "Waterproofing the shower",
+   "paragraphs": [
+    "Tile and grout are not waterproof. Behind them, the shower needs either a sheet or liquid membrane over cementitious backer, or foam backer panels with taped seams, carried continuously into a pan that slopes to the drain. Niches and benches are where systems fail, because every inside corner is a joint.",
+    "Ask which waterproofing system the estimate uses, whether the pan will be flood tested before tile, and how the membrane is tied to the drain. Painted trim in a pre-1978 bath may hold lead, and gutting it past small patches is regulated lead work in Massachusetts. Local offices are listed on our [Concord page](/service-areas/concord)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo record",
+  "text": "The gallery we keep for baths pulls together several Massachusetts projects with walk-in tile showers, a pair of corner neo-angle enclosures and a tub fitted with one hinged glass panel, all in frameless glass. Their towns were never published, so we cannot present any of them as work in Concord."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub become a walk-in shower?",
+   "a": "Most of the time, provided the drain can be reused or relocated with proper fall. Check the floor framing and the vent before committing to a curbless design."
+  },
+  {
+   "q": "Does heated tile make sense in a tiny bathroom?",
+   "a": "Electric mats under tile are common in small rooms. They need their own circuit with ground-fault protection, so plan it with the electrician."
+  },
+  {
+   "q": "Is a window still needed once there is a fan?",
+   "a": "No. A fan vented outdoors does the job a window used to. A window in the shower is the weak point to avoid."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Concord Building and Inspections pages, read 2026-12-23; 454 CMR 22.00.",
+ "derived": {}
+}

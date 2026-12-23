@@ -1,44 +1,50 @@
 {
  "service": "bathroom-remodeling",
  "town": "west-boylston",
- "meta": "Bathroom remodeling in West Boylston, MA: small 1950s baths, cast-iron drains, fan venting, GFCI outlets and waterproofing. Free estimate.",
- "answer": "The 1950s gave West Boylston almost a quarter of its homes, and many of them still have one small bathroom with a tub, a pedestal sink and tile set in mortar. Waterfront Construction remodels bathrooms in West Boylston, about 8 miles from our Northborough office. Steps and options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "meta": "West Boylston, MA bathroom remodeling: small 1950s baths, cast-iron drain lines, venting outdoors, GFCI, waterproofing and room for a second bath.",
+ "answer": "Almost a quarter of West Boylston's homes were built in the 1950s, and many still rely on one compact bathroom with a tub, a pedestal sink and tile laid in a thick mortar bed. Waterfront Construction remodels bathrooms in West Boylston from Northborough, about 8 miles to the southeast. Options and steps for a bath project are on the [bathroom remodeling service page](/services/bathroom-remodeling).",
  "sections": [
   {
-   "heading": "One small bath",
+   "heading": "Making a 1950s bath work harder",
    "paragraphs": [
-    "The Census attributes 23% of West Boylston homes to the 1950s. A bath from that decade is often the only full one in the house, sometimes without a fan, with a window over the tub that lets water into the wall.",
-    "Getting more out of a small room means careful choices: a wall-hung or narrow vanity, a pocket door, a recessed niche instead of a shelf, and a shower glass panel in place of a curtain. Tile set in a thick mortar bed may sit higher than a new floor, so plan the transition at the hall.",
-    "A second bathroom is the other common wish in houses of that age. A closet beside the existing bath, or space under the stairs near the main drain stack, can often take a half bath without moving walls."
+    "Census figures assign 23% of the town's homes to the 1950s. In those houses the hall bath is often the only full bath. It may have no exhaust fan at all, only a window above the tub that splashes water into the sill and the framing below it.",
+    "A small room gains the most from a few decisions: a wall-mounted or shallow vanity, a pocket door that does not swing into the space, a niche recessed between studs instead of a shelf that sticks out, and a fixed glass panel in place of a shower curtain. Old mortar-bed tile can sit noticeably higher than a modern floor, so the threshold to the hall needs a plan.",
+    "Many owners of that era's houses also want a second toilet. A closet next to the existing bath, or the space under a stair close to the main drain stack, can often hold a half bath without moving bearing walls."
    ]
   },
   {
-   "heading": "Drains, fan, power, water",
+   "heading": "What opening the floor tends to show",
    "paragraphs": [
-    "Old cast-iron or galvanized drain lines often turn up corroded once the floor is open; budget an allowance for replacing them. Moving a toilet, shower or vanity drain needs a licensed plumber's permit, and moving a wall a building permit; new tile on the same layout needs neither.",
-    "The exhaust fan must vent directly outdoors, and all bathroom outlets need GFCI protection. Behind new tile, a waterproof membrane, sheet or liquid, should cover the wet walls, with the shower floor sloped to its drain. Town permit details are on our [West Boylston page](/service-areas/west-boylston)."
+    "Drain lines in cast iron or galvanized steel are often corroded by now, and the estimate should carry an allowance in case they need replacing once the floor is up. Relocating the toilet, shower or vanity drain is work for a licensed plumber under a plumbing permit, and shifting a wall brings in a building permit; retiling on the same layout needs neither.",
+    "The fan has to discharge outdoors through a wall or roof hood, and every bathroom receptacle needs GFCI protection. A membrane, either sheet or liquid-applied, goes behind the tile on all the wet walls, and the shower floor slopes steadily to its drain."
+   ]
+  },
+  {
+   "heading": "Filing in West Boylston",
+   "paragraphs": [
+    "The Building Department on Worcester Street takes and tracks applications online through PermitLink, and its permit guide says most building applications need a copy of the signed contract showing the price. The building inspector also enforces zoning and books inspections by appointment midweek. More town details are on our [West Boylston service area page](/service-areas/west-boylston)."
    ]
   }
  ],
  "job": {
   "projectId": "bathroom-remodels",
   "heading": "Showers in our gallery",
-  "text": "Our bathroom photos come from several jobs: tiled walk-in showers, two neo-angle glass showers and a tub with a hinged glass panel. Their towns are not published."
+  "text": "The pictures in our bathroom gallery come from several jobs: tiled walk-in showers, two neo-angle glass enclosures and a tub behind a hinged glass panel. The towns of those remodels are not published."
  },
  "faqs": [
   {
-   "q": "Can a second bath be added?",
-   "a": "Often, where a closet or the space under the stairs sits near the drain stack. A plumber should check the route first."
+   "q": "Is there room for a second bath in a 1950s house?",
+   "a": "Often, where a closet or the space under the stairs is close to the drain stack. A plumber should confirm the drain route first."
   },
   {
-   "q": "Should the window over the tub stay?",
-   "a": "It can, with a vinyl or fiberglass unit and proper flashing; many owners replace it with a smaller one set higher."
+   "q": "Should we keep the window above the tub?",
+   "a": "It can stay if it is a vinyl or fiberglass unit with proper flashing; some owners swap it for a smaller one set higher on the wall."
   },
   {
-   "q": "Is the old tile worth saving?",
-   "a": "Rarely once the walls behind it are wet, but a vintage floor in good shape can stay."
+   "q": "Is the original tile worth saving?",
+   "a": "Seldom once the wall behind it is wet, though a vintage floor in good condition can sometimes stay."
   }
  ],
- "sources": "ACS 2020-24 (B25034).",
+ "sources": "ACS 2020-2024 (B25034); West Boylston Building Department pages, 2026-12-10.",
  "derived": {}
 }

@@ -1,0 +1,48 @@
+{
+ "service": "home-additions",
+ "town": "bellingham",
+ "meta": "Home additions in Bellingham, MA: stretch energy code since 2020, 35 psf flat-roof snow, setbacks, Title 5 septic review, and the ADU rule.",
+ "answer": "Waterfront Construction adds space to Bellingham homes: rooms, second floors, porches and accessory apartments. Bellingham moved to the state's stretch energy code on January 1, 2020, so new floor area is held to tighter energy rules than the base code, and its roof is framed for inland snow. Each phase is described on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Energy code and roof loads",
+   "paragraphs": [
+    "On the state DOER adoption list, Bellingham shows the stretch code in force since 2020. For an addition, the new shell, meaning walls, roof, floor over open air and windows, is checked against requirements stricter than the base code, which can involve a HERS rater's test or a performance model. Wall thickness, insulation type and the air barrier details belong in the first drawings, since changing them after framing costs more.",
+    "Massachusetts gives the town a flat-roof snow figure of 35 psf, from a 40 psf ground load. Rafters, trusses and headers are sized from that. Where a new low roof butts against a taller wall of the old house, wind drops snow into a drift along that wall, and the framing in that zone has to carry more than the rest."
+   ]
+  },
+  {
+   "heading": "Lot lines, septic and a second unit",
+   "paragraphs": [
+    "New floor area always goes through a building permit, and the footprint has to stay inside the zoning setbacks. Confirm those with the town before paying for design; contacts are on our [Bellingham page](/service-areas/bellingham). A house on septic adds another gate: each new bedroom goes to the Board of Health under Title 5 (310 CMR 15.000), and the system may have to be shown sized for it. We could not confirm which parts of Bellingham have sewer, so find out early.",
+    "State law since February 2, 2025 lets an owner in a single-family zone build one accessory dwelling unit by right. The cap is 900 sq ft or half the main house's floor area, if that is less. It can turn an in-law apartment into a by-right project, though code, septic and setbacks still govern it."
+   ]
+  },
+  {
+   "heading": "Joining new to old",
+   "paragraphs": [
+    "Old foundations, floor heights and roof pitches seldom line up with new framing. Measuring every floor level and digging beside the existing footing before design keeps a step out of the hallway and a dip out of the joint. Carry the siding exposure, trim width and window pattern across the seam so the addition looks planned."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest addition record",
+  "text": "The closest addition we have documented is a front porch on a two-story colonial in Needham, about 18 miles northeast. The photos follow it from the dig and the poured foundation to the framed posts and roof, with the old wall wrapped behind. No energy paperwork is shown."
+ },
+ "faqs": [
+  {
+   "q": "Add a floor or add a wing?",
+   "a": "A second story saves yard and skips a foundation, but the existing walls and footings have to take the new weight, and an engineer should check that. A wing needs room within the setbacks."
+  },
+  {
+   "q": "Does a new bedroom bring septic review?",
+   "a": "On septic, yes. Title 5 links system capacity to the number of bedrooms, so the Board of Health reviews the plan first."
+  },
+  {
+   "q": "Which inspections should I expect?",
+   "a": "Typically footings before concrete, then framing, insulation and a final, with electrical and plumbing inspected separately by their own inspectors."
+  }
+ ],
+ "sources": "DOER energy code adoption list (Nov. 2026); 780 CMR Table 301.2(2); Title 5, 310 CMR 15.000; 2025 state ADU law."
+}

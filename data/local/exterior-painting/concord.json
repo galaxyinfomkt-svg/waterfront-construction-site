@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "concord",
+ "meta": "Exterior painting in Concord, MA: 1,725 inventoried buildings, color review in the historic districts, old paint and the lead rule. Free estimate.",
+ "answer": "Exterior repainting in Concord, about 18 miles northeast of our Northborough office, is part of what Waterfront Construction offers. On old wood siding, the life of the job is decided before the topcoat goes on: scraping, repair, priming, and in the districts, getting the color approved. Coatings and the general sequence are on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "A town full of recorded buildings",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 1,725 Concord buildings and sites on its inventory. The oldest dated entry is from 1635; 119 are dated before 1800, 698 to the 1800s and 711 to the first half of the twentieth century. After Colonial Revival, the styles recorded most are Italianate, with 144 entries, Queen Anne with 134 and Greek Revival with 119.",
+    "Each of these styles comes with heavy millwork: bracketed cornices, turned porch posts, scalloped shingles, pilasters and wide fascia boards. Every one of those pieces has end grain and joints where paint fails first. A bid that prices the clapboard by the square foot and lumps the trim into one line is hard to compare against another, so ask for body, trim and porch work listed separately."
+   ]
+  },
+  {
+   "heading": "Color and the Historic Districts Commission",
+   "paragraphs": [
+    "In Concord's ten local historic districts, the town's design guidelines treat a change of exterior paint color as something that needs a Certificate of Appropriateness when the wall can be seen from a public way. The commission's own FAQ says repainting in the color already on the house needs no application. That makes the first question simple: same colors, or new ones?",
+    "For a new palette, the application asks for a paint sample and photographs or drawings. Bring the chip card, the location of each color on the house and pictures of every visible side. Order paint only after the certificate is in hand. Painting needs no building permit under the state code, so the commission is often the only review the job sees."
+   ]
+  },
+  {
+   "heading": "Preparation on old paint",
+   "paragraphs": [
+    "Treat the bottom layers on any pre-1978 house as lead until testing proves otherwise. Once paid work breaks up over 20 square feet of old paint outside, Massachusetts lead-safe practice governs it: ground covers, containment, no open-flame burning or uncontrolled power sanding, and a specific cleanup. The estimate should describe the method, rather than only calling the work lead-safe.",
+    "Good prep on old wood follows a set order. Loose paint comes off by hand scraping or a shrouded sander with a vacuum. Bare wood gets primer the same day, before it absorbs moisture. Cracked or punky trim is replaced or consolidated with epoxy. Joints are caulked after priming, not before. Two finish coats go over that. Ask how the estimate handles rot found during scraping, since it often only shows once the old film is off.",
+    "Wood holds paint poorly when it is wet or cold, so the work season is limited. Ask what surface temperature and humidity the product sheet requires and how the schedule allows for it. Where to reach the commission is on our [Concord page](/service-areas/concord)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need approval to paint the same colors?",
+   "a": "According to the commission's FAQ, no application is required to repaint in the existing color. Confirm with commission staff if anything else on the facade will change."
+  },
+  {
+   "q": "Does the whole house need taking down to bare wood?",
+   "a": "Seldom. Complete removal is normally kept to patches where the film has let go entirely or built up so thick it alligators."
+  },
+  {
+   "q": "Solid stain or paint on shingles?",
+   "a": "Paint builds a film that looks crisper on trim; solid stain breathes more on shingles and tends to wear rather than peel. Many period houses use both."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Concord HDC design guidelines and FAQ, read 2026-12-23; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

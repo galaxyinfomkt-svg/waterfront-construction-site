@@ -1,52 +1,52 @@
 {
  "service": "home-remodeling",
  "town": "framingham",
- "meta": "Home remodeling in Framingham, MA: 8,845 homes in buildings of five or more units, two- and three-family layouts, basements, egress, permits.",
- "answer": "Waterfront Construction handles whole-house and interior layout changes in Framingham. About a third of the city's homes sit in buildings of five or more units, which puts many interior projects inside condominium rules. Our [home remodeling page](/services/home-remodeling) explains the process.",
+ "meta": "Framingham, MA home remodeling: condo units in larger buildings, two- and three-family layouts, load-bearing walls, basement egress and city permits.",
+ "answer": "Roughly one Framingham home in three is in a building of five or more units, so a good share of interior remodels here happen inside condominium rules as much as inside walls. Waterfront Construction changes layouts, opens up floors and finishes basements in the city, 12 miles east of Northborough. The remodeling process itself is covered on the [home remodeling service page](/services/home-remodeling).",
  "sections": [
   {
-   "heading": "Condominiums and apartment buildings",
+   "heading": "Remodeling inside a condominium",
    "paragraphs": [
-    "The Census places 8,845 Framingham homes in buildings with five or more units. In a condo, walls between units, plumbing risers and floor structure are usually common property. Moving a kitchen or bath can need the association's approval, a structural review, and a sound rating for new flooring.",
-    "Work hours, elevator use and where debris goes are written into many condo rules. They belong in the plan before the start date is set."
+    "Census figures put 8,845 Framingham households in buildings with five or more units. In a condo, the partitions between units, the plumbing stacks and the floor framing are often common elements owned by the association, not the unit owner. Relocating a kitchen sink or a bathroom can therefore need written board approval, an engineer's review of the floor, and an acoustic underlayment rated for the floor above someone else's ceiling.",
+    "Associations also set working hours, reserve elevators and loading areas, and say where a dumpster may stand. Those terms go into the schedule before a start date is promised to anyone."
    ]
   },
   {
-   "heading": "Two- and three-family houses",
+   "heading": "Two-family and three-family houses",
    "paragraphs": [
-    "Smaller multi-family buildings are common too. Combining two units into one, or splitting a large house, changes how the building is classified and raises zoning questions. Ask the City early; the office is on our [Framingham page](/service-areas/framingham).",
-    "In any layout change, walls that carry load need beams and posts sized to the span, and new plumbing, gas and wiring each need their own licensed trade."
+    "Framingham also has 1,154 homes in two-unit buildings and 2,016 in buildings of three or four. Merging two apartments into one home, or carving a large house into units, changes the building's use under the code and raises zoning questions. Raise it with the City's Inspectional Services Division early; how it files permits through OpenGov is summarised on our [Framingham service area page](/service-areas/framingham).",
+    "Any wall that carries a floor or roof above it needs a beam and posts sized for the new span, with the load carried down to footing. Gas, plumbing and electrical changes each go to their own licensed trade and their own inspection."
    ]
   },
   {
-   "heading": "Basements",
+   "heading": "Basements turned into rooms",
    "paragraphs": [
-    "Turning a basement into living space adds headroom, moisture and egress to the list. A bedroom there needs an emergency escape opening, often a cut window well with a ladder. A dehumidifier and a check of the sump come before finishes, and a building permit covers the work.",
-    "Ductwork, a low beam or the main drain can cut headroom below what the code allows for living space, and moving any of them is a trade job of its own. Those items are measured at the first visit, before a floor plan is drawn."
+    "Finishing a basement brings three questions: headroom, water and a way out. A basement bedroom needs an emergency escape opening, usually a larger window with a dug well and a ladder. A dehumidifier and a working sump come before any drywall.",
+    "Ducts, a low girder or the main drain line can bring the ceiling below the height the code requires for living space, and rerouting any of them is its own trade job. Those are measured at the first walk-through, before anyone draws a floor plan."
    ]
   },
   {
-   "heading": "Living in the house during the work",
+   "heading": "Staying in the house while it changes",
    "paragraphs": [
-    "A whole-floor remodel in a single-family house usually leaves one floor usable. Dust walls with zip doors, a covered path to the exit and a shutoff plan for water and power keep the occupied part livable. The estimate should show which rooms are closed in each phase, and which inspections must pass before the next phase opens."
+    "In a single-family house, a full-floor remodel generally leaves another floor livable. Plastic dust partitions with zipper doors, protected floors along the route out, and a plan for when water or power is shut off keep that part of the home usable. A clear proposal names the rooms closed in each phase and the inspection that has to pass before the next phase starts."
    ]
   }
  ],
  "job": null,
  "faqs": [
   {
-   "q": "Can I remove a wall in my condo unit?",
-   "a": "Only with the association's written consent; it may own the wall."
+   "q": "Can I take down a wall inside my condo?",
+   "a": "Only with the association's consent in writing, since the wall or what runs through it may be common property."
   },
   {
-   "q": "Do I need an architect?",
-   "a": "For structural or layout changes, plans are required. An architect or engineer is often needed for load-bearing work."
+   "q": "Will I need an architect or engineer?",
+   "a": "A layout change needs drawings for the permit, and load-bearing work usually needs an engineer or architect to size the beam."
   },
   {
-   "q": "Is a basement bedroom allowed?",
-   "a": "Yes, if it has a code-compliant escape opening, ceiling height and a smoke alarm."
+   "q": "Is a bedroom in the basement legal?",
+   "a": "It can be, if the room meets ceiling height, has a compliant escape opening and has a smoke alarm."
   }
  ],
- "sources": "Census ACS 2020-24 (B25024); IRC R310; MA building code.",
+ "sources": "Census ACS 2020-2024, B25024; IRC R310; MA building code; Framingham ISD page.",
  "derived": {}
 }

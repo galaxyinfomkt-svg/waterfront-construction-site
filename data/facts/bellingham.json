@@ -292,6 +292,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Bellingham Inspector of Buildings / Building Commissioner, Denis C. Fraine Municipal Center, 10 Mechanic Street, Bellingham, MA 02019 (town directory of officials 2026-2027). The Planning and Zoning Department is in the same Municipal Center, lower level. How permits are filed (online portal or paper) was not confirmed on an official page: not used.",
+  "permitSource": "https://bellinghamma.org/DocumentCenter/View/1946/TOWN-DIRECTORY ; https://www.bellinghamma.org/directory.aspx?did=22 (search-engine copies; bellinghamma.org refused the connection on 2026-12-23)",
+  "notConfirmed": "Filing method and portal, demolition delay bylaw, local historic district rules, wetlands bylaw, sewer coverage.",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -312,6 +318,7 @@
   "17",
   "18",
   "20",
+  "22",
   "23",
   "25",
   "30",
@@ -345,16 +352,19 @@
   "780",
   "846",
   "1702",
+  "1946",
   "1973",
   "1991",
   "2020",
   "2024",
   "2026",
+  "2027",
   "2347",
   "2713",
   "4946",
   "6346",
   "6691",
+  "02019",
   "25003",
   "25024",
   "25034",

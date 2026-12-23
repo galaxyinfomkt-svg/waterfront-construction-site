@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "rochdale",
+ "meta": "Bathroom remodeling in Rochdale, MA: 1990s and 2000s baths with hidden leaks, tight older baths, drains, membranes, fans and Leicester permits.",
+ "answer": "About a quarter of Rochdale's homes, 26%, went up during the 1990s and 2000s, and those bathrooms are now old enough to leak behind one-piece surrounds. The village's older houses bring the opposite problem: small baths fitted into a bedroom corner or a back hall. We rebuild both kinds, and the fixture and tile choices are explained under [bathroom remodeling](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths from the nineties and after 2000",
+   "paragraphs": [
+    "That quarter splits into 15% built during the nineties and 11% after 2000. Bathrooms from those years commonly have a molded shower or tub surround in a single piece, sheet vinyl laid on plywood, and a small fan that vents into the attic instead of through the roof, if it vents anywhere.",
+    "The signs to look for are a soft floor at the toilet or tub edge, a stain on the ceiling below, and mildew on the bathroom ceiling. A tear-out should check the subfloor around the toilet flange and under the tub drain, because slow leaks rot plywood there first."
+   ]
+  },
+  {
+   "heading": "Older baths in tight spaces",
+   "paragraphs": [
+    "In the mill-era houses a bathroom was often added later, with drains run wherever the joists allowed. Before enlarging or moving anything, find where the stack runs and whether joists were notched deep for the old drain. A weakened joist flexes under a new tile floor, and flexing is what cracks grout.",
+    "Shifting where the toilet, shower or sink drains is plumbing work done under a licensed plumber's permit, and relocating a partition calls for a building permit too. For Rochdale both come from Leicester, explained on our [Rochdale page](/service-areas/rochdale). In a house older than 1978, pulling out painted plaster and trim counts as lead-safe work."
+   ]
+  },
+  {
+   "heading": "Waterproofing and air",
+   "paragraphs": [
+    "Tile sheds most water, but the barrier that stops it sits underneath. A shower built for tile wants an unbroken membrane, sheet or brushed on, over backer board or a foam panel system, a pan pitched toward the drain, and the membrane lapped up onto the walls. Ask to see it before the tile setter starts.",
+    "The fan must push its air outside, out a wall or roof hood, and each outlet in the room gets GFCI protection. A fan wired to a timer or a humidity sensor is the one that actually runs long enough."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bath photos were taken on several Massachusetts jobs whose towns we have not published. They show walk-in showers finished in tile, a pair of neo-angle enclosures, and a tub with one hinged glass panel. None of them is in Rochdale."
+ },
+ "faqs": [
+  {
+   "q": "Tub or walk-in shower?",
+   "a": "Keeping one tub somewhere in the house helps if families are likely buyers. A low-curb or curbless shower suits aging in place, but curbless needs the floor framing lowered or a recessed pan."
+  },
+  {
+   "q": "How do I get storage in a small bath?",
+   "a": "A vanity mounted to the wall leaves floor showing, which makes a room feel bigger, and a medicine cabinet set between studs adds shelves where no pipes run."
+  },
+  {
+   "q": "Is a permit required just to retile?",
+   "a": "Not a building permit, on its own. Any change to drains, supply lines or walls brings permits back in."
+  }
+ ],
+ "sources": "ACS B25034, ZCTA 01542; state plumbing and building permit rules; GFCI and exhaust requirements.",
+ "derived": {
+  "26": "15+11"
+ }
+}

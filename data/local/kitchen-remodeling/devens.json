@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "devens",
+ "meta": "Kitchen remodeling in Devens, MA: trade permits from the enterprise commission, gas or electric cooking, range-hood vents on historic walls.",
+ "answer": "Waterfront Construction rebuilds kitchens in Devens, where the trade permits a kitchen needs come from the Devens Enterprise Commission rather than a town inspector. The Census puts the typical home at 1950, yet the town also holds many houses barely a decade old, and the two hide very different things behind the cabinets. What a kitchen project covers in general is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Who signs off on what",
+   "paragraphs": [
+    "New cabinets, counters and flooring need no building permit in Massachusetts. Moving a sink, adding a gas line or running new circuits does, and each of those permits is pulled by a plumber, gas fitter or electrician holding a state license. In Devens the commission issues all of them, along with the building permit if a wall moves.",
+    "Ask at the estimate which trades the scope touches and list each permit on the bid. A kitchen with a new island sink, a relocated range and an added circuit for a microwave drawer carries three separate trade permits, and the inspections have to be scheduled before the walls close."
+   ]
+  },
+  {
+   "heading": "Gas, electric and the range",
+   "paragraphs": [
+    "Natural gas reaches most of the town: it heats 74% of occupied homes, and the rest heat with electricity. Where a gas line already serves the house, a gas range is a short branch run from the meter or the boiler line. On an all-electric house the question is the service panel: a modern induction range, a wall oven and a heat-pump water heater on the same service can overload a panel sized decades ago.",
+    "Have the electrician read the panel and the service size before the appliance list is final, not after the cabinets are ordered."
+   ]
+  },
+  {
+   "heading": "Opening walls in the older houses",
+   "paragraphs": [
+    "In a house from the 1940s or earlier, expect plaster on wood or metal lath, iron or galvanized pipes, and wiring added in several eras. None of it is a reason not to remodel, but the bid should carry a written allowance for what demolition uncovers, and the scope should say whether plaster walls are patched, skimmed or replaced with board. Disturbing more than 6 square feet of painted surface in the room of a pre-1978 house brings in the state lead-safe rules.",
+    "One detail is particular to the historic district. A range hood ducted out through the wall puts a new vent cap on the exterior, and if that wall faces the street the cap is an exterior change the commission may want to review. Routing the duct to a rear or side wall, or through the roof on the back slope, usually avoids the question. Details on the commission's office are on our [Devens page](/service-areas/devens)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The kitchen we have documented is in Mansfield, 41 miles southeast: shaker-style cabinets in white around an island whose dark stone wraps down both ends, under glass pendant lights. The photos are of the completed space; permits and framing are not shown."
+ },
+ "faqs": [
+  {
+   "q": "Does the homeowners association need to approve a kitchen remodel?",
+   "a": "Interior work is often outside its rules, but a new exterior vent or a window change may not be. Read the association bylaws or ask its property manager."
+  },
+  {
+   "q": "Can I switch from an electric range to gas?",
+   "a": "Where gas already serves the house, a licensed gas fitter can run a new branch under a commission gas permit."
+  },
+  {
+   "q": "Is a kitchen in a house from the 2010s simpler?",
+   "a": "Usually. The wiring and plumbing are current, so the main limits are the panel capacity and where the drain and vent stacks run."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Devens CDP (B25035, B25034, B25040); Devens Enterprise Commission site, read 2026-12-23; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "bellingham",
+ "meta": "Interior painting in Bellingham, MA: plaster in pre-1940 homes, the 6 sq ft lead threshold in each room, and repainting rentals between tenants.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Bellingham homes. The prep depends on the house: plaster on lath in the oldest ones, early drywall in the postwar majority, and lead-safe handling for anything coated before 1978. How we approach a room is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, drywall and what each needs",
+   "paragraphs": [
+    "The Census puts 12% of Bellingham homes before 1940, and those houses mostly have plaster on wood lath. Hairline cracks can be taped and skimmed. Plaster that bulges, or rings hollow under a knuckle, has broken its keys and needs plaster washers or adhesive injection before any finish will stay put.",
+    "Drywall from later decades has its own giveaways: popped nails and taped joints that ghost through a fresh coat. Drive or replace the fasteners, refinish the seams and spot-prime the patches, or the repairs flash through the topcoat.",
+    "Pick sheen for the job it does. Flat hides waves on ceilings, eggshell or satin takes scrubbing on walls, semigloss handles trim and doors. Trim coated in old oil enamel needs a bonding primer under latex; without it the new paint lifts the first time painter's tape comes off."
+   ]
+  },
+  {
+   "heading": "Six square feet per room",
+   "paragraphs": [
+    "Massachusetts sets a low bar inside pre-1978 homes: paid work that disturbs over 6 sq ft of old paint in any one room has to follow lead-safe practice. Scraping a stool, planing a binding door and raking out cracks along a casing get there quickly.",
+    "Ask how the doorway and floor will be sealed, whether cleanup uses HEPA vacuums and wet wiping, and whether a dust wipe test is offered when small children live in the house. Window stools and sash tracks are the usual hot spots, since friction there grinds old paint into dust each time a sash moves; if those surfaces are on the list, the containment plan should start there and the estimate should say so."
+   ]
+  },
+  {
+   "heading": "Owners and rentals",
+   "paragraphs": [
+    "About 21% of Bellingham's occupied homes are rented. Between tenants the rooms are empty and the window is short, which makes it the moment for patching and a full repaint. With a family living in the house, working a room or two at a time, furniture pulled to the middle and covered, keeps the rest of the home usable. Town contacts are on our [Bellingham page](/service-areas/bellingham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Why does a water stain come back through new paint?",
+   "a": "Water carries tannins and minerals that bleed through latex. Once the leak is fixed, a stain-blocking primer over the mark seals it in."
+  },
+  {
+   "q": "Can dark wood paneling go white?",
+   "a": "Yes: clean it, scuff it lightly and prime with a bonding primer. Fill the grooves if you want it to read as a flat wall."
+  },
+  {
+   "q": "Should trim be glossier than the walls?",
+   "a": "Usually one step up. It wipes clean where hands and shoes hit it and sets the trim apart from the wall."
+  }
+ ],
+ "sources": "Census tables B25034 and B25003 (2020-2024 survey); 454 CMR 22.00.",
+ "derived": {
+  "21": "100-79"
+ }
+}

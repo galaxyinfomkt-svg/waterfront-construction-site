@@ -15,7 +15,7 @@ import { pageGraph, webPageNode, townServiceNode, breadcrumbNode, imageNode, pla
 import { townCopy } from "@/lib/town-copy";
 import { townPageIndexed } from "@/lib/index-policy";
 import HeroPhoto from "@/components/HeroPhoto";
-import { SERVICE_HERO } from "@/lib/hero-photos";
+import { serviceTownHero } from "@/lib/hero-photos";
 import LocalBody from "@/components/LocalBody";
 import LocalText from "@/components/LocalText";
 import { localPage, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
@@ -116,7 +116,7 @@ export default async function ServiceTownPage({ params }: Props) {
           right 5/12 from lg, so the form is above the fold on desktop (V5.3, audit 10 UX-H2). On phones the form follows the
           summary and the call buttons, before the testimonial. The case-study photo leads the proof section. */}
       <section className="page-head page-head--photo">
-        <HeroPhoto img={SERVICE_HERO[s.slug]} />
+        <HeroPhoto img={serviceTownHero(s.slug, c)} />
         <div className="container-x py-8 md:py-10 grid grid-cols-1 gap-y-8 lg:grid-cols-12 lg:gap-x-12 lg:grid-rows-[auto_1fr]">
           <div className="min-w-0 lg:col-span-7 lg:col-start-1 lg:row-start-1">
             <Breadcrumbs items={k.crumbs} />
@@ -243,7 +243,7 @@ export default async function ServiceTownPage({ params }: Props) {
       </section>
 
       {/* MID-PAGE ESTIMATE — the bare form again (second, lazy instance), stone between the two paper halves */}
-      <FormBand doc />
+      <FormBand doc short />
 
       <section className="section-doc bg-paper">
         <div className="container-x">

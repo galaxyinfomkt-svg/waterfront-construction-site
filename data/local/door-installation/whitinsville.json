@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "whitinsville",
+ "meta": "Door installation in Whitinsville, MA: 667 attached homes, entries a step off the sidewalk, sills that rot, and the permit question for Northbridge.",
+ "answer": "Whitinsville has 667 single-family attached homes, the row houses and townhouses where an entry often opens straight onto a small stoop or a few feet from the street. Waterfront Construction replaces entry, storm and patio doors in those houses and in detached ones; door types are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Entries on attached houses",
+   "paragraphs": [
+    "A mill-era row house and a townhouse built a century later share one constraint: the opening sits between two neighbors, and there is little room to widen it. Replacing a door in that wall usually means matching the existing rough opening, so the first measurement worth taking is the width and height of the framing, not the old slab.",
+    "Where two entries sit side by side under one porch roof, the swing direction and the storm door hinge side decide whether both can be opened at once. If a new door is wider or heavier, check that it still clears the neighbor's railing and mailbox. On a shared stoop, settle the work time with the next-door household, since their entry can be blocked by staging or tools."
+   ]
+  },
+  {
+   "heading": "The sill and the step below it",
+   "paragraphs": [
+    "On an old entry the sill tends to give out before anything else. Water running off the door face and the top of the step soaks into the end grain, and decades of that leave soft wood under a threshold that still looks fine. Pull the old threshold and probe the sill and the floor framing under it before deciding between a slab swap and a prehung unit with a new sill.",
+    "A new prehung door goes onto a sloped sill pan or a flexible flashing pan that turns up at the back and the sides, so any water that gets past the weatherstrip drains out instead of into the floor. The threshold height also matters: a step from the stoop to the floor that is too tall becomes a trip hazard, and one that is too low lets driven rain in under the sweep.",
+    "Look at which way the entry faces. A door on a wall exposed to the west or the north can take the brunt of wind-driven rain and ice, and an outswing unit or a storm door on that side protects the weatherstrip better."
+   ]
+  },
+  {
+   "heading": "Lead paint and the permit",
+   "paragraphs": [
+    "Removing an old painted door and its casing is covered by the state lead-safe rules only above the area limits: more than 6 square feet inside a room, or more than 20 square feet on the outside. A single door with trim can cross that line once the jamb comes out.",
+    "Whether an exterior door replacement needs a building permit is for the local building official to decide. Ask before ordering; the Northbridge office that answers for Whitinsville is listed on our [Whitinsville page](/service-areas/whitinsville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Entry work we have documented",
+  "text": "The Lynnfield exterior remodel, about 43 miles northeast, includes new doors and a front porch on a two-story house. The photos show the finished entries, not a sill being repaired on an attached house."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace only the door slab and keep the frame?",
+   "a": "Yes, if the frame is square and the sill is sound. Probe the sill first; a soft one means a prehung unit."
+  },
+  {
+   "q": "Do I need a permit for a new front door in Whitinsville?",
+   "a": "Ask the Northbridge building official. The state leaves that decision to the local office."
+  },
+  {
+   "q": "Why put a storm door on an entry?",
+   "a": "On a weather-facing side it shields the main door's finish and weatherstrip from rain and ice."
+  }
+ ],
+ "sources": "Census B25024 (Whitinsville CDP); NPS Blackstone River Valley; 454 CMR 22.00; state permit table.",
+ "derived": {}
+}

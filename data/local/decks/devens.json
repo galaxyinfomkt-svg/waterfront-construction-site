@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "devens",
+ "meta": "Deck building in Devens, MA: the soil management policy before footings, frost depth, pools and hot tubs behind the house, association approval.",
+ "answer": "A deck in Devens starts below grade. Waterfront Construction builds decks here, and on former military land the commission wants to hear about excavation before the first footing hole is dug. Framing, materials and railings in general are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Digging footings on former Army ground",
+   "paragraphs": [
+    "The Devens Enterprise Commission keeps a soil management policy for the whole area. Its homeowner FAQ lists the steps before any digging: consult the commission, read the policy, call Dig Safe, and on a lot in the Grant Road housing area read the separate brochure on that ground's former military use.",
+    "For a deck the excavation is small, a set of holes for piers, but it still counts. Put the footing locations on the site plan you hand the commission, and decide in advance what happens to the spoil: whether it goes back in the hole, is spread on the lot or leaves the site. Agree in writing that if a hole turns up buried debris, stained soil or an odor, digging stops and the commission is called.",
+    "The deck estimate should list the footing count and depth, and say who makes the Dig Safe call and when."
+   ]
+  },
+  {
+   "heading": "Frost under the posts",
+   "paragraphs": [
+    "NOAA's 1991-2020 averages put Devens at 137 frost nights a year, inside a range of 115 to 158 in the same data. The town sits at about 265 feet. With that many freeze cycles, a pier that stops short of frost depth will lift, and the deck goes out of level at the far corner first.",
+    "Footings carried below the frost line, posts on metal bases set above the concrete rather than buried in it, and a flashed ledger bolted through the band joist are the details an inspector looks at. Sliding snow from a roof above can load one part of the deck far more than the rest, so ask how the beam under that section is sized."
+   ]
+  },
+  {
+   "heading": "Approvals and placement",
+   "paragraphs": [
+    "An attached deck needs a building permit, and in Devens it comes from the commission after the homeowners or condominium association has signed off. Inside the historic district, a new deck visible from the street can also bring in the state review. The commission also acts as the conservation commission, so a yard near a wetland is reviewed by the same office.",
+    "A deck built around a pool or hot tub has its own rules here: the tub or pool must sit behind the rear line of the main building, fully enclosed by a barrier, and any part of that barrier seen from a public way must be solid to the eye. Office details are on our [Devens page](/service-areas/devens)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "Our deck case study is a pool deck in Salem, NH, 27 miles northeast of Devens: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters and stairs from house and yard."
+ },
+ "faqs": [
+  {
+   "q": "Can I put a fence around the deck in my front yard?",
+   "a": "Not in the historic district. Fences there must be natural wood, no taller than 6 feet, and none are allowed between the house and the street."
+  },
+  {
+   "q": "Is a freestanding deck exempt from the soil steps?",
+   "a": "No. Any digging into the soil goes through the same consultation, whether the deck touches the house or not."
+  },
+  {
+   "q": "Who checks setbacks for a deck in Devens?",
+   "a": "The Devens Enterprise Commission, under its own rules. Do not rely on Ayer, Harvard or Shirley setback figures."
+  }
+ ],
+ "sources": "Devens Enterprise Commission homeowner FAQ, read 2026-12-23; NOAA RCC-ACIS PRISM 1991-2020; USGS elevation; 310 CMR 10.02.",
+ "derived": {}
+}

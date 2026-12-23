@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "whitinsville",
+ "meta": "Bathroom remodeling in Whitinsville, MA: only 14% of homes built since 2000, small old baths, drains in shared buildings, venting and waterproofing.",
+ "answer": "Just 14% of Whitinsville's homes went up in 2000 or later, so a bathroom remodel here usually opens a room that was plumbed decades ago. Waterfront Construction rebuilds those wet rooms from the subfloor up; fixture and tile choices are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths in older houses",
+   "paragraphs": [
+    "A house older than indoor plumbing got its bathroom later, and that room may have been carved from a bedroom corner, a pantry or the end of a hall. The result can be a bath barely larger than the tub, with a window over the tub and a door that swings into the toilet.",
+    "In a room that size, every inch of fixture choice counts. A standard alcove tub can often be swapped for a shower with a low curb or a linear drain, a wall-hung vanity frees floor space, and a pocket or outswing door ends the fight with the toilet. Check the joists before planning a curbless floor: lowering the subfloor for a level entry may mean cutting into framing that already carries notches from older pipes."
+   ]
+  },
+  {
+   "heading": "Drains, stacks and shared buildings",
+   "paragraphs": [
+    "Cast-iron drain stacks and galvanized supply lines may still serve a house of this age. Cast iron can last a long time, yet it rusts from the inside and cracks along the seams; galvanized pipe narrows with scale until pressure drops. Once the wall is open is the moment to decide whether to replace them, and the estimate should price that as an option.",
+    "In a two-family or three-family building, the bath on one floor can sit right above the one below and share a stack. Replacing a shared stack affects both units, so the owner should plan water shutoffs with the other household. Moving a toilet, shower or vanity drain takes a plumbing permit pulled by a licensed plumber, and moving walls takes a building permit, filed with Northbridge for Whitinsville addresses; the office is listed on our [Whitinsville page](/service-areas/whitinsville)."
+   ]
+  },
+  {
+   "heading": "Waterproofing and air",
+   "paragraphs": [
+    "Tile and grout are not waterproof. Behind them, a shower needs a continuous membrane, either a sheet or a liquid-applied coat, lapped into a sloped pan and up the walls past the shower head, with every niche and bench corner sealed. Ask which system is quoted and whether a flood test of the pan is part of the job before tile.",
+    "The exhaust fan must vent straight outdoors, not into an attic, and should be sized for the room. Every receptacle in the bathroom needs GFCI protection. In a pre-1978 house, demolition that disturbs more than 6 square feet of painted wall brings in lead-safe work practices."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths we have photographed",
+  "text": "Our bathroom gallery collects several Massachusetts remodels: tiled walk-in showers, two neo-angle glass enclosures and a tub-shower with a hinged glass panel. The photos show finished rooms; they do not name a town and are not from Whitinsville."
+ },
+ "faqs": [
+  {
+   "q": "Can a small old bathroom get a walk-in shower?",
+   "a": "Often, by replacing the tub. Check joists and drain location first, especially for a curbless floor."
+  },
+  {
+   "q": "Should I replace the old cast-iron stack?",
+   "a": "If it shows rust or cracks once the wall is open, replacing it then costs less than reopening later."
+  },
+  {
+   "q": "Where does the bathroom fan have to vent?",
+   "a": "Directly outdoors. Venting into the attic is a mistake that can lead to mold."
+  }
+ ],
+ "sources": "Census B25034 (Whitinsville CDP); MA plumbing and electrical rules; 454 CMR 22.00.",
+ "derived": {"14": "8+6"}
+}

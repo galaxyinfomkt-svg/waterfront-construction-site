@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "devens",
+ "meta": "Window replacement in Devens, MA: the historic district's sash rules, shop drawings for the commission, glass choice on gas or electric heat.",
+ "answer": "Devens has some of the most specific window rules in the region. Waterfront Construction replaces windows here, and inside the historic district the commission spells out what a new sash may and may not look like before it will issue a permit. General window types and installation are on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What the historic district asks of a new window",
+   "paragraphs": [
+    "The commission's 2023 guide for the Auman, Bates, Elm and Walnut Street neighborhoods, written under 950 CMR 71.07, lists the conditions, and they become conditions of the building permit itself. The glass in the new sash has to match the old in size and area exactly. Meeting rails may differ by no more than 1/8 inch in any dimension. The pane pattern stays as it is, with no extra divisions, and sash with muntins glued onto a single insulated pane is not allowed.",
+    "Two common installer habits are ruled out by name. The opening may not be blocked down to fit a smaller stock unit, and the original wood trim may not be wrapped in aluminum or covered with panning. Wood sash is preferred; vinyl or vinyl-clad wood is accepted when it reproduces the look of the existing window.",
+    "That points toward sash replacement kits or custom units built to the measured opening, not an insert sized to the nearest catalog size. Measure every window separately, because openings in houses of this age are seldom square or identical from one room to the next."
+   ]
+  },
+  {
+   "heading": "The order of approvals",
+   "paragraphs": [
+    "First the association's improvement request or referral form. Then shop drawings from the window maker, showing the sash section and rail dimensions. Then the commission's building application. Some window lines have already been reviewed by the state as meeting the district's standard and skip a separate review; any other product needs a Project Notification Form to the Massachusetts Historical Commission first. The commission's building inspector has 30 days to act on the application.",
+    "Ask any window company you talk to whether its product is one of the pre-reviewed lines, and get the shop drawing before you sign, since it is the document the approval turns on. Office details are on our [Devens page](/service-areas/devens)."
+   ]
+  },
+  {
+   "heading": "Glass for the way the house is heated",
+   "paragraphs": [
+    "Natural gas heats 74% of occupied homes in Devens, 172 of 232, and electricity the other 26%, or 60 homes. No homes on the Census count burn oil. With electric resistance heat every lost unit of warmth costs more, so on those houses low-emissivity glass and tight weatherstripping at the meeting rail earn their price faster.",
+    "Every window replacement in a house built before 1978 falls under the state lead-safe rules, whatever its size, and most of the district's houses are far older than that."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have installed",
+  "text": "The Lynnfield exterior remodel, 29 miles east, shows black windows we installed, including three arched-top units, on an addition and on the main house's second floor. Those are modern units on a non-historic house; it does not show Devens district sash."
+ },
+ "faqs": [
+  {
+   "q": "Can I put a fixed panel in a window for an air conditioner?",
+   "a": "Not in the historic district. The commission prohibits removing sash for permanent air-conditioner panels; a removable window unit is allowed."
+  },
+  {
+   "q": "My house is in Devens but outside the historic district. Do the sash rules apply?",
+   "a": "The district conditions apply to the protected streets. Outside them you still need the commission's building permit and, in most cases, the association's approval."
+  },
+  {
+   "q": "Can I keep my old sash and add storm windows instead?",
+   "a": "Often that is the gentler option for an old house. Ask the commission how it treats exterior storm windows on your street before ordering."
+  }
+ ],
+ "sources": "Devens Enterprise Commission window replacement guide (2023), read 2026-12-23; Census ACS 2020-24, Devens CDP (B25040); 454 CMR 22.00.",
+ "derived": {}
+}

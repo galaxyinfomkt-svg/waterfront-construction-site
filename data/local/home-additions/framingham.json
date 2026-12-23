@@ -1,50 +1,51 @@
 {
  "service": "home-additions",
  "town": "framingham",
- "meta": "Home additions in Framingham, MA: the specialized energy code from July 1, 2026, 35 psf flat-roof snow, zoning setbacks, ADUs and the demolition delay.",
- "answer": "Waterfront Construction plans and builds additions in Framingham. Here the energy code is the newest variable: the City moves to the state's specialized code on July 1, 2026, which changes how a large addition is drawn. Our [home additions page](/services/home-additions) explains the process.",
+ "meta": "Framingham, MA additions: the specialized energy code from July 1, 2026, snow and wind loads, ADUs, Centre Common review and the demolition delay.",
+ "answer": "Framingham changes energy codes on July 1, 2026, moving from the stretch code to the state's specialized version, and that date shapes how an addition filed this year or next is drawn. Waterfront Construction designs and builds additions in the city, 12 miles east of our Northborough shop. The stages of an addition are described on the [home additions service page](/services/home-additions).",
  "sections": [
   {
-   "heading": "Which code applies",
+   "heading": "The filing date and the energy code",
    "paragraphs": [
-    "The state energy office lists Framingham on the stretch code since 2014 and on the specialized code from July 1, 2026. The specialized version adds requirements for new homes and some major additions. An addition designed under the old rules but filed after the change is checked under the new ones, so the filing date matters.",
-    "Structure follows the building code: 35 psf of flat-roof snow for the City and a 119 mph design wind, both from the state table."
+    "The state energy office shows Framingham on the stretch code since 2014 and on the specialized code starting July 1, 2026. The newer code adds requirements aimed at new houses and at some large additions. What counts is when the permit is filed: a plan finished under the older rules but submitted after the switch is reviewed under the new ones, so the calendar belongs in the first design meeting.",
+    "Framing loads come from the building code table: a flat-roof snow load of 35 psf and a design wind of 119 mph for the city. A tall two-story wing on an open lot gets its bracing and hold-downs from that wind figure."
    ]
   },
   {
-   "heading": "Zoning and accessory units",
+   "heading": "Zoning, permits and an accessory unit",
    "paragraphs": [
-    "Every addition needs a building permit and has to meet the zoning setbacks for the lot. Since February 2, 2025, state law lets a single-family lot hold one accessory dwelling unit by right, up to 900 square feet or half the main house if that is smaller. Parking, design and sewer or septic rules still apply locally.",
-    "The permit office is listed on our [Framingham page](/service-areas/framingham)."
+    "Framingham is a city, so the permit comes from the Inspectional Services Division at the Memorial Building, which has taken applications through OpenGov since July 1, 2025. The addition has to fit the setbacks of its zoning district, and a surveyor's plot plan is the normal way to prove a wing near a lot line clears them.",
+    "State law now lets a single-family lot carry one accessory apartment as a matter of right, held to 900 square feet or half the size of the main home if that is lower. Parking, design standards and the sewer or septic connection are still set locally. Office details sit on our [Framingham service area page](/service-areas/framingham)."
    ]
   },
   {
-   "heading": "Taking part of a house down",
+   "heading": "Historic areas and taking part of a house down",
    "paragraphs": [
-    "Framingham's demolition delay, created in 1991 and run by the Historical Commission, can apply when an addition starts by removing an old ell, porch or barn. The rule covers significant buildings outside the Centre Common district. Ask the Commission early if the building is old.",
-    "Matching the old house is the other half of the work. Floor heights should line up so no step appears at the doorway, siding courses should continue at the same exposure, and the new foundation should sit below frost like the original."
+    "Framingham Centre Common is a local historic district. A visible addition on a property there needs a certificate from the Historic District Commission before any building permit, and the Commission has 45 days from filing to decide.",
+    "Elsewhere in the city, the demolition delay created at the 1991 Town Meeting can come into play when an addition starts by removing an old ell, porch or barn. The Historical Commission runs it for significant buildings outside the Centre Common district, so ask early about any structure of real age.",
+    "Joining old to new is the rest of the craft. Finished floors should meet at one height so there is no step at the new doorway, clapboard courses should run through at the same reveal, and the new footings go below frost depth like the original foundation."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-needham-ma",
-  "heading": "An addition in our photos",
-  "text": "Our nearest addition is a covered front porch on a two-story colonial in Needham, 9 miles east: excavation, a new concrete foundation, posts and roof framing, with house wrap on the wall behind."
+  "heading": "Our closest documented addition",
+  "text": "The nearest addition in our records is a covered porch across the front of a two-story colonial in Needham, 9 miles east of Framingham: excavation, a poured foundation, post and roof framing, and house wrap on the wall behind."
  },
  "faqs": [
   {
-   "q": "Can an ADU be rented?",
-   "a": "State law allows it on a single-family lot; check local rules on short-term rentals and parking."
+   "q": "Can an accessory apartment in Framingham be rented out?",
+   "a": "State law permits a long-term tenant on a single-family lot. Check city rules on short-term rentals and parking before signing a lease."
   },
   {
-   "q": "Does my addition need a survey?",
-   "a": "When it comes close to a setback line, a plot plan stamped by a surveyor is the usual way to show compliance."
+   "q": "Do I need a survey for my addition?",
+   "a": "If the wing comes near a setback, yes in practice: a stamped plot plan is how the city sees that it complies."
   },
   {
-   "q": "Will the new roof match the old one?",
-   "a": "Pitch, overhang and trim can be matched; shingle colour on an older roof is harder to match exactly."
+   "q": "Can the new roof blend with the old one?",
+   "a": "Slope, overhang and trim can match closely. Shingle colour on a weathered roof is the hardest part to blend."
   }
  ],
- "sources": "DOER adoption list, 2026-11-03; 780 CMR Table 301.2(2); MA ADU law (2025); Framingham demolition delay page.",
+ "sources": "DOER adoption list, 2026-11-03; 780 CMR Table 301.2(2); MA ADU law (2025); Framingham ISD, HDC and demolition delay pages.",
  "derived": {}
 }

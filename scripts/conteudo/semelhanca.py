@@ -59,12 +59,42 @@ def sheet(town):
     return json.load(open(os.path.join(FACTS, town + ".json"), encoding="utf-8"))
 
 
+# Fase 2 (23/12/2026): the live pages also print, inside <main>, the hero photo caption (one per service, one per
+# hub, data/facts/_hero_captions.json, read from the live site), the HIC trust line (MA only) and the one-line
+# estimate band (components/FormBand.tsx). They are now part of the frame, so the gate measures what the crawl sees.
+CAPTIONS = json.load(open(os.path.join(FACTS, "_hero_captions.json"), encoding="utf-8"))
+FORMBAND = "Free estimate Tell us about your project"  # FormBand short on town pages (heading only)
+POOLS = json.load(open(os.path.join(FACTS, "_hero_pools.json"), encoding="utf-8"))
+_PLACE = {"LYNN": "Lynnfield, MA", "MANS": "Mansfield, MA", "SALEM": "Salem, NH", "NEED": "Needham, MA", "BATHS": ""}
+_PREFIX = {"HA": "home-addition-exterior-lynnfield-ma", "MAN": "kitchen-remodel-mansfield-ma", "BATH": "bathroom-remodels",
+           "SAL": "deck-salem-nh", "SALB": "deck-salem-nh-before", "NEE": "home-addition-needham-ma"}
+PHOTO = {}
+for _m in re.finditer(r'src: (\w+)\((\d+)\), \.\.\.(\w+),.*?caption: "([^"]+)"', open(os.path.join(ROOT, "lib", "services.ts"), encoding="utf-8").read()):
+    _pl = _PLACE.get(_m.group(3), "")
+    PHOTO["%s-%02d" % (_PREFIX[_m.group(1)], int(_m.group(2)))] = "Photo: " + _m.group(4).rstrip(". ") + (", " + _pl if _pl else "")
+
+
+def hero_caption(svc, town):
+    """lib/hero-photos.ts serviceTownHero: pool index by a 31-hash of "<service>/<town>"; 0 = the service hub photo."""
+    pool = POOLS.get(svc) or []
+    if not pool: return CAPTIONS["services"].get(svc) or ""
+    h = 0
+    for ch in "%s/%s" % (svc, town): h = (h * 31 + ord(ch)) & 0xFFFFFFFF
+    i = h % len(pool)
+    return CAPTIONS["services"].get(svc) or "" if i == 0 else PHOTO[pool[i]]
+
+
+def trust(t):
+    return "" if t.get("state") == "NH" else "MA HIC Reg. #196540"
+
+
 def frame(p):
     t = sheet(p["town"]); TL = t["label"]
     if p["service"] == "_hub":
         q = QUOTES.get(p["town"], (None, ""))[1] if SHOW_TESTIMONIALS else ""
-        return ("Home Service areas %s General Contractor in %s Get a free estimate (508) 816-2726 %s "
-                "Get a free estimate Call (508) 816-2726 Questions Sources: %s" % (TL, TL, q, UPDATED))
+        return ("%s Home Service areas %s General Contractor in %s Get a free estimate (508) 816-2726 %s %s "
+                "%s Questions Sources: %s"
+                % (CAPTIONS["hubs"].get(p["town"]) or "", TL, TL, trust(t), q, FORMBAND, UPDATED))
     name, h1, noun = SERVICE[p["service"]]
     q = QUOTES.get(p["town"], ([], ""))
     quote = q[1] if SHOW_TESTIMONIALS and p["service"] in q[0] else ""
@@ -74,9 +104,9 @@ def frame(p):
             if j["projectId"] == p["job"]["projectId"]: job = j["title"]
     # The links to the city page and the service page are written INTO the authored text ([text](/path)), so
     # the template prints no fixed link sentence (trava.py requires both links on every service page).
-    return ("Home Services %s %s %s in %s Get a free estimate (508) 816-2726 %s %s "
-            "Get a free estimate Call (508) 816-2726 Questions Sources: %s"
-            % (name, TL, h1, TL, quote, job, UPDATED))
+    return ("%s Home Services %s %s %s in %s Get a free estimate (508) 816-2726 %s %s %s "
+            "%s Questions Sources: %s"
+            % (hero_caption(p["service"], p["town"]), name, TL, h1, TL, trust(t), quote, job, FORMBAND, UPDATED))
 
 
 LINK_LABEL = {"siding": "Siding", "window-replacement": "Window replacement", "door-installation": "Doors", "decks": "Decks",
@@ -194,6 +224,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--against"); ap.add_argument("--gate", type=float); ap.add_argument("--json")
     ap.add_argument("--body-only", action="store_true"); ap.add_argument("--only")
+    ap.add_argument("--focus", help="town1,town2: only pairs that involve these towns (fast check for a writer)")
     ap.add_argument("--chrome", action="store_true", help="also add header, footer, estimate band and nav lists (whole page)")
     a = ap.parse_args()
     pages = load_pages(a.only.split(",") if a.only else None)
@@ -219,8 +250,10 @@ def main():
     for label, fn in (("as written", lambda t: t), ("place names removed", strip_places)):
         sh = {k: shingles(fn(texts[k])) for k in keys}
         allp, city, svc = [], [], []
+        focus = set(a.focus.split(",")) if a.focus else None
         for i, x in enumerate(keys):
             for y in keys[i + 1:]:
+                if focus and x.split("/")[1] not in focus and y.split("/")[1] not in focus: continue
                 v = jac(sh[x], sh[y]); allp.append((v, x, y))
                 sx, cx = x.split("/"); sy, cy = y.split("/")
                 (city if cx == cy else svc if sx == sy else []).append((v, x, y))
@@ -229,10 +262,11 @@ def main():
              "sameService": show("same service, other town, " + label, svc, 4)}
         if r["all"]: worst = max(worst, r["all"]["max"])
         uniq = []
-        for k in keys:
+        for k in ([] if focus else keys):
             others = set().union(*[sh[o] for o in keys if o != k]) if len(keys) > 1 else set()
             uniq.append((1 - len(sh[k] & others) / max(1, len(sh[k])), k))
         uniq.sort()
+        if not uniq: uniq = [(0.0, "(skipped with --focus)")]
         print("   share of each page found on NO other authored page: min %s (%s), mean %s" % (pct(uniq[0][0]), uniq[0][1], pct(sum(u for u, _ in uniq) / len(uniq))))
         r["uniqueShareMin"], r["uniqueShareMean"] = uniq[0][0], sum(u for u, _ in uniq) / len(uniq)
         if old is not None:

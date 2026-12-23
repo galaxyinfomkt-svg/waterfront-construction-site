@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "bellingham",
+ "meta": "Decks in Bellingham, MA: about 133 frost nights a year, 40 psf ground snow, piers below frost, ledger bolting and wetland review near water.",
+ "answer": "Waterfront Construction designs and rebuilds decks in Bellingham. The boards are the part people see, but in this climate a deck's life is set by its piers and framing: concrete that bears below frost, and joists and beams figured for snow. Board and rail materials are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost from fall to spring",
+   "paragraphs": [
+    "Climate normals from NOAA put Bellingham's center at roughly 133 frost nights in an average year; a mild winter brings about 117, a hard one 153. There are around 23 days when the high stays below freezing, and about 3 nights that sink to zero or under.",
+    "Each freeze pulls water in saturated soil into ice lenses that push upward. A post set on a precast block, or a pier that stops short, climbs a little every cold season and drops back crooked in the thaw. The symptoms come slowly: a stair stringer pulling off the rim, a gate that no longer latches, a rail post out of plumb.",
+    "Piers need to bear under the frost line on native soil that was never dug, with a larger footing pad where the ground is loose or was backfilled. The inspector checks the open holes before the pour, so that visit is a fixed step in the schedule. Set each post in a galvanized standoff base on top of the pier, never cast into it, so the end grain stays dry."
+   ]
+  },
+  {
+   "heading": "Snow weight and the attachment",
+   "paragraphs": [
+    "The state code gives Bellingham a ground snow load of 40 psf. A deck below an eave or a valley gets roof slide on top of that, so the joist depth, spacing and beam spans should be taken from published span tables or an engineered drawing for the real load, not copied from the old frame.",
+    "Where the deck hangs on the house, the ledger is through-bolted or fastened with structural screws into the rim joist, and flashing tucks under the siding above and folds over the ledger. Nails through clapboards are not an attachment. If that is what the old deck had, the rim behind it should be opened and probed before new framing goes up."
+   ]
+  },
+  {
+   "heading": "Permit and nearby water",
+   "paragraphs": [
+    "Attaching a deck to the house requires a building permit. Close to a wetland, brook or pond, within 100 feet, the state wetlands rules (310 CMR 10.02) can bring in the Conservation Commission before work starts. Office contacts are on our [Bellingham page](/service-areas/bellingham). A freestanding deck avoids the ledger but trades it for an extra beam and row of piers."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our documented deck",
+  "text": "The deck with the most photos is a pool deck in Salem, NH, around 50 miles north of Bellingham, built on treated framing with gray boards, a contrasting border, white rails and black balusters, and a stair at each end. The pictures show the frame above grade, not the piers."
+ },
+ "faqs": [
+  {
+   "q": "Is resurfacing my existing deck safe?",
+   "a": "Only once the ledger, joists, posts and piers pass a hands-on check. A rotted post base or a ledger held by nails is invisible from the walking surface."
+  },
+  {
+   "q": "Treated wood or capped composite on top?",
+   "a": "Treated boards cost less to buy and need stain or sealer on a regular cycle. Capped composite asks mainly for washing. Both go over a treated frame."
+  },
+  {
+   "q": "Where do the stairs land?",
+   "a": "On a pad or footing of their own. A stringer resting on bare soil heaves with frost just like a short post."
+  }
+ ],
+ "sources": "NOAA climate normals (PRISM grid); state snow load table, 780 CMR; wetlands rules 310 CMR 10.02."
+}

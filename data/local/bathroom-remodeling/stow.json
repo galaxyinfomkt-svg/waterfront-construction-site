@@ -1,51 +1,52 @@
 {
  "service": "bathroom-remodeling",
  "town": "stow",
- "meta": "Bathroom remodeling in Stow, MA: drains on septic and older lines, venting, waterproofing, newer 2000s baths and plumbing permits.",
- "answer": "Waterfront Construction remodels bathrooms in Stow, where a quarter of the homes were built in the 2000s and 2010s and many more well before that. A bath from each era has its own weak points, from builder-grade showers to old cast iron. Our [bathroom remodeling page](/services/bathroom-remodeling) explains the full scope.",
+ "meta": "Stow, MA bathroom remodeling: upgrading 2000s builder baths, opening older ones with cast iron and no vent, waterproofing, septic-friendly fixtures.",
+ "answer": "Stow's bathrooms split into two groups: a quarter of the homes went up in the 2000s and 2010s, and many of the rest are decades older. Waterfront Construction remodels baths of both kinds in Stow, 11 miles northeast of our Northborough shop, and each kind hides different problems. The scope of a full bathroom job is set out on the [bathroom remodeling service page](/services/bathroom-remodeling).",
  "sections": [
   {
-   "heading": "Newer baths",
+   "heading": "Baths from the last two building waves",
    "paragraphs": [
-    "Houses from the 2000s (13% of Stow) and the 2010s (12%) often have fiberglass shower units and builder-grade fans. Remodels there tend to be about finishes and a better shower: tile over a proper waterproof layer, a niche, a larger glass panel.",
-    "Even in a newer house, the fan should be checked to make sure it really vents through the roof or a wall, since some were left blowing into the attic.",
-    "A second-floor bath over a finished room needs extra care with the shower pan, since a slow leak there shows up as a stain on the ceiling below months later."
+    "Houses built in the 2000s make up 13% of Stow's stock and those from the 2010s another 12%. Their bathrooms usually have molded fiberglass shower units and a fan chosen to meet the minimum. Projects there are mostly upgrades: real tile over a continuous waterproof layer, a recessed niche, a frameless glass panel in place of a curtain rod.",
+    "Even a young house deserves a look in the attic before the fan is reused. A fan whose flex duct ends loose under the roof deck, instead of at a hood outdoors, wets the insulation and sheathing every time someone showers.",
+    "Where an upstairs bath sits over a finished room, the shower pan gets extra attention. A slow leak through a poorly sloped pan can take months to show, and then it appears as a stain on the ceiling below."
    ]
   },
   {
-   "heading": "Older baths",
+   "heading": "Older baths behind the walls",
    "paragraphs": [
-    "In a house built before 1980, opening the walls can show cast iron or galvanized pipe, an old wax ring that has leaked into the subfloor, or no vent near the toilet. Moving a drain or the toilet requires a licensed plumber and a plumbing permit.",
-    "Every receptacle in the room needs GFCI protection, and tiled walls need a membrane or sealed board behind them, since tile and grout alone do not keep water out."
+    "Most Stow homes predate 1980, and opening the walls of one of those baths may reveal cast-iron or galvanized drain pipe, a toilet flange that has leaked into the subfloor for years, or a fixture with no vent close by. Fixing those is plumbing work, done by a licensed plumber under a plumbing permit.",
+    "Two items apply in every bath, old or new: GFCI protection on each receptacle, and a membrane or sealed backer board behind wet-wall tile, since grout and tile by themselves let water through."
    ]
   },
   {
-   "heading": "Septic and water use",
+   "heading": "Septic, water use and the permit office",
    "paragraphs": [
-    "A bath remodel that adds a bedroom elsewhere in the plan can bring in Board of Health review if the house uses a septic system. A plain bath upgrade does not, but low-flow fixtures still ease the load on a tank and field, and a larger soaking tub may be worth checking against the system's size. The [Stow page](/service-areas/stow) lists the permit office."
+    "If a house is on septic, a bath upgrade on its own does not trigger Board of Health review; adding a bedroom somewhere in the same plan can. Low-flow fixtures still take load off a tank and leach field, and a large soaking tub is worth checking against the system's capacity before it is ordered.",
+    "Stow's Building Department has taken residential building, plumbing, gas and electrical applications through its online system since July 1, 2021. Office details are on our [Stow service area page](/service-areas/stow)."
    ]
   }
  ],
  "job": {
   "projectId": "bathroom-remodels",
-  "heading": "Bathrooms we have shown",
-  "text": "Our bathroom case study combines photos from several remodels: tiled walk-in showers, two neo-angle glass enclosures and a tub with a hinged glass screen. No town is published for them, so this is not a Stow job."
+  "heading": "Bathrooms in our case studies",
+  "text": "Our bathroom case study pulls together photos from several remodels: tiled walk-in showers, two neo-angle glass enclosures and a tub behind a hinged glass screen. No town is published for those jobs, so none of them is shown as a Stow bath."
  },
  "faqs": [
   {
-   "q": "Can a fiberglass shower be replaced with tile?",
-   "a": "Yes, with a waterproof membrane or board behind the tile and a properly sloped pan."
+   "q": "Can tile take the place of a fiberglass shower?",
+   "a": "Yes. It needs a waterproof membrane or board behind it and a pan pitched to the drain."
   },
   {
-   "q": "Is a permit needed for a new vanity?",
-   "a": "Not if the drain stays put; moving it needs a plumbing permit."
+   "q": "Does a vanity swap need a permit?",
+   "a": "Not when the drain stays in the same spot. Relocating the drain brings in a plumbing permit."
   },
   {
-   "q": "Why check the fan in a newer house?",
-   "a": "Some were never ducted outside, which leads to moisture in the attic."
+   "q": "Why inspect the fan in a house only a few years old?",
+   "a": "Some were never ducted to the outside, and the moisture ends up in the attic insulation."
   }
  ],
- "sources": "ACS B25034; MA plumbing code; NEC 210.8; 310 CMR 15.000.",
+ "sources": "ACS B25034; MA plumbing code; NEC 210.8; 310 CMR 15.000; Stow Building Department page.",
  "derived": {
   "25": "13+12"
  }

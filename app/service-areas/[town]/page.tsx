@@ -247,7 +247,7 @@ export default async function CityHubPage({ params }: Props) {
       </section>
 
       {/* MID-PAGE ESTIMATE — the bare form again (second, lazy instance), stone between the two paper halves */}
-      <FormBand doc />
+      <FormBand doc short />
 
       <section className="section-doc bg-paper">
         <div className="container-x">

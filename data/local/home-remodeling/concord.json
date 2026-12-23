@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "concord",
+ "meta": "Home remodeling in Concord, MA: moving walls, beams and basements in houses before 1980, and condo and multi-family buildings. Free written estimate.",
+ "answer": "In Concord, about 18 miles northeast of our Northborough office, Waterfront Construction reworks layouts across several rooms or a whole floor. When a layout changes, the work is decided by what the walls carry and by who else has a say in the building, which in this town ranges from a condominium board to a commission. The general scope sits on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a house built before 1980",
+   "paragraphs": [
+    "About two thirds of Concord's homes, 65%, were built before 1980. In colonials and capes of that period the wall between kitchen and dining room is often bearing, carrying floor joists or a second-floor partition above it. Removing it calls for an engineered beam, posts that deliver the weight down to a real footing, and temporary shoring while the change is made.",
+    "Ask where the beam will sit: dropped below the ceiling, which is cheaper, or flush with it, which needs hangers and often a deeper member. Ask also where the point loads land in the basement. A post that ends on a thin slab instead of a proper footing will settle, and the cracks show up in the ceiling above.",
+    "Walls that look empty often are not. Plumbing vents, heating runs and old wiring can all sit in the one partition that has to go, and rerouting them belongs on the estimate."
+   ]
+  },
+  {
+   "heading": "Basements and the egress rule",
+   "paragraphs": [
+    "A finished basement goes on a building permit, with the licensed plumber, gas fitter and electrician each filing for their own part. Put a bedroom down there and the code calls for an escape and rescue opening: a window or door big enough, with a sill low enough, for a person to get out, plus an exterior well where it sits below grade.",
+    "Moisture comes first in a basement. Check for staining on the foundation walls in spring, run a dehumidifier for a season, and fix grading and gutters before framing. Use insulation that tolerates damp, such as foam board against the concrete, rather than fiberglass pressed onto a cold wall."
+   ]
+  },
+  {
+   "heading": "Condos and multi-family buildings",
+   "paragraphs": [
+    "Concord is not only single-family houses. Census tables place 1,290 Concord homes in buildings with five or more units, another 356 in three- or four-unit buildings and 210 in two-unit houses. In those buildings, a layout change can touch common elements: a shared wall, the floor structure between units, a plumbing stack serving several apartments.",
+    "Read the master deed and bylaws before planning. Many associations require written approval, proof of the contractor's registration and sound insulation under new hard flooring. Work between units may also need fire separation kept intact. Where the building was built before 1978, the state lead-safe rules apply to any demolition of painted surfaces. Permit filing in town is covered on our [Concord page](/service-areas/concord)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I live in the house during a whole-floor remodel?",
+   "a": "Often, if one bathroom and a place to cook stay usable. Dust walls, protected floors and a plan for shutting off utilities make it workable."
+  },
+  {
+   "q": "What tells me a wall carries load?",
+   "a": "Check which way the joists run in the basement or attic and what stands directly above it. Confirm with a site visit before planning around it."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not always. Simple wall changes may need only a beam calculation and a clear drawing; larger remodels or anything in a historic district benefit from full plans."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

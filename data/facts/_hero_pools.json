@@ -1,0 +1,13 @@
+{
+  "_note": "Fase 2 (23/12/2026): real job photos per service for the service x town hero, chosen by the page slug (lib/hero-photos.ts serviceTownHero, mirrored in scripts/conteudo/semelhanca.py). First entry = the service hub photo (SERVICE_HERO).",
+  "siding": ["home-addition-exterior-lynnfield-ma-17", "home-addition-exterior-lynnfield-ma-18", "home-addition-exterior-lynnfield-ma-19", "home-addition-exterior-lynnfield-ma-15", "home-addition-exterior-lynnfield-ma-11"],
+  "window-replacement": ["home-addition-exterior-lynnfield-ma-05", "home-addition-exterior-lynnfield-ma-13", "home-addition-exterior-lynnfield-ma-08", "home-addition-exterior-lynnfield-ma-12", "home-addition-exterior-lynnfield-ma-07"],
+  "door-installation": ["home-addition-exterior-lynnfield-ma-19", "home-addition-exterior-lynnfield-ma-14", "home-addition-exterior-lynnfield-ma-16", "home-addition-exterior-lynnfield-ma-08"],
+  "decks": ["deck-salem-nh-05", "deck-salem-nh-02", "deck-salem-nh-06", "deck-salem-nh-01", "deck-salem-nh-03"],
+  "exterior-painting": ["home-addition-exterior-lynnfield-ma-11", "home-addition-exterior-lynnfield-ma-19", "home-addition-exterior-lynnfield-ma-17", "home-addition-exterior-lynnfield-ma-16"],
+  "kitchen-remodeling": ["kitchen-remodel-mansfield-ma-02", "kitchen-remodel-mansfield-ma-01", "kitchen-remodel-mansfield-ma-05", "kitchen-remodel-mansfield-ma-04", "kitchen-remodel-mansfield-ma-03"],
+  "bathroom-remodeling": ["bathroom-remodels-01", "bathroom-remodels-02", "bathroom-remodels-03", "bathroom-remodels-05", "bathroom-remodels-04"],
+  "home-additions": ["home-addition-exterior-lynnfield-ma-07", "home-addition-exterior-lynnfield-ma-05", "home-addition-exterior-lynnfield-ma-12", "home-addition-exterior-lynnfield-ma-18", "home-addition-exterior-lynnfield-ma-16"],
+  "home-remodeling": ["kitchen-remodel-mansfield-ma-03", "kitchen-remodel-mansfield-ma-01", "kitchen-remodel-mansfield-ma-04", "bathroom-remodels-03", "kitchen-remodel-mansfield-ma-05"],
+  "interior-painting": ["bathroom-remodels-04", "bathroom-remodels-05", "bathroom-remodels-02", "kitchen-remodel-mansfield-ma-01"]
+}

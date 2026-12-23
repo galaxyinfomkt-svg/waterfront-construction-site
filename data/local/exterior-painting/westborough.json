@@ -1,39 +1,45 @@
 {
  "service": "exterior-painting",
  "town": "westborough",
- "meta": "Exterior painting in Westborough, MA: prep for Italianate and Greek Revival trim, the lead threshold on old clapboard, wet-season timing. Free estimate.",
- "answer": "Waterfront Construction paints the outside of houses in Westborough, from nineteenth-century homes near the centre to newer colonials. The work that lasts is mostly preparation, and on the town's older houses the trim takes more of it than the walls. What a full exterior job includes is on our [exterior painting page](/services/exterior-painting).",
+ "meta": "Westborough, MA exterior painting: prep for Italianate brackets and Greek Revival trim, lead-safe scraping on old clapboard, drying time between rains.",
+ "answer": "Westborough's older streets are full of bracketed eaves, window hoods and wide frieze boards, and on those houses the trim decides how long a paint job lasts. Waterfront Construction repaints exteriors here, 4 miles south of our Northborough shop, on everything from 1800s homes to later colonials. Scope and steps for a full job are on the [exterior painting service page](/services/exterior-painting).",
  "sections": [
   {
-   "heading": "A nineteenth-century town under the paint",
+   "heading": "What the town inventory says about the trim",
    "paragraphs": [
-    "The Massachusetts Historical Commission lists 496 Westborough buildings dated to the 1800s. The style it records most is Italianate, with 153 entries, followed by Greek Revival with 118 and Federal with 63.",
-    "Those styles are hard on paint in different ways. Italianate houses carry brackets under deep eaves, window hoods and tall corner boards, all with end grain and joints that hold water. Greek Revival houses have wide frieze boards, pilasters and returns at the gable ends. Each piece has to be scraped, the soft wood consolidated or replaced, and the joints caulked before primer goes on.",
-    "The town has buildings on the National Register, but the state inventory shows no local historic district, so a colour choice here does not go before a district commission."
+    "Of the buildings the Massachusetts Historical Commission has catalogued in Westborough, 496 date from the nineteenth century. Italianate is the style it names most often, at 153 records, ahead of Greek Revival at 118 and Federal at 63.",
+    "Each of those styles stresses a coating in its own place. An Italianate house hangs carved brackets under deep overhangs and caps its windows with hoods, so there is end grain everywhere and many seams that trap rain. A Greek Revival front leans on broad frieze boards, corner pilasters and returns at the gable ends, which weather hardest on the sunny side. Good prep means scraping each piece back to firm paint, hardening or swapping out soft wood, and sealing the seams before any primer touches it.",
+    "Several areas, the Vintonville and West Main Street districts among them, are on the National Register. That listing alone brings no review of colours, and the state data show no local historic district in town, so a homeowner picks the palette."
    ]
   },
   {
-   "heading": "Lead and the weather",
+   "heading": "Old paint and the dust it makes",
    "paragraphs": [
-    "On a house built before 1978, paid work that disturbs more than 20 square feet of exterior paint falls under the state's lead-safe rules. Scraping a single side of an old house passes that easily, so ask how the ground will be covered, how chips are collected and how the dust is kept off the neighbour's yard.",
-    "Westborough averages about 48 inches of rain and melted snow a year. Wood that has been wet needs time to dry before primer, and a painter should check moisture on the shaded sides rather than going by the calendar, and a coat applied late in a cool, damp afternoon may never cure properly. Painting needs no building permit; other town details are on our [Westborough page](/service-areas/westborough)."
+    "Any house finished before 1978 can carry lead in its lower coats. The state's lead-safe work standard kicks in on a paid exterior job once the scraped or sanded area tops 20 square feet, and stripping one gable wall goes well past that. Before work starts, ask how the drip line will be covered with sheeting, how chips get bagged each day, and how dust is kept from blowing onto a neighbour's lot or a garden bed."
+   ]
+  },
+  {
+   "heading": "Rain, frost and when to brush",
+   "paragraphs": [
+    "Westborough sees about 48 inches of precipitation a year and roughly 136 nights at or below freezing. Clapboards on a north wall can stay damp for days after a storm, and primer locked over wet wood blisters. A moisture meter on the shaded faces tells more than a forecast. In spring and fall, coating late on a cool afternoon lets dew settle on film that has not set, so the working day is shorter in those months.",
+    "A repaint calls for no building permit. The town office, the Forbes Municipal Building address and other local notes are on our [Westborough service area page](/service-areas/westborough)."
    ]
   }
  ],
  "job": null,
  "faqs": [
   {
-   "q": "Do I need approval for a new paint colour?",
-   "a": "Not from a historic district commission, since Westborough has no local district on the state inventory. A condominium association may still have colour rules."
+   "q": "Does a colour change need town approval in Westborough?",
+   "a": "No district commission reviews it, because the town has no local historic district on the state list. A condo or homeowners association may still set rules for its buildings."
   },
   {
-   "q": "Should rotten trim be replaced before painting?",
-   "a": "Yes. Paint over soft wood fails within a season or two. The estimate should list repairs separately from the painting."
+   "q": "Is rotted trim fixed first or painted over?",
+   "a": "Fixed first. A coating laid on punky wood starts peeling quickly, so carpentry belongs on its own line of the estimate, apart from the painting."
   },
   {
-   "q": "Is primer needed on every surface?",
-   "a": "On bare wood, new trim and repaired spots, yes. Sound old paint that has been cleaned and sanded may only need the finish coats."
+   "q": "Does every surface get a primer coat?",
+   "a": "Bare wood, new boards and patched areas do. Old paint that is tight, washed and scuff-sanded can often take the finish coats directly."
   }
  ],
- "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; NOAA RCC-ACIS normals 1991-2020; 780 CMR."
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; NOAA RCC-ACIS 1991-2020."
 }

@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "devens",
+ "meta": "Bathroom remodeling in Devens, MA: small pre-war baths, fan ducts that reach outdoors without marking a historic facade, pipes on cold walls.",
+ "answer": "Waterfront Construction takes on bath projects in Devens, from compact baths in pre-war houses to second baths in homes built in the last decade. Plumbing permits here come from the Devens Enterprise Commission. Planning, materials and the build sequence are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms and old drains",
+   "paragraphs": [
+    "A bath of the 1940s or earlier may well be laid out around a cast-iron tub, a pedestal sink and a toilet on a fixed drain, in a room barely wider than the tub is long. Retiling or replacing fixtures in place needs no building permit. Shifting the toilet flange even a foot, or trading the tub for a shower stall over a new drain, is plumbing work, and the plumber files for it with the commission.",
+    "Check the framing below before settling on a layout. In older framing the joists under a toilet are sometimes notched deep for the original drain, and a curbless shower that needs a recessed floor may mean sistering or reframing those joists. The estimate should say whether the subfloor comes out, how far, and what happens if the joists need work.",
+    "Tearing out old painted plaster counts toward the state lead threshold for that room when the house predates 1978; past 6 square feet, lead-safe methods apply."
+   ]
+  },
+  {
+   "heading": "Fans, ducts and a protected wall",
+   "paragraphs": [
+    "Code sends the exhaust fan's air all the way outside; dumping it in the attic or a soffit fails inspection. In most towns that means a wall cap or a roof jack wherever it is shortest. On Elm, Walnut, Auman or Bates Streets, a new cap on a street-facing wall is an exterior change, and the commission's standard for those houses is that they keep their appearance. Plan the duct toward the rear slope of the roof or a back wall, and insulate it through any cold attic so it does not drip.",
+    "Outlets near the sink must be GFCI protected, and on a circuit from the 1940s that can mean pulling a new line from the panel."
+   ]
+  },
+  {
+   "heading": "Cold nights and wet walls",
+   "paragraphs": [
+    "Devens sees about 5 nights a year at or below zero. A supply line in an outside wall of an old, lightly insulated house is the pipe that freezes. With the wall stripped, reroute those lines to an interior partition or insulate behind them, never between the pipe and the warm room.",
+    "Behind tile, the shower walls need a continuous waterproof layer, sheet or liquid, lapped into the pan and over the curb, with the valve and niche sealed. Find out which membrane goes in and whether the pan gets a flood test before tiling starts. Office details are on our [Devens page](/service-areas/devens)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have built",
+  "text": "Our gallery of bath work gathers photos from several jobs with tile shower enclosures and frameless glass, including corner neo-angle units. It lists no towns and does not include a Devens historic house."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the old cast-iron tub?",
+   "a": "Frequently. Reglazing it where it sits spares everyone the job of hauling several hundred pounds of iron down a narrow stair."
+  },
+  {
+   "q": "Who inspects the plumbing in Devens?",
+   "a": "The Devens Enterprise Commission issues plumbing permits and handles the inspections for them."
+  },
+  {
+   "q": "Does the association need to approve a bathroom remodel?",
+   "a": "Tile and fixtures inside the room rarely concern it. A fan cap or roof jack on the outside might, so check with the property manager before the duct route is set."
+  }
+ ],
+ "sources": "Devens Enterprise Commission site and homeowner FAQ, read 2026-12-23; NOAA RCC-ACIS 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

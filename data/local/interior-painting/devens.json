@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "devens",
+ "meta": "Interior painting in Devens, MA: lead rules room by room in pre-war houses, rented units, plaster repair, and painting around a household.",
+ "answer": "Inside Devens homes, Waterfront Construction handles wall, ceiling and trim painting, where more than half the houses predate 1960 and about one in five occupied homes is rented. Both facts change how a room is prepared and scheduled. Products and prep in general are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "The Census places 53% of homes in Devens before 1960, when lead paint was still common on interior trim, doors and window parts. Massachusetts measures the lead threshold room by room. Once prep on a pre-1978 house breaks up over 6 square feet of old paint inside any single room, the state's lead-safe methods govern that job.",
+    "That limit arrives fast: scrape the stools and aprons on a pair of windows, ease a sticking door, and you may be over it. Before the estimate, ask whether the trim has been tested, or have a test done, and price the rooms accordingly: sheeting taped down across floors and furnishings, doorways sealed, wet scraping, dust cleanup with a HEPA vacuum, and a cleaning check before the room is used again.",
+    "Painting over intact old paint without sanding it does not disturb it, and is often the right choice for walls that are sound."
+   ]
+  },
+  {
+   "heading": "Plaster walls",
+   "paragraphs": [
+    "Older houses here have plaster, and plaster tells you what it needs. Hairline cracks get taped with mesh and skimmed; a bulge means the keys behind it have let go from the lath, and that section needs screws with plaster washers or replacement before it is painted. Paint alone over a loose section just shows the crack again by spring.",
+    "New drywall patches in an old plaster wall should be skimmed to the same texture and primed separately, or they show through the finish as flat spots."
+   ]
+  },
+  {
+   "heading": "Rented homes and occupied rooms",
+   "paragraphs": [
+    "Owners occupy 79% of homes in Devens and renters 21%. When a unit is rented, the owner and the tenant both have a stake in the schedule: which rooms are emptied each day, where furniture goes, and how long a freshly painted room has to stay closed. In a pre-1978 rental, the owner should keep written records of any lead-safe work done, room by room.",
+    "For a family living in the house, painting two or three rooms at a time and keeping bedrooms for last keeps the home usable. Office details for the commission, which handles any permits that come with larger work, are on our [Devens page](/service-areas/devens)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Will the commission want a permit for repainting rooms?",
+   "a": "Paint alone is exempt from building permits in Massachusetts. Pair it with something bigger, a wall coming out for example, and that part goes to the commission."
+  },
+  {
+   "q": "Do I need to test for lead before painting a bedroom?",
+   "a": "If the house was built before 1978 and the trim will be scraped or sanded, testing tells you whether lead-safe practices apply."
+  },
+  {
+   "q": "Can tenants stay home while a unit is painted?",
+   "a": "In most cases. Work moves through the unit a few rooms at once, and each one is sealed while in progress and cleaned before anyone uses it again."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Devens CDP (B25034, B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

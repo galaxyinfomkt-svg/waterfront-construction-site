@@ -6,7 +6,7 @@
 
 A page passes only if:
   - it has every field; 2-4 sections; exactly 3 questions; meta <= 155 characters;
-  - body length: service page 380-540 words, hub 420-650 words;
+  - body length: service page 380-700 words, hub 420-900 words (new pages: 450-700 and 600-900);
   - every NUMBER is in that town's fact sheet (data/facts/<town>.json), in the shared list of
     data/facts/_services.json, or declared in "derived" as a sum/difference of allowed numbers;
   - no unconfirmed claim (price, duration, warranty years, job counts, credentials, testimonials as
@@ -24,7 +24,7 @@ LOCAL = os.path.join(ROOT, "data", "local")
 FACTS = os.path.join(ROOT, "data", "facts")
 SERVICES = ["siding", "window-replacement", "door-installation", "decks", "exterior-painting", "kitchen-remodeling",
             "bathroom-remodeling", "home-additions", "home-remodeling", "interior-painting"]
-LIMITS = {"service": (380, 540), "hub": (420, 650)}
+LIMITS = {"service": (380, 700), "hub": (420, 900)}  # Fase 2 (23/12/2026): new pages aim at 450-700 and 600-900
 MAX_META = 155
 
 SVC = json.load(open(os.path.join(FACTS, "_services.json"), encoding="utf-8"))
@@ -64,7 +64,7 @@ AMBIGUOUS = {"Reading", "Salem", "Hudson", "Bedford", "Concord", "Lincoln", "Har
 
 
 LINK = re.compile(r"\[([^\]]+)\]\((/[^)\s]*)\)")
-LINK_OK = re.compile(r"^/(services/[a-z-]+(/[a-z0-9-]+)?|service-areas/[a-z0-9-]+|projects(/[a-z0-9-]+)?|blog/[a-z0-9-]+|reviews|contact|about)$")
+LINK_OK = re.compile(r"^/(services/[a-z-]+(/[a-z0-9-]+)?|service-areas/[a-z0-9-]+|projects(/[a-z0-9-]+)?|blog/[a-z0-9-]+|gallery|reviews|contact|about)$")
 
 
 def raw_parts(p):

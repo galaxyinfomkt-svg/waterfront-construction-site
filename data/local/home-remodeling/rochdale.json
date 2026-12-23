@@ -1,0 +1,52 @@
+{
+ "service": "home-remodeling",
+ "town": "rochdale",
+ "meta": "Home remodeling in Rochdale, MA: bearing walls, two- to four-unit buildings, basement bedrooms and egress, and permits filed in Leicester.",
+ "answer": "Rochdale counts 119 homes in two- to four-unit buildings, 11% of the total, alongside single-family houses whose floor plans date from years of closed kitchens and formal dining rooms. We rework layouts in both kinds of building, and the scope of a whole-house project is described under [home remodeling](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Before a wall comes out",
+   "paragraphs": [
+    "Learn what the partition supports. Joists crossing over the top of a wall usually mean it carries weight, and the spine wall of a ranch nearly always does. Taking out a structural partition calls for an engineered beam, posts that bring the load down to footings strong enough for it, and a permit from the building office.",
+    "Whatever runs inside it, heating ducts, drain vents, cable, must find a new path, and that detour can cost more than the beam. Ask the estimate to price it separately."
+   ]
+  },
+  {
+   "heading": "Two-, three- and four-unit houses",
+   "paragraphs": [
+    "Of those 119 homes, 61 are in two-unit buildings and 58 in three- or four-unit ones. Work in those buildings carries code items a one-family house skips: a fire-rated separation between the units, a separate way out for each unit, and smoke alarms that may need to be interconnected once walls are open. Working in one unit while the other is occupied means dust walls and planned shutoffs for any shared water or heat.",
+    "Massachusetts home-improvement registration covers owner-occupied buildings of up to four units; ours is #196540. On a pre-1978 building, partial demolition of painted walls is lead-safe work."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "A cellar becomes living space only after its water problems are solved: grading, gutters, any seepage at the joints. Then come insulation suited to below-grade walls and a vapor plan. A bedroom down there must have a rescue opening sized under IRC R310, which usually means cutting the foundation for an egress window and a well outside it.",
+    "Pipes, gas and circuits that are added or relocated go through each licensed trade's own permit, while the layout itself rides on a building permit. In Rochdale all of them are filed with Leicester; see our [Rochdale page](/service-areas/rochdale)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Related photos",
+  "text": "The nearest exterior remodel we documented is in Lynnfield, some 50 miles off: an addition, new siding and windows, a porch. There is no interior floor-plan work in those photos."
+ },
+ "faqs": [
+  {
+   "q": "Will the town want plans?",
+   "a": "For a structural wall or a change of use, expect Leicester to ask for drawings, and often an engineer's beam calculation. A cosmetic remodel usually does not."
+  },
+  {
+   "q": "Can we live in the house during the work?",
+   "a": "Often, when the job moves one floor at a time behind plastic walls and one bathroom stays in service."
+  },
+  {
+   "q": "Can a two-family become a single-family?",
+   "a": "It is a change of use under zoning and the building code, so it starts with a conversation at the Leicester building office before any design."
+  }
+ ],
+ "sources": "ACS B25024, ZCTA 01542; IRC R310; M.G.L. c.142A; 454 CMR 22.00.",
+ "derived": {
+  "119": "61+58"
+ }
+}

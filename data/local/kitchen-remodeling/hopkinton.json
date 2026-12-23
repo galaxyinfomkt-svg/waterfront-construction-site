@@ -1,49 +1,50 @@
 {
  "service": "kitchen-remodeling",
  "town": "hopkinton",
- "meta": "Kitchen remodeling in Hopkinton, MA homes from the 1980s and 1990s: opening the layout, gas and electrical permits, and the trades involved.",
- "answer": "Hopkinton's middle home was built in 1990, and 32% of the town's houses date from the 1980s or 1990s, so a kitchen here may still be on its original cabinets. Waterfront Construction remodels kitchens in town from Northborough, 9 miles away, and the [kitchen remodeling page](/services/kitchen-remodeling) explains how a project is scoped.",
+ "meta": "Hopkinton, MA kitchen remodeling for 1980s and 1990s homes: opening a closed layout, bearing walls, gas, plumbing and wiring permits, ducted hoods.",
+ "answer": "The typical Hopkinton house was built in 1990, and 32% of homes in town date from the 1980s or 1990s, so many kitchens here still have their first cabinets and layout. Waterfront Construction remodels kitchens in Hopkinton, 9 miles southeast of our Northborough shop. How a kitchen job is scoped and sequenced is explained on the [kitchen remodeling service page](/services/kitchen-remodeling).",
  "sections": [
   {
-   "heading": "A kitchen from 1990",
+   "heading": "The layout a 1990 kitchen started with",
    "paragraphs": [
-    "Kitchens of that era were laid out around a closed dining room, a peninsula and one overhead light. Opening the plan usually means removing a wall, and in a two-story colonial the first question is whether that wall carries the floor above. If it does, a beam sized by a designer or engineer replaces it under a building permit. New cabinets, counters and flooring on their own need no building permit."
+    "Kitchens from those two decades were usually planned around a separate dining room, a peninsula with a few stools and a single ceiling fixture. Making the space open almost always means taking out a wall. In a two-story colonial the first thing to settle is whether that wall holds up the floor above. If it does, a beam sized by an engineer or designer takes its place, and the change goes through a building permit. Swapping cabinets, counters and flooring alone needs no building permit."
    ]
   },
   {
-   "heading": "Gas, circuits and the trades",
+   "heading": "Gas lines, circuits and who signs off",
    "paragraphs": [
-    "Gas is the most common heating fuel in town, at 54% of homes, and a range that runs on it cannot move without a gas fitter's permit. Shifting the sink takes a plumber's permit, and new counter circuits, an induction cooktop or under-cabinet lights need an electrician's. Hopkinton keeps its building, wiring and plumbing inspectors in one department, described on the [Hopkinton page](/service-areas/hopkinton)."
+    "Gas heats 54% of Hopkinton homes, and plenty of kitchens cook with it too. Moving a gas range calls for a gas fitter and a gas permit; moving the sink calls for a plumber and a plumbing permit; new counter circuits, an induction cooktop or under-cabinet lighting need an electrician and a wiring permit.",
+    "The town folds its building, wiring and plumbing inspectors into one Department of Municipal Inspections, so the inspections a kitchen needs are handled through a single process. Our [Hopkinton service area page](/service-areas/hopkinton) has more on the town's offices."
    ]
   },
   {
-   "heading": "Behind the walls",
+   "heading": "What sits behind the old cabinets",
    "paragraphs": [
-    "A house from around 1990 has copper or early plastic supply lines and plastic drains, which are simple to extend. Less predictable is the wiring: a kitchen of that age may have fewer counter circuits than the current code expects, so the electrical line on the estimate should say exactly what is added.",
-    "Ventilation is the other gap. A range hood of that era often recirculates through a filter instead of venting outdoors. A ducted hood is worth planning now, before cabinets are hung, and a very powerful one may need a source of makeup air, which affects where the duct runs."
+    "A house from around 1990 normally has copper or early plastic supply pipe and plastic drains, both easy to extend to a new sink location. The wiring is the less predictable part: a kitchen of that vintage may carry fewer small-appliance circuits than today's code calls for, so the electrical line of the estimate should say exactly what is being added.",
+    "Exhaust is the other common gap. Hoods from that time often just filter and recirculate. Planning a ducted hood before the upper cabinets go up puts the duct where it belongs, and a high-output hood may need a makeup air supply, which in turn affects the duct route and the cabinet layout."
    ]
   }
  ],
  "job": {
   "projectId": "kitchen-remodel-mansfield-ma",
   "heading": "Our kitchen case study",
-  "text": "Our kitchen photos come from Mansfield, about 21 miles southeast of Hopkinton: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants over it and a gray tile backsplash."
+  "text": "Our documented kitchen is in Mansfield, about 21 miles southeast of Hopkinton: white shaker cabinetry, a dark veined island with a waterfall end, three glass pendants above it and gray tile on the backsplash."
  },
  "faqs": [
   {
-   "q": "Can we live at home during the remodel?",
-   "a": "Yes, most families do. Set up a temporary kitchen with the fridge and a microwave in another room."
+   "q": "Can we stay in the house while the kitchen is redone?",
+   "a": "Many families do. A temporary kitchen in another room, with the refrigerator, a microwave and a hot plate, makes it workable."
   },
   {
-   "q": "Do I need an architect?",
-   "a": "Not for a cabinet and counter refresh. If walls or beams move, a drawing is needed for the permit."
+   "q": "Is an architect required?",
+   "a": "Not for new cabinets and counters. Once a wall or beam moves, the permit needs a drawing."
   },
   {
-   "q": "What does an itemized estimate list?",
-   "a": "Each trade and material as its own line: demolition, cabinets, counters, plumbing, electrical, flooring and finish carpentry."
+   "q": "What should an itemized kitchen estimate show?",
+   "a": "Every trade and material on its own line: demolition, cabinetry, counters, plumbing, electrical, flooring and finish carpentry."
   }
  ],
- "sources": "Census ACS 2020-24 (B25034, B25035, B25040); MA building, plumbing and gas codes.",
+ "sources": "Census ACS 2020-2024 (B25034, B25035, B25040); MA building, plumbing and gas codes; Hopkinton bylaws.",
  "derived": {
   "32": "14+18"
  }

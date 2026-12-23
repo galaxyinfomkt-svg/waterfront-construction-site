@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "devens",
+ "meta": "Devens, MA: permits from the Devens Enterprise Commission at 33 Andrews Parkway, association sign-off first, a historic district. Work from Northborough.",
+ "answer": "Devens, MA is the old Fort Devens, about 16 miles north of the Northborough office where Waterfront Construction is based. It has no town hall of its own: building permits come from the Devens Enterprise Commission, not from Ayer, Harvard or Shirley, and most houses also answer to a homeowners or condominium association before any paperwork is filed.",
+ "sections": [
+  {
+   "heading": "One commission instead of a town hall",
+   "paragraphs": [
+    "When the Army left, the land was handed to a state-created regional enterprise zone. The Devens Enterprise Commission at 33 Andrews Parkway does the work a building department, a zoning board, a historic district commission and a conservation commission would do in a normal town, and in some cases it sits as the board of health too. Its office lists public hours of roughly 8:30am to 4:30pm on weekdays and the phone number (978) 772-8831.",
+    "Applications go in through the commission's OpenGov portal. Staff say plainly that they would rather meet a homeowner before a project than after, and that is good advice: in Devens the order of approvals matters as much as the drawings. Roads, water, sewer and other public works belong to MassDevelopment, a separate agency, so a question about a curb cut or a utility connection goes there rather than to the permit counter.",
+    "Because the commission writes and applies its own rules and regulations for the whole area, a setback, fence height or accessory-apartment limit that holds in Ayer or Shirley tells you nothing about a lot on the Devens side of the line."
+   ]
+  },
+  {
+   "heading": "The association comes before the permit",
+   "paragraphs": [
+    "Most homes here belong to the Devens Homeowners Association or one of the condominium associations. The commission's own pages say an addition, fence, pool or shed has to be approved by the association before the permit is issued, using the association's referral form. The association enforces its own bylaws, and the commission does not.",
+    "For an owner that means two sets of rules and two sign-offs. A written estimate for work in Devens should say which approvals the job needs, who files each form and what drawings or product sheets each reviewer expects to see, so nothing is ordered before the paperwork clears."
+   ]
+  },
+  {
+   "heading": "Three protected streets and a lot of new houses",
+   "paragraphs": [
+    "The Census draws Devens as a census-designated place with only 273 homes, so its figures carry wide margins. Even so, the shape is clear. About 39% of the homes predate 1940 and another 11% went up in the 1940s: housing from the years when the fort was active. Then very little was built for half a century, until 23% arrived in the 2010s and 19% since 2020.",
+    "The older group sits mostly inside the Devens Historic District, which the commission splits into three Architectural Protection Districts: Elm and Walnut Streets, Auman Street and Bates Street. There, most exterior alterations go to the Massachusetts Historical Commission on a Project Notification Form before the local permit, and a replacement part is expected to copy the original in size, profile and material. Ordinary upkeep such as repainting trim, new roofing or gutter repair can be cleared by commission staff without the state review, as long as it matches what is there.",
+    "Owners live in 79% of the occupied homes and rent in 21%. The Census puts the median home value at $556,800."
+   ]
+  },
+  {
+   "heading": "Before anyone digs",
+   "paragraphs": [
+    "Devens has a soil management policy, a result of decades of military use. The commission asks to be consulted before excavation, Dig Safe has to be called as anywhere else, and lots in the Grant Road housing area come with a separate brochure on the ground's former use. Footings, trenches for a new drain line and foundation work all count. Each service page for Devens explains where these rules touch that particular job."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest documented work",
+  "text": "No Devens job is in our gallery yet. The Needham porch addition, 27 miles southeast, is documented from excavation through framing and shows how we record a project step by step; it does not show historic-district review or a Devens permit."
+ },
+ "faqs": [
+  {
+   "q": "My mailing address says Ayer. Do I still file with the Devens commission?",
+   "a": "If the property is inside the Devens boundary, yes: the Devens Enterprise Commission issues the building, plumbing, gas and electrical permits there. A quick call to its office settles any doubt about a lot near the line."
+  },
+  {
+   "q": "How far is Devens from your office?",
+   "a": "About 16 miles north of 44 Bearfoot Road in Northborough. Ayer and Shirley each touch it about 2 miles away, and Harvard is roughly 3 miles southeast."
+  },
+  {
+   "q": "Is Waterfront Construction registered with the state?",
+   "a": "Yes, under Massachusetts Home Improvement Contractor registration #196540, which runs through 2028 and can be checked on the state's public lookup."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Devens CDP (B25034, B25003, B25035); Devens Enterprise Commission site and homeowner FAQ, read 2026-12-23; devenscommunity.com permits page.",
+ "derived": {}
+}

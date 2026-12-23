@@ -1,0 +1,52 @@
+{
+ "service": "decks",
+ "town": "whitinsville",
+ "meta": "Decks in Whitinsville, MA: 135 frost nights a year, footings below the freeze line, ledgers on old sills, and Mumford River wetland review.",
+ "answer": "NOAA normals give Whitinsville about 135 nights a year at or below freezing, and the soil under a deck heaves with every one of those cycles. Waterfront Construction builds decks here with the footings and the house connection planned first; boards and railings are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Freeze, thaw and the footings",
+   "paragraphs": [
+    "The count of frost nights runs from about 115 in a mild winter to 156 in a hard one, at an elevation near 321 feet. Around 28 days in a typical year the air stays below freezing all day, and about 4 nights drop to zero Fahrenheit or lower. Wet soil that freezes expands and lifts whatever is set in it, then lets it down unevenly in spring.",
+    "A post on a surface block or a shallow pier is what moves. Each footing should reach below the local frost depth and sit on undisturbed soil, and the building inspector checks the holes before concrete goes in. Ask the estimate for the pier diameter, the depth, and whether a bell or wide footing pad sits at the bottom, since a narrow tube in clay can be gripped and pulled up by frost along its sides.",
+    "Posts belong in galvanized or coated bases above the concrete, so the end grain never sits in a puddle."
+   ]
+  },
+  {
+   "heading": "Fastening to an old house",
+   "paragraphs": [
+    "On a house from the mill years, the band of wall where a ledger would go may be a sill and rim that have already taken a century of weather. Before bolting a new deck to it, open the siding there and look at the wood. If the rim is soft or the framing is irregular, a freestanding deck with its own row of posts along the house is the safer design.",
+    "Where the ledger does go on, it should be fastened with through-bolts or structural screws into solid framing, never nailed through siding, and capped with flashing that tucks behind the wall's water barrier. Spacers or a drainage gap behind the board keep it from staying wet.",
+    "On a two-family or a row house, the deck may cross or approach a lot line. Check the setbacks and who owns the strip of yard before the layout is drawn."
+   ]
+  },
+  {
+   "heading": "Near the river, and the permit",
+   "paragraphs": [
+    "Whitinsville sits along the Mumford River. Any part of a yard within 100 feet of a wetland or riverbank can bring the Conservation Commission into the project before construction, under the state wetlands rules, so mark the distance on the site plan early.",
+    "An attached deck needs a building permit. The Northbridge office that issues it for Whitinsville addresses is on our [Whitinsville page](/service-areas/whitinsville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built and photographed",
+  "text": "Our most complete deck record is a pool deck in Salem, NH, about 52 miles northeast: pressure-treated framing, gray decking with a picture-frame border, white rails with black balusters, and stairs at both ends. It shows a finished deck in another state; it does not show footings dug in Whitinsville soil."
+ },
+ "faqs": [
+  {
+   "q": "Should my deck be freestanding instead of attached?",
+   "a": "If the rim or sill where the ledger would go is soft or uneven, a freestanding frame avoids relying on it."
+  },
+  {
+   "q": "How close to the river can I build?",
+   "a": "Within 100 feet of a wetland or bank, ask the Conservation Commission first; it may need to review the plan."
+  },
+  {
+   "q": "Why do old deck stairs pull away from the deck?",
+   "a": "Frost lifts footings unevenly. Stair stringers on a shallow pad move differently from deep posts."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; USGS elevation; 310 CMR 10.02.",
+ "derived": {}
+}

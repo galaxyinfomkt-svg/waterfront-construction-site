@@ -1,43 +1,49 @@
 {
  "service": "door-installation",
  "town": "ashland",
- "meta": "Door installation in Ashland, MA: townhouse entries, patio sliders, sills and thresholds, weather-side doors and the permit question.",
- "answer": "Front, back and patio doors in Ashland are installed by Waterfront Construction, based 10 miles away in Northborough. Ashland has 1,204 attached homes such as townhouses, and their doors often open onto shared walks or small decks where the sill detail matters most. Door styles are covered on our [door installation page](/services/door-installation).",
+ "meta": "Ashland, MA door installation: entries for 1,204 attached homes, patio sliders, sill pans, threshold height, wind exposure and OpenGov permits.",
+ "answer": "Waterfront Construction replaces entry, back and patio doors in Ashland from its shop in Northborough, 10 miles to the northwest. With 1,204 attached homes in town, many Ashland doors open onto a shared walk or a small rear deck, so the sill and the landing get as much attention as the slab. Door types and hardware choices are listed on the [door installation service page](/services/door-installation).",
  "sections": [
   {
-   "heading": "Townhouse and attached entries",
+   "heading": "Attached units and association rules",
    "paragraphs": [
-    "Next to 4,500 detached houses, the Census counts 1,204 single-family attached units in Ashland, about one home in seven. An attached unit usually has a front entry and a slider at the back, both set in walls the association may control. Check the master deed before choosing a colour, glass pattern or swing; some associations keep a list of approved models.",
-    "Where the door opens onto a concrete stoop or landing, the threshold height has to clear the step below and still let a storm door close. A sill pan under the door, sloped to the outside, keeps water off the subfloor."
+    "Ashland's housing total from the Census is 8,094 homes: 4,500 detached houses and 1,204 single-family attached units, roughly one home in seven. Those attached units tend to share a front elevation with the neighbours, so a replacement entry is part of a row that the condo or homeowners association looks after. Before anyone orders a slab, pull the master deed and the rules: many associations fix the paint colour, the lite pattern in the glass and even which way the door swings, and some keep a short list of models already approved.",
+    "The landing matters as much as the door. A concrete stoop poured years ago may have settled, and the new threshold has to sit high enough to clear it while a full-view storm unit, if the association allows one, still latches. Under the sill, a formed pan that drains to the outside face keeps meltwater from wicking into the subfloor and rim joist, which is where a leaking townhouse entry usually does its damage."
    ]
   },
   {
-   "heading": "The weather side",
+   "heading": "Wind, rain and the exposed elevation",
    "paragraphs": [
-    "A door facing northwest takes driven rain and snow on winter winds; one facing south takes the sun. An overhang, a storm door, or a fiberglass slab rather than wood helps the exposed one last. Sliding patio doors fail first at the bottom track, where water sits, and replacing one is a chance to check the deck framing below.",
-    "Hardware counts as well: a multipoint lock on a tall door keeps the slab from bowing in winter, and an adjustable threshold lets the seal be tuned as the house moves.",
-    "Whether swapping an exterior door needs a permit is the building official's call; the state list says it may. Ask Ashland's Inspection Services, reachable through our [Ashland page](/service-areas/ashland). In a pre-1978 house, lead-safe rules reach door work only above the painted-area limits."
+    "The building code sets Ashland's design wind speed at 119 mph, and the town averages about 48 inches of rain and melted snow a year. An entry on the windward side sees that water pushed sideways against the weatherstrip. A deeper overhang, a fiberglass slab in place of wood, and a sweep that meets the sill tightly all help; a door facing south bakes instead, and a dark finish there can move enough to bind.",
+    "Rear sliders are the weak point on many decks: the lower track holds water, the rollers wear and the sill rots from underneath. When a slider comes out, the framing of the deck or landing beneath it is open for a look, which is the right moment to see whether the ledger and joists near the door are sound.",
+    "Hardware deserves a line on the estimate too. On a tall or wide door a multipoint lock pulls the slab tight at three spots so it stays flat through a cold winter, and an adjustable sill lets the seal be reset as the frame settles."
+   ]
+  },
+  {
+   "heading": "Permits and old paint around the casing",
+   "paragraphs": [
+    "The state permit table leaves a straight swap to the local building official, while widening or moving the opening plainly needs review. In Ashland that office is Inspection Services on the second floor of Town Hall, which now takes every application through its OpenGov portal; our [Ashland service area page](/service-areas/ashland) has the town details. If the house predates 1978, disturbing old paint around the casing brings in lead-safe work practices once the job passes the small-area thresholds, which the service page explains."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-exterior-lynnfield-ma",
-  "heading": "Door work on record",
-  "text": "Our door work appears in the Lynnfield exterior remodel, about 29 miles northeast, where the openings were reworked along with new siding, windows and a front porch."
+  "heading": "Where our door work can be seen",
+  "text": "The documented example is the Lynnfield addition and exterior remodel, 29 miles northeast of Ashland, where openings were framed and trimmed alongside fresh siding, windows and a front porch. It shows the outside of that work, not a townhouse entry swap."
  },
  "faqs": [
   {
-   "q": "Does a new front door need a permit in Ashland?",
-   "a": "It depends on the job, and Ashland's building office decides. Changing the size of the opening is the clearest case for one."
+   "q": "Will Ashland require a permit for my new front door?",
+   "a": "For a like-for-like swap the building official decides, so ask Inspection Services through OpenGov before work starts. Resizing the opening or changing the header is the case that clearly calls for one."
   },
   {
-   "q": "Can a slider be swapped for a hinged patio door?",
-   "a": "Usually, if the opening is resized and the header checked. A hinged door also needs swing room on the deck or inside."
+   "q": "Is it possible to turn a slider into a hinged patio door?",
+   "a": "In most frames, yes, once the rough opening is adjusted and the header confirmed. Plan for the swing: an outswing door needs clear deck space, an inswing one needs room inside."
   },
   {
-   "q": "Fiberglass or steel for a townhouse entry?",
-   "a": "Both work. Fiberglass resists dents and rot; steel is cheaper to paint. The association may limit the look."
+   "q": "Fiberglass or steel on an attached unit?",
+   "a": "Fiberglass shrugs off dents and does not rot at the bottom rail; steel is the lower-cost slab and takes paint well. The association's look rules may settle it."
   }
  ],
- "sources": "ACS 2020-24 (B25024); 454 CMR 22.00; MA building code permit table; Ashland Inspection Services, 2026-12-10."
+ "sources": "Census ACS 2020-2024 table B25024; 780 CMR wind table; NOAA 1991-2020 normals; 454 CMR 22.00; Ashland Inspection Services page, checked 2026-12-10."
 }

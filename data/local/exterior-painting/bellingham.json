@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "bellingham",
+ "meta": "Exterior painting in Bellingham, MA: 124 buildings on the state inventory back to 1702, scraping old layers, wet sills, and lead-safe prep outside.",
+ "answer": "Waterfront Construction repaints Bellingham exteriors: clapboard, trim, porches and doors. On a house that carries decades of coats, what happens before the brush comes out, the scraping, the adhesion check and the priming, decides whether the job holds up. Our full method sits on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "A short list of very old houses",
+   "paragraphs": [
+    "Bellingham has 124 entries in the Massachusetts Historical Commission's MACRIS inventory. Fifteen of them predate 1800, 73 come from the nineteenth century and 30 from the first half of the twentieth century; the earliest carries a date of 1702. By style, the commission records Colonial Revival 23 times, Greek Revival 17 times and Federal 11 times, with Queen Anne and Italianate further down.",
+    "For a painter that list means specific trim. Federal fanlights and thin muntins, Greek Revival pilasters and deep frieze boards, and Colonial Revival porch columns all have sharp profiles. A rotary sander rounds them in seconds, so detail work gets a carbide scraper and a sanding block, and soft spots get consolidant and filler shaped to the original line before primer."
+   ]
+  },
+  {
+   "heading": "Testing the old coating first",
+   "paragraphs": [
+    "Before pricing, a few minutes with a utility knife and tape tell a lot. Score a small cross-hatch in the paint, press tape over it and pull. If whole flakes lift to bare wood, the bottom layers have lost their grip, and adding another coat only adds weight to a failing stack. That wall needs scraping back to a sound base or, on bad sections, stripping.",
+    "Water is the other half of the diagnosis. The town averages about 50 inches of precipitation a year, rain plus melted snow, and coatings fail first wherever it sits: window sill noses, the drip edge of each clapboard course, the upper face of water tables and the band under a leaking gutter. Blistering across a whole wall, rather than at the edges, often means vapor pushing out from a kitchen or bath behind it, and that source has to be found before repainting.",
+    "Replacement clapboards and trim should be primed on all six sides before they go up, end cuts included, so moisture cannot wick in from the back. The written bid should name the primer, the count of topcoats and every board slated for replacement instead of paint."
+   ]
+  },
+  {
+   "heading": "Lead and the permit question",
+   "paragraphs": [
+    "No building permit is involved in repainting. Lead is the real rule: on a pre-1978 home, once paid scraping or sanding outside disturbs over 20 sq ft of old paint in all, Massachusetts requires lead-safe methods, so no torch, no heat gun run hot enough to burn, and no power sanding unless the tool is shrouded and vacuumed. Ask how chips will be caught and bagged. Bellingham has no local historic district on the state list, so no commission votes on your color; more local notes are on our [Bellingham page](/service-areas/bellingham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What temperatures does exterior paint need?",
+   "a": "Each product label gives a minimum for the surface and the air, and it has to hold overnight while the film cures. Cold fall nights are what usually end the season."
+  },
+  {
+   "q": "Fix or replace a rotted sill nose?",
+   "a": "Shallow decay can be dug out, hardened with consolidant and rebuilt with epoxy filler. If an awl sinks deep along the piece, a new length of wood is the lasting repair."
+  },
+  {
+   "q": "Does a darker color change anything?",
+   "a": "Yes. Dark paint in direct sun gets much hotter, so old boards swell and shrink more and the coating is stressed harder. It is worth weighing on the south and west walls."
+  }
+ ],
+ "sources": "MHC MACRIS records via MassGIS; NOAA RCC-ACIS normals; 454 CMR 22.00."
+}

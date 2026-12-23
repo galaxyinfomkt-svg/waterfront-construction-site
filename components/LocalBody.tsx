@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import FormBand from "@/components/FormBand";
-import CtaRow from "@/components/CtaRow";
 import LocalText from "@/components/LocalText";
 import { PlusIcon } from "@/components/chrome-icons";
 import { getProject } from "@/lib/projects";
@@ -47,12 +46,11 @@ export default function LocalBody({ page, navs, lead }: { page: LocalPage; navs:
                 </div>
               </div>
             )}
-            <CtaRow className="mt-10" />
           </div>
         </div>
       </section>
 
-      <FormBand doc />
+      <FormBand doc short />
 
       <section className="section-doc bg-paper">
         <div className="container-x">

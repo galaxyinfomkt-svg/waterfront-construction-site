@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "rochdale",
+ "meta": "Interior painting in Rochdale, MA: plaster and old enamel in pre-1960 homes, the per-room lead threshold, and rentals between tenants.",
+ "answer": "In Rochdale 44% of homes were built before 1960 and 15% are rented, two facts that shape an interior paint job more than the color does. We repaint walls, ceilings, doors and trim inside village houses and apartments; the steps and finishes are set out under [interior painting](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old walls, old coats",
+   "paragraphs": [
+    "A house that old was finished in plaster over wood or gypsum lath, not in sheetrock. The surface holds paint nicely, yet it splits along each strip of lath and in the corners. Each split should be raked open, covered with fiberglass mesh and filled with a hardening compound; a skim of spackle alone lets it reopen once the furnace starts cycling.",
+    "Wallpaper that was painted over decades ago tends to lift and bubble under a fresh water-based coat, so try one small square first. Doors, casings and baseboards glossed in old oil enamel need a bonding primer underneath anything new, or the latex peels off them in sheets.",
+    "Ceilings in those rooms often carry stains from an old roof or radiator leak. A shellac or oil-based stain blocker seals them; ordinary wall paint lets the brown ring bleed back through. Find out first whether the leak itself was ever fixed, since a damp spot will stain the new coat too."
+   ]
+  },
+  {
+   "heading": "Lead, counted room by room",
+   "paragraphs": [
+    "Massachusetts measures interior lead work per room. On a pre-1978 house, if a paid job disturbs over 6 square feet of painted surface in any one room, the lead-safe practices apply to it. Scraping a sill, sanding a door edge and patching around casings add up fast. Under those rules the room is closed off with plastic, sanding is done by hand with water mist or with a sander tied to a HEPA vacuum, and the cleanup is verified before anyone moves back in."
+   ]
+  },
+  {
+   "heading": "Rentals and lived-in rooms",
+   "paragraphs": [
+    "With 15% of homes rented, plenty of interior work happens between tenants. For a turnover, the order runs patching, stain sealer, ceilings, walls, then trim, and the estimate should list each room so the owner knows exactly what was covered.",
+    "When people are living in the house, ask how furniture will be shifted and covered, which rooms stay usable each day, and when the fresh paint can safely be scrubbed. Paint jobs need no building permit; what Leicester does want for other projects is on our [Rochdale page](/service-areas/rochdale)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen goes where?",
+   "a": "Dead flat overhead, a low sheen like matte or eggshell on walls, and something glossier on doors and casings, where hands and scuffs land."
+  },
+  {
+   "q": "Can a dark wall go light?",
+   "a": "Yes. Priming in a shade close to the new color means fewer finish coats to bury the old one."
+  },
+  {
+   "q": "What about a tall stairwell?",
+   "a": "That needs planks or a ladder system set safely on the stairs. Ask how it will be secured and how the treads and walls are protected."
+  }
+ ],
+ "sources": "ACS B25034 and B25003, ZCTA 01542; 454 CMR 22.00.",
+ "derived": {}
+}

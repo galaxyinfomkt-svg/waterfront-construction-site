@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "bellingham",
+ "meta": "Kitchen remodeling in Bellingham, MA: 1960s and 1970s kitchens, what sits behind their walls, gas service, and which trades need permits.",
+ "answer": "In Bellingham, Waterfront Construction takes on kitchens of every scope, from a refaced room in the old footprint to a layout drawn from scratch. So much of the town dates from the 1960s and 1970s that the wiring and venting of that era shape most kitchen budgets here. How a remodel runs from design to finish is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Built in the town's busiest decades",
+   "paragraphs": [
+    "The Census dates 20% of Bellingham's homes to the 1960s and 17% to the 1970s, more than any other decades, with another 11% from the 1950s. A kitchen of that age may still run its counters on one or two shared circuits, have a hood that only recirculates, and carry early copper or galvanized supply lines.",
+    "A kitchen built today draws far more power. The dishwasher, disposal, microwave and refrigerator usually get their own circuits, and the counter receptacles are on protected circuits of their own. If the panel is original, expect the electrical part of the estimate to grow, and ask whether the existing service has room for what you plan.",
+    "Behind plaster or early drywall there can be asbestos in old floor tile or its adhesive, and on a house built before 1978, lead in painted trim and window stools. Testing belongs before demolition, not after the floor is already broken up."
+   ]
+  },
+  {
+   "heading": "Gas, induction and the range",
+   "paragraphs": [
+    "Gas in Bellingham is supplied by Eversource (EGMA) or Liberty Utilities depending on the street, and plenty of houses have no gas main in front of them. Before planning a gas range in a house that cooks on electric, call the utility to see whether a main runs in the street; the new pipe to the range is then a licensed gas fitter's job, on that fitter's permit.",
+    "Going the other way, to induction, usually means a heavy new circuit and sometimes a panel or service upgrade. In both cases a hood that vents outdoors, sized to the cooktop, is worth planning in from the start, because the duct route can decide where the range goes."
+   ]
+  },
+  {
+   "heading": "Which parts need a permit",
+   "paragraphs": [
+    "Swapping cabinets, tops, tile and flooring is not building-permit work. Removing or shifting a wall is, and so is enlarging a window or door opening. A relocated sink goes on a plumber's permit; added circuits go on an electrician's. An itemized estimate should show each trade on its own line. Town contacts are on our [Bellingham page](/service-areas/bellingham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we have photographed",
+  "text": "The kitchen in our photos is in Mansfield, roughly 14 miles east: white shaker doors, an island in dark veined stone that drops to the floor at the ends, glass pendants over it and gray tile on the wall. Only the completed room is pictured; the rough-in stage was not photographed."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the layout and replace everything else?",
+   "a": "Yes. Staying in the same footprint is the simplest kitchen job: no drain moves and usually no building permit, though new circuits still need an electrician."
+  },
+  {
+   "q": "Where should the range hood exhaust go?",
+   "a": "To the outside, by the shortest duct run through a wall or roof, with a fan matched to the cooktop. A recirculating unit filters grease yet sends steam and smells back into the kitchen."
+  },
+  {
+   "q": "Flooring first or cabinets first?",
+   "a": "Running the floor under the cabinets uses more material but makes a later layout change easier. Stopping at the toe kick saves material and is common with tile."
+  }
+ ],
+ "sources": "Census table B25034 (2020-2024); MassGIS gas service areas; state lead regulation; state trade permit rules."
+}

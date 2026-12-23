@@ -1,0 +1,51 @@
+{
+ "service": "home-remodeling",
+ "town": "whitinsville",
+ "meta": "Remodeling a Whitinsville, MA house: 49% predate 1960, load paths in mill framing, finishing a basement, and apartments in larger buildings.",
+ "answer": "Nearly half of Whitinsville's housing, 49%, was standing before 1960, which means a layout change here usually starts with finding out what an old wall is holding up. Waterfront Construction reworks single floors and entire houses in the village; how such a project runs from demolition to finish is on our [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Joining rooms in an old plan",
+   "paragraphs": [
+    "Houses built before the 1960s tend to be laid out as separate rooms: a front parlor, a dining room, a kitchen at the back, each with its own door. Taking a wall out to join them is a frequent goal, and step one is finding out whether that partition carries weight. Check the joist direction from below or from the attic: if they run perpendicular to the wall and lap or break over it, the wall carries load.",
+    "A structural wall can still go, but it calls for a beam sized by an engineer or from span tables, posts that carry the load down to a proper footing below, and a permit. A flush beam hidden in the ceiling costs more than a dropped one because the joists have to be hung from it, so ask for both on the estimate.",
+    "Mill-era framing may not match modern lumber sizes. Rough-sawn joists can be fuller than today's boards, and floors that have settled for a century may need shimming or sistering where old and new framing meet."
+   ]
+  },
+  {
+   "heading": "Basements and attics",
+   "paragraphs": [
+    "Turning a basement into living space starts with water. Look for efflorescence on the foundation walls, stains at the floor line and a working sump before a single stud is set. Insulation goes against the foundation with a vapor-tolerant detail, and the floor may need a sleeper system or a dimpled membrane to stay dry.",
+    "Code (IRC R310) requires any bedroom below grade to have an escape opening a person can climb through, so plan on enlarging a window and digging a well outside it. Low ceiling height in an older basement can rule out a bedroom altogether, so measure clear height under the beams and ducts first."
+   ]
+  },
+  {
+   "heading": "Buildings with several units",
+   "paragraphs": [
+    "According to the Census, 324 village homes sit in structures holding five units or more. Remodeling one unit in a building like that touches walls, floors and pipes shared with neighbors, so fire separation between units, sound insulation in the floor and the location of shared shutoffs all need attention, and a condo association may require its own approval first.",
+    "Moving walls calls for a building permit, while pipes, gas lines and circuits that are added or relocated are permitted separately by the licensed trade. Village addresses file all of it with Northbridge; the office is listed on our [Whitinsville page](/service-areas/whitinsville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing we filmed on site",
+  "text": "Videos we shot one winter in Lynnfield, roughly 43 miles away, follow green-paneled walls going up on top of a gray-sided first story while rafters and red roof decking go on. That is new structure tied to an old house; it does not show an interior remodel, and it is not a Whitinsville job."
+ },
+ "faqs": [
+  {
+   "q": "What tells me a wall holds up the house?",
+   "a": "Check which way the joists run above it. If they cross or break over the wall, treat it as bearing until an engineer says otherwise."
+  },
+  {
+   "q": "Can I add a bedroom in my basement?",
+   "a": "Only if it gets a code-sized escape window and has the ceiling height to qualify. Check both first."
+  },
+  {
+   "q": "Do I need my condo association's approval to remodel?",
+   "a": "Often yes, for work that touches shared walls, floors or plumbing. Ask before the permit application."
+  }
+ ],
+ "sources": "ACS year built and structure tables (village CDP); IRC escape-opening section.",
+ "derived": {}
+}

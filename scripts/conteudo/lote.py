@@ -38,7 +38,7 @@ ONE FILE PER PAGE: data/local/<service>/{slug}.json and data/local/_hub/{slug}.j
 Fields: service, town, meta (<=155 chars), answer (2-3 sentences, names the town), sections (2-4 of
 {{heading, paragraphs}}), job ({{projectId, heading, text}} for one case study in "ourDocumentedJobs", saying
 plainly what it does and does not show; or null), faqs (exactly 3), sources, and "derived" for sums
-(e.g. {{"2970": "1620+1350"}}). Service pages 380-540 words, hub 420-650.
+(e.g. {{"2970": "1620+1350"}}). Service pages 450-700 words, hub 600-900 (the lock accepts 380-700 and 420-900).
 Every service page links, inside the text, to [its service page](/services/<service>) and to
 [the city page](/service-areas/{slug}).
 
@@ -91,7 +91,7 @@ def main():
         pages = [k + "/" + slug for k in KINDS if os.path.exists(os.path.join(LOCAL, k, slug + ".json"))]
         if len(pages) < len(KINDS): print("only %d of 11 pages exist for %s" % (len(pages), slug))
         a = run([os.path.join(ROOT, "scripts", "conteudo", "trava.py")] + pages) if pages else 1
-        b = run([os.path.join(ROOT, "scripts", "conteudo", "semelhanca.py"), "--gate", "0.10"])
+        b = run([os.path.join(ROOT, "scripts", "conteudo", "semelhanca.py"), "--gate", "0.10", "--focus", slug])
         sys.exit(1 if (a or b) else 0)
     elif cmd == "build":
         sys.exit(run([os.path.join(ROOT, "scripts", "conteudo", "gera_local.py")]))

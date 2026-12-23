@@ -1,49 +1,50 @@
 {
  "service": "bathroom-remodeling",
  "town": "hopkinton",
- "meta": "Bathroom remodeling in Hopkinton, MA: builder-grade baths in newer homes, drains, a fan duct that survives freezing days, and waterproofing.",
- "answer": "51% of Hopkinton's homes were built in 1990 or later, so many bathroom projects in town start from a builder-grade bath rather than a crumbling one. Waterfront Construction remodels bathrooms here from our Northborough base, 9 miles off; the [bathroom remodeling page](/services/bathroom-remodeling) lists what a project covers.",
+ "meta": "Hopkinton, MA bathroom remodeling: updating builder-grade baths in newer homes, moved drains, fan ducts that survive freezing days, waterproofing and GFCI.",
+ "answer": "51% of Hopkinton homes date from 1990 or later, so a typical bathroom project here begins with a builder-grade room that works but looks tired, not one that is falling apart. Waterfront Construction remodels baths in Hopkinton from Northborough, 9 miles to the northwest. What a full bathroom job includes is listed on the [bathroom remodeling service page](/services/bathroom-remodeling).",
  "sections": [
   {
-   "heading": "Builder baths",
+   "heading": "Starting from a builder-grade bath",
    "paragraphs": [
-    "A bath from the 1990s or 2010s often has a fiberglass tub-shower, a cultured-marble vanity top and a fan sized for the minimum. Swapping the tub for a tiled walk-in shower changes the drain, and moving the toilet or vanity does too; each needs a plumbing permit pulled by a licensed plumber. Retiling in place, with the fixtures where they are, needs no building permit.",
-    "Fiberglass units also make a project easy to scope. They come out in pieces, and the framing behind a recent tub is often dry and straight, which keeps surprises small and the allowance lines short."
+    "Bathrooms from the 1990s and 2010s building waves often share a kit of parts: a one-piece fiberglass tub-shower, a cultured-marble vanity top, a basic mixing valve and an exhaust fan sized at the minimum. Replacing that tub with a tiled walk-in shower relocates the drain; moving the toilet or the vanity relocates supply and waste lines too. Those changes call for a plumbing permit pulled by a licensed plumber. New tile with every fixture left in place does not need a building permit.",
+    "A fiberglass unit is actually a help when scoping. It is cut out in sections, and the studs behind a recent tub are usually straight and dry, so the unknowns are fewer and the allowance lines on the estimate can stay short."
    ]
   },
   {
-   "heading": "A fan that works in January",
+   "heading": "Venting through a cold attic",
    "paragraphs": [
-    "Hopkinton averages about 28 days a year when the temperature never climbs above freezing. A fan duct running through a cold attic condenses moisture on those days, and the water drains back into the fan housing or stains the ceiling. The duct should be insulated, short and straight, and end at a wall or roof cap outdoors, never loose in the attic. A humidity-sensing switch helps in a busy family bath."
+    "On about 28 days in an average Hopkinton year, the thermometer stays below freezing from morning to night. A fan duct snaking across an unheated attic chills on those days, steam condenses inside it, and the water runs back into the fan housing or spots the ceiling around the grille. The run should be insulated, kept short with few bends, and carried to a proper wall or roof hood outdoors rather than left blowing into the attic. A humidity-sensing control earns its place in a shared family bath."
    ]
   },
   {
-   "heading": "Waterproofing and power",
+   "heading": "Behind the tile, and who inspects it",
    "paragraphs": [
-    "Tile is not waterproof on its own. Behind a shower the wall needs a membrane or coated board sealed at seams and around the valve, and a curbless shower needs the floor recessed or sloped to the drain. Every receptacle in the room needs GFCI protection. The office that issues these permits is described on the [Hopkinton page](/service-areas/hopkinton)."
+    "Grout and tile shed water but do not stop it. The shower walls need a membrane or a coated backer board with every seam and the valve opening sealed, and a curbless entry needs the subfloor dropped or pitched so water heads for the drain. Each receptacle in the room has to be GFCI protected.",
+    "Hopkinton runs one Department of Municipal Inspections that covers the building, wiring and plumbing and gas inspectors under a single director, with one application process for the inspections a job needs. More about town offices is on our [Hopkinton service area page](/service-areas/hopkinton)."
    ]
   }
  ],
  "job": {
   "projectId": "bathroom-remodels",
-  "heading": "Bathroom photos",
-  "text": "Our bathroom gallery collects photos from several remodels in Massachusetts: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower with a hinged glass panel and frameless glass throughout. The towns of those jobs are not published."
+  "heading": "Our bathroom photos",
+  "text": "Our bathroom gallery gathers pictures from several Massachusetts remodels: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower behind a hinged glass panel, and frameless glass in each. The towns of those jobs are not published."
  },
  "faqs": [
   {
-   "q": "Can a tub become a shower without moving walls?",
-   "a": "Usually, inside the same footprint. The drain and possibly the valve move, so a plumbing permit is needed."
+   "q": "Can the tub become a shower without moving walls?",
+   "a": "In most cases, within the same footprint. The drain and maybe the valve move, so a plumbing permit is part of it."
   },
   {
-   "q": "Is a heated floor worth it?",
-   "a": "On tile in a cold month it is comfortable. It needs its own circuit and an electrician's permit."
+   "q": "Is radiant floor heat a good idea?",
+   "a": "Under tile on a cold morning it is a comfort. It needs a dedicated circuit, and the electrician pulls a permit for it."
   },
   {
-   "q": "How do we keep a second bath usable?",
-   "a": "Remodel one bath at a time and plan the water shutoffs so the other stays in service."
+   "q": "How do we keep a working bathroom during the job?",
+   "a": "Do one bath at a time and plan the water shutoffs so the other room stays usable."
   }
  ],
- "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; MA plumbing code; NEC 210.8.",
+ "sources": "Census ACS 2020-2024 (B25034); NOAA RCC-ACIS normals; MA plumbing code; NEC 210.8; Hopkinton bylaws.",
  "derived": {
   "51": "18+10+21+2"
  }

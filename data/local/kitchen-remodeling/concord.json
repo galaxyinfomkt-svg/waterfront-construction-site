@@ -1,0 +1,53 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "concord",
+ "meta": "Kitchen remodeling in Concord, MA: what 1950s to 1970s houses hide behind the cabinets, which trades pull permits, and planning the layout. Free estimate.",
+ "answer": "For Concord kitchens, about 18 miles northeast of our Northborough office, Waterfront Construction handles the full room: layout, trades, permits and finish. More trades crowd into a kitchen than into any other room of the house, so three questions get settled before a single cabinet is ordered: what moves, who files for it, and what the old walls probably contain. Our [kitchen remodeling page](/services/kitchen-remodeling) explains the scope in general.",
+ "sections": [
+  {
+   "heading": "Postwar houses and what is in their walls",
+   "paragraphs": [
+    "By Census count, 11% of Concord homes date from the 1950s, 15% from the 1960s and 14% from the 1970s, together about 40% of the town. Kitchens in those ranches, capes and garrison colonials were laid out small and closed off, often with one 15 or 20 amp circuit serving every counter outlet and a hood that simply blew air back into the room.",
+    "Once the plaster or drywall comes down in a postwar kitchen, a demolition crew can run into a few things worth pricing in advance: ungrounded wiring, galvanized steel supply pipe that has narrowed inside, a cast iron drain stack with rusted joints, and little or no insulation on the outside wall behind the sink. Any given house may have none of these, yet an estimate that names each item and says how it will be handled if found is easier to trust than one with a vague allowance.",
+    "Modern kitchens need dedicated circuits for the dishwasher, disposal, microwave and refrigerator, plus counter receptacles with protection, so plan on the panel being checked for space early."
+   ]
+  },
+  {
+   "heading": "Which changes need which permit",
+   "paragraphs": [
+    "Swapping cabinets, counters, floors and paint is permit-free under the state code. Removing a wall, widening a doorway or cutting in a window is structural and goes on a building permit. A relocated sink or a new gas run to the range is filed by a Massachusetts plumber or gas fitter holding the right license, and added circuits are filed by a licensed electrician.",
+    "In Concord the plumbing, gas and electrical permits go through the Building and Inspections Division's online system. Electric service in town comes from the Concord Municipal Light Plant and gas from National Grid, so a larger service or a new gas meter location involves the utility as well as the inspector. The division's address is on our [Concord page](/service-areas/concord)."
+   ]
+  },
+  {
+   "heading": "Getting the layout right",
+   "paragraphs": [
+    "Keep the sink near its existing drain when the budget is tight; moving it across the room means a new vent path and sometimes opening the ceiling below. Leave at least four feet between an island and the facing counter so two people can work. Run the range hood duct to the outside by the shortest path with as few elbows as possible.",
+    "One frequent error: buying cabinets off the design drawing and never re-measuring after demolition. Old walls are rarely plumb, and a corner that is out of square by a small amount can leave a visible gap at the end of a long run of counters. Ask when the final measurement for cabinets and stone will be taken."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in photos",
+  "text": "The one kitchen in our case studies is in Mansfield, roughly 30 miles south. Its photos show the room after completion, with shaker-style cabinets in white, an island topped in dark veined stone that drops down both ends, glass pendant lights and gray backsplash tile. They do not show the rough-in or anything opened up during demolition."
+ },
+ "faqs": [
+  {
+   "q": "Can I stay in the house during a kitchen remodel?",
+   "a": "Usually, with a temporary kitchen set up elsewhere, often a microwave, a refrigerator and a utility sink. Dust control between rooms should be on the estimate."
+  },
+  {
+   "q": "Is it worth changing the range from gas to induction?",
+   "a": "It can be. An induction cooktop draws enough current to need its own heavy circuit, so check panel capacity before buying the appliance."
+  },
+  {
+   "q": "What about old paint in the kitchen?",
+   "a": "Where the house predates 1978, tearing out painted walls or trim past the state's small-area limits makes it lead-regulated work; the estimate should explain the dust containment."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; Concord Building and Inspections pages, read 2026-12-23.",
+ "derived": {
+  "40": "11+15+14"
+ }
+}

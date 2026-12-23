@@ -7,6 +7,7 @@ import { PHOTO_CAPTIONS, type ServiceSlug } from "./services";
 import { projects } from "./projects";
 import { citySlug, type City } from "./site";
 import { projectTown } from "./towns";
+import HERO_POOLS from "@/data/facts/_hero_pools.json";
 
 export type HeroImg = { src: string; alt: string; caption: string; place?: string; pos?: string };
 
@@ -45,6 +46,20 @@ export const SERVICE_HERO: Record<ServiceSlug, HeroImg> = {
   "home-remodeling": heroImg(MAN(3), "50% 45%"),
   "interior-painting": heroImg(BATH(4), "50% 50%"),
 };
+
+/** Service x town pages (Fase 2, 23/12/2026): one real photo of that service's work per page, picked from the
+ *  service's pool (data/facts/_hero_pools.json) by the page slug, so the same service in two towns rarely shows the
+ *  same photo and caption. Index 0 is SERVICE_HERO (same photo and focal point as before). Mirrored in
+ *  scripts/conteudo/semelhanca.py (hero_caption): change both together. */
+export function serviceTownHero(svc: ServiceSlug, c: City): HeroImg {
+  const pool = (HERO_POOLS as unknown as Record<string, string[]>)[svc];
+  if (!pool || pool.length === 0) return SERVICE_HERO[svc];
+  const key = `${svc}/${citySlug(c)}`;
+  let h = 0;
+  for (const ch of key) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const i = h % pool.length;
+  return i === 0 ? SERVICE_HERO[svc] : heroImg(`${PR}/${pool[i]}.webp`);
+}
 
 /** City hubs: the town's own job photo when there is one, otherwise a finished photo from the pool, chosen by the
  *  town's slug so neighbouring towns do not all show the same picture. */

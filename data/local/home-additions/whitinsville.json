@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "whitinsville",
+ "meta": "Adding on in Whitinsville, MA: 1,371 detached houses, tight village setbacks, sewer versus septic, in-law units, and tying new rooms to old frames.",
+ "answer": "Whitinsville has 1,371 detached single-family houses, 44% of its homes; on a compact village lot, setbacks decide how far a new room can reach. Waterfront Construction designs and builds additions that fit those lots; each stage of the build is laid out on our [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room to grow on a village lot",
+   "paragraphs": [
+    "The first question for any addition is where zoning lets it go. Setbacks from each lot line, lot coverage and height limits come from the Northbridge zoning bylaw, and on a narrow lot they can leave room only for a rear extension or a story added over an existing ell. A surveyed plot plan with the house, every lot line and any easement drawn on it is a sensible first thing to order.",
+    "If the setbacks rule out the footprint you want, a variance or special permit from the zoning board is possible but brings a public hearing and notice to abutters. It is cheaper to learn that before paying for full drawings."
+   ]
+  },
+  {
+   "heading": "Where the wastewater goes, and in-law units",
+   "paragraphs": [
+    "Learn early whether the house drains to a public sewer or to its own leach field. With a private system, one more bedroom sends the plans to the health board for a Title 5 check, and the tank and field may have to be proven big enough or enlarged. We could not confirm how far the sewer reaches in the village, so check the address with the town.",
+    "A state law in effect from February 2, 2025 allows one ADU per single-family lot without a special permit, capped at 900 square feet or half the size of the main house, whichever is less. With a deep enough yard that might be a suite over a garage or a cottage at the back, and it still has to meet code and the setbacks."
+   ]
+  },
+  {
+   "heading": "Joining new framing to an old house",
+   "paragraphs": [
+    "New framing on a nineteenth-century house meets floors that are rarely level, ceilings that do not match modern heights and walls that may be out of plumb. The plan should decide early whether the new floor steps down, ramps or matches the old one, and how the new roof joins the old without trapping snow in a valley.",
+    "Where the new foundation meets the old, a separate footing with a flashed joint keeps the two from cracking each other as they settle differently. Siding, trim widths and window proportions on the addition should be chosen to match the house from the street, which matters even more inside the local historic district.",
+    "No addition goes up without a building permit, which Northbridge issues for the village. The office is listed on our [Whitinsville page](/service-areas/whitinsville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "Our Needham record, about 25 miles northeast, follows a covered porch built across a colonial's front: digging beside the house, pouring fresh concrete footings, then posts and rafters set against a wrapped wall. It shows new foundation meeting an existing house; it is not a full living-space addition and not in Whitinsville."
+ },
+ "faqs": [
+  {
+   "q": "Is going up cheaper than building out?",
+   "a": "Often, if the existing foundation and framing can carry it and height limits allow. An engineer's check comes first."
+  },
+  {
+   "q": "Is a special permit needed for an in-law suite?",
+   "a": "Not for one unit within the state size cap on a single-family lot; you still need a permit and must meet setbacks."
+  },
+  {
+   "q": "How do I find out if I am on sewer?",
+   "a": "Ask the town or check your tax bill for a sewer charge."
+  }
+ ],
+ "sources": "ACS structure type (village CDP); Title 5; state ADU statute.",
+ "derived": {}
+}

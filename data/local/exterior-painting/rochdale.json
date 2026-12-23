@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "rochdale",
+ "meta": "Exterior painting in Rochdale, MA: about 49 inches of precipitation a year, prep where water sits, the lead rule on older homes, weather windows.",
+ "answer": "Rochdale takes about 49 inches of precipitation in a normal year, and exterior paint fails first wherever that moisture is slow to leave the wood. We repaint siding and trim in the village; prep and coating choices are covered under [exterior painting](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Where the water sits",
+   "paragraphs": [
+    "Peeling rarely starts in the middle of a wall. It begins at the bottom edge of clapboards, on window sills, along the top of the water table board, at the cut ends of trim where end grain drinks water, and behind gutters that overflow. The estimate should say how each of those spots is handled: scraped back to paint that holds, rotted wood cut out and replaced with primed stock, end grain sealed, open joints filled with paintable sealant. The horizontal laps of clapboard stay uncaulked so the wall can dry.",
+    "Ask whether the painter checks the worst wall with a moisture meter. Paint applied over wet wood blisters, and no amount of extra coats fixes it. If one wall peels again and again while the others hold, the cause is often inside: a bathroom or kitchen with no working exhaust pushes vapor out through that wall, and the fix belongs to the fan, not the brush."
+   ]
+  },
+  {
+   "heading": "Most of these houses predate 1980",
+   "paragraphs": [
+    "About 61% of Rochdale homes were built before 1980, so on most of them the bottom coats should be treated as lead paint until a test says otherwise. State rules (454 CMR 22.00) kick in once a paid job on a pre-1978 home disturbs over 20 square feet of outside paint: tarps below the work, no torch stripping or power sanding without a shroud and vacuum, and a cleanup at day's end.",
+    "Those controls take time and belong in the price. A bid that leaves them out is not comparable to one that includes them, so set the two side by side line by line."
+   ]
+  },
+  {
+   "heading": "Weather windows and the permit",
+   "paragraphs": [
+    "Paint wants air and surface temperatures above the minimum printed on the can, and no dew or rain for several hours after it goes on. Late in the fall, short days can leave the last coat tacky overnight, so plan the shady sides first while the weather is mild.",
+    "The state building code asks no permit for paint itself, but carpentry found during prep, such as a rebuilt porch rail, can. For Rochdale that is a Leicester matter, covered on our [Rochdale page](/service-areas/rochdale)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my paint contains lead?",
+   "a": "A lead inspector or an EPA-recognized test kit will tell you. On a pre-1978 house, expect a painting contractor to treat it as lead unless a test shows otherwise."
+  },
+  {
+   "q": "Can solid stain go over old paint?",
+   "a": "It peels the same way paint does. Use paint over existing paint, and save solid stain for bare or previously stained wood."
+  },
+  {
+   "q": "What about the vinyl on part of the house?",
+   "a": "It will take paint labeled for vinyl, in a shade at or lighter than the factory color; a darker panel soaks up sun and may buckle."
+  }
+ ],
+ "sources": "NOAA normals 1991-2020; ACS B25034, ZCTA 01542; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

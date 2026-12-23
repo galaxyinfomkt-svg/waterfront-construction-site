@@ -1,0 +1,54 @@
+{
+ "service": "siding",
+ "town": "devens",
+ "meta": "Siding in Devens, MA: copying original clapboard inside the historic district, newer houses from the 2010s on, association and commission approvals.",
+ "answer": "In Devens the first siding question is which half of the housing stock the house belongs to. Waterfront Construction re-sides homes here, and a pre-war house inside the historic district is handled very differently from one built since 2010. Materials and installation steps in general are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Old walls inside the protection districts",
+   "paragraphs": [
+    "About half of the homes Devens has, 50% by the Census, were built before 1950: 39% before 1940 and 11% in the 1940s. Most of that older group is in the Elm and Walnut, Auman and Bates Street protection districts, where the commission's guidance says a replaced exterior part must duplicate the original in size, profile and material.",
+    "For cladding that rules out the usual shortcut of covering old boards with something new. Plan on matching the reveal of the existing clapboard to the fraction of an inch, keeping corner boards, window casings and the frieze at their present depth, and using wood or a material the Massachusetts Historical Commission accepts as a match. A cut sample of the old siding, its exposure measured on three or four walls, belongs with the Project Notification Form.",
+    "Strip one bay at a time and look at what is underneath before ordering a full wall. Board sheathing from that era is often sound but gapped, and the sill and the bottom of the corner posts are where rot collects. The estimate should price sheathing and sill repair as separate lines, by the board foot or the piece, so the bid does not hide a guess."
+   ]
+  },
+  {
+   "heading": "The newer half",
+   "paragraphs": [
+    "The other large group is recent: 23% of homes date from the 2010s and 19% from 2020 on, so 42% of the town is under twenty years old. On those houses a siding job is usually a repair: a section cracked by a mower or a snowblower, a panel that came loose at a corner, a color that no longer matches after years of sun on the south wall.",
+    "Before replacing anything on a newer house, get the manufacturer, product line and color name from the builder's paperwork or the association, because a close match found at a supply yard rarely holds up in daylight next to the old panels. Ask whether the association keeps an approved color list for the street.",
+    "Hairline gaps at the trim are worth a look too. On a house this young they often mean the panels were fastened too tight to move, and the fix is refastening, not new material."
+   ]
+  },
+  {
+   "heading": "Paperwork in the right order",
+   "paragraphs": [
+    "Re-siding needs a building permit in Massachusetts. Here it comes from the Devens Enterprise Commission through its online portal, after the association has signed its referral form and, inside the historic district, after the state review. On a house built before 1978, removing more than 20 square feet of painted siding also brings in the state lead-safe work rules. The office details are on our [Devens page](/service-areas/devens)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "Our siding photos are from an exterior remodel in Lynnfield, about 29 miles east: the second floor wrapped before white siding went on, next to new black windows. It is a modern installation and does not show historic clapboard matching."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go over the wood siding on a historic Devens house?",
+   "a": "That is a question for the commission and the state reviewers, and their stated standard is a copy of the original in size, profile and material. Expect covering original clapboard to be a hard sell."
+  },
+  {
+   "q": "Does the homeowners association have a say in siding color?",
+   "a": "It can. Its bylaws are separate from the commission's rules, so ask the association for its referral form and any color list before choosing."
+  },
+  {
+   "q": "Do I need a permit to replace three damaged panels?",
+   "a": "Small repairs are a call for the commission's building staff. Describe the area in square feet when you ask, and keep the answer in writing."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Devens CDP (B25034); Devens Enterprise Commission homeowner FAQ, read 2026-12-23; 454 CMR 22.00.",
+ "derived": {
+  "50": "39+11",
+  "42": "23+19"
+ }
+}

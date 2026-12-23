@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "whitinsville",
+ "meta": "Painting inside Whitinsville, MA homes: 41% of units rented, lead rules past 6 sq ft per room, plaster repair, and painting around tenants.",
+ "answer": "Tenants occupy 41% of Whitinsville's housing, so a repaint indoors often lands in the gap between leases or has to work around a family still at home. Waterfront Construction takes on plaster, ceilings and woodwork for owners and landlords alike; sheens and prep steps are covered on our [painting page for interiors](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals, turnovers and occupied rooms",
+   "paragraphs": [
+    "An empty apartment at turnover is the simplest case: furniture is gone, each room can follow the next without a break, and lead-safe containment does not have to work around daily life. With someone living there, plan the work one space at a time, with the tenant told in writing which rooms are closed and for how long each day.",
+    "A landlord also has duties of their own under the state lead law, apart from the rules the painter works under, so pull out any lead inspection or compliance letter for the unit before scraping begins. Ask for the estimate to name the containment steps for each room."
+   ]
+  },
+  {
+   "heading": "Plaster, lath and old trim",
+   "paragraphs": [
+    "Older houses in the village may still have plaster over wood lath. Plaster that has pulled away from the lath sounds hollow when tapped and sags when pressed; it can be reattached with plaster washers and adhesive rather than torn out. Fine cracks need mesh tape and a skim coat; caulk or spackle alone lets them reopen.",
+    "Doors, casings and baseboards in a house this old may carry oil-based paint under later latex coats. Water-based paint brushed straight over an oil coat lets go in strips, so the old finish has to be dulled with sandpaper and sealed with an adhesion primer first. Rub a cotton pad wet with denatured alcohol on an out-of-sight spot: if color comes off, the top coat is latex; if nothing happens, it is oil.",
+    "Work from the top down, overhead surfaces before walls and woodwork last, so any spatter lands on something still to be coated."
+   ]
+  },
+  {
+   "heading": "When old paint becomes lead work",
+   "paragraphs": [
+    "Inside a house built before 1978, the state counts it as lead work once a paid job breaks up over 6 square feet of old paint per room. A scraped window stool, a planed door edge and a few wall patches can cross that total in an afternoon. Plastic on the floor, a HEPA vacuum, wet cleaning and a check of the room before it is reopened are what that means on the job. A landlord with several units can ask for each one priced separately, since containment is set up per room.",
+    "No building permit is involved for painting indoors. The village's housing figures and the Northbridge contacts sit on our [Whitinsville page](/service-areas/whitinsville)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it possible to paint with my tenants still living there?",
+   "a": "Yes, room by room, with a written schedule and lead-safe containment where old paint is disturbed."
+  },
+  {
+   "q": "Should cracked plaster be replaced with drywall?",
+   "a": "Not usually. Loose plaster can be reattached and cracks taped and skimmed, which keeps the trim and walls intact."
+  },
+  {
+   "q": "My fresh paint is lifting off the old woodwork. Why?",
+   "a": "Most likely latex went over an oil coat with no adhesion primer between them. Sand, prime and recoat."
+  }
+ ],
+ "sources": "ACS tenure table (village CDP); state lead-safe regulations.",
+ "derived": {}
+}

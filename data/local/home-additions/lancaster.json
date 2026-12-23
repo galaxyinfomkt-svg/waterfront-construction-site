@@ -1,49 +1,49 @@
 {
  "service": "home-additions",
  "town": "lancaster",
- "meta": "Home additions in Lancaster, MA: zoning setbacks, Title 5 for an added bedroom, the stretch energy code, by-right ADUs and matching old houses.",
- "answer": "Waterfront Construction builds additions in Lancaster, 10 miles north of our Northborough office. Since 82% of Lancaster's homes are single-family houses, many lots fall in zones where the state's by-right accessory unit applies, and on septic the system decides how many bedrooms can be added. The steps are on our [home additions page](/services/home-additions).",
+ "meta": "Lancaster, MA home additions: septic bedroom counts, setbacks checked by the Building Inspector, accessory apartments, stretch code since 2011, old houses.",
+ "answer": "In Lancaster 82% of homes are single-family houses, so most additions are a wing, a second floor or an in-law space on a detached house, often on a lot with its own septic system. Waterfront Construction designs and builds them from Northborough, 10 miles to the south. How an addition moves from sketch to final inspection is explained on the [home additions service page](/services/home-additions).",
  "sections": [
   {
-   "heading": "Septic and bedrooms",
+   "heading": "Bedrooms, septic and the order of approvals",
    "paragraphs": [
-    "Where a Lancaster house uses a septic system, adding a bedroom triggers a Title 5 review (310 CMR 15.000) by the local health board, because the system is sized by bedroom count. That review comes before the building permit, so it is the first call when an addition includes a bedroom.",
-    "Setbacks set how close the addition can come to a lot line. In Lancaster the Building Inspector also enforces the zoning bylaw, and applications for both go in through PermitPro."
+    "A septic system in Massachusetts is designed around a bedroom count, not around square footage. If a Lancaster addition creates a new bedroom on a lot served by septic, the health board reviews the system under the state code before the building permit can be issued, and a tank or leach field that is too small for the new count may have to be expanded. That makes the septic file, and the original design plan if one exists, the first documents to find.",
+    "Zoning setbacks decide where the wing can sit. Lancaster's Building Inspector enforces the zoning bylaw as well as the building code, and both are filed through the town's PermitPro portal, which has been in use since 2021. Paper forms are still kept at the Prescott Building on Main Street, at an added fee."
    ]
   },
   {
-   "heading": "Accessory units",
+   "heading": "A wing for family or an accessory apartment",
    "paragraphs": [
-    "A 2025 state law, in effect since February 2, 2025, permits one accessory dwelling unit without a special permit in single-family zones. The unit may not exceed 900 square feet or half of the main house, if that is smaller. A detached house on a wide lot can take one as a wing or over a garage.",
-    "Owners planning a home office or room for a parent can weigh an accessory unit against a plain addition, since the rules and the cost differ."
+    "Since early 2025 the state has allowed a single accessory apartment by right on lots zoned for one family. Its floor area is limited to 900 square feet or to half the main house, whichever is the smaller figure. On a wide Lancaster lot that unit can be a ground-floor wing, which suits an older parent, or a space above a garage.",
+    "A plain addition and an accessory apartment are not the same project. An apartment needs its own kitchen, entrance and separate living space, and local rules on parking and design still apply; a family room or office wing does not. Settling which one is wanted comes before the drawings."
    ]
   },
   {
-   "heading": "Energy code and old houses",
+   "heading": "Stretch code and the shape of older houses",
    "paragraphs": [
-    "Lancaster has been on the stretch energy code since January 1, 2011 and has not adopted the specialized version, so a new wing is designed to stretch-code insulation and air-sealing targets.",
-    "On a Federal or Greek Revival house, keeping the roof pitch, cornice and window proportions of the old block makes an addition read as part of the house. Town contacts are on our [Lancaster page](/service-areas/lancaster)."
+    "Lancaster adopted the stretch energy code on January 1, 2011 and has not moved to the specialized code, so new heated space is detailed to the stretch insulation and air-tightness targets and inspected against them.",
+    "The town has a deep stock of early houses, with Federal and Greek Revival examples around the Center Village and North Village National Register districts. On those, an addition looks right when it steps down from the main block, keeps the same roof pitch, and repeats the cornice and the tall, narrow window proportions. Other town facts are on our [Lancaster service area page](/service-areas/lancaster)."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-needham-ma",
-  "heading": "Additions in our photos",
-  "text": "The closest addition in our photos is a covered front porch in Needham, about 25 miles southeast of Lancaster, shown from the new foundation to the porch roof framing. Two Lynnfield jobs, about 32 miles east, show a two-story addition framed and sheathed in ZIP System panels."
+  "heading": "Additions in our project photos",
+  "text": "Our nearest documented addition is a covered front porch in Needham, about 25 miles southeast, photographed from the new foundation through the roof framing. Two Lynnfield records, about 32 miles east, show a two-story addition framed and wrapped in ZIP System panels."
  },
  "faqs": [
   {
-   "q": "How large can an ADU be?",
-   "a": "Up to 900 square feet, or half the main house's floor area if that is less."
+   "q": "What is the size limit on an accessory apartment?",
+   "a": "900 square feet, or half the floor area of the main house when that comes out lower."
   },
   {
-   "q": "Does the energy code reach a small addition?",
-   "a": "New heated space is designed to the code the town has adopted; the permit drawings show how."
+   "q": "Does a small addition have to meet the energy code?",
+   "a": "Any new heated room does. The permit drawings show the insulation and air-sealing details that meet the town's stretch code."
   },
   {
-   "q": "Can an attached garage become living space?",
-   "a": "Yes, with a permit. The slab, walls and ceiling need insulation, and the room needs heat and a proper exit."
+   "q": "Can an attached garage be turned into a room?",
+   "a": "With a permit, yes. The slab, walls and ceiling get insulated, the room needs a heat source, and a bedroom needs an egress window."
   }
  ],
- "sources": "310 CMR 15.000; 2025 MA ADU law; DOER adoption list; ACS 2020-24; MACRIS; Lancaster town code."
+ "sources": "310 CMR 15.000; 2025 MA ADU law; DOER adoption list; ACS 2020-2024; MACRIS; Lancaster Inspectional Services page."
 }

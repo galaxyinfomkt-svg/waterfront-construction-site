@@ -1,52 +1,52 @@
 {
  "service": "interior-painting",
  "town": "boxborough",
- "meta": "Interior painting in Boxborough, MA: owner-occupied and rental homes, lead limits per room in pre-1978 houses, prep on drywall and trim.",
- "answer": "Waterfront Construction paints interiors in Boxborough, where 46% of homes were built before 1980 and a little over a quarter are rentals. Older rooms bring lead rules when paint is disturbed, and occupied rentals bring scheduling around tenants. Prep and finish options are on our [interior painting page](/services/interior-painting).",
+ "meta": "Boxborough, MA interior painting: the per-room lead limit in pre-1978 houses, owner and rental homes, tall foyers, drywall and trim prep.",
+ "answer": "Boxborough has two kinds of interiors to paint: the 46% of homes finished before 1980, where old coats can contain lead, and the newer houses with tall foyers and open stairwells. Waterfront Construction paints walls, ceilings and trim in town from Northborough, 13 miles to the southwest. Prep steps and finish choices are explained on the [interior painting service page](/services/interior-painting).",
  "sections": [
   {
-   "heading": "Lead, room by room",
+   "heading": "Older rooms and the six-square-foot line",
    "paragraphs": [
-    "In a house built before 1978, paid work that disturbs more than six square feet of painted surface in a single room falls under Massachusetts lead-safe rules. Sanding a door, scraping a window stool or patching a cracked ceiling can cross that line. Plastic sheeting, HEPA cleanup and a final wipe check are part of the scope, and the estimate should say so.",
-    "Houses from the 1990s are past that date and need only ordinary dust control. The prep is mostly about nail pops, settled seams in drywall and trim joints that opened as framing dried."
+    "For a home built before 1978, Massachusetts treats paid interior work as lead-regulated once it disturbs over six square feet of paint in any one room. That limit is small. Planing a sticking door, scraping a window stool or cutting out a cracked plaster patch can reach it in an afternoon. Inside that line the job calls for sealed plastic, a HEPA vacuum, wet cleaning and a final wipe check, and a written estimate should list those steps instead of leaving them implied.",
+    "Houses from the 1990s wave are on the far side of the 1978 date and need only ordinary dust control. Their prep is a different list: popped drywall screws, hairline cracks at taped seams, and gaps at mitered casing joints that opened as the framing dried out over the first winters."
    ]
   },
   {
-   "heading": "Owners and tenants",
+   "heading": "Painting around owners and tenants",
    "paragraphs": [
-    "Owners live in 73% of Boxborough's homes. The rest are rented, many in multi-unit buildings. Painting a rental between tenants is simpler; painting while someone lives there means working one room at a time, keeping furniture covered and agreeing on hours. In a pre-1978 rental, the lead rules protect the tenant as well as the owner.",
-    "Condo hallways and common stairs belong to the association, which picks the colours."
+    "Owners occupy 73% of the town's homes, and the rest are rented, a good share of them in larger condominium and apartment buildings. A unit painted between leases is quick and simple. One painted with someone living in it is done a room at a time, with furniture shifted and covered, hours agreed ahead, and a clear path kept to the kitchen and bath. In a pre-1978 rental the lead rules protect the occupant as well as the landlord.",
+    "Corridors, lobbies and shared stairs in a condominium belong to the association, and the board, not a single owner, decides on their colours."
    ]
   },
   {
-   "heading": "Walls in a newer house",
+   "heading": "Tall walls and humid rooms",
    "paragraphs": [
-    "Where a house has a two-story foyer or an open stairwell, painting the tall wall safely takes staging or a plank system rather than a ladder leaned on fresh drywall, and the estimate should show it. Cathedral ceilings in family rooms raise the same question.",
-    "Kitchens and baths in homes heated by electricity can run humid in winter if the fans are weak. A moisture-resistant finish there lasts longer than a flat wall paint."
+    "A two-story foyer or a stair hall with a high landing cannot be painted well from a ladder leaned against new drywall. Staging or a plank set across the stairs is the safe way to reach it, and that equipment belongs on the estimate. Family rooms with cathedral ceilings raise the same question.",
+    "Many Boxborough homes heat with electricity, and a house like that can hold winter moisture in its kitchen and bath when the fans are undersized. A scrubbable, moisture-resistant finish in those rooms outlasts flat wall paint."
    ]
   },
   {
-   "heading": "No permit, still a plan",
+   "heading": "No permit, but a written scope",
    "paragraphs": [
-    "Painting needs no building permit under the state code. What it does need is a written scope: which walls, ceilings and trim, how many coats, what sheen, and who moves furniture. The [Boxborough page](/service-areas/boxborough) covers what the town does regulate."
+    "Interior painting needs no building permit under the state code. A good proposal still spells out which walls, ceilings and trim are included, the number of coats, each sheen, and who empties the rooms. Town offices and local rules are on our [Boxborough service area page](/service-areas/boxborough)."
    ]
   }
  ],
  "job": null,
  "faqs": [
   {
-   "q": "Does lead matter for a 1970s house?",
-   "a": "Yes, if it was built before 1978 and the work disturbs more than six square feet per room."
+   "q": "Do lead rules reach a house from the early 1970s?",
+   "a": "Yes. It predates 1978, so work disturbing over six square feet of paint in a room comes under the lead-safe standard."
   },
   {
-   "q": "Can you paint while tenants live there?",
-   "a": "Yes, room by room, with a schedule agreed in advance."
+   "q": "Can a rental be painted with tenants at home?",
+   "a": "It can, one room at a time, with the schedule agreed in advance."
   },
   {
-   "q": "What sheen should trim get?",
-   "a": "Semi-gloss or satin is easier to wipe clean; ceilings are usually flat."
+   "q": "Which sheen suits trim and ceilings?",
+   "a": "Satin or semi-gloss on trim wipes clean easily; ceilings are normally flat."
   }
  ],
- "sources": "ACS B25034, B25003; 454 CMR 22.00; 780 CMR.",
+ "sources": "ACS B25034, B25003; 454 CMR 22.00.",
  "derived": {}
 }

@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "whitinsville",
+ "meta": "Exterior painting in Whitinsville, MA: 37% of homes predate 1940, lead-safe prep past 20 sq ft, and the Crossroads district review.",
+ "answer": "In Whitinsville 37% of the housing went up before 1940, so a repaint here can start on wood carrying many coats, some of them likely lead. Waterfront Construction scrapes, repairs and repaints that trim and clapboard; prep systems and paint types are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old coats on old wood",
+   "paragraphs": [
+    "Clapboard and trim from the nineteenth and early twentieth century may carry a deep stack of old coats. Each layer is a little less flexible than the last, and when the stack gets thick it cracks across the grain and lifts in sheets. Adding one more coat over that only buys time.",
+    "A sound job begins by finding where the paint is failing and why. Peeling that starts at the bottom of a board often points to water coming from inside the wall or from a roof edge above; peeling under a window sill points to the sill itself. Fix the source, then scrape to a firm edge, sand the transitions, spot-prime bare wood and fill open joints with a paintable sealant. Rotten boards and sill ends get cut out and replaced with matching profiles before any finish goes on.",
+    "Ask the estimate to separate prep from painting by elevation, and to say which primer is used on bare wood versus previously painted surfaces."
+   ]
+  },
+  {
+   "heading": "Lead-safe work on the outside",
+   "paragraphs": [
+    "On a house built before 1978, once more than 20 square feet of exterior paint is disturbed by paid work, Massachusetts lead-safe practices apply. In practice, ask for ground sheeting under each wall, wet scraping rather than dry power sanding, no torches on old paint, and a full cleanup at the end of each day. Neighbors' yards and gardens close to a shared lot line need the same protection.",
+    "The cost of that containment belongs on the written estimate as its own line, so it can be compared between bids instead of buried in a total."
+   ]
+  },
+  {
+   "heading": "Color and the historic district",
+   "paragraphs": [
+    "Painting needs no building permit under the Massachusetts code. The village's National Register listing, the Whitinsville Historic District entered in 1983, brings no color review by itself. Inside Northbridge's local Whitinsville-Downtown Crossroads Historic District, though, exterior changes seen from a public way go to the commission first, and we could not confirm whether paint color is one of them.",
+    "Before choosing a new scheme, ask the town whether your house is inside that boundary; the Northbridge contacts are on our [Whitinsville page](/service-areas/whitinsville). If it is, bring color chips to the commission rather than a finished wall."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Why does my paint peel only on one side of the house?",
+   "a": "Look for water: a gutter overflow, a missing kick-out flashing or a damp wall behind the paint on that side."
+  },
+  {
+   "q": "Can I just pressure-wash and repaint?",
+   "a": "Pressure washing old lead paint spreads chips. On a pre-1978 house, wet scraping inside containment is the safer route."
+  },
+  {
+   "q": "Do I need approval for a new color in Whitinsville?",
+   "a": "Only if the house is in the local Crossroads district and the commission reviews color; ask the town."
+  }
+ ],
+ "sources": "Census B25034 (Whitinsville CDP); 454 CMR 22.00; NPS NRIS 83000613; M.G.L. c.40C.",
+ "derived": {}
+}

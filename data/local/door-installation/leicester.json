@@ -1,49 +1,49 @@
 {
  "service": "door-installation",
  "town": "leicester",
- "meta": "Door installation in Leicester, MA: entry and patio doors for houses, duplexes and small multi-family buildings, with sills built for long freezes.",
- "answer": "Entry doors in Leicester go through a long freeze: on about 44 days a year the town center stays below freezing all day. Waterfront Construction installs entry, storm and patio doors in Leicester, about 15 miles west of Northborough. Door materials, hardware and styles are on our [door installation page](/services/door-installation).",
+ "meta": "Leicester, MA door installation: entries and sliders for houses, mill-era duplexes and small apartment buildings, with sills detailed for hard freezes.",
+ "answer": "On roughly 44 days in an average year the center of Leicester never climbs above freezing, and that long cold is what a door here has to survive. Waterfront Construction fits entry, storm and patio doors across Leicester, Cherry Valley and Rochdale, working from Northborough 15 miles to the east. The [door installation service page](/services/door-installation) compares slab materials and hardware.",
  "sections": [
   {
-   "heading": "Sills that see ice",
+   "heading": "Thresholds through a hilltop winter",
    "paragraphs": [
-    "Meltwater that runs off a step and refreezes against the threshold is where a door fails first. A sill pan under the threshold, sloped to drain outward, keeps that water out of the subfloor and the rim joist.",
-    "On a north or west wall, a storm door or a deeper roof overhang cuts down the ice that builds at the bottom of the door. Threshold height matters in winter too: a step that drops far below the sill turns into a slip hazard once it glazes over."
+    "Water that drips off a stoop by day and refreezes at night pries at the joint between the sill and the step. Over several winters that cycle lifts paint, splits wood sills and lets meltwater track inward along the subfloor. The fix starts under the door: a pitched pan that sends water back outside, a sill set on solid blocking, and sealant kept out of the drainage path rather than smeared across it.",
+    "Doors on a north or west wall stay shaded and icy longest. A storm door, a small roof over the stoop or a wider drip cap above the head trim all reduce the ice that forms at the base. The step below matters too: a long drop from the sill to a glazed concrete step is a fall waiting to happen, so the new threshold and the landing should be planned together."
    ]
   },
   {
-   "heading": "Buildings with more than one front door",
+   "heading": "Two-family houses and mill-era buildings",
    "paragraphs": [
-    "The Census counts 133 Leicester homes in two-unit buildings, 143 in buildings of three or four units and 147 attached single-family homes. In those buildings a door often opens onto a shared porch or hall, and replacing one unit's door can mean matching the others in size, color and swing.",
-    "A door between a unit and a common stair may have to meet fire-separation rules that a front door on a single house does not. The building office decides which apply."
+    "Leicester is mostly single-family, yet the Census still lists 133 homes in two-unit buildings, 143 in buildings with three or four units, and 147 attached single-family houses. Some of that stock is the worker housing that grew up around the textile mills of Cherry Valley and Rochdale. Those buildings often have a shared front porch with two or three doors side by side, and an owner replacing one usually wants the new unit to line up with the others in height, colour and swing.",
+    "Inside, a door from an apartment to a common stair is a different item from a front door on a house. It may have to keep a fire separation, which means a labeled frame, a closer and a slab rated for it. The building office says which rule applies to a given building."
    ]
   },
   {
-   "heading": "The permit question",
+   "heading": "When the town has to sign off",
    "paragraphs": [
-    "Whether a straight swap of an exterior door needs a building permit is left to the local building official. Widening the opening or cutting a door where there was none changes the framing, and that does need a permit. Who to call in town is listed on our [Leicester page](/service-areas/leicester)."
+    "Swapping an exterior door in the same opening is a case the state code leaves to the local building official. Making the opening wider, or cutting a new door through a wall, changes the framing and calls for a permit. Leicester's Building and Code Enforcement office at Town Hall on Washburn Square takes paper applications and books inspections by appointment; our [Leicester service area page](/service-areas/leicester) has the details."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-exterior-lynnfield-ma",
-  "heading": "Doors in our photos",
-  "text": "The Lynnfield exterior remodel, about 48 miles northeast, includes door work, but the published photos center on the windows, siding and front porch rather than a close look at a door."
+  "heading": "Our documented door work",
+  "text": "Door openings were part of the Lynnfield exterior remodel we recorded, about 48 miles northeast. The published pictures focus on the new windows, the siding and the front porch, so they do not give a close view of a door installation."
  },
  "faqs": [
   {
-   "q": "Fiberglass or steel for a front door?",
-   "a": "Both insulate well. Fiberglass does not dent or rust at the bottom edge where salt and meltwater collect; steel is rigid and takes paint well."
+   "q": "Which holds up better at the bottom edge, fiberglass or steel?",
+   "a": "Fiberglass, because it cannot rust where road salt and meltwater collect at the base. Steel is stiff and takes paint well, and both slabs come with insulated cores."
   },
   {
-   "q": "Can a patio door replace a window?",
-   "a": "Yes, with a new header and a building permit, since the opening gets wider and runs to the floor."
+   "q": "Could a window opening become a patio door?",
+   "a": "Usually, though the wall needs a new header and the cut runs to the floor, so a building permit is part of the job."
   },
   {
-   "q": "My door sticks every winter. Replace it or adjust it?",
-   "a": "Check first for frost heave under the steps or a sagging hinge side; either can bind a door that is otherwise sound."
+   "q": "My entry binds every January. Is it time to replace it?",
+   "a": "Not always. Frost heave under the steps or a sagging hinge jamb can jam a slab that is still sound, and both can be corrected."
   }
  ],
- "sources": "NOAA RCC-ACIS normals 1991-2020; ACS B25024; state building code table.",
+ "sources": "NOAA RCC-ACIS normals 1991-2020; Census table B25024; MA building code permit list; Leicester Building and Code Enforcement page, 2026-12-10.",
  "derived": {}
 }

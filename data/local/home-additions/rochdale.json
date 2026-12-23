@@ -1,0 +1,54 @@
+{
+ "service": "home-additions",
+ "town": "rochdale",
+ "meta": "Adding on in Rochdale, MA: narrow mill-era lots and setbacks, septic versus sewer, backyard apartments, and how a new wing meets an old wall.",
+ "answer": "Of Rochdale's homes, 82% are single-family and 893 stand detached on lots of their own, so there is usually somewhere for a new wing, a second story or a backyard apartment to go. Our crew plans and frames that kind of work in the village; the general order of an addition project is laid out under [home additions](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Lot lines first",
+   "paragraphs": [
+    "Every addition is a permitted job, and Leicester's zoning decides how close to the lot lines it may come, how much of the lot can be covered and how tall it can rise. Start with a plot plan showing the house where it actually sits. Village lots near the old mills can be slim, with walls close to the side line. On those, going up over the existing footprint or straight back toward the rear yard may be the only shapes that fit without a variance from the Zoning Board of Appeals."
+   ]
+  },
+  {
+   "heading": "Tank or sewer, and the bedroom count",
+   "paragraphs": [
+    "Village water is supplied by the Cherry Valley & Rochdale Water District. Who has public sewer, street by street, is something we could not confirm, and it changes the plan. A house that drains to a septic tank cannot gain a bedroom until the Board of Health signs off, because state septic law (Title 5, 310 CMR 15.000) sizes each system by bedrooms, and a bigger leach field may be part of the price. A sewer bill, or the septic file kept at the Board of Health, answers it before design money is spent. Both offices are listed on our [Rochdale page](/service-areas/rochdale)."
+   ]
+  },
+  {
+   "heading": "A small apartment out back",
+   "paragraphs": [
+    "A state law that took effect on February 2, 2025 lets a single-family lot carry one accessory apartment without a special permit, capped at 900 square feet or at half the main house's floor area, whichever is less. Above a garage, as a rear wing or in a walkout basement, it still needs its own exit, smoke and carbon monoxide alarms, and the same septic answer when it adds bedrooms."
+   ]
+  },
+  {
+   "heading": "Joining new framing to an old house",
+   "paragraphs": [
+    "What makes a wing look original is mostly geometry: the slope of its roof, how far its eaves overhang, the reveal on the clapboards and the shape of the windows. Below grade, a new frost wall poured beside a stone foundation should be detailed so each can settle on its own, with the seam between them sealed and the new excavation kept from undercutting the old footing.",
+    "Settle the heat early. A heat-loss calculation shows whether the present boiler can take on more rooms, and a ductless heat pump can warm a new wing by itself if it cannot."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition mid-frame",
+  "text": "Lynnfield, roughly 50 miles to our northeast, is where we filmed one in midwinter: green ZIP System sheathing on the new upper walls over the older first story, rafters going up, and red roof panels partly laid."
+ },
+ "faqs": [
+  {
+   "q": "Second story or rear wing?",
+   "a": "Going up saves yard and needs no new foundation, yet the walls and footings below must carry another floor, so an engineer should look at them before any drawing."
+  },
+  {
+   "q": "Can a garage become living space?",
+   "a": "Yes, with insulation, a raised or insulated floor, heat, and a fire separation if part of the garage stays. It needs a building permit."
+  },
+  {
+   "q": "Is a backyard apartment allowed on my lot?",
+   "a": "On a single-family lot, one within the state size cap is allowed without a special permit. A building permit is still required, and it has to meet the dimensional rules in Leicester's zoning."
+  }
+ ],
+ "sources": "ACS B25024, ZCTA 01542; Title 5 (310 CMR 15.000); state ADU law, 2025; water district and town pages.",
+ "derived": {}
+}

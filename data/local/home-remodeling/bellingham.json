@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "bellingham",
+ "meta": "Home remodeling in Bellingham, MA: opening up walls, finishing basements with a legal escape opening, and work in 635 apartment-building homes.",
+ "answer": "Waterfront Construction remodels existing homes in Bellingham: opening up a floor plan, finishing a basement, reworking how rooms connect. In this kind of job most of the cost and risk sits in what the walls carry and what runs through them. The broader scope of this work is laid out under [home remodeling](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Before a wall comes down",
+   "paragraphs": [
+    "Find out what a wall does before it goes. One running across the floor joists near mid-span is often bearing, and ceiling joists that lap or splice over its top plate are a strong sign. Taking one out calls for a beam, posts that carry the load all the way to a footing in the basement, and a permit application with a drawing that gives the beam's size.",
+    "A wall that carries no load may still hold wiring, a duct or a plumbing vent, and each one has to be rerouted by its own licensed trade with its own permit. On a pre-1978 house, demolition can spread lead from old painted trim through the rest of the home, so ask how the work area will be sealed off and cleaned at the end of each day."
+   ]
+  },
+  {
+   "heading": "Finishing a basement",
+   "paragraphs": [
+    "Turning a basement into rooms gains area while the house stays the same size on the lot. The first question is water. White crust on block walls, a musty smell or a tide line on the slab mean moisture has to be dealt with before framing, through grading, gutters, an interior drain or a dimpled membrane. Rigid foam against the concrete keeps condensation off the studs, where fiberglass pressed to a cold wall would trap it.",
+    "Anyone sleeping down there needs a way out other than the stairs: IRC R310 asks for an escape opening, a window or door a person can climb through. In most houses that means cutting the foundation wall and digging a window well, which belongs in the first version of the estimate."
+   ]
+  },
+  {
+   "heading": "Condos, apartments and multi-family homes",
+   "paragraphs": [
+    "Not every Bellingham home is a house on its own lot. Census tables show 635 units in buildings with five or more homes, 53 mobile homes, and 8% of the stock in buildings of two to four units. Condo owners often own only the paint inward: the structure, the slab and the shared waste stack can belong to the association, whose written approval and quiet-hour rules have to be in hand before a layout is redrawn.",
+    "Inside a two- or three-family building, opening a ceiling or a party wall can break the fire-rated separation between apartments, and the building official will want to see how it is restored. Each pipe, gas line or circuit that is added or moved goes on a permit held by the licensed trade doing it. Town contacts are on our [Bellingham page](/service-areas/bellingham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is living at home through the work realistic?",
+   "a": "Often it is, with the work split into phases and the dusty zone closed off by plastic and a zipper door. Losing the only bathroom or the kitchen is the part to plan around."
+  },
+  {
+   "q": "Who draws the plan for a removed wall?",
+   "a": "For a bearing wall, a structural engineer or a designer works out the beam and post sizes. The building office will want that drawing with the permit application."
+  },
+  {
+   "q": "Is a permit required to finish the basement?",
+   "a": "Yes. Yes. The framing, the electrical and any plumbing each get a permit and an inspection, and a bedroom adds the escape opening to the list."
+  }
+ ],
+ "sources": "Census table B25024, 2020-2024 survey; the state residential code (escape openings); state lead rules."
+}

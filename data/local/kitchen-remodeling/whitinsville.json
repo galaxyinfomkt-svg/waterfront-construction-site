@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "whitinsville",
+ "meta": "Kitchen remodeling in Whitinsville, MA: houses split between pre-1940 mill stock and a 1980s-1990s wave, what each hides in the walls, and the permits.",
+ "answer": "The median Whitinsville home dates to 1962, yet that middle hides two very different kitchens: one in a house from before the war, another in the 26% of homes built in the 1980s and 1990s. Waterfront Construction plans and builds both; layouts and the steps of a remodel are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Two kinds of kitchen behind the cabinets",
+   "paragraphs": [
+    "In a mill-era house the kitchen may be small, sometimes tucked into a rear ell added after the main block. Walls are likely plaster on wood lath, floors may slope toward the old foundation, and the wiring can include generations of add-ons, from knob-and-tube to extension circuits run along the baseboard. Opening a wall there is where the budget for surprises gets used.",
+    "A house from the 1980s or 1990s brings drywall, plywood subfloor and modern cable, which makes demolition predictable. Look there for another set of problems: a builder-grade range hood vented into the cabinet above instead of outdoors, a single circuit shared by several countertop outlets, and a laminate floor laid over older vinyl. Each is cheaper to fix while the room is open.",
+    "Ask for the estimate to list an allowance for what is found behind the walls, separate from the fixed price for cabinets and counters."
+   ]
+  },
+  {
+   "heading": "Layout in a narrow room",
+   "paragraphs": [
+    "A mill house kitchen can be tight, with a door on almost every wall. A galley run or an L that keeps the sink near the existing drain stack saves plumbing cost; moving the sink to an island means a new drain line under the floor and usually venting that has to reach the roof or use an air admittance valve where code allows.",
+    "Utility gas heats about 37% of homes in the village, so a gas line may already be in the basement. Shifting a range more than a short distance means a new gas line, and an exhaust hood ducted outside belongs in the same plan."
+   ]
+  },
+  {
+   "heading": "Which permits the work needs",
+   "paragraphs": [
+    "Swapping cabinets, counters and finishes needs no building permit in Massachusetts. Removing or moving a wall does, and moving a sink or a gas line needs a permit from a licensed plumber or gas fitter, while new circuits are pulled by a licensed electrician. On a house built before 1978, opening painted walls also brings in lead-safe practice once more than 6 square feet in the room is disturbed.",
+    "For a Whitinsville address, those permits are filed with Northbridge; the office is listed on our [Whitinsville page](/service-areas/whitinsville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our documented kitchen is in Mansfield, about 24 miles east: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room; it does not show the walls as they were opened, and it is not a mill house."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the sink where it is to save money?",
+   "a": "Yes. Leaving it near the existing drain avoids new drain and vent lines under the floor."
+  },
+  {
+   "q": "Does a new kitchen in Whitinsville need a building permit?",
+   "a": "Not for cabinets and counters alone. Moving walls does, and plumbing, gas and electrical each need their own."
+  },
+  {
+   "q": "What should I expect behind the walls of an old kitchen?",
+   "a": "Plaster on lath, older wiring and uneven framing are possible. An allowance line covers them without guessing."
+  }
+ ],
+ "sources": "Census B25034, B25035 (Whitinsville CDP); MA permit rules; 454 CMR 22.00.",
+ "derived": {"26": "12+14"}
+}

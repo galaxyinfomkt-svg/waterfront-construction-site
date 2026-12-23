@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "devens",
+ "meta": "Exterior painting in Devens, MA: trim repainting cleared by commission staff, matching existing colors, lead on pre-1978 wood, 47 inches of rain a year.",
+ "answer": "Repainting is one of the few exterior jobs in Devens that the commission treats as routine. Waterfront Construction repaints clapboard, trim and doors here; on the historic streets the work still has to keep the building looking as it does now. Prep, primers and paint systems in general are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Maintenance, not alteration",
+   "paragraphs": [
+    "The commission's homeowner FAQ names painting a doorway or trim as routine maintenance that its staff can clear administratively, without sending it to the Massachusetts Historical Commission. The condition is that the repair does not change the appearance of the property and matches the existing material.",
+    "So the safe plan in the Elm and Walnut, Auman and Bates Street districts is to repaint in the existing colors. Before scraping, photograph each elevation and take a chip of the current body and trim color for matching. A change of color scheme, replacement of rotted trim with a different profile, or a switch from wood to a composite board moves the job out of the routine category, and that is a conversation with commission staff first.",
+    "Massachusetts does not require a building permit to paint, though the association may still want the colors on file. Check its rules before the ladders go up."
+   ]
+  },
+  {
+   "heading": "Lead and old layers",
+   "paragraphs": [
+    "Some 54% of homes in Devens were built before 1980, and nearly all of those well before 1978, because only 1% date from the 1970s. On any of them, prep that breaks up over 20 square feet of old exterior paint makes it a lead-safe job under 454 CMR 22.00.",
+    "That shapes the prep: wet scraping and sanding with dust collection, plastic sheeting on the ground under every wall, and no open-flame burning or dry power sanding. The estimate should say how many walls get full prep and how many only a wash and spot prime, and how the debris is bagged and removed."
+   ]
+  },
+  {
+   "heading": "Weather and the schedule",
+   "paragraphs": [
+    "Devens averages 47 inches of precipitation a year. Old clapboard that has been wet needs time to dry before primer goes on, and a moisture meter reading on the siding is worth asking for on the morning paint starts. Peeling that always returns in the same spot below a window or a gutter usually means water behind the board, and painting over it without fixing the source holds for a season or so.",
+    "Any wood scraped down to bare fiber wants primer before the crew leaves that evening. More on the commission's office is on our [Devens page](/service-areas/devens)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need approval to repaint my house the same color?",
+   "a": "Under the commission's FAQ, repainting trim and doorways to match is routine maintenance handled by staff. Check with the association as well."
+  },
+  {
+   "q": "Can I pick a new color in the historic district?",
+   "a": "A change of appearance is not routine. Ask commission staff before buying paint, and bring the proposed colors."
+  },
+  {
+   "q": "Do the newer houses in Devens need lead-safe prep?",
+   "a": "Homes built after 1978 are outside the state lead rule, but the association may still have color and upkeep rules."
+  }
+ ],
+ "sources": "Devens Enterprise Commission homeowner FAQ, read 2026-12-23; Census ACS 2020-24, Devens CDP (B25034); NOAA RCC-ACIS 1991-2020; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

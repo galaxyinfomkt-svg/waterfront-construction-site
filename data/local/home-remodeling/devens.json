@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "devens",
+ "meta": "Home remodeling in Devens, MA: 68 homes in larger buildings, the association referral form, opening walls in pre-war and brand-new houses.",
+ "answer": "Waterfront Construction takes on whole-house and layout remodels in Devens, where a quarter of the homes sit in buildings of five or more units and the rest split between pre-war houses and very new ones. Layout changes go through the Devens Enterprise Commission. What a remodel covers in general is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a condominium",
+   "paragraphs": [
+    "Of the 273 homes the Census finds in Devens, 68 are in buildings of five or more units, 25% of the total, and 189 are detached houses. Where those units are condominiums, the walls between units, the floor structure, the roof and often the plumbing stacks are common elements, owned by the association rather than the unit owner.",
+    "So the first document is the condominium association's improvement request form, filed before the commission's permit. Describe exactly which walls move. Removing a partition inside the unit may be routine; cutting into a demising wall, a floor joist or a shared stack usually needs the association's written consent and, for structure, an engineer's letter.",
+    "Ask the association for its rules on work hours, elevator or stair protection, dumpster placement and noise. In an occupied building those rules govern the schedule as much as the trades do."
+   ]
+  },
+  {
+   "heading": "Walls in a pre-war house",
+   "paragraphs": [
+    "Taking out a wall in a house from before 1940 starts with finding what it carries. Floor joists from that era often run the short way across the house and land on a center bearing wall, and that wall may also carry the floor above. Replacing it with an open plan means a beam sized for the span, posts down to a footing in the basement, and a building permit with framing drawings.",
+    "Plaster ceilings crack when the structure moves, so expect to repair ceilings in the rooms next to the opening too, and have the estimate say so. A new basement bedroom needs an emergency escape opening, and in Devens any new window well or exterior stair means digging, which brings in the commission's soil management steps."
+   ]
+  },
+  {
+   "heading": "Changes to a newer house",
+   "paragraphs": [
+    "On homes built since 2010, remodeling is usually about finishing a basement or opening a kitchen to a family room. The structure is often engineered lumber with set spans, and its manufacturer's rules say where a joist or beam may be cut or drilled. Ask for those rules to be checked before any hole is drilled. Office details are on our [Devens page](/service-areas/devens)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing work on video",
+  "text": "Our Lynnfield winter framing videos, 29 miles east, show new walls in ZIP System sheathing over a gray-sided first floor. It is an addition, not an interior remodel, and does not show a condominium job."
+ },
+ "faqs": [
+  {
+   "q": "Do I need the condominium association's approval to move a kitchen?",
+   "a": "Usually, if it touches plumbing stacks, floor structure or shared walls. File its improvement request form before the commission's permit application."
+  },
+  {
+   "q": "Who issues the building permit for a remodel in Devens?",
+   "a": "The Devens Enterprise Commission, along with plumbing, gas and electrical permits."
+  },
+  {
+   "q": "Can a bearing wall in an old house be removed?",
+   "a": "Often, with a beam and posts sized for the load, framing drawings, and a building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Devens CDP (B25024, B25034); Devens Enterprise Commission residents page, read 2026-12-23; IRC R310.",
+ "derived": {}
+}
