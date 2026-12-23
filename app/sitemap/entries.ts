@@ -8,6 +8,7 @@ import { townCopy } from "@/lib/town-copy";
 import { areaCopy } from "@/lib/area-copy";
 import { getContent, serviceProjects, projectCardImage } from "@/lib/service-content";
 import { townPageIndexed } from "@/lib/index-policy";
+import { localPage, hubPage, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
 
 // Sitemaps (audit 07 T02, 09 AEO-H5, 03 M3, 02 L3, 04 §4.4, 05 PG-L1; study 01 §4).
 //
@@ -167,7 +168,10 @@ function townEntries(s: Service): Entry[] {
   return allCities.filter((c) => townPageIndexed(s.slug, c)).map((c) => {
     const slug = citySlug(c);
     const k = townCopy(s, c); // the page's own data: its visible "Updated" date and the photos it shows
-    return { url: url(`/services/${s.slug}/${slug}`), lastmod: lastmod(k.updated.iso), ...withImages(townImages(slug, k)) };
+    // Authored pages show LOCAL_PAGES_UPDATED as their visible date and dateModified (components/LocalBody.tsx,
+    // app/services/[slug]/[city]/page.tsx); the sitemap must say the same (it said the template date before 22/12/2026).
+    const iso = localPage(s.slug, slug) ? LOCAL_PAGES_UPDATED : k.updated.iso;
+    return { url: url(`/services/${s.slug}/${slug}`), lastmod: lastmod(iso), ...withImages(townImages(slug, k)) };
   });
 }
 
@@ -175,7 +179,8 @@ function townEntries(s: Service): Entry[] {
 function areaEntries(): Entry[] {
   return allCities.map((c) => {
     const k = areaCopy(c); // the page's own data: its visible "Updated" date and the photos it shows
-    return { url: url(cityHubPath(c)), lastmod: lastmod(k.updated.iso), ...withImages(areaImages(k)) };
+    const iso = hubPage(citySlug(c)) ? LOCAL_PAGES_UPDATED : k.updated.iso; // same rule as the town pages above
+    return { url: url(cityHubPath(c)), lastmod: lastmod(iso), ...withImages(areaImages(k)) };
   });
 }
 
