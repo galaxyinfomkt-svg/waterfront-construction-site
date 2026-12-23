@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "medfield",
+ "meta": "Exterior painting in Medfield, MA: trim on Greek Revival, Queen Anne and Colonial Revival houses, lead-safe prep on old layers, and district color review.",
+ "answer": "Medfield's surveyed old houses range from Federal and Greek Revival through Queen Anne to Colonial Revival, and each style puts its paint trouble in a different place: broad flat boards on one, hundreds of small edges on another. Waterfront Construction paints house exteriors in Medfield; surface prep and coating systems are described on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Where each style loses its paint",
+   "paragraphs": [
+    "Of the houses the Massachusetts Historical Commission has recorded in town, Colonial Revival leads with 48, then Queen Anne with 44, Greek Revival with 42, Federal with 27 and Italianate with 21. On a Greek Revival front the wide corner pilasters, the deep frieze board under the eaves and the flat door surround are large planes that face the weather; checking and peeling there is visible from the sidewalk. A Queen Anne carries patterned shingles, sawn brackets and turned porch posts and spindles, each with end grain and joints where water lingers. Federal and Colonial Revival houses have fine cornice and door moldings whose profiles fill with a century of coats until the detail disappears.",
+    "Ask for those parts to be priced separately from the clapboard field. Scraping a dentil course or a run of brackets by hand is slow, careful work, and one lump number for the house hides how the labor is spread."
+   ]
+  },
+  {
+   "heading": "Lead in the bottom coats",
+   "paragraphs": [
+    "With 13% of Medfield's homes built before 1940 and 64% before 1980, the first layers on most older siding were brushed on when lead pigment was normal. The state's lead-safe rules start once paid work disturbs more than 20 square feet of painted exterior surface: plastic on the ground well out from the wall, chips caught before they blow into the next yard, dry sanding and open-flame removal off the table, and a cleanup check at the end. On a gusty day, ask how the containment stays down and where the bagged debris goes.",
+    "Some peeling starts inside the wall. Paint lifting in a strip just above the foundation, or under a bathroom or kitchen window, points to moisture driving outward, and new paint over it fails the same way. A vapor-open primer and finish help, but so do a bath fan that really vents, gutters that drain and soil graded away from the sill."
+   ]
+  },
+  {
+   "heading": "Districts, permits and color",
+   "paragraphs": [
+    "Repainting needs no building permit. Inside Medfield's local historic districts, the Historic District Commission reviews exterior changes visible from a public way. We could not confirm whether a new color by itself is exempt here, so for a house in the Town Center district call the commission before settling on a scheme. Other local reviews are summarized on our [Medfield page](/service-areas/medfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What months work for exterior paint here?",
+   "a": "Late spring to early fall, on days when the siding will stay above the label's minimum temperature through the night. A coat put on late in the afternoon can be spoiled by heavy evening dew."
+  },
+  {
+   "q": "Does the whole house need stripping?",
+   "a": "No. Strip only where the coating has let go down to the wood. Taking off sound paint creates lead dust and expense without making the new finish last longer."
+  },
+  {
+   "q": "How can we learn an old house's first colors?",
+   "a": "Sand a small, stepped window through the layers in a sheltered spot such as the underside of a sill. A paint conservator can read the sequence with a microscope."
+  }
+ ],
+ "sources": "MHC inventory (MACRIS) via MassGIS; ACS 5-year 2020-2024 (B25034); 454 CMR 22.00; 780 CMR; M.G.L. c.40C.",
+ "derived": {}
+}

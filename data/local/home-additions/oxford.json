@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "oxford",
+ "meta": "Home additions in Oxford, MA: setbacks, septic review for a new bedroom, the by-right ADU, stretch energy code since 2020, and a roof built for 35 psf.",
+ "answer": "Four things decide whether an Oxford house can grow, and all of them come before a sketch: how much of the lot zoning leaves open, whether the waste water goes to a septic tank or a sewer main, whether a separate apartment would qualify under the state ADU law, and how the new rooms will satisfy the energy code the town chose. Waterfront Construction frames additions here and puts each of those answers in writing on the estimate. The building sequence, footing to ridge, is explained on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Lot lines, the leach field and an accessory unit",
+   "paragraphs": [
+    "No addition goes up in Massachusetts without a building permit, and the town's zoning dictates the minimum distance between new walls and every property line. Dig out the certified plot plan from the closing package, or the parcel map from the assessor, and measure. It usually settles quickly whether the new space can push toward the back yard, sideways, or only upward.",
+    "Then find out where the drains go. A house with its own septic system that gains a bedroom gets a sizing check from the Board of Health under Title 5, and a tank or leach field rated for fewer bedrooms may have to be upgraded before the room is approved. Our records do not show which Oxford streets are sewered, so look at the assessor's property card or phone the health office before design money is spent.",
+    "State law changed on February 2, 2025: a single-family lot may now carry one accessory dwelling unit without a special permit, capped at 900 square feet or half the floor area of the main house, the smaller of the two. Think of a suite above the garage or a one-bedroom wing for an aging parent. The by-right status skips the zoning hearing, not the building permit, the setbacks or the Title 5 review."
+   ]
+  },
+  {
+   "heading": "Energy code, roof load and matching the old house",
+   "paragraphs": [
+    "Oxford signed on to the Massachusetts stretch energy code as of January 1, 2020, per the state energy office's adoption list. The new walls, ceiling and glazing of an addition are therefore held to that code: deeper insulation, continuous air sealing, and a plan for where the new shell ties into the old one. That tie-in is the weak point, so ask how the drawings detail it at the wall and at the roof.",
+    "For a low-slope roof the code figure in Oxford is 35 psf of flat-roof snow. A one-story addition with a shallow shed roof, or one parked under the main eave where snow slides and piles, must be framed for that load and for the extra drift. The rafter or truss sizing against it should be on paper.",
+    "The Census median value for an owner-occupied Oxford house is $374,900, a useful yardstick when the price of new square footage is on the table. Carrying the old roof pitch, the same siding reveal, similar window shapes and trim of the same depth onto the new part makes it look like it was always there, which buyers notice. Building Department contacts are on our [Oxford page](/service-areas/oxford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed while framing",
+  "text": "Shot in winter in Lynnfield, about 51 miles northeast of Oxford, our framing videos track an addition as it climbs: green ZIP System sheathing on the new upper walls above a first story clad in gray siding, and red roof sheathing going onto fresh rafters. You see the framing order in the cold; you learn nothing from them about Oxford zoning or septic."
+ },
+ "faqs": [
+  {
+   "q": "Is an in-law apartment allowed in Oxford without going to zoning?",
+   "a": "On a single-family lot, yes, for one unit within the state size cap, since 2025. The building permit, setback limits and any septic review still apply."
+  },
+  {
+   "q": "Up or out: which costs less?",
+   "a": "That turns on the house. A second floor saves on foundation and lot space, provided the existing walls and footings are found strong enough to take it; building out needs new footings and open ground."
+  },
+  {
+   "q": "Could one more bedroom force a septic upgrade?",
+   "a": "Yes. Where the house has a private system, Title 5 ties the system's design to the bedroom count, and the Board of Health checks that before a permit goes out."
+  }
+ ],
+ "sources": "State code snow table (780 CMR); DOER stretch code list, Nov 2026; Title 5 (310 CMR 15.000); Census ACS 5-year home value."
+}

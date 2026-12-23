@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "wellesley",
+ "meta": "Exterior painting in Wellesley, MA: 1,205 inventoried buildings, 493 Colonial Revival, Cottage Street review, prep on old wood and lead-safe work.",
+ "answer": "Exterior painting in Wellesley is mostly repainting old wood: the Massachusetts Historical Commission has 1,205 buildings in town on its inventory, and 493 of them are Colonial Revival. Waterfront Construction paints siding and trim here with the prep that old surfaces need. Products and the standard sequence are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The styles on Wellesley's streets",
+   "paragraphs": [
+    "MACRIS lists 26 Wellesley buildings dated before 1800, 444 from the 1800s and 634 from 1900 to 1949, the oldest recorded at 1695. After Colonial Revival, the most recorded styles are Craftsman with 88, Queen Anne with 83, Victorian Eclectic with 76, English Revival with 62 and Greek Revival with 49.",
+    "Each style asks something different of a painter. Colonial Revival houses are about long runs of clapboard and crisp white or off-white trim, where any uneven sanding shows in raking light. Queen Anne and Victorian houses carry turned posts, brackets and shingle bands that take hand work and, if the owner wants it, several colours. Craftsman houses often have stained shingles and exposed rafter tails; painting over a stain finish is a choice that is hard to reverse, so decide it before the first coat."
+   ]
+  },
+  {
+   "heading": "Prep comes before colour",
+   "paragraphs": [
+    "Paint fails on old wood for three reasons: moisture from inside the wall, a weak layer underneath, and no primer on bare spots. Walk the house with the painter and point at peeling patches; peeling only on the bathroom or kitchen wall points to moisture, which no paint fixes.",
+    "On a house from before 1978, scraping and sanding more than 20 square feet of exterior paint brings in the state lead-safe rules. That means ground covers, no open-flame burning or uncontained power sanding, daily cleanup and a final check. A painter who does not mention it on an old Wellesley house is skipping a step, and the estimate should show the containment as its own line.",
+    "Ask how bare wood will be primed, which putty or filler goes into old nail holes, and whether rotted sill ends or clapboard will be replaced by a carpenter before the painting starts. A repainting job is also the moment to repair storms, gutters and flashing over trim."
+   ]
+  },
+  {
+   "heading": "Cottage Street and the colour question",
+   "paragraphs": [
+    "Painting needs no building permit under the state code. The Cottage Street Historic District is the exception to watch: its 65 properties fall under the Historic District Commission, which reviews alterations to exterior features. We did not confirm whether Wellesley's commission reviews paint colour, so a property owner there should ask before choosing a new scheme. The town's districts are listed on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my old paint has lead?",
+   "a": "Assume it on any pre-1978 house, or have it tested. The rules cover the work either way once the area is above the threshold."
+  },
+  {
+   "q": "Can painting go on in late fall?",
+   "a": "Only while the surface and the air stay above the paint maker's minimum through the drying time. Cold nights are the limit, not the daytime high."
+  },
+  {
+   "q": "Do I need to strip the house to bare wood?",
+   "a": "Rarely. Loose and failing paint comes off; sound paint is scuffed and primed."
+  }
+ ],
+ "sources": "Massachusetts Historical Commission MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; Wellesley Historic District Commission page (search copy).",
+ "derived": {}
+}

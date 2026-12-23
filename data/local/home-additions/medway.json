@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "medway",
+ "meta": "Home additions in Medway, MA: setbacks and the town ADU bylaw, septic and Title 5, the stretch energy code since 2011, snow loads, matching the house.",
+ "answer": "Medway has added few houses since 2000, so a family that needs space here mostly gets it by building onto the house it owns. Before a floor plan, an addition in town has to clear the lot: setbacks, the septic or sewer question, and Medway's accessory dwelling bylaw. Our general approach to additions is on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Where new space comes from",
+   "paragraphs": [
+    "Only 5% of Medway's homes were built in the 2000s, 4% in the 2010s and 1% so far in the 2020s, according to the Census. Against 3,851 detached single-family houses, that slow pace means the extra bedroom or family room is more often framed in a back yard or over a garage than found in a newer subdivision.",
+    "The three common shapes each have a hard part. A one-story rear wing lives or dies on its foundation and on the joint where its roof meets the old one. Rooms over a garage depend on whether the garage walls, slab edge and footings can take a floor and roof above them, which an engineer should check. Adding a whole second story loads first-floor walls, headers and footings well beyond what they were framed for, and the household normally moves out while the roof is off."
+   ]
+  },
+  {
+   "heading": "The lot decides first",
+   "paragraphs": [
+    "Any addition requires a building permit, and the design must sit inside the zoning setbacks for its district. Medway's Building Department page links the zoning bylaw and map and a separate ADU zoning bylaw; where to file is on our [Medway page](/service-areas/medway). Measure from the lot lines with the setback table in hand before paying for drawings, because a side-yard limit can kill a layout that looked easy.",
+    "Next, settle sewer versus septic. A house on a private system that gains a bedroom goes to the Board of Health under the state's Title 5 rules (310 CMR 15.000), and the system may need more capacity to match the new bedroom count. That answer can resize the project, so get it ahead of design.",
+    "For an in-law unit, state law since February 2, 2025 permits one ADU by right in single-family zones, capped at 900 square feet or half the main home's floor area if that is less. Medway's own ADU bylaw adds the local conditions, and it is the document a designer should start from."
+   ]
+  },
+  {
+   "heading": "Code, snow and fitting in",
+   "paragraphs": [
+    "Medway has been a stretch energy code town since July 1, 2011, so new rooms are held to tighter insulation and air-leakage targets than the original house was likely built to. The drawings should show how the two thermal envelopes join at the connecting wall and roof so the seam does not become the coldest spot in the house.",
+    "Table 301.2(2) assigns the town a 40 psf ground snow load and a 35 psf flat-roof snow load. A low-slope addition roof is designed to the second figure, and where a new roof butts into the old one, sliding and drifting snow collects at the valley, so the rafters, headers and ledger there get their own sizing. Outside, line up siding exposure, trim widths, roof pitch and window head heights with the existing house; those decide whether the addition reads as part of it."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Porch addition from the ground up",
+  "text": "Thirteen miles northeast, in Needham, we documented a covered porch added across the front of a two-story colonial, from the excavation and a fresh concrete foundation to the posts and roof frame, with Tyvek on the house wall behind. It is a porch rather than heated living space, and it is not in Medway."
+ },
+ "faqs": [
+  {
+   "q": "Who draws the plans for an addition?",
+   "a": "A designer or architect prepares the drawings the permit needs, and an engineer sizes beams, headers and footings where loads require it. Bring the setback numbers and the septic answer to the first meeting."
+  },
+  {
+   "q": "Can we stay home while it is built?",
+   "a": "For a rear or side wing it is often possible, with the new rooms sealed off from the lived-in ones. When a second story goes on or the main roof is opened, plan to be elsewhere for that phase."
+  },
+  {
+   "q": "Does an accessory apartment need a separate entrance?",
+   "a": "That is set by the state ADU rule and Medway's bylaw, not by the builder. Read the town bylaw, or ask the Building Department, before the plan is drawn."
+  }
+ ],
+ "sources": "Year built and structure type: American Community Survey 2020-2024 (B25034, B25024). Stretch code: Mass. DOER adoption list. Snow: 780 CMR Table 301.2(2). Septic: 310 CMR 15.000."
+}

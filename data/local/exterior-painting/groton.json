@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "groton",
+ "meta": "Exterior painting in Groton, MA: 591 inventoried historic buildings, Victorian brackets and Federal cornices, oil under latex, colour hearings.",
+ "answer": "Massachusetts' historic inventory lists 591 buildings and sites in Groton, one dated as early as 1660, and inside the town's local districts a change of paint colour goes before a commission hearing. Waterfront Construction repaints the outside of Groton houses, old and new. Coatings and the order of the work are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The town's styles, seen from a ladder",
+   "paragraphs": [
+    "Among dated entries, 66 predate 1800, 304 belong to the 1800s and 148 to the first half of the twentieth century. Victorian Eclectic leads the style count with 93 records, then Federal with 83, Greek Revival with 81 and Colonial Revival with 55.",
+    "A painter prices those very differently. Victorian Eclectic houses come with sawn brackets, spindle friezes, turned porch columns and fish-scale shingle bands, where most of the time goes into a small surface. Federal facades are restrained, but their delicate cornice mouldings, fanlights and slender sash bars hide failing glazing compound. Greek Revival pilasters and broad entablatures are long flat planes that telegraph every old paint ridge unless they are sanded smooth."
+   ]
+  },
+  {
+   "heading": "Getting paint to stick to old paint",
+   "paragraphs": [
+    "Most village houses wear decades of oil paint beneath their newest latex coat. Latex rolled over chalking or shiny oil curls away in strips. A durable job goes in this order: wash, scrape until the edge stops lifting, sand those edges level, prime bare wood and exposed oil with a product rated for both, caulk joints, then two finish coats. The written scope should name the primer.",
+    "Clapboards that are split or cupped come out and are replaced with matching stock; spongy wood at window sills, drip caps and the lower ends of corner boards is dug out and rebuilt with wood or epoxy before paint. Paint applied over decay is wasted.",
+    "On a house older than 1978, disturbing over 20 square feet of exterior paint triggers the state's lead regulation, with ground sheeting, a ban on torching and uncontained power sanding, and a verified cleanup. A single elevation can cross that line, so price the job as lead-safe from day one."
+   ]
+  },
+  {
+   "heading": "Hearings for colour",
+   "paragraphs": [
+    "The state building code requires no permit for painting. In Groton's local historic districts, the commission's general letter says a new colour on the body, trim, doors or details needs a hearing, while repainting in the existing colour does not, and paint chips go in with the application. Elevations not visible from a public street, way or park are exempt. The districts are named on our [Groton page](/service-areas/groton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Must an old house be stripped to bare wood?",
+   "a": "No. Remove only failing paint. Stripping sound coats is slow, multiplies lead dust and rarely makes the job last longer."
+  },
+  {
+   "q": "What is the cut-off date for fall painting?",
+   "a": "The point where nights fall below the minimum on the product label for air and surface temperature. Ask which product's figure applies."
+  },
+  {
+   "q": "I am in a district and want the same colour. Do I file?",
+   "a": "The commission's letter says same-colour repainting needs no hearing. A different colour does; ask the commission if in doubt."
+  }
+ ],
+ "sources": "Inventory: MHC MACRIS via MassGIS; lead: 454 CMR 22.00; Groton HDC letter (search copy, 2026-12-23).",
+ "derived": {}
+}

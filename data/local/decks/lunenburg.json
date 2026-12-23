@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "lunenburg",
+ "meta": "Decks in Lunenburg, MA: framing for a 60 psf ground snow load, footings below frost, a flashed ledger, wetland review and the deck permit.",
+ "answer": "The state code assigns Lunenburg a ground snow load of 60 pounds per square foot, so a deck in town has to be framed for what sits on it in February as much as for a cookout in July. Waterfront Construction designs and builds decks for Lunenburg yards; boards, rail styles and layouts are covered on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Snow that stays on the boards",
+   "paragraphs": [
+    "That load comes from Table 301.2(2) of the Massachusetts residential code. A deck is a flat, open platform with nothing to shed weight, and snow sliding off a roof can pile far deeper along the house wall than out on the open yard. Joist size and spacing, beam spans and the number of posts all come out of the span tables the inspector works from, so the drawing filed with the permit should show each of them instead of leaving the sizing to whoever shows up with the lumber.",
+    "Two choices tend to push the frame up a size. Composite and PVC boards usually call for closer joist spacing than wood decking, so the board maker's installation guide should be read before the frame is priced. A hot tub, or a roof planned over part of the deck in a later year, puts a heavy concentrated load in one spot that needs its own beam and footings. Mention either one at the first visit."
+   ]
+  },
+  {
+   "heading": "Footings that the frost cannot lift",
+   "paragraphs": [
+    "Frost forms on roughly 138 nights in an average Lunenburg year. A footing that stops above the frost line gets nudged up each winter and drops back unevenly each spring, which is how stairs pull away from a landing and a beam drifts out of level. Each footing goes down to the depth the building official requires, onto undisturbed soil, with a bearing area sized for the post it carries.",
+    "The Census counts 3,814 detached single-family houses in town. On a lot of your own, the layout answers to you, the zoning setbacks and the inspector, and the slope of the yard drives the design. Where the grade falls away, the outer posts get tall; the estimate should say how they are braced and whether the stairs end on a pad that drains instead of on bare lawn."
+   ]
+  },
+  {
+   "heading": "Where the deck meets the house",
+   "paragraphs": [
+    "An attached deck hangs its inner edge on a ledger board fastened to the house rim joist with through-bolts or structural screws, never nails alone, and flashed so rain cannot collect behind it. On an older house the rim can be hidden behind siding and sheathing that have gone soft. Pulling siding along the ledger line lets the rim be probed first. A freestanding deck on its own beam beside the house avoids that wall entirely, at the cost of an extra row of footings.",
+    "If a brook, pond edge or wet meadow lies near the back of the lot, check before digging: within 100 feet of a wetland the Conservation Commission may have to review the work first, and post holes count as work. An attached deck needs a building permit even when it copies the old one in the same spot. The town office that takes the application is listed on our [Lunenburg page](/service-areas/lunenburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck and stair build on video",
+  "text": "Our 52-second walk-around video, from a Massachusetts job whose town is not published, shows pressure-treated railings and balusters, white lattice skirting, and gray treads with white risers beside a gray-sided house. It shows the finished surface and the stairs, not the footings or the load sizing described above."
+ },
+ "faqs": [
+  {
+   "q": "Should snow be shoveled off a deck?",
+   "a": "A frame sized to the code load can hold an ordinary winter. Clearing a path to the door and the drift along the house wall still helps the boards and the ledger flashing. Use a plastic shovel on composite."
+  },
+  {
+   "q": "Can the footings from an old deck be reused?",
+   "a": "Only when they are deep enough, sound, and sit exactly under the new post positions. Ask the inspector to look at them before the new frame goes on top."
+  },
+  {
+   "q": "Does a freestanding deck need a permit?",
+   "a": "The state rule speaks of attached decks. For one that stands on its own, the local building official decides, so ask before ordering material."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25024); 310 CMR 10.02.",
+ "derived": {}
+}

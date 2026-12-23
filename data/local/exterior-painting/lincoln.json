@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "lincoln",
+ "meta": "Exterior painting and staining in Lincoln, MA: refinishing cedar on modern houses, lead-safe prep on old clapboard, and the district color question.",
+ "answer": "Waterfront Construction refinishes house exteriors in Lincoln from its Northborough office, 19 miles away. A large share of the town's recorded houses are mid-century modern, and their wood was usually stained, so the first decision is often stain or paint, before any color. How we sequence prep and coats in general is on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Stained cedar asks for different work",
+   "paragraphs": [
+    "Semi-transparent and solid stains on rough-sawn cedar or redwood do not peel the way paint does. They wear thin, first on the south and west walls and at the bottom courses where splash-back hits. Refreshing them means washing, removing mildew, sometimes a wood brightener to even out gray patches, and a new coat soaked into the grain. Scraping and sanding a stained wall the way you would a painted one only scars the boards.",
+    "Once a wall goes from stain to paint, it rarely goes back. Paint over decades of stain needs a primer made to bond to it, and from then on the house is on a repaint cycle with its scraping and caulking. Before choosing, look at the trim and fascia: on a flat-roofed house with little overhang the upper boards get no shelter, and soft wood there should be replaced before any finish goes on.",
+    "Long runs of fixed glass are common on these houses. The estimate should say how glass and aluminum frames will be masked, and that the sealant at the glazing stops is a glazing product, left to a glazier if it has failed, not painter's caulk."
+   ]
+  },
+  {
+   "heading": "Old paint on the farmhouses and colonials",
+   "paragraphs": [
+    "On any house built before 1978, assume the lower layers contain lead until a test says otherwise. When paid work disturbs more than 20 square feet of exterior paint, the state's lead-safe rules set how the job runs: plastic on the ground well past the drip line, wet scraping or sanders connected to a HEPA vacuum, no heat guns at high setting or torches, and cleanup checked before the crew leaves. Ask the painter to describe those steps on the estimate itself.",
+    "The sequence on bare and weathered wood decides how long the job lasts. Loose paint comes off down to a firm edge, exposed wood gets primer while it is dry, rotten sill nosings and window aprons are cut out and patched in matching profile, and joints are caulked over primer, never on raw wood. Two finish coats then go on within the temperature range printed on the can."
+   ]
+  },
+  {
+   "heading": "Color inside a historic district",
+   "paragraphs": [
+    "Repainting needs no building permit in Massachusetts. Inside one of Lincoln's local historic districts the Historic District Commission still reviews exterior changes that can be seen from a public way, through its own application. The town pages we read do not say whether a change of color alone falls under that review, so call the commission before you buy paint and keep its answer in writing. If you plan to swap clapboard or trim while painting, that part is almost certainly reviewed. The district list and town contacts are on our [Lincoln page](/service-areas/lincoln)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does stain need scraping like paint?",
+   "a": "Usually not. Stain wears away rather than lifting, so cleaning and recoating is the normal routine. Scraping is only for spots where an old solid stain has started to flake."
+  },
+  {
+   "q": "Is a lead test worth doing before asking for prices?",
+   "a": "Yes, on a pre-1978 house. A test result lets every bidder price the same containment, and it tells you whether lead rules apply at all."
+  },
+  {
+   "q": "Can the trim be painted without redoing the whole body?",
+   "a": "Often. Trim, doors and sashes weather faster than the walls, and a trim-only job can bridge to a full repaint a few seasons later, as long as the colors are matched to the existing body."
+  }
+ ],
+ "sources": "Town of Lincoln historic district FAQ, read through a search copy on December 23, 2026; state lead rule (454 CMR); state building code on painting.",
+ "derived": {}
+}

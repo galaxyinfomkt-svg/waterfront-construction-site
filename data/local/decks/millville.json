@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "millville",
+ "meta": "Decks in Millville, MA: 132 frost nights a year, footings on sloped valley lots, ledgers on old balloon-frame walls, second-floor porches, wetland review.",
+ "answer": "Millville's town center logs about 132 nights a year below freezing, and over 1991 to 2020 the yearly count ran from 112 to 153. A deck footing that stops above the frost line gets jacked up a little every winter until stairs and rails go out of line. Waterfront Construction builds and rebuilds decks in Millville; lumber, boards and railing options are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings on a hillside lot",
+   "paragraphs": [
+    "Where a lot slopes away from the back door, it leaves one side of a deck a step off the grade and the far side eight or ten feet in the air. Tall posts change the design. They need bracing or a beam layout that resists racking, and the footings at the low end often sit in the wettest soil on the lot. Each pier bears on undisturbed ground below frost depth, the inspector looks at the open holes before concrete is placed, and the post rests on a metal base above the concrete so its end grain stays dry.",
+    "Sometimes a hole hits ledge before it reaches depth. A pier pinned to sound ledge can be acceptable, but that is the inspector's call, so raise it early instead of finding out with the truck on site."
+   ]
+  },
+  {
+   "heading": "Hanging a deck on an old wall",
+   "paragraphs": [
+    "Houses from before 1940 are often balloon framed: the studs run past the second floor with a ribbon board let into them, and there may be no solid rim joist to bolt a ledger to. Before designing an attached deck on one of those houses, open the siding where the ledger would go and look. If there is no continuous band, or the sill is soft, a freestanding deck on its own beam next to the house is the sounder choice. Where a ledger does work, it is fastened with through-bolts or structural screws, never nails, and capped with flashing that sends water outward.",
+    "Two- and three-family buildings here often have stacked rear porches serving each floor. Rebuilding an upper porch is a load and egress question as much as a carpentry one, because it may be the second way out of an apartment. Its posts, guards and stairs have to meet current code, and the landlord should expect the plans to be reviewed as a means of egress."
+   ]
+  },
+  {
+   "heading": "Permit and wet ground",
+   "paragraphs": [
+    "An attached deck needs a building permit, with a plot plan showing distance to the lot lines. Within 100 feet of a wetland, which can include a stream bank, a pond edge or a wet hollow at the back of the yard, the Conservation Commission may need to review the plan before excavation. Ask the commission first; digging without its sign-off can stop the job. Millville's zoning bylaw makes the Building Inspector its enforcing officer, and the town offices can say how applications are taken. More on the town is on our [Millville page](/service-areas/millville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "One of our decks, filmed",
+  "text": "A 52-second clip walks around a finished deck: treated rails and balusters, gray decking, a stair with white risers, and white lattice screening the frame from view. Its town is not on record, so it shows the finish and stair layout, not footings or a ledger in Millville."
+ },
+ "faqs": [
+  {
+   "q": "How deep do the footings go?",
+   "a": "Below the frost depth set by the building code and the inspector, on undisturbed soil. Ask the Building Inspector for the depth required in town before digging."
+  },
+  {
+   "q": "Is lattice skirting a good idea?",
+   "a": "It hides the frame and keeps animals out, but leave gaps or a vented panel so air moves under the deck. Trapped damp air shortens the life of the joists."
+  },
+  {
+   "q": "Can an old porch be turned into a deck?",
+   "a": "Sometimes, if the framing and piers pass inspection. A porch built for a roof and posts may have footings in the wrong places for an open deck."
+  }
+ ],
+ "sources": "NOAA normals 1991-2020 via RCC-ACIS; ACS 5-year 2020-2024, Millville town (B25034, B25024); 310 CMR 10.02; Millville zoning bylaw (ecode360, search-engine copy).",
+ "derived": {}
+}

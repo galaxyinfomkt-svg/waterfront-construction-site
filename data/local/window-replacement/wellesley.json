@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "wellesley",
+ "meta": "Window replacement in Wellesley, MA: gas-heated houses, the town light plant, insert or full-frame units in old sash openings, and the lead rule.",
+ "answer": "In Wellesley, window replacement is mostly a question about old openings: whether the frame left in the wall is worth keeping and how the new glass fits a gas-heated house. Waterfront Construction does both kinds of replacement here, a unit set into the old frame or a complete tear-out. Window types and how each is installed are covered on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What heats the house decides the glass",
+   "paragraphs": [
+    "Of Wellesley's 9,174 occupied homes, the Census counts 6,433 heated by utility gas, which is 70%. Oil heats 1,373 homes, or 15%, and electricity 1,176, or 13%. For window glass that spread matters in a practical way: on a gas or oil house the payback from a better unit comes from fewer burner hours, while on an electric house it comes off a bill from the Wellesley Municipal Light Plant, a town-owned utility with its own rates and programs.",
+    "Ask for the U-factor and solar heat gain figures of the unit on the label, for each side of the house. South and west walls with big panes can take a higher solar gain to help in winter; north walls gain nothing from the sun and should get the lowest U-factor in the budget. A heat pump plan for the future is a reason to buy the better glass now, since a house that loses less heat can run on a smaller unit."
+   ]
+  },
+  {
+   "heading": "Keep the old frame or take it out",
+   "paragraphs": [
+    "A pocket or insert unit slides into the frame that is already there, so the interior casing and the outside trim stay put. That only makes sense if the jambs are plumb, the sill is hard when you push a screwdriver into it, and the head has not sagged. When any of those fail, the better route is to remove everything back to the studs and header, which exposes the framing, lets the opening be flashed with a sill pan and tape, and gives room to fill the space around the unit with low-expansion foam.",
+    "Houses with original double-hung sash usually hide sash-weight cavities beside each jamb. Those hollow boxes run from sill to head and leak cold air into the wall. If the plan is to keep the frame, the estimate should say how the cavities get filled before the new unit goes in. On a colonial front, the outside casing and the projecting sill shape the facade, so tear-out work should spell out whether that trim is saved, milled to match, or swapped for a new profile.",
+    "Order by opening. An old house that has settled for a century rarely has two windows of the same size, and a unit that arrives an eighth of an inch too big cannot be forced in."
+   ]
+  },
+  {
+   "heading": "Permit and lead-safe work",
+   "paragraphs": [
+    "A Massachusetts building permit covers replacement windows. If the house was built before 1978, the state lead-safe rules (454 CMR 22.00) apply to each and every window, small or large, because pulling sash scrapes paint off the stops, jambs and stool. Look for poly sheeting on both faces of the wall, wet scraping, HEPA cleanup and a wipe test before the room is handed back. Where to apply in town is on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "On the Lynnfield job, 21 miles to our northeast, black units went into a new two-story addition, three of them arched at the head, and the second floor of the original house was wrapped and refitted. Those are openings in new or stripped walls. The photos do not include a unit set into an old frame with weight pockets."
+ },
+ "faqs": [
+  {
+   "q": "Do I replace all the windows at once?",
+   "a": "Not necessarily. Grouping them by side of the house keeps the trim and glass consistent on each elevation and spreads the cost."
+  },
+  {
+   "q": "Is the lead rule only for big jobs?",
+   "a": "No. For windows it applies to every replacement on a pre-1978 home, even one unit."
+  },
+  {
+   "q": "Can I still claim a federal credit for new windows?",
+   "a": "No. The 25C credit stopped covering windows placed in service after December 31, 2025. The municipal light plant is the place to ask about any program of its own."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); MassGIS utility layers; 454 CMR 22.00; IRS 25C.",
+ "derived": {}
+}

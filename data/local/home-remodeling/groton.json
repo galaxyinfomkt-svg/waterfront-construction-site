@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "groton",
+ "meta": "Whole-home remodeling in Groton, MA: bearing walls and beams, balloon-framed village houses, two-family buildings, basement bedrooms, permits.",
+ "answer": "Groton has 196 homes in two-family buildings, 77 in three- and four-unit buildings and 273 in buildings of five or more, and reworking the plan of any of them affects walls other households depend on. Waterfront Construction handles whole-house and interior layout changes in Groton. What a remodel includes is set out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Sizing up a wall before it comes out",
+   "paragraphs": [
+    "Go to the basement and the attic before the sledgehammer. Joists that lap or splice over the wall, a girder underneath it, or a wall stacked directly above all mean it holds the house up. Removing it calls for a header or flush beam calculated for that load, columns that carry the load down without a break, and footings at their base if the slab cannot take a point load. Pay for an engineer's sizing letter; the building department may ask for it anyway.",
+    "Non-bearing partitions are easier but still hide things: return ducts, a drain stack, a switch leg feeding three rooms. The estimate should list what will be rerouted."
+   ]
+  },
+  {
+   "heading": "Old village frames",
+   "paragraphs": [
+    "About 17% of Groton's houses went up before 1940. Expect surprises in them: full-dimension rough lumber, balloon frames whose stud bays run uninterrupted from sill to rafters, notched joists, and floors that have settled toward an old chimney. Open bays are a chance to install fire blocking at each floor line. Decide early whether a sloped floor gets leveled with sistered joists or left as character, because the choice changes trim and cabinet work later."
+   ]
+  },
+  {
+   "heading": "Multi-unit buildings and basements",
+   "paragraphs": [
+    "In a two-family or larger building, the wall between units is a fire separation, and its rating must survive the remodel. Shared stacks and shared electrical service limit how far a kitchen or bath can travel. Condominium owners should get the board's written consent before opening anything.",
+    "Turning a basement into living space starts with water: white mineral bloom on the concrete, a sump that cycles, gutters that dump at the foundation. A sleeping room below grade needs an emergency escape and rescue opening large enough to climb through, per IRC R310.",
+    "Layout and structural work requires a building permit, which Groton takes through its online portal. Plumbing, gas and electrical changes are permitted separately by Massachusetts-licensed tradespeople, and in a house older than 1978, partial demolition of painted surfaces brings in the state's lead regulation. Town Hall contacts are on our [Groton page](/service-areas/groton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the family stay home through the work?",
+   "a": "Frequently, when the job runs in phases and a bathroom plus some way to cook stay in service. Have the phases written into the schedule."
+  },
+  {
+   "q": "Who sizes the beam?",
+   "a": "An engineer or the lumber supplier's design desk, from the loads above. Guessing at a header is how ceilings crack."
+  },
+  {
+   "q": "What turns a basement room into a legal bedroom?",
+   "a": "An egress opening, working smoke and CO alarms, adequate headroom and heat. Confirm with the building department before framing."
+  }
+ ],
+ "sources": "Unit counts and age: Census five-year tables B25024, B25034; egress: IRC R310; lead: 454 CMR 22.00.",
+ "derived": {}
+}

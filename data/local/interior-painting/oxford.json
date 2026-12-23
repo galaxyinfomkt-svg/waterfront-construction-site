@@ -1,0 +1,43 @@
+{
+ "service": "interior-painting",
+ "town": "oxford",
+ "meta": "Interior painting in Oxford, MA: plaster and drywall prep, the 6 sq ft lead rule per room, wood-stove soot, and painting rentals between tenants.",
+ "answer": "Oxford's interiors range widely: roughly 17% of homes are rented, 137 occupied homes heat with wood, and a large share went up before 1978, the year lead paint left the market. Waterfront Construction paints walls, ceilings and trim in lived-in homes and in apartments between leases, and the estimate spells out the prep for each room. Our method from patching to final coat is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, drywall and trim with history",
+   "paragraphs": [
+    "Old plaster and newer drywall fail differently. Plaster splits along the lath strips and fans out from the corners of door and window openings, and a split that widens every January and closes again every July will come back through spackle. It wants fiberglass tape bedded in a hardening joint compound. Where a ceiling flexes when you push it, the keys holding the plaster to the lath have broken, and the plaster has to be screwed back with plaster washers or glued before any patch. Drywall from the 1970s onward mostly asks for popped screws to be reset and a few seams to be refeathered.",
+    "Window casings, baseboards and doors in an older house wear a stack of coats, and the bottom ones are usually alkyd or oil. Water-based paint laid over oil without prep lifts off in sheets. The fix is to degrease, scuff the gloss off and prime with an adhesion primer. To find out what is there, rub a corner with denatured alcohol on a rag: latex goes soft and sticky, oil does not.",
+    "Wood stoves leave a gray film on ceilings and the walls nearest the stovepipe. Wash it with a degreaser and spot-prime stains with a shellac-based or other stain-blocking primer, or the brown shows through the new white within weeks."
+   ]
+  },
+  {
+   "heading": "Lead, rooms in use and rentals",
+   "paragraphs": [
+    "Massachusetts sets the lead-safe line for interior work in a pre-1978 house at more than 6 square feet of disturbed paint in a single room. A few window stools sanded, one door casing scraped and a plaster repair cut out will cross it. Ask for the dust plan per room: sheeting on the floor and taped across the doorway, misting before scraping, a HEPA vacuum at the end of the day, and no dry machine sanding.",
+    "If the family stays home during the work, go a room or two at a time: furniture pulled to the centre under drop cloths, the rest of the house left in use. For bedrooms, pick a low-odor paint that is dry enough to sleep beside by evening.",
+    "Rentals are easiest to paint in the gap between leases. In an older unit, set the schedule so the lead-safe cleanup is done and the rooms have dried before the new tenant's moving truck shows up. Town details are on our [Oxford page](/service-areas/oxford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is a permit required to paint indoors in Oxford?",
+   "a": "No. The state building code does not require one for painting. On older homes, the lead-safe rule still governs the prep once a room passes the threshold."
+  },
+  {
+   "q": "Should ceilings be painted before walls?",
+   "a": "Yes. Ceiling first, then walls, then trim, so drips and roller spatter land on surfaces not yet finished."
+  },
+  {
+   "q": "What sheen works for a kitchen or a bath?",
+   "a": "Satin or semi-gloss on walls and trim holds up to washing and moisture better than flat. Flat hides flaws on ceilings."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024, tables B25003 (tenure) and B25040 (fuel); lead rule 454 CMR 22.00; permit scope, 780 CMR.",
+ "derived": {
+  "17": "100-83"
+ }
+}

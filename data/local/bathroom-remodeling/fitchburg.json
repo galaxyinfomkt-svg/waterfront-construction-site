@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "fitchburg",
+ "meta": "Bathroom remodeling in Fitchburg, MA: baths in pre-1960 houses, stacked baths in multi-family buildings, waterproofing, fans vented outside, GFCI.",
+ "answer": "Some 62% of Fitchburg's homes were built before 1960, so many of its bathrooms sit on old cast-iron drains and plaster walls, and in multi-family houses one bath often sits directly over another. Waterfront Construction remodels bathrooms in Fitchburg; tile, glass and fixture choices are on the [bathroom remodeling service page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "One bath above another",
+   "paragraphs": [
+    "In a two-family house or triple-decker the bathrooms usually stack so they share a soil stack and vent. A leak in an upper bath shows up as a stain on the ceiling below, and a remodel upstairs is a chance to fix what was causing it: a cracked closet flange, a failed tub drain, grout that let water into the floor. Plan the work so the stack is open only briefly, and tell the downstairs household when water and drains will be off.",
+    "The floor between units is also a fire and sound separation. Cutting into it for a new drain is filled and sealed afterward, not left open behind the ceiling."
+   ]
+  },
+  {
+   "heading": "Old drains and floors",
+   "paragraphs": [
+    "Horizontal cast iron rusts through along its bottom, galvanized branch lines close up inside, and in older houses a lead bend may still connect the toilet. With the floor up, run a camera down the stack and replace failing sections to the main. Relocating the toilet, tub or vanity drain needs a plumbing permit from a licensed plumber, and a toilet moved across joists may need them headed off or doubled.",
+    "Old floors sag under heavy tile. Check deflection before setting stone or large porcelain, and add blocking or a second subfloor layer where needed."
+   ]
+  },
+  {
+   "heading": "Waterproofing, air and power",
+   "paragraphs": [
+    "Mortar-bed showers once soaked up small leaks. A new shower relies on a waterproof membrane, sheet or liquid, over cement or foam board, continuous from the pan up the walls and over the curb, folded into any niche or bench. Ask whether the pan is flood-tested before tile.",
+    "The exhaust fan has to discharge outdoors, and every receptacle in the room needs GFCI protection. In an apartment bath with no window, a fan on a humidity control is the only thing drying the room. City permit and housing figures are on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers from our bathroom work",
+  "text": "Our bathroom photos come from several Massachusetts remodels whose towns are not published: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel and frameless glass throughout. They show finished rooms, not stacked baths or what is under the floors."
+ },
+ "faqs": [
+  {
+   "q": "Water stains the ceiling under my bathroom. Is a remodel needed?",
+   "a": "Not always. Find the source first: a toilet seal, a tub overflow or failed grout can be repaired. If the floor or drain is rotted, a remodel is the time to fix it."
+  },
+  {
+   "q": "Does retiling need a permit?",
+   "a": "No building permit. Moving drains needs a plumbing permit, wiring needs an electrical one, and moved walls need a building permit."
+  },
+  {
+   "q": "Can a fan vent into the attic of a triple-decker?",
+   "a": "No. The duct must run to an outside termination, through the roof or a wall."
+  }
+ ],
+ "sources": "Housing age: ACS 2020-24 (B25034)."
+}

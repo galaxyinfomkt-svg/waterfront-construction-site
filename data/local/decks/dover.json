@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "dover",
+ "meta": "Decks in Dover, MA: 132 frost nights a year, a 40 psf ground snow load, ledger or freestanding framing and wetland review near water. Free estimate.",
+ "answer": "Dover averages 132 nights a year at or below freezing, and in a cold year the count reaches 154. A pier poured too shallow rises a fraction with each hard freeze, and after a few winters the deck leans or the stairs pull away from it. Waterfront Construction plans and builds decks for Dover yards; decking and railing options are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings for a long freeze",
+   "paragraphs": [
+    "The range in the NOAA record runs from 111 frost nights in a mild year to 154 in a hard one. Each freeze pulls on the soil around a post, and a footing has to bear on undisturbed ground deeper than the frost depth the local building official requires. Poured piers on a wide base or helical piles both work; the drawing should show the diameter, the depth and how the post is tied to the concrete with a standoff base so its end grain stays dry.",
+    "Ask whether the Building Department wants to see the holes open before concrete goes in. If it does, the pour waits for that visit, and a plan that assumes otherwise will slip."
+   ]
+  },
+  {
+   "heading": "Snow sitting on the boards",
+   "paragraphs": [
+    "780 CMR sets the ground snow load in Dover at 40 psf. A deck under a roof valley or along a wall where drifts pile up carries more than that, and snow shoveled off the deck onto a lower level adds to the lower one. How deep the joists are, how far apart they sit, the beam spans and the post count all follow from that load. With composite boards, check the maker's span limit, which is often tighter than for wood.",
+    "At the house wall, the ledger is the joint that fails. It should be lag-screwed or through-bolted to the band joist, never to siding or brick veneer, with flashing over the top edge that runs up behind the cladding. If the band joist is rotted or hard to reach, a freestanding deck on its own beam just off the wall avoids the connection."
+   ]
+  },
+  {
+   "heading": "Wetlands, lot and paperwork",
+   "paragraphs": [
+    "A deck fastened to the house needs a building permit. Digging or building inside the 100-foot buffer around a wetland, stream bank or pond edge can also need a filing with the Conservation Commission before the building permit moves. On a large lot the wet area may be far from the house or right behind it; the plot plan and a walk of the yard settle which.",
+    "Zoning setbacks apply too, and an elevated deck counts as part of the structure. The town's permit office and filing method are on our [Dover page](/service-areas/dover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "Walk around one of our decks",
+  "text": "Our 52-second walk-around video covers a finished deck: pressure-treated rails and balusters, gray boards and treads with white risers, and white lattice closing in the space underneath. The job's town is not listed, so it speaks to finish carpentry and to nothing about soil or footings in Dover."
+ },
+ "faqs": [
+  {
+   "q": "Do helical piles make sense instead of concrete?",
+   "a": "Often on wet or rocky ground, or where a mixer truck cannot reach the back yard. The building official has to accept the pile's rating."
+  },
+  {
+   "q": "Can I build the deck over the bulkhead door?",
+   "a": "Only with a hatch that clears the door swing. It is usually simpler to shape the deck around it."
+  },
+  {
+   "q": "What should I gather before the estimate?",
+   "a": "The plot plan, any septic plan, photos of the wall where the deck meets the house and where wet ground starts."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 780 CMR Table 301.2(2); 310 CMR 10.02."
+}

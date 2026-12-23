@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "millis",
+ "meta": "Whole-home remodeling in Millis, MA: bearing walls in 1974-era houses, basements beside oil tanks, egress, and condos in larger buildings. Free estimate.",
+ "answer": "The median Millis house was built in 1974, in the years when raised ranches and split-levels were going up across the region. If yours is one of them, the half-buried lower floor is the cheapest space to finish and the main floor is divided by walls that may bear weight. Waterfront Construction takes on those whole-house and floor-by-floor changes; our [remodeling page](/services/home-remodeling) gives the general process.",
+ "sections": [
+  {
+   "heading": "Finishing a lower level",
+   "paragraphs": [
+    "Census counts show 1,281 Millis homes heated with oil. In many, the tank and boiler sit in the basement, and finishing around them means a clear service path, fire-separation where the code requires it, and a tank inspection before walls go up. Converting to a heat pump at the same time frees that floor space but needs electrical capacity.",
+    "Foundation walls need moisture control before framing: a dimpled membrane or rigid foam against the concrete, no plastic sheet trapped behind drywall, and a dehumidifier plan. A bedroom down there needs an emergency escape opening, a window or door large enough to climb out of, under IRC R310."
+   ]
+  },
+  {
+   "heading": "Moving walls upstairs",
+   "paragraphs": [
+    "In a raised ranch the center wall often carries the floor and roof above. Taking it out takes a beam, posts to footings and a building permit. Wiring, ducts and plumbing in the wall have to be rerouted, which licensed trades do under their own permits.",
+    "Ask the builder to open a small inspection hole first, or to price an allowance for what is found inside the wall, so the plan does not change halfway through framing.",
+    "Floors are the other half of a layout change. When two rooms become one, old flooring rarely lines up: oak strips run different directions, or one side sits on a thicker subfloor. Plan for new flooring across the whole open area, and check that ductwork in the removed wall has a new route to the rooms it fed."
+   ]
+  },
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "Of the town's homes, 273 sit in buildings of five or more units. Remodeling a condominium unit means association approval, work hours set by the bylaws, and limits on what may change in shared walls, floors and plumbing stacks. Sound control between units becomes part of the scope. If the building predates 1978, lead-safe rules apply to painted surfaces being demolished. Permit filing in town is on our [Millis page](/service-areas/millis).",
+    "Two- to four-unit buildings, which hold another 489 homes, raise a narrower version of the same question: a remodel in one unit can touch shared plumbing, a common stair or a party wall, so neighbors and any association need to know the plan early."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the family stay home while a floor is rebuilt?",
+   "a": "Often, if the job is phased so a working bath and some cooking space remain. Zip-wall dust barriers and one dedicated work entrance make it livable."
+  },
+  {
+   "q": "Who draws the plan when a wall comes out?",
+   "a": "A designer or structural engineer prepares the drawings the building permit needs, including beam size."
+  },
+  {
+   "q": "Can a basement room count as a bedroom without an egress window?",
+   "a": "No. Every sleeping room needs an emergency escape opening under IRC R310."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (structure type, year built, heating fuel); IRC R310; state trade permit rules; 454 CMR 22.00.",
+ "derived": {
+  "489": "87+402"
+ }
+}

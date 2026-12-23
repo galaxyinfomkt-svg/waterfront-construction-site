@@ -1,0 +1,43 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "oxford",
+ "meta": "Bathroom remodeling in Oxford, MA: waterproofing a tiled shower, venting outdoors, stacked baths in 2-4 family buildings, and pipes kept off cold walls.",
+ "answer": "Waterfront Construction rebuilds Oxford bathrooms, anything from a new tub in a cramped upstairs bath to a gut job that leaves bare framing. Two local numbers steer the plan: 12% of the town's housing is in buildings of two, three or four units, where one bath often sits right above another, and the NOAA normals for Oxford count about 6 nights a year that fall to zero or colder. Each phase of the work is laid out on our [bath remodeling guide](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The layers that keep a shower dry",
+   "paragraphs": [
+    "Tile sheds most water, but grout is porous and lets moisture creep through. The real protection is the waterproof skin behind it: a sheet membrane set in thinset or a roll-on coating over cement backer or foam board, carried down into the pan, over the curb and higher than the shower head. The mortar bed under the pan has to pitch toward the drain on its own, so water that gets past the tile still finds its way out. The written scope should name the waterproofing product and say how the seams, corners and any recessed niche are sealed. Water-resistant drywall used as a backer inside a shower is an outdated method.",
+    "The exhaust fan must vent to the outdoors through a roof or wall cap. A fan that blows into attic insulation soaks the underside of the roof deck all winter; look for frosted nail tips in the attic and brown rings on the bath ceiling. Pick a fan rated for the room's volume, keep the duct short and smooth, and wire it to a humidity sensor or countdown timer so it clears the steam after you leave. Every outlet in a bathroom also needs GFCI protection."
+   ]
+  },
+  {
+   "heading": "Stacked baths and freezing walls",
+   "paragraphs": [
+    "In a two-family house or a three-decker, the upstairs bath is usually stacked over the one below, tied into a common waste and vent stack. Water that escapes upstairs ends up in the downstairs ceiling, so the shower pan and membrane carry double weight. Sliding a toilet or a shower even a foot or two can mean opening the floor, which is another household's ceiling, and notching joists; keep fixtures close to the stack when you can. A relocated drain calls for a plumbing permit filed by a licensed plumber, and relocating a wall calls for a building permit. Our [Oxford page](/service-areas/oxford) has the town office contacts.",
+    "Then there is the cold. On a night at zero or below, a water line in an exterior wall with little insulation behind it can freeze and burst. While the wall is open, reroute supply piping to an inside partition if the layout permits; if it has to stay, put the insulation on the cold side of the pipe, between it and the sheathing, not between the pipe and the warm room.",
+    "The small older bath, roughly five by seven with the tub across the far end, almost never gets bigger. Room comes from a vanity hung off the wall, a medicine cabinet set into the stud bay, a shampoo niche, and a pocket door where a swinging one collides with the toilet."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in photos",
+  "text": "The bathroom gallery on this site gathers photos from several of our remodels in Massachusetts, with their towns left off: walk-in tiled showers, a pair of neo-angle glass units, a tub with a hinged glass shield and frameless glass throughout. What it proves is finish tile and glass; it is not an Oxford house, and it shows nothing of the waterproofing behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my old cast-iron tub?",
+   "a": "Often yes. It can be reglazed, and leaving it in place spares the floor framing and the wall. Check the drain and overflow first, since those are hard to reach once new tile is up."
+  },
+  {
+   "q": "Does retiling an Oxford bathroom need a permit?",
+   "a": "Tile by itself does not. Moving the toilet, shower or sink drain requires a plumbing permit, and moving a wall requires a building permit."
+  },
+  {
+   "q": "Can an older house have a zero-threshold shower?",
+   "a": "In some cases. The pan needs room to slope, so the subfloor is dropped between the joists or the bathroom floor is raised, and old joists may need sistering. Get the framing looked at before committing to the design."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024, B25024; NOAA normals 1991-2020 via RCC-ACIS; 248 CMR plumbing code; 527 CMR 12.00."
+}

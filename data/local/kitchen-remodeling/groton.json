@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "groton",
+ "meta": "Kitchen remodeling in Groton, MA: 1990s kitchens behind the cabinets, gas, propane or electric cooking, trade permits and layout changes.",
+ "answer": "More Groton homes date from the 1990s than from any other decade, 27% of the stock by the Census count, which means a lot of kitchens in town are on their first set of cabinets and counters. Waterfront Construction remodels kitchens in Groton. Cabinets, counters and the steps of a remodel are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a kitchen from the 1980s or 1990s",
+   "paragraphs": [
+    "Add the 17% from the 1980s and close to half the housing in town is from those two decades. Kitchens of that age were usually built with particleboard boxes, laminate or early solid-surface tops, a soffit over the uppers and recessed cans on one or two circuits. Behind them the framing is generally square and dry, which makes layout changes easier than in a village house.",
+    "The things to price before demolition: the soffit may hide a duct or a plumbing vent that has to be rerouted, the counter circuits often fall short of what a modern kitchen draws, and vinyl flooring from that era sometimes sits over an older layer that should be identified before it is ground up."
+   ]
+  },
+  {
+   "heading": "Cooking fuel decides part of the layout",
+   "paragraphs": [
+    "Utility gas, supplied by National Grid, heats 912 occupied homes in Groton. Another 386 heat with bottled gas, so a propane tank may already be on the property. Everywhere else, a gas range means a new tank, a new line, or a switch to induction on its own electric circuit. Settle the fuel before the cabinet drawing, because it fixes where the range and its vent hood can go.",
+    "A hood vented outside through a short, straight duct pulls far better than one routed through two elbows into a soffit. On a tight house, a large hood can need makeup air, and that is a question for the plan, not for the day the hood is hung."
+   ]
+  },
+  {
+   "heading": "Which trades need permits",
+   "paragraphs": [
+    "Swapping cabinets, counters and finishes needs no building permit. Taking out or moving a wall does, and so does any structural change. A relocated sink or gas line needs its permit pulled by a plumber or gas fitter holding a Massachusetts licence, and added circuits need a licensed electrician's permit. Town Hall details are on our [Groton page](/service-areas/groton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our kitchen case study is in Mansfield, roughly 44 miles southeast of Groton: shaker cabinets in white, an island topped in dark veined stone that drops to the floor at one end, three glass pendants and gray backsplash tile. The photos show the finished room only, not the walls, wiring or permits behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep the layout and still remodel?",
+   "a": "Yes, and it usually costs less, because plumbing and gas stay put and no wall moves. New cabinets, counters and lighting can change the room a great deal on the same footprint."
+  },
+  {
+   "q": "Is induction worth the switch?",
+   "a": "It needs a dedicated circuit and compatible pans, but it removes the fuel question entirely. Check panel capacity first."
+  },
+  {
+   "q": "What should a kitchen estimate list separately?",
+   "a": "Cabinets, counters, plumbing, electrical, flooring, drywall and paint, plus an allowance for surprises behind the walls."
+  }
+ ],
+ "sources": "Year built by decade and heating fuel: Census five-year tables B25034, B25040; gas utility: MassGIS layers.",
+ "derived": {
+  "44": "17+27"
+ }
+}

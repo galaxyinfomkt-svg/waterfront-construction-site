@@ -1,0 +1,57 @@
+{
+ "service": "_hub",
+ "town": "dover",
+ "meta": "Waterfront Construction in Dover, MA: 1,998 homes, 96% single-family, a historic inventory reaching 1685, and permits filed online with the town.",
+ "answer": "Dover is a town of 1,998 homes, 96% of them single-family and 98% lived in by their owners, set 18 miles inland at about 170 feet above sea level. Waterfront Construction works here from our office in Northborough, 19 miles to the west, on ten kinds of home projects, and every estimate is free, itemized and written.",
+ "sections": [
+  {
+   "heading": "One family to a house",
+   "paragraphs": [
+    "Of the town's homes, 1,914 are detached houses. The Census counts 47 attached homes, 10 in buildings of three or four units and 27 in buildings of five or more, with no two-family buildings and no mobile homes. For planning a job, that shape matters. Work in Dover usually happens on one owner's house, with no shared wall, no association vote and room on the lot to stage material, but often with a long driveway for deliveries and, where the house is not on sewer, a septic tank and field that have to be marked before anyone digs.",
+    "Owners put the median value of their homes at $1,340,300 in the same Census survey. On houses worth that much, original material in good shape can be worth repairing rather than tearing out, and an estimate that prices repair and replacement side by side lets the owner choose with numbers in hand. The typical Dover house dates from 1970, and building did not stop there: 10% of today's homes come from the 1970s."
+   ]
+  },
+  {
+   "heading": "Old buildings without a local district",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory covers 160 buildings in Dover, the earliest dated 1685. Despite that age, the town has no local historic district, so no district commission stands between an owner and a change to a facade, a roof or a paint color. Elm Bank and the Medfield State Hospital grounds are listed on the National Register; that listing alone does not set up a local approval step for privately paid work on a house.",
+    "Older outbuildings deserve a separate question. Before taking down a barn, an ell or an old porch, ask the Building Department whether the demolition needs any review besides the permit. We could not read the text of the town's demolition rule, so we do not describe it here."
+   ]
+  },
+  {
+   "heading": "Permits at the Town House",
+   "paragraphs": [
+    "The Building Department works from the first floor of the Town House at 5 Springdale Avenue. Building, wiring, plumbing and gas permits are applied for online through the town's OpenGov portal. The department reviews plans to build, alter or demolish a structure against the Dover zoning bylaw and the state building, plumbing, gas and electrical codes. We read those town pages through a search-engine copy on December 23, 2026, because the town site refused automated access, so confirm the current procedure with the office before filing.",
+    "Which of our services needs a permit varies by job. Structural work, re-siding and replacement windows need one under the state code; paint does not. Each Dover service page says what applies to that kind of work. New floor area is held to the stretch energy code, which the town adopted for January 1, 2017.",
+    "Eversource provides both electric service, as NSTAR Electric, and gas, as EGMA; Dover has no municipal light plant. A service upgrade, a meter relocation or a gas line to a new range is arranged with Eversource, apart from the town permit."
+   ]
+  },
+  {
+   "heading": "What we take on in Dover",
+   "paragraphs": [
+    "Outside: siding, replacement windows, entry and patio doors, decks and exterior painting. Inside: kitchens, bathrooms, layout remodels, interior painting, and additions that add floor area to the house. Each of the ten has its own Dover page with the local facts that change that job, from the design wind used for cladding to the frost record that sets deck footings."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The nearest job we have published",
+  "text": "No Dover job of ours is published yet. The closest documented one is in Needham, 4 miles to the northeast: a porch built onto the front of a two-story colonial, photographed from the excavation and the new foundation through the framing of its posts and roof. It shows how we framed onto an existing house. It tells you nothing about Dover lots or Dover permits."
+ },
+ "faqs": [
+  {
+   "q": "How far is Dover from your office?",
+   "a": "About 19 miles in a straight line. Dover lies east of our base on Bearfoot Road in Northborough."
+  },
+  {
+   "q": "Do you also work in the towns around Dover?",
+   "a": "Yes. Wellesley, Needham, Westwood, Medfield, Natick and Sherborn are each about 4 miles from the centre of Dover, and Norwood and Dedham about 6."
+  },
+  {
+   "q": "Does the estimate cost anything?",
+   "a": "No. It comes in writing and itemized, so each part of the job can be compared or dropped on its own."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25034, B25035); MACRIS via MassGIS; Dover Building Department pages (search copy, 2026-12-23); MassGIS utility layers; Mass. DOER adoption list.",
+ "derived": {}
+}

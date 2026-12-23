@@ -1,0 +1,51 @@
+{
+ "service": "siding",
+ "town": "wellesley",
+ "meta": "Siding in Wellesley, MA: pre-1940 walls under old clapboard, 119 mph design wind, matching trim on colonials, and what the estimate should list.",
+ "answer": "Waterfront Construction replaces cladding on Wellesley houses, where a third of the housing predates 1940 and the old wall under the cladding is often the real job. The choice of material follows from what the wall can hold and how exposed it is. Product types and the installation sequence are explained on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "A third of the town is older than 1940",
+   "paragraphs": [
+    "In Wellesley, 34% of homes were built before 1940, and another 10% went up in the 1940s. Walls from those years were normally sheathed in boards rather than plywood, the building paper behind them may be brittle, and some houses carry a second cladding over the first: aluminum, asbestos-cement shingle or vinyl nailed over the original clapboard.",
+    "Strip one test area before the full contract is signed. That opening shows whether the board sheathing is sound, whether the window casings are buried under a second layer, and whether anything under the old siding needs special handling. Asbestos-cement shingles, common on mid-century re-siding, are removed under their own rules and should be priced as a separate line.",
+    "Old board sheathing is uneven. A new cladding laid over it shows every hump unless the wall is furred or shimmed, so the estimate should say how flatness will be handled at long, raking walls where sunlight crosses the surface."
+   ]
+  },
+  {
+   "heading": "Wind load on open lots and tall walls",
+   "paragraphs": [
+    "The state code sets a 119 mph design wind for Wellesley. A tall gable on a lot cleared for a new house, or a wall facing an open field, takes that wind with nothing in between. Vinyl panels nailed too tight or too far apart are the ones that rattle and pull loose at corners.",
+    "On exposed walls, ask for the panel's rated wind speed and the fastening schedule the manufacturer requires at that rating. Fiber cement and cedar are both heavier and hold up well in wind when fastened correctly; the trade-off is weight on old sheathing and the paint cycle that cedar brings."
+   ]
+  },
+  {
+   "heading": "Keeping the trim honest",
+   "paragraphs": [
+    "Colonial houses are judged at the corners and the eaves: corner board width, the depth of the frieze, the way the cladding meets the window casing. A re-siding that thins those parts flattens the house. Before demolition, photograph and measure the existing trim so the new boards match, and ask whether the trim will be wood, PVC or composite and how each joint will be flashed.",
+    "Massachusetts requires a building permit for re-siding, and on a pre-1978 house, stripping painted cladding falls under the state lead-safe rules as soon as over 20 square feet of outside paint is disturbed. Where to file and the local historic district limits are on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "On the Lynnfield exterior remodel, 21 miles to our northeast, the upper story of the original house was wrapped and got new windows, and then white cladding was hung. That is the wrap-then-clad order on a sound wall. The photos do not show two old layers being stripped, which some walls from before 1940 call for."
+ },
+ "faqs": [
+  {
+   "q": "Is it fine to cover the old clapboard instead of stripping it?",
+   "a": "Sometimes, but on an old house a second layer hides rot and builds the wall out past the window casings. Stripping lets someone inspect and wrap the boards underneath."
+  },
+  {
+   "q": "Which material stands up to wind here?",
+   "a": "Any of the common ones, when nailed to the manufacturer's schedule for the 119 mph design wind. Heavier boards forgive small fastening errors better."
+  },
+  {
+   "q": "Do I need approval beyond the building permit?",
+   "a": "Only in the town's local historic districts, where exterior changes seen from the street go to the Historic District Commission first."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); 780 CMR, 10th edition, Table 301.2(2); 454 CMR 22.00.",
+ "derived": {}
+}

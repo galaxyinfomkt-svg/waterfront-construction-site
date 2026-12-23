@@ -295,6 +295,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Office of Development & Inspectional Services, Memorial Town Hall, 157 Main Street, Spencer. Building, wiring, plumbing and gas permits are filed through the town e-permitting portal (live since June 1, 2023; new users create an account first); completed paper applications can also be emailed, mailed to 157 Main Street or dropped off at Town Hall.",
+  "permitSource": "https://www.spencerma.gov/node/982 ; https://www.spencerma.gov/node/35391 ; https://www.spencerma.gov/node/28141 ; https://www.spencerma.gov/print/11 (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "East Main Street - Cherry Street and Spencer Town Center are National Register districts; the MHC data list no local historic district (M.G.L. c.40C) in Spencer, so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-23",
+  "notConfirmed": "Office hours, the name of the building commissioner, and the terms of any demolition delay bylaw (the town posts a demolition permit form, terms not read)."
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -315,12 +322,14 @@
   "17",
   "19",
   "20",
+  "23",
   "25",
   "29",
   "35",
   "37",
   "38",
   "39",
+  "40",
   "41",
   "42",
   "48",
@@ -339,6 +348,7 @@
   "117",
   "119",
   "141",
+  "157",
   "160",
   "291",
   "355",
@@ -349,12 +359,14 @@
   "798",
   "864",
   "976",
+  "982",
   "1486",
   "1742",
   "1968",
   "1991",
   "2019",
   "2020",
+  "2023",
   "2024",
   "2026",
   "2110",
@@ -366,7 +378,9 @@
   "25034",
   "25035",
   "25040",
+  "28141",
   "301.2",
+  "35391",
   "382000"
  ]
 }

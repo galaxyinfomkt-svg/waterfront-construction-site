@@ -1,0 +1,51 @@
+{
+ "service": "exterior-painting",
+ "town": "spencer",
+ "meta": "Exterior painting in Spencer, MA: Italianate and Queen Anne detail, lead-safe scraping, short drying days on high ground. Free estimate.",
+ "answer": "Spencer's entries in the state historic inventory lean hard toward the nineteenth century: 291 of the 386 recorded buildings and sites are dated to the 1800s, and Italianate, Greek Revival and Victorian Eclectic lead the style counts. Houses like those are mostly painted wood, rich in brackets, cornices and porch detail. Our approach to coating them is on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Detail that holds water",
+   "paragraphs": [
+    "Every bracket, dentil and porch spindle has a top surface where water and pollen sit. Paint fails there first, then at the bottom edge of clapboards and at the end grain of window sills. The Queen Anne houses on the inventory (37 entries) and the 17 Second Empire buildings add shingled gables, curved mansard trim and turned posts, all of them slow to scrape. Pricing that by the house rather than by the square foot of wall is fairer to both sides.",
+    "Durable work on old wood follows a fixed order: wash, dry, scrape loose paint, sand edges flat, cut out rot and splice in primed wood or epoxy filler, prime anything bare, caulk only the joints that should be sealed, then two topcoats. Leaving the bottom edges of clapboards uncaulked lets the wall dry."
+   ]
+  },
+  {
+   "heading": "Lead-safe scraping",
+   "paragraphs": [
+    "Lead pigment was common in exterior paint for most of the years when Spencer's older houses were built, and 29% of the town's homes predate 1940. For a pre-1978 house, a paid job disturbing over 20 square feet of exterior paint must follow the state lead-safe rules: drop sheeting extended out from the wall, misting while scraping, no heat guns above the allowed temperature or open flame, no power sanding without HEPA capture, and a cleanup that is checked. Ask how the crew meets each item and where it is priced."
+   ]
+  },
+  {
+   "heading": "Short days and wet seasons",
+   "paragraphs": [
+    "The town averages about 48 inches of rain and melted snow a year, and evenings cool quickly at this elevation. Coatings need dry wood and air above the label minimum until they have set, so in spring and fall the useful window can be late morning to mid-afternoon on the sunny walls only. A clapboard that reads wet on a moisture meter waits, whatever the calendar says.",
+    "Water coming from the house itself, like overflowing gutters, a missing kick-out flashing or a shrub against the wall, will blister new paint from behind. Those fixes belong in the same proposal."
+   ]
+  },
+  {
+   "heading": "Historic listings and permits",
+   "paragraphs": [
+    "Two National Register districts cover parts of town, East Main Street - Cherry Street and Spencer Town Center. Neither is a local district, and the state data list none, so there is no commission review of paint color. The state code requires no building permit to paint. Our [Spencer page](/service-areas/spencer) has the town details."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my trim needs replacing or just paint?",
+   "a": "Press an awl into the wood. If it sinks in easily, that section needs replacing or epoxy consolidation before paint."
+  },
+  {
+   "q": "Is there any review of my paint colors in the town center?",
+   "a": "Not in the state data: both districts are National Register listings, which bring no local color review."
+  },
+  {
+   "q": "How late in the year can a house be painted here?",
+   "a": "Until nights stay above the product's minimum long enough to cure. With Spencer's cool fall evenings, check the label and the forecast together."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; ACS 2020-24, B25034; NOAA normals; lead rule 454 CMR 22.00; state building code.",
+ "derived": {}
+}

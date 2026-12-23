@@ -1,0 +1,53 @@
+{
+ "service": "home-additions",
+ "town": "medfield",
+ "meta": "Planning an addition in Medfield, MA: the 18-month demolition delay on partial removal, stretch-code walls since 2017, drifting snow and ADU limits.",
+ "answer": "Before an addition in Medfield is drawn in detail, find out whether tying it to the house removes enough of an older structure to wake the town's demolition delay, which covers buildings more than fifty years old and can hold a project for 18 months. Waterfront Construction plans and frames additions here; how a job runs from survey to trim is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What the Historical Commission looks at",
+   "paragraphs": [
+    "Medfield adopted its demolition delay bylaw in 1994, and the 2013 town meeting lengthened the hold to 18 months. The bylaw names partial demolition, and an addition often begins by cutting away a back ell, an enclosed porch or most of a gable wall so the new frame can tie in. Send the commission a sketch marking which walls come down and ask for its determination before anyone spends hours on elevations. In 2023 the commission placed a full 18-month hold on one house, so treat the review as a real step in the schedule.",
+    "Five areas carry local historic district status, among them the Town Center district and the John Metcalf district. There the Historic District Commission, created in 1989, reviews changes to exterior architectural features, and a new wing seen from the street goes before it with drawings and material samples. For rooms hidden at the back, ask the commission whether its review still applies; we could not confirm the bylaw's current wording."
+   ]
+  },
+  {
+   "heading": "Lot lines, sewer or septic",
+   "paragraphs": [
+    "The zoning bylaw fixes front, side and rear setbacks and a limit on how much of the lot buildings may cover. A certified plot plan from a land surveyor answers the first question: does the footprint fit? A plan that misses by a few feet turns into a request to the Zoning Board of Appeals and a hearing on its calendar.",
+    "Check how the lot is served before sketching bedrooms. On a private septic system, each added bedroom goes to the Board of Health under the state's Title 5 rule, and the system's design flow can cap the count."
+   ]
+  },
+  {
+   "heading": "Roof, walls and the joint with the old house",
+   "paragraphs": [
+    "For a one-story wing set below a two-story wall, the code's flat-roof figure of 35 pounds per square foot for Medfield is only the starting point: snow blown off the upper roof piles against the step and loads the lower rafters unevenly. Ask to see the drift allowance on the framing plan, and send the upper downspout to the ground instead of across the new shingles.",
+    "The town has been on the stretch energy code since January 1, 2017, so the new rooms are insulated above base-code levels, get mechanical fresh air, and are tested with a blower door at the end.",
+    "Matching is where an addition shows its seams. About 16% of the houses standing here went up after 2000, so the new wing usually meets framing that has had decades to settle. Set the new floor level to the old one first; then match roof pitch, clapboard exposure, corner board width and window head height. More on the town's offices and records is on our [Medfield page](/service-areas/medfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Two stories added in Lynnfield",
+  "text": "In Lynnfield, 28 miles to the northeast, we framed a two-story wing, skinned it in ZIP panels and then reworked the original house so the two read as one: black windows, three with arched tops, a front porch and white siding across both. It is the matching problem described above, handled on another lot; it went through none of Medfield's boards."
+ },
+ "faqs": [
+  {
+   "q": "Up or out on a 1960s ranch or split-level?",
+   "a": "Building up keeps the yard and avoids new footings, but the existing walls, headers and footings were sized for one roof, so an engineer checks them first. Building out is simpler to frame and is the option the setback lines limit."
+  },
+  {
+   "q": "Can the new space be a separate apartment?",
+   "a": "Since February 2, 2025, Massachusetts lets single-family zones have one accessory apartment by right, capped at 900 square feet or half the main house's floor area, whichever is less. It still takes a building permit and has to respect setbacks."
+  },
+  {
+   "q": "What paperwork speeds up the first visit?",
+   "a": "The deed and plot plan, permits already on file for the house, any septic plan, and photos of the wall the new rooms will join."
+  }
+ ],
+ "sources": "Medfield Historical Commission and district bylaw (search-engine copies, read 2026-12-23); DOER stretch-code adoption list; 780 CMR Table 301.2(2); 310 CMR 15.000; ACS 5-year 2020-2024, table B25034.",
+ "derived": {
+  "16": "9+7+0"
+ }
+}

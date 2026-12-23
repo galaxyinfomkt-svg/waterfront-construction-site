@@ -298,6 +298,11 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Fitchburg Building & Zoning Department, City Hall, 718 Main Street, Suite 201B. The department page says building, plumbing and gas permits may be applied for and paid through the OpenGov permitting software, the city's preferred method, and that paper applications are still accepted, including by mail to City Hall, ATTN Building Department. (An older city FAQ names ViewPermit for online building applications.)",
+  "permitSource": "https://fitchburgma.gov/197/Building-Zoning ; https://fitchburgma.gov/directory.aspx?did=11 ; https://fitchburgma.gov/m/FAQ (city site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -315,6 +320,7 @@
   "12",
   "18",
   "20",
+  "23",
   "26",
   "31",
   "34",
@@ -341,11 +347,14 @@
   "120",
   "140",
   "163",
+  "197",
+  "201",
   "234",
   "260",
   "452",
   "493",
   "541",
+  "718",
   "780",
   "836",
   "1126",

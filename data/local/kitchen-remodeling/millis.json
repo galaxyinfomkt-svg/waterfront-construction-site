@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "millis",
+ "meta": "Kitchen remodels in Millis, MA: opening 1950s and 1960s layouts, circuits and drains behind old plaster, and which trade files each permit. Free estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Millis, where houses from the 1950s and 1960s make up 16% and 13% of the stock. Kitchens from those years tend to be narrow galleys or closed rooms with two or three outlets, so a remodel usually reaches the wiring and the plumbing. Design options sit on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind plaster from the 1950s and 1960s",
+   "paragraphs": [
+    "Wiring in these houses may be ungrounded cloth-covered cable or early plastic-sheathed cable with no ground wire, often on a fuse box or a small breaker panel. A modern kitchen expects two small-appliance counter circuits, separate runs for the dishwasher, disposal and microwave, GFCI protection at the counters and room on the panel for all of it. If the panel is too small, Eversource gets involved for a service upgrade.",
+    "Under the sink, galvanized supply pipe rusts closed from the inside and a steel or cast-iron drain can be half blocked. Opening the wall is the only way to know. A sound proposal assigns a unit price to each of those findings, so the surprise is a number already on paper."
+   ]
+  },
+  {
+   "heading": "Opening the room",
+   "paragraphs": [
+    "Taking out the wall between kitchen and dining room is a common request in a closed mid-century plan. In a ranch or cape, that wall can hold up ceiling joists, so it gets a beam sized by span and load, posts down to a footing or a bearing wall, and a building permit. Cabinets, countertops and flooring alone need none.",
+    "Plumbing and gas permits come from Massachusetts-licensed plumbers and gas fitters, and new circuits from a licensed electrician, each under their own application. Eversource supplies gas in town for a range. How those applications are filed is on our [Millis page](/service-areas/millis)."
+   ]
+  },
+  {
+   "heading": "Sequence and living around it",
+   "paragraphs": [
+    "Demolition, structure, rough plumbing and electrical, inspections while walls are open, insulation on exterior walls, drywall, cabinets, then counter templating, tops, backsplash and finals. Stone is templated from the installed cabinets, so a late cabinet shipment shifts everything after it.",
+    "Plan a temporary kitchen in another room with the refrigerator and a microwave, and a place to wash dishes."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "About 12 miles southeast of Millis, in Mansfield, our case study shows the completed room: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and gray tile at the backsplash. It shows the finish, not the wiring or framing behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the cabinets and replace the counters?",
+   "a": "If the boxes are level and solid. Stone needs a flat, rigid base; older cabinets may need shims or reinforcement."
+  },
+  {
+   "q": "Induction or a gas range?",
+   "a": "Induction needs a dedicated circuit with room on the panel; gas needs a licensed fitter and a hood ducted outside."
+  },
+  {
+   "q": "Does replacing cabinets need a permit?",
+   "a": "Not by itself. A permit comes in once walls, plumbing, gas or wiring change."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; MA building, plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "fitchburg",
+ "meta": "Kitchen remodeling in Fitchburg, MA: kitchens in houses built around 1950, apartment kitchens stacked in triple-deckers, Unitil gas and power, permits.",
+ "answer": "The typical Fitchburg house was built around 1950, and 29% of the city's homes date from the 1940s, 1950s and 1960s, so a kitchen remodel there often opens walls framed before modern wiring and plumbing. Waterfront Construction remodels kitchens in Fitchburg houses and apartments; the design-to-inspection process is on the [kitchen remodeling service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind a 1950 kitchen",
+   "paragraphs": [
+    "Census decades put 7% of the city's homes in the 1940s, 12% in the 1950s and 10% in the 1960s, on top of the large share built before the war. Kitchens in those houses were planned for a stove, a sink under the window and a refrigerator, fed by one or two circuits. Open the wall and the likely finds are cloth-covered or ungrounded wiring, galvanized supply pipe, a cast-iron drain with a cracked hub, and layers of old flooring that may include asbestos tile or mastic.",
+    "The estimate should explain what happens on each discovery and at what price: lab sampling of flooring before demolition, replacing supply lines back to the shutoff, and a service or subpanel upgrade if the plan adds an induction range, a dishwasher and counter circuits the old wiring cannot carry."
+   ]
+  },
+  {
+   "heading": "Kitchens in two- and three-family houses",
+   "paragraphs": [
+    "In a triple-decker the kitchens usually sit one above another, sharing a drain stack and often a chimney or flue run. Changing one unit's kitchen means working around the others: shutting water for the building only at agreed times, protecting the stack connection, and keeping the floor-ceiling between units intact as a fire separation. Moving a sink across the room may need a new vent route through an occupied unit, which is worth knowing before the layout is final.",
+    "Each apartment may have its own gas meter and electric meter. A new range or added circuits must be fed from that unit's meter and panel, not borrowed from a neighbor's."
+   ]
+  },
+  {
+   "heading": "Permits, trades and air",
+   "paragraphs": [
+    "Unitil, as Fitchburg Gas and Electric, delivers both gas and electricity in the city. Gas line changes are permitted by a licensed gas fitter, drains and supply by a licensed plumber and new circuits by a licensed electrician; a removed or altered wall needs a building permit. New cabinets, counters and finishes alone need none.",
+    "A strong range hood in a tightened apartment can pull exhaust back down a water heater or boiler flue. Ask how makeup air enters before choosing the hood size. The permit office address is on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The kitchen in our case study",
+  "text": "Our documented kitchen is in Mansfield, about 48 miles southeast of Fitchburg. The photos show the finished single-family room: white cabinets with shaker doors, a dark veined island whose top wraps down the end, three glass pendant lights and a gray tile backsplash. They do not show the wiring and plumbing behind the walls, nor an apartment kitchen."
+ },
+ "faqs": [
+  {
+   "q": "Can I remodel my unit's kitchen without disturbing the tenants?",
+   "a": "Mostly, if water shutoffs are scheduled with them and the drain stack work is planned. Notice of noisy days helps."
+  },
+  {
+   "q": "Do new cabinets need a permit?",
+   "a": "No. Cabinets, counters and finishes need none; plumbing, gas, wiring and wall changes do."
+  },
+  {
+   "q": "Is my old kitchen floor asbestos?",
+   "a": "Floor tile and black adhesive from that era can contain it. A lab test on a sample settles it before tear-out."
+  }
+ ],
+ "sources": "Housing age: ACS 2020-24 (B25034, B25035). Utilities: MassGIS layers.",
+ "derived": {
+  "29": "7+12+10"
+ }
+}

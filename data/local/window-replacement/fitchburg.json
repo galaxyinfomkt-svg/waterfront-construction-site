@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "fitchburg",
+ "meta": "Replacement windows in Fitchburg, MA: sash-weight frames, insert versus tear-out, glazing for oil and electric heat, stretch code, lead work per window.",
+ "answer": "Oil heats about 26% of Fitchburg's occupied homes and electricity 18%, according to the Census, and both make every draft at a window more expensive to cover. Waterfront Construction replaces windows in Fitchburg single-family and multi-family buildings; frame materials and glazing options are laid out on the [window replacement service page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heating fuel and glazing",
+   "paragraphs": [
+    "By Census count 4,300 homes in the city burn oil, 8,392 use gas delivered by Unitil, 2,961 rely on electric heat and 260 on wood. Where heat comes from oil or baseboard resistance, a window with a lower U-factor earns its price back sooner, and a low-emissivity coat with argon pays most on walls facing north and west. Who benefits depends on the lease: tenants who pay their own heat see it on their bill; with a central boiler the owner does.",
+    "Fitchburg has enforced the stretch energy code since January 1, 2017. Have the quote list each unit's U-factor and solar heat gain coefficient, not only a series name, so the numbers can be matched to the permit before the order is placed."
+   ]
+  },
+  {
+   "heading": "Pocket unit or full tear-out",
+   "paragraphs": [
+    "Many of the city's older frames are site-built double-hungs with ropes, pulleys and iron weights in hollow pockets beside the jambs. A pocket replacement leaves that frame in place, pulls the sashes and weights, and sets a new unit inside it. Plaster and interior casings stay undisturbed, but the glass gets smaller and the empty pockets must be packed with insulation, since they otherwise feed cold air around the new unit.",
+    "A tear-out strips jambs, sill and stops back to the studs. It fixes a rotten sill or a frame racked out of square and allows a sloped pan and taped flashing at the rough opening, details that a pocket unit cannot give. The weather side of a building may need tear-outs while the porch-sheltered side takes pocket units, and the contract should identify which opening gets which."
+   ]
+  },
+  {
+   "heading": "Permit, lead and occupied units",
+   "paragraphs": [
+    "A building permit is required for replacement windows in Massachusetts. In a building older than 1978, the lead-safe rules apply to each window taken out, with no minimum area, because sills, jambs and sash channels hold old paint that grinds to dust: plastic containment on both sides, HEPA cleaning and a certified renovator in charge.",
+    "In a two-family or triple-decker, work through the building one apartment at a time, give each household dates in writing, and close every opening before the crew leaves for the day. Three errors to watch for: measuring the old sash instead of the frame, overfilling with foam until the jambs bow, and leaving the interior gap unsealed. The city's permit office is listed on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows set in a Lynnfield wall",
+  "text": "Our Lynnfield project, about 39 miles east of Fitchburg, includes photographs of black windows, three of them arch-topped, installed in a freshly wrapped second-floor wall as part of a wider exterior remodel. They show units going into opened framing, not pocket units inside old weight frames."
+ },
+ "faqs": [
+  {
+   "q": "Do new windows make sense in an apartment I rent out?",
+   "a": "They reduce heat loss and remove worn lead-painted friction surfaces. If the old sashes are sound, compare the cost with new storm windows."
+  },
+  {
+   "q": "Can the windows be done one floor at a time?",
+   "a": "Yes. Keeping to a single product line holds the appearance steady as later floors are done."
+  },
+  {
+   "q": "Does the stretch code restrict the windows I can choose?",
+   "a": "It sets an efficiency level for the permit. Check each unit's U-factor against it before ordering."
+  }
+ ],
+ "sources": "Fuel: Census ACS 2020-24, B25040. Code adoption: DOER, 2026-11-03. Lead: 454 CMR 22.00."
+}

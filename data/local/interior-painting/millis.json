@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "millis",
+ "meta": "Interior painting in Millis, MA: lead rules per room in pre-1978 homes, patching old plaster, rentals and occupied houses. Free estimate.",
+ "answer": "Almost a third of the houses in Millis, 31% by the Census count, went up before 1960. Rooms from that period usually hold several coats under the current color, and the deeper ones may contain lead, so the first decision on an interior repaint is how much of the old surface gets disturbed. Waterfront Construction does that work; our approach is laid out on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "Massachusetts draws the line at 6 square feet per room. Paid work on a pre-1978 house that disturbs more than that much painted surface in a single room, whether by scraping, sanding or cutting, is lead work under state rules. One stripped window casing and a few door jambs get there fast. What follows is plastic sheeting sealed at the doorway, HEPA-filtered sanders or wet methods only, daily cleanup and a final cleaning check before the room is handed back.",
+    "A written proposal can name the rooms that will cross that threshold, separate from those that only need a scuff-sand and two coats, so the lead work is priced where it actually happens."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and prep",
+   "paragraphs": [
+    "Old plaster tells you where it is weak. Cracks running parallel every few inches follow the lath; a crack climbing from a door corner shows framing movement. Plaster that has let go of the lath gets screwed back with plaster washers before patching, and real cracks are bridged with fiberglass mesh and setting compound, since caulk alone splits again by the next heating season. Drywall from later decades brings its own list: popped nails, tape seams that shadow through, and corner bead dented by furniture. Glossy alkyd trim has to be dulled and primed with a bonding product before latex goes over it, or the new paint peels off in sheets.",
+    "Ceilings first, then walls, then trim and doors. Two finish coats are normal; a primer goes on where the color changes a lot or where patches were made."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "Owners live in 83% of Millis homes; the remaining 17% are rentals. An empty apartment between leases is the simplest job. In a lived-in house, rooms go one or two at a time, furniture is grouped mid-room under drop cloths, and a low-VOC finish makes sense in bedrooms that will be slept in that night. Landlords of pre-1978 units also carry separate lead duties toward tenants, which a painting scope should not ignore.",
+    "Paint needs no building permit. More on the town is on our [Millis page](/service-areas/millis)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What sheen should go on old plaster walls?",
+   "a": "A flat or matte finish hides waves and patch edges; eggshell scrubs better in hallways. Trim and bathrooms usually get satin or semi-gloss."
+  },
+  {
+   "q": "Will paint stick over wallpaper?",
+   "a": "Over sealed paper it can, but seams telegraph and humidity can lift it. Stripping first gives a cleaner wall."
+  },
+  {
+   "q": "How can I find out whether my walls contain lead?",
+   "a": "Hire a lead inspector, or treat the paint as lead-bearing if the house predates 1978 and nothing has been tested."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (year built, tenure); state lead rule 454 CMR 22.00; state building code 780 CMR.",
+ "derived": {
+  "17": "100-83"
+ }
+}

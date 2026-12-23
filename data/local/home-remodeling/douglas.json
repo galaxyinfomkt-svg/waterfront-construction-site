@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "douglas",
+ "meta": "Home remodeling in Douglas, MA: layout changes in detached houses, two- to five-plus-unit buildings and mobile homes, bearing walls, basement bedrooms.",
+ "answer": "Douglas has 2,888 detached houses and, beside them, 468 homes in buildings with two or more units, so the first question on a layout change is what kind of building the walls belong to. Waterfront Construction takes on whole-floor and whole-house remodels in Douglas. The stages of a full remodel are laid out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Shared walls change the rules",
+   "paragraphs": [
+    "The Census building count for the town is 3,497 homes: 102 in two-family buildings, 151 in three- and four-unit buildings, 215 in buildings of five or more, 98 single-family attached, and 23 mobile homes. Each of those types sets limits a detached house does not.",
+    "Between units in a two- or three-family, the walls and floor-ceilings are rated fire separations; cutting into them for a duct or a cable means patching back to the same rating with the right board and sealant. Drain stacks and gas lines can serve several apartments, so any shutdown gets scheduled with the neighbors. In a condominium, anything structural, exterior or common usually belongs to the association, whose sign-off comes before the permit application.",
+    "A manufactured home is built to a federal standard rather than the state's frame code. Clear any change to its structure or set-up with the building official first."
+   ]
+  },
+  {
+   "heading": "Is the wall holding something up?",
+   "paragraphs": [
+    "Signs a wall is bearing: floor joists that end on top of it or lap over it, a wall in the same spot on the floor above, a girder or posts in the basement directly below. Taking one out is ordinary work when the steps are followed: a beam sized for the span, posts carried down to footings that can take the point load, temporary shoring while the wall is gone, and a permit on file.",
+    "Cut a small inspection hole before demolition day. A plumbing vent or a main duct trunk in the wrong wall can cost more to reroute than the beam itself. By the Census, 41% of homes in town date from before 1980; where the house predates 1978, tearing out painted walls counts as partial demolition under the state lead regulation, 454 CMR 22.00."
+   ]
+  },
+  {
+   "heading": "Basement space and the paperwork",
+   "paragraphs": [
+    "Finishing a basement adds floor area without a new roof or foundation, but a bedroom down there must have an emergency escape and rescue opening (IRC R310): a window or door big enough to climb through, with a window well where it sits below grade. Deal with water first. Look for tide lines, white mineral bloom on the concrete, and whether the sump pump actually cycles.",
+    "Moving walls goes through a building permit; new or relocated plumbing, gas piping and wiring are permitted by the licensed trade doing each one. Where the Douglas building office is and how to reach it is on our [Douglas page](/service-areas/douglas)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live at home during the work?",
+   "a": "Often, when the job is phased so one bathroom and a working kitchen stay open. If the water has to be off for days on a whole-floor job, staying elsewhere is easier."
+  },
+  {
+   "q": "Who sizes the beam for an opened wall?",
+   "a": "Engineered lumber makers publish span tables, and an engineer can calculate anything outside them. The building official may want to see the numbers."
+  },
+  {
+   "q": "We own a condo unit. Can we move our kitchen?",
+   "a": "Read the master deed and bylaws, then ask the association. Plumbing that ties into shared stacks usually needs its written approval."
+  }
+ ],
+ "sources": "Building types (B25024) and year built (B25034): Census ACS 2020-24. Egress: IRC R310. Lead: 454 CMR 22.00.",
+ "derived": {
+  "468": "102+151+215"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "lincoln",
+ "meta": "Kitchen remodeling in Lincoln, MA: gas, propane or induction at the range, the permits each trade pulls, and what mid-century and older walls hide.",
+ "answer": "Waterfront Construction remodels kitchens in Lincoln, about 19 miles northeast of our Northborough base. In this town the fuel at the stove is a real decision, because homes here are split between utility gas, propane and all-electric service, and each one sends the job to a different trade. Layout ideas and the usual scope are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What feeds the range",
+   "paragraphs": [
+    "Lincoln's gas mains belong to National Grid and its power lines to Eversource. The Census shows 44% of occupied homes heating with utility gas, which tells you gas service reaches many streets, and 74 homes on bottled gas, which means a tank in the yard. A propane range needs its orifices converted, and a line run from that tank must be sized for every appliance on it.",
+    "Changing fuel is common during a remodel. Going from gas to induction means a dedicated heavy-gauge circuit of its own, a check that the electric panel has room for it, and capping the old gas line properly. Going the other way means a new gas run. Either change is permitted work for a Massachusetts-licensed electrician or gas fitter, and the quote should show which trade pulls which permit."
+   ]
+  },
+  {
+   "heading": "Permits by part of the job",
+   "paragraphs": [
+    "New cabinets, counters, flooring and tile do not need a building permit. Removing or moving a wall does, and in Lincoln the Building Department issues that permit along with the plumbing, gas and wiring ones, so one office sees the whole job. A sink moved to an island needs a plumber's permit and a drain with a proper vent, which on a slab floor means cutting concrete.",
+    "Range hoods need planning on modern houses with flat roofs and no attic: the duct usually leaves through a side wall, so the hood location has to line up with an exterior wall or a route between joists. A very large hood can also bring a makeup-air requirement, so pick the hood before the layout is final. Which office reviews what in town is set out on our [Lincoln page](/service-areas/lincoln)."
+   ]
+  },
+  {
+   "heading": "Behind the walls, by era",
+   "paragraphs": [
+    "Some mid-century modern houses were built on concrete slabs, and some of those slabs carry heating pipes. Before anchoring an island or trenching for a drain, find those pipes; a thermal camera with the heat running shows them. Post-and-beam framing can also make walls look structural when they are not, or the reverse, so the beam layout should be checked before demolition.",
+    "Farmhouses and early colonials bring other surprises: old wiring with no ground, framing notched long ago for pipes, and floors that slope toward the old chimney. Ask for a written allowance for what opening the walls reveals, with a unit price for rewiring and for sistering joists, so changes are priced the same way they were bid."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our documented kitchen is in Mansfield, 27 miles south of Lincoln: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room, not the walls opened during the work, and not a Lincoln permit."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen move to another room?",
+   "a": "It can, but drains, venting and the gas or electric supply all move with it. The farther it goes from the existing stack, the more floor and wall have to open."
+  },
+  {
+   "q": "Does an island always need its own circuit?",
+   "a": "Code sets the receptacles an island counter needs, and a cooktop or dishwasher in the island adds dedicated circuits. The electrician's part of the quote should list each one."
+  },
+  {
+   "q": "Can we keep using the house during the remodel?",
+   "a": "Usually, with a temporary sink and counter set up in another room and dust walls around the kitchen. Plan for days without water or power at the stages when lines are moved."
+  }
+ ],
+ "sources": "Census ACS 2020-24 heating fuel (B25040); MassGIS utility layers; Lincoln Building Department page (search copy, 2026-12-23).",
+ "derived": {}
+}

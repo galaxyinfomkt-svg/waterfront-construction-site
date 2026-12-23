@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "douglas",
+ "meta": "Kitchen remodeling in Douglas, MA: plaster and balloon framing in prewar houses, propane in place of a gas main, and which trades pull which permits.",
+ "answer": "By the Census, 22% of Douglas homes predate 1940, and a kitchen wall in one of those houses hides very different work from a wall in a 1990s house. Waterfront Construction remodels kitchens in Douglas, old and new. Layout, cabinet and countertop choices are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening a wall in an old house",
+   "paragraphs": [
+    "The same count puts 26% of homes in town before 1960, and nearly all of that group is older than 1940. Walls in those houses are usually plaster on wood lath. The framing may be balloon style, with studs running unbroken from sill to rafters and leaving open chases between floors; wherever the wall is opened, those chases get fire blocking. Expect ungrounded wiring too, and a floor that has been shimmed and patched more than once.",
+    "Ask the estimate to name allowances for what opening up tends to reveal in these houses: electrical work, sistering joists that were notched for old drains, and leveling the floor before base cabinets are set. Without them, the first surprise becomes a change order with no limit.",
+    "Kitchens from the 1980s and 1990s give up fewer secrets. The questions there are where the drain, vent and duct runs sit and whether a wall in the way is bearing."
+   ]
+  },
+  {
+   "heading": "Propane, induction and the panel",
+   "paragraphs": [
+    "No piped gas utility serves Douglas on the MassGIS map, so a gas range in town burns propane from a tank on the lot. Moving it, or adding an island cooktop, is a gas fitter's job under a gas permit; ask the fitter how the line can reach the island and whether the tank and regulator can feed one more appliance.",
+    "Induction removes the gas question but normally needs a large dedicated circuit. Confirm spare capacity in the electrical panel before the layout is locked."
+   ]
+  },
+  {
+   "heading": "What needs a permit",
+   "paragraphs": [
+    "Cabinets, counters, flooring and paint can be replaced without a building permit. Removing or moving a wall cannot. A relocated sink is plumbing permit work for a licensed plumber, and new circuits are permitted by the electrician who runs them. The office that issues them is on our [Douglas page](/service-areas/douglas)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "Our Mansfield kitchen, about 27 miles east, has white shaker doors, an island in dark stone with heavy veining whose top turns down the side in a waterfall, three glass pendants and gray tile behind the counters. The photos show the finished room only, not the demolition, framing or trade work behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can the plaster stay if only the cabinets change?",
+   "a": "Yes. Cabinets fasten through plaster into the studs; out-of-plumb walls mean scribing and shimming."
+  },
+  {
+   "q": "What does a propane range need?",
+   "a": "Its propane setting, usually through a conversion kit, and a line run and pressure-tested by a gas fitter."
+  },
+  {
+   "q": "Is an architect required?",
+   "a": "Rarely for a kitchen. A dimensioned plan showing any wall changes often carries the permit; a bearing wall coming out may need an engineer to size the beam."
+  }
+ ],
+ "sources": "Year built: Census ACS 2020-24 (B25034). Gas service: MassGIS. State plumbing, gas and wiring permit rules.",
+ "derived": {}
+}

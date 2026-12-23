@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "millis",
+ "meta": "House painting in Millis, MA: Greek Revival and Georgian trim, 49 inches of yearly rain, lead-safe prep before 1978, no local color review. Free estimate.",
+ "answer": "MACRIS, the state's historic inventory, lists 302 buildings and sites in Millis, with Colonial Revival, Greek Revival and Georgian among the most common styles. Trim from those periods carries many coats, the oldest often lead-based, so on a house like that, painting is mostly preparation. Our crew handles it; products and process are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old trim and many coats",
+   "paragraphs": [
+    "Greek Revival corner boards, Georgian cornices and Colonial Revival porch columns carry decades of paint. Where those layers crack across the grain, the new coat will fail at the same lines unless they are scraped back to a firm edge. Bare wood gets an oil or bonding primer; glazing putty and loose caulk come out and are replaced before any topcoat.",
+    "According to the Census, 61% of homes in town were built before 1980. If yours predates 1978 and more than 20 square feet of exterior paint will be disturbed, the state lead-safe rules govern the job: plastic on the ground, wet scraping, a ban on torch removal and on unshrouded power sanding, and a check at cleanup. Ask how the lead work is done and where it is priced."
+   ]
+  },
+  {
+   "heading": "Rain and drying time",
+   "paragraphs": [
+    "NOAA averages for Millis come to about 49 inches of precipitation a year. Siding and trim need to be dry before paint goes on, which a moisture meter confirms better than a glance. Morning dew on the shady side and rain the next afternoon both shorten the window. Gutters that overflow and plants pressed against the wall keep boards wet and peel paint from behind; fixing those is part of a lasting paint job.",
+    "Sequence matters as much as weather. Wash and let dry, scrape, sand edges, replace rotten trim with primed stock, prime bare wood the same day it is exposed, caulk joints that move, then two finish coats. South and west walls fade and chalk first, so they may need a full repaint sooner than the north side."
+   ]
+  },
+  {
+   "heading": "Color, the district and the permit",
+   "paragraphs": [
+    "Millis Center Historic District is a National Register listing, and the state data show no local historic district in town, so paint colour goes through no commission here. Paint needs no building permit under the state code. More about the town is on our [Millis page](/service-areas/millis)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should I strip all the old paint?",
+   "a": "Usually not. Removing loose and failing paint to a sound edge and priming bare wood is enough; full stripping is for badly failed surfaces."
+  },
+  {
+   "q": "Is painting vinyl siding a good idea?",
+   "a": "It can be, using a vinyl-safe formula in a shade within the maker's color limits so the panels do not distort in summer sun."
+  },
+  {
+   "q": "When is the painting season in Millis?",
+   "a": "From late spring into early fall, on dry days inside the temperature range printed on the label, with time for the paint to dry before evening dew."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; Census ACS 2020-24; NOAA normals 1991-2020; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

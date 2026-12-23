@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "millis",
+ "meta": "Millis, MA home projects from Waterfront Construction in Northborough: Census housing mix, the MACRIS record, how permits are filed. Free estimate.",
+ "answer": "Waterfront Construction works on houses in Millis from 44 Bearfoot Road in Northborough, about 18 miles away as the crow flies. The company, founded in 2017 and run by its owner, Ernando Nunes, prices each job in writing, one line per item, at no charge.",
+ "sections": [
+  {
+   "heading": "Housing in Millis, counted",
+   "paragraphs": [
+    "Census figures put 3,471 homes in town. Detached houses account for 2,355 of them, and another 354 are attached single-family units such as townhouses. Two-family buildings hold 87 homes, three- and four-unit buildings 402, and complexes of five or more units 273. Owners occupy 83% of the households, which means that in most cases the person signing the contract also lives with the result.",
+    "The median year built is 1974, yet no single era dominates. Building before 1940 left 13% of today's homes; the 1950s contributed 16%, the 1960s 13%, the 1970s 16% and the 1980s 17%. After that the pace slowed: 7% in the 1990s, then 4%, 5% and 6% in the decades since. A cape from the Eisenhower years, a split-level from the Nixon years and a recent colonial can share one road, and each hides a different set of conditions behind its drywall.",
+    "The median owner-occupied value reported by the Census is $603,500. At that level, comparing two bids is only useful when both list the same items separately, so an itemized proposal is the format worth insisting on from anyone you call."
+   ]
+  },
+  {
+   "heading": "Older buildings on the state list",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's MACRIS database records 302 buildings and sites in Millis: 35 dated before 1800, 113 from the nineteenth century and 113 from the first half of the twentieth century. The earliest entry carries the year 1600. By style, Colonial Revival is the most frequently recorded with 27 entries, followed by Greek Revival (22), Georgian (20), Victorian Eclectic (18), Bungalow (15) and Italianate (13).",
+    "Millis Center Historic District is on the National Register. The MHC data show no local historic district under Chapter 40C, so a National Register listing by itself does not send exterior changes through a design commission. Whether a demolition delay bylaw applies here was not checked; ask the town before taking down any old structure."
+   ]
+  },
+  {
+   "heading": "Where permits are filed",
+   "paragraphs": [
+    "Building Inspection sits in the Veterans Memorial Building at 900 Main Street, Room 129 on the main floor. Building, plumbing and gas, and electrical applications go in online through PermitEyes. Building inspections are scheduled with the office, while electrical inspections are requested through PermitEyes. The town's own page suggests calling the Building Department before any project begins. We read that page through a search-engine copy on December 23, 2026, because the town site refused our automated request.",
+    "Code numbers set by the state for this location: a ground snow load of 40 pounds per square foot, a flat-roof snow load of 35, and a design wind speed of 120 miles per hour. Millis also adopted the stretch energy code on July 1, 2016. Eversource delivers both electricity and natural gas, and no municipal light plant operates in town."
+   ]
+  },
+  {
+   "heading": "Neighbors and our nearest photos",
+   "paragraphs": [
+    "Medway and Medfield are both about 3 miles off, Norfolk and Holliston about 4, Sherborn about 5, and Walpole and Franklin about 6. Each has a page of its own on this site.",
+    "None of our 7 documented jobs is in Millis yet, and we will not pretend otherwise."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest documented job",
+  "text": "Roughly 10 miles northeast, in Needham, we documented a covered porch added along the front of a two-story colonial: the excavation, a poured concrete foundation and the post and roof framing against house wrap. It shows an addition only; the other service pages for Millis point to the case study that fits each one."
+ },
+ "faqs": [
+  {
+   "q": "How far is Millis from your Northborough office?",
+   "a": "About 18 miles in a straight line, with Millis to the southeast."
+  },
+  {
+   "q": "Which permit applications go online in Millis?",
+   "a": "Building, plumbing and gas, and electrical, all through PermitEyes, according to the town's Building Inspection page."
+  },
+  {
+   "q": "Is the town center a local historic district?",
+   "a": "No. Millis Center Historic District is a National Register listing, and the state data show no Chapter 40C local district in town."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034, B25035, B25003); MHC MACRIS via MassGIS; 780 CMR Table 301.2(2); Mass. DOER; MassGIS utilities; Millis Building Inspection page (search copy, 2026-12-23).",
+ "derived": {}
+}

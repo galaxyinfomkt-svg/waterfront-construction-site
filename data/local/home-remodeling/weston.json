@@ -1,0 +1,53 @@
+{
+ "service": "home-remodeling",
+ "town": "weston",
+ "meta": "Home remodeling in Weston, MA: opening up ranches and capes, framing in 1980s-2000s colonials, basement bedrooms, and condo rules in multi-unit buildings.",
+ "answer": "Weston's houses were built across many decades, and 28% of them date from the 1980s, 1990s and 2000s, when framing methods changed. Waterfront Construction plans and carries out layout remodels in Weston, from a removed partition to a finished lower level; the general sequence is set out on the [home remodeling service page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "One-story and story-and-a-half plans",
+   "paragraphs": [
+    "Among the town's inventoried buildings are 79 Postwar Traditional houses, 62 capes and 56 ranches. In a ranch the ceiling joists usually land on a single long partition near the middle of the house, so merging kitchen and living room calls for a beam, ideally recessed flush into the ceiling, with posts carried to footings in the basement.",
+    "A cape behaves differently. Its short knee walls and the rafters above them hold the roof in place, and the upstairs rooms are tucked under the slope. Cutting a dormer, removing a knee wall or vaulting a ceiling alters the way the roof resists spreading, which is a job for an engineer's calculation before demolition."
+   ]
+  },
+  {
+   "heading": "Framing in newer colonials",
+   "paragraphs": [
+    "Houses from the 1980s onward are more likely to carry manufactured roof trusses, wood I-joists and wide, open basements. That helps some changes and blocks others. A truss member cannot be cut without a repair designed by the truss maker or an engineer, and the flanges of an I-joist must not be notched or drilled to pass a drain. The remodel drawing should identify each framing member the work touches and who signs off on its alteration.",
+    "Moving walls or changing structure is building-permit work. New or relocated plumbing, gas lines and wiring are each permitted separately by the licensed trade that installs them."
+   ]
+  },
+  {
+   "heading": "Living space in the basement",
+   "paragraphs": [
+    "A lower level adds rooms without new foundation work. If one of those rooms is a bedroom, IRC R310 requires an emergency escape opening, a window or exterior door big enough to climb through, with a window well that lets a person out. Settle moisture before framing: stains or tide marks on the concrete, a sump that runs, gutters and grading that send water toward the walls. Insulation over a damp wall traps the problem behind new drywall."
+   ]
+  },
+  {
+   "heading": "Units in shared buildings",
+   "paragraphs": [
+    "Not every Weston home stands alone. The Census lists 289 homes in buildings of five or more units, 69 in two-family houses and 31 in three- and four-unit buildings. In a condominium the master deed usually assigns structural walls, plumbing stacks and floor framing to the association, so its board decides what may change, which hours crews may work and what paperwork and drawings it wants before work starts. The full housing breakdown is on the [Weston service-area page](/service-areas/weston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the long middle wall of a ranch come out?",
+   "a": "Usually, once a beam takes over its load. The permit drawing gives the beam size and shows where its posts bear down to footings."
+  },
+  {
+   "q": "What makes a basement room legally a bedroom?",
+   "a": "Among other things, an emergency escape opening meeting IRC R310, either a large enough window with a proper well or a door directly outside."
+  },
+  {
+   "q": "Who signs off on changes inside a condo unit?",
+   "a": "The association, under its master deed and rules, and then the building department through the permit."
+  }
+ ],
+ "sources": "Housing by decade and building type: ACS 2020-24 (B25034, B25024). Styles: MACRIS. Egress: IRC R310.",
+ "derived": {
+  "28": "8+9+11"
+ }
+}

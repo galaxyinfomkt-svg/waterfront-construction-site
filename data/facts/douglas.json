@@ -297,6 +297,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Douglas Building Department, 29 Depot Street, Douglas, MA 01516, phone (508) 476-4000 ext. 251. The department issues building permits for new construction and alterations under the Massachusetts State Building Code and handles electrical, plumbing, gas and sheet metal permits; permit fees can be paid online through the town website. The department notes that a building permit is required for any swimming pool.",
+  "permitSource": "https://douglas-ma.gov/350/Building-Department ; https://douglas-ma.gov/directory.aspx?did=7 (town site refused a direct read; text taken from the search-engine copy, read 2026-12-23)",
+  "wetlandsRule": "The Douglas Conservation Commission directs wetlands filings to the state DEP first, then to the town by email.",
+  "wetlandsSource": "https://douglas-ma.gov/287/Permit-Application-Forms (search-engine copy, read 2026-12-23)",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -312,6 +319,7 @@
   "07",
   "10",
   "11",
+  "12",
   "14",
   "18",
   "19",
@@ -321,6 +329,7 @@
   "26",
   "27",
   "28",
+  "29",
   "30",
   "33",
   "35",
@@ -348,9 +357,14 @@
   "151",
   "215",
   "243",
+  "251",
+  "287",
   "302",
   "312",
+  "350",
   "434",
+  "476",
+  "508",
   "588",
   "613",
   "780",
@@ -365,6 +379,8 @@
   "2888",
   "3320",
   "3497",
+  "4000",
+  "01516",
   "25003",
   "25024",
   "25034",

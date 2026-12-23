@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "douglas",
+ "meta": "Window replacement in Douglas, MA: oil and propane heat most homes, so the U-factor comes first; insert or full-frame, the lead rule, the permit.",
+ "answer": "Oil heats 59% of occupied Douglas homes and bottled gas another 18%, so the heat a new window holds in is fuel nobody has to have delivered. Waterfront Construction replaces windows in Douglas, in older houses and newer ones. Frame materials and styles are on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Fuel by the gallon",
+   "paragraphs": [
+    "The Census counts 3,320 occupied homes in town: 1,973 heated by oil, 588 by propane or other bottled gas, 302 by electricity. The MassGIS utility map shows no gas main serving Douglas. All three are bought at a price the household cannot set, so read a window's U-factor before its color options.",
+    "The NFRC sticker gives the U-factor, where lower holds heat better, and the solar heat gain coefficient. Request both, unit by unit, in writing. South-facing glass can earn its keep with a moderate gain coefficient that lets low winter sun warm the room; west windows that cook a bedroom in summer want a low one. One glass package for every side of the house is simple to order and usually a compromise somewhere.",
+    "A third pane brings the U-factor down again but adds weight, which the sash, balances and hinges have to be rated to carry. Ask for triple glazing as its own priced option so the difference is plain."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame",
+   "paragraphs": [
+    "An insert fits inside the old frame and leaves interior casing and exterior siding untouched. It is the right call when that frame is square, dry and sound. Before agreeing to inserts, probe each sill and check the corners with a level; an insert set on rotten wood is a lid on the rot.",
+    "Full-frame work strips the opening to the rough framing. It means more money and more trim work on both faces of the wall, and it is the one way to inspect and fix a leaking flange, flash the opening again and fill the gap with low-expansion foam. Old double-hungs with sash weights leave hollow pockets beside the frame, which get insulated while they are open.",
+    "Measure every opening separately. Settled houses go out of square, and an opening beyond the insert's tolerance needs a full-frame unit or a custom size."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "The Census shows 41% of Douglas homes built before 1980. In any house from before 1978, Massachusetts treats every window replacement as lead-regulated work, however few are changed, because cutting out sash, stops and trim breaks old paint. Replacement windows go through a building permit as well; the Douglas office is on our [Douglas page](/service-areas/douglas)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our project photos",
+  "text": "The window photos are from Lynnfield, roughly 49 miles northeast: black units, three with arched tops, set into a new addition and into the main house's rewrapped second floor. That is new-opening and full-frame work; no insert into an old frame is shown."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace a few windows now and the rest later?",
+   "a": "Yes. Begin with failed seals and the coldest rooms, and stay with one maker and profile so the later units match."
+  },
+  {
+   "q": "We heat with electric baseboard. Does that change the choice?",
+   "a": "Each step down in U-factor saves kilowatt-hours you pay for directly, so compare quotes on that figure before anything else."
+  },
+  {
+   "q": "Is a single window in a 1970s house covered by the lead rule?",
+   "a": "Yes. If the house was built before 1978, the rule reaches each window replacement, even one."
+  }
+ ],
+ "sources": "Heating fuel (B25040) and age (B25034): Census ACS 2020-24. Gas service: MassGIS. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

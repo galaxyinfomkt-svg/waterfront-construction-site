@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "weston",
+ "meta": "Kitchen remodeling in Weston, MA: rooms in 1940s-1960s houses, what demolition uncovers, gas and wiring trades, permits, and range-hood makeup air.",
+ "answer": "Roughly one Weston house in three, 34% in the Census count, dates from the 1940s, 1950s or 1960s, and those decades decide what a kitchen remodel finds once the old cabinets come off. Waterfront Construction remodels kitchens in Weston; how a project runs from design to final inspection is laid out on the [kitchen remodeling service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening a midcentury kitchen",
+   "paragraphs": [
+    "By decade, the Census puts 6% of the town's housing in the 1940s, 16% in the 1950s and 12% in the 1960s. A kitchen of that generation was usually a compact galley or an L with a single window above the sink, a couple of circuits shared with the dining room, and flooring laid in several layers over the years.",
+    "Plan for what demolition reveals. Galvanized water lines narrow inside with rust, cast-iron waste pipe cracks along the bottom of horizontal runs, two-wire cable without a ground limits where new outlets can go, and nine-inch floor tile or the black adhesive under it may contain asbestos. A sound estimate lists how each discovery will be handled and priced: sampling the floor layers at a lab before tear-out, replacing supply piping back to a shutoff, and upgrading the panel if induction or a second oven would overload it."
+   ]
+  },
+  {
+   "heading": "Walls, islands and the permit line",
+   "paragraphs": [
+    "New cabinets, counters, tile and paint can be done with no building permit. Removing the wall to the dining room is different: in colonials and capes of those years that partition often carries the joists of the floor above, so the opening needs a beam sized by span, posts that bring the load down to footing, and a permit with a drawing.",
+    "An island brings its own list. Keep a working aisle between it and the perimeter counters, give a prep sink a proper vent rather than a cheap air admittance valve where code does not allow one, and plan the outlets the electrical code requires on the island before the stone is templated."
+   ]
+  },
+  {
+   "heading": "Gas, power and air",
+   "paragraphs": [
+    "National Grid supplies gas in Weston and Eversource supplies electricity. A relocated range or a new gas cooktop is piped by a Massachusetts-licensed gas fitter under that trade's permit, and if the total gas load climbs the utility may review the meter size. The plumber permits a moved sink or dishwasher, and the electrician permits each new circuit.",
+    "A hood rated for a big burner pulls a lot of air out of a tight house. Without a makeup-air path it can reverse the draft of a chimney or water heater flue, so ask how replacement air will enter before choosing the hood. Other housing figures for the town sit on the [Weston service-area page](/service-areas/weston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "The kitchen in our case study is in Mansfield, about 23 miles south of Weston. Photos record the completed room: shaker-door cabinets painted white, a dark stone island whose top turns down at the end to the floor, a row of three glass pendant lamps and a gray tiled wall behind the counters. What sat behind the old walls before work began is not part of that record."
+ },
+ "faqs": [
+  {
+   "q": "Where does a kitchen budget go when the layout changes?",
+   "a": "Into the trades behind the walls: moving drains and vents, rerouting gas, adding circuits and building a beam. Keeping the sink, range and refrigerator in place avoids most of it."
+  },
+  {
+   "q": "Can counters be templated before the cabinets are set?",
+   "a": "No. The fabricator measures installed, leveled cabinets, so a template taken earlier risks seams and overhangs that do not fit."
+  },
+  {
+   "q": "Is an induction range a simple swap for gas?",
+   "a": "It needs a dedicated circuit of the size the maker lists, which can mean a new run from the panel or a panel upgrade, and the gas line is capped by a licensed fitter."
+  }
+ ],
+ "sources": "Housing by decade: ACS 2020-24 table B25034. Utilities: MassGIS layers.",
+ "derived": {
+  "34": "6+16+12"
+ }
+}

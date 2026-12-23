@@ -1,0 +1,55 @@
+{
+ "service": "home-additions",
+ "town": "fitchburg",
+ "meta": "Home additions in Fitchburg, MA: zoning on narrow lots, sewer or septic for new bedrooms, the by-right ADU, 35 psf roof snow, stretch energy code.",
+ "answer": "New rooms in Fitchburg are built to the stretch energy code, in force in the city since January 1, 2017, with low roofs framed for 35 psf of snow under the state code. Waterfront Construction designs and builds additions in Fitchburg; how a project moves from survey to framing to final sign-off is explained on the [home additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Fitting new space on the lot",
+   "paragraphs": [
+    "Every addition needs a building permit and has to satisfy the zoning for its district: setbacks from each lot line, height, and limits on lot coverage. On a narrow lot with a two-family house already close to the side lines, the only room to grow may be up or to the rear, and the setbacks decide which. Where the plan does not fit, a variance or special permit from the city's boards adds a hearing before construction.",
+    "Begin with a certified plot plan from a land surveyor that shows the existing building and the proposed footprint with measured distances. It is the document the zoning review reads first."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and an ADU",
+   "paragraphs": [
+    "A house connected to the city sewer can gain a bedroom with no septic review, though the building permit still applies. Where the house drains to its own septic tank and leach field, Title 5 sends any extra bedroom to the Board of Health, since the field was designed for a set number of bedrooms. Locate the system's design plan before drawing, because an enlarged field and its approval can become the longest step.",
+    "Massachusetts law since February 2, 2025 lets one accessory apartment be added by right in single-family zones, limited to 900 square feet or to half the floor area of the main house when that is less. In-law suites over a garage or in a rear wing come with a separate door, a kitchen and a fire-rated separation from the main dwelling, all of which belong in the first drawings."
+   ]
+  },
+  {
+   "heading": "Framing for snow, insulating for code",
+   "paragraphs": [
+    "Thirty-five psf is the design figure for flat and shallow roofs on the new space. Snow drifts deeper against a taller wall and in the valley where two roofs meet, so the framing at those spots is sized for the drift load, not the flat number.",
+    "Under the stretch code the inspector checks insulation levels, window ratings and air sealing. Ask early how the design complies and whether the existing boiler or furnace has capacity for the new rooms or a separate heat pump is planned."
+   ]
+  },
+  {
+   "heading": "Making it look original",
+   "paragraphs": [
+    "A wing on a Queen Anne or Greek Revival house blends in when its roof slope, overhangs, clapboard reveal and tall window shapes follow the original. Inside, a floor that runs level into the old one, and outside, a foundation that shows the same height above grade, finish the effect. City housing and historic figures are on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition framed in winter",
+  "text": "Our Lynnfield addition, about 39 miles east of Fitchburg, was filmed in winter while it was framed: new walls sheathed in green ZIP System panels above a gray-sided first floor, with roof framing and sheathing going on. It shows framing in cold weather, not a finished addition or a Fitchburg permit."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a third floor to my two-family?",
+   "a": "Only if zoning height limits allow it and an engineer confirms the existing framing and foundation can carry the added load."
+  },
+  {
+   "q": "Is an accessory apartment permitted the same way as an addition?",
+   "a": "It takes a building permit too, and its zoning, utility connections and fire separation are reviewed at the same time."
+  },
+  {
+   "q": "Will a new bedroom trigger a septic review in the city?",
+   "a": "Only if the house is on septic. On sewer, the building permit covers it."
+  }
+ ],
+ "sources": "Roof snow: state code table. Code adoption: DOER list (November 2026). Septic: Title 5. Accessory apartments: 2025 state law."
+}

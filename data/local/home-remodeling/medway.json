@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "medway",
+ "meta": "Whole-home remodeling in Medway, MA: tracing load paths before walls move, basements in a wet climate, bedroom egress, condo and apartment units.",
+ "answer": "Whole-home remodeling in Medway means changing how an existing house is laid out: walls moved, a stair relocated, a basement turned into rooms, or a unit reworked inside a larger building. The framing, the foundation and the building type decide what is practical. What the service covers in general is on our [whole-home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Tracing the frame before a wall moves",
+   "paragraphs": [
+    "Medway's median home dates from 1976 in the Census figures, the midpoint of a record that runs from colonial village houses to the subdivisions of the 1980s and 1990s. For a remodel, the year matters less than how the house was framed. Conventional joists and rafters can usually give up a partition in exchange for a beam, while trusses and engineered I-joists have to be read from the maker's layout before anything is cut, because a single member removed can change how the whole roof or floor carries load.",
+    "Before a design is drawn, someone should go into the basement and attic and trace the load path: which walls carry joists, where those joists lap or splice, and what sits under the spot where a new beam will land. A bearing wall taken out upstairs puts its weight on two posts, and each post needs a footing under the slab, not simply a slab that happens to be there. Ask the estimate to list the beam, the posts, the footings and who sizes them.",
+    "Moving a kitchen or a bath across the house is mostly a plumbing question. Drains need a continuous fall back to the stack and vents need a route up through the walls, and in a two-story house that often settles where a new bathroom can go before anyone sketches a floor plan."
+   ]
+  },
+  {
+   "heading": "Basements in a wet climate",
+   "paragraphs": [
+    "Medway gets about 50 inches of precipitation in an average year by the 1991-2020 normals, and a finished basement has to live with whatever share of that reaches the foundation. Before framing, look for white mineral bloom on the block or concrete, a stained bottom course, or a sump that runs after every storm. Correct grading, gutters and downspouts outside first; then insulate the walls with rigid foam or another material that tolerates damp, rather than fiberglass pressed against concrete.",
+    "A basement bedroom needs an emergency escape and rescue opening under IRC R310: a window or door large enough to climb out through, with a well outside if it sits below grade. Ceiling height and smoke and carbon monoxide alarms are the other items an inspector checks in a new basement room."
+   ]
+  },
+  {
+   "heading": "Condos and apartment units",
+   "paragraphs": [
+    "The Census counts 385 Medway homes in buildings of five or more units. Remodeling inside one of those is a different job from a house: the association or owner controls the structure, shared walls and floors carry fire separation, and plumbing stacks or alarm wiring may run through the unit. Get the association's written approval of the scope, and its rules for work hours, hallway protection and the paperwork it expects from contractors, before materials are ordered.",
+    "Permits follow the same pattern in both cases. Wall and layout changes need a building permit, and moved plumbing, gas or wiring need permits from Massachusetts-licensed trades, filed in Medway online; the office is on our [Medway page](/service-areas/medway). In a home built before 1978, demolishing painted walls counts as partial demolition under the state lead rule, so the containment plan belongs in the scope."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live in the house during a whole-floor remodel?",
+   "a": "Sometimes, if a working kitchen or bath stays in service and dust walls go up between the work and the living space. When the only bath or the heating system is being moved, plan on time away."
+  },
+  {
+   "q": "Do I need an architect or an engineer?",
+   "a": "Moving a bearing wall needs a beam sized by an engineer or from span tables, and the permit needs drawings. A designer or architect earns their fee once several rooms change at once."
+  },
+  {
+   "q": "Do you have photos of a whole-home remodel?",
+   "a": "None of our published case studies is a whole-home layout change, so we have nothing honest to show for it yet. The estimate visit, in your own basement and attic, is where the scope gets written."
+  }
+ ],
+ "sources": "Median year built and units in structure: American Community Survey 2020-2024 (B25035, B25024). Precipitation: PRISM via NOAA RCC-ACIS, 1991-2020. Egress: IRC R310. Lead: 454 CMR 22.00."
+}

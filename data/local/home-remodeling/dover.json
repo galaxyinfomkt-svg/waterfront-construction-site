@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "dover",
+ "meta": "Home remodeling in Dover, MA: opening walls in detached houses, bearing lines, basements with egress, and condo rules in larger buildings.",
+ "answer": "Of Dover's 1,998 homes, 1,914 are detached houses and only 37 sit in buildings with three or more units, so most remodels here change one family's floor plan with no shared walls to negotiate. The questions are structural: which walls carry load, what is under the floor, and how a basement becomes living space. Waterfront Construction handles layout remodels in Dover; the process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking a wall out",
+   "paragraphs": [
+    "In a colonial or a split-level, the wall between kitchen and dining room often carries the floor or ceiling joists above it. Lifting it out means a beam sized for that load, posts that land on something solid all the way down to the footing, and temporary shoring while the swap is made. A flush beam hidden in the ceiling costs more than a dropped one, but keeps the room clean.",
+    "Look in the basement before committing. A wall upstairs usually lines up with a girder or a bearing wall below, and that tells the engineer where the load path runs. The drawings should show the beam, its bearing points and the new post footings; a plan that says only \"remove wall\" is not enough for a permit."
+   ]
+  },
+  {
+   "heading": "Postwar houses and the basement",
+   "paragraphs": [
+    "The Census places 3% of Dover homes in the 1940s and 10% in the 1950s. Houses of that age may have undersized joists by today's spans, notched framing from old plumbing runs and knob-and-tube or early cloth-sheathed wiring in walls that will be opened. Each is cheaper to fix while the wall is open than later.",
+    "A finished basement is often the largest room a remodel can add without new floor area. Deal with water first: a dry floor through a wet spring, a working sump if there is one, and grading that sends roof water away. A new bedroom in the basement needs an emergency escape opening under IRC R310, usually an egress window in a well, and the estimate should show where it goes and how the foundation is cut."
+   ]
+  },
+  {
+   "heading": "Attached homes and permits",
+   "paragraphs": [
+    "Dover's 47 attached homes and 27 units in buildings of five or more answer to an association as well as the town. Check the master deed before planning any change to walls, plumbing stacks or windows; common elements belong to everyone.",
+    "Layout and wall changes need a building permit, and moved plumbing, gas or wiring needs permits from the trades who hold the Massachusetts licenses. Dover's office is listed on our [Dover page](/service-areas/dover)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often, if one bathroom and the kitchen stay usable. Dust walls and a separate entrance for the crew help."
+  },
+  {
+   "q": "Do I need an engineer to remove a wall?",
+   "a": "If it carries load, yes, or a beam sized from the manufacturer's tables that the building official accepts."
+  },
+  {
+   "q": "Is a split-level easy to open up?",
+   "a": "The half-level stairs limit how far walls can go. The floor plan and framing direction decide it."
+  }
+ ],
+ "derived": {
+  "37": "10+27"
+ },
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; MA trade permit rules."
+}

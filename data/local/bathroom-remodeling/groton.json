@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "groton",
+ "meta": "Bath remodels in Groton, MA: exhaust ducts that freeze and drip, waterproofing under shower tile, drain moves and the permits they bring.",
+ "answer": "On an average of 31 days a year Groton's air never climbs above freezing, and on each of them a badly run bath exhaust duct turns shower steam into water that rains back onto the ceiling. Waterfront Construction rebuilds bathrooms in Groton. Fixture and shower choices are explained on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Where the steam goes",
+   "paragraphs": [
+    "Open the attic hatch above the bath before pricing anything. Fans dumping into the insulation, ducts of crushed foil hose with a belly full of condensate, and runs that stop at the soffit are the things to look for. The fix is a rigid or insulated duct, as short as the layout permits, falling gently toward an exterior wall or roof cap with a damper. Soffit terminations tend to recirculate, because the attic intake vents sit right beside them.",
+    "Massachusetts requires the fan to exhaust to the outdoors and every outlet in the room to have ground-fault protection, so neither is optional on the plan."
+   ]
+  },
+  {
+   "heading": "Keeping water out of the walls",
+   "paragraphs": [
+    "Grout is porous; tile is only a finish. What actually protects the framing is a waterproofing layer that runs unbroken from the shower floor up every wet wall: a painted-on or troweled membrane over cement backer, or a sheet system adhered to its matching board. Seams, niches, the curb and the valve opening are where it fails. Have the installer name the product and plan a day-long flood test of the pan before setting tile.",
+    "Barrier-free showers are popular, but the floor has to drop or slope over a wider area to keep water in. With sawn joists that may mean notching or adding framing, so confirm what lies beneath before the design is final."
+   ]
+  },
+  {
+   "heading": "Moving drains and the old fixtures",
+   "paragraphs": [
+    "Converting a tub to a stand-up shower generally upsizes the drain and changes the trap, and relocating a toilet, shower or vanity means a Massachusetts-licensed plumber files a plumbing permit. Retiling without moving anything requires no building permit; changing walls does.",
+    "When the old fiberglass unit or tub comes out, inspect the sole plate and the subfloor near the drain and the faucet wall. That is where years of small leaks show. Framing that has gone soft is cut out and replaced rather than skinned over, and the estimate should say whether such repair is included or carried as an allowance. Town Hall details are on our [Groton page](/service-areas/groton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "From our bathroom photos",
+  "text": "We keep one gallery of finished bathrooms from several jobs: tiled walk-in showers, a pair of neo-angle enclosures and a tub with a single swinging glass panel, frameless throughout. The jobs carry no published town and none was in Groton, so the photos speak to finish work, not local conditions."
+ },
+ "faqs": [
+  {
+   "q": "Is a surround liner a shortcut worth taking?",
+   "a": "Only when the wall behind is known to be dry. A liner seals in any rot already there."
+  },
+  {
+   "q": "The paint over my shower keeps peeling. Why?",
+   "a": "Usually moisture: an undersized fan, a fan nobody runs long enough, or a duct leaking condensate. Fix the airflow before repainting."
+  },
+  {
+   "q": "Can a small bath fit two sinks?",
+   "a": "If the wall gives each bowl enough elbow room. Otherwise one long trough sink with two faucets is a workable compromise."
+  }
+ ],
+ "sources": "Freezing days: NOAA RCC-ACIS, PRISM grid, 1991-2020; fan, outlet and plumbing rules per state codes.",
+ "derived": {}
+}

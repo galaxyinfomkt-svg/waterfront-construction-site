@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "wellesley",
+ "meta": "Interior painting in Wellesley, MA: 72% of homes predate 1980, the lead rule per room, plaster walls and trim, and painting around a family living at home.",
+ "answer": "Interior painting in Wellesley is mostly done in houses where people are living, since 84% of occupied homes are owner-occupied, and in a housing stock where 72% of homes were built before 1980. Waterfront Construction paints walls, ceilings, trim and cabinets here. Products, sheen choices and the general sequence are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old paint and the per-room threshold",
+   "paragraphs": [
+    "The Census counts 72% of Wellesley homes as built before 1980, which puts most of them near or before the 1978 line for lead paint. On a pre-1978 house, the Massachusetts lead-safe rules switch on once a job disturbs over 6 square feet of paint within one room. That is a small area: scraping a window stool, sanding a door edge and patching cracked plaster around one opening can cross it.",
+    "Assume the old coats contain lead unless a test says otherwise. Above the threshold, the room is closed off with plastic, floors are covered, dry sanding with an open sander is out, and cleanup uses a HEPA vacuum and wet wiping with a check at the end. Ask the painter to say on the estimate which rooms cross the threshold and how each is contained."
+   ]
+  },
+  {
+   "heading": "Plaster, trim and old finishes",
+   "paragraphs": [
+    "Older houses carry plaster rather than drywall, and plaster fails differently. Hairline cracks return unless they are cut open and taped; plaster that flexes when pressed has let go of its lath and needs screws with plaster discs, or an injected adhesive, before any skim coat. Paint alone only hides that for a season.",
+    "Trim may have decades of oil-based paint. Latex over an oil finish peels unless the surface is cleaned, scuffed and given a primer made to grip glossy coats. A quick test with rubbing alcohol on a cotton swab tells which is there: latex softens, oil does not. Stained woodwork that has never been painted is a decision to make room by room, since paint on it is very hard to undo.",
+    "Ceilings in older rooms are often plaster too, sometimes with a textured or calcimine finish that will not hold new paint. A small test patch, left to dry overnight and checked with tape, shows whether the old surface has to be washed off or sealed first."
+   ]
+  },
+  {
+   "heading": "Painting while the family is home",
+   "paragraphs": [
+    "With most homes occupied by their owners, the job usually moves through the house around daily life. Settle the order of rooms in advance, where the furniture will be stacked, and how each bedroom will be usable by evening. Low-odor products help, but containment and fresh air matter more where children or older relatives are in the house during lead-safe work. Local contacts for Wellesley are on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is there a building permit for interior painting?",
+   "a": "No. Painting needs no building permit under the state code; the lead rules still apply on older houses."
+  },
+  {
+   "q": "What order does a room get painted in?",
+   "a": "Top down: ceiling, walls, then trim and doors last, so any spatter falls on surfaces that still have a coat to come."
+  },
+  {
+   "q": "Can kitchen cabinets be painted instead of replaced?",
+   "a": "If the boxes and doors are sound. Degrease, dull the old finish, prime for adhesion, and finish in a hard enamel."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25003); Mass. lead-safe rules 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

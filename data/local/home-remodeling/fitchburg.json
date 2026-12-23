@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "fitchburg",
+ "meta": "Home remodeling in Fitchburg, MA: changing layouts in multi-family houses, apartment buildings and townhouses, balloon framing, and basement rooms.",
+ "answer": "Beyond its two- and three-family houses, Fitchburg has 3,534 homes in buildings of five or more units and 1,126 attached townhouse-style homes, where walls and structure are shared with neighbors. Waterfront Construction plans and builds layout remodels in Fitchburg; the general sequence is on the [home remodeling service page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening walls in an older house",
+   "paragraphs": [
+    "A house built before 1940 may be balloon-framed, with studs running from the sill to the roof and open cavities that connect floors. Removing an interior wall in one means checking which walls carry joists, installing fire blocking where the cavities run unbroken, and carrying any new beam's load down to a footing in the basement.",
+    "In a two-family or triple-decker, the bearing walls generally line up floor over floor. A wall removed on one level changes the load path for the others, so an engineer sizes the beam and the permit drawing shows it. Layout and wall changes need a building permit; new or moved plumbing, gas and wiring are permitted separately by licensed trades.",
+    "Before a wall comes down, the estimate should list what is likely inside it in a house this age: knob-and-tube or ungrounded wiring to be cut back to a junction, a gas line or a heating pipe to reroute, and lath and plaster that will be disturbed. In a building with tenants, it should also say how dust and noise are kept to the unit being remodeled."
+   ]
+  },
+  {
+   "heading": "Condominiums and attached homes",
+   "paragraphs": [
+    "In a condominium the master deed usually places structural walls, stacks and floor framing in the common area, so the association approves changes before the city sees a permit. Its rules can also limit work hours, deliveries and the use of elevators or stairs. For an attached townhouse, the party wall is a fire separation and is not cut for pipes or wiring without restoring its rating.",
+    "Ask the association for its renovation rules and any approval form before design, since a refused change is cheaper to learn about on paper."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Fieldstone and old block foundations can take on water. Before finishing a basement, look for efflorescence and water lines, test whether the sump runs, and fix gutters and grading. Insulate with materials that tolerate moisture, and keep the finished wall off the foundation.",
+    "A basement bedroom needs an emergency escape opening under IRC R310, a window or door large enough to climb out of, with a proper window well. In a multi-family building, a basement often holds shared meters and boilers that must stay accessible. City housing counts are on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I combine two apartments into one home?",
+   "a": "Often, but it changes the building's use under zoning and the code, so zoning and building review come first."
+  },
+  {
+   "q": "What is balloon framing and why does it matter?",
+   "a": "Studs run continuously through floors, leaving open channels for fire and air. Remodels add fire blocking where those channels are opened."
+  },
+  {
+   "q": "Do I need the association's approval for a new kitchen layout?",
+   "a": "If plumbing, walls or floors that are common elements change, yes, under the condo documents."
+  }
+ ],
+ "sources": "Building types: ACS 2020-24 (B25024). Egress: IRC R310."
+}

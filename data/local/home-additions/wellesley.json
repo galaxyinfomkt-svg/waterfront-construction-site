@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "wellesley",
+ "meta": "Home additions in Wellesley, MA: specialized energy code since 2024, 40 psf ground snow, matching Colonial Revival houses, ADUs and MWRA sewer.",
+ "answer": "An addition in Wellesley is designed under the state's specialized energy code, which the town adopted on January 1, 2024, and it usually has to sit beside an older house without looking bolted on. Waterfront Construction builds rear and side additions, second stories, porches and accessory units here. Foundations, framing and the general sequence are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning, sewer and the ADU option",
+   "paragraphs": [
+    "Before any drawing, find out how much room the lot allows. Setbacks, height and lot coverage come from the town's zoning bylaw, and we did not confirm the figures for each district, so ask the zoning staff or have the designer check the bylaw for your parcel. A survey plan showing the house and lot lines is the starting document; additions that creep toward a side line are where approvals stall.",
+    "Sewer is simpler here than in septic towns. The town reports that Wellesley is on the MWRA system, so an added bedroom does not trigger a Title 5 septic review, though a new plumbing connection still needs a licensed plumber and permit. The town did not publish which streets, if any, still rely on on-lot septic; a house that does would need the Board of Health review.",
+    "Since February 2, 2025, Massachusetts allows one accessory dwelling unit by right in single-family zones, up to 900 square feet or half the size of the main house if that is smaller. An in-law suite over a garage or off the back is now a by-right project rather than a special permit, but it still needs a building permit and must meet the town's site rules."
+   ]
+  },
+  {
+   "heading": "Roof, snow and the energy code",
+   "paragraphs": [
+    "The state code gives Wellesley a 40 psf ground snow load and 35 psf for a flat roof. Where a new low roof meets the taller wall of the old house, snow slides and drifts into the corner, so the rafters and the header over any opening in that zone should be sized for the drift, not the flat figure. Ask the engineer or designer to show the load they used.",
+    "Under the specialized code, new floor area is built tighter and better insulated than the original house. Expect continuous exterior insulation or thicker walls, careful air sealing, mechanical ventilation, and an energy model or a performance path chosen at the design stage. Heating the addition with a heat pump instead of extending an old boiler loop is often the cleaner way to meet it, and the electric service may need an upgrade through the town's light plant."
+   ]
+  },
+  {
+   "heading": "Making new look like it belongs",
+   "paragraphs": [
+    "Colonial Revival is the style the Massachusetts Historical Commission recorded most often in town, 493 buildings on its inventory. Those houses depend on proportion: roof pitch, eave depth, the spacing of windows and the width of corner boards. An addition that copies the pitch and the trim widths, and steps back slightly from the main wall, reads as part of the house. Match the clapboard exposure and the window lite pattern as well.",
+    "If the plan removes a large part of a house built before the end of 1949, the town's demolition review may apply first. Permit and review details are on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition next door",
+  "text": "Our nearest addition with photos is in Needham, 3 miles east: a covered porch built across the front of a two-story colonial. The sequence runs from digging along the house and pouring a concrete foundation to framing the posts and roof against a house-wrapped wall. It is a porch, not heated living space, and it was permitted in Needham, not Wellesley."
+ },
+ "faqs": [
+  {
+   "q": "Is a second story easier than building out?",
+   "a": "It saves lot area but needs the existing foundation and walls checked for the new load, and the rooms below may be hard to live in while the roof is open."
+  },
+  {
+   "q": "Does an accessory unit need its own entrance?",
+   "a": "The state rule is about size and zone; layout details such as entrances and parking come from the town's rules, so check them with the zoning staff."
+  },
+  {
+   "q": "Can the new part be heated from my old boiler?",
+   "a": "Sometimes, if the boiler has spare capacity. A separate heat pump avoids long pipe runs and helps meet the specialized code."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); Mass. DOER code list; MHC MACRIS; Town of Wellesley sewer and demolition review pages (search copies); MA ADU law 2025.",
+ "derived": {}
+}

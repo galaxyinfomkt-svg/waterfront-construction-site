@@ -1,0 +1,39 @@
+{
+ "service": "home-remodeling",
+ "town": "oxford",
+ "meta": "Whole-home remodeling in Oxford, MA: moving walls in pre-1960 houses, basement bedrooms with egress, and remodels inside 3-4 unit and larger buildings.",
+ "answer": "Reworking the layout of an Oxford house usually means dealing with old framing: 43% of the town's homes were built before 1960, when walls, floors and wiring were put together differently. Waterfront Construction handles remodels that relocate walls, turn basements into rooms and rework apartments in multi-family buildings, and the estimate keeps the structural work apart from each trade. What a whole-house remodel covers is described on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a pre-1960 floor plan",
+   "paragraphs": [
+    "Before 1960, interior walls in this region were often plaster on wood lath or on gypsum lath, and the framing behind them was cut to full dimensions, not today's planed sizes. The oldest houses may be balloon-framed, with studs running from sill to roof and open cavities between floors that let fire and drafts travel. Cutting a wall out of such a house raises questions a 1990s colonial never poses: does it hold up joists or rafters, does a stair opening or chimney header land on it, and what wires and pipes are hidden inside.",
+    "Decide in sequence. Start by tracing the load from the attic down to the cellar. Next, size the replacement beam and the posts under each end, which have to land on a footing in the basement rather than stop at the subfloor. Then plan the patch: blending new drywall into old plaster takes skim coating, and the floor under a removed wall may show a strip of different boards. Structural and wall changes go through a building permit; each relocated pipe, gas line or circuit goes through the licensed plumber, gas fitter or electrician who files for it.",
+    "A full-house remodel in a pre-1978 home also triggers the state lead rules wherever painted plaster and trim are torn out, so containment and cleanup are written into the job before demolition starts."
+   ]
+  },
+  {
+   "heading": "Basements and multi-unit buildings",
+   "paragraphs": [
+    "A finished basement gains living space without a new foundation or roof. If a bedroom goes down there, IRC R310 asks for an emergency escape and rescue opening, a window or door large enough for an adult to get out and a firefighter to get in, with a dug well outside when it sits below grade. Check for water first. Stains, efflorescence on the block or a sump that runs often should be dealt with before any wall goes up.",
+    "The Census counts 244 Oxford homes in three- and four-unit buildings and 585 in larger ones. Redoing a single apartment inside one of those is its own kind of project. Shared walls carry fire separation requirements, plumbing stacks serve the units above and below, and work hours and dust affect the neighbours. A condominium association may need to sign off on anything that touches structure or common pipes, so get that in writing before the permit is filed. The town's building office is listed on our [Oxford page](/service-areas/oxford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which of my walls are holding the house up?",
+   "a": "Check what rests on them. A wall running under the mid-span of the joists, or under the ridge, usually carries load. Confirm it from the attic and the cellar, and get the beam sized by someone who runs the numbers."
+  },
+  {
+   "q": "Will a bedroom in my Oxford basement pass inspection?",
+   "a": "Yes, if it meets the code: an escape opening of the required size, ceiling height, smoke and CO alarms, and a building permit."
+  },
+  {
+   "q": "Should we live in the house during a full remodel?",
+   "a": "It can be done in phases, but with walls open and lead rules applying on older houses, moving out of the work area for the demolition stage is safer."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024 (B25024, B25034); residential code R310 within 780 CMR; lead rule 454 CMR 22.00."
+}

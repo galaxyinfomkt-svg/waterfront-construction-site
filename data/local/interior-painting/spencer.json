@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "spencer",
+ "meta": "Interior painting in Spencer, MA: lead limits per room in pre-1978 houses, cracked plaster on lath, and apartments painted between tenants. Free estimate.",
+ "answer": "Two Census figures frame indoor painting in Spencer: 42% of homes predate 1960, and 37% of households rent. The work is therefore often plaster on lath with decades of coats under the surface, or an apartment that must be ready for the next tenant. Our crew paints interiors in town; the full method is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "The lead threshold inside",
+   "paragraphs": [
+    "For homes from before 1978, Massachusetts treats paid work that disturbs over 6 square feet of painted surface in a single room as lead work. That is less than it sounds: scraping one window stool with its apron and casings can reach it. Beyond that line, doorways are sealed with plastic, sanding is wet or done with HEPA-vacuum tools, chips are bagged, and the room is cleaned and checked before anyone moves back in.",
+    "A useful proposal lists room by room which spaces cross the limit and which need only cleaning, scuff sanding and two coats, so lead-safe costs land where the work actually requires them."
+   ]
+  },
+  {
+   "heading": "Old plaster and trim",
+   "paragraphs": [
+    "Old plaster cracks in recognizable ways. Fine parallel lines a few inches apart follow the lath strips; diagonals running from door and window corners show the frame settling. Where plaster has pulled loose and bulges, plaster washers and screws draw it back to the lath. Cracks get fiberglass mesh and a setting compound, since flexible caulk or plain joint compound opens up again once the furnace runs all winter.",
+    "Old enamel on trim is hard and glossy, and latex will peel from it unless it is dulled and coated with an adhesion primer first. Ceilings are painted before walls, walls before trim and doors, and every patch is primed so it does not show as a dull spot under the finish."
+   ]
+  },
+  {
+   "heading": "Apartments and lived-in homes",
+   "paragraphs": [
+    "Since more than a third of households rent, many interior jobs here are empty units between leases, which go quickly. In a home where the family stays, one or two rooms are done at a time, furnishings are pushed together and covered, and bedrooms get a low-odor paint so they can be slept in that night. A landlord of a pre-1978 unit has lead duties toward tenants of his own, separate from the painter's.",
+    "No building permit is needed for painting. The town page is our [Spencer page](/service-areas/spencer)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen works on plaster that is not perfectly flat?",
+   "a": "Flat hides waves and patched areas; eggshell wipes clean in busy halls. Trim and bathrooms take satin or semi-gloss."
+  },
+  {
+   "q": "Is painting over wallpaper a good idea?",
+   "a": "It can be done once the paper is sealed, though seams often show and bathroom steam may lift it. Removing it is the more reliable route."
+  },
+  {
+   "q": "Should I test for lead before painting?",
+   "a": "If the house was built before 1978, either have a lead inspector test or treat the paint as lead-bearing."
+  }
+ ],
+ "sources": "ACS 2020-24, B25034 and B25003; 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "37": "100-63"
+ }
+}

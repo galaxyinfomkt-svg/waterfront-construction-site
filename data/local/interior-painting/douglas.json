@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "douglas",
+ "meta": "Interior painting in Douglas, MA: soot from wood heat, plaster and drywall prep, lead limits in pre-1978 rooms, and painting around a household.",
+ "answer": "In Douglas 120 occupied homes heat mainly with wood, and stove soot changes how walls and ceilings are cleaned and primed before a new coat. Waterfront Construction takes on interior painting in Douglas, from one room to a whole house. Paints, sheens and the general steps are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Walls that have lived with a stove",
+   "paragraphs": [
+    "The Census fuel count lists wood as the main heat in 120 homes and coal in 6. A stove or insert used beside a furnace leaves the same marks. Smoke and fine soot settle as a film on ceilings and the upper walls, and new paint over that film can bleed or peel.",
+    "The room should be washed with a degreasing cleaner and rinsed, then spot-tested with tape: if paint lifts on the tape, the surface is not ready. Smoke-stained areas take a stain-blocking primer, usually shellac- or oil-based, before the finish coats. Ceilings near a stove often need priming in full, not in patches, or the stain shows through as a shadow."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and trim",
+   "paragraphs": [
+    "Older rooms have plaster with fine cracks and loose areas where the keys behind it have broken. Plaster that has let go of its lath is pinned back with plaster washers or injected adhesive before patching, and long cracks are taped before filling, or they reopen. Newer drywall rooms need nail pops reset and seams checked under a raking light.",
+    "Woodwork gets a harder enamel than the walls. If the old trim paint is oil, it is sanded and primed with an adhesion primer before a water-based enamel goes over it."
+   ]
+  },
+  {
+   "heading": "Lead and working around a household",
+   "paragraphs": [
+    "Pre-1978 houses carry a room-by-room trigger: disturb over 6 square feet of old paint in one room and the work falls under 454 CMR 22.00, with plastic containment, dust-collecting sanders only, and a cleaning check before the room is handed back. Scraping a single window wall and its trim can cross that line.",
+    "Owners live in 84% of Douglas homes, so plan the work around the people who live there. Agree beforehand which rooms are worked in on which days, where furniture goes, and how pets are kept out. In the 16% of homes that are rented, the owner should tell tenants the schedule. No building permit is needed for painting; other town contacts are on our [Douglas page](/service-areas/douglas)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint over smoke stains with ordinary primer?",
+   "a": "Usually not. Water-based primers let soot and tar bleed through; use a stain-blocking primer made for smoke."
+  },
+  {
+   "q": "Should ceilings be done first?",
+   "a": "Yes. Ceilings, then walls, then trim, so drips land on surfaces that have not been finished yet."
+  },
+  {
+   "q": "Does the lead rule apply if I only touch up nail holes?",
+   "a": "Small touch-ups below the 6 square foot limit in a room are outside it, but sanding a whole wall is not."
+  }
+ ],
+ "sources": "Heating fuel and tenure: Census ACS 2020-24 (B25040, B25003). Lead: 454 CMR 22.00.",
+ "derived": {
+  "16": "100-84"
+ }
+}

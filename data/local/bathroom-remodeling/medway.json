@@ -1,0 +1,53 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "medway",
+ "meta": "Bathroom remodels in Medway, MA: pipes in cold outside walls, drain routes in old floors, shower membranes, fan ducts, baths in 2- to 4-unit buildings.",
+ "answer": "In a Medway bathroom remodel the money goes into parts nobody admires: pitch on the drain, a membrane behind the tile, a fan that actually reaches outdoors. This page covers what the town's winters and its two- to four-family buildings add to that work. Tile, fixtures and layouts are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Freezing days and the outside wall",
+   "paragraphs": [
+    "Climate normals put about 22 days a year at the town centre when the high stays below freezing, plus around 4 nights that reach zero or colder. A shower valve or vanity supply in a north or west exterior wall is what freezes on those nights, especially where insulation was cut away years ago to make room for the pipe.",
+    "A gut renovation is the chance to correct that. If the plan allows, put supplies in an interior partition. If the fixture has to stay on the outside wall, keep the pipes inboard of the insulation, fill the bay completely, and seal the wall board so humid bathroom air never reaches the cold sheathing. For a shower against that wall, the waterproofing and any vapour retarder should be designed as one assembly rather than stacked out of habit."
+   ]
+  },
+  {
+   "heading": "Drain route, membrane and fan",
+   "paragraphs": [
+    "Tile alone requires no building permit. Shifting a toilet flange, a shower drain or the vanity waste does require a plumbing permit, taken out by a Massachusetts-licensed plumber. In older floors the new line has to fall steadily toward the stack, and a joist in its way cannot simply be notched deep, so ask to see the drain route drawn out before the layout is approved.",
+    "Grout passes water. What keeps a shower dry is the layer beneath it: a traditional mortar bed over a liner, or an adhered sheet or liquid-applied membrane over cement board or foam panels, wrapped up the walls and sealed to the drain. Ask the installer to name the system, then to plug the drain and leave water standing in the pan overnight before any tile is set, so a leak shows while it is still cheap to fix.",
+    "Code wants the exhaust fan ducted to the outside through a wall or roof cap, and every receptacle in the room on GFCI protection. Through a cold attic, the duct should be insulated and kept as short and straight as the framing allows, or condensation runs back into the fan housing and drips from the grille."
+   ]
+  },
+  {
+   "heading": "Two- to four-unit buildings",
+   "paragraphs": [
+    "Medway has 162 homes in two-family buildings and 180 in buildings of three or four units, about 342 together or 7% of the town's housing, by the Census count. A bath in one of those units usually stacks over or under a neighbour's bath and shares its waste stack, sometimes its water shutoff as well.",
+    "That shapes the schedule more than the design. Agree with the other occupants on when the water goes off, protect the ceiling of the unit below before demolition, and open the floor under an old tub to check for years of slow leaks. In houses converted from single-family use, pipes may cross between units, and those runs need tracing before anything is cut. Medway's permit office is listed on our [Medway page](/service-areas/medway)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have photographed",
+  "text": "Our bath photos are a set from several Massachusetts jobs whose towns are not published: walk-in showers tiled floor to ceiling, two corner showers with neo-angle glass, and a tub with a single hinged glass panel. They show tile and glass work, not a Medway room."
+ },
+ "faqs": [
+  {
+   "q": "Can I trade my tub for a walk-in shower?",
+   "a": "In most rooms. Expect the drain to move, which means a plumbing permit, and expect the subfloor under the old tub to be checked and leveled before a pan goes in."
+  },
+  {
+   "q": "Can an old house have a shower with no curb?",
+   "a": "That depends on joist depth. The floor in the shower area can sometimes be dropped between joists, or the rest of the floor raised, but the framing decides it, not the tile."
+  },
+  {
+   "q": "Why does the mirror still fog with the fan running?",
+   "a": "Common causes are a fan too small for the room, a crushed or overlong flexible duct, a duct ending in the attic, or a fan switched off too soon after the shower."
+  }
+ ],
+ "sources": "Freeze days: PRISM grid via NOAA RCC-ACIS, 1991-2020. Units per building: American Community Survey 2020-2024, B25024.",
+ "derived": {
+  "342": "162+180"
+ }
+}

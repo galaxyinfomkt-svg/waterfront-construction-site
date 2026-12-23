@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "douglas",
+ "meta": "Bathroom remodeling in Douglas, MA: tearing out 1980s one-piece surrounds, membranes behind tile, fan ducts in cold attics, and drain permits.",
+ "answer": "Half of all Douglas homes were built in 1986 or later, the Census median year, so many bathrooms in town may still be the builder's original. Waterfront Construction remodels bathrooms in Douglas. Shower types, tile and fixtures are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up an original builder bath",
+   "paragraphs": [
+    "A bath framed in the late 1980s typically got a molded fiberglass or acrylic tub unit, drywall on the remaining walls, sheet vinyl or small tile on a plywood floor and, too often, a fan ducted only as far as the attic floor.",
+    "The surround comes out in pieces. With it gone, the bottom plate behind the tub and the subfloor around the drain tell the story: dark, soft wood under the overflow or the valve means a slow leak that never reached the ceiling below. Spongy framing near the toilet flange gets cut back to sound wood and sistered or replaced; another layer of plywood on top only raises the floor and buries the problem.",
+    "Have the estimate name subfloor and joist repair as an allowance with a unit rate, so whatever the open floor reveals already has a number before demolition starts."
+   ]
+  },
+  {
+   "heading": "Water behind the tile",
+   "paragraphs": [
+    "Grout wicks water and tile cracks; the waterproof layer is what sits behind them. One route is cement backer board coated with a liquid membrane to the thickness its maker calls for; another is a foam or board system covered with an adhered sheet. Either way the layer runs unbroken from the shower pan to above the head, folded into niches, over the curb and around the valve. Ask for the pan to be plugged, filled and left standing before any tile is set; if the level drops, the leak is found while it is cheap to fix.",
+    "A walk-in shower with no curb needs its floor dropped or pitched from well outside the glass. On a framed floor that can mean cutting or replacing joists, a framing question worth answering at the first visit rather than after the tile is picked."
+   ]
+  },
+  {
+   "heading": "Venting through a cold roof space",
+   "paragraphs": [
+    "NOAA's 1991-2020 average for the town centre is 132 nights of frost. On those nights a fan duct strung through an unheated attic is a cold pipe full of shower steam: water condenses inside, runs back to the housing and shows up as a brown ring on the ceiling. Use smooth or insulated duct, the shortest run the roof allows, a slight pitch toward the outlet and a dampered roof or wall cap. Ending the duct near a soffit lets the attic intake pull the damp air right back in.",
+    "Massachusetts requires the fan to exhaust outside and wants ground-fault protection on every outlet in the room. Shifting the toilet, the shower drain or the vanity waste is plumbing permit work for a licensed plumber; new tile on the same walls needs no building permit. The town's permit office is listed on our [Douglas page](/service-areas/douglas)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "From our bathroom photo set",
+  "text": "The photo set gathers several of our bathrooms: tiled showers you walk straight into, two corner showers with angled glass, a tub with one swinging glass panel in place of a curtain, and glass with no metal frame. The towns are left off and no picture is from Douglas, so it shows the level of finish, not work in this town."
+ },
+ "faqs": [
+  {
+   "q": "Can a liner be fitted over my old tub surround?",
+   "a": "It can, but it seals in whatever is happening behind the old unit. After any sign of water damage, removing the surround is the safer choice."
+  },
+  {
+   "q": "Does turning a tub into a shower involve the plumber?",
+   "a": "In most cases. The drain location, its diameter and the trap usually change, and that is permit work."
+  },
+  {
+   "q": "The fan runs, so why does the mirror still fog?",
+   "a": "Look at where the duct ends before buying a bigger fan. A crushed, overly long or attic-dumping duct moves very little air."
+  }
+ ],
+ "sources": "Year-built median: Census ACS 2020-24, table B25035. Frost nights: NOAA climate normals, 1991-2020. State plumbing and wiring requirements.",
+ "derived": {}
+}

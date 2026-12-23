@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "dover",
+ "meta": "Bathroom remodeling in Dover, MA: 1980s and 1990s primary baths, narrow pre-war baths, cast-iron drains, fan ducts and the membrane behind tile.",
+ "answer": "Roughly a fifth of Dover's houses went up in the 1980s and 1990s, which puts their original baths well past the age when shower pans and caulked tub decks start letting water through. The town's pre-war houses bring a different set of bathroom problems, mostly about space and old pipe. Waterfront Construction remodels bathrooms in Dover; the full scope is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Primary baths from the 1980s and 1990s",
+   "paragraphs": [
+    "The Census assigns 13% of Dover homes to the 1980s and 8% to the 1990s. Primary baths of that period were often built around a raised deck tub with jets, a separate stall shower on a mortar bed, and an exhaust fan whose duct sometimes ends in the attic insulation rather than at a roof cap. Failure is easy to read: tiles that sound hollow when tapped, grout darkening along the bottom row, a brown ring on the ceiling of the room underneath.",
+    "Trading the deck tub for a larger shower is a plumbing job before it is a tile job. The drain lands in a new place, so the joists have to leave room for the trap and the pitch toward it, and the vent has to be extended to the new fixture. Going curbless usually means lowering or sistering joists under the shower, which turns it into structural work on the permit."
+   ]
+  },
+  {
+   "heading": "Pre-war baths",
+   "paragraphs": [
+    "One home in ten here was built before 1940. Baths from those years tend to be narrow, sometimes no wider than a tub is long, with cast-iron waste lines, a tub bedded in mortar and walls of plaster over wood lath. Old cast iron can rust through along the underside of a horizontal run while looking fine from above, so a camera inspection of the stack is worth doing before the walls come down. Lead rules come into play once the work disturbs more painted plaster in a room than the state threshold allows in a home built before 1978.",
+    "In a tight room every inch is spent on purpose: a slim vanity with drawers in place of a pedestal, a toilet on an in-wall carrier if the studs are deep enough, a door that slides into the wall when its swing collides with the fixtures."
+   ]
+  },
+  {
+   "heading": "Behind the tile and inside the walls",
+   "paragraphs": [
+    "Ask the estimate to name the waterproofing layer, sheet membrane or roll-on, and the backer it goes over, and to include a flood test of the shower pan, left full long enough to show a leak, before any tile is set. The fan duct should be insulated where it crosses a cold attic and end at a roof or wall cap with a damper. Outlets in a bathroom must have GFCI protection.",
+    "New tile and fixtures on the same rough-in do not call for a building permit. Relocating a toilet, shower or sink drain does need a plumbing permit, which only a Massachusetts-licensed plumber can pull, and taking down or adding a wall needs a building permit. How Dover handles those filings is on our [Dover page](/service-areas/dover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished showers from our files",
+  "text": "Our bathroom gallery collects photos from more than one job: walk-in showers in tile, a pair of neo-angle enclosures, a tub with a single hinged glass screen, all with frameless glass. The job towns are left off, so treat them as examples of finish work only, with nothing to say about Dover houses."
+ },
+ "faqs": [
+  {
+   "q": "Can the jetted tub stay while the walls are retiled?",
+   "a": "It can if the pump still runs and its service panel will still open once the new tile is in. Plan the tile layout around that panel."
+  },
+  {
+   "q": "What is a flood test for?",
+   "a": "It shows the shower pan holds standing water before tile covers it. It is reasonable to ask to see it."
+  },
+  {
+   "q": "Where should the fan duct come out?",
+   "a": "At a roof or side-wall cap with a damper. Ending it in the attic or at a soffit puts moist air back into the house."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing and electrical permit rules; 454 CMR 22.00."
+}

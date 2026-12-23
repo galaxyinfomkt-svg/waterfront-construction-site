@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "oxford",
+ "meta": "Kitchen remodeling in Oxford, MA: what 1940s and 1970s kitchens hide, propane or electric cooking where gas mains are rare, and which work needs a permit.",
+ "answer": "A kitchen remodel in Oxford starts with the age of the room: the Census dates 14% of the town's homes to the 1970s and 8% to the 1940s, and those two kitchens fail in different ways. Waterfront Construction plans the layout, the trades and the permits for kitchens here, with each on its own line of a written estimate. What a full remodel includes is set out on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "A 1940s kitchen and a 1970s kitchen",
+   "paragraphs": [
+    "Kitchens framed in the 1940s tend to be narrow rooms with plaster walls, a chimney or a stair on one side, and a single small circuit feeding the counter. The floor has often been raised by layers of linoleum and plywood laid over the years, so a new cabinet run can expose a step at the doorway once the old flooring comes up. Opening the wall to a dining room is a common wish; the joists above tell you whether that wall carries the floor, so someone should look at the attic or the second-floor framing before a price is written.",
+    "The 1970s kitchen, built around the town's typical construction year of 1972, is usually roomier, with a peninsula, drywall on the walls and dark stained cabinets. Its weak points are elsewhere: copper or early plastic supply lines under the sink, a range hood that only recirculates, and too few outlets for a counter that now holds a microwave, a coffee maker and more. Here the footprint can often stay, and the money goes to cabinets, counters, lighting and real ducted ventilation.",
+    "On either one, expect the estimate to carry an allowance for what the walls reveal. An itemized line for wiring or plumbing repair found during demolition is easier to plan for than a change order."
+   ]
+  },
+  {
+   "heading": "Cooking fuel where gas mains are scarce",
+   "paragraphs": [
+    "The ACS heating table shows piped gas reaching only a small share of Oxford homes, with oil the main fuel. For a kitchen, that changes the range conversation. A gas cooktop in most of town means a propane tank and a line run by a licensed gas fitter; an induction or electric range means a dedicated high-amperage circuit, and an older panel may not have room for it. Check the panel label before choosing the appliance, not after.",
+    "Cabinets, counters and finish work do not need a building permit in Massachusetts. Removing or moving a wall does. Moving the sink needs a permit pulled by a licensed plumber, a new gas line needs one from a licensed gas fitter, and new circuits need a licensed electrician. How to reach the town's Building Department is on our [Oxford page](/service-areas/oxford). Ask for the permit costs to appear as separate lines so they are not a surprise.",
+    "A pre-1978 kitchen also brings the lead question. Tearing out painted trim, old cabinets or plaster in one room can pass the state's small threshold of painted surface, which calls for lead-safe containment during demolition."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen to look at",
+  "text": "Our one documented kitchen is in Mansfield, about 34 miles east of Oxford: white shaker doors, a dark veined island whose top wraps down the sides in a waterfall edge, three glass pendants and a gray tile backsplash. It shows finished cabinet and counter work; it does not show an Oxford house or what was behind its walls."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from an electric range to gas in Oxford?",
+   "a": "Yes. Unless your street has a National Grid gas main, it means propane: a tank placed to code, a line from a licensed gas fitter, and a permit for that work."
+  },
+  {
+   "q": "Does a kitchen with new cabinets only need a permit?",
+   "a": "No building permit is needed for cabinets, counters and finishes. Any new circuit, moved drain or gas line still needs its trade's permit."
+  },
+  {
+   "q": "Where should the budget go first in an older kitchen?",
+   "a": "Into what cannot be changed later without tearing out the new finishes: wiring, supply and drain lines, ventilation ducted outside, and a level floor."
+  }
+ ],
+ "sources": "Census ACS 2020-2024, B25034, B25035, B25040; 454 CMR 22.00; Mass. plumbing, gas and electrical licensing rules."
+}

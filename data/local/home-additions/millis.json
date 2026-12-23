@@ -1,0 +1,53 @@
+{
+ "service": "home-additions",
+ "town": "millis",
+ "meta": "Home additions in Millis, MA: stretch energy code since July 2016, 35 psf flat-roof snow, septic and the 900 sq ft ADU rule. Free estimate.",
+ "answer": "New floor area in Millis is held to the Massachusetts stretch energy code, which the town adopted on July 1, 2016. That choice made a decade ago shapes an addition today: wall thickness, insulation, air sealing and a final test are set before framing. Waterfront Construction plans additions around it; our [additions page](/services/home-additions) explains how the work is organized.",
+ "sections": [
+  {
+   "heading": "Designing to the stretch code",
+   "paragraphs": [
+    "Stretch-code walls and roofs carry more insulation than older code allowed, and the new space is usually checked with a blower-door test at the end. That pushes decisions early: thicker walls or continuous rigid foam outside the sheathing, taped seams, sealed plates and a plan for fresh air. The heating plan follows, since a tight addition may need its own heat pump head rather than a branch off an old boiler.",
+    "Only 11% of Millis homes date from 2010 or later. Most additions here are joined to a house built to far looser standards, so the connection, where new framing meets old, is where air and water find their way in. The drawings should show that joint in detail."
+   ]
+  },
+  {
+   "heading": "Roof, snow and the look",
+   "paragraphs": [
+    "Code values for Millis are 40 psf of ground snow and 35 psf on a flat roof. A one-story wing beside a two-story house collects drift against the taller wall and whatever slides from above, so the rafters or trusses are engineered for that extra load, and the joint gets ice-and-water membrane and step flashing.",
+    "Matching roof pitch, eave height, trim width and siding exposure ties a wing to the house. Setting the addition back a few inches from the main wall plane gives the eye a break and hides small differences in siding courses.",
+    "Foundation choice follows the site. A full basement adds storage and a place for mechanicals; a crawlspace or frost wall costs less where ledge is close to the surface. Either way, the footing goes below frost and the new foundation is waterproofed and drained where it meets the old one."
+   ]
+  },
+  {
+   "heading": "Lot rules and the ADU option",
+   "paragraphs": [
+    "Before any drawing, zoning decides where a wing can go. Setbacks from each lot line, lot coverage and height all come from the bylaw, and a surveyed plot plan showing the proposed footprint usually accompanies the building permit application. On a lot served by septic, one more bedroom means the Board of Health reviews the system under Title 5, and an undersized system may have to be upgraded before the permit is issued. Whether a street is sewered is a quick question for the town, worth asking first.",
+    "State law since February 2, 2025 lets an owner in a single-family zone add one accessory dwelling without a special permit. It is capped at 900 square feet, or at half the floor area of the principal house if that is smaller. Code, septic and setbacks still apply. For the town office, see our [Millis page](/service-areas/millis)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Additions we documented",
+  "text": "The nearest addition we have photographed is in Needham, about 10 miles northeast: a covered porch along a colonial, from digging along the house through a poured foundation to post and roof framing. In Lynnfield, a two-story wing in ZIP System sheathing was also filmed during a winter framing stage."
+ },
+ "faqs": [
+  {
+   "q": "Who draws the plans?",
+   "a": "A designer or architect, who prepares the construction drawings and the energy documentation the stretch code requires."
+  },
+  {
+   "q": "Is building over the garage simpler than a new wing?",
+   "a": "Not always. The garage walls and slab must carry a floor and roof, which an engineer verifies, and posts often need new footings cut through the slab."
+  },
+  {
+   "q": "Can I rent out an accessory dwelling?",
+   "a": "State law allows the unit by right; local rules on rentals and parking may still apply, so ask the town."
+  }
+ ],
+ "sources": "Mass. DOER stretch code adoption list; 780 CMR Table 301.2(2); Census ACS 2020-24 (B25034); 310 CMR 15.000; MA ADU law 2025.",
+ "derived": {
+  "11": "5+6"
+ }
+}

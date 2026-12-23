@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "lunenburg",
+ "meta": "Remodeling in Lunenburg, MA: two- to four-family buildings, condos and mobile homes, bearing walls, basement bedrooms and the trade permits.",
+ "answer": "Beyond its detached houses, Lunenburg has 141 homes in two-family buildings, 299 in buildings of three or four units, 411 in buildings of five or more, and 77 mobile homes, and a layout change in any of those runs into rules a stand-alone house never meets. Waterfront Construction takes on remodels across Lunenburg; the general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Two to four units under one roof",
+   "paragraphs": [
+    "Together the two-family and three-to-four-unit buildings hold 440 homes, about 9% of the town's housing. In a building like that, one unit's remodel reaches the neighbours. The wall or floor between units may be a fire separation, plumbing stacks and vents serve more than one floor, and the boiler, water heater or electric service may be shared. When a separation wall is opened, expect the inspector to check how its fire rating is restored.",
+    "Plan the shut-offs before demolition: who loses water or heat, for how long, and on what day. If the other unit is rented, the tenants need notice and a clear path through shared halls and stairs, with dust held at the unit door. State registration for home-improvement work covers owner-occupied homes of one to four units; ours is #196540."
+   ]
+  },
+  {
+   "heading": "Condominiums and mobile homes",
+   "paragraphs": [
+    "In a condominium the master deed and the association's rules decide what an owner may change. Partitions inside the unit are usually the owner's; structure, exterior walls, windows and common pipes usually are not. Get the association's written approval before any demolition, and read its rules on work hours and deliveries.",
+    "A manufactured home is built to a federal code of its own. Remodeling one tends to stay with finishes, fixtures and flooring, and any change to walls or framing should be checked against the maker's data and the local building official before work starts."
+   ]
+  },
+  {
+   "heading": "Walls and basements in a single-family house",
+   "paragraphs": [
+    "Before a wall comes out, someone has to know what it carries. Joists that lap or end over it, a girder or post directly below in the basement, or another wall stacked above are the signs. Taking out a bearing wall calls for a beam, posts and a continuous load path to the footing, a building permit, and a sizing from an engineer or the lumber supplier. Pipes, vents and ducts inside the wall can be harder to reroute than the studs are to remove.",
+    "Turning basement space into a bedroom requires an emergency escape opening under IRC R310: a window or door a person can climb out through, with a well outside if the sill is below grade. Fix any dampness first, then frame. New or moved wiring, plumbing and gas lines take permits from licensed trades. Where those permits are filed is on our [Lunenburg page](/service-areas/lunenburg)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take out a wall in my condo?",
+   "a": "A non-bearing partition inside the unit is often yours to change, but check the master deed. Anything structural or shared needs the association's approval."
+  },
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Look in the basement and the attic. A beam, girder or wall directly under or over it, or joists ending on it, means it likely carries load. Have that confirmed before demolition."
+  },
+  {
+   "q": "Can work go on while tenants live in the other unit?",
+   "a": "Yes, with written notice, dust control at shared doors and halls, and planned interruptions for any shared water or heat."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; M.G.L. c.142A.",
+ "derived": {"440": "141+299"}
+}

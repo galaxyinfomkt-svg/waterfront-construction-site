@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "medfield",
+ "meta": "Home remodeling in Medfield, MA: bearing walls in 1960s to 1990s houses, two-family and condo buildings, basement bedrooms and permits filed online.",
+ "answer": "Medfield has 177 homes in two-family buildings, 70 in three- and four-unit buildings and 415 in buildings of five or more, and each of those changes who must approve a remodel. In the single-family houses that make up the rest, the first question is structural: which wall carries the floor above. Waterfront Construction remodels homes in Medfield; our [home remodeling page](/services/home-remodeling) explains the process.",
+ "sections": [
+  {
+   "heading": "Finding the bearing wall",
+   "paragraphs": [
+    "In a ranch or a cape, the bearing wall often runs down the middle of the house where the ceiling joists lap or splice. In a colonial, walls stack: a partition upstairs directly over one downstairs is the clue. Removing one means a beam, posts that carry its load all the way to a footing in the basement, and a building permit with a framing plan. Ask whether the beam will sit flush in the ceiling or hang below it; a flush beam needs the joists hung from it and more work in the floor above.",
+    "Houses from the 1980s and 1990s, 20% of the town's homes, often have engineered I-joists or trusses. Those cannot be notched or drilled the way sawn lumber could, so a new duct or drain run has to go where the manufacturer allows, or the plan changes."
+   ]
+  },
+  {
+   "heading": "Two-family and condo buildings",
+   "paragraphs": [
+    "In a two-family house, work on one floor can reach the other: a shared stair, a common wall that doubles as a fire separation, a duct that serves both units. Those separations have to stay whole, and any opening through them needs a rated detail. In a condominium, the walls inside the unit may be yours while the structure belongs to the association, so read the master deed and get approval in writing before demolition. Noise hours, elevator or stair protection and where a dumpster may sit can also be set by the association; put them in the schedule before the first wall comes down."
+   ]
+  },
+  {
+   "heading": "The basement",
+   "paragraphs": [
+    "Before finishing a basement, solve the water: grading, gutters, and any seepage at the joint between wall and floor. A basement bedroom needs an emergency escape opening under IRC R310, which usually means cutting the foundation for a larger window and digging a well outside it. New or moved plumbing, gas and wiring bring licensed trades with their own permits, all filed through Medfield's online system. Office details are on our [Medfield page](/service-areas/medfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the kitchen open to the living room?",
+   "a": "Often, with a beam. It depends on what sits above that wall and where its load lands in the basement."
+  },
+  {
+   "q": "Will my plaster walls crack?",
+   "a": "Some cracking near the work is normal. Ask for a patching plan and for dust walls to be part of the scope."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For a single beam, an engineer's sizing is usually enough. For a layout that changes across floors, drawings help both the permit and the price."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; Medfield Building Department (search copy, 2026-12-23).",
+ "derived": {
+  "20": "10+10"
+ }
+}

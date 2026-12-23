@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "medfield",
+ "meta": "Building a deck in Medfield, MA: 129 frost nights a year and what that does to shallow footings, ledgers on 1970 houses, snow load and wetland review.",
+ "answer": "The ground at Medfield's town center sees about 129 nights a year below freezing, and in the 1991-2020 record that count swung between 109 and 151. Every one of those freeze cycles works on a deck's footings, so a deck here is only as steady as what holds it below the frost line. Waterfront Construction designs and builds decks in Medfield; framing and board choices are covered on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "What holds the deck up",
+   "paragraphs": [
+    "Frost heave lifts anything whose bottom sits in soil that freezes. A footing has to bear on undisturbed ground below that depth, and the inspector checks the open holes before the concrete truck shows up. When comparing bids, ask how many piers each plan uses, how wide they are at the bottom, and how the posts attach. A post set straight into wet concrete wicks water and rots at the pour line within a few years; a post on a galvanized standoff base bolted to the pier stays dry at its end grain.",
+    "Soft or wet soil, common at the low edge of a yard, may call for a wider footing or a helical pier screwed down to firm bearing. Stairs follow the same logic. A stringer foot resting on a loose patio stone rises with the frost while the deck stays put, and the stringer splits where it is hung."
+   ]
+  },
+  {
+   "heading": "Where the deck meets a 1970 house",
+   "paragraphs": [
+    "The Census puts Medfield's typical house at 1970, and that age matters at the ledger. The rim board behind the siding may have taken water for decades through a bad flashing or none. Pull the siding where the ledger will land, probe the rim with an awl, and replace soft sections before anything is fastened to it. The ledger is attached with structural screws or through-bolts in a staggered pattern, and a metal or membrane flashing over it sends water past the joint instead of behind it.",
+    "Some walls cannot take a ledger at all: a cantilevered floor that overhangs the foundation, a brick or stone veneer, or a rim too damaged to trust. Then the deck gets its own beam and posts close to the house and stands on its own."
+   ]
+  },
+  {
+   "heading": "Snow, the permit and wet ground",
+   "paragraphs": [
+    "The state code assigns Medfield a ground snow load of 40 pounds per square foot, and joist depth, spacing and span come from that figure. Under a roof valley or an eave without gutters, snow sliding off the house stacks well above the yard average along the wall. A hot tub or a stone fire table needs framing drawn for its weight, not added to a finished deck later.",
+    "An attached deck needs a building permit, filed in Medfield through the town's online system with a plot plan showing distances to the lot lines. If there is a brook, pond, marsh or wet woods within 100 feet, the Conservation Commission may need to see the plan before anyone digs. A call to the commission costs nothing and can save a stop-work order. The offices are listed on our [Medfield page](/service-areas/medfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck on video",
+  "text": "Our 52-second walk-around follows one deck from the yard: treated wood railings with balusters, gray boards, stairs with gray treads and white risers, and white lattice closing in the space under the frame. Its town was not published, so the video shows how the finished stairs and skirting look, not footings in Medfield soil."
+ },
+ "faqs": [
+  {
+   "q": "Composite boards or pressure-treated?",
+   "a": "Treated boards cost less to buy and need a stain coat every few seasons. Composite asks for a wash once or twice a year. Either way, the frame below is treated lumber."
+  },
+  {
+   "q": "Can we resurface the old deck instead of rebuilding?",
+   "a": "Only after someone has checked the ledger, the joist ends and the footings up close. New boards on a failing frame cover the part that gives out."
+  },
+  {
+   "q": "Does a low deck a step off the ground need a permit?",
+   "a": "If it attaches to the house, yes. For a small freestanding platform, ask the Building Department how the town treats it before building."
+  }
+ ],
+ "sources": "NOAA normals 1991-2020 via RCC-ACIS; ACS 5-year 2020-2024 (B25035); 780 CMR Table 301.2(2); 310 CMR 10.02; town permit pages (search-engine copy).",
+ "derived": {}
+}

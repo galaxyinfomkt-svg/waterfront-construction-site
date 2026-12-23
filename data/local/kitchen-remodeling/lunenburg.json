@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "lunenburg",
+ "meta": "Kitchen remodeling in Lunenburg, MA: wiring and pipes in pre-1960 houses, piped gas or propane for the range, moving walls, and which trade permits apply.",
+ "answer": "In Lunenburg, 37% of homes were built before 1960, and a kitchen in a house that old can hide wiring, supply pipe and framing that a new layout has to deal with once the cabinets come off the wall. Waterfront Construction rebuilds kitchens for Lunenburg homeowners, and the usual scope, step by step, is set out on the [kitchen remodeling service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up an older kitchen",
+   "paragraphs": [
+    "That share comes from the Census record of the year each structure went up. Behind the plaster of a postwar kitchen you can meet ungrounded wiring, a lone circuit serving every outlet along the counters, steel water lines choked with scale, and old iron drain pipe. That stays invisible until the cabinets are off and the walls are open. A careful estimate carries a unit price or an allowance for those finds, written as separate lines, so the total does not swing after demolition.",
+    "Today's electrical code expects a kitchen to have several dedicated circuits, two at least for the countertop outlets, more for the larger appliances, plus GFCI protection at the counter. An original 1950s panel often lacks the spaces. Ask early whether the panel and the service can take the new load, because an upgrade brings in the electric utility and its schedule."
+   ]
+  },
+  {
+   "heading": "Settle the layout, then the trades",
+   "paragraphs": [
+    "Leaving the sink, range and refrigerator where they stand keeps the job to cabinets, counters and finishes, and none of those needs a building permit in Massachusetts. Shift the sink and a licensed plumber files for the plumbing work. Run gas to a new spot and that permit goes to a licensed gas fitter; added wiring is filed by an electrician holding a state license; and opening up or removing a wall is a building permit. Each one adds an inspection, and the walls stay open until it passes.",
+    "Before a wall between kitchen and dining room comes out, find out whether it holds up the floor or roof above. In a Cape or a two-story colonial it often does. Taking it out means a header or girder engineered for the opening, hidden in the ceiling plane or showing below it, and posts that carry the weight all the way to the foundation."
+   ]
+  },
+  {
+   "heading": "Gas, propane or induction",
+   "paragraphs": [
+    "Piped gas from National Grid or Unitil reaches some streets in town and not others. Where no main runs in the street, cooking with gas means an LP cylinder outside, with its own regulator, supply line and siting rules. Induction needs only a dedicated electric circuit. Decide the fuel before cabinets are ordered, since the range width, the hood and its duct all follow from it.",
+    "The range hood should exhaust outdoors through the shortest duct run the room allows. A large hood in a well-sealed house can pull enough air to need a make-up air supply, which is worth asking about before buying the hood. The building office that takes these permits is listed on our [Lunenburg page](/service-areas/lunenburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in our photos",
+  "text": "Our one photographed kitchen is roughly 47 miles southeast in Mansfield, MA, where white shaker boxes surround an island topped in dark veined stone that drops to the floor at the end, lit by a trio of glass pendants. Those pictures record the completed room only; nothing behind the walls is visible in them."
+ },
+ "faqs": [
+  {
+   "q": "Can we live at home during the remodel?",
+   "a": "Often, yes, with a temporary kitchen set up in another room: refrigerator, microwave and a sink within reach. Ask how the work area will be sealed off from dust."
+  },
+  {
+   "q": "Do counters go in before or after cabinets?",
+   "a": "After. The cabinets are set and leveled, the counter is templated from them and cut, and the backsplash follows the counter."
+  },
+  {
+   "q": "Is a building permit needed for a new kitchen?",
+   "a": "Only when walls or structure change. Pipe, gas and wiring changes are each permitted separately, through the tradesperson who does them."
+  }
+ ],
+ "sources": "ACS B25034; MassGIS gas service areas; state trade permit rules.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "fitchburg",
+ "meta": "Interior painting in Fitchburg, MA: apartments painted between leases or with tenants home, lead-safe prep in older rooms, horsehair plaster, enamel trim.",
+ "answer": "Close to half of Fitchburg's homes, about 46%, are rented, and 79% of the city's housing went up before 1980, so a typical interior paint job there is an apartment with old layers under the current color. Waterfront Construction repaints walls, ceilings, trim and stairwells in Fitchburg; products and prep methods are described on the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Turnover painting between leases",
+   "paragraphs": [
+    "A vacant unit is the easiest one to paint well. Furniture is gone, every wall is reachable, and if old paint has to be scraped, the containment can stay up as long as the work needs without anyone living around it. Owners who repaint at turnover can also fix what tenants have lived with: nail holes, scuffed door edges, kitchen grease on the ceiling, and peeling at the bathroom window.",
+    "For rentals, washable finishes earn their cost. An eggshell or satin on walls survives scrubbing that would burnish flat paint, and semi-gloss on doors, casings and baseboard wipes clean. Picking one wall color and one trim color for every unit in the building means a quart on the shelf covers touch-ups for years."
+   ]
+  },
+  {
+   "heading": "Paint layers older than 1978",
+   "paragraphs": [
+    "Massachusetts applies its lead-safe work rules to paid work in homes built before 1978 once more than six square feet of painted surface in any one room is disturbed. A radiator cover, a window stool and a door that binds can add up to that quickly. Above the line, the room is closed with plastic sheeting, floors are covered, dust is picked up with a HEPA vacuum and wet wiping, and a renovator holding state certification confirms the cleanup.",
+    "If a tenant is home, the owner gives notice and arranges entry, the unit is done one room at a time, and young children and anyone pregnant stay clear of the closed room until it passes cleanup. Ask the estimate whether the price assumes lead and how the containment will be set up in each room."
+   ]
+  },
+  {
+   "heading": "Old plaster and painted woodwork",
+   "paragraphs": [
+    "Plaster in prewar buildings was troweled onto wood lath, often with animal hair as binder. Hairline cracks get a skim or mesh before paint; a bulging section that has lost its grip on the lath is screwed back with wide washers and filled, or it keeps cracking. Stairwell walls in multi-family houses take the most knocks and are worth a tougher finish.",
+    "Doors and casings in these buildings usually carry decades of alkyd enamel. Latex over it will not hold without a primer made to stick to glossy oil, and a light scuff first. Ceilings stained by a leaking bath upstairs need the leak fixed and the mark sealed with a shellac or oil-based primer before topcoat. Housing figures for the city are on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it cheaper to paint a unit while it is empty?",
+   "a": "Usually, because no furniture is moved and rooms can be done in any order. Lead work also runs more simply without residents."
+  },
+  {
+   "q": "Which finish should go on rental walls?",
+   "a": "Eggshell or satin. Flat paint marks when cleaned; gloss shows every wall flaw."
+  },
+  {
+   "q": "Why does new paint peel off my old doors?",
+   "a": "The doors likely have oil enamel underneath. They need a light sanding and an adhesion primer for glossy oil before latex."
+  }
+ ],
+ "sources": "Tenure and age: Census ACS 2020-24, tables B25003 and B25034. Lead rule: 454 CMR 22.00.",
+ "derived": {
+  "46": "100-54"
+ }
+}

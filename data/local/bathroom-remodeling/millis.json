@@ -1,0 +1,53 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "millis",
+ "meta": "Bathroom remodels in Millis, MA: 1970s and 1980s baths, waterproofing behind tile, fan venting outdoors and drain permits. Free estimate.",
+ "answer": "A third of today's Millis homes date from the 1970s and 1980s, so a typical bath here is a fiberglass tub unit, drywall behind the tile, and an exhaust fan that may dump moist air into the attic. Waterfront Construction rebuilds bathrooms in town with those conditions in mind; the general process sits on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What a 1970s or 1980s bath tends to hide",
+   "paragraphs": [
+    "Pull the vanity and toilet and the subfloor around the flange may be spongy from a wax ring that leaked quietly for years. Peel back a tub surround and the paper face of the drywall can be black. Fans from that era were frequently left blowing into insulation, and each winter that moisture condenses on the underside of the roof deck. Current code sends the duct all the way outside, through a roof jack or a wall cap with a damper, and the duct run should be short, insulated where it crosses the attic, and sloped to drain.",
+    "Supply lines from those decades are usually copper. Gray polybutylene pipe, if a later repair left any, is worth replacing while the wall is open, and so is a shutoff valve that no longer turns."
+   ]
+  },
+  {
+   "heading": "Waterproofing and tile",
+   "paragraphs": [
+    "Tile and grout are not waterproof. The shower needs a membrane or a surface-applied waterproofing over cement board or foam board, carried into the niche and the bench, lapped at the pan and tested with a flood test before tile. Ask which system is used and whether the floor gets one too.",
+    "In a small bath, a curbless shower needs the floor recessed or sloped from the doorway, which means cutting into the joists or building up the floor. That is a structural question, not a tile one.",
+    "Lighting and outlets change too. Every receptacle in the room needs GFCI protection, a light over the shower must be rated for a wet location, and a heated floor needs its own circuit. Those items belong on the electrical line of the estimate, filed by a licensed electrician."
+   ]
+  },
+  {
+   "heading": "Permits and pipes in outside walls",
+   "paragraphs": [
+    "New tile on the same layout requires no building permit. Relocating the toilet, the shower drain or the sink drain takes a plumbing permit pulled by a licensed plumber; shifting a wall takes a building permit.",
+    "NOAA records about 4 nights a year at or below zero in Millis. A supply line in an exterior wall freezes on nights like those; keeping it on an interior wall, or insulating behind it, avoids that. Office details are on our [Millis page](/service-areas/millis)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have built",
+  "text": "Our bathroom gallery gathers photos from several jobs: walk-in showers tiled floor to ceiling, two neo-angle enclosures, a tub with a hinged glass panel, and frameless glass in each. The towns are left off those photos, and no Millis bath is among them."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub become a walk-in shower?",
+   "a": "Usually. Expect the drain to move, which needs a plumbing permit, and possibly reframing so the shower floor can slope."
+  },
+  {
+   "q": "Does a bathroom with a fan still need a window?",
+   "a": "No. Code accepts a fan ducted to the outside in place of a window."
+  },
+  {
+   "q": "Could a 1970s bathroom have lead paint?",
+   "a": "In a home built before 1978, yes. Disturbing over 6 square feet of painted surface in the room triggers the lead-safe rules."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS normals 1991-2020; state plumbing and electrical code; 454 CMR 22.00.",
+ "derived": {
+  "33": "16+17"
+ }
+}

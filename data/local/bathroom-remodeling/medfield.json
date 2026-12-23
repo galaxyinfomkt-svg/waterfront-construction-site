@@ -1,0 +1,53 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "medfield",
+ "meta": "Bathroom remodeling in Medfield, MA: postwar baths with a window over the tub, heavy mortar-bed tile, tired drain lines and pipes in cold walls.",
+ "answer": "About 14% of Medfield's houses date from the 1940s or 1950s, and the baths of that era tend to be small rooms with tile set in a thick mortar bed and a window right over the tub. Opening one up is mostly about water: where it drains, where the steam goes and what keeps it out of the framing. Waterfront Construction rebuilds bathrooms in town; the general sequence is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The window over the tub",
+   "paragraphs": [
+    "Shower spray hits that sill every morning, and a wood window sash sitting inside a tiled surround rots from the bottom rail up. There are three honest fixes. Raise the sill and fit a vinyl or fiberglass unit that tolerates being soaked; keep the opening but wrap it into the shower membrane, with the sill pitched so water runs back into the tub; or close the opening and let a ducted fan do the job. Closing it changes the face of the house, and on a lot inside one of Medfield's local historic districts that needs the commission first.",
+    "Plan the tile layout around whatever stays. A grout line that lands mid-way up a window return, or a sliver of tile against the casing, is the detail people notice for years."
+   ]
+  },
+  {
+   "heading": "Taking out a mortar bed",
+   "paragraphs": [
+    "Tile from those decades was often floated on an inch or more of mortar over metal lath, and it comes off in slabs that take the plaster above them along. Expect the room to go to bare studs and the floor to bare joists. Check then whether the joists were notched for an old drain and whether the subfloor at the toilet flange is soft.",
+    "Rebuilt walls get cement board or foam backer, then a waterproofing layer: a liquid membrane rolled on in two coats or a sheet membrane with lapped seams. Ask the estimate to name the system and to say whether the shower pan is filled with water and left overnight before any tile goes down."
+   ]
+  },
+  {
+   "heading": "Drains, air and the cold side",
+   "paragraphs": [
+    "Swapping tile and fixtures in the same spots stays out of the permit system, but relocating a drain line means a plumbing permit taken out by a licensed plumber, and moving a wall adds a building permit. Old stacks here are often cast iron with galvanized branch lines that narrow inside as they corrode; replacing them while the floor is open is far cheaper than later. Each fixture also needs a vent that meets the code distance from its trap.",
+    "Moist air has to leave the building through a duct to an exterior hood, sized for the room and the length of the run, and a humidity sensor or timer keeps the fan going after the shower ends. Outlets in the room are GFCI protected.",
+    "Medfield averages 3 nights a year at or below zero. A supply line inside an exterior wall can split on one of them, so with the studs exposed move it to an inside partition or put all the insulation between the pipe and the siding, never between the pipe and the room. Permit filing is online in town; details sit on our [Medfield page](/service-areas/medfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have finished",
+  "text": "Our bathroom photo set covers walk-in showers tiled floor to ceiling, two corner showers with neo-angle glass, and a tub with a hinged glass panel in place of a curtain. The towns were never recorded with those photos, so they show finished results, not a Medfield bath."
+ },
+ "faqs": [
+  {
+   "q": "Can a 5-foot tub alcove become a walk-in shower?",
+   "a": "Usually, if the drain can be moved to suit the new pan and the joists leave room for a low curb. Going curbless means lowering the floor framing under the shower or building the rest of the floor up to meet it."
+  },
+  {
+   "q": "We have one full bath. How do we cope?",
+   "a": "Settle where everyone will wash before demolition day. In a single-bath house the room is out of service from tear-out until the last fixture is set."
+  },
+  {
+   "q": "Is a bigger fan always better?",
+   "a": "No. Pick a fan rated for the floor area, then step up for a long or twisting duct. An oversized fan on a crushed flex duct moves less air than a right-sized one on a smooth run."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024 (B25034); NOAA normals 1991-2020 via RCC-ACIS; town permit pages (search-engine copy).",
+ "derived": {
+  "14": "5+9"
+ }
+}

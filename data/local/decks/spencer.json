@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "spencer",
+ "meta": "Deck building in Spencer, MA: framing for 50 psf of ground snow, piers for 141 frost nights, ledge on hilltop lots, ledgers and wetlands. Free estimate.",
+ "answer": "Up at roughly 864 feet, Spencer gets a ground snow value of 50 psf in the state building code and around 141 frost nights in a typical NOAA year. Those two numbers set joist sizes and pier depth for any deck in town. Waterfront Construction designs and rebuilds decks with that load path in mind; board and railing options are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Designing the frame for heavy snow",
+   "paragraphs": [
+    "Fifty psf is a load an engineer or a span table works from, and it rules out copying the lumber of an old deck that was sized by eye. Snow on an open deck rarely melts off between storms in January, and a roof that sheds onto the deck can drop a ridge of compacted snow in a single slide. Joist depth, joist spacing, the beam that carries them and the distance between posts all grow with that number.",
+    "A tidy way to compare bids: ask each builder to write down the joist size and spacing, beam size, post count and post size. Two prices that look far apart often turn out to describe two different frames.",
+    "Treated lumber is corrosive to plain steel, so hangers, post bases, ledger fasteners and deck screws should carry a heavy galvanized or stainless rating. Butyl tape over the top of each joist and beam keeps water from sitting in the screw holes, which is where the rot that ends a frame usually begins."
+   ]
+  },
+  {
+   "heading": "Piers in cold, stony ground",
+   "paragraphs": [
+    "Over 1991 to 2020 the yearly frost-night count at the town center ran between 119 and 160, and higher ground holds its frost later into spring than the valleys do. A pier that stops short of frost depth gets jacked upward by freezing soil and drops back unevenly at the thaw; give it a few winters and the stairs separate from the landing.",
+    "Hill-town soil in central Massachusetts can bring buried boulders and shallow ledge. When the auger stops, the choices are to move the pier, drill and pin a footing to rock, or use a helical pile, and each changes the price. A builder who has dug a test hole first can price that honestly. The holes are inspected open, before concrete."
+   ]
+  },
+  {
+   "heading": "At the house wall and on the paperwork",
+   "paragraphs": [
+    "The ledger board is where an attached deck most often fails. Siding comes off along that line, the rim joist is checked for rot, and the ledger is through-bolted or fastened with structural screws, with metal or membrane flashing tucked under the house wrap above and lapped over the ledger. Nails through siding into the rim are not an attachment.",
+    "Any attached deck needs a building permit. Work that falls within 100 feet of a wetland may first need review by the Conservation Commission, so a stream, a pond edge or a wet hollow at the back of the lot should come up at the first visit. Permit filing in town is covered on our [Spencer page](/service-areas/spencer)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built, start to finish",
+  "text": "Around 55 miles northeast of Spencer, in Salem, NH, we framed a deck around an above-ground pool in pressure-treated lumber and finished it with gray boards, a picture-frame border, white rails, black balusters and two stair runs. A walk-around video of another deck, with lattice skirting, has no town attached."
+ },
+ "faqs": [
+  {
+   "q": "My old deck is solid. Can I just replace the boards?",
+   "a": "Possibly, after the ledger connection, joist condition, joist spacing and footing depth are checked. Composite boards often want tighter joist spacing than an old wood deck has."
+  },
+  {
+   "q": "What if my yard is mostly ledge?",
+   "a": "Footings can be pinned to sound rock or replaced with helical piles. A test dig before pricing avoids a change order."
+  },
+  {
+   "q": "Is a ground-level deck exempt from a permit?",
+   "a": "Not automatically. Size, height and attachment decide it, so ask the building office before starting."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS normals 1991-2020; USGS elevation; 310 CMR 10.02.",
+ "derived": {}
+}

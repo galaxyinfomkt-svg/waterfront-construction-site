@@ -1,0 +1,52 @@
+{
+ "service": "siding",
+ "town": "millville",
+ "meta": "Siding in Millville, MA: re-cladding mill-era two- and three-families, layers over old clapboard, balloon frames and 50 inches of rain and snow a year.",
+ "answer": "In Millville, 193 homes sit in buildings with two to four units, and re-siding one of those tall, shared-wall houses is a different job from cladding a single ranch. Waterfront Construction re-sides houses in Millville; product choices and the full install order are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Multi-family walls",
+   "paragraphs": [
+    "The Census counts 113 Millville homes in two-family buildings and 80 in three- and four-unit buildings, 16% of the housing between them. Many are two and a half or three stories with long, unbroken side walls, so staging is the first line of the plan: pump jacks or a rented lift, and room on the lot to set them. Ask the estimate to say how high work will be reached and who supplies the equipment.",
+    "In a side-by-side two-family with two owners, the siding line at the party wall is a legal question before it is a carpentry one. Both owners should sign off on the material and color, and if only one half is being done, the joint between old and new needs a trim board and flashing detail that keeps water out of the seam. In a rental, tenants need notice before crews start pulling cladding outside bedroom windows."
+   ]
+  },
+  {
+   "heading": "What is behind the old layers",
+   "paragraphs": [
+    "Thirty percent of the town's homes predate 1940. Their walls usually began as wood clapboard nailed to boards over balloon framing, where studs run from the sill to the roof with no break at the second floor. Over the decades many picked up asbestos-cement shingles, then aluminum or vinyl. Take every layer down to the original sheathing: a third skin hides rot, pushes the siding past the window and door trim, and gives nails nothing solid to grip.",
+    "Asbestos-cement shingles are removed under state asbestos rules, not as ordinary demolition, so test a sample first and price the abatement as its own item. Balloon-framed walls have open cavities from basement to attic; once the wall is bare, fire blocking at each floor line and dense-pack insulation can be added from outside without touching the plaster."
+   ]
+  },
+  {
+   "heading": "Water first, then the material",
+   "paragraphs": [
+    "The town center gets about 50 inches of precipitation a year. On old walls the failures cluster at window heads, at the bottom course over the foundation and where a porch roof meets the wall. New siding goes over a continuous weather-resistive barrier, with head flashing that kicks water out at each opening and a kick-out flashing where a roof edge dies into the wall. Fiber cement and wood do better over a thin drainage gap that lets the backs dry.",
+    "Re-siding takes a building permit in Massachusetts. On a house painted before 1978, tearing off painted clapboard disturbs well over 20 square feet of exterior surface, so the state's lead-safe rules for containment and cleanup apply and should be written into the scope. Millville has no local historic district in the state data, so there is no commission review of material. More about the town's housing is on our [Millville page](/service-areas/millville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A full wall build-up we documented",
+  "text": "On a Lynnfield exterior remodel, 45 miles northeast, the photos follow the walls from green ZIP panels on a new addition, through house wrap on the old second floor, to white siding over both. It shows the layers under the cladding on one single-family house; it is not a Millville multi-family and involved no asbestos shingles."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go right over my asbestos shingles?",
+   "a": "It can be nailed over, but every nail breaks the old shingles and the problem is passed to the next owner. Removal by a licensed abatement crew is the cleaner path."
+  },
+  {
+   "q": "Vinyl or fiber cement on a three-story two-family?",
+   "a": "Vinyl is lighter to stage and never needs paint. Fiber cement holds a crisper clapboard line and resists impact, but its weight makes high walls slower to hang."
+  },
+  {
+   "q": "Is this a good moment to insulate the walls?",
+   "a": "Yes. With the old cladding off, dense-pack cellulose can be blown in through the sheathing and patched before the barrier goes on."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024, Millville town (B25024, B25034); NOAA normals 1991-2020; 454 CMR 22.00; MACRIS via MassGIS.",
+ "derived": {
+  "193": "113+80"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "millville",
+ "meta": "Bathroom remodeling in Millville, MA: baths added late to pre-1940 houses, stacked baths in two- and three-families, old drains, venting and waterproofing.",
+ "answer": "In a Millville house built before indoor plumbing was common, the bathroom was often carved out of a pantry, a back hall or the end of a bedroom decades later. Remodeling one starts with finding out how it was squeezed in. Waterfront Construction remodels bathrooms in Millville; fixtures and the work sequence are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A bath that was fitted in later",
+   "paragraphs": [
+    "A bathroom added to an older house often has joists cut deep to pass a drain, a floor that sags toward the tub, and a toilet flange set on layers of patched subfloor. Once the floor is open, the framing gets checked and sistered where notches went too far, and the subfloor around the flange is replaced with solid plywood. Ask the estimate to say how damaged framing is handled and priced, since nobody can see it until the tile is up.",
+    "Walls in those baths can be plaster over lath, sometimes with tile set in mortar. Taken to the studs, they get rebuilt with cement board or a foam backer board under a waterproofing membrane, liquid or sheet. Ask which system will be used and whether the shower pan will be filled and left standing overnight before tile is set."
+   ]
+  },
+  {
+   "heading": "Stacked baths in multi-family houses",
+   "paragraphs": [
+    "In the town's two- and three-family buildings, bathrooms are often stacked one above the other on a shared drain stack. Work in one unit can mean shutting water to the building, and a leak during a remodel ends up in the ceiling below. A landlord should plan notice to tenants, a water shut-off schedule and a look at the stack while walls are open: cast iron that has rusted thin, or galvanized branches nearly closed with scale, is cheaper to replace now than after it fails.",
+    "In a rental unit, a remodel is also a chance to pick durable finishes: a one-piece or tiled shower that cleans easily, a solid door, and a fan on a humidity control so the room dries even when no one remembers to switch it on."
+   ]
+  },
+  {
+   "heading": "Drains, air and permits",
+   "paragraphs": [
+    "Retiling and swapping fixtures in place need no building permit. Moving a toilet, a shower drain or the vanity requires a plumbing permit filed by a licensed plumber, and taking down a wall adds a building permit. Every fixture needs a proper vent. The exhaust fan runs through a duct to an outside hood, never into the attic, and receptacles get GFCI protection. The town center averages 3 nights a year at or below zero, so supply pipes in an outside wall should move to an inside wall or get insulation on their cold side. Millville's zoning bylaw names the Building Inspector as its enforcing officer. More about the town is on our [Millville page](/service-areas/millville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms from our photo files",
+  "text": "Our bathroom set shows tiled walk-in showers, a pair of neo-angle corner showers in glass, and a tub with a hinged glass panel. The photos were not tagged with towns, so they show the finish level, not a Millville house or its plumbing."
+ },
+ "faqs": [
+  {
+   "q": "Can a clawfoot tub stay in the remodel?",
+   "a": "Often, if the enamel is sound. It can be reglazed and set back on a level, reinforced floor with new supply and drain fittings."
+  },
+  {
+   "q": "How do we cope with one bathroom during the work?",
+   "a": "Decide before demolition where everyone will wash. A single-bath house loses the room from tear-out until the toilet is reset."
+  },
+  {
+   "q": "What fan size does a small bath need?",
+   "a": "Pick one rated for the room's floor area, then size up for a long duct or several bends."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024, Millville town (B25034); NOAA normals 1991-2020; Millville zoning bylaw (ecode360, search-engine copy).",
+ "derived": {}
+}

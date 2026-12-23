@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "wellesley",
+ "meta": "Bathroom remodeling in Wellesley, MA: old drains and stacks, a fan vented outdoors through 25 days below freezing, waterproofing and plumbing permits.",
+ "answer": "Bathroom work in Wellesley often starts in small, older rooms where the drain lines, the floor framing and the vent all date from another era. Waterfront Construction takes on baths here at every scale, from regrouting a shower surround to stripping the room to studs and replumbing it. Shower systems, tile choices and the job sequence are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Drains, stacks and the floor under the tub",
+   "paragraphs": [
+    "Once the old tile and plaster are off, read the drain before anything else. Older houses in town can have cast-iron stacks, lead bends under toilets and galvanized branch piping that has scaled shut inside. A cracked cast-iron hub or a corroded trap arm costs far less to replace with the wall open than after new tile is set, so the estimate should state whether drains are being renewed or reconnected as found.",
+    "Check the joists as well. A floor that dips toward the tub can mean a joist was cut deep for a drain at some point, and sistering it is a modest job with the subfloor up and a large one later. Grout lines are the first thing to crack on a floor that flexes.",
+    "Shifting a toilet, shower or lavatory drain calls for a plumbing permit, pulled by a Massachusetts-licensed plumber. Tile in the same layout can go ahead without a building permit; taking out or moving a wall cannot. Wellesley's wastewater runs to the MWRA system, so a second bath connects to the town sewer rather than to a septic design."
+   ]
+  },
+  {
+   "heading": "Cold weather and the exhaust fan",
+   "paragraphs": [
+    "PRISM normals give the town centre about 25 days a year when the air stays below freezing all day, and roughly 3 nights at zero or colder. A fan duct that crosses a cold attic in that weather fills with condensation unless it is insulated, pitched toward the outlet and ended at a roof or wall cap with a damper. Exhaust that is dumped into the attic or a soffit can leave mold on the roof sheathing.",
+    "Massachusetts requires the fan to discharge directly outside. Ask for its airflow rating and how it will be switched; a timer or humidity sensor keeps it running until the mirror clears. Supply lines on an exterior wall are a risk on those coldest nights, so moving them to a partition wall, or insulating behind them, belongs in the plan."
+   ]
+  },
+  {
+   "heading": "Waterproofing a small old room",
+   "paragraphs": [
+    "Cement board by itself lets water through. A shower needs a waterproof layer, sheet or liquid-applied, lapped over the curb and up the walls, with a sloped pan or mortar bed beneath it. Ask what system is planned and whether the pan gets a water test with the drain plugged before tile. Each outlet in the room has to be on GFCI protection. Our [Wellesley page](/service-areas/wellesley) covers local filing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our gallery of finished baths groups photos from several jobs: walk-in showers lined in tile, two corner showers with angled glass doors, and a tub with a single hinged glass screen. Which towns those were in is not published. They show finished tile and glass, not the drain and vent work behind a Wellesley wall."
+ },
+ "faqs": [
+  {
+   "q": "Can my old tub become a walk-in shower?",
+   "a": "In many rooms, yes. A shower drain is larger than a tub drain and often sits in a different spot, so the floor gets opened and a plumbing permit is filed."
+  },
+  {
+   "q": "Should old cast-iron drains be replaced?",
+   "a": "If they are cracked, scaled or slow, do it while the walls are open. Sound cast iron can stay and be joined to new pipe with the right couplings."
+  },
+  {
+   "q": "How strong should the fan be?",
+   "a": "Size it to the room and the duct. Ratings assume a short straight run, so a long or bent duct calls for more airflow."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM normals 1991-2020; Town of Wellesley water and sewer page (search copy); MA plumbing and electrical rules.",
+ "derived": {}
+}

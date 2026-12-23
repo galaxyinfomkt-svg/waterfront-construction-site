@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "wellesley",
+ "meta": "Kitchen remodeling in Wellesley, MA: opening walls in older houses, who files which permit, National Grid gas and a scope for a $1,582,700 median home.",
+ "answer": "A kitchen remodel in Wellesley usually means reworking a room inside a house that has been changed several times already, in a town where the Census median home value is $1,582,700. Waterfront Construction plans and builds kitchens here, from a new layout to cabinets and counters in the old footprint. Cabinet lines, design steps and the room-by-room process are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Layout first, finishes second",
+   "paragraphs": [
+    "Decide the layout before anyone picks a door style. The three fixed points are the sink drain, the range and its venting, and the refrigerator, and every move of one of them costs more than a change of cabinet. A sink shifted from an outside wall to an island needs a drain path through the floor framing and an island vent or a loop vent where the plumbing code allows it. A range moved to an inside wall needs a hood duct that can reach the outdoors without crossing a bearing joist.",
+    "Ask for a drawing that shows clearances as well as cabinet boxes: the aisle between counters, the dishwasher door against the corner base, the landing space beside the cooktop. In an older colonial plan the kitchen may be a long, narrow room at the back of the house, and the real question is which wall can go to join it to the family room or dining room."
+   ]
+  },
+  {
+   "heading": "What the walls in an older house hold",
+   "paragraphs": [
+    "Opening a kitchen wall in a house built before the Second World War can turn up lath and plaster, ungrounded wiring, abandoned gas pipe from an old range, and a chimney or flue that once served a coal or wood stove. Each one is a line item, and a good estimate puts an allowance on the unknowns rather than leaving them out. If the wall carries the floor above, it needs a beam sized for that load, posts down to a footing, and a building permit.",
+    "Cabinets, counters, flooring and paint can be done without a building permit as long as the layout stays. Moving the sink or the gas line brings in a Massachusetts-licensed plumber or gas fitter, who files that permit; new circuits for an induction range, a second oven or under-cabinet lights are filed by the electrician. Gas in town is supplied by National Grid, which handles meter and service questions if a bigger range needs more capacity."
+   ]
+  },
+  {
+   "heading": "Writing the scope at this price level",
+   "paragraphs": [
+    "On a house valued near $1,582,700, the kitchen is compared with the rest of the house, so the finish level and the detail matter as much as the layout. A written scope should list the cabinet construction (frame or frameless, plywood or particleboard boxes), the counter material and its thickness, appliance model numbers, the hood's airflow and duct size, lighting, the tile and its layout, and which trade does each part. Two bids can only be compared when they describe the same things.",
+    "Plan the order of work as well: demolition, rough plumbing and wiring, inspections, insulation on any opened outside wall, drywall, cabinets, templates for the stone, then tile and trim. A counter fabricator templates only after the base cabinets are set and level. Town permit contacts are on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Photos from one kitchen",
+  "text": "The kitchen we can show is in Mansfield, 19 miles south of Wellesley. Shaker doors in white face an island topped in dark veined stone that turns down both ends, lit by three glass pendants over a gray tile splash. The photos record the result only; the wall work and permits behind it are not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Can a kitchen wall in an older house always come out?",
+   "a": "Most can, with a beam. A wall that carries a chimney, a main plumbing stack or a second-floor bearing point needs more work, so open a small inspection hole before the plan is final."
+  },
+  {
+   "q": "Gas or induction?",
+   "a": "Either works. Induction needs a dedicated circuit and may need panel capacity; gas needs a properly sized line and a hood vented outdoors."
+  },
+  {
+   "q": "Will my old floor survive the remodel?",
+   "a": "If it runs under the cabinets and is level. Where old boxes sat on bare subfloor, a new layout leaves gaps to patch or cover."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25077); MassGIS utility layers; MA building, plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

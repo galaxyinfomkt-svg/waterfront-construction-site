@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "lincoln",
+ "meta": "Whole-home remodeling in Lincoln, MA: opening walls in post-and-beam and timber-frame houses, condo units in shared buildings, and basement bedrooms.",
+ "answer": "Waterfront Construction takes on layout changes and whole-house remodels in Lincoln, 19 miles northeast of our Northborough office. Here the kind of building comes first, since a unit in a shared building, a post-and-beam modern house and a timber-framed farmhouse each set different limits on what can move. The general scope is on our [whole-home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Detached houses and shared buildings",
+   "paragraphs": [
+    "Of Lincoln's 2,880 homes, 1,646 are detached houses. The rest are a mix that changes what a remodel can touch: 51 are in two-unit buildings, 354 in buildings of three or four units and 304 in buildings of five or more. In a condominium, the walls between units, the floor and ceiling assemblies and the shared pipes are usually common property, so a new layout is limited to what lies inside the unit and needs the association's written approval.",
+    "Fire separation is the other limit. A wall or ceiling shared with a neighbor is built to a fire rating, and any opening cut for a pipe, a recessed light or a duct has to be sealed to keep that rating. The plans should mark those surfaces before demolition starts."
+   ]
+  },
+  {
+   "heading": "Opening up the plan",
+   "paragraphs": [
+    "Taking out walls is the most common request and the one that needs the most checking. In a post-and-beam modern house, the roof often rests on a few beams and posts, and interior partitions carry nothing; but a wall that looks like a partition can hide a post. In a timber-framed farmhouse the reverse happens: girts and summer beams run where you would want open space, and cutting one changes the whole frame.",
+    "A bearing wall that comes out needs a beam sized by an engineer, temporary shoring while it goes in, and posts that carry the load down to footings. Any change to walls or structure takes a building permit, and moving plumbing, gas or wiring along the way brings in permits from licensed trades. Lincoln's Building Department handles all of them; its address is on our [Lincoln page](/service-areas/lincoln)."
+   ]
+  },
+  {
+   "heading": "Basements and lower levels",
+   "paragraphs": [
+    "Lincoln gets about 48 inches of precipitation a year, so water is the first question in any basement plan. Look at the grading and gutters outside and at the walls after a heavy rain before framing anything. A wall assembly with rigid foam against the concrete, rather than fiberglass, holds up better if the basement stays damp.",
+    "A bedroom in a basement needs an emergency escape opening under the residential code, a window or door large enough to climb out of, with a well that drains. Ceiling height under ducts and beams also has limits, so measure before deciding the room's use."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the wall between the kitchen and living room come out?",
+   "a": "Often, but find out first whether it carries the floor or roof above. An engineer's beam size, shoring and a permit turn that answer into a plan."
+  },
+  {
+   "q": "Do we need to move out for a whole-house remodel?",
+   "a": "It depends on the phasing. If the kitchen and the only bathroom are torn out at the same stage, living elsewhere is easier; staging the work keeps one of each in use."
+  },
+  {
+   "q": "Can one floor be remodeled at a time?",
+   "a": "Yes, and it spreads the cost. Run new wiring and plumbing for the later floors while the first one is open, so the next phase does not reopen finished walls."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA normals 1991-2020; IRC R310.",
+ "derived": {}
+}

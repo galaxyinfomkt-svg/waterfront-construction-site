@@ -1,0 +1,55 @@
+{
+ "service": "home-additions",
+ "town": "weston",
+ "meta": "Home additions in Weston, MA: setbacks and lot coverage, Title 5 for added bedrooms, the by-right ADU, 35 psf roof snow and the specialized energy code.",
+ "answer": "Weston moved to the state's specialized energy code on July 1, 2024, so a new wing there is insulated and air-sealed to that standard and framed for a flat-roof snow load of 35 psf. Waterfront Construction builds additions in Weston; the sequence from survey to final inspection is described on the [home additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The lot sets the footprint",
+   "paragraphs": [
+    "Before anyone sketches rooms, the zoning rules for the lot decide where new floor area may go: the distances to each property line, the height limit and any cap on coverage. On a deep, wide lot the question is often aesthetic; on a corner or a narrow parcel the setbacks alone can fix the size and shape of the wing.",
+    "The permit review begins with a plot plan by a land surveyor showing the house, the proposed work and the measured distances. Order it first. An architect drawing on assumed lot lines can lose weeks redrawing once the real numbers arrive."
+   ]
+  },
+  {
+   "heading": "Bedrooms, septic and the ADU rule",
+   "paragraphs": [
+    "Where a house is served by a private septic system, a new bedroom goes before the Board of Health under the state's Title 5 regulation, because a system's design flow is tied to the bedroom count. Find the as-built plan and the last inspection report early. If the leach field must be enlarged, its design and approval become the slowest step. Houses on town sewer skip that review, though not the building permit.",
+    "State law has allowed one accessory dwelling unit by right in single-family zones since February 2, 2025, capped at 900 square feet or half the main house, whichever is smaller. That changes the zoning question, not the septic one, and a separate entrance with its own kitchen adds fire separation and egress to the plans."
+   ]
+  },
+  {
+   "heading": "Roof loads and energy",
+   "paragraphs": [
+    "The 35 psf figure governs any shed or low-slope roof on the addition. Where the new roof meets the old one, the valley and the lower roof beside a taller wall gather drifted snow beyond the flat value, which the framing plan has to account for.",
+    "The specialized code asks more of the wall and roof assembly and is checked during inspections. Ask the designer early how the addition will comply, since the answer can thicken the walls, add exterior insulation or change how the new rooms are heated."
+   ]
+  },
+  {
+   "heading": "Matching the original house",
+   "paragraphs": [
+    "On a Colonial Revival or a cape, a wing reads as original when it repeats the roof pitch, the eave and rake depth, the clapboard exposure and the window proportions, and when its floor meets the old floor without a step. Those choices count for more than an exact color match. The town's historic records and housing counts are summarized on the [Weston service-area page](/service-areas/weston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition close by, in Needham",
+  "text": "Our nearest addition on record is in Needham, about 7 miles southeast of Weston: a covered porch built across the front of a two-story colonial. Photos follow the digging along the house, the poured concrete foundation and the framing of posts and roof, with house wrap on the wall behind. It is a modest single-story porch, not a full living-space wing."
+ },
+ "faqs": [
+  {
+   "q": "Can an addition go over my attached garage?",
+   "a": "Possibly, if the garage foundation and walls can take a second floor. An engineer checks the footings and framing before design continues."
+  },
+  {
+   "q": "Does a home office count as a bedroom for Title 5?",
+   "a": "It depends on how the Board of Health reads the room's size, closet and door. Ask before the floor plan is final."
+  },
+  {
+   "q": "Is an ADU reviewed like any other addition?",
+   "a": "It still needs a building permit, and its kitchen and entrance bring zoning, septic and fire separation questions into that review."
+  }
+ ],
+ "sources": "Snow: state code Table 301.2(2). Energy code: DOER adoption list, 2026-11-03. Septic: Title 5. ADU: state law, 2025."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "spencer",
+ "meta": "Bath remodels in Spencer, MA: rooms carved into pre-1940 houses, rusted cast iron, sagging floors, proper venting and cold-wall plumbing. Free estimate.",
+ "answer": "Close to three in ten Spencer houses were standing before 1940, according to the Census, and their bathrooms were frequently squeezed in later, into a pantry, a closet or a bedroom corner. That history shows up as sloped floors, rusted iron waste pipe and very little room. Waterfront Construction plans bath remodels in town around it; our full process is described on the [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up an old bath",
+   "paragraphs": [
+    "Iron drain pipe corrodes along the bottom of its horizontal runs, where water always sits, long before the top looks bad. Old galvanized water lines choke with rust until the shower barely runs. Once the floor and walls are open, replacing both is usually cheaper than coming back later, and every fixture can get its own shutoff.",
+    "Floors in these rooms often dip toward the tub. Joists were notched for earlier plumbing, or a cast-iron tub full of water sat on them for decades. Sistering new lumber alongside, and leveling before any tile, prevents cracked grout lines. Joist direction may also decide where a relocated toilet can go."
+   ]
+  },
+  {
+   "heading": "Membranes, fans and space",
+   "paragraphs": [
+    "Grout passes water. A shower that stays dry inside the wall has a continuous waterproof layer, sheet or liquid, over a cement or foam backer, wrapped into the niche, overlapping the shower pan and left to hold water in a flood test before tile is set. Ask which product is planned for walls and floor.",
+    "A window alone can satisfy ventilation rules, yet a fan is what actually removes steam on a January morning. If a fan goes in, its duct must end outdoors, at a roof jack or wall cap, and it should be insulated through an unheated attic to keep condensate from dripping back. In a tight footprint, a pocket door, a wall-hung vanity or a shower in place of the tub can recover floor space."
+   ]
+  },
+  {
+   "heading": "Rules and the cold",
+   "paragraphs": [
+    "Retiling on the existing layout needs no building permit. Relocating a toilet, shower or sink drain requires a plumbing permit taken out by a licensed plumber, a moved wall requires a building permit, and receptacles in the room all need GFCI protection.",
+    "About 6 nights a year in Spencer drop to zero or lower in the NOAA normals. That is enough to freeze a supply line run in an outside wall; keep plumbing on interior walls where possible, or insulate on the cold side of the pipe. How permits are filed here is on our [Spencer page](/service-areas/spencer)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "From our bath gallery",
+  "text": "This gallery groups several of our remodels without naming their towns: floor-to-ceiling tiled walk-ins, two neo-angle enclosures, a tub with a single hinged glass panel, all with frameless glass. None of the photos is from Spencer."
+ },
+ "faqs": [
+  {
+   "q": "Can a walk-in shower fit where my old tub is?",
+   "a": "Usually. The drain moves, so a plumbing permit is needed, and the floor may be lowered or built up for the slope."
+  },
+  {
+   "q": "My bath has a window but no fan. Is that allowed?",
+   "a": "A window can meet the ventilation rule. A fan ducted outside works far better against moisture, and any fan has to vent outdoors."
+  },
+  {
+   "q": "Can lead paint be an issue in a pre-1940 bath?",
+   "a": "Yes. Paid work disturbing more than 6 square feet of painted surface in the room of a pre-1978 house falls under lead-safe rules."
+  }
+ ],
+ "sources": "ACS 2020-24 year built; NOAA RCC-ACIS normals; state plumbing and electrical code; lead rule 454 CMR 22.00.",
+ "derived": {}
+}

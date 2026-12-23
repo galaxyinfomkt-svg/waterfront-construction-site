@@ -291,6 +291,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Millis Building Department (Building Inspection), Veterans Memorial Building, 900 Main Street, Room 129 on the main floor. Building, plumbing/gas and electrical permit applications are filed online through PermitEyes. Building inspections are booked through the office; electrical inspections are requested through PermitEyes. The town page advises checking with the Building Department before starting a project.",
+  "permitSource": "https://www.millisma.gov/building-inspection (town site returned 404 to automated fetch on 2026-12-23; read through the search-engine copy) ; https://cmsarchive.civicplus.com/Millis%20MA/millisma_planningmin/PBMinutes2-10-15.pdf (Veterans Memorial Building, 900 Main St.)",
+  "historicDistrictRule": "No local historic district (M.G.L. c.40C) in the MHC/MassGIS layer; Millis Center Historic District is a National Register district only. Demolition delay bylaw not researched.",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -332,6 +338,7 @@
   "87",
   "113",
   "120",
+  "129",
   "137",
   "152",
   "158",
@@ -341,7 +348,9 @@
   "354",
   "387",
   "402",
+  "404",
   "780",
+  "900",
   "1281",
   "1449",
   "1600",

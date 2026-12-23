@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "spencer",
+ "meta": "Kitchen remodels in Spencer, MA: propane or natural gas for the range, rewiring 1960s and 1970s kitchens, and who pulls each permit. Free estimate.",
+ "answer": "Census figures show 19% of Spencer households on utility gas and 7% on bottled gas, mostly propane. For a remodel that means the cooking fuel is a real decision, not a given: a gas range may need a propane tank and line, and many kitchens will be better served by induction. Our kitchen work in town starts there; layouts and finishes are on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Cooking fuel in a town on oil and electric heat",
+   "paragraphs": [
+    "On streets where National Grid has a gas main, a range ties into the house piping. In the 355 Spencer homes on bottled gas, the range draws from an outdoor tank through a regulator, and the appliance must be converted with its propane orifices. Both are installed under a permit by a Massachusetts-licensed gas fitter. A hood ducted to the outdoors belongs with any gas range.",
+    "Induction skips the fuel line and the combustion byproducts, and it needs one heavy dedicated circuit. In a house heated by oil or electric baseboard, with no gas on site, it is often the shorter path. The question becomes whether the panel has room."
+   ]
+  },
+  {
+   "heading": "Panels and pipes in 1960s and 1970s kitchens",
+   "paragraphs": [
+    "Spencer's housing includes 17% from the 1970s and 10% from the 1960s. Kitchens of that period were planned around a refrigerator, a range and perhaps a toaster on one shared circuit. Current electrical code expects a pair of 20-amp counter circuits, dedicated lines for appliances such as a dishwasher or built-in microwave, ground-fault protection on counter outlets, and a panel with space left over. When the panel is full, the fix may be a larger service, arranged with National Grid.",
+    "Water lines from those decades can be galvanized steel, rusting closed from inside, and drains may be steel or iron narrowed by scale. Nobody can see them until the drywall is off, so a careful proposal quotes a set price for replacing each one in case it turns up."
+   ]
+  },
+  {
+   "heading": "Walls, permits and the sequence",
+   "paragraphs": [
+    "Joining the kitchen to the dining room normally means removing a wall that holds up ceiling joists, so it is replaced by a properly sized beam carried on posts to solid bearing, under a building permit. Swapping cabinets, counters and flooring requires no building permit. Plumbing, gas and electrical changes are each permitted separately by the licensed trade doing them, through the online portal described on our [Spencer page](/service-areas/spencer).",
+    "Order matters because each step waits on the last: tear-out, structure, rough mechanicals, inspections with the walls open, insulation, drywall, cabinets, then templating for the counters, which cannot be measured until the cabinets are set."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "Roughly 42 miles east, our Mansfield case study records a finished kitchen: white shaker doors, an island in dark veined stone that drops to the floor at one end, a row of three glass pendants and gray tile behind the counters. Only the completed room appears; what sits behind the walls does not."
+ },
+ "faqs": [
+  {
+   "q": "There is no gas on my street. Can I still cook with gas?",
+   "a": "Yes, with propane: a licensed fitter runs a line from an outdoor tank and the range is converted for it."
+  },
+  {
+   "q": "Can stone tops go on cabinets I already have?",
+   "a": "When the boxes sit level and are rigid enough. Older units sometimes need shims or extra support under the stone."
+  },
+  {
+   "q": "Which parts of a kitchen remodel need permits?",
+   "a": "Changes to walls, plumbing, gas piping or circuits. Replacing cabinets and counters on their own does not."
+  }
+ ],
+ "sources": "ACS 2020-24, B25034 and B25040; MassGIS utility map; state building, plumbing, gas and electrical rules.",
+ "derived": {}
+}

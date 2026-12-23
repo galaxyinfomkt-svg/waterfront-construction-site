@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "douglas",
+ "meta": "Deck building in Douglas, MA: footings for 132 frost nights a year, ledger or freestanding framing, drifting snow, and wetland and pool filings.",
+ "answer": "A Douglas deck stands on ground that NOAA's 1991-2020 record shows freezing on about 132 nights a year, so the job is decided underground before a single board is cut. Waterfront Construction builds decks in Douglas, attached and freestanding. Board, rail and framing choices are compared on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "What frost does to a post",
+   "paragraphs": [
+    "The grid point at the town centre averages 132 frost nights, with a spread from 108 in a soft winter to 150 in a hard one, and roughly 4 nights when the thermometer reaches zero or lower. Each freeze swells wet soil around a footing and grips the sides of a shallow post; each thaw lets it settle back a hair out of place. Over enough winters, a stair stringer pulls off its landing.",
+    "The cure is depth and bearing. Footings bottom out under the frost line the inspector enforces, on soil nobody has dug or filled. Concrete piers poured in tube forms over a wider base, precast pads set at depth, and helical steel piles screwed in by a small machine all qualify. Piles make sense on ledge-and-root ground where an auger stalls, and the installer should log the torque each one reached so the inspector can see it found firm bearing.",
+    "Against the house, the ledger board carries half the load of an attached deck. It belongs on a sound rim joist, held with through-bolts or rated structural screws in a staggered pattern, with metal or membrane flashing tucked up under the siding and lapped over its top edge. Nails alone, or a ledger fastened through vinyl siding, are the shortcuts inspectors look for. Where the rim is rotted, sits behind brick veneer or belongs to a cantilevered floor, a second beam on its own posts lets the deck stand without touching the house."
+   ]
+  },
+  {
+   "heading": "Where the snow piles up",
+   "paragraphs": [
+    "The state code table puts the Douglas ground snow figure at 40 psf. That is an even blanket. Under an eave or at the foot of a roof valley, sliding snow and ice can stack a ridge onto a few joists, and that strip is where an undersized frame sags first. Tell the designer where the roof sheds, and ask what load the joist spans and beam sizes on the drawing were checked against."
+   ]
+  },
+  {
+   "heading": "Brooks, ponds and pools",
+   "paragraphs": [
+    "Building an attached deck in Massachusetts starts with a permit application. If any footing lands inside 100 feet of a wetland resource area, 310 CMR 10.02 can put the plan in front of the Conservation Commission before the building permit moves. The Douglas commission's own page sends applicants to file with the state DEP first and then email the town its copy. Douglas also states that every swimming pool requires a building permit, so a deck that wraps a pool should be drawn and filed as one project, with gates and rails laid out for the pool barrier. Contacts for both offices are on our [Douglas page](/service-areas/douglas)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "Stairs and skirting on video",
+  "text": "The deck video in our project files runs 52 seconds and circles a deck and its stairs: treated railings and balusters, white lattice closing off the space underneath, gray boards and treads with white risers, gray siding on the house behind. Its town is not published, so it says nothing about Douglas soil or permits; it shows how the finished rail and skirting details look."
+ },
+ "faqs": [
+  {
+   "q": "Can a new deck sit on the old footings?",
+   "a": "Only after someone digs beside one and confirms its depth, its width and that it is still level. Concrete blocks set on the surface, a frequent shortcut on older decks, have to go."
+  },
+  {
+   "q": "Does a pool next to the deck change anything?",
+   "a": "Yes. The pool carries its own permit in Douglas, and barrier rules on gate latches and rail openings can reach the deck. One drawing for both avoids two rounds of revision."
+  },
+  {
+   "q": "How do I know if the wetland review applies?",
+   "a": "Measure from the edge of the nearest wetland, pond or stream to the closest footing. If that is inside 100 feet, or nobody can say where the edge is, call the Conservation Commission before the design is final."
+  }
+ ],
+ "sources": "Frost: NOAA regional climate data, 1991-2020 normals. Snow: state building code table. Wetlands: 310 CMR 10.02. Town permit and conservation pages, search copy read 2026-12-23.",
+ "derived": {}
+}

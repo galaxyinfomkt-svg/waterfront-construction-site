@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "wellesley",
+ "meta": "Home improvement in Wellesley, MA: the 888 Worcester Street building office, the 1949 demolition review, MWRA sewer and the town's housing figures.",
+ "answer": "Waterfront Construction takes on exterior and interior projects in Wellesley, about 18 miles east of our Northborough base at 44 Bearfoot Road. The town has its own light plant, a demolition review that reaches back to houses of 1949 and earlier, and a building office on Worcester Street rather than at Town Hall. Estimates are free, written out line by line, and given on site.",
+ "sections": [
+  {
+   "heading": "The housing, by the numbers",
+   "paragraphs": [
+    "The Census counts about 9,400 homes in Wellesley, and 7,750 of them are detached houses. Owners live in 84% of the occupied homes. The typical house dates from 1955, but that middle figure hides two very different groups: 34% of the housing went up before 1940, while the 2010s alone account for 10%, a large share for a town whose older stock is that old.",
+    "Value is the other number that changes how a job is planned. The Census median for an owner-occupied home is $1,582,700. On houses at that level, a written scope that names the material, the detail at every corner and the order of the trades protects both sides better than a short quote does. Ask for that level of detail on any estimate, ours included.",
+    "Wellesley sits about 125 feet above sea level and roughly 17 miles inland from the coast, so its weather is the eastern suburban kind: real winters, wet springs, and few of the salt and spray problems that shore towns deal with."
+   ]
+  },
+  {
+   "heading": "Where permits are filed",
+   "paragraphs": [
+    "The Wellesley Building Department works out of 888 Worcester Street, Suite 160, not in the Town Hall building on Washington Street. The town's permit guide says many permits can be applied for online through its ViewPoint Cloud portal. An older department FAQ described applying and paying in person, so it is worth a call to the office before you assume one way or the other. We read these pages through a search-engine copy because the town site refused our connection, and the details can change.",
+    "Two local rules come up before anything is torn down or changed on the street side. The demolition review in Zoning Bylaw Article 46C covers houses built before the end of 1949; when the Historical Commission finds one preferably preserved, the town can hold the demolition permit for twelve months. Separately, the Cottage Street Historic District, created in 1980, puts 65 properties under the Historic District Commission, which also oversees five single-building districts.",
+    "Water rules are local too. The Wetlands Protection Committee issues its own permit for work within 100 feet of a wetland or 200 feet of a perennial stream. On the sewer side, the town reports that Wellesley belongs to the MWRA system, which matters when an addition or a new bathroom is being sized. Each service page below explains where these rules touch that kind of job."
+   ]
+  },
+  {
+   "heading": "Energy code and the electric utility",
+   "paragraphs": [
+    "Wellesley adopted the stretch energy code in 2012 and moved to the specialized code on January 1, 2024, so new floor area here is designed to the stricter of the state's two options. Electricity comes from the Wellesley Municipal Light Plant, not an investor-owned utility, and gas from National Grid. When a project adds circuits, a heat pump or a new service, the coordination is with the light plant."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our closest documented work",
+  "text": "We have no Wellesley project published yet. The nearest case study with photos is a covered front porch added to a two-story colonial in Needham, about 3 miles east: excavation, a new concrete foundation and the porch framing. It shows that job only, not work inside Wellesley's own permit process."
+ },
+ "faqs": [
+  {
+   "q": "Which towns around Wellesley do you also cover?",
+   "a": "Natick and Needham, each about 3 miles away, plus Dover, Weston and Newton within about 5 miles, and Sherborn, Wayland and Waltham at about 6."
+  },
+  {
+   "q": "Does the demolition review apply to a partial teardown?",
+   "a": "Article 46C is about demolition, and what counts as partial demolition is defined in the bylaw. If a project removes a large share of a pre-1950 house, ask the Planning and Building staff early, before plans are final."
+  },
+  {
+   "q": "Is my house in the Cottage Street district?",
+   "a": "Only 65 properties are. The town's historic districts page lists them; if yours is one, exterior changes go to the Historic District Commission before the work."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25034, B25035, B25077); USGS elevation; MassGIS utility layers; Mass. DOER code list; Town of Wellesley building, historic and wetlands pages (search copies, 2026-12-23).",
+ "derived": {}
+}

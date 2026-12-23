@@ -1,0 +1,55 @@
+{
+ "service": "decks",
+ "town": "fitchburg",
+ "meta": "Decks and porches in Fitchburg, MA: framing for 60 psf ground snow, footings for 140 frost nights, stacked rear porches, ledgers and wetland checks.",
+ "answer": "Fitchburg's ground snow load in the state code is 60 psf, and that figure sets the joist and beam sizes of any deck or porch built there. Waterfront Construction builds decks and rebuilds porches in Fitchburg; lumber, decking and railing choices are on the [decks service page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Sizing for snow",
+   "paragraphs": [
+    "A deck sized from a generic span chart written for lighter loads can be undersized here. The drawing should show the snow figure used, the joist size and spacing, the beam and the post size, and anywhere snow sliding off a roof will land on the deck, since that spot carries far more than the ground figure.",
+    "Shoveling is part of the design. Composite boards scratch under a steel blade, and snow left on all winter keeps wood decking wet; a gap at each board end and a frame that drains matter more here than finish color."
+   ]
+  },
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "NOAA normals put frost on about 140 nights a year in Fitchburg, anywhere from 120 to 163, with about 6 nights at or below zero. Each footing goes below the frost depth stated on the permit, on undisturbed soil, sized for the load it carries. Precast blocks on the surface move every spring, and the deck racks against its ledger.",
+    "On a sloping lot a deck ends up with tall posts at the downhill side. Those posts need bracing or a post base rated for uplift and lateral load, and the stairs need a landing at the bottom on its own footing."
+   ]
+  },
+  {
+   "heading": "Stacked porches on multi-family houses",
+   "paragraphs": [
+    "Rear porches on two-family houses and triple-deckers are often stacked, each floor carried on posts that run to grade, often with the ledger of each level fastened to the building. When one level is rebuilt, the posts and footings that hold the others are part of the inspection. Rot tends to start at post bases, at the ledger where water runs behind it, and at stair stringers resting on soil.",
+    "Guardrails on an upper porch matter more than on a ground-level deck. Ask that the rail posts be through-bolted or set with tested hardware rather than nailed to the rim, and that balusters be spaced to code."
+   ]
+  },
+  {
+   "heading": "Permits and wet ground",
+   "paragraphs": [
+    "Attaching a deck or porch to a house requires a building permit. Work within 100 feet of a wetland, pond or stream may need Conservation Commission review first under the state wetlands regulations, and that review comes before the building permit. Check the lot early; the permit office details are on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "Deck stairs and skirting on video",
+  "text": "A 52-second video from one of our Massachusetts jobs, its town not published, walks around a deck and stairs: pressure-treated railings and balusters, white lattice under the deck, gray decking and treads with white risers, next to a house with gray siding. It shows a finished ground-level deck, not a stacked porch or its footings."
+ },
+ "faqs": [
+  {
+   "q": "Can I rebuild only the top porch on my triple-decker?",
+   "a": "The top level can be rebuilt, but the posts and footings below it carry it, so they are inspected and repaired as part of the same job."
+  },
+  {
+   "q": "Is pressure-treated lumber still the usual frame?",
+   "a": "Yes, for the frame. Posts and anything near soil should carry a ground-contact rating."
+  },
+  {
+   "q": "Why is my deck footing heaving?",
+   "a": "It probably does not reach below frost depth, or rests on fill. The fix is a new footing at the depth on the permit."
+  }
+ ],
+ "sources": "Snow: 780 CMR Table 301.2(2). Frost: NOAA RCC-ACIS normals."
+}

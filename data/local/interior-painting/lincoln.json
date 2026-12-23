@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "lincoln",
+ "meta": "Interior painting in Lincoln, MA: working around tenants or family, lead-safe prep room by room in pre-1978 homes, and wood paneling in modern houses.",
+ "answer": "Inside work in Lincoln homes, from bedroom walls to stair trim and high ceilings, is handled by Waterfront Construction out of Northborough, 19 miles away. Two things set the plan for an interior job here: who is living in the rooms while they are painted, and how old the paint underneath is. The way we prepare and coat interiors in general is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Owners, tenants and occupied rooms",
+   "paragraphs": [
+    "In the Census figures, 57% of Lincoln's occupied homes are lived in by their owners, which leaves 43% rented. For a rental, the schedule has to fit the tenant: notice before entry, which rooms are off limits on which dates, and where furniture goes. For a family in the house, the order of rooms matters more than speed, and bedrooms are usually painted in turns so everyone has a place to sleep.",
+    "Low-odor, low-VOC paints make it practical to keep living at home, but the room being painted still needs air moving through it. Ask the painter how drop cloths, furniture covers and doors to other rooms will be handled at the end of each day."
+   ]
+  },
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "Half of Lincoln's homes were built before 1972, so on many of them the older layers of paint predate the 1978 ban on lead paint. Massachusetts sets the trigger per room: once paid work breaks up over 6 square feet of old paint in one room, lead-safe practice is required. Prepping a few sash, a run of baseboard or a patch of cracked plaster gets there faster than people expect.",
+    "In that case doorways and vents get covered in poly, sanding happens wet or through a HEPA vacuum hookup, nobody dry-sweeps, and the floor and sills are cleaned and wiped before anyone moves back in. A test before the estimate, room by room, lets you see which rooms need that setup and which do not."
+   ]
+  },
+  {
+   "heading": "Paneling, plaster and exposed wood",
+   "paragraphs": [
+    "Mid-century houses often have wood paneling, tongue-and-groove ceilings and exposed beams with a clear or stained finish. They can take paint over an adhesion primer, with a shellac-based coat where knots bleed through, but it is hard to undo, so decide room by room which wood stays natural. Cutting in along beams and ceiling boards takes far more hand time than a flat ceiling, and the estimate should show it as its own line.",
+    "In older houses with plaster, cracks need mesh tape bedded in a hardening joint compound, rather than a skim of filler, or they return after the first heating season. No building permit is involved in painting a room. For town offices and other services in town, see our [Lincoln page](/service-areas/lincoln)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can dark wood paneling be painted?",
+   "a": "Yes. Degrease it, scuff it, put on an adhesion primer and, where knots or tannins show, a shellac-based sealer. Decide about filling the grooves before priming."
+  },
+  {
+   "q": "Which sheen goes where?",
+   "a": "Ceilings look right in a dead flat finish. Walls in living rooms take matte or a low eggshell; trim, doors and steamy bathroom walls hold up better in satin or a harder semi-gloss."
+  },
+  {
+   "q": "Does a rental unit need anything different?",
+   "a": "The painting is the same, but the lead rules apply to paid work on a pre-1978 unit whoever lives there, and tenants need notice of the schedule."
+  }
+ ],
+ "sources": "Census ACS 2020-24 tenure and year built (B25003, B25035); state lead rule for interior work.",
+ "derived": {"43": "100-57"}
+}

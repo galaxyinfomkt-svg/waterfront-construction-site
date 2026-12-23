@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "lincoln",
+ "meta": "Bathroom remodeling in Lincoln, MA: freeze-safe supply lines, fan ducts on flat-roofed houses, stacked baths in condo buildings and shower waterproofing.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Lincoln homes, 19 miles northeast of our Northborough office. What decides most of these jobs is out of sight: where the pipes run in a cold climate, where the fan air goes on a house with no attic, and whose ceiling sits under the shower. Fixtures and the general scope are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Pipes in outside walls",
+   "paragraphs": [
+    "The 1991 to 2020 normals put about 27 days a year in Lincoln that never climb above freezing, with 4 nights at zero or below. A supply line in an exterior wall, a common spot for a vanity under a window, can freeze on those nights. When the room is opened, move water lines to an interior wall where the layout allows, or keep the insulation on the cold side of the pipe and none between pipe and room.",
+    "Every bathroom fan in Massachusetts has to exhaust straight outside. On a flat-roofed modern house there is no attic to run a duct through, so the fan usually goes out a side wall through a hooded cap, or up through a roof curb that the roofer flashes. A duct ending in a ceiling cavity is a mold problem waiting for its first winter, so the estimate should show the route and where it ends."
+   ]
+  },
+  {
+   "heading": "Bathrooms stacked over neighbors",
+   "paragraphs": [
+    "Lincoln's housing count includes 354 homes in buildings of three or four units and 304 in buildings of five or more. In those, the bathroom usually shares a drain stack with the units above and below. Moving a toilet more than the flange allows, or relocating a shower drain, changes that shared piping and calls for a plumbing permit from a licensed plumber; the association will usually want to approve it as well, and the unit below may need to give access.",
+    "A leak in a condo bath lands in someone else's ceiling, which makes the waterproofing the most important line on the quote."
+   ]
+  },
+  {
+   "heading": "What goes under the tile",
+   "paragraphs": [
+    "Tile and grout are not waterproof. A shower needs a continuous membrane behind and under them, either sheet or liquid-applied, tied into a sloped pan and the drain flange, and the pan should be flood-tested for a full day before any tile is set. A curbless shower needs the floor framing lowered or a recessed pan, which older joists may not permit without reinforcement.",
+    "Retiling alone needs no building permit, but each receptacle in the room needs GFCI protection, and an old bathroom often has a single outlet on a shared circuit. Ask the electrician to price a dedicated circuit if there will be a heated floor or a towel warmer. The town's permit office is listed on our [Lincoln page](/service-areas/lincoln)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo record",
+  "text": "Our bathroom photos come from several remodels whose towns are not published: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower with a hinged glass panel and frameless glass throughout. They show finished rooms only, not the membrane under the tile, and none is in Lincoln."
+ },
+ "faqs": [
+  {
+   "q": "Tub or walk-in shower?",
+   "a": "A walk-in shower suits a small room and easier access; keeping one tub in the house helps a family with small children. If this is the only bathroom, keep that in mind before removing the tub."
+  },
+  {
+   "q": "Can the old cast-iron tub stay?",
+   "a": "A sound cast-iron tub can be reglazed and left in place while the walls and floor around it are redone, which avoids carrying a very heavy fixture out through finished rooms."
+  },
+  {
+   "q": "Does the fan need a humidity switch?",
+   "a": "It is not required everywhere, but a humidity sensor or timer keeps the fan running after the shower ends, which is when most of the moisture leaves the room."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals; Census ACS 2020-24 units in structure (B25024); state plumbing and electrical rules.",
+ "derived": {}
+}

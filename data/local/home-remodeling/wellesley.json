@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "wellesley",
+ "meta": "Whole-home remodeling in Wellesley, MA: 1,005 homes in larger buildings, two-families, moving walls, basements with egress, and the 1949 demolition review.",
+ "answer": "Most of Wellesley is single houses, but the Census also counts 1,005 homes in larger apartment and condominium buildings and a few hundred more in two- to four-unit buildings, and each type changes how a remodel is planned. Waterfront Construction reworks layouts in houses, condos and multi-family buildings here. What a whole-home project covers is laid out on our [whole-home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condos and small multi-family buildings",
+   "paragraphs": [
+    "Beside the single-family stock, the Census lists 210 homes in two-unit buildings, 199 in three- and four-unit buildings, 236 attached houses and 1,005 in buildings with five units or more. Inside a condominium, the deed that created the association and its bylaws define where your unit ends and common property begins. Party walls, risers and anything structural are normally the association's, so its written consent comes before the permit application.",
+    "In a two-family, a remodel of one unit touches the other through the floor and the shared systems. Sound control in the new floor, separate shutoffs and keeping the fire separation intact between units are part of the scope, and the second household needs to know the schedule for noise and water shutdowns."
+   ]
+  },
+  {
+   "heading": "Moving walls and reading the structure",
+   "paragraphs": [
+    "Changing a layout means knowing which walls carry load. In a center-hall colonial the bearing line often runs down the middle of the house, under the second-floor partitions, and opening the first floor means a beam in that line with posts that land on footings in the basement. A designer or engineer sizes the beam; the building permit follows from those drawings. A flush beam set up into the floor framing costs more than a dropped one and means opening more of the floor above.",
+    "Relocated pipes, gas lines and circuits are each filed by the Massachusetts-licensed plumber, gas fitter or electrician who installs them. In an older house, open walls are the time to retire old wiring and to insulate outside walls before new drywall goes on."
+   ]
+  },
+  {
+   "heading": "Basements and partial teardown",
+   "paragraphs": [
+    "Any bedroom planned for the basement must have a way out in a fire: IRC R310 calls for an escape window or exterior door sized so an adult can get through it. Deal with water before finishing: white mineral bloom on the foundation, stains on the slab, and the grading, gutters or perimeter drain that cause them.",
+    "Wellesley's demolition review, Article 46C, covers buildings from before the end of 1949. A remodel that removes enough of such a house to count as demolition under the bylaw can be delayed up to twelve months if the Historical Commission finds it preferably preserved. Ask early when a plan takes off a roof or several outside walls. Filing details are on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live in the house during a whole-home remodel?",
+   "a": "Often, if the work is phased by floor and the kitchen or a bath stays usable. Dust walls and a planned shutoff schedule make it workable."
+  },
+  {
+   "q": "Does a condo remodel need the association's approval?",
+   "a": "For anything beyond finishes inside the unit, usually yes. Read the governing documents and get consent in writing first."
+  },
+  {
+   "q": "Is an open plan always possible?",
+   "a": "Structurally, nearly always, with a beam. Cost depends on the beam type, the span and what runs through the wall."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); Wellesley Zoning Bylaw Art. 46C (search copy); IRC R310; MA trade permit rules.",
+ "derived": {}
+}

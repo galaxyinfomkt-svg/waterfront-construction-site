@@ -1,0 +1,59 @@
+{
+ "service": "_hub",
+ "town": "fitchburg",
+ "meta": "Fitchburg, MA home improvement, 20 miles northwest of our Northborough shop: 17,744 homes, 43% older than 1940, 31% in two- to four-unit buildings.",
+ "answer": "Fitchburg is a city roughly 20 miles northwest of Waterfront Construction's base on Bearfoot Road in Northborough. The company, founded in 2017 and run by its owner, Ernando Nunes, handles outside and inside work on Fitchburg houses and small multi-family buildings, and each estimate comes in writing, itemized, for free.",
+ "sections": [
+  {
+   "heading": "A city of older, shared buildings",
+   "paragraphs": [
+    "Of Fitchburg's 17,744 homes, 43% were built before 1940 and 79% before 1980; the median year of construction is 1950. Single-family houses are a minority, 42%. The Census places 2,314 homes in two-family buildings and 3,205 in buildings with three or four units, which together come to 31% of the housing and include the city's triple-deckers. A further 3,534 homes are in buildings of five units or more, and 1,126 are attached houses.",
+    "Owners live in 54% of homes, and the Census median value is $336,400. For a contractor that mix means planning around tenants, shared stairs and basements, and paint that likely contains lead. The pages for each service in Fitchburg take one of those conditions at a time: [re-siding](/services/siding/fitchburg), [replacement windows](/services/window-replacement/fitchburg), [entry and porch doors](/services/door-installation/fitchburg), [decks and porches](/services/decks/fitchburg), [house painting](/services/exterior-painting/fitchburg), [kitchen remodels](/services/kitchen-remodeling/fitchburg), [bath remodels](/services/bathroom-remodeling/fitchburg), [additions and ADUs](/services/home-additions/fitchburg), [layout changes](/services/home-remodeling/fitchburg) and [painting indoors](/services/interior-painting/fitchburg)."
+   ]
+  },
+  {
+   "heading": "Historic buildings and districts",
+   "paragraphs": [
+    "Fitchburg has 836 buildings and sites in the state's MACRIS inventory, the oldest dated to 1725. The nineteenth century dominates, with 493 entries, and the most recorded styles are Queen Anne and Greek Revival, followed by Colonial Revival, Victorian Eclectic, Italianate and Federal.",
+    "The National Register lists four Fitchburg districts: Academy Street Educational, Crocker Field, Monument Park and Moran Square. Only Monument Park is also a local historic district, created under M.G.L. c.40C. Inside it, work on an exterior that shows from a street or other public way goes to the district commission for approval before it starts; elsewhere, National Register listing alone does not review a private owner's project."
+   ]
+  },
+  {
+   "heading": "Climate, utilities and code",
+   "paragraphs": [
+    "The city centre stands at roughly 452 feet, 46 miles inland. Under the state building code its ground snow load is 60 psf and its design wind 115 mph. NOAA's normals for 1991 to 2020 show around 140 frost nights per year and 46 inches of rain and melted snow.",
+    "Unitil, under the name Fitchburg Gas and Electric, is both the gas and electric utility; there is no municipal light plant. Half of occupied homes heat with gas, about a quarter with oil and 18% with electricity. The city has been on the stretch energy code since January 1, 2017, and the state's November 2026 list does not show it on the specialized code."
+   ]
+  },
+  {
+   "heading": "Where Fitchburg permits are filed",
+   "paragraphs": [
+    "Building permits are handled by the Building & Zoning Department in City Hall, 718 Main Street, Suite 201B. According to the department's page, building, plumbing and gas permits can be filed and paid online in OpenGov, the method the city prefers, while paper applications are still accepted in person or by mail addressed to the Building Department at City Hall. An older city FAQ mentions ViewPermit instead, so check the current portal with the office.",
+    "Under state rules re-siding and window replacement need a building permit, painting does not, the building official decides on door replacements, and each plumbing, gas or electrical change carries its own permit pulled by the licensed tradesperson."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Closest photographed job",
+  "text": "No case study of ours is in Fitchburg yet. The closest one with photos is a deck built around an above-ground pool in Salem, NH, some 34 miles to the northeast, on a pressure-treated frame with steps to the house and down to the yard."
+ },
+ "faqs": [
+  {
+   "q": "What nearby towns does the company serve?",
+   "a": "Lunenburg about 4 miles east, Leominster about 5 southeast, Westminster about 6 southwest, Shirley about 8 east, Devens, Princeton and Sterling about 10, and Ayer about 11."
+  },
+  {
+   "q": "Does the state contractor registration cover work on a two-family?",
+   "a": "Massachusetts requires home improvement contractor registration for work on owner-occupied buildings of one to four units. Ours is #196540, valid through 2028."
+  },
+  {
+   "q": "What should I have ready for the first visit?",
+   "a": "The plot plan, any earlier permits for the building, a lead inspection report if one exists, and photos of the problem areas."
+  }
+ ],
+ "sources": "Data: ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); MACRIS; MassGIS; NOAA; 780 CMR; DOER; city Building & Zoning page via search-engine copy, 2026-12-23.",
+ "derived": {
+  "5519": "2314+3205"
+ }
+}

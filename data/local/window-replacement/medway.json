@@ -1,0 +1,44 @@
+{
+ "service": "window-replacement",
+ "town": "medway",
+ "meta": "Replacement windows in Medway, MA: glass chosen for oil or gas heat, insert or full-frame, lead-safe rules on pre-1978 houses, and the permit.",
+ "answer": "Medway is a town where more than half the houses predate 1980 and better than a third burn oil for heat, and those two facts decide which glass pays for itself and how old sash should come out. Window types and installation steps are explained on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Glass for a town split between gas and oil",
+   "paragraphs": [
+    "Of Medway's 4,744 occupied homes, 2,283 heat with utility gas (48%), 1,777 with fuel oil (37%) and 479 with electricity (10%), per the Census. Gas in town is supplied by Eversource. A household on oil pays for heat one delivery at a time, at a per-gallon price that moves with the market, so every bit of heat a window keeps indoors shows up as a smaller fill.",
+    "Compare units by the figures printed on their NFRC sticker rather than by a product name. U-factor measures how quickly heat escapes through the whole window, frame included, and a lower figure suits a cold-climate house. Solar heat gain coefficient measures how much sunshine gets through: a higher figure on south glass collects free warmth in winter, a lower one suits west windows that overheat a room on summer afternoons. Ask for both figures, window by window, in writing.",
+    "The joint between frame and wall matters as much as the glass. Low-expansion foam or backer rod and sealant around the unit, plus a sill that sheds water outward, is what stops the draft people blame on the window itself. The federal 25C credit for efficient windows does not apply to anything installed after December 31, 2025, so leave it out of the budget."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame on a Medway house",
+   "paragraphs": [
+    "Census figures put 54% of Medway homes before 1980. For a home built before 1978, Massachusetts treats replacing even one window as lead-safe work under 454 CMR 22.00, whatever the size of the opening. Old sash and stop beads are the painted parts most likely to carry lead, and friction in the jamb grinds it into dust, so containment, plastic and cleanup belong in the written scope.",
+    "An insert sits inside the old frame. It keeps the interior casing and exterior trim, gives up a little glass, and relies on a sound, level sill underneath. Going full-frame means stripping back to the rough opening, which lets the new unit be flashed into the wall and lets rot in the sill or jack studs be repaired, at the cost of disturbing trim inside and siding or trim outside. On the older houses near the village, probe the sill with an awl before choosing: if it is soft, an insert only covers the problem.",
+    "Houses with weight-and-pulley sash have hollow pockets beside each window, and those pockets should be filled with insulation before the new unit goes in. Massachusetts requires a building permit for replacement windows; how Medway takes applications is on our [Medway page](/service-areas/medway)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in photos",
+  "text": "Our nearest documented window work is in Lynnfield, roughly 33 miles northeast of Medway, where black units, including three with arched tops, went into a new addition and into the wrapped upper floor of the original house. The photos cover that one house only."
+ },
+ "faqs": [
+  {
+   "q": "Is triple glazing worth it on an oil-heated house?",
+   "a": "Compare the U-factor of the double- and triple-pane versions of the same window and weigh the heavier sash. On a north wall in a house that burns oil the difference counts more than on a sunny south wall."
+  },
+  {
+   "q": "Can I keep my interior trim?",
+   "a": "With an insert, usually yes. With a full-frame replacement the casing often comes off and either goes back or is replaced, and the estimate should say which."
+  },
+  {
+   "q": "Does the lead rule apply to a single window?",
+   "a": "On a house from before 1978 it does. The state rule covers every window replacement, with no square-footage threshold."
+  }
+ ],
+ "sources": "Heating fuel and year built: American Community Survey 2020-2024 (B25040, B25034). Gas utility: MassGIS. Lead: 454 CMR 22.00. Credit: federal 25C."
+}

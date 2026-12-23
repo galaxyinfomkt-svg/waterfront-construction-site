@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "groton",
+ "meta": "Interior painting in Groton, MA: the 6 square foot lead limit per room, plaster cracks, glossy oil trim, and painting around a household.",
+ "answer": "Census figures put 36% of Groton's homes before 1980, and inside any of them dating from before 1978, a repaint that scrapes or sands past a small area in one room is lead work under Massachusetts rules. Waterfront Construction paints interior walls, ceilings and woodwork across Groton. Paint systems and prep steps live on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Counting square feet, room by room",
+   "paragraphs": [
+    "Indoors the line is 6 square feet of disturbed paint in a single room. It goes faster than people think: a sanded window stool, a scraped door casing and a patched ceiling crack in one bedroom can add up past it. Over the line, the room gets plastic over doors and floors, dust is controlled with wet methods or shrouded sanders, and someone verifies the cleanup before the room is used again.",
+    "A lead test, either an XRF reading or lab chips, removes the guessing. The estimate should say whether it assumes lead-safe work throughout or tests first and prices accordingly."
+   ]
+  },
+  {
+   "heading": "What the walls and trim need",
+   "paragraphs": [
+    "Woodwork in older houses was usually finished in alkyd enamel. Latex over glossy alkyd peels off with a fingernail, so the trim is deglossed and coated with a bonding primer first. Plaster cracks get raked open, taped where they keep moving, filled with a setting-type compound and primed; spackle in a live crack reappears by spring. Old water marks and pine knots bleed through latex unless sealed with a stain-blocking primer.",
+    "Houses from the 1980s and 1990s, the larger share in Groton, mostly have drywall. The common jobs there are popped screws, corner bead that has cracked at the ceiling, and builder flat paint that will not scrub. Moving to eggshell or satin on walls makes them washable; ceilings stay flat to hide joints.",
+    "Bathrooms and kitchens deserve a moisture-resistant finish, and the fan should work before the paint goes on, or the new ceiling will mildew in the first winter."
+   ]
+  },
+  {
+   "heading": "Working in a lived-in house",
+   "paragraphs": [
+    "Owners live in 89% of Groton's homes, so a painter is usually working around school schedules, pets and furniture. Ask for the room sequence, how furniture is shifted and protected, and how long each space stays out of use. No building permit is needed to paint. Town Hall details are on our [Groton page](/service-areas/groton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How long is a room out of action?",
+   "a": "For walls and ceilings in low-odour paint, often a day. A room under lead-safe setup stays closed until the cleanup is checked."
+  },
+  {
+   "q": "Do new ceilings need primer?",
+   "a": "Bare drywall and patches do, and water stains always need a stain blocker. A sound painted ceiling can take finish directly."
+  },
+  {
+   "q": "Which sheen goes where?",
+   "a": "Flat for ceilings, eggshell or satin for walls, semi-gloss for trim and doors that get handled."
+  }
+ ],
+ "sources": "Year built and owner occupancy: Census five-year tables B25034, B25003; lead: 454 CMR 22.00.",
+ "derived": {}
+}

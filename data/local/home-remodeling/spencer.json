@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "spencer",
+ "meta": "Remodeling whole homes in Spencer, MA: balloon-framed walls, two-family and larger buildings, basements around oil tanks and wood stoves. Free estimate.",
+ "answer": "Reworking a whole floor in Spencer often runs into walls older than modern code and neighbors on the other side of them: 29% of homes predate 1940, and 1,590 sit in two-family buildings or in buildings of five or more units. Waterfront Construction takes on full-house and floor-by-floor remodels in town; our [remodeling page](/services/home-remodeling) lays out the general process.",
+ "sections": [
+  {
+   "heading": "Balloon frames and open plans",
+   "paragraphs": [
+    "In a balloon-framed house, the wall studs rise in one piece from the sill to the rafters, and the cavities between them run open from basement to attic. Fire and cold air travel up those channels. When walls come open, solid blocking at each floor line closes them for little money. A remodel in an old Spencer house is a chance to fix the building as well as rearrange it.",
+    "Taking out a bearing wall to join rooms needs a beam sized by an engineer or code tables, posts carried down to footings, and a building permit. Wires, ducts and pipes in that wall are relocated by licensed electricians, plumbers and HVAC trades under their own permits, and the floors on either side seldom match in height or board direction."
+   ]
+  },
+  {
+   "heading": "Working next to other households",
+   "paragraphs": [
+    "The Census places 792 Spencer homes in two-family buildings and 798 in buildings with five or more units. Remodeling one unit can touch a shared drain stack, the stair, the wall between units or the ceiling of the apartment below. Fire separation between units must stay intact, sound control is worth adding while walls are open, and work hours have to suit the neighbors. Condominium bylaws decide what may change at all.",
+    "Converting a two-family into a single house, or the reverse, is first a zoning and code question. Ask the town before paying for plans."
+   ]
+  },
+  {
+   "heading": "Basements with a tank or a stove",
+   "paragraphs": [
+    "Oil heats 2,110 homes here and wood 113. Finishing a basement around an oil tank, a boiler or a wood stove means keeping service access and the required clearances to combustibles, and sometimes building a fire-rated room around equipment. Moisture control on the foundation walls comes before framing, and a dehumidifier plan with it.",
+    "A sleeping room below grade needs an emergency escape opening under IRC R310. Pre-1978 painted surfaces being demolished bring lead-safe rules. Filing details are on our [Spencer page](/service-areas/spencer)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we remodel one floor at a time and stay in the house?",
+   "a": "Often, if a working bathroom and some kitchen stay available. Temporary dust walls and a separate crew entrance make it workable."
+  },
+  {
+   "q": "How can I tell if my house is balloon framed?",
+   "a": "Look up into an open wall from the basement: if you can see straight up the stud bay past the first floor, it is likely balloon framed."
+  },
+  {
+   "q": "Can a wood stove stay in a finished basement?",
+   "a": "Yes, with the manufacturer's clearances, a proper hearth and a chimney in good condition; ask the building office about a permit."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024, B25034, B25040); IRC R310; state trade permit rules; 454 CMR 22.00.",
+ "derived": {
+  "1590": "792+798"
+ }
+}

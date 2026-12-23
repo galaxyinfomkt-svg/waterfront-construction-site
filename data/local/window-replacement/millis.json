@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "millis",
+ "meta": "Window replacement in Millis, MA: glass choices for homes on gas or oil heat, insert vs full-frame, and lead rules before 1978. Free estimate.",
+ "answer": "In Millis, the Census finds 44% of occupied homes on natural gas and 39% on heating oil, and that split is the first thing to weigh when pricing new windows here. Fuel sets what each draft costs per season, and so which glass upgrade pays for itself. Waterfront Construction handles the replacement; product detail lives on our [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Fuel, glass and drafts",
+   "paragraphs": [
+    "Oil heat, used in 1,281 Millis homes, swings with delivery prices, so a leaky sash on an oil-heated house tends to cost more per winter than the same leak on gas. A low-e double-pane unit with argon fill is the usual baseline. Triple glazing adds weight and cost and pays back more slowly; it makes sense on a north wall or a large picture window more than everywhere.",
+    "Electric heat, at 12% of homes, changes the math again: resistance baseboard is the costliest way to heat a room, and a tight window does more there. Heat pumps are more forgiving. Ask for the U-factor and solar heat gain number of each unit on the estimate, not a brand tier.",
+    "Comfort is a separate payoff. A cold pane radiates chill to anyone sitting near it, so a living-room bay or a dining-room slider facing north is where better glass is felt first. Warm-edge spacers between the panes keep the bottom of the glass above the dew point longer, which means less condensation running onto a wood stool in January."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame",
+   "paragraphs": [
+    "An insert slides into the old frame after the sashes and stops come out. It keeps interior trim and siding untouched, which suits a sound wood frame that is square. Full-frame replacement removes everything down to the rough opening, which allows new flashing tape, a fresh sill pan and insulation in the gap around the unit. Where the sill is soft or the siding is coming off anyway, full-frame is the right call.",
+    "Older double-hungs often hide sash-weight pockets. Filling those cavities with insulation is part of a good insert job and should be listed."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Census data show 61% of Millis homes were built before 1980. In any home from before 1978, every window replacement falls under the state's lead-safe renovation rules, whatever the area disturbed: containment, misting, HEPA cleanup and a final check. That should appear on the estimate as its own line.",
+    "Under Massachusetts rules, swapping windows calls for a building permit, which the Millis office takes online; see our [Millis page](/service-areas/millis). Bedrooms need care: an insert narrows the frame, and on a small casement or double-hung the net clear opening can fall short of what a sleeping room has to provide for escape."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we documented",
+  "text": "On the Lynnfield exterior job, roughly 30 miles from Millis toward the northeast, black units with three arch-topped heads went into a freshly sheathed addition while the older second floor was wrapped and re-windowed. Every opening there was a full tear-out to the rough frame; no insert work appears in those photos."
+ },
+ "faqs": [
+  {
+   "q": "Insert or full-frame on a 1960s double-hung?",
+   "a": "Probe the sill and the bottom of the jambs. Firm wood and a square frame can take an insert; punky wood or a racked frame argues for full-frame."
+  },
+  {
+   "q": "The house predates 1978 but the windows were swapped later. Does the lead rule still apply?",
+   "a": "Yes. Coverage follows the year the house was built, so every opening is treated as lead work."
+  },
+  {
+   "q": "Can I still claim the federal window credit?",
+   "a": "Not for units placed in service after December 31, 2025, when 25C ended."
+  }
+ ],
+ "sources": "Census ACS 2020-24, tables B25040 and B25034; lead rule 454 CMR 22.00; IRS on 25C; town Building Inspection page via search copy, 2026-12-23.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "medway",
+ "meta": "Decks in Medway, MA: 137 frost nights a year and footing depth, 40 psf ground snow, ledger flashing, wetland and floodplain checks, the permit.",
+ "answer": "A Medway deck is judged by what sits under the boards: concrete the winter cannot jack upward, a connection to the house that stays dry, and framing that carries a full season of snow. Those parts are what this page covers for yards in town; railing styles and board materials live on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "137 frost nights and a post in the ground",
+   "paragraphs": [
+    "Climate normals for 1991 to 2020 at the town centre count 137 frost nights in an average year, with yearly totals between 120 and 159. Each of those nights freezes moisture in the upper soil into lenses of ice that press upward on any concrete shallow enough for the frozen layer to grip.",
+    "The damage shows slowly. A pier block on the lawn, or a tube footing poured short of frost depth, lifts a little each winter and drops back unevenly in spring, until the frame racks and the slider beside the ledger begins to bind.",
+    "Depth and bearing are the cure. Concrete has to reach below the frost line Medway's building official enforces and stand on undug, unfilled soil. Ask the bid to list each footing with its depth and width, and to show posts on a standoff base so end grain stays out of puddles. On a lot with high groundwater or ledge, helical steel piles are the usual alternative; the installer should record the torque reading or load test for each one."
+   ]
+  },
+  {
+   "heading": "Snow on the frame, water at the house wall",
+   "paragraphs": [
+    "Table 301.2(2) gives Medway a ground snow load of 40 psf. That is only the open-yard figure. A deck beneath an eave or a roof valley collects what slides off, so joists and beams under a drip line deserve their own calculation. A hot tub is a concentrated load of water no snow table covers, and it needs its own footings.",
+    "Attached decks hang from a ledger fastened into the house's rim, and ledgers fail two ways: the fasteners pull out, or water trapped behind the board rots the rim until the fasteners hold nothing. Done properly, the cladding comes off where the ledger lands, a self-adhered membrane goes onto the sheathing, metal flashing caps the board and tucks behind the siding above, and fastening follows a printed schedule of through-bolts or rated structural screws. Where the wall is brick, stone veneer or a cantilevered floor, a freestanding frame with its own beam and posts is often the better design.",
+    "Guards, stair geometry and the handrail get the inspector's first look. Ask how each guard post is blocked to the framing; a post held by two lags flexes under a leaning adult."
+   ]
+  },
+  {
+   "heading": "Wetlands, floodplain and filing",
+   "paragraphs": [
+    "Massachusetts requires a building permit for an attached deck, and Medway takes it through the town's online portal; the office is on our [Medway town page](/service-areas/medway). Walk the yard for brooks, ponds and soggy corners before design. Work within 100 feet of a wetland may need the Conservation Commission's sign-off under 310 CMR 10.02 before digging, often the slower of the two approvals. Medway also publishes a floodplain permit application, so compare a low lot with the flood map before footing locations are fixed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "Deck work on video",
+  "text": "One of our documented decks is filmed in a 52-second walk-around: treated rails and balusters, white lattice closing off the space beneath, gray treads with white risers, gray siding behind. The town of that job is not published, so the video shows our deck carpentry, not a Medway footing or permit."
+ },
+ "faqs": [
+  {
+   "q": "Can a new deck reuse my old footings?",
+   "a": "Only after one is exposed and measured. Old footings are often shallow, narrow or in the wrong place for a new beam line, and digging one up costs far less than rebuilding a frame that heaves."
+  },
+  {
+   "q": "Do composite boards change the framing?",
+   "a": "Many composite and PVC boards call for tighter joist spacing than wood, and diagonal layouts tighten it further. The board maker's installation guide sets the number, so the framing plan should name the product first."
+  },
+  {
+   "q": "What if the yard slopes away from the house?",
+   "a": "A tall side means longer posts, bracing and a guard on every open edge, plus a stair with more risers that must stay even. Height also raises footing loads, so the slope belongs on the drawing from the first sketch."
+  }
+ ],
+ "sources": "Frost nights: PRISM grid via NOAA RCC-ACIS, 1991-2020 normals. Snow: 780 CMR, Table 301.2(2). Wetlands: 310 CMR 10.02. Town permit page read 2026-12-23."
+}

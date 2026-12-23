@@ -1,0 +1,54 @@
+{
+ "service": "home-additions",
+ "town": "dover",
+ "meta": "Home additions in Dover, MA: stretch energy code since 2017, drifting snow where roofs meet, plot plans, septic review for a bedroom, the ADU size cap.",
+ "answer": "Since January 1, 2017, Dover has built to the Massachusetts stretch energy code, which asks more insulation and tighter air sealing of new rooms than the base code does. For an addition, that settles the wall section, the window order and the heating plan before a framing crew is booked. Waterfront Construction takes on additions in Dover; how a project runs from design to final inspection is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What the stretch code asks of new rooms",
+   "paragraphs": [
+    "Under the stretch code, the energy side of the drawings gets checked along with the structure. Find out early which route the designer uses to show compliance, whether the town will want a blower-door result or an energy rater's report, and who books the tester. Those answers fix the stud depth, the insulation and the glass spec, and they cost less settled on paper.",
+    "Oil heats 71% of Dover homes, and running a fresh zone off an aging boiler to the far end of the house can mean long pipe runs through cold framing. A heat pump serving only the addition is the option worth seeing priced next to the boiler extension."
+   ]
+  },
+  {
+   "heading": "Snow where two roofs meet",
+   "paragraphs": [
+    "The state code table gives Dover a flat-roof snow load of 35 psf. When a one-story wing sits against a taller wall, wind strips snow off the high roof and piles it deepest on the low one right at the joint, so the framing near the wall is sized for the drift. The valley where a new gable ties into the old roof collects snow the same way. Ask for a framing plan that marks the drift zone and the header over any wide opening cut through the old outside wall."
+   ]
+  },
+  {
+   "heading": "Lot lines, septic and an accessory apartment",
+   "paragraphs": [
+    "Before design goes far, look up the parcel's zoning district and have a surveyor draw a certified plot plan; setbacks and lot coverage decide where the footprint can go and how large it can grow. On a private septic system, a new bedroom brings the Board of Health in: it checks the system's design flow under the state's Title 5 rules, and a system sized for fewer bedrooms may need an upgrade before the building permit is issued.",
+    "State law now lets a single-family lot carry one accessory apartment without a special permit, capped at 900 sq ft or half the floor area of the main house, whichever is less, under the rule in effect since February 2, 2025. The building permit and the septic review still apply to it."
+   ]
+  },
+  {
+   "heading": "Joining an older frame",
+   "paragraphs": [
+    "Newer houses are scarce in Dover: 6% date from the 2000s, 11% from the 2010s and 1% from 2020 on. An addition here nearly always meets a frame decades older, and the two seldom agree. Old floors may sit higher or lower than the new subfloor, old rafters may be cut steeper than stock trusses, and clapboard exposure and corner boards have to be copied or set apart on purpose. The drawings should detail the joint at floor, wall and roof, and where the new weather barrier laps over the old sheathing. Filing with the town is described on our [Dover page](/service-areas/dover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Porch framing four miles northeast",
+  "text": "On the Needham job, just over the line to the northeast, we put a roofed porch on the front of a two-story colonial. The photos follow the dig beside the old foundation, the new concrete below grade, then posts and roof framing against a wall already in house wrap. It is useful for seeing how new framing ties into an existing facade. It is an open porch, so it shows nothing about insulation or heat."
+ },
+ "faqs": [
+  {
+   "q": "Is building over the garage simpler than building out?",
+   "a": "It skips new footings and keeps the footprint, so setbacks matter less, but garage walls and their footing were not designed for a second story. An engineer has to confirm they can take it."
+  },
+  {
+   "q": "Does a small bump-out fall under the stretch code?",
+   "a": "New heated space is covered. How the town wants compliance shown for a small one is a question for the Building Department."
+  },
+  {
+   "q": "Does an accessory apartment need its own entrance or kitchen?",
+   "a": "The state rule sets the size cap. Layout requirements are for the town's zoning and building officials; ask them before drawings start."
+  }
+ ],
+ "sources": "Mass. DOER stretch code adoption list; 780 CMR Table 301.2(2); Census ACS 2020-24 (B25034, B25040); 310 CMR 15.000 (Title 5); state ADU rule."
+}

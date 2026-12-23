@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "dover",
+ "meta": "Kitchen remodeling in Dover, MA: gas lines reach few homes, propane is common, and a house from around 1970 has its own surprises. Free written estimate.",
+ "answer": "Only 161 Dover homes heat with utility gas, against 181 on bottled propane. On a street without a main, cooking with a flame takes a propane tank and its own supply line instead of a utility hookup. That choice belongs in the plan before the cabinets are drawn. Waterfront Construction remodels kitchens in Dover; what the job covers is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas, propane or induction",
+   "paragraphs": [
+    "Eversource holds the gas franchise in town, but by the Census heating figures only 8% of occupied homes use utility gas and 9% use propane. Ask the utility whether a main runs past the house before planning around one. A street without a main leaves two routes for a cook who wants a flame. A propane range needs its own orifice kit, a line run by a gas fitter holding a Massachusetts license and a permit for that work, plus a tank placed where a delivery truck can reach it and the code distances from openings are kept.",
+    "Induction avoids all of that but asks for a dedicated heavy circuit sized to the cooktop, and older electrical panels sometimes have no room left. Ask the estimate to say which route it assumes and to list the gas or electrical permit that goes with it."
+   ]
+  },
+  {
+   "heading": "A kitchen from around 1970",
+   "paragraphs": [
+    "The median Dover house was built in 1970 by the Census estimate, with 27% of homes from the 1960s. A kitchen that age, if never redone, may have a soffit over the upper cabinets that hides ductwork or a plumbing vent, two-wire circuits without ground, galvanized supply pipe, and a floor built up in layers of vinyl over plywood. Vinyl tile and sheet goods of that era, and the black mastic under them, sometimes contained asbestos and should be tested before anyone scrapes it.",
+    "None of that shows until the room is open, so the estimate should name what is assumed behind the walls and how a change is priced. Layout matters as well: moving the sink across the room means new drain slope and venting, while keeping it on the same wall saves plumbing work and often leaves more money for cabinets."
+   ]
+  },
+  {
+   "heading": "What needs a permit",
+   "paragraphs": [
+    "Swapping cabinets, counters and surfaces in place is not building-permit work. Removing a wall or altering framing is. Relocating the sink or a gas line is filed by the licensed plumber or gas fitter doing it, and new circuits by the electrician. Dover takes building and trade applications online; see our [Dover page](/service-areas/dover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A Mansfield kitchen, finished",
+  "text": "Our Mansfield remodel, 15 miles south, is photographed complete: painted shaker doors, an island in dark veined stone that drops to the floor at its ends, glass pendants and a tiled backsplash. It shows the result, not the wiring or plumbing behind it, and it is not a Dover house."
+ },
+ "faqs": [
+  {
+   "q": "Can the range hood exhaust through a side wall?",
+   "a": "Usually, if the range sits on an exterior wall. The duct should end outdoors, never in the attic or a soffit."
+  },
+  {
+   "q": "Is a propane tank allowed close to the house?",
+   "a": "Placement rules depend on tank size and nearby openings. The gas supplier and fitter set that location."
+  },
+  {
+   "q": "Should the old floor come up?",
+   "a": "Often, to keep the new floor level with other rooms. Test old vinyl and mastic for asbestos first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25035, B25034); MassGIS utility layers; MA trade permit rules."
+}

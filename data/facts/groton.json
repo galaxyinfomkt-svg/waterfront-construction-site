@@ -295,6 +295,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Groton Building Department, Town Hall, 173 Main Street, Groton, MA 01450. Most building permits are filed online through the town's OpenGov portal (grotonma.portal.opengov.com), covering submission with documents, approval, payment, inspections and final sign-off; a kiosk computer in the department serves applicants without internet access. Inspections are scheduled by phone at (978) 448-1109. The department's FAQ says permits for new houses, decks and additions can take a couple of weeks because they are approved by all town departments.",
+  "permitSource": "https://www.grotonma.gov/government/departments/building-department/building-permits/ ; https://www.grotonma.gov/government/departments/building-department/building-department-faqs/ (both read directly, 2026-12-23)",
+  "historicDistrictRule": "Groton's Historic Districts Commission holds a hearing before a change of paint or stain colour on a building, its trim, doors or details inside the town's local historic districts; repainting in the existing colour needs no hearing, and exterior changes not visible from a public street, way or park need no approval. Applicants bring paint chips with the Certificate of Appropriateness application.",
+  "historicDistrictSource": "https://portal.grotonma.gov/storage/Historic_Districts_Commission/HDC_General_Letter.pdf ; https://www.grotonma.gov/government/boards-and-committees/historic-districts-commission/ (PDF did not render for a direct read; text taken from the search-engine copy, read 2026-12-23)",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -311,6 +318,7 @@
   "07",
   "10",
   "11",
+  "12",
   "13",
   "14",
   "17",
@@ -341,6 +349,7 @@
   "144",
   "148",
   "166",
+  "173",
   "196",
   "223",
   "260",
@@ -348,9 +357,12 @@
   "304",
   "332",
   "386",
+  "448",
   "591",
   "780",
   "912",
+  "978",
+  "1109",
   "1660",
   "1982",
   "1988",
@@ -362,6 +374,7 @@
   "3049",
   "3705",
   "3818",
+  "01450",
   "25003",
   "25024",
   "25034",

@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "medway",
+ "meta": "Interior painting in Medway, MA: plaster repair in pre-1960 houses, drywall prep, the 6 square foot lead rule per room, painting around owners and tenants.",
+ "answer": "Interior painting in Medway covers walls, ceilings and trim in houses that range from plaster-walled village homes to drywall subdivisions. The surface underneath decides the prep, and in a home from before 1978 the state lead rule decides how that prep is done. What goes into an interior paint job in general is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster walls or drywall",
+   "paragraphs": [
+    "By Census estimates, 32% of Medway's homes were built before 1960, the years when plaster was still a usual wall finish, so some walls in those houses are likely plaster over lath. Old plaster fails in ways that need different repairs. Cracks running along the lath lines, sections that bulge and move when pressed, and fine map cracking across a whole ceiling each call for their own fix: plaster washers or injected adhesive to reattach loose areas, mesh and setting compound for running cracks, a skim coat where the surface is crazed. Paint rolled over a loose patch only outlines it.",
+    "The later houses that make up much of the town have drywall, and their work list is different: nail pops, lifted tape seams, dents from furniture, and flat ceiling paint gone chalky. Ceilings in rooms with a wood stove, a fireplace or heavy cooking usually carry a film that needs washing and a stain-blocking primer before a water-based finish will grip and cover evenly.",
+    "Trim decides most of the hours. Old woodwork with many coats needs sanding of drips and edges, and joints between casing and wall get caulk before the final coat, not after."
+   ]
+  },
+  {
+   "heading": "Lead rule room by room",
+   "paragraphs": [
+    "In a home built before 1978, the state draws the line at 6 square feet of disturbed painted surface per room for paid work. Above it, sanding, scraping or cutting old paint is done lead-safe under 454 CMR 22.00: the room closed off with plastic, registers covered, dust kept down while working, and a cleanup that is checked before the plastic comes down. Windows and doors concentrate old paint at the surfaces that rub, so trim often holds most of a room's lead risk.",
+    "Ask the painter to state, room by room, whether the work crosses that line and what the setup will be. A test kit or a paint chip sent to a lab settles whether lead is present; until then, older coatings should be treated as if it is."
+   ]
+  },
+  {
+   "heading": "Owners at home and rentals between tenants",
+   "paragraphs": [
+    "By the Census, 86% of Medway's homes are lived in by their owners, which leaves about 14% rented. In an occupied house the schedule is built around the people in it: furniture pulled to the centre of the room and covered, one floor done at a time, bedrooms finished early so they can be slept in that night.",
+    "Between tenants, a rental is a different job: empty rooms, a short window, and finishes picked so they can be touched up later. Ask for the product line, sheen and colour code of every room on the final invoice, so the next touch-up matches. Painting needs no building permit under 780 CMR, so the written scope and the lead setup are the paperwork that count. More about the town is on our [Medway page](/service-areas/medway)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "Removing it is better, since paint can soften the paste and lift the seams. When paper is stuck tight and stripping would damage old plaster, a sealer coat can hold it, but that call is made after a test patch."
+  },
+  {
+   "q": "Flat, eggshell or satin?",
+   "a": "Flat hides wall flaws, which helps on old plaster. Eggshell and satin wipe clean better in halls, kitchens and children's rooms, and trim usually takes semi-gloss."
+  },
+  {
+   "q": "Do you have interior painting photos from Medway?",
+   "a": "No. None of our published case studies is an interior paint job, here or elsewhere, so the scope comes from a walk through your rooms with each one written up."
+  }
+ ],
+ "sources": "Year built and tenure: American Community Survey 2020-2024 (B25034, B25003). Lead: 454 CMR 22.00. Permits: 780 CMR.",
+ "derived": {
+  "14": "100-86"
+ }
+}

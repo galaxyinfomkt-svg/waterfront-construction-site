@@ -1,0 +1,52 @@
+{
+ "service": "home-additions",
+ "town": "spencer",
+ "meta": "Additions in Spencer, MA: building on hilly, stony lots, roofs for heavy snow loads, stretch-code walls since 2019, septic and the ADU law. Free estimate.",
+ "answer": "An addition in Spencer is usually built on high, uneven ground: the town center sits near 864 feet, the state code assigns 50 psf of ground snow, and the town has followed the stretch energy code since July 1, 2019. Foundation, roof framing and wall assembly all follow from those three facts. Our general approach to new space is on the [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Starting below grade",
+   "paragraphs": [
+    "Most of the cost surprises in an addition come out of the hole. On a sloping lot the downhill side of a foundation stands taller than the uphill side, which can turn a crawlspace into a walkout lower level almost by accident. Buried boulders and ledge are a familiar story in central Massachusetts hill towns; a test pit dug before the price is fixed tells whether the footing can be poured as drawn, must step down the slope, or needs rock removal.",
+    "Wherever the new foundation meets the old one, the joint needs damp-proofing and a drain path so groundwater that runs downhill along the house does not pond against it. Footings go below frost depth like any other in town."
+   ]
+  },
+  {
+   "heading": "Roof and wall for this climate",
+   "paragraphs": [
+    "The design values are 50 psf on the ground and 35 psf for a flat roof. When a low wing butts into a two-story wall, wind piles snow into the corner and the upper roof sheds onto it, so the lower roof framing is engineered for a drift heavier than the plain number. Ice-and-water membrane runs up the wall behind step flashing at that seam.",
+    "Stretch-code requirements push insulation and airtightness well past what the original house has, with a blower-door test closing out the job. In practice that means thicker walls or foam board outside the sheathing, taped panel seams, and a ventilation plan for the tighter rooms. Only 5% of homes in town date from 2010 on, so expect the old house next door to the new room to be the drafty partner; the drawings should detail how the two are sealed together."
+   ]
+  },
+  {
+   "heading": "Permit, septic and second units",
+   "paragraphs": [
+    "Zoning setbacks decide how close to each property line the wing may come, and the building permit application typically includes a plot plan showing them. If the lot uses a septic system, a bedroom added to the house is reviewed by the Board of Health under Title 5, which can require a larger system. Find out from the town whether the street has sewer before design money is spent.",
+    "A 2025 state law, effective February 2, permits one accessory dwelling unit by right in single-family zones, no larger than 900 square feet or half the principal home, whichever is less. That covers zoning only; building code and septic limits are unchanged. For the town office, see our [Spencer page](/service-areas/spencer)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "What our addition photos show",
+  "text": "The Needham porch, about 39 miles east, runs from digging along the house to a new concrete foundation and the framing of posts and roof on a two-story colonial. In Lynnfield, a much larger two-story wing appears in green ZIP System sheathing, some of it filmed in snow."
+ },
+ "faqs": [
+  {
+   "q": "Can my oil boiler heat the new room?",
+   "a": "Sometimes, if it has spare capacity and a zone can be added. A tight stretch-code room is often easier to heat with its own ductless heat pump."
+  },
+  {
+   "q": "What does a plot plan show?",
+   "a": "The lot lines, the existing house and the proposed addition with distances to each line, so the building office can confirm setbacks."
+  },
+  {
+   "q": "Does an in-law apartment need a special permit?",
+   "a": "Not for one unit up to the state size cap in a single-family zone since February 2, 2025, though building and septic rules still apply."
+  }
+ ],
+ "sources": "USGS elevation; 780 CMR 10th ed., Table 301.2(2); DOER stretch-code list; ACS 2020-24 year built; Title 5, 310 CMR 15.000; state ADU statute.",
+ "derived": {
+  "5": "4+1"
+ }
+}

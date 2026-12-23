@@ -290,6 +290,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Dover Building Department, Town House, 5 Springdale Avenue (first floor), Dover. Building, wiring, plumbing and gas permits are submitted online through the town's OpenGov portal (doverma.portal.opengov.com). The department reviews plans to build, alter or demolish structures for compliance with the town zoning bylaw and the state building, plumbing, gas and electrical codes.",
+  "permitSource": "https://doverma.gov/420/Building-Department ; https://doverma.gov/Directory.aspx?did=9 ; https://doverma.gov/179/Filing-Permits (town site refused automated reading on 2026-12-23, connection refused; read through the search-engine copy)",
+  "checked": "2026-12-23",
+  "notConfirmed": "A demolition bylaw giving the Historical Commission an advisory role on demolition permits for significant buildings is listed on ecode360 (adopted ATM 5-6-1996, Art. 23); its age threshold and delay length were not read (ecode360 refused, 403). Not used."
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -338,7 +344,11 @@
   "160",
   "161",
   "170",
+  "179",
   "181",
+  "360",
+  "403",
+  "420",
   "780",
   "1367",
   "1685",
@@ -346,6 +356,7 @@
   "1917",
   "1970",
   "1991",
+  "1996",
   "1998",
   "2017",
   "2020",

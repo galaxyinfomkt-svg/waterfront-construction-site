@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "weston",
+ "meta": "Bathroom remodeling in Weston, MA: baths in houses from before 1960, old drain lines, shower waterproofing, outdoor-vented fans and GFCI power.",
+ "answer": "In Weston 45% of homes were finished before 1960, and the town's typical house dates to 1964, so many bathrooms there were planned around cast-iron waste lines and plaster walls. Waterfront Construction rebuilds bathrooms for Weston owners; finishes, glass and fixtures are discussed on the [bathroom remodeling service page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Below the floor of an older bath",
+   "paragraphs": [
+    "Under a midcentury tile floor there is usually a cast-iron stack, a heavy bend under the toilet that in older houses may be lead, and threaded steel lines feeding the tub and lavatory. Vertical cast iron often outlives the house; horizontal runs rust thin along their bottoms. With the floor already open, scoping the drain with a camera is a small cost compared with breaking new tile to reach a leak.",
+    "Shifting the toilet, tub or vanity drain is plumbing-permit work for a Massachusetts-licensed plumber. A new toilet location can land on a joist, so ask the estimate how the pipe will be routed and whether any joist gets doubled to stiffen the floor under heavy tile or stone."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Older showers were often set in thick mortar beds that tolerated small leaks. A modern shower depends on a continuous waterproof layer, a sheet membrane set in thinset or a brushed-on liquid over cement board or foam panels, carried from the pan up every wall, lapped at seams and corners and wrapped over the curb. Niches and benches are weak points unless the membrane is folded into them in one piece.",
+    "For a step-free entry the subfloor has to be dropped or the joists ripped down so the floor can slope to a linear or center drain, a decision made at design. Ask which waterproofing system is specified and whether the pan gets a flood test for a day before tile is set."
+   ]
+  },
+  {
+   "heading": "Ventilation, outlets and heat",
+   "paragraphs": [
+    "Code requires the fan duct to end outside, not in the attic or a soffit, and every receptacle in the room on GFCI protection. A humidity-sensing switch runs the fan after a shower without anyone remembering to.",
+    "Where the house heats with hot water through baseboard or cast-iron radiators, check before a new tub or vanity wall closes in that no supply pipe ends up buried where it cannot be serviced and that the room still has a heat source when the radiator moves. Housing counts by decade for the town are on the [Weston service-area page](/service-areas/weston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom work in our photo record",
+  "text": "Our bathroom photographs gather several Massachusetts projects whose towns are not published. They include tiled walk-in showers, two corner showers with angled glass, a tub-shower closed by a hinged glass panel and frameless glass in each room. They show completed finishes; they do not show the drains, framing or membranes behind them."
+ },
+ "faqs": [
+  {
+   "q": "Can a narrow bath fit a walk-in shower instead of the tub?",
+   "a": "Often, when the drain can be moved under the new shower and the floor can be sloped. A fixed glass panel avoids a door swing in a tight room."
+  },
+  {
+   "q": "My fan works. Why replace it?",
+   "a": "If its duct stops in the attic or at a soffit, damp air is wetting the framing. The duct has to run to an outside termination."
+  },
+  {
+   "q": "Do I need a permit to replace tile only?",
+   "a": "Not a building permit. Drain, wiring or wall changes bring in the relevant permits."
+  }
+ ],
+ "sources": "Age of housing: ACS 2020-24 tables B25034 and B25035."
+}

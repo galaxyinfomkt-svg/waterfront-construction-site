@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "medway",
+ "meta": "Kitchen remodels in Medway, MA: plaster and open framing in pre-1940 houses, bearing walls in postwar homes, gas or electric cooking, trade permits.",
+ "answer": "Kitchen remodeling in Medway starts with the age of the house, because a kitchen in a pre-war village home, one in a postwar ranch and one in a late-century colonial open up into three different jobs. Cabinets and counters are what people see; the trades behind the walls are where the budget goes. Layout and cabinetry choices are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Three ages of kitchen in one town",
+   "paragraphs": [
+    "Census estimates place 19% of Medway's housing before 1940, with 11% more from the 1950s and 10% from the 1960s. Together that is about two in five houses in town, all built before the dishwasher, the microwave and the island were standard.",
+    "The pre-1940 kitchen tends to come with plaster keyed into wood lath, framing that may run unbroken from sill to rafters, and a patchwork of wiring added by several owners. Opening those walls means dust control for old plaster, fire blocking at each floor line where the bays are open, and a decision about any knob-and-tube that turns up. Price that last item as an allowance before demolition, since nobody sees it until the plaster is off.",
+    "Postwar houses are tidier but tighter. A closed kitchen with one window over the sink was the norm, and the partition people want removed often carries ceiling joists at mid-span. Taking it out calls for a beam sized from span tables or by an engineer, posts carried down to new footings in the basement, and a building permit. Original wiring of that era was a few shared circuits; a kitchen today calls for dedicated runs to the dishwasher, disposal, microwave and range, plus the countertop circuits the electrical code requires."
+   ]
+  },
+  {
+   "heading": "Choosing the cooktop by what the house burns",
+   "paragraphs": [
+    "Close to half of Medway's occupied homes heat with utility gas from Eversource. If gas already reaches the basement for the boiler or furnace, a gas range is a branch line up to the kitchen, sized, permitted and installed by a licensed gas fitter. An oil-heated house often has no gas service at all, and bringing one in is a separate utility project, so the practical choice there is an electric range or induction. In both cases the electrician should check the panel's capacity before the appliance is ordered.",
+    "Any cooktop needs a hood ducted outdoors, with a duct as large as the hood's outlet, a backdraft damper at the cap, and no termination in an attic or soffit. Large hoods can depressurize a tight house and pull exhaust back down a boiler flue, so makeup air should be raised at the design stage."
+   ]
+  },
+  {
+   "heading": "Permits by trade",
+   "paragraphs": [
+    "New cabinets, a counter swap, tile and flooring need no building permit; a removed or relocated wall does. Relocating the sink falls under a licensed plumber's permit, the gas branch under a gas fitter's, and new circuits under an electrician's, all filed in Medway through one online system described on our [Medway page](/service-areas/medway). In a home from before 1978, demolition that disturbs over 6 square feet of painted surface in the kitchen puts the job under the state lead rule, and the containment and cleanup should be spelled out on the estimate."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen nearby",
+  "text": "Twelve miles southeast of Medway, in Mansfield, we photographed a kitchen once it was done: white shaker doors, an island in dark veined stone that drops to the floor at its ends, a row of three glass pendants and gray tile behind the counters. The photos stop at the finish, so they say nothing about that house's walls or wiring."
+ },
+ "faqs": [
+  {
+   "q": "Will opening the kitchen to the dining room need a beam?",
+   "a": "If the wall holds up ceiling joists or a floor above, yes, and the beam needs posts and footings beneath it. A look in the attic or basement usually shows which way the joists run before anyone commits."
+  },
+  {
+   "q": "What lines should a kitchen bid break out?",
+   "a": "Demolition and disposal, cabinets, counters, each trade by name, patching of walls and floors, and an allowance for conditions found once the walls are open."
+  },
+  {
+   "q": "Is induction worth it in an oil-heated house?",
+   "a": "Induction needs its own heavy circuit and cookware a magnet sticks to. In a house without gas service it avoids bringing a gas line in, and the panel check decides whether it fits."
+  }
+ ],
+ "sources": "Year built and fuel: American Community Survey, 2020-2024 five-year (B25034, B25040). Gas utility: MassGIS. Lead: 454 CMR 22.00."
+}

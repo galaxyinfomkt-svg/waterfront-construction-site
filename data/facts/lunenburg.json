@@ -291,6 +291,15 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Lunenburg Building Department, Ritter Memorial Building, 960 Massachusetts Avenue. The department page lists building, electrical, plumbing and gas, sign, driveway and demolition permits as filed online, and says online submission is the most efficient way to request inspections. (A 2018 regional permitting guide gives the Ritter Building as 900 Mass Ave; the department's own page says 960.)",
+  "permitSource": "https://lunenburgma.gov/180/Building-Department ; https://lunenburgma.gov/416/Permitting-Handbook (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "demolitionDelay": "Town bylaw (Art. IX, s. 22): the Building Commissioner refers demolition applications to the Historical Commission; when the Commission finds a building significant, a 540-day delay runs from notification, with bi-monthly reports from the applicant, and the Commission may release the permit early in writing. The age threshold was not read.",
+  "demolitionSource": "https://ecode360.com/29819926 ; https://ecode360.com/29819937 (search-engine copy)",
+  "historicDistrictRule": "An Architectural Preservation District bylaw (adopted 5-2-2015 Annual Town Meeting, Art. 26) covers contributing properties in the Village District, with its own Architectural Preservation District Commission. Which exterior changes it reviews, and whether paint colour is included, was not read.",
+  "historicSource": "https://ecode360.com/30800372 ; https://lunenburgma.gov/203/Architectural-Preservation-District-Comm (search-engine copy)",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -311,7 +320,9 @@
   "18",
   "19",
   "20",
+  "22",
   "23",
+  "26",
   "30",
   "33",
   "34",
@@ -334,18 +345,27 @@
   "138",
   "141",
   "163",
+  "180",
+  "203",
   "299",
   "351",
+  "360",
   "411",
+  "416",
   "488",
   "525",
+  "540",
   "570",
   "780",
+  "900",
   "931",
+  "960",
   "1724",
   "1972",
   "1991",
   "2014",
+  "2015",
+  "2018",
   "2020",
   "2024",
   "2026",
@@ -359,6 +379,9 @@
   "25035",
   "25040",
   "301.2",
-  "463900"
+  "463900",
+  "29819926",
+  "29819937",
+  "30800372"
  ]
 }

@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "millville",
+ "meta": "Whole-home remodeling in Millville, MA: opening walls in balloon-frame houses, converting or combining two-family units, and basements with an oil tank.",
+ "answer": "Millville's 113 two-family homes and 80 homes in three- and four-unit buildings mean a layout change here can be as large as merging two units into one house or as contained as refitting each apartment. Waterfront Construction takes on whole-house remodels in Millville; our [home remodeling page](/services/home-remodeling) explains how the work is staged.",
+ "sections": [
+  {
+   "heading": "Combining or refitting units",
+   "paragraphs": [
+    "Turning a two-family back into a single house removes a kitchen, joins stairways and often reopens a wall or ceiling that was closed off when the building was divided. It also changes the building's legal use, so zoning and the Building Inspector have to agree before demolition. Going the other way, splitting a house into units or adding one, triggers fire separation between units, separate egress and often separate utilities.",
+    "Refitting units in a building that stays multi-family has its own limits. The wall or floor between apartments may be a fire separation that has to stay intact, and any new opening through it, for a duct or a pipe, needs a rated seal. Tenants need notice and a schedule for water and power shut-offs."
+   ]
+  },
+  {
+   "heading": "Moving walls in an old frame",
+   "paragraphs": [
+    "Pre-1940 interiors in town often sit in balloon frames with plaster on lath. A bearing wall there may carry floor joists that bear on a ribbon board let into the studs, so removing it is an engineering question: a beam sized for the load, posts carried down to a footing in the cellar, and a building permit with a framing plan. Open cavities in balloon framing also run from cellar to attic, so fire blocking goes in at floor lines whenever the walls are open.",
+    "Houses from the 1980s, 16% of the stock, may use trusses or engineered joists that cannot be notched or drilled freely. Check the manufacturer's rules before routing a new duct or drain."
+   ]
+  },
+  {
+   "heading": "Cellars with a tank and a boiler",
+   "paragraphs": [
+    "In an oil-heated house the cellar holds a tank and a boiler, and a finished room down there is planned around them: clear space on every side of the burner for service, an enclosure that still lets combustion air in, and a fill pipe and vent that stay reachable from the driveway for deliveries. An old steel tank near the end of its life is easier to swap before new walls box it in.",
+    "Old fieldstone or brick cellar walls often weep in spring. Fix the outside first, with gutters, downspout extensions and soil sloped away, then decide whether an interior drain and sump are needed before framing goes up. A cellar bedroom also needs an emergency escape opening that meets IRC R310, which on a stone foundation means careful cutting and a lined window well. Plumbing, gas and electrical work are filed by the licensed trades under their own permits. More on the town is on our [Millville page](/service-areas/millville)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a two-family be turned back into one house?",
+   "a": "Often, but it is a change of use. Check zoning and talk to the Building Inspector before removing the second kitchen or joining the stairs."
+  },
+  {
+   "q": "Which walls in an old house are safe to remove?",
+   "a": "Only an engineer or an experienced framer looking at the joists above can say. Walls under a joist splice or under a wall on the floor above usually carry load."
+  },
+  {
+   "q": "Do we need drawings for a remodel?",
+   "a": "A single beam can be handled with an engineer's calculation. A change in units, egress or several floors is easier to permit and price with full drawings."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024, Millville town (B25024, B25034, B25040); IRC R310; Millville zoning bylaw (ecode360, search-engine copy).",
+ "derived": {}
+}

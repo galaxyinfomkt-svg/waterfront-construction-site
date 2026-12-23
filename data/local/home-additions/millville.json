@@ -1,0 +1,52 @@
+{
+ "service": "home-additions",
+ "town": "millville",
+ "meta": "Home additions in Millville, MA: setbacks and septic first, heating new rooms off an oil boiler, accessory apartments, and tying into a pre-1940 frame.",
+ "answer": "An addition in Millville is usually built onto a house heated by oil, the dominant fuel in town, and how the new rooms get heat is a design decision to settle early. Lot lines and the septic system set the size before anything else. Waterfront Construction takes on additions in Millville; each stage from survey to finish are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What the lot allows",
+   "paragraphs": [
+    "Start with a certified plot plan. Millville's zoning bylaw sets the setbacks and dimensional limits, and its Building Inspector is the officer who enforces them, so the footprint has to fit before drawings go far. If it misses, the request goes to the Zoning Board of Appeals for relief.",
+    "If the house runs on a private septic system, each new bedroom goes before the Board of Health under the state's Title 5 rule, and the system's design flow may limit how many bedrooms the house can have. A den or office without a closet can still be treated as a bedroom, so ask the board how it counts rooms before naming them on the plans."
+   ]
+  },
+  {
+   "heading": "Heat and power for the new rooms",
+   "paragraphs": [
+    "With an oil boiler in the basement, there are three usual paths. Add a zone off the boiler, which works if the boiler has spare capacity and the pipe run is reasonable; install a ductless heat pump for the addition alone; or use the project to rethink heating for the whole house. A heat load calculation for the new space tells which option is sensible, and the electrical panel has to be checked before a heat pump is chosen.",
+    "An oil tank in the basement also affects where a new foundation can go. A tank against the wall being opened up may have to be moved, and the fill and vent pipes outside need clearance from the new walls."
+   ]
+  },
+  {
+   "heading": "Matching an older house",
+   "paragraphs": [
+    "Only about 18% of the town's homes were built since 2000. On an old balloon-framed house the floor heights, ceiling heights and roof pitch rarely match modern stock lumber, so the new framing is laid out to the old house, not the other way around. Match the floor level first, then the eave line, the clapboard exposure and the width of corner boards and window casings. A step at the doorway between old and new is the giveaway.",
+    "A state law in effect from February 2, 2025 lets an owner in a single-family zone add one accessory apartment without a special permit, sized at no more than 900 square feet or half the main house, whichever is less. The permit and the setbacks still apply. More about the town's housing is on our [Millville page](/service-areas/millville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing an addition through a winter",
+  "text": "Winter footage from a Lynnfield job, 45 miles northeast, catches the new walls rising in green ZIP panels over the old gray-sided first story while rafters and red roof panels close in the top. It records cold-weather framing; they do not show a Millville lot, its septic or its heating."
+ },
+ "faqs": [
+  {
+   "q": "Is it cheaper to build up than out?",
+   "a": "Building up avoids a new foundation, but the existing walls and footings must carry the extra floor, and on an old house that often needs reinforcement. An engineer's check answers it."
+  },
+  {
+   "q": "Could the new wing be rented out?",
+   "a": "The state rule covers building the accessory unit within the size cap. Whether and how it may be leased is a separate local question to put to the town."
+  },
+  {
+   "q": "What should I gather before the first meeting?",
+   "a": "The deed, the plot plan, the septic plan if there is one, earlier permits for the house and photos of the wall the addition will join."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024, Millville town (B25034, B25040); 310 CMR 15.000; Millville zoning bylaw (ecode360, search-engine copy).",
+ "derived": {
+  "18": "16+2+0"
+ }
+}

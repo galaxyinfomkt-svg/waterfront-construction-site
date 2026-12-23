@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "weston",
+ "meta": "Interior painting in Weston, MA: lead rules room by room in pre-1978 houses, plaster and old trim, sheen choices, and painting while you live there.",
+ "answer": "About 65% of Weston's houses were standing before 1980, so a large share have paint layers that predate the federal lead paint ban of 1978. Waterfront Construction paints interiors in Weston, from ceilings to stair rails; products and preparation steps are explained on the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "When a room crosses the lead threshold",
+   "paragraphs": [
+    "Massachusetts treats paid work in a pre-1978 home as lead-regulated once more than 6 square feet of painted surface is disturbed in one room. That line is easy to pass: easing a sticking door, scraping a window stool and cutting out loose plaster around a light can do it before lunch. Past it, the room is closed off with sheeting, the floor protected, dust collected with HEPA equipment and the cleaning verified by the certified renovator in charge.",
+    "Testing the paint before the scope is priced is the inexpensive step. It lets the estimate reflect what is on the walls instead of changing once scraping starts."
+   ]
+  },
+  {
+   "heading": "Plaster, oil trim and finish",
+   "paragraphs": [
+    "Houses from before the war were plastered on wood lath. A crack that follows the lath lines needs mesh tape or a bonding base coat before finish, and plaster that has come loose from the lath has to be screwed back with plaster washers, or the patch reopens with the next heating season. Woodwork with decades of oil enamel takes a bonding primer before any waterborne topcoat; skip it and the new paint lifts in strips.",
+    "Pick sheen by surface: flat on ceilings to hide waves, a low-luster finish on walls, satin or semi-gloss on doors, casings and rails. Baths and kitchens want a product rated for moisture. Color samples belong on two walls of the actual room, looked at in morning and evening light, before a gallon is mixed."
+   ]
+  },
+  {
+   "heading": "Painting around the people who live there",
+   "paragraphs": [
+    "Weston's homes are 88% owner-occupied, so interior work is normally scheduled around a household rather than an empty house. Sequence the rooms, keep a bathroom and the kitchen path usable, and agree beforehand on furniture moving, floor covering and how children and pets stay out of any lead-regulated room.",
+    "In the roughly 12% of homes that are rented, the landlord gives the tenant notice and arranges entry before work begins. Other figures about the town's housing appear on the [Weston service-area page](/service-areas/weston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay in the house while rooms are painted?",
+   "a": "Usually, if rooms go one after another. During lead-regulated work, children and anyone pregnant stay out of that room until the cleanup is verified."
+  },
+  {
+   "q": "Why do old water stains come back through new ceiling paint?",
+   "a": "Water-soluble stains bleed through latex. A stain-blocking primer over the marks stops it."
+  },
+  {
+   "q": "How do I check whether trim is oil or latex?",
+   "a": "Rub a hidden spot with a rag wet with rubbing alcohol. Latex softens and comes off on the rag; oil does not and needs a bonding primer."
+  }
+ ],
+ "sources": "Age and tenure: ACS 2020-24 tables B25034 and B25003. Lead: 454 CMR 22.00.",
+ "derived": {
+  "12": "100-88"
+ }
+}

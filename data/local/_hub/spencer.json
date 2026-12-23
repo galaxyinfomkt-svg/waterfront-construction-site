@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "spencer",
+ "meta": "Spencer, MA home projects from our Northborough office: 5,695 homes, many pre-1940 or multi-family, and online permits at Town Hall. Free estimate.",
+ "answer": "Waterfront Construction serves Spencer from 44 Bearfoot Road in Northborough, about 19 miles to the east. Founded in 2017 and run by its owner, Ernando Nunes, the company handles exterior work, painting, kitchens, baths, additions and remodels, and every job starts with a free written estimate that breaks out each item.",
+ "sections": [
+  {
+   "heading": "What the housing looks like",
+   "paragraphs": [
+    "The American Community Survey counts 5,695 homes in Spencer. Detached houses are 3,345 of them and attached single-family units just 111. Multi-family buildings carry a large share: 792 homes are in two-family houses, 640 in three- and four-unit buildings and 798 in buildings of five units or more. Owners live in 63% of occupied homes, so a sizable part of the town's renovation decisions are made by landlords rather than by the people living in the rooms.",
+    "Spencer's housing is old. Fully 29% was built before 1940, and the median construction year is 1968. The 1940s added only 3%, the 1950s and 1960s 10% apiece, the 1970s 17% and the 1980s 11%. Since then the pace has been slow: 8% in the 1990s, 7% in the 2000s, 4% in the 2010s and 1% in the 2020s to date. Behind the walls of the older group, balloon framing, board sheathing, cast-iron drains and early wiring are all possible, and each service page for Spencer picks up the part that changes its work.",
+    "The survey's median value for owner-occupied homes is $382,000. Against a value like that, the scope of a project deserves a hard look, and an estimate split into separate lines lets an owner do the essential work now and leave the rest for later."
+   ]
+  },
+  {
+   "heading": "The nineteenth-century town",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory holds 386 Spencer entries. Twenty are dated before 1800, 291 to the 1800s and 42 to the years 1900 through the end of the 1940s, and the earliest date recorded is 1742. Italianate is the most frequent style (78), followed by Greek Revival (67), Victorian Eclectic (52), Queen Anne (37), Second Empire (17) and Colonial Revival (13).",
+    "Two National Register districts exist in town: East Main Street - Cherry Street, and Spencer Town Center. The state data show no local district under Chapter 40C, the kind that reviews exterior changes, so National Register status alone triggers no local design approval. We did not confirm whether a demolition delay bylaw applies; check with the town before tearing down an older building."
+   ]
+  },
+  {
+   "heading": "Permits, code values and utilities",
+   "paragraphs": [
+    "The Office of Development & Inspectional Services at Memorial Town Hall, 157 Main Street, issues building permits. Since June 1, 2023, building, wiring, plumbing and gas applications can be filed through the town's e-permitting portal after setting up an account; finished paper forms can also be emailed, mailed to 157 Main Street or dropped at Town Hall. The town's site turned away our automated reader on December 23, 2026, so we read those pages from a search engine's copy, and we did not confirm office hours.",
+    "Spencer's values in the state building code are 50 psf of ground snow, 35 psf for a flat roof and a 117 mph design wind. The stretch energy code has applied since July 1, 2019. National Grid provides electricity and gas; the town has no municipal light plant. The town center sits around 864 feet above sea level."
+   ]
+  },
+  {
+   "heading": "Neighboring towns and our photos",
+   "paragraphs": [
+    "Close by are East Brookfield, about 3 miles west; Leicester, about 4 miles east; North Brookfield and Rochdale, about 5; and Paxton, Cherry Valley and Brookfield, about 6. Charlton is about 8 miles south. All have pages of their own here.",
+    "No job documented on this site is in Spencer so far."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Nearest project with photos",
+  "text": "Needham, about 39 miles east, is the closest: a covered porch added to a two-story colonial, photographed from excavation and foundation work through post and roof framing. It is addition work only, and the service pages link the case study matching each trade."
+ },
+ "faqs": [
+  {
+   "q": "How far is Spencer from your office?",
+   "a": "About 19 miles in a straight line, with Spencer to the west of Northborough."
+  },
+  {
+   "q": "Does Spencer take permit applications online?",
+   "a": "Yes. Building, wiring, plumbing and gas permits have gone through the e-permitting portal since June 1, 2023."
+  },
+  {
+   "q": "Will a National Register district restrict changes to my house?",
+   "a": "Not by itself. Local design review comes from a Chapter 40C district, and the state data show none in Spencer."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024, B25034, B25035, B25003); MACRIS via MassGIS; 780 CMR; DOER list; MassGIS utilities; USGS; town pages read via search copy, 2026-12-23.",
+ "derived": {}
+}

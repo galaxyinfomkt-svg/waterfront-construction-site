@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "douglas",
+ "meta": "Home additions in Douglas, MA: setbacks on single-family lots, septic capacity for a new bedroom, the state ADU rule, and roofs sized for 40 psf snow.",
+ "answer": "Single-family houses make up 83% of the Douglas housing count, so new space here usually means building onto one house on its own lot. Waterfront Construction designs and builds additions in Douglas, from one room off the kitchen to a full second floor. How a project moves from drawing to final inspection is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Start with the plot plan",
+   "paragraphs": [
+    "Before anyone sketches rooms, draw the footprint on a plot plan or survey and measure it against the zoning setbacks to the front, side and rear lines and any cap on lot coverage. Inside those lines the project goes to the building department for its permit. Outside them it needs a variance, and a variance means a public hearing and waiting on the board's decision.",
+    "A house with its own septic system has a second gate. Title 5 (310 CMR 15.000) ties each system to a bedroom count, so plans that add a room usable as a bedroom go to the Board of Health, and a system approved for fewer may need an upgrade first. Pull the approved count from the health file before the design is fixed. A den, an office or a bigger kitchen avoids the question.",
+    "Massachusetts has allowed one accessory apartment by right in single-family zones since February 2, 2025, capped at the smaller of 900 square feet or half the main house's floor area. An apartment built as an addition still goes through the building permit and, on septic, the bedroom review."
+   ]
+  },
+  {
+   "heading": "Tying a new roof into an old one",
+   "paragraphs": [
+    "Douglas carries a 40 psf ground snow figure in the state code table. Where a lower addition roof butts into a taller wall, wind packs snow into a drift against that wall, far deeper than the open-roof average, and the rafters or trusses along that strip should be sized for it. Run ice barrier the full length of any valley where the two roofs meet.",
+    "A good match is mostly geometry: the same roof pitch, eave and rake overhangs that line up, siding courses carried through at the same exposure, window heads at one height, and floors inside that meet without a lip. When the old floor is out of level and the two cannot meet, design one deliberate step with a landing instead of letting a slope happen."
+   ]
+  },
+  {
+   "heading": "Weighing the cost against the house",
+   "paragraphs": [
+    "The Census puts the median owner-occupied home in Douglas at $470,600. An estimate split by phase (site and foundation, shell and roof, exterior finish, plumbing, heating and electrical, interior finish) lets you hold the addition up against that value and see which decision moves which line. Town permit contacts are on our [Douglas page](/service-areas/douglas)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing an addition in winter",
+  "text": "Shot in winter in Lynnfield, roughly 49 miles northeast, these clips follow an addition while it was being framed: green ZIP System sheathing on the new walls above a first floor clad in gray, with roof framing and red roof sheathing going on. They show the shell stage in cold weather, not a finished room or the permit side."
+ },
+ "faqs": [
+  {
+   "q": "Is going up cheaper than going out?",
+   "a": "It depends on what is already there. A second floor skips excavation, but the roof comes off and someone has to show the walls and footings can carry the new weight."
+  },
+  {
+   "q": "Is a sunroom treated as an addition?",
+   "a": "A heated room on a foundation is, for setbacks and the permit. An unheated three-season room still needs a permit."
+  },
+  {
+   "q": "Can the accessory apartment be rented?",
+   "a": "State law makes the unit itself allowed by right. Ask the town about leasing, parking and occupancy before signing anything with a tenant."
+  }
+ ],
+ "sources": "Building types (B25024) and home value: Census ACS 2020-24. Snow: 780 CMR Table 301.2(2). Septic: 310 CMR 15.000. ADU: state law in effect February 2, 2025.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "medfield",
+ "meta": "Kitchen remodeling in Medfield, MA: gas or oil at the house, what a 1970 kitchen hides in its soffits and floors, and which trade files which permit.",
+ "answer": "Utility gas heats 2,756 Medfield homes, so in most kitchens here a gas range is a short pipe run away, while the 1,207 oil-heated houses face a different choice. The median house was built around 1970, which tells you a lot about what sits behind the cabinets. Waterfront Construction remodels kitchens in town; our [kitchen remodeling page](/services/kitchen-remodeling) covers design and ordering.",
+ "sections": [
+  {
+   "heading": "Draw the plan, then count the trades",
+   "paragraphs": [
+    "Replacing cabinets, counters and flooring in place sits outside the building permit. Taking out or moving a wall does not, and a relocated sink, range or gas pipe brings a Massachusetts plumber or gas fitter who files under a license of their own. An induction cooktop, a wall oven or new lighting circuits add the electrician's permit. Sketch the new layout over the old one and circle everything that changes position; each circle is a trade on site and its own line in an itemized estimate.",
+    "An island sink needs a drain and a vent. Over an unfinished basement that is a few hours of pipe; over a finished ceiling, part of that ceiling comes down. A hood over the range on an outside wall vents straight out, but a hood over an island needs a duct path through the joists, and that route has to be known before the cabinet order is placed, since it may move a light or a beam pocket."
+   ]
+  },
+  {
+   "heading": "Oil-heated houses and a gas range",
+   "paragraphs": [
+    "In a house with an oil boiler and no gas meter, cooking with gas means either an outdoor propane cylinder set with clearances from doors and windows or an application to Eversource for a new service line. Both sit outside the remodel contract and run on their own calendars, so raise them at the first meeting. Some owners in that spot switch to induction instead, which shifts the question to whether the electrical panel has room for a heavy dedicated circuit."
+   ]
+  },
+  {
+   "heading": "Opening a kitchen from around 1970",
+   "paragraphs": [
+    "Cabinets of that age often hang under a boxed soffit. Cut an inspection hole early: a soffit hiding a duct or a drain stays or gets rerouted, and an empty one can come out so the new uppers run to the ceiling. Wiring from those years may mix original two-wire circuits with later additions, and supply lines can be galvanized steel or early thin-wall copper; both are cheaper to replace with the walls open.",
+    "Houses built before 1978 can carry lead paint on trim and plaster, and demolishing painted surfaces brings the state's lead-safe work rules into play. Sheet vinyl and vinyl floor tiles laid in those decades, with their black mastic, can contain asbestos; a lab test before tear-out decides whether the floor is covered over or removed by an abatement crew. Filing for permits in Medfield is done online, and the office is listed on our [Medfield page](/service-areas/medfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in Mansfield",
+  "text": "Twelve miles southeast in Mansfield, our photos record the completed room: white shaker doors, an island in a dark stone with a veined pattern that wraps down its side, three glass pendants above it and gray tile on the wall behind the counters. What the camera did not catch is the rough plumbing, wiring or permit work, so take it as a finish reference only."
+ },
+ "faqs": [
+  {
+   "q": "Can the family stay in the house during the work?",
+   "a": "Most do, with a temporary sink, a microwave and the refrigerator moved to another room, plus plastic dust walls and a zippered door between the kitchen and the rest of the house."
+  },
+  {
+   "q": "Gas or induction for the new range?",
+   "a": "Gas needs a fitter and an existing line or propane. Induction needs its own high-amperage circuit and spare panel capacity, so have the panel looked at before buying the cooktop."
+  },
+  {
+   "q": "Who files which permit?",
+   "a": "The general contractor files the building permit for wall and structure changes; the plumber, gas fitter and electrician each file their own for their part of the work."
+  }
+ ],
+ "sources": "ACS 5-year 2020-2024 (B25035, B25040); 454 CMR 22.00; MassGIS utility provider layers; town permit pages (search-engine copy).",
+ "derived": {}
+}

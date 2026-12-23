@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "medfield",
+ "meta": "Interior painting in Medfield, MA: lead rules above 6 square feet a room, plaster in 1800s houses, rentals, and painting around a family at home.",
+ "answer": "In a Medfield home built before 1978, disturbing more than 6 square feet of painted surface in a room during paid work brings in the state's lead-safe rules, and that is a small patch. Waterfront Construction takes on interior repainting in Medfield; our [interior painting page](/services/interior-painting) covers products and prep.",
+ "sections": [
+  {
+   "heading": "Measure before you scrape",
+   "paragraphs": [
+    "Six square feet is the casing around two doors, or the paint scraped from one window stool and apron. Plan the prep around that line. If the work will pass it, the room gets plastic on the floor, registers sealed, a HEPA vacuum and wet cleaning at the end. A test kit or an XRF reading tells which surfaces matter, and in older rooms the trim and windows are the usual suspects.",
+    "Keep a room-by-room list of where prep goes over the limit. A bedroom with sound walls and only a fresh coat planned can be painted normally, while the hall with chipped trim next to it needs the full setup."
+   ]
+  },
+  {
+   "heading": "Lath, early drywall and oil trim",
+   "paragraphs": [
+    "The state inventory dates 231 Medfield buildings to the 1800s, and houses of that age have plaster on wood lath, often with cracks following the lath lines. A crack that moves needs mesh tape and a setting compound; caulk will open again by the next heating season. Rooms from the 1960s and 1970s may have early drywall or a textured ceiling, and a popcorn ceiling should be tested for asbestos before anyone scrapes it.",
+    "Old trim is often oil-based, and latex will peel off it without a bonding primer. A rag with rubbing alcohol tells you which you have: latex softens, oil does not."
+   ]
+  },
+  {
+   "heading": "Rentals and occupied homes",
+   "paragraphs": [
+    "Owners occupy 86% of the town's homes, which leaves about 14% rented. A landlord painting a pre-1978 unit faces the same per-room threshold, and state lead law adds duties when a child under six lives there. With a family at home, paint one floor at a time, keep children and pets out of rooms being prepped, and pick a low-VOC product for the rooms people sleep in. Between tenants, an empty unit is the easiest moment for lead-safe prep, since nobody has to be moved out of the rooms. Painting needs no building permit; other local rules are on our [Medfield page](/service-areas/medfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat or eggshell on walls?",
+   "a": "Flat hides plaster flaws; eggshell scrubs better. A common split is flat on ceilings and eggshell in halls, kitchens and baths."
+  },
+  {
+   "q": "What order do the surfaces go in?",
+   "a": "Top down: ceiling first, walls second, trim and doors last, so any spatter falls on a surface still waiting for its coat."
+  },
+  {
+   "q": "How do I choose a white?",
+   "a": "Paint large samples on two walls and look at them in morning and evening light. North light makes a warm white look gray."
+  }
+ ],
+ "sources": "454 CMR 22.00; Census ACS 2020-24 (B25003); MACRIS via MassGIS.",
+ "derived": {
+  "14": "100-86"
+ }
+}

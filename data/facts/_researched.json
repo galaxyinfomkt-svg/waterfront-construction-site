@@ -506,5 +506,106 @@
   "soilRule": "Before digging, consult the DEC and read the Devens Soil Management Policy, call Dig Safe, and in the Grant Road housing area read the DEC brochure on the area's former military use.",
   "soilSource": "https://www.devensec.com/development/FREQUENTLY_ASKED_QUESTIONS_2016.pdf (read 2026-12-23)",
   "checked": "2026-12-23"
+ },
+ "medway": {
+  "permitOffice": "Medway Building Department, Town of Medway, 155 Village Street, Medway, MA 02053, phone (508) 533-3253. Building, gas, plumbing, wiring (electrical) and sheet metal (mechanical) permit applications are filed online through the town's Citizenserve permit and inspection portal. Office hours: Monday 8:00am-5:30pm, Tuesday-Thursday 8:00am-4:30pm, Friday 8:00am-12:00pm.",
+  "permitSource": "https://medwayma.gov/departments/building-department (read 2026-12-23); town address from the medwayma.gov site footer",
+  "localRule": "The Building Department page links to the Zoning Bylaw and Map, a Medway ADU Zoning Bylaw, a Floodplain Permit Application and the Zoning Board of Appeals. A demolition bylaw (Article XVII, Structure Demolition, Medway Historical Commission) exists in a 2022 modification draft, but whether and how it applies was not confirmed.",
+  "checked": "2026-12-23"
+ },
+ "millis": {
+  "permitOffice": "Millis Building Department (Building Inspection), Veterans Memorial Building, 900 Main Street, Room 129 on the main floor. Building, plumbing/gas and electrical permit applications are filed online through PermitEyes. Building inspections are booked through the office; electrical inspections are requested through PermitEyes. The town page advises checking with the Building Department before starting a project.",
+  "permitSource": "https://www.millisma.gov/building-inspection (town site returned 404 to automated fetch on 2026-12-23; read through the search-engine copy) ; https://cmsarchive.civicplus.com/Millis%20MA/millisma_planningmin/PBMinutes2-10-15.pdf (Veterans Memorial Building, 900 Main St.)",
+  "historicDistrictRule": "No local historic district (M.G.L. c.40C) in the MHC/MassGIS layer; Millis Center Historic District is a National Register district only. Demolition delay bylaw not researched.",
+  "checked": "2026-12-23"
+ },
+ "douglas": {
+  "permitOffice": "Douglas Building Department, 29 Depot Street, Douglas, MA 01516, phone (508) 476-4000 ext. 251. The department issues building permits for new construction and alterations under the Massachusetts State Building Code and handles electrical, plumbing, gas and sheet metal permits; permit fees can be paid online through the town website. The department notes that a building permit is required for any swimming pool.",
+  "permitSource": "https://douglas-ma.gov/350/Building-Department ; https://douglas-ma.gov/directory.aspx?did=7 (town site refused a direct read; text taken from the search-engine copy, read 2026-12-23)",
+  "wetlandsRule": "The Douglas Conservation Commission directs wetlands filings to the state DEP first, then to the town by email.",
+  "wetlandsSource": "https://douglas-ma.gov/287/Permit-Application-Forms (search-engine copy, read 2026-12-23)",
+  "checked": "2026-12-23"
+ },
+ "lincoln": {
+  "permitOffice": "Town of Lincoln Building Department, Town Offices, 16 Lincoln Road, Lincoln, MA 01773. It issues permits and schedules inspections for building, plumbing, gas fitting and wiring work in town, and also enforces the zoning bylaws. A town document says the department adopted a permitting system that lets the public apply for and track permits online; the portal address was not confirmed.",
+  "permitSource": "https://lincolntown.org/index.aspx?nid=242 ; https://lincolntown.org/m/faq?cat=36 ; https://lincolntown.org/1328/Forms-and-Applications (search engine copies; lincolntown.org refused the connection on 2026-12-23)",
+  "historicDistrictRule": "The Historic District Commission administers the town's Historic District By-law, adopted under M.G.L. Chapter 40C on March 28, 1981: exterior alterations to structures visible from a public way, and demolitions, inside the town's historic districts (the town FAQ says four) need its review and a Certificate of Appropriateness, on a separate application from the building permit. Whether paint colour is reviewed was not confirmed.",
+  "historicSource": "https://lincolntown.org/m/faq?cat=36 ; https://lincolntown.org/index.aspx?NID=141 (search engine copies, 2026-12-23)",
+  "demolitionRule": "Outside the historic districts the Lincoln Historical Commission administers the Demolition Delay By-law and a Neighborhood Conservation District By-law; a demolition permit application filed with the Building Department is reviewed by the Historical Commission under the Demolition Delay By-law. Delay length and age threshold not read.",
+  "demolitionSource": "https://lincolntown.org/m/faq?cat=36 ; General By-Laws through the March 25, 2023 Town Meeting, https://lincolntown.org/DocumentCenter/View/85251 (search engine copies, 2026-12-23)",
+  "wetlandsRule": "The Lincoln Wetlands Protection By-law (General By-laws Article XVIII, revision adopted March 24, 2007) gives more protection than the state act; on top of the state's 100-foot buffer zone it created an Upland Buffer Zone Resource Area, and the Conservation Commission has Buffer Zone Regulations (2017).",
+  "wetlandsSource": "https://lincolntown.org/DocumentCenter/View/78714/Residents-Guide-to-the-Wetlands-Permitting-Process_Lincoln_2021 ; https://lincolntown.org/DocumentCenter/View/105119/Conservation-Memo-to-PB-re-Wetland-and-Watershed-Overlay-District-7-16-25 ; https://www.lincolntown.org/DocumentCenter/View/78733/Lincoln-Buffer-Zone-Regulations---Official (search engine copies, 2026-12-23)",
+  "checked": "2026-12-23",
+  "notConfirmed": "online portal address, office hours, demolition delay length and age threshold, whether paint colour is reviewed in the historic districts, exact upland buffer distances, sewer vs septic coverage"
+ },
+ "dover": {
+  "permitOffice": "Dover Building Department, Town House, 5 Springdale Avenue (first floor), Dover. Building, wiring, plumbing and gas permits are submitted online through the town's OpenGov portal (doverma.portal.opengov.com). The department reviews plans to build, alter or demolish structures for compliance with the town zoning bylaw and the state building, plumbing, gas and electrical codes.",
+  "permitSource": "https://doverma.gov/420/Building-Department ; https://doverma.gov/Directory.aspx?did=9 ; https://doverma.gov/179/Filing-Permits (town site refused automated reading on 2026-12-23, connection refused; read through the search-engine copy)",
+  "checked": "2026-12-23",
+  "notConfirmed": "A demolition bylaw giving the Historical Commission an advisory role on demolition permits for significant buildings is listed on ecode360 (adopted ATM 5-6-1996, Art. 23); its age threshold and delay length were not read (ecode360 refused, 403). Not used."
+ },
+ "oxford": {
+  "permitOffice": "Oxford Building Department, Town Hall, 325 Main Street, Oxford, MA 01540, phone (508) 987-6038 ext. 4. Applications are filed through the town's online permit portal; fillable building permit forms are on the town's Supplemental Forms page. Inspections are requested by phone with at least 24 hours' notice.",
+  "permitSource": "https://www.oxfordma.us/214/Building ; https://oxfordma.us/217/Supplemental-Forms (oxfordma.us refused the connection on 2026-12-23; read through the search engine copy)",
+  "feeRule": "The Building Department fee schedule in effect January 2026 lists siding, windows and doors, roofing and sheds as permit types, and says work started without a permit pays a double permit fee plus fines under the town by-law.",
+  "feeSource": "https://oxfordma.us/DocumentCenter/View/2659/Oxford-Building-Fee-Schedule---January-2026 (search engine copy, 2026-12-23)",
+  "wetlandsRule": "The Oxford Conservation Commission administers the state Wetlands Protection Act and the town's Stormwater Management By-Laws (Chapters 66 and 67). Local buffer distances not confirmed.",
+  "wetlandsSource": "https://oxfordma.us/275/Conservation-Commission (search engine copy, 2026-12-23)",
+  "historicDistrictRule": "No local historic district listed for Oxford in MACRIS; the Oxford Main Street Historic District is a National Register district, which by itself brings no local design review. The town has a Historical Commission (established 1970).",
+  "historicSource": "MassGIS MHC inventory layer (measured block); https://www.oxfordma.us/DocumentCenter/View/2407/Oxford-Historic-Timeline-8-1-25-PDF (search engine copy)",
+  "checked": "2026-12-23",
+  "notConfirmed": "Name of the online permit portal; whether a demolition delay bylaw exists; local wetland buffer distances; which streets have town sewer."
+ },
+ "medfield": {
+  "checked": "2026-12-23",
+  "permitOffice": "Medfield Building Department, Town House, 459 Main Street, Medfield, MA 02052. Building, sheet metal, electrical, plumbing and gas permits can be filed through the town online permitting system (OpenGov); paper applications are still accepted during department hours, and plans must be submitted in both paper and electronic copies. A building permit expires after 6 months of inactivity; extensions may be requested under 780 CMR 105.5.",
+  "permitSource": "https://www.town.medfield.net/2217/Building-Department ; https://www.town.medfield.net/m/faq?cat=22 (search-engine copies, 2026-12-23; site refused the connection)",
+  "demolitionDelay": "The Medfield Historical Commission administers a demolition delay bylaw, adopted 1994, reviewing demolition, partial demolition or removal of a building or structure built in whole or part more than fifty years ago. Town meeting extended the delay to 18 months in 2013; the commission imposed an 18-month delay on a house in 2023.",
+  "demolitionSource": "https://town.medfield.net/1834/Historical-Commission (search copy, 2026-12-23); https://cs.umb.edu/masshistpres/2013-May/007533.html ; Patch, historical commission decision on 13 South Street",
+  "historicDistrictRule": "Historic District Commission established by town meeting in 1989 (bylaw adopted 4-25-1989); changes to exterior architectural features in the districts, including demolition, require its review.",
+  "historicSource": "https://ecode360.com/27373770 (search-engine summary, 2026-12-23)",
+  "notConfirmed": "Department phone (two numbers appear: 508-906-3005 and 508-359-8505) and hours; whether paint color is exempt from district review; the exact current bylaw wording."
+ },
+ "wellesley": {
+  "permitOffice": "Wellesley Building Department, 888 Worcester Street, Suite 160, Wellesley, MA 02482 (not at Town Hall). The town permit guide says many permits are available online through ViewPoint Cloud (wellesleyma.viewpointcloud.com); an older department FAQ says applicants had to visit the office to apply and pay, so current practice should be confirmed with the department.",
+  "permitSource": "https://wellesleyma.gov/Directory.aspx?DID=7 ; https://www.wellesleyma.gov/165/Permit-Guide ; https://wellesleyma.gov/161/Building (search engine copies; wellesleyma.gov refused the connection on 2026-12-23)",
+  "demolitionDelay": "Zoning Bylaw Article 46C, Historic Preservation Demolition Review (Town Meeting 2017): covers houses built before December 31, 1949; if the Historical Commission finds the building preferably preserved, a delay of twelve months applies before a demolition permit can be issued. An owner may ask the Commission for a waiver after the determination.",
+  "demolitionSource": "https://wellesleyma.gov/270/Demolition-Review-Bylaw-Information ; https://www.wellesleyma.gov/DocumentCenter/View/7432/Article-46C---Historic-Preservation-Demolition-Review-PDF ; https://theswellesleyreport.com/2017/04/new-wellesley-bylaw-could-make-town-less-of-a-teardown-target (search engine copies; check current text)",
+  "historicDistrictRule": "Cottage Street Historic District, designated 1980. The Wellesley Historic District Commission reviews applications for alterations to exterior architectural features of the 65 properties in that district and of five single-building historic districts. Whether paint colour is reviewed was not confirmed.",
+  "historicSource": "https://wellesleyma.gov/388/Historic-District-Commission ; https://www.wellesleyma.gov/754/Historic-Districts (search engine copies)",
+  "wetlandsRule": "Wellesley Wetlands Protection Bylaw (Article 44), administered by the Wetlands Protection Committee: altering land, water or vegetation in or within 100 feet of wetlands, and within 200 feet of perennial streams, needs the Committee's permit.",
+  "wetlandsSource": "https://wellesleyma.gov/623/Wetland-Protection-Laws ; https://www.wellesleyma.gov/DocumentCenter/View/459/Article-44---Wetlands-Protection-PDF (search engine copies)",
+  "sewer": "The town says Wellesley is part of the MWRA wastewater system; sewage goes to the Deer Island treatment plant. Which individual streets still use on-lot septic was not confirmed.",
+  "sewerSource": "https://www.wellesleyma.gov/538/Water-Sewer (search engine copy)",
+  "checked": "2026-12-23",
+  "notConfirmed": "whether every building application is filed online, paint colour review in the Cottage Street district, zoning setbacks, which homes are on septic"
+ },
+ "lunenburg": {
+  "permitOffice": "Lunenburg Building Department, Ritter Memorial Building, 960 Massachusetts Avenue. The department page lists building, electrical, plumbing and gas, sign, driveway and demolition permits as filed online, and says online submission is the most efficient way to request inspections. (A 2018 regional permitting guide gives the Ritter Building as 900 Mass Ave; the department's own page says 960.)",
+  "permitSource": "https://lunenburgma.gov/180/Building-Department ; https://lunenburgma.gov/416/Permitting-Handbook (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "demolitionDelay": "Town bylaw (Art. IX, s. 22): the Building Commissioner refers demolition applications to the Historical Commission; when the Commission finds a building significant, a 540-day delay runs from notification, with bi-monthly reports from the applicant, and the Commission may release the permit early in writing. The age threshold was not read.",
+  "demolitionSource": "https://ecode360.com/29819926 ; https://ecode360.com/29819937 (search-engine copy)",
+  "historicDistrictRule": "An Architectural Preservation District bylaw (adopted 5-2-2015 Annual Town Meeting, Art. 26) covers contributing properties in the Village District, with its own Architectural Preservation District Commission. Which exterior changes it reviews, and whether paint colour is included, was not read.",
+  "historicSource": "https://ecode360.com/30800372 ; https://lunenburgma.gov/203/Architectural-Preservation-District-Comm (search-engine copy)",
+  "checked": "2026-12-23"
+ },
+ "fitchburg": {
+  "permitOffice": "Fitchburg Building & Zoning Department, City Hall, 718 Main Street, Suite 201B. The department page says building, plumbing and gas permits may be applied for and paid through the OpenGov permitting software, the city's preferred method, and that paper applications are still accepted, including by mail to City Hall, ATTN Building Department. (An older city FAQ names ViewPermit for online building applications.)",
+  "permitSource": "https://fitchburgma.gov/197/Building-Zoning ; https://fitchburgma.gov/directory.aspx?did=11 ; https://fitchburgma.gov/m/FAQ (city site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "checked": "2026-12-23"
+ },
+ "groton": {
+  "permitOffice": "Groton Building Department, Town Hall, 173 Main Street, Groton, MA 01450. Most building permits are filed online through the town's OpenGov portal (grotonma.portal.opengov.com), covering submission with documents, approval, payment, inspections and final sign-off; a kiosk computer in the department serves applicants without internet access. Inspections are scheduled by phone at (978) 448-1109. The department's FAQ says permits for new houses, decks and additions can take a couple of weeks because they are approved by all town departments.",
+  "permitSource": "https://www.grotonma.gov/government/departments/building-department/building-permits/ ; https://www.grotonma.gov/government/departments/building-department/building-department-faqs/ (both read directly, 2026-12-23)",
+  "historicDistrictRule": "Groton's Historic Districts Commission holds a hearing before a change of paint or stain colour on a building, its trim, doors or details inside the town's local historic districts; repainting in the existing colour needs no hearing, and exterior changes not visible from a public street, way or park need no approval. Applicants bring paint chips with the Certificate of Appropriateness application.",
+  "historicDistrictSource": "https://portal.grotonma.gov/storage/Historic_Districts_Commission/HDC_General_Letter.pdf ; https://www.grotonma.gov/government/boards-and-committees/historic-districts-commission/ (PDF did not render for a direct read; text taken from the search-engine copy, read 2026-12-23)",
+  "checked": "2026-12-23"
+ },
+ "spencer": {
+  "permitOffice": "Office of Development & Inspectional Services, Memorial Town Hall, 157 Main Street, Spencer. Building, wiring, plumbing and gas permits are filed through the town e-permitting portal (live since June 1, 2023; new users create an account first); completed paper applications can also be emailed, mailed to 157 Main Street or dropped off at Town Hall.",
+  "permitSource": "https://www.spencerma.gov/node/982 ; https://www.spencerma.gov/node/35391 ; https://www.spencerma.gov/node/28141 ; https://www.spencerma.gov/print/11 (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "East Main Street - Cherry Street and Spencer Town Center are National Register districts; the MHC data list no local historic district (M.G.L. c.40C) in Spencer, so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-23",
+  "notConfirmed": "Office hours, the name of the building commissioner, and the terms of any demolition delay bylaw (the town posts a demolition permit form, terms not read)."
  }
 }

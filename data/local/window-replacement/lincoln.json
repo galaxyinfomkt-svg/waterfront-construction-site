@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "lincoln",
+ "meta": "Window replacement in Lincoln, MA: insert or full-frame, glass picked for gas, oil or electric heat, and the lead rule for homes built before 1978.",
+ "answer": "Waterfront Construction replaces windows in Lincoln homes, 19 miles from our base in Northborough. Two Census figures steer most of the choices in this town: how the house is heated and roughly when it was built. The general options are on our [windows page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Three heating fuels, three reasons to pick glass",
+   "paragraphs": [
+    "Of the 2,693 occupied homes in Lincoln, 44% heat with utility gas, 27% with electricity and 24% with fuel oil. Each of those changes the arithmetic of new glass. On oil, or on electric baseboard, every unit of heat that leaks out costs more, so a lower U-factor and a warm-edge spacer pay back sooner. A house on a heat pump also gains from tight frames, because the system works more efficiently when it is not chasing drafts at the sash.",
+    "Ask for the U-factor and the solar heat gain coefficient of each unit on the quote, not only the series name. Large south-facing panes on a modern house may want a higher solar gain number than the north side does; one glass package for every opening is a choice, not a rule."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame",
+   "paragraphs": [
+    "In Lincoln, 64% of homes were built before 1980, and on those the existing frame decides the method. An insert sits inside the old jamb and leaves interior trim and plaster alone, but it gives up some glass area and only works when the frame and sill are sound and square. Full-frame replacement strips the opening to the rough framing, which lets the installer flash it properly and fill the empty weight pockets of an old double-hung with insulation.",
+    "Modern houses from the 1950s to the 1970s bring their own cases: fixed glass set straight into posts, sliders in aluminum tracks, or site-built window walls. Those openings rarely take a stock insert and usually need units made to measured sizes."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Every window replaced on a home built before 1978 falls under the state's lead-safe rules whatever the area involved, because cutting out old sash and stops releases painted dust. The census bins stop at 1980, so check the build year of your own house rather than the town figure.",
+    "A building permit is required for replacement windows in Massachusetts. If the house is in a local historic district, a visible change of window style or material goes to the commission first; the districts are listed on our [Lincoln page](/service-areas/lincoln)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photo record",
+  "text": "The window work we have photographed is on the Lynnfield addition and remodel, about 15 miles northeast: black units including three with arched tops, plus new windows in the rewrapped second floor of the original house. Those openings were in new or freshly wrapped walls, so the photos do not show an insert set into an old frame."
+ },
+ "faqs": [
+  {
+   "q": "Do all the windows have to be replaced at once?",
+   "a": "No. Grouping by elevation keeps the look consistent from the street, and the worst openings, often on the weather side, can go first."
+  },
+  {
+   "q": "Is it worth keeping old wood sash?",
+   "a": "Sound sash can be restored, weatherstripped and paired with a storm window. Ask for that option priced next to replacement."
+  },
+  {
+   "q": "Will the outside trim change?",
+   "a": "With full-frame work the exterior casing usually comes off and is rebuilt or replaced. With an insert it can often stay, either capped or repainted."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

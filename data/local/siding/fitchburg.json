@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "fitchburg",
+ "meta": "Siding in Fitchburg, MA: re-cladding two-family houses and triple-deckers, old layers under vinyl, 115 mph design wind, staging tall walls, lead rules.",
+ "answer": "Fitchburg has 5,519 homes in two-family and three- or four-unit buildings, close to a third of the city's housing, and those tall, narrow walls are where much of its re-siding work lands. Waterfront Construction re-clads houses in Fitchburg; materials and their tradeoffs are compared on the [siding service page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Three stories of wall",
+   "paragraphs": [
+    "A triple-decker or a stacked two-family presents a wall thirty feet or more high, often with porches running up one face and a flat or low-pitched roof on top. Re-siding it means staging or pump jacks on every side, protection for the porches below, and a plan for how tenants on each floor get in and out while the work moves around the building. Ask the estimate how access is handled and how long each elevation stays open.",
+    "These buildings tend to carry more than one generation of cladding. Original clapboard may sit under asbestos-cement shingles applied in the middle of the last century, and those under aluminum or vinyl added later. Asbestos-cement shingles are removed whole, wetted and bagged, not broken off, so a sample tested before the contract sets the method and the price."
+   ]
+  },
+  {
+   "heading": "What the wall hides",
+   "paragraphs": [
+    "With 43% of Fitchburg's homes built before 1940, many walls have board sheathing, no house wrap and empty stud cavities, or cavities filled through drilled holes decades ago. Once the old layers are off, the sheathing gets checked for rot at window corners, below porch ledgers and along the sill, where water has had the most years to work. A line in the contract on how rotten sheathing is priced, per sheet, avoids a dispute halfway up the wall.",
+    "Porch roofs that die into a sidewall need kick-out flashing, and each porch ledger behind the siding should be flashed when the cladding is open; it is the cheapest moment that work will ever have."
+   ]
+  },
+  {
+   "heading": "Wind, fasteners and material",
+   "paragraphs": [
+    "Fitchburg's design wind speed in the state code is 115 mph, and the top floor of a three-story building feels the most of it. Check the product's rating against that figure and follow its fastening schedule, which tightens near corners and at the top of tall walls.",
+    "Vinyl is light; insulated vinyl stiffens the face over wavy old sheathing. Fiber cement holds paint and resists fire spread along the wall better, but it is heavy to stage up three floors and its cutting dust has to be controlled. Cedar fits a single-family Victorian if the owner accepts repainting on a cycle.",
+    "Re-siding needs a building permit. On a pre-1978 building, disturbing more than 20 square feet of painted exterior brings in the lead-safe rules, with ground sheeting and containment around the whole work zone. City figures and the permit office are on the [Fitchburg service-area page](/service-areas/fitchburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding over a wrapped wall in Lynnfield",
+  "text": "Our Lynnfield exterior job, about 39 miles east of Fitchburg, shows the existing second floor wrapped and fitted with new windows before white siding was installed, next to a two-story addition sheathed in ZIP System panels. It shows the order of work on a single-family house, not a triple-decker."
+ },
+ "faqs": [
+  {
+   "q": "Can vinyl go right over the aluminum siding on my two-family?",
+   "a": "It is sometimes done, but it hides any rot and leaves the old layers for someone else. Ask for a price with full removal next to the overlay price."
+  },
+  {
+   "q": "Do tenants have to move out during re-siding?",
+   "a": "Usually not. They need notice, a safe path to their door and windows kept closed during lead-safe work on their side."
+  },
+  {
+   "q": "Are my old gray shingles asbestos?",
+   "a": "Hard, flat cement shingles from the middle of the last century often are. A lab test on a small piece answers it before removal is planned."
+  }
+ ],
+ "sources": "Building types and age: ACS 2020-24 (B25024, B25034). Wind: 780 CMR Table 301.2(2).",
+ "derived": {
+  "5519": "2314+3205"
+ }
+}

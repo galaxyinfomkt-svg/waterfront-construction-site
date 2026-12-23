@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "spencer",
+ "meta": "Window replacement in Spencer, MA: glass for homes on oil and electric heat, insert or full-frame in old frames, and lead rules. Free estimate.",
+ "answer": "Heating oil warms 41% of occupied Spencer homes and electricity 29%, the Census reports, against 19% on utility gas. With most of the town on the costlier fuels, a leaky window costs real money each winter, and better glass earns its price faster. Our replacement work in town follows that logic; product types are on our [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Glass for oil and electric heat",
+   "paragraphs": [
+    "In numbers, 2,110 households burn oil and 1,486 heat electrically. Resistance baseboard turns each kilowatt-hour into one unit of heat, which makes it the dearest way to warm a room in New England, and on those houses a low-emissivity, argon-filled double pane should be the floor. Triple panes add weight and price; they make sense on large glass facing north or into the prevailing winter wind.",
+    "When comparing bids, have each unit's U-factor and solar heat gain coefficient written down. A low-gain coating helps on hot south and west walls in summer but blocks welcome sun in January; on north-facing openings a higher-gain glass serves better."
+   ]
+  },
+  {
+   "heading": "Old frames and how they are replaced",
+   "paragraphs": [
+    "Spencer has a deep stock of old houses, 29% built before 1940, and their windows are often wood double-hungs hung on cords and weights, with broad interior casings. An insert unit fits inside the existing frame and leaves casing and siding alone; it works when the frame is solid and square. A full-frame job strips the opening to the studs, allowing fresh flashing, a pan under the sill and foam around the unit, and it is the choice when the sill is rotten or the frame racked.",
+    "The empty weight pockets beside each old frame are air channels into the wall. Insulating them belongs on the list of any insert job."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "In Spencer, 68% of homes were built before 1980. Where a house predates 1978, Massachusetts treats every window replacement as lead work no matter how little paint is disturbed: plastic containment, wet methods, HEPA vacuuming and a final check, which should appear on the estimate as its own line.",
+    "A building permit is required for replacement windows statewide, and Spencer accepts the application through its online portal; our [Spencer page](/service-areas/spencer) has the details. For a bedroom, confirm that the new sash still leaves an escape opening big enough for a sleeping room."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "Our Lynnfield case study, around 52 miles northeast, shows black windows, three of them arch-topped, set into a newly sheathed addition, and replacement units on the wrapped upper floor of the original house. Each was a complete opening, with no inserts into old frames."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace windows or the heating system first?",
+   "a": "Tightening the house first lets a new heating system be sized smaller. Windows are only one part; air sealing and attic insulation matter too."
+  },
+  {
+   "q": "Can I keep my old storm windows?",
+   "a": "Old aluminum storms can come off once new windows are in; on a historic house, keeping wood sashes with good storms is an alternative."
+  },
+  {
+   "q": "Can I still get a federal credit for new windows?",
+   "a": "No. The 25C credit stopped applying to windows placed in service after December 31, 2025."
+  }
+ ],
+ "sources": "ACS 2020-24, B25040 and B25034; 454 CMR 22.00; IRS guidance on 25C; Spencer permit pages via search copy.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "lunenburg",
+ "meta": "Home additions in Lunenburg, MA: setbacks, septic review for a new bedroom, the 900 sq ft ADU rule, the stretch energy code and roof framing for snow.",
+ "answer": "Before an addition in Lunenburg is drawn, three questions shape it: how close the zoning setbacks let you build, whether the house runs to a septic system or a sewer, and the stretch energy code the town adopted in 2014. Waterfront Construction adds rooms to Lunenburg houses, and the phases from foundation to finish are described on the [home additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What the lot will allow",
+   "paragraphs": [
+    "Front, side and rear setbacks, lot coverage and height limits come from the town's zoning bylaw, which we have not read for this page. Begin with a plot plan that shows the house and the lot lines; it tells you where new rooms can go before anyone pays for a design. An addition that would sit inside a setback needs relief from the zoning board, and that means a public hearing.",
+    "For a house on a private septic system, any added bedroom goes past the health board under Title 5 (310 CMR 15.000), since the tank and leach field are designed around the number of bedrooms. A sunroom or a bigger family room adds none. A home office with a closet and a door may be counted as one, so ask the board how it counts before the floor plan is fixed."
+   ]
+  },
+  {
+   "heading": "An accessory apartment by right",
+   "paragraphs": [
+    "State law, in force from February 2, 2025, lets the owner of a lot in a single-family zone add one accessory apartment by right, capped at 900 square feet or at half the floor area of the principal home when that is less. No special permit is involved, though the building permit and the setback lines still apply. For a parent moving in or a grown child coming home, it can be the most direct route to separate living space under one roof."
+   ]
+  },
+  {
+   "heading": "Snow on the new roof and the energy code",
+   "paragraphs": [
+    "Table 301.2(2) of the state code gives Lunenburg a ground snow load of 60 pounds per square foot and a flat-roof figure of 35. Where a new roof ties into the old one, it creates valleys and a lower roof that collects snow sliding off the upper one. The rafters or trusses in that zone are sized for the extra drift, and ice-barrier membrane goes into the valleys and along the eaves.",
+    "Under the stretch code, the new walls, roof and windows are held to its insulation and air-sealing requirements, which the inspector checks. Put the insulation details in the drawings so they are priced, not improvised on site. Heat is a separate question: the existing boiler or furnace may lack the capacity for the new rooms, and the estimate should say how they will be heated.",
+    "New space blends in when it copies the original slope of the roof, how far the eaves overhang, the reveal of each siding course and the shape of the windows. Where the work removes part of an older structure, the town's demolition delay bylaw can hold a permit for 540 days if the Historical Commission finds the building significant, so talk to the commission early. Town offices are on our [Lunenburg page](/service-areas/lunenburg)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition framed in winter",
+  "text": "We filmed a Lynnfield, MA addition, some 35 miles east of Lunenburg, during a cold spell: new upper walls in green ZIP System sheathing rising above the gray-sided first floor, and the roof being framed and decked in red panels. The footage covers only the framing, not the completed interior or the approvals behind it."
+ },
+ "faqs": [
+  {
+   "q": "Is it better to build up or out?",
+   "a": "Going up keeps the footprint and the setbacks, but the walls and foundation below must carry a second storey, which an engineer should confirm. Going out needs room on the lot and a new foundation."
+  },
+  {
+   "q": "Can an addition be framed in winter?",
+   "a": "Yes, once the foundation is in. Sheathing panels with taped seams keep the frame dry, and fresh concrete needs protection from freezing while it cures."
+  },
+  {
+   "q": "Does an accessory apartment need its own septic system?",
+   "a": "Not automatically. When it brings an extra bedroom onto a lot served by septic, the health board checks the system's capacity under Title 5 before the permit."
+  }
+ ],
+ "sources": "State ADU law; Title 5; 780 CMR climate table; DOER stretch-code list; Lunenburg bylaws.",
+ "derived": {}
+}

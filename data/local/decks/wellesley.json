@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "wellesley",
+ "meta": "Decks in Wellesley, MA: 131 frost nights, footings below frost, ledger flashing, 40 psf snow, and the town's own wetlands permit near brooks and ponds.",
+ "answer": "A deck in Wellesley has to survive 131 frost nights in an average year and, on many lots, a second set of rules for nearby water. Waterfront Construction builds attached and freestanding decks in town. Framing, decking materials and railing options are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost from fall to spring",
+   "paragraphs": [
+    "NOAA's PRISM normals for the town centre show about 131 nights a year below freezing, ranging from 107 in a mild winter to 152 in a hard one. On an average 25 days the air never gets above freezing at all, and about 3 nights fall to zero or below. That is a long season of the ground freezing, thawing and freezing again.",
+    "Each of those cycles tries to lift a shallow footing. Piers have to bear below the frost line set by the building official, on undisturbed soil, and the hole should be wider at the bottom than the top so frozen soil cannot grip a smooth tube and jack it. Precast blocks on the surface suit a low freestanding platform, not a deck tied to the house.",
+    "Stair landings are the usual weak spot. A pad poured on topsoil heaves differently from the deck footings, and in a few winters the bottom step stands proud of the rest."
+   ]
+  },
+  {
+   "heading": "The ledger and the snow load",
+   "paragraphs": [
+    "Where the deck bolts to the house, the ledger board is fastened through the rim joist with structural screws or through-bolts, never nails, and flashed so water runs over it and out. On older houses the rim is sometimes a heavy timber sill sitting on fieldstone, and the bolts must reach solid wood. If the foundation is stone or the rim is soft, a freestanding deck on its own posts is the safer design.",
+    "The state code gives Wellesley a 40 psf ground snow load. A deck under a roof valley or beside a tall wall collects drifts beyond that, so joist size and spacing should be chosen for the actual spot, not from a generic span table taped in the truck."
+   ]
+  },
+  {
+   "heading": "Brooks, wet corners and the Wetlands Protection Committee",
+   "paragraphs": [
+    "Wellesley runs its own wetlands bylaw, Article 44, through the Wetlands Protection Committee. Its permit covers altering land, water or vegetation in or within 100 feet of a wetland and within 200 feet of a perennial stream, which reaches past the state act on brook-side lots. Lots along Fuller Brook, whose park is a National Register district, are the obvious case; a wet corner at the back of a yard can be one too.",
+    "File with the Committee before the building permit, because its conditions can move a footing or require erosion control. An attached deck also needs a building permit. The local office details are on our [Wellesley page](/service-areas/wellesley)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck in our videos",
+  "text": "Our 52-second walk-around shows a deck and stairs with pressure-treated railings and balusters, white lattice skirting and gray boards with white risers. The town of that job is not published, so it shows the carpentry only, not a Wellesley wetlands filing."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated boards?",
+   "a": "Both hold up here. Composite skips the stain cycle; pressure-treated costs less and is easier to repair one board at a time. The frame is treated lumber either way."
+  },
+  {
+   "q": "Can I replace only the boards on my old deck?",
+   "a": "If the frame, ledger and footings are sound. Check the ledger fasteners and flashing first, because that is where old decks fail."
+  },
+  {
+   "q": "Does a small deck near a stream need the Committee?",
+   "a": "Size does not decide it; distance does. Inside 200 feet of a perennial stream, ask the Committee before work starts."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM normals 1991-2020; 780 CMR 10th ed. Table 301.2(2); Wellesley Wetlands Protection Bylaw, Article 44 (search copy); MHC MACRIS.",
+ "derived": {}
+}

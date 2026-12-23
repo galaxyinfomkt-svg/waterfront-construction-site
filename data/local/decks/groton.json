@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "groton",
+ "meta": "Decks in Groton, MA: footings for 144 frost nights a year, framing under a 60 psf snow load, ledgers, wetlands and the town's sign-off wait.",
+ "answer": "The NOAA record gives Groton an average of 144 frost nights a year, and a deck that rides on footings above the frost line will heave on enough of them to rack. Waterfront Construction designs and builds decks in Groton. Board, railing and framing choices are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Below the frost, on soil that has not been dug",
+   "paragraphs": [
+    "That 144 is an average; a mild winter brings about 125 frost nights and a hard one up to 166, with around 6 nights a year at zero Fahrenheit or colder. Concrete piers poured in tube forms, flared footing bases and helical steel piles can all reach below the frost depth the building official requires. The bottom of each one should bear on virgin ground, never on the loose fill left around a foundation.",
+    "Helical piles suit yards with ledge, roots or tight access, since a small machine screws them in and the installer records the torque on each pile. Ask to see those numbers. A footing that is deep enough but too small for its load sinks instead of heaving, so the footing size belongs on the drawing too."
+   ]
+  },
+  {
+   "heading": "Snow on the framing, and the ledger",
+   "paragraphs": [
+    "The state building code sets Groton's ground snow load at 60 psf. Joist size and spacing, beam spans and post sizes should be checked against it, and more so where a roof drops its snow onto the deck. Ask which load the framing plan was calculated for.",
+    "An attached deck hangs its house side from a ledger. That board is fastened into the rim joist with structural screws or through-bolts, never nails, and flashed so water runs over it rather than behind. Where the rim is rotten or hidden behind brick or stone veneer, a freestanding deck on its own beam line avoids the problem."
+   ]
+  },
+  {
+   "heading": "Permit, wetlands and timing",
+   "paragraphs": [
+    "Attaching a deck to the house requires a building permit. The Groton Building Department's FAQ says deck permits can take a couple of weeks because all town departments approve them, so file well before the season you want to build in.",
+    "Work within 100 feet of a wetland, stream or pond can need the Conservation Commission's review under the state wetlands rules before the building permit is issued. Ask the commission where that line falls on your lot. The filing details are on our [Groton page](/service-areas/groton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck from our files",
+  "text": "About 23 miles northeast of Groton, across the state line in Salem, NH, we built a deck that circles an above-ground pool, with a treated frame, gray boards edged in a border course, white rails, black balusters and two sets of stairs. It shows framing and finish, but New Hampshire permitting is no model for a Groton filing."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the old posts when the boards are replaced?",
+   "a": "Only if the footings under them are proven deep and wide enough and the posts are sound. Shallow blocks are the usual reason old decks move."
+  },
+  {
+   "q": "Composite or treated boards?",
+   "a": "Composite costs more up front and does not need sealing; treated boards need a water repellent every few years. Either sits on a treated frame."
+  },
+  {
+   "q": "How close to the lot line can a deck go?",
+   "a": "Setbacks are a zoning question. The building department checks them during the multi-department sign-off, so put the deck on a plot plan before drawing details."
+  }
+ ],
+ "sources": "Frost counts: NOAA RCC-ACIS, PRISM, 1991-2020; snow figure: state code snow table; wetlands: 310 CMR 10.02; Groton building FAQ (read 2026-12-23).",
+ "derived": {}
+}
