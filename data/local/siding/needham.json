@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "needham",
+ "meta": "Siding in Needham, MA: mid-century walls that may hide a second layer, the 120 mph design wind, flashing at roof lines, and what to ask before stripping.",
+ "answer": "Re-siding a Needham house usually starts with a question about what is already on the wall, because so much of the town was built between the 1940s and the 1960s, when wood clapboard was often covered later by another product. Waterfront Construction strips, repairs and re-clads those walls. Materials and the full installation order are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Mid-century walls and what covers them",
+   "paragraphs": [
+    "By Census count, 20% of Needham homes date from the 1950s and 7% from the 1940s, so about 27% of the town went up in those two decades, and another 18% is older still. Capes, ranches and small colonials from the post-war years were sided in wood or cedar shingle, and many were re-covered decades later in aluminum, vinyl or asbestos-cement shingle laid straight over the original.",
+    "That history makes a test opening worth paying for. Removing a few courses at a low corner and around one window shows how many layers there are, whether the sheathing is boards or plywood, and whether the casings are now recessed behind the face of the cladding. Asbestos-cement shingle is brittle, gray-white and often stamped with a texture; it comes off under separate handling rules and should appear on the estimate as its own line, not folded into tear-off.",
+    "Behind boards from before 1940 there may be no building paper at all, or paper that crumbles on contact. A new water-resistive barrier, lapped so every upper sheet sheds onto the one below, is the part of the job that keeps the framing dry, and the part that disappears once the siding is on."
+   ]
+  },
+  {
+   "heading": "Wind and water at 164 feet",
+   "paragraphs": [
+    "Massachusetts building code assigns Needham a design wind speed of 120 mph. The town center sits at 164 feet above sea level and about 15 miles from the coast, close enough that a nor'easter can drive rain sideways into every lap. Vinyl that is nailed tight to the wall cannot move with temperature and starts to buckle; nailed too far apart, it lifts in gusts. Ask which wind rating the panel carries and which nail spacing its maker requires to reach it.",
+    "The leaks on re-sided houses rarely come through the field of the wall. They start where a roof meets a sidewall, at the head of a window, or where a deck ledger was bolted on. A kick-out flashing at the bottom of every roof-to-wall line, and head flashing tucked under the barrier above each opening, are small parts that should be named in the scope."
+   ]
+  },
+  {
+   "heading": "Lead, permits and choosing the material",
+   "paragraphs": [
+    "Wood siding painted before 1978 almost certainly carries lead somewhere in its layers, and once more than 20 square feet of exterior paint is disturbed the state lead-safe work rules apply: containment on the ground, controlled removal and cleanup. A building permit is required for re-siding in Massachusetts; the [Needham page](/service-areas/needham) explains how the town takes applications online.",
+    "For a mid-century cape, fiber cement and vinyl both suit the plain walls; cedar shingle keeps the original look but needs stain or paint on a cycle. On a house with deep eaves and tight trim, the thickness of the new product and any added foam board decide whether window casings need build-out extensions."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding work in our photos",
+  "text": "Our closest siding example is the Lynnfield exterior remodel, about 20 miles northeast: the existing second floor was wrapped and given new windows before white siding went on, alongside a new addition. It shows that order of work on a wall that was sound; it does not show an asbestos-cement layer being removed."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old aluminum?",
+   "a": "It can be done, but it hides the condition of the wood and pushes the wall further past the window trim. Stripping to the sheathing lets the wall be checked and wrapped."
+  },
+  {
+   "q": "How do I know if my old shingles contain asbestos?",
+   "a": "Only a lab test of a sample says for sure. Gray cement-like shingles on a house re-sided in the middle of the last century are the usual suspects."
+  },
+  {
+   "q": "Is any material better in wind?",
+   "a": "Each common type holds when fastened to its maker's schedule for the 120 mph design wind. Errors in nailing matter more than the product."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); USGS elevation; 780 CMR 10th ed. Table 301.2(2); 454 CMR 22.00.",
+ "derived": {
+  "27": "20+7"
+ }
+}

@@ -2,7 +2,7 @@
  "service": "window-replacement",
  "town": "framingham",
  "meta": "Window replacement in Framingham, MA: 29% of homes heat with electricity, insert vs full-frame on postwar houses, lead rules, the City permit.",
- "answer": "Waterfront Construction replaces windows in Framingham, where 7,677 occupied homes heat with electricity. Glass choice follows the fuel, so the heating bill is part of the first conversation. Insert and full-frame units are explained on our [window replacement page](/services/window-replacement).",
+ "answer": "Waterfront Construction replaces windows in Framingham, where 7,677 occupied homes heat with electricity. Glass choice follows the fuel, so the heating bill is part of the first conversation. The difference between an insert and a full-frame replacement is spelled out on the [window replacement page](/services/window-replacement).",
  "sections": [
   {
    "heading": "Heating fuel and the glass",
@@ -21,7 +21,7 @@
   {
    "heading": "Lead rule and permit",
    "paragraphs": [
-    "In a house from before 1978, every window replacement is covered by the state lead-safe rules, however small. That means plastic containment, careful removal and a cleaning check at the end.",
+    "Massachusetts makes no size exception for windows: pull even one sash out of a pre-1978 house and lead-safe procedures apply. That means plastic containment, careful removal and a cleaning check at the end.",
     "Replacement windows need a building permit, filed with the City; office details are on our [Framingham page](/service-areas/framingham). In the Centre Common local district, visible windows also need the district commission's certificate first."
    ]
   }
@@ -42,9 +42,9 @@
   },
   {
    "q": "Is the federal 25C credit still available for windows?",
-   "a": "No. It ended for anything placed in service after December 31, 2025."
+   "a": "No. No. Windows installed from January 1, 2026 on do not qualify."
   }
  ],
- "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; IRS 25C; Framingham HDC.",
+ "sources": "Heating fuel and age: Census ACS 2020-24, B25040 and B25034. Lead: 454 CMR 22.00. Tax credit: IRS guidance on 25C. Historic review: Framingham Historic District Commission.",
  "derived": {}
 }

@@ -2,40 +2,40 @@
  "service": "kitchen-remodeling",
  "town": "holden",
  "meta": "Kitchen remodeling in Holden, MA: 1950s and 1960s kitchens, oil or gas, Eversource gas lines, town light department circuits, which permits.",
- "answer": "One in three Holden homes was built in the 1950s or 1960s, and a kitchen from that era usually has small rooms, thin wiring and walls in the wrong place for how people cook now. Waterfront Construction remodels kitchens in Holden, about 12 miles west of our Northborough office. Our [kitchen remodeling page](/services/kitchen-remodeling) explains layouts and the order of trades.",
+ "answer": "A third of Holden's houses date from the 1950s and 1960s, and their kitchens tend to be cramped, underwired, and walled off in ways that fight how families cook today. Waterfront Construction rebuilds kitchens in town, roughly 12 miles west of our Northborough office. Layout options and the sequence of trades are on our [kitchen remodeling page](/services/kitchen-remodeling).",
  "sections": [
   {
-   "heading": "Postwar kitchens",
+   "heading": "The 1950s and 1960s kitchen",
    "paragraphs": [
-    "The 1950s and 1960s together cover 33% of Holden's housing. Kitchens of that period were built closed off from the dining room, with one or two small-amp circuits and a range on the outside wall. Opening a wall to the next room is the most common change, and the first question is whether that wall carries load.",
-    "Behind the plaster of a postwar kitchen you can expect cloth or early plastic cable, galvanized or copper supply lines, and cast iron drains. Plan for the electrician and plumber to look before the layout is locked. A kitchen that once ran on two circuits will need several more for a modern range hood, microwave, dishwasher and countertop outlets, and the panel has to have room for them."
+    "Those two decades account for 33% of local homes. Back then a kitchen was its own room, separated from dining, fed by a circuit or two, with the stove along an exterior wall. Most owners now want that partition gone, and step one is finding out whether it holds up the floor or roof.",
+    "Open those walls and the usual finds are cloth-sheathed or early NM cable, galvanized or copper water pipe, and cast-iron waste. Bring the electrician and plumber in to inspect before cabinets are drawn, since what they find can move the sink or the range. Today's hood, microwave, dishwasher and counter receptacles need many more circuits than the original two, and the panel needs open slots to feed them."
    ]
   },
   {
-   "heading": "Fuel and appliances",
+   "heading": "Gas, induction and the light department",
    "paragraphs": [
-    "Only about 19% of Holden homes are on piped gas, supplied by Eversource; most of the rest heat with oil. A gas range is an option only where a line reaches the house, and moving it means a licensed gas fitter's permit. Induction cooking needs a dedicated circuit and adequate service from the Holden Municipal Light Department.",
-    "Cabinets, counters and finishes can be replaced without a building permit. Taking out a wall, or moving the sink or the range, brings permits for structure, plumbing, gas or wiring. Holden's online filing is laid out on our [Holden page](/service-areas/holden)."
+    "Just about 19% of the town has an Eversource gas line; oil heats most other homes. So a gas range is possible only on streets with a main, and relocating one means a permit pulled by a licensed gas fitter. An induction cooktop needs its own circuit and enough service capacity from the Holden Municipal Light Department.",
+    "New cabinets, countertops and finishes on the same layout need no building permit. Removing a wall or relocating the sink or cooktop adds structural, plumbing, gas or electrical permits. The town's online filing system is described on our [Holden page](/service-areas/holden)."
    ]
   }
  ],
  "job": {
   "projectId": "kitchen-remodel-mansfield-ma",
-  "heading": "A kitchen we finished",
-  "text": "Our Mansfield kitchen, about 40 miles southeast, has white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash."
+  "heading": "Our finished kitchen",
+  "text": "The Mansfield project, around 40 miles southeast, pairs white shaker cabinetry with a dark veined waterfall island, three glass pendants and gray tile behind the counters."
  },
  "faqs": [
   {
-   "q": "Can my kitchen wall come down?",
-   "a": "If it is not load-bearing, often yes. If it is, a beam takes over its job and the change needs a building permit."
+   "q": "Is it possible to remove the wall between kitchen and dining room?",
+   "a": "A non-bearing wall usually can go. A bearing one is replaced by a beam, under a building permit."
   },
   {
-   "q": "Is it worth upgrading the electrical service at the same time?",
-   "a": "If you are adding induction, a dishwasher circuit or more countertop outlets, the kitchen remodel is the time to ask the light department about capacity."
+   "q": "Should the electrical service be upgraded during the remodel?",
+   "a": "When induction, a dishwasher line or extra counter outlets are planned, ask the light department about capacity while walls are open."
   },
   {
-   "q": "Which trades pull their own permits?",
-   "a": "Plumbers, gas fitters and electricians each file for their own work; structural changes go on the building permit."
+   "q": "Who files which permit?",
+   "a": "Each licensed plumber, gas fitter and electrician files for their own scope, and structural work rides on the building permit."
   }
  ],
  "sources": "ACS 2020-24 year built and heating fuel; MassGIS utilities; MA permit rules.",

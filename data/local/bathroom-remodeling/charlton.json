@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "charlton",
+ "meta": "Bathroom remodeling in Charlton, MA: exhaust ducts that survive subzero nights, shower waterproofing, septic-friendly drains and trade permits.",
+ "answer": "On about 5 nights a year Charlton's town centre drops to zero degrees or below, and 38 days stay below freezing all day. Cold like that turns a poorly run bathroom exhaust duct into a source of dripping water in the ceiling. Waterfront Construction remodels bathrooms in Charlton with the venting, waterproofing and drains planned before the tile; finishes and layouts are on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Venting a bath through a cold attic",
+   "paragraphs": [
+    "Every bathroom fan has to discharge directly outdoors, through a roof or wall cap with a damper, never into the attic or a soffit where the moist air can curl back in. In a cold attic the duct itself is the weak link: warm, wet air hits a metal or flex duct at subfreezing temperature, condenses, and the water runs back down into the fan housing or freezes and thaws onto the ceiling below.",
+    "A short, insulated duct run with a steady slope toward the exterior cap avoids most of that. Rigid or semi-rigid duct holds its shape better than thin foil flex. Size the fan to the room and put it on a timer or humidity switch, so it keeps running after the shower stops instead of being switched off with the light.",
+    "Bathrooms on exterior walls need care with plumbing too. A supply line in an uninsulated outside wall can freeze on a subzero night, and moving it into an interior partition or insulating behind it belongs in the plan."
+   ]
+  },
+  {
+   "heading": "Waterproofing and drains",
+   "paragraphs": [
+    "Tile and grout are not waterproof. Behind a tiled shower there should be a continuous membrane, either a sheet product lapped and sealed at the seams or a liquid coating built to the stated thickness, over cement board or foam board, with a sloped pan or a pre-sloped tray at the floor. A flood test of the pan before tile goes down is a reasonable thing to ask for.",
+    "Moving a toilet, shower or vanity drain needs a plumbing permit from a licensed plumber. In a house on septic, it is worth knowing where the tank and leach field are before adding a second bath, because added fixtures raise the flow the system must handle and any work on the system goes through the Board of Health. Every bathroom receptacle must be GFCI-protected. Town permit details are on our [Charlton page](/service-areas/charlton)."
+   ]
+  },
+  {
+   "heading": "Small baths in older houses",
+   "paragraphs": [
+    "Houses built before 1960 make up 17% of Charlton's stock, and bathrooms from that era were often built around a five-foot tub set between two walls. Keeping the tub footprint and fitting a tiled shower with a low curb or a curbless entry is often the easiest way to gain room without moving walls. A pocket door, a wall-hung vanity and a niche in the shower wall all free floor space. Retiling alone needs no building permit; moving walls does."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bathroom set gathers photos from several remodels in Massachusetts, with no town published: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel and frameless glass throughout. None is from Charlton."
+ },
+ "faqs": [
+  {
+   "q": "Can the fan duct go out through the soffit?",
+   "a": "A soffit vent pulls air in, so moist exhaust can be drawn straight back into the attic. A dedicated wall or roof cap is the safer route."
+  },
+  {
+   "q": "Is a curbless shower possible on a wood-framed floor?",
+   "a": "Often, by recessing the subfloor between joists or using a low-profile tray. It depends on joist depth and direction."
+  },
+  {
+   "q": "Will a new bathroom overload my septic system?",
+   "a": "Adding fixtures increases flow, and a new bedroom triggers Title 5 review. Ask the Board of Health early if the bath is part of a larger addition."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM normals 1991-2020; Census ACS 2020-24 (B25034); MA plumbing and electrical permit rules; 310 CMR 15.000; Charlton Permitting Guide (CMRPC, 2025).",
+ "derived": {}
+}

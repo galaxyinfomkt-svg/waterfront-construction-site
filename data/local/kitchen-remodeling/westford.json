@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "westford",
+ "meta": "Kitchen remodeling in Westford, MA: layout choices, the trades and permits each brings, gas or induction, and what 1960s-70s walls hold. Free estimate.",
+ "answer": "One in five Westford homes dates from the 1960s or 1970s, and opening a kitchen wall in one of them raises wiring and venting questions a newer house does not. We remodel kitchens in Westford with each trade and permit listed on the estimate. Scope and steps are described under [kitchen remodeling](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Decide what moves",
+   "paragraphs": [
+    "Settle the layout before choosing cabinets. If the sink, the range and the refrigerator stay put, the job is cabinets, counters, flooring and finishes, and that work needs no building permit.",
+    "Every move adds a trade. A relocated sink needs a plumber with a Massachusetts license to pull a permit; a moved gas range needs a gas fitter's permit; new circuits for an island need an electrician's permit; a wall coming out needs a building permit and, if it carries load, a properly sized beam. Each trade files separately, so the schedule should say who pulls which permit and when each inspection falls."
+   ]
+  },
+  {
+   "heading": "Behind walls from the 1960s and 1970s",
+   "paragraphs": [
+    "Census figures date 10% of Westford homes to the 1960s and another 10% to the 1970s. Some houses wired in the late 1960s and early 1970s used aluminum branch circuits, which need special connectors at every outlet and switch. Two-prong receptacles and a hood that recirculates air into the room are other signs of that era.",
+    "Ask the electrician to open the panel and one receptacle before pricing. Bringing the touched circuits up to current code is often required once the plaster or drywall is off.",
+    "Kitchens of those decades often have a soffit over the upper cabinets. It may be empty, or it may hide a duct, a plumbing vent or a beam, and that decides whether cabinets can run to the ceiling. A small exploratory hole answers it before the design is final."
+   ]
+  },
+  {
+   "heading": "Gas, induction and the hood",
+   "paragraphs": [
+    "With piped gas heating most homes in town, a gas line is often close to the kitchen already. A switch to induction instead needs a dedicated high-amperage circuit and room in the panel. Either way the hood should vent outdoors and be sized for the cooktop, and a large one may need makeup air. Filing in town is outlined in our [Westford notes](/service-areas/westford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen to look at",
+  "text": "The nearest completed kitchen among our case studies is in Mansfield: painted shaker doors, an island in dark stone whose slab runs down to the floor at one end, a trio of glass pendant lights and gray tile behind the counters. It shows the completed room, not the wiring or plumbing behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can we live in the house during the remodel?",
+   "a": "It is possible with a temporary sink and microwave set up in another room and a sealed doorway to hold back dust."
+  },
+  {
+   "q": "Where does a layout decision save the most?",
+   "a": "In leaving the plumbing and gas where they are. That avoids two permits and most of the trade time."
+  },
+  {
+   "q": "What should a kitchen estimate list?",
+   "a": "Demolition, cabinets, counters, each trade, flooring, patching, appliance hookup and who supplies the appliances, plus an allowance for what the walls reveal, each as a separate line."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040).",
+ "derived": {
+  "20": "10+10"
+ }
+}

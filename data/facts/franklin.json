@@ -292,6 +292,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Franklin Building & Inspections Department, Franklin Municipal Building, 355 East Central Street, 1st floor, Franklin, MA 02038. Permit applications are filed online through the town's Viewpoint (OpenGov) portal at franklinma.viewpointcloud.com; the forms page also says paper applications can be brought or mailed to the department at that address. Phone (508) 520-4926. Hours were not confirmed on a current page: not used.",
+  "permitSource": "https://franklinma.gov/436/Building-Inspections ; https://franklinma.gov/190/Online-Permitting ; https://franklinma.gov/187/Forms (search-engine copies; franklinma.gov refused the connection on 2026-12-23)",
+  "notConfirmed": "Office hours, fees, demolition delay bylaw, wetlands bylaw, sewer coverage, whether Viewpoint is still the current portal.",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -306,6 +312,7 @@
   "03",
   "10",
   "11",
+  "12",
   "14",
   "15",
   "16",
@@ -335,10 +342,16 @@
   "121",
   "132",
   "152",
+  "187",
+  "190",
   "234",
   "301",
+  "355",
   "369",
   "402",
+  "436",
+  "508",
+  "520",
   "554",
   "663",
   "780",
@@ -353,8 +366,10 @@
   "2026",
   "2341",
   "2425",
+  "4926",
   "7435",
   "8129",
+  "02038",
   "12370",
   "13011",
   "25003",

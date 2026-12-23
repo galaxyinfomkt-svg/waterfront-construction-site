@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "franklin",
+ "meta": "Kitchen remodeling in Franklin, MA: opening a 1960s or 1970s galley, wiring and venting behind old walls, and which trades pull which permits.",
+ "answer": "Kitchens in Franklin's 1960s and 1970s houses, close to a fifth of the town's homes by the Census count, were built small and closed, and the remodel there usually means moving a wall, a sink or a range. Waterfront Construction plans the room around what is inside those walls before the cabinets are drawn; our [kitchen page](/services/kitchen-remodeling) covers cabinets and counters in general.",
+ "sections": [
+  {
+   "heading": "The layouts Franklin houses started with",
+   "paragraphs": [
+    "Census tables credit the 1960s with 11% of Franklin's housing and the 1970s with another 7%. Ranches, capes and early raised ranches from those years tend to have a galley or U-shaped kitchen with a separate dining room, upper cabinets to the ceiling soffit and a single window over the sink. Owners who want an island or an open plan are usually asking to take out the wall between kitchen and dining room.",
+    "Before that wall is drawn out of the plan, find out what it does. In a ranch with a center bearing wall, the wall carries ceiling joists and sometimes roof load, and removing it means a beam sized by calculation, with posts carried down to footings in the basement. A partition running parallel to the joists usually carries nothing, but it may hold the plumbing vent, a duct or the only path for wiring from the panel."
+   ]
+  },
+  {
+   "heading": "What sits behind fifty-year-old walls",
+   "paragraphs": [
+    "Wiring in a house from the 1960s and 1970s is typically two-wire or early grounded cable on a small number of circuits. A modern kitchen needs its own circuits for the range, dishwasher, disposal, microwave and refrigerator, plus at least two for countertop outlets, all with ground-fault protection, so a panel upgrade often comes up at the estimate. Galvanized or early copper supply lines and cast-iron drains may also be found once the cabinets come off.",
+    "Ventilation is the other gap. Many original hoods recirculated air through a filter. A ducted hood vented outside needs a route through an exterior wall or the roof, and a powerful one may need make-up air, which is easier to plan before the cabinets are ordered than after."
+   ]
+  },
+  {
+   "heading": "Trades and permits",
+   "paragraphs": [
+    "Swapping cabinets, counters, floors and paint requires no building permit. Taking out or shifting a wall does. Relocating the sink, the dishwasher or a gas range means a permit taken out by a Massachusetts-licensed plumber or gas fitter, and added circuits mean one from a licensed electrician. A good estimate names who holds each permit. Franklin's filing route is on our [Franklin page](/service-areas/franklin).",
+    "Where the house predates 1978, tearing out painted plaster, soffits or casings falls under the state's lead-safe renovation rules, which adds containment and cleanup to the demolition line."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The kitchen we have photographed",
+  "text": "Our one kitchen case study is about 10 miles east, in Mansfield: shaker-style cabinets in white, an island topped in dark veined stone that drops to the floor at the ends, a row of three glass pendants and gray backsplash tile. Only the completed room is pictured, none of the framing, wiring or piping behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can the wall between my kitchen and dining room come out?",
+   "a": "Usually, but if it bears load it needs an engineered beam and posts to the foundation. An inspection from the basement and attic answers the question."
+  },
+  {
+   "q": "Will a new kitchen need a bigger electrical panel?",
+   "a": "Often in a house from the 1960s or 1970s, since the required kitchen circuits alone can exceed the spare space in an old panel."
+  },
+  {
+   "q": "Does leaving the sink in place save money?",
+   "a": "Usually. With the drain and vent untouched, the floor stays closed and no plumbing permit for relocation is needed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Mass. plumbing, gas and electrical licensing; lead-safe rules.",
+ "derived": {
+  "18": "11+7"
+ }
+}

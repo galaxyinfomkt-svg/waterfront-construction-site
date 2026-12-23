@@ -295,6 +295,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Westford Building Department, Town Hall, 55 Main Street, Westford. The department takes some permit types through its online permit application (permits.westfordma.gov) and asks for the rest in person or by mail; a demolition permit is applied for online, then printed, signed by the owner and brought to the department, with a separate Board of Health demolition permit.",
+  "permitSource": "https://westfordma.gov/Directory.aspx?did=6 ; https://westfordma.gov/168 ; https://westfordma.gov/181/Demolition-of-Existing-Structure ; https://westfordma.gov/DocumentCenter/View/16941/Small-Business-Resource-Guide (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Westford has a Demolition Delay Bylaw: a structure on the State Register of Historic Places, in the Massachusetts inventory, or shown on the 1855 Symmes Map is reviewed by the Westford Historical Commission, which may delay the demolition permit by six months. The MHC data list no local historic district (M.G.L. c.40C); Brookside, Forge Village, Graniteville, Parker Village and Westford Center are National Register districts.",
+  "checked": "2026-12-23",
+  "notConfirmed": "Office hours, the name of the current building commissioner (two town pages disagree), and exactly which residential permit types are filed online."
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -310,6 +317,7 @@
   "07",
   "10",
   "11",
+  "12",
   "15",
   "16",
   "19",
@@ -328,6 +336,7 @@
   "48",
   "50",
   "52",
+  "55",
   "70",
   "74",
   "75",
@@ -340,6 +349,8 @@
   "161",
   "165",
   "166",
+  "168",
+  "181",
   "278",
   "302",
   "349",
@@ -351,6 +362,7 @@
   "956",
   "1417",
   "1700",
+  "1855",
   "1983",
   "1991",
   "2014",
@@ -362,6 +374,7 @@
   "7317",
   "8795",
   "9241",
+  "16941",
   "25003",
   "25024",
   "25034",

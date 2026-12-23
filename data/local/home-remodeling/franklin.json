@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "franklin",
+ "meta": "Home remodeling in Franklin, MA: opening up pre-1960 floor plans, two- to four-family buildings, finished basements and the egress rule.",
+ "answer": "Close to a quarter of Franklin's homes, 23% by the Census count, were built before 1960, and changing the layout of one of those means working with balloon framing, plaster and small rooms. Waterfront Construction plans a remodel around the structure first and the finishes second; the scope of a whole-house remodel is described on our [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Older floor plans and what holds them up",
+   "paragraphs": [
+    "Houses from before 1940 were often balloon-framed, with wall studs running from the sill to the roof and open cavities between floors. Before a wall comes down, those cavities need fire blocking added and the load path traced, because a wall that looks like a partition may support second-floor joists. Plaster and lath come off in heavy, dusty sheets, and the walls underneath are rarely straight or plumb, so new drywall usually goes on over shims or furring.",
+    "Postwar houses are lighter. The Census dates 2% of Franklin's homes to the 1940s and 8% to the 1950s, mostly capes and small ranches. Those have stick framing that is easier to modify, but floor joists were often sized close to their limit, and removing a bearing wall in a ranch needs a beam and posts carried to the basement. A structural engineer's letter is the usual answer when the building official asks how the load is carried."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "Franklin has 554 homes in two-family buildings and 663 in buildings of three or four units. Remodeling one unit there has rules a single-family house does not: fire separation between units must stay intact or be improved, shared stairs must remain a usable way out, and the work in one apartment can affect heat, water and wiring in the others. Turning a two-family into a single house, or adding a unit, is a change of use that goes to zoning as well as the building department.",
+    "Plan the sequence so tenants or the other owner keep water, heat and a safe exit throughout, and put those conditions in the contract."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Finishing a basement is often the cheapest way to add living space. Moisture comes first: a dry basement in August can be wet in March, so look for efflorescence, rust on the bottom of steel posts and stains on the slab before framing. A bedroom in the basement needs an emergency escape opening, a window or door large enough to climb out of, with a well that lets it open fully.",
+    "Wall and layout changes require a building permit, and new plumbing, gas and wiring require permits from Massachusetts-licensed trades. In a pre-1978 home, demolition of painted surfaces is covered by the lead-safe rules. The town's permit desk is on our [Franklin page](/service-areas/franklin)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Check the joists in the basement and attic: a wall running perpendicular to them near the middle usually carries load. An engineer confirms it."
+  },
+  {
+   "q": "Can I finish my basement without a permit?",
+   "a": "Framing, electrical and plumbing work in a basement all need permits. Paint and flooring alone do not."
+  },
+  {
+   "q": "Is it worth removing plaster walls?",
+   "a": "Only where wiring, insulation or layout changes require it. Sound plaster can be patched and kept."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,53 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "waltham",
+ "meta": "Remodeling a Waltham, MA kitchen: what pre-1940 and postwar walls hide, layout limits, the trade permits and condo rules.",
+ "answer": "A kitchen remodel in Waltham usually opens walls that are decades old, and what sits inside them depends on when the house went up. Waterfront Construction remodels kitchens in the city. Cabinet, counter and sequence questions are answered on the [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The decade decides what is behind the plaster",
+   "paragraphs": [
+    "The Census dates 28% of Waltham's homes to before 1940, 6% to the 1940s and 15% to the 1950s. Those three groups make up just under half of the housing, and each hides something different.",
+    "In a pre-1940 house, expect plaster on wood lath, balloon framing where wall cavities run open from basement to attic, and possibly knob-and-tube wiring or cloth-covered cable still live in a ceiling. Cast-iron or galvanized drain and supply lines are common. Open cavities need fire blocking when walls are opened, and old wiring that is found gets replaced, not extended.",
+    "Postwar kitchens from the 1940s and 1950s are often compact rooms behind doors, with a chimney or a bearing wall where the owner wants an island. Some have early plaster-board, a few have asbestos in floor tile or pipe wrap. An estimate that budgets a test before demolition saves a surprise in the middle of it."
+   ]
+  },
+  {
+   "heading": "Who files what",
+   "paragraphs": [
+    "Swapping cabinets, tops and finishes is permit-free under the state building code. Taking out a wall, or cutting a header into one, is not. Moving the sink means a licensed plumber files for a plumbing permit; relocating a range on gas brings in a licensed gas fitter's permit; added circuits for an induction cooktop, dishwasher or island outlets are filed by the electrician.",
+    "Gas in the city comes from National Grid. If the plan trades the gas burner for induction, have the electrician check panel capacity before the cabinet order goes in, because an older 100-amp service may need an upgrade first.",
+    "Range exhaust gets overlooked too. A recirculating hood only filters grease and returns the air; a ducted one needs an open run to an exterior wall or the roof, which a unit with neighbours above may not have. Settle the duct route on the drawing."
+   ]
+  },
+  {
+   "heading": "Kitchens in shared buildings",
+   "paragraphs": [
+    "In a condo, plumbing stacks and party walls usually belong to the association, so the sink tends to stay near the stack. Read the master deed before drawing a new layout, and expect the association to want work hours, floor protection in halls and a certificate from each trade. City permit and demolition notes are on the [Waltham page](/service-areas/waltham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen from our files",
+  "text": "The Mansfield kitchen in our portfolio, some 24 miles south, pairs white shaker boxes with a dark veined waterfall island under three glass pendants, backed by gray tile. Only the completed room is pictured; the framing behind it and any Waltham filing are not."
+ },
+ "faqs": [
+  {
+   "q": "We want the dining room wall gone. Possible?",
+   "a": "Often. If the wall carries load, an engineer specifies the beam and posts, and the city issues a building permit before it comes down."
+  },
+  {
+   "q": "Do I need a new electrical panel for a remodel?",
+   "a": "Not always. A licensed electrician runs a load calculation for the new appliances and circuits and says whether the panel can take them."
+  },
+  {
+   "q": "Is lead a concern in a kitchen remodel?",
+   "a": "Yes, in pre-1978 houses: tearing out painted plaster or trim puts the job under the state's lead-safe work rules."
+  }
+ ],
+ "sources": "Housing age: Census ACS, table B25034. Gas utility: MassGIS. Lead: 454 CMR 22.00.",
+ "derived": {
+  "49": "28+6+15"
+ }
+}

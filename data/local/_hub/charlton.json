@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "charlton",
+ "meta": "Charlton, MA home projects: 5,197 homes, a 1985 median build year, oil heat, Northside historic review and permits at 37 Main Street. Free estimate.",
+ "answer": "Charlton sits about 21 miles southwest of our office at 44 Bearfoot Road in Northborough. Waterfront Construction, founded in 2017 and run on site by its owner, Ernando Nunes, takes on siding, windows, doors, decks, painting, kitchens, baths, additions and remodels in town. Each estimate is free, written and broken into separate items.",
+ "sections": [
+  {
+   "heading": "A town that was mostly built after 1970",
+   "paragraphs": [
+    "Census figures put Charlton at 5,197 homes, and the median one went up in 1985. That makes Charlton a younger housing stock than its history, with an inventoried house dated 1726, might suggest. Only 8% of the stock predates 1940, and the 1940s, 1950s and 1960s together add just 16%. Then the curve climbs: 15% in the 1970s, 22% in the 1980s, 15% in the 1990s and 19% in the 2000s, before slowing to 5% in the 2010s.",
+    "Read as a builder, those shares say the typical Charlton project is on a house that is twenty to fifty years old. Original windows, first-generation vinyl or cedar, builder-grade baths and a kitchen from the year the house was framed often reach the end of their service life at that age. The older 17% built before 1960 is a separate conversation, with plaster, older wiring and painted trim that may carry lead.",
+    "Owners occupy 85% of homes, and 82% are single-family houses, so most jobs are decided by one household on its own lot. The Census median value of an owner-occupied home is $427,500. At that figure, the sensible way to plan a large job is to split it into stages on paper and decide which ones pay back first."
+   ]
+  },
+  {
+   "heading": "Building permits at 37 Main Street",
+   "paragraphs": [
+    "Building Inspectional Services issues permits from the town offices at 37 Main Street, phone 508-248-2241. The Planning office, the Board of Health and the Conservation Commission work from the same building, which helps when a deck near a wetland or an addition on septic needs more than one sign-off. Applications can be filed on paper or through the town's online permitting system.",
+    "The town's permitting guide, prepared with the Central Massachusetts Regional Planning Commission in January 2025, lists separate application forms by type of work. Additions, interior remodeling, decks and porches on one- and two-family homes use one form; siding, replacement windows, roofing and sheds go on another. Town offices are open Monday, Wednesday and Thursday from 7:30 a.m. to 5 p.m. and Tuesday until 7 p.m., and closed on Fridays. We read the guide on December 23, 2026, after the town's own website refused our connection, so call the office to confirm anything that matters to your schedule."
+   ]
+  },
+  {
+   "heading": "Historic districts, utilities and code",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 171 Charlton properties, the earliest dated 1726. Three local historic districts make up the Northside area: Northside Historic District Central, East and South. Inside them, most exterior changes need approval from the Charlton Historic Districts Commission under Chapter 147 of the town bylaws. Charlton Center and Northside Village are also National Register districts, a listing that carries no local design review on its own.",
+    "National Grid supplies electricity, the town has no municipal light plant, and the state's utility maps show no gas company serving Charlton. The stretch energy code has applied here since January 1, 2017. The town centre sits at about 885 feet, high enough that winter is a real factor in how exterior work is planned and scheduled."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest published case study",
+  "text": "No Charlton job is published yet. The closest documented work with photos is a covered front porch added to a two-story colonial in Needham, about 39 miles east: excavation along the house, a new concrete foundation, then the porch posts and roof framed against house-wrapped walls. It shows how we build; it does not show a Charlton house."
+ },
+ "faqs": [
+  {
+   "q": "How far is Charlton from your office?",
+   "a": "About 21 miles in a straight line, southwest of Northborough. Nearby we also work in Southbridge and Rochdale, about 5 miles away, and Oxford and Sturbridge, about 6."
+  },
+  {
+   "q": "Can I check your state registration?",
+   "a": "Yes. Waterfront Construction holds Massachusetts Home Improvement Contractor registration #196540, active through 2028, which anyone can look up on the state's contractor search."
+  },
+  {
+   "q": "Is my house in a Charlton historic district?",
+   "a": "The town's online mapping tool shows the Northside Historic District as an overlay. If your lot falls inside it, plan on Historic Districts Commission review before exterior work begins."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; MassGIS utility layers; Mass. DOER; Charlton Permitting Guide (CMRPC, Jan. 2025), read 2026-12-23.",
+ "derived": {
+  "16": "3+6+7",
+  "17": "8+3+6"
+ }
+}

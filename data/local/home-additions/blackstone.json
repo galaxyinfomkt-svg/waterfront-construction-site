@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "blackstone",
+ "meta": "Adding on in Blackstone, MA: little new housing since 2000, stretch-code walls, drift loads on low roofs, setbacks, septic review and in-law units.",
+ "answer": "Only a small slice of Blackstone's housing went up in 2000 or later, so families who need space usually build onto the house they have. Waterfront Construction plans and frames additions in Blackstone, from one extra room to a second storey or an in-law unit; the steps from design to finish are on [our page about additions](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Few new houses, many old ones to extend",
+   "paragraphs": [
+    "Census figures put 7% of the town's homes in the 2000s, 4% in the 2010s and none so far in the 2020s. With that little recent stock, extending is common, and the existing building dictates a lot: its footing depth, its roof pitch, the reveal of its clapboard, the height of its window heads, and floors that may have settled out of level over a century.",
+    "Lining up the floors comes first. A new slab or crawlspace is set so the finished floor meets the old one without a step at the opening, and the new roof copies the old pitch and eave depth. When a perfect match cannot be had, setting the new wall back a few inches, or breaking it with a corner board, reads as a design choice instead of a patch."
+   ]
+  },
+  {
+   "heading": "Energy code and the roof",
+   "paragraphs": [
+    "Blackstone has been on the stretch version of the state energy code since January 1, 2014. New rooms are built to that standard: deeper insulation in walls and ceiling, careful air sealing and windows inside the code's limits. The original house does not have to be upgraded to match, though the shared wall is cheap to insulate while it is exposed.",
+    "For a low-slope roof, the state figure in town is 35 pounds per square foot of snow. A shed dormer or a rear room tucked under a taller main wall collects a drift along that wall, and the rafters or joists there are sized for the drift."
+   ]
+  },
+  {
+   "heading": "Setbacks, sewer or septic, and in-law units",
+   "paragraphs": [
+    "Every addition goes through a building permit and has to respect the lot's zoning setbacks, both handled by Inspectional Services; office details are on our [Blackstone page](/service-areas/blackstone). Find out at the start which way the house drains. When it is a septic tank and leach field, an added bedroom is reviewed by the Board of Health against Title 5, and a system too small for the new count can halt the plan or add a replacement system to it.",
+    "A state law in force since February 2, 2025 lets an owner in a single-family zone add one accessory apartment without a special permit. Its size tops out at 900 sq ft or at half the existing home, whichever is less. It still needs a permit and must be built as a complete dwelling."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest addition on record",
+  "text": "Roughly 24 miles northeast of Blackstone, in Needham, we documented a covered porch added to the front of a two-story colonial. The pictures run from digging beside the house and pouring a concrete foundation to standing the posts and framing the roof. The finished porch is not in them."
+ },
+ "faqs": [
+  {
+   "q": "Who draws the plans for an addition?",
+   "a": "Small single-storey rooms can sometimes go in on detailed builder drawings; larger work and second floors usually call for an architect or an engineer. The building office says what it needs to see."
+  },
+  {
+   "q": "Is building up cheaper than building out?",
+   "a": "Not always. Going up saves a foundation but needs proof that the existing walls and footings can take the weight, plus a temporary roof while the old one is open."
+  },
+  {
+   "q": "What makes an in-law unit count as an ADU?",
+   "a": "It must work as a home of its own, with a place to cook, sleep and bathe. How people enter it is a design question the building office reviews."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); DOER energy-code adoption list; 780 CMR Table 301.2(2); Title 5 (310 CMR 15).",
+ "derived": {}
+}

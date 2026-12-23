@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "franklin",
+ "meta": "Franklin, MA home projects: the Census housing count, two National Register districts, and the Viewpoint permit portal at 355 East Central Street.",
+ "answer": "Franklin sits about 21 miles southeast of our yard at 44 Bearfoot Road in Northborough, in Norfolk County. Waterfront Construction, an owner-led company started in 2017 by Ernando Nunes, takes on exterior and interior work in Franklin and hands over a written estimate with each item priced on its own line, free of charge.",
+ "sections": [
+  {
+   "heading": "What the housing count says",
+   "paragraphs": [
+    "The Census Bureau tallies 13,011 dwellings in Franklin, and the typical one dates from 1985. That middle year hides a town that grew in two waves. Roughly one home in seven predates 1940, and then the 1980s and 1990s together added more than a third of everything standing today. By the numbers, a house from those two decades is the likeliest kind to be standing on any given Franklin street.",
+    "Detached houses number 8,129. Another 2,341 units are in complexes of five or more, so a lot of Franklin residents live under a condominium master deed. In those buildings the association controls roofs, siding, windows and often decks, and a unit owner may only be free to change what lies inside the drywall. Going through the master deed and the rules before asking for prices saves a wasted visit.",
+    "Owners live in 78% of the occupied homes, and the Census puts the median owner-occupied value at $611,700. With that much at stake, an estimate is only worth comparing when every bidder breaks out demolition, materials, labor and allowances separately."
+   ]
+  },
+  {
+   "heading": "Old buildings on the state record",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 369 Franklin buildings and sites in its inventory. Twenty-one are dated before 1800, 234 to the nineteenth century and 100 to the first half of the twentieth century. The earliest entry carries the year 1710. Victorian Eclectic is the style recorded most often, followed by Italianate, Colonial Revival and Greek Revival.",
+    "Two areas are listed on the National Register: the Franklin Common Historic District and the Dean Junior College Historic District. Listing is an honor and a record; it is not the same as a local district under Chapter 40C, and the state layer shows no local district in town. So the register by itself does not send a porch rebuild or a window change to a review board. Whether Franklin has a demolition delay bylaw was not confirmed, and anyone planning to take down an old barn or ell should ask the town first."
+   ]
+  },
+  {
+   "heading": "Filing permits with the town",
+   "paragraphs": [
+    "Franklin's Building and Inspections Department is on the first floor of the Municipal Building, 355 East Central Street. The town's pages send building, plumbing, gas and electrical applications through its Viewpoint portal, run by OpenGov, and the forms page says paper applications can still be dropped off or mailed to that address. The department's phone is (508) 520-4926. We read those pages through search-engine copies on December 23, 2026, because the town website refused our connection; office hours were not confirmed and are left out.",
+    "Franklin moved to the stretch energy code at the start of 2018, which matters for any addition or gut renovation. National Grid supplies electricity, Eversource supplies gas, and the town runs no light plant of its own."
+   ]
+  },
+  {
+   "heading": "Next door and our nearest photos",
+   "paragraphs": [
+    "Wrentham, Bellingham, Medway and Norfolk all lie about 4 miles from the Franklin center, Millis and Plainville about 6, Milford about 7 and Foxborough about 8. Each one has its own page on this site.",
+    "We have no published job inside Franklin. Of our 7 documented case studies, the nearest is about 10 miles east, and it is described below."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The closest job with photos",
+  "text": "In Mansfield, roughly 10 miles east of Franklin, we photographed a finished kitchen: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room only, not the work behind the walls, and it is our sole kitchen case study."
+ },
+ "faqs": [
+  {
+   "q": "How far do you travel to reach Franklin?",
+   "a": "About 21 miles in a straight line from Northborough, heading southeast. Calls to (508) 816-2726 are picked up Monday through Saturday, 7am to 6pm."
+  },
+  {
+   "q": "Does living near Franklin Common mean my exterior work needs approval?",
+   "a": "Not because of the National Register listing alone. The state layer shows no local historic district under Chapter 40C, though the building permit itself still applies."
+  },
+  {
+   "q": "Where can I confirm your state registration?",
+   "a": "Search #196540 in the Massachusetts Home Improvement Contractor lookup. It belongs to Waterfront Construction, Inc. and is valid into 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034, B25035, B25003); MHC MACRIS via MassGIS; 780 CMR Table 301.2(2); Mass. DOER; MassGIS utilities; Franklin Building & Inspections pages (search copies, 2026-12-23).",
+ "derived": {}
+}

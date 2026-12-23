@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "franklin",
+ "meta": "Window replacement in Franklin, MA: insert or full-frame units, glass for gas, oil and electric heat, and the lead rule on homes before 1978.",
+ "answer": "In Franklin, 41% of homes were built before 1980, so many replacement windows go into an opening covered by the state lead rule, and the rest go into builder-grade units from the 1980s and 1990s that are now fogging and leaking air. Waterfront Construction measures each opening and recommends insert or full-frame from what it finds; general options are on our [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Insert or full-frame in a Franklin opening",
+   "paragraphs": [
+    "An insert unit slides into the existing frame after the sashes, stops and balances come out. It keeps the interior casing and the exterior trim, which makes it the quicker and tidier choice when the old frame is square, dry and solid. The trade-off is glass area: a new frame inside an old one shrinks the daylight opening a little on every side.",
+    "Full-frame replacement removes everything down to the rough opening. It costs more because trim inside and out has to be replaced or reset, but it is the only way to inspect the framing, fix a rotted sill and lap new flashing into the wall. On a house where the siding is coming off anyway, full-frame and new flashing at the same time is the sensible sequence. Many vinyl and aluminum-clad units installed in the 1980s and 1990s were nailed over the house wrap with no sill pan, and a stained subfloor under a window is the usual sign."
+   ]
+  },
+  {
+   "heading": "Choosing glass by what heats the house",
+   "paragraphs": [
+    "The Census reports that 60% of Franklin's occupied homes heat with utility gas, 20% with fuel oil and 16% with electricity. For a gas-heated house, a double-pane low-E unit with argon is the common baseline. Where the furnace burns oil, or where baseboard electric resistance heat is the system, each winter night costs more per degree lost, so a lower U-factor or a triple-pane option on the north and west sides is worth pricing as a separate line.",
+    "Ask the estimate to state the U-factor and the solar heat gain coefficient from the NFRC label of the exact unit, not a marketing tier name. South-facing glass with a higher solar gain can help in winter; west-facing glass over a deck or kitchen may want a lower one to limit summer heat."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Every window replaced in a Massachusetts home built before 1978 falls under the lead-safe renovation rules, whatever the size of the job, because pulling sashes and stops disturbs painted surfaces. That means containment, plastic on the floor, cleanup and verification, and the cost belongs on the estimate. Replacement windows also need a building permit; how Franklin takes applications is described on our [Franklin page](/service-areas/franklin).",
+    "Egress is the other code point. A bedroom window that is shrunk by an insert may no longer meet the emergency escape size, so measure the clear opening of the new unit before ordering."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "Our Lynnfield project, around 36 miles northeast, shows new black windows on a remodeled house and its two-story addition, three of them with arched tops, set into ZIP System sheathing and wrapped walls. It shows new and full-frame openings, not an insert into an old frame."
+ },
+ "faqs": [
+  {
+   "q": "My double-pane window is fogged. Can only the glass be replaced?",
+   "a": "Often yes, if the sash and frame are sound. A glass unit costs less than a whole window, though the frame's air leakage stays as it was."
+  },
+  {
+   "q": "Do I need new trim with insert windows?",
+   "a": "Usually not inside. Outside, the gap between old frame and new unit is covered with capping or trim, which should be priced."
+  },
+  {
+   "q": "How do I tell if my house falls under the lead rule?",
+   "a": "Check the year built on the assessor's record. Anything before 1978 is treated as having lead paint unless a test shows otherwise."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 454 CMR 22.00; Mass. building code.",
+ "derived": {}
+}

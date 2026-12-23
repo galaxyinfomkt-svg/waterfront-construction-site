@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "needham",
+ "meta": "Kitchen remodeling in Needham, MA: gas already piped to 6,447 homes, old pipes and wiring behind mid-century cabinets, hood venting and trade permits.",
+ "answer": "Most kitchens Waterfront Construction would remodel in Needham are in houses from the middle of the last century, where the plumbing, wiring and gas behind the cabinets are as old as the house. The plan for the room has to follow what is found when the walls open. What a kitchen project includes in general is on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What sits behind an old kitchen wall",
+   "paragraphs": [
+    "A kitchen from the 1950s or 1960s may still have galvanized steel supply pipes, a cast iron drain stack, cloth-insulated wiring on a few circuits shared with other rooms, and plaster on gypsum lath. None of it is a reason to avoid a remodel, but each one changes the price. The quote should list allowances for what is likely to be found and say how unexpected work will be priced.",
+    "Before the layout is fixed, look at what carries the floor above. Moving a sink to an island is simple only if the drain can be pitched to the stack. In a ranch, the center wall often supports the ceiling joists; opening it to a dining room needs a sized beam and a permit."
+   ]
+  },
+  {
+   "heading": "Gas, electric and the hood",
+   "paragraphs": [
+    "The Census counts 6,447 Needham homes heated by utility gas, supplied by Eversource, and another 338 on bottled gas. In those houses a gas range is a short run from an existing line, but any new or moved gas piping is work for a gas fitter holding a state license, done under that fitter's permit and pressure-tested before the wall closes.",
+    "Choosing induction instead means a dedicated circuit and often a check of the service panel; Eversource also serves the town's electricity. Ask the electrician to count the new loads: the cooktop, an oven, the dishwasher and the small-appliance circuits the code calls for along the counter.",
+    "A range hood should vent to the outside, not recirculate. Large hoods move enough air that they can call for make-up air, so the hood size should be settled with the electrician and the designer early."
+   ]
+  },
+  {
+   "heading": "Permits and the order of trades",
+   "paragraphs": [
+    "Swapping cabinets, tops and finishes is permit-free under the state code; altering walls or framing is not, and each licensed trade pulls its own permit for pipes, gas and new circuits. In a house built before 1978, demolition of painted walls and trim also falls under the state's lead-safe rules. The [Needham page](/service-areas/needham) explains how the town takes applications.",
+    "A typical sequence runs demolition, framing, rough plumbing, gas and electrical, inspections, insulation where walls are exterior, drywall, flooring, cabinets, templating for the stone, counters, backsplash, and fixtures last."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "For a kitchen in photos, the nearest example is a Mansfield remodel about 17 miles to the south. Painted shaker doors in white surround an island topped in dark, veined stone that drops to the floor at the ends, with a row of three glass pendants above it and gray tile on the wall behind the counters. Only the completed room was photographed, so the rough-in work stays out of view."
+ },
+ "faqs": [
+  {
+   "q": "Could I keep the cabinet boxes and only replace the tops?",
+   "a": "Yes, when the boxes are level and solid. Stone is heavy, so what sits under it has to be sound and firmly fastened."
+  },
+  {
+   "q": "Will I need a new electrical panel?",
+   "a": "Not always. It depends on how much capacity the panel has left once the new kitchen circuits are added."
+  },
+  {
+   "q": "Can the kitchen stay usable during the work?",
+   "a": "Usually not for long. Plan for a temporary kitchen elsewhere in the house."
+  }
+ ],
+ "sources": "ACS 2020-24 heating fuel (B25040); MassGIS utility provider layers; 454 CMR 22.00.",
+ "derived": {}
+}

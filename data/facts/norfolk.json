@@ -294,6 +294,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Norfolk Building Department, Town Hall, One Liberty Lane, Norfolk, MA 02056, phone 508-528-5088, open Monday through Thursday 8:00am-6:00pm. Building, electrical, plumbing, gas and mechanical permits are applied for through the town's Online Permitting Portal (register, apply, pay and track status online). The town publishes a submittal checklist of required documents by project type. Inspections are booked by phone, first come, first served. The Fire Department reviews residential plans that add living space or are substantial in scope, on the same portal.",
+  "permitSource": "https://norfolk.ma.us/departments/building/faq.php ; https://norfolk.ma.us/departments/building/inspections_schedule.php ; Master Submittal Doc List Rev011520 (norfolk.ma.us Document Center). Town site returned 403 to automated fetch on 2026-12-23; read through the search-engine copy.",
+  "historicDistrictRule": "No local historic district (M.G.L. c.40C) in the MHC/MassGIS layer; Rockwood Road, Sullivan's Corner and Wrentham State School are National Register listings only. Demolition delay bylaw not researched.",
+  "checked": "2026-12-23"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -305,6 +311,7 @@
   "7",
   "8",
   "9",
+  "00",
   "01",
   "03",
   "10",
@@ -344,6 +351,9 @@
   "211",
   "319",
   "368",
+  "403",
+  "508",
+  "528",
   "648",
   "780",
   "1680",
@@ -357,12 +367,15 @@
   "3231",
   "3453",
   "3557",
+  "5088",
+  "02056",
   "25003",
   "25024",
   "25034",
   "25035",
   "25040",
   "301.2",
+  "011520",
   "725200"
  ]
 }

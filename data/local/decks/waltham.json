@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "waltham",
+ "meta": "Decks in Waltham, MA: 129 nights of frost, deep footings, ledger bolts into old sills, a 40 psf snow load and small city lots.",
+ "answer": "Plan a Waltham deck for about 129 nights of frost and, often, a small back yard that runs close to the lot line. We design and build decks in the city. Board and railing options sit on the [deck page](/services/decks); permit contacts for the city are listed on the [Waltham page](/service-areas/waltham).",
+ "sections": [
+  {
+   "heading": "Footings for a long frost season",
+   "paragraphs": [
+    "Climate records averaged from 1991 to 2020 give the city about 129 frosty nights, as few as 107 in a mild year and as many as 150 in a severe one. About 27 days a year never get above freezing, and roughly 3 nights reach zero or colder. Soil that cycles so many times lifts any post set too shallow.",
+    "Piers for an attached deck reach past the frost depth Waltham's inspector requires and sit on native, unexcavated ground. A flared base or a footing pad under the tube resists frost grabbing the sides. Stair landings deserve the same care; a landing pad on loose fill moves on its own schedule and leaves the bottom tread out of line.",
+    "Waltham gets about 48 inches of precipitation in a normal year, so the grade under the deck should fall away from the foundation, and a layer of stone under a low deck keeps the framing from sitting in damp air."
+   ]
+  },
+  {
+   "heading": "Ledger, snow and the old sill",
+   "paragraphs": [
+    "The ledger is where attached decks fail. It gets through-bolts or rated ledger screws driven into the house rim, with flashing lapped over the top and behind the siding. On a house built before 1940, what sits behind the siding could be a hand-hewn sill, a fieldstone wall, or framing patched over decades. Bolts need sound wood; where there is none, stand the deck on a second beam and its own posts just off the wall.",
+    "Massachusetts assigns Waltham a ground snow load of 40 psf. A deck below a roof edge or in the lee of a two-story wall gathers drifts heavier than that, so choose joists and their spacing for that corner of the house, not from a generic chart."
+   ]
+  },
+  {
+   "heading": "Small lots, setbacks and wet ground",
+   "paragraphs": [
+    "On a narrow city lot a deck can run into the zoning setback quickly, and stairs count toward that line too. Ask the building department about the setback before the design is final. Any deck fastened to the house needs a permit, and work closer than 100 feet to a wetland can need the Conservation Commission's sign-off before the building application."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck in our videos",
+  "text": "The deck in our 52-second video has pressure-treated rails and balusters, white lattice around the base, and gray boards on the deck and stair treads above white risers. The job's town is unpublished, so the clip is evidence of framing and finish work only, nothing about a Waltham inspection."
+ },
+ "faqs": [
+  {
+   "q": "Which decking holds up better here?",
+   "a": "Composite boards need no stain and do not splinter; treated pine is cheaper, and one bad board is easy to swap. The joists and beams are rot-resistant wood in both cases."
+  },
+  {
+   "q": "Can a second-floor deck go on a two-family?",
+   "a": "It can, but the posts carry far more load and the ledger often lands on a porch rim. Expect drawings for the permit and the other owner's consent where the wall is shared."
+  },
+  {
+   "q": "Do I have to remove my old deck's footings?",
+   "a": "If they are shallow or the wrong size for the new layout, yes. Reusing them only works if they meet the frost depth and line up with the new beams."
+  }
+ ],
+ "sources": "Frost: PRISM grid via NOAA ACIS. Snow load: Mass. building code. Wetlands: 310 CMR 10.02.",
+ "derived": {}
+}

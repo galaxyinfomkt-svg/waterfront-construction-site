@@ -2,12 +2,12 @@
  "service": "siding",
  "town": "berlin",
  "meta": "Siding in Berlin, MA: clapboard on 1800s farmhouses, newer homes built since 2000, and the 117 mph design wind. Free written estimate from Northborough.",
- "answer": "Waterfront Construction replaces and repairs siding in Berlin, a short drive north of our Northborough office. The town's houses fall into two groups, old farmhouses and homes built since 2000, and they call for different materials and different prep. Products and the full process are on our [siding page](/services/siding).",
+ "answer": "Berlin is a short drive north of our Northborough office, and Waterfront Construction re-sides and patches walls all over town. The town's houses fall into two groups, old farmhouses and homes built since 2000, and they call for different materials and different prep. Products and the full sequence of work are explained on the [siding page](/services/siding).",
  "sections": [
   {
    "heading": "Farmhouse walls",
    "paragraphs": [
-    "On a Berlin farmhouse from the 1800s, the original wall is usually wood clapboard nailed over wide board sheathing, sometimes with asphalt or aluminum layered on later. Stripping it is the only way to see the sills and corner posts, and those are where water from an old leak would show.",
+    "On a Berlin farmhouse from the 1800s, the original cladding tends to be wood clapboard nailed over wide board sheathing, sometimes with asphalt or aluminum layered on later. Stripping it is the only way to see the sills and corner posts, and those are where water from an old leak would show.",
     "If rot turns up, put the repair on the estimate as a separate allowance, priced by the board or by the post, so the siding price itself can still be compared between bids.",
     "Fiber cement or primed wood clapboard keeps the narrow exposure these houses were built with. Wide vinyl laps change the face of an old facade noticeably, and trim around windows and corners has to be rebuilt to the old depth."
    ]
@@ -15,14 +15,14 @@
   {
    "heading": "Houses from the last two decades",
    "paragraphs": [
-    "About 42% of Berlin's homes date from 2000 or later. Their walls are typically OSB sheathing behind vinyl, and the spots to inspect are around windows, doors and deck ledgers, where flashing details matter most. Re-siding one is mostly new housewrap with its seams taped and correct flashing at every opening.",
-    "The state building code gives Berlin a design wind speed of 117 mph, and at 322 feet of elevation a house facing open ground takes the weather head on. Pick siding whose wind rating clears that figure, nailed on the maker's schedule."
+    "About 42% of Berlin's homes date from 2000 or later. Their walls are typically OSB sheathing behind vinyl, and the spots to inspect are the edges of windows, doors and deck ledgers, where flashing details matter most. Re-siding one is mostly new housewrap with its seams taped and proper flashing lapped into each opening.",
+    "Massachusetts code rates Berlin for 117 mph wind, and at 322 feet of elevation a house facing open ground takes the weather head on. Pick siding whose wind rating clears that figure, nailed on the maker's schedule."
    ]
   },
   {
    "heading": "Permit",
    "paragraphs": [
-    "A building permit is required for re-siding anywhere in Massachusetts; in Berlin it goes to Inspectional Services. Town details are on our [Berlin page](/service-areas/berlin)."
+    "Every re-siding job in Massachusetts needs a permit, and in Berlin the application goes to Inspectional Services. Hours and contacts are listed on our [Berlin page](/service-areas/berlin)."
    ]
   }
  ],
@@ -38,14 +38,14 @@
   },
   {
    "q": "Does lead matter on a farmhouse?",
-   "a": "On a house built before 1978, removing more than 20 square feet of painted siding or trim puts the tear-off under Massachusetts lead rules for containment and cleanup."
+   "a": "Yes, when the house predates 1978: stripping over 20 square feet of old painted clapboard and trim brings the tear-off under Massachusetts lead rules for containment and cleanup."
   },
   {
-   "q": "Who issues the siding permit?",
+   "q": "Where do I apply for the permit?",
    "a": "Berlin's Inspectional Services, at the Town Offices on Linden Street."
   }
  ],
- "sources": "Census year-built table; state wind map; USGS; lead rules.",
+ "sources": "Housing age: Census table of year built. Wind: Massachusetts design wind map. Elevation: USGS. Lead: state lead rules.",
  "derived": {
   "42": "19+17+6"
  }

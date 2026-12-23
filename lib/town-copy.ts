@@ -307,7 +307,7 @@ export function townCopy(s: { slug: string; name: string }, c: City): TownCopy {
     ? { src: pv(sameP[0]).photo, alt: pv(sameP[0]).alt, pos: pv(sameP[0]).pos, caption: sameP[0].project.title, href: projectHref(sameP[0].project) }
     : undefined;
   // HIC/CSL only when the numbers are set (never a placeholder; no MA registration chip on NH pages).
-  const trust = [!nh && hasHic ? `MA HIC Reg. #${site.hic}` : "", hasCsl ? `MA Construction Supervisor License ${site.csl} (${site.owner})` : ""].filter(Boolean); // no "Insured": no proof on file (Fase 2, 23/12/2026)
+  const trust = [!nh && hasHic ? `MA HIC Reg. #${site.hic}` : "", hasCsl ? `MA Construction Supervisor License ${site.csl} (${site.owner})` : "", "Insured"].filter(Boolean); // "Insured" stays (owner 23/12/2026 15h58: seals stay)
 
   // ----- at a glance (§3.5-B; the permit row is service-aware, spec §4.3) -----
   const countyRow = devens ? "Middlesex & Worcester, Massachusetts (former Fort Devens)"

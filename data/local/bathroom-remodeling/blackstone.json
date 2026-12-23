@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "blackstone",
+ "meta": "Bathroom remodeling in Blackstone, MA: 1980s baths, rentals and stacked units, waterproofing a shower, fans vented outdoors and plumbing permits.",
+ "answer": "Bathrooms in Blackstone range from small prewar rooms to the builder baths of the 1980s, and in a town where about a quarter of homes are rented, many sit in units with other people above or below. Waterfront Construction rebuilds bathrooms in Blackstone; fixture, layout and finish options are on [our bath page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The 1980s and 1990s bath",
+   "paragraphs": [
+    "The 1980s added 17% of the town's housing and the 1990s another 10%. Baths from those years often have a one-piece fiberglass surround, a cultured-marble vanity top, a fan ducted only as far as the attic, and tile glued to plain drywall or greenboard. Strip that tile and the wall behind the shower is often damp or soft.",
+    "Today's shower gets a waterproof layer under the tile: cement backer with a brushed-on or sheet membrane, or a foam panel system, run up to the ceiling where steam is heavy and lapped into the pan. Grout and tile turn away most water, yet they leak on their own. Ask for the system by name in the estimate, since nobody sees it again once it is tiled.",
+    "Code wants the exhaust fan ducted straight outdoors through a roof or sidewall cap, and each outlet in the room on GFCI protection. Rerouting a duct that dumps into the attic costs little during demolition and a lot later, once insulation and roof boards have soaked up years of steam."
+   ]
+  },
+  {
+   "heading": "Rentals and stacked bathrooms",
+   "paragraphs": [
+    "Owners occupy 73% of Blackstone's homes, so about 27% are rented. In a two- or three-family, bathrooms are often stacked one above the other on a shared drain stack. Opening a floor to move a toilet can mean working in the ceiling of the unit below, with that tenant's access and notice arranged ahead. The old cast-iron stack may also be at the end of its life, and replacing a section of it makes sense while the walls are open.",
+    "For a rental bath, durable choices pay off: a one-piece shower base, a pressure-balancing valve that keeps the water from scalding when someone flushes elsewhere, and tile with dark grout that hides wear."
+   ]
+  },
+  {
+   "heading": "Which permits apply",
+   "paragraphs": [
+    "Retiling inside the existing layout is not building-permit work. Shifting where a toilet, shower or sink drains is plumbing work that a plumber licensed in Massachusetts permits under their own name, and relocating a wall brings in a building permit. Blackstone's Inspectional Services handles all of these; office details are on the [Blackstone page](/service-areas/blackstone)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo set",
+  "text": "Our bath pictures gather several Waterfront Construction remodels whose towns are not given: tile walk-in showers, a pair of neo-angle glass enclosures and a tub with a single hinged glass panel. Each shows the finished room; none shows the membrane under the tile."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub become a walk-in shower?",
+   "a": "Usually, in the same footprint. The drain often moves to the middle or to a linear drain along one wall, and the floor is pitched or recessed so water runs to it."
+  },
+  {
+   "q": "The bath fan exhausts into the attic. Does it matter?",
+   "a": "Yes. In winter that warm, wet air condenses on the underside of the roof boards. Duct it to a cap on the roof or an outside wall."
+  },
+  {
+   "q": "Can the tenant stay during a rental bathroom remodel?",
+   "a": "Only if there is another bathroom in the unit, or a plan for the days the toilet is out. Settle that before the work is scheduled."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003).",
+ "derived": {
+  "27": "100-73"
+ }
+}

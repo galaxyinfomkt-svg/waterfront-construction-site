@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "waltham",
+ "meta": "Bathroom remodeling in Waltham, MA: 69% of homes predate 1980, so drains, venting and subfloors need checking. Waterproofing, permits and small baths.",
+ "answer": "Seven in ten Waltham homes were built before 1980, which puts most bathroom remodels in the city on top of old drains, old subfloors and fans that may vent nowhere. Waterfront Construction remodels bathrooms here; fixtures, tile and the remodel sequence are on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What a pre-1980 bathroom tends to hide",
+   "paragraphs": [
+    "The Census puts 69% of the city's housing before 1980. Bathrooms of that age often have a cast-iron or galvanized drain, a lead or brass bend under the toilet, and a tub set on joists notched to make room for the trap. Once the floor is open, those cuts are the first thing to check, because a sagging joist cracks new tile within a year.",
+    "Mortar-bed tile from the 1950s and 1960s is heavy but flat; it can come out in chunks, and the subfloor under it is sometimes boards on the diagonal that need a plywood layer before new tile. Wall tile set on plaster or drywall without a membrane may have let water into the studs around the tub for decades. Expect to replace some framing, and ask for an allowance on the estimate so the price of repairs is agreed in advance.",
+    "Shut-off valves, if there are any, may be gate valves that no longer close. Swapping them for quarter-turn valves while the wall is open costs little."
+   ]
+  },
+  {
+   "heading": "Water, air and the permits that go with them",
+   "paragraphs": [
+    "A shower that lasts starts with a continuous waterproof layer: an adhered sheet membrane or a liquid membrane over cement board, sloped to the drain, with the curb and niche wrapped the same way. Grout and tile shed water; they do not stop it.",
+    "The exhaust fan has to vent straight outdoors, not into the attic or a soffit, and each outlet in the room has to be on a GFCI. Retiling alone needs no building permit, but moving the toilet, shower or vanity drain means a licensed plumber files a plumbing permit, and moving a wall needs a building permit. The city office is listed on our [Waltham page](/service-areas/waltham)."
+   ]
+  },
+  {
+   "heading": "Small rooms and stacked units",
+   "paragraphs": [
+    "Many older baths are five feet wide, the length of a standard tub. A walk-in shower can fit in the same footprint if the drain can move, which in a two-family or condo with a unit below depends on the joists and the ceiling underneath. A curbless entry needs the floor framing lowered or the drain recessed, so ask whether it is possible before you choose the tile."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "The gallery gathers several of our finished bathrooms: walk-ins in tile, two neo-angle enclosures, a tub with a hinged glass panel, all in frameless glass. No town is named for them, so they illustrate finish quality, not a Waltham drain or permit."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cast-iron tub?",
+   "a": "Usually, if the enamel is sound. It can be reglazed, and new tile goes around it, but the drain and overflow should still be replaced."
+  },
+  {
+   "q": "Is a tub needed for resale?",
+   "a": "Having at least one tub in the house is a common preference; a second bath can go to a shower only."
+  },
+  {
+   "q": "What about a bathroom in the basement?",
+   "a": "A below-grade toilet often needs an ejector pump. New drain lines go on a licensed plumber's permit."
+  }
+ ],
+ "sources": "Year built: Census ACS, table B25034. Permits: Mass. plumbing, electrical and building codes.",
+ "derived": {}
+}

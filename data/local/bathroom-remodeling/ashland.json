@@ -2,7 +2,7 @@
  "service": "bathroom-remodeling",
  "town": "ashland",
  "meta": "Bathroom remodeling in Ashland, MA: baths in two- to four-family buildings, rentals, drains and venting, waterproofing and permits.",
- "answer": "Bathroom remodels in Ashland are handled by Waterfront Construction, 10 miles southeast of Northborough. About one Ashland home in six is in a building with two to four units, where a bathroom sits above or beside a neighbour's ceiling. Fixtures, tile and glass are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "answer": "Bathroom remodels in Ashland are handled by Waterfront Construction, 10 miles southeast of Northborough. About one Ashland home in six is in a building with two to four units, where a bathroom sits above or beside a neighbour's ceiling. Choices of tub, shower, tile and enclosure are discussed on the [bathroom remodeling page](/services/bathroom-remodeling).",
  "sections": [
   {
    "heading": "Baths in multi-unit buildings",
@@ -14,21 +14,21 @@
   {
    "heading": "Drains, fans and outlets",
    "paragraphs": [
-    "New tile over the same layout is permit-free. Relocating a toilet, shower or vanity drain is plumbing work that a licensed plumber permits, and in a stacked building it can mean opening the ceiling below. Fan exhaust has to leave the building rather than dump into an attic, and each receptacle in the room must be GFCI protected.",
-    "Baths in the 29% of homes built before 1960 are often small, with cast-iron tubs and plaster walls. Converting the tub to a curbless or low-curb shower changes both the drain and the wall waterproofing. Permit contacts for the town are listed on our [Ashland page](/service-areas/ashland)."
+    "Retiling without moving anything needs no permit. Move a toilet, shower or sink drain and a licensed plumber has to file for it, and in a building with units stacked over each other that can mean cutting into the downstairs neighbor's ceiling. Fan exhaust has to leave the building rather than dump into an attic, and each receptacle in the room must be GFCI protected.",
+    "Baths in the 29% of homes built before 1960 are often small, with cast-iron tubs and plaster walls. Converting the tub to a curbless or low-curb shower changes both the drain and the wall waterproofing. Ashland's inspection office is on the [Ashland page](/service-areas/ashland)."
    ]
   },
   {
    "heading": "Moisture",
    "paragraphs": [
-    "A fan sized for the room and run on a timer clears moisture that would otherwise end up in the ceiling or behind tile. Duct runs should be short, insulated where they cross a cold attic, and end at a hooded wall or roof cap. In a pre-1978 building, tearing out painted walls can cross the 6 square foot lead threshold for the room."
+    "A fan sized for the room and run on a timer clears moisture that would otherwise end up in the ceiling or behind tile. Duct runs should be short, insulated where they cross a cold attic, and end at a hooded wall or roof cap. Demolishing old painted plaster in a building from before 1978 can easily exceed the 6-square-foot-per-room line where lead-safe rules begin."
    ]
   }
  ],
  "job": {
   "projectId": "bathroom-remodels",
   "heading": "Bathrooms in our photos",
-  "text": "The bath photos we publish come from several remodels with no town attached: tiled walk-ins, two neo-angle enclosures, a tub-shower behind a hinged glass panel and frameless glass in each."
+  "text": "Our published bathroom photos mix several jobs whose locations are not recorded. Among them: walk-in showers finished in tile, a pair of neo-angle stalls, and a tub with a hinged glass screen, all with frameless glass."
  },
  "faqs": [
   {
@@ -37,14 +37,14 @@
   },
   {
    "q": "Is an exhaust fan required?",
-   "a": "Yes. Every bathroom needs a fan that vents to the outside."
+   "a": "Yes, and it has to exhaust outdoors, not into the attic."
   },
   {
    "q": "Can the old tub be replaced by a shower?",
    "a": "Usually. The drain may need resizing and the walls a full waterproofing membrane."
   }
  ],
- "sources": "ACS 2020-24 (B25024, B25003, B25034); MA plumbing code; NEC GFCI rule; Ashland Inspection Services, 2026-12-10.",
+ "sources": "Unit types, tenure and age: Census ACS 2020-24, B25024, B25003 and B25034. Drains: Massachusetts plumbing code. Outlets: NEC ground-fault rule. Permits: Ashland Inspection Services, checked 2026-12-10.",
  "derived": {
   "25": "100-75"
  }

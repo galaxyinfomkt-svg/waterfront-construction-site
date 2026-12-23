@@ -2,7 +2,7 @@
  "service": "home-remodeling",
  "town": "marlborough",
  "meta": "Whole-home and interior remodeling in Marlborough, MA: condos, two-families, older downtown houses and the city's permits. Free itemized estimate.",
- "answer": "Waterfront Construction takes whole-home and interior remodels in Marlborough, from a full first floor in a single house to a unit in a larger building. With 4,941 homes in buildings of five or more units, a remodel in this city often starts with the condominium's rules, not with the floor plan. The general scope of a remodel is on our [home remodeling page](/services/home-remodeling).",
+ "answer": "Interior work in Marlborough ranges from gutting the first floor of a detached house to redoing one unit inside a bigger building. The city counts 4,941 homes in structures of five or more units, so the first document to read is often the master deed, before any sketch. For what a full remodel involves anywhere, see the [home remodeling page](/services/home-remodeling).",
  "sections": [
   {
    "heading": "Condos and multi-unit buildings",
@@ -15,8 +15,8 @@
   {
    "heading": "Older houses and the city's permits",
    "paragraphs": [
-    "About 30% of Marlborough's homes were built before 1960, and the historic inventory records 53 Bungalow and 121 Colonial Revival buildings from the early 1900s. Those houses often have plaster walls, a center stair and small rooms that owners want to open up. Finding which walls carry the floors above comes first. Old wiring and steel or galvanized supply pipe often turn up once walls open, and both are cheaper to replace while the room is bare than later through finished plaster.",
-    "Moving walls is a building permit job with the city, and each licensed trade files its own permit for pipes, gas or wiring, all on OpenGov; the office is on our [Marlborough page](/service-areas/marlborough). Opening painted walls in a pre-1978 home also brings in the state lead rules."
+    "Roughly 30% of the city's housing predates 1960; MACRIS lists 121 Colonial Revival and 53 Bungalow buildings from the early twentieth century. Those houses often have plaster walls, a center stair and small rooms that owners want to open up. Finding which walls carry the floors above comes first. Old wiring and steel or galvanized supply pipe often turn up once walls open, and both are cheaper to replace while the room is bare than later through finished plaster.",
+    "The city wants a building permit for relocated walls, and the plumber, gas fitter and electrician each apply separately, all through OpenGov; contact details sit on the [Marlborough page](/service-areas/marlborough). Cutting into painted plaster in a house older than 1978 adds Massachusetts lead-safe requirements."
    ]
   }
  ],
@@ -35,5 +35,5 @@
    "a": "Yes, with planning for noise, dust, and keeping shared utilities and exits working."
   }
  ],
- "sources": "Census ACS 2020-24 (B25024, B25034); MHC MACRIS via MassGIS; 454 CMR 22.00; IRC R310; City of Marlborough OIS, checked 2026-12-10."
+ "sources": "Units and year built: Census ACS 2020-24, B25024 and B25034. Styles: MHC's MACRIS through MassGIS. Lead: 454 CMR 22.00. Basement egress: IRC R310. Permits: Marlborough Office of Inspectional Services, checked 2026-12-10."
 }

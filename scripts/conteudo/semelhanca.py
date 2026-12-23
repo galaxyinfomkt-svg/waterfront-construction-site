@@ -63,7 +63,7 @@ def sheet(town):
 # hub, data/facts/_hero_captions.json, read from the live site), the HIC trust line (MA only) and the one-line
 # estimate band (components/FormBand.tsx). They are now part of the frame, so the gate measures what the crawl sees.
 CAPTIONS = json.load(open(os.path.join(FACTS, "_hero_captions.json"), encoding="utf-8"))
-FORMBAND = "Free estimate Tell us about your project"  # FormBand short on town pages (heading only)
+FORMBAND = "Free estimate Tell us about your project Insured"  # FormBand short on town pages (heading + Insured seal)
 POOLS = json.load(open(os.path.join(FACTS, "_hero_pools.json"), encoding="utf-8"))
 _PLACE = {"LYNN": "Lynnfield, MA", "MANS": "Mansfield, MA", "SALEM": "Salem, NH", "NEED": "Needham, MA", "BATHS": ""}
 _PREFIX = {"HA": "home-addition-exterior-lynnfield-ma", "MAN": "kitchen-remodel-mansfield-ma", "BATH": "bathroom-remodels",
@@ -85,7 +85,7 @@ def hero_caption(svc, town):
 
 
 def trust(t):
-    return "" if t.get("state") == "NH" else "MA HIC Reg. #196540"
+    return "Insured" if t.get("state") == "NH" else "MA HIC Reg. #196540 Insured"  # "Insured" back (owner 23/12 15h58)
 
 
 def frame(p):

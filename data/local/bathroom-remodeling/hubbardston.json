@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hubbardston",
+ "meta": "Bathroom remodeling in Hubbardston, MA: small baths in pre-1960 houses, old drains, fiberglass surrounds, waterproofing and venting to the outdoors.",
+ "answer": "A bathroom remodel in Hubbardston starts with the wall behind the tub and the fan that ought to vent outside and often does not. Waterfront Construction remodels baths in town, from tight older rooms to the fiberglass surrounds of later decades. Scope and materials are listed on the [bathroom remodeling service page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths in the older houses",
+   "paragraphs": [
+    "About 19% of the homes predate 1960. Their bathrooms were often fitted into a former bedroom corner or under a roof slope, with a cast-iron tub, cast-iron or galvanized drain lines and no fan at all. Before a layout is drawn, measure the ceiling height above the tub and note the direction of the joists below. Moving a toilet even a short distance can need a new drain path under the floor, and a plumber holding a state license pulls the permit for it.",
+    "Galvanized supply pipe narrows inside with rust as it ages. If the walls are open anyway, replacing those lines back to the main shutoff costs far less than opening finished walls later."
+   ]
+  },
+  {
+   "heading": "Fiberglass surrounds and what replaces them",
+   "paragraphs": [
+    "Homes built in the 1970s, 12% of the total, and in the years after often have one-piece fiberglass tub surrounds. When one comes out, check the studs and subfloor at the drain end for stains and soft spots, since leaks there run unseen for years.",
+    "New tile alone does not require a building permit, yet what keeps water out is the backing: cement board coated with a roll-on or fabric waterproofing, or a foam panel system, carried down over the tub's lip, with a shower base pitched toward the drain. Ask which system the estimate uses and how the corners and niches are sealed."
+   ]
+  },
+  {
+   "heading": "Venting a bath in a cold climate",
+   "paragraphs": [
+    "The fan's duct must end at a hood on the outside of the house. Shower air let loose in an unheated attic turns to frost on the roof boards, then drips onto the ceiling or feeds mold along the rafters. Wrap the duct in insulation, run it as short as possible with a downhill pitch to the exterior, and choose a fan rated for the room's size with a humidity control that keeps it going after you step out. Outlets in a bathroom all need ground-fault protection.",
+    "Local permit questions are taken up on the [Hubbardston page](/service-areas/hubbardston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bath photos",
+  "text": "Our bath gallery collects finished rooms from several remodels in the state, with the towns left off: tiled walk-ins, corner showers with angled glass, and a tub with a swinging glass panel. You see the final tile and glass. The waterproofing under the tile does not appear."
+ },
+ "faqs": [
+  {
+   "q": "Can new tile go over the old tile?",
+   "a": "On a flat, solid floor it can. In a shower it hides any water damage behind the old tile and adds weight, so taking it out lets the wall be checked."
+  },
+  {
+   "q": "Is a curbless shower possible in an older house?",
+   "a": "Sometimes, if the floor framing can be lowered or the floor around it built up. Joists that cannot be cut are the usual limit, and that is known once the floor is open."
+  },
+  {
+   "q": "What makes paint flake off a bathroom ceiling?",
+   "a": "Usually a fan that is undersized, dumps into the attic, or gets shut off too early. Repaint only after the venting is fixed, otherwise the flaking returns."
+  }
+ ],
+ "sources": "Census table B25034; state plumbing and electrical codes.",
+ "derived": {}
+}

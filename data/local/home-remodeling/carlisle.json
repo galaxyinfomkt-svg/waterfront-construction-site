@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "carlisle",
+ "meta": "Home remodeling in Carlisle, MA: opening up 1970s and 1980s floor plans, bearing walls, basement bedrooms and the few condo buildings in town.",
+ "answer": "Waterfront Construction remodels the inside of Carlisle houses, about 21 miles northeast of Northborough. With a typical build year of 1976 and almost every home a detached house, a remodel here often means reworking a layout drawn for another era. How a whole-house remodel is planned and staged is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Layouts from the mid-1970s",
+   "paragraphs": [
+    "The Census puts the median year of construction in Carlisle at 1976. Plans from that period tend to divide the first floor into a closed kitchen, a formal dining room, a living room and a separate family room, often with a central hall and a stair in the middle. Reworking that plan usually means fewer, larger rooms, more light at the back of the house and a kitchen that faces the yard.",
+    "Before any wall is marked for removal, someone has to trace the loads. When joists or a roof point load rest on that wall, the replacement is a beam engineered for its span and its share of roof snow, with posts that continue the load to the foundation and pads under them that can bear it. A flush beam hidden in the ceiling costs more than a dropped one but keeps the room clean. Get a stamped beam calculation in hand before demolition starts on a load-bearing wall, and ask what the estimate assumes about ducts, wires and plumbing inside that wall."
+   ]
+  },
+  {
+   "heading": "The basement and the code",
+   "paragraphs": [
+    "A finished basement is a common way to add space without changing the footprint. Put a bedroom down there and the residential code (R310) asks for a way out besides the stairs: an egress window or exterior door of minimum clear size with a sill low enough to reach, usually meaning a saw cut through the concrete and a dug well outside it. A basement bedroom also counts toward the septic design on a lot with no sewer, so the Board of Health has to agree before it is built.",
+    "Moisture comes first in any below-grade room: check for water at the walls after a heavy rain, plan a vapor-open insulation on the foundation, and keep the oil tank, the well equipment and the electrical panel accessible. Moving walls is building-permit work, and each trade touched, plumber, gas fitter or electrician, files its own permit under its Massachusetts license."
+   ]
+  },
+  {
+   "heading": "Houses, and the few buildings with neighbours",
+   "paragraphs": [
+    "Census tables split Carlisle's 1,805 homes this way: 1,682 detached, 13 attached single-family, 15 in two-unit structures, 20 in structures with three or four units, and 75 inside larger complexes. On a detached house the owner decides alone. In a unit that shares a wall, a floor or a roof, the condominium documents set what may be changed, from plumbing risers to flooring that carries noise, so read them before planning. Building Department details are on our [Carlisle page](/service-areas/carlisle)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I live in the house during a remodel?",
+   "a": "Often, if the work is phased so a kitchen or a bathroom stays usable. Ask for a written phase plan and how dust walls and access will be handled."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not always. Removing a bearing wall needs an engineer's beam design; a full layout change benefits from drawings. Smaller jobs can be drawn by the contractor."
+  },
+  {
+   "q": "Is my basement ceiling high enough to finish?",
+   "a": "Measure from the slab to the bottom of the joists and to the lowest duct or beam. The code sets a minimum height for habitable rooms, and ducts often decide it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25024); IRC R310; 310 CMR 15.000; MA building and trade permit rules, 2026-12-23.",
+ "derived": {}
+}

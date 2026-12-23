@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "carlisle",
+ "meta": "Interior painting in Carlisle, MA: plaster in pre-1940 houses, the 6 sq ft lead line per room, wood-stove soot, and painting with windows shut.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Carlisle homes, about 21 miles from Northborough. Here the owner is almost always the one living in the rooms being painted, and the house may be heated in part by a wood stove, so dust control, ventilation and soot all shape the job. Our interior prep and product choices are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, drywall and what the decade tells you",
+   "paragraphs": [
+    "In Carlisle, 13% of homes were built before 1940 and 21% before 1960. Houses from before the war usually have plaster on wood or metal lath, which cracks along the lath lines and at the corners of doors and windows; later houses have drywall, where the failures are popped screws and taped seams that open. The repair is different: plaster cracks need to be keyed and taped with a setting compound so they do not reappear, while drywall seams can be re-taped and skimmed.",
+    "Older trim is often painted with oil or alkyd enamel, and latex rolled straight onto it peels in strips. A quick test with rubbing alcohol on a cotton swab tells which is there; glossy oil trim needs a light sanding or a deglosser and a bonding primer before any water-based top coat."
+   ]
+  },
+  {
+   "heading": "The lead line inside the house",
+   "paragraphs": [
+    "In a home built before 1978, Massachusetts lead-safe rules apply as soon as paid work disturbs more than 6 square feet of painted surface in one room. Sanding a window sill, stripping a door and scraping the cracked ceiling of a single room can cross that line quickly. The rules call for plastic containment, no dry sanding or open-flame removal, and a cleanup check before the room is reopened, which matters most where children live. Ask whether the estimate treats each room separately against the 6-square-foot threshold, and what testing will be done first."
+   ]
+  },
+  {
+   "heading": "Wood heat, closed windows and a lived-in house",
+   "paragraphs": [
+    "The Census counts 61 Carlisle homes heated mainly with wood. Where a stove or fireplace runs, soot settles on ceilings and on the wall above the stove, and paint applied over it stains through. Those surfaces need washing with a degreaser and a stain-blocking primer before the finish coat.",
+    "Winter is a good season for indoor work, but the town averages 29 days a year when the temperature outside never climbs above freezing, and windows stay shut. Low-odor, low-VOC paints help, so does a box fan exhausting through one cracked window, and the heat should stay on so the walls remain above the paint's minimum temperature. Owners live in 94% of occupied homes in town, so the estimate should say which rooms are worked at a time, how furniture is moved and protected, and when each room can be used again. Town contacts are on our [Carlisle service area page](/service-areas/carlisle)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat or eggshell on walls?",
+   "a": "Flat hides surface flaws in old plaster but marks easily; eggshell washes better. A washable matte is a middle choice for hallways and family rooms."
+  },
+  {
+   "q": "Should ceilings be painted before walls?",
+   "a": "Yes. Ceiling first, then walls, then trim, so drips and roller spray land on surfaces not yet finished."
+  },
+  {
+   "q": "Do I need to empty the room?",
+   "a": "Small items and art, yes. Heavy furniture can usually be grouped in the center and covered, leaving room to work along the walls."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040, B25003); NOAA RCC-ACIS, 1991-2020; 454 CMR 22.00, 2026-12-23.",
+ "derived": {}
+}

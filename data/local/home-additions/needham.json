@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "needham",
+ "meta": "Additions in Needham, MA: the porch we built on a colonial here, roof tie-ins under 40 psf snow, energy rules for new rooms, accessory apartments.",
+ "answer": "Our one documented project inside Needham is an addition: a covered porch built along the face of a two-story colonial, photographed from the first shovel to the roof framing. Bigger additions in town raise the same questions, only more of them. The steps of an addition from design to finish are described on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What a porch teaches about the bigger job",
+   "paragraphs": [
+    "Even an open porch is a small building. It needs footings or a foundation wall that reaches below frost, a beam to carry the roof, and a roof that meets the house where water will try to run in. On the Needham job, the trench was dug tight to the house and concrete went in before any post stood up, because a porch roof hung off a front wall without its own support pulls on that wall every winter.",
+    "The joint between old and new is where most additions fail. Where a new roof or wall butts into existing siding, the siding comes off along that line, the sheathing gets a membrane, and step flashing is woven in course by course. Caulk at that seam is a sign the flashing was skipped.",
+    "Match is the other half. On a colonial the eye reads roof pitch, the depth of the overhang, corner board width and how the windows line up with the ones already there. Copying those dimensions, and setting the new wall a few inches behind the old face, hides the seam better than any paint colour."
+   ]
+  },
+  {
+   "heading": "Loads, codes and heat",
+   "paragraphs": [
+    "Under 780 CMR, a roof in Needham is designed for a ground snow figure of 40 psf, with 35 psf applied to a flat roof. A lower addition roof tucked against a taller house collects the snow that slides and blows off the main roof, so the framing at that junction carries far more than the open-field number. Ask the engineer to note the drift load on the drawings.",
+    "The town took up the stretch energy code in 2019 and the specialized code in 2024. That second code is aimed mostly at whole new buildings; added rooms answer to the energy provisions for additions. The drawings should state which path they follow, because it settles wall thickness, exterior foam, air sealing targets and whether the new space can be heated by extending the existing system or needs its own heat pump."
+   ]
+  },
+  {
+   "heading": "Room on the lot, and an apartment option",
+   "paragraphs": [
+    "Zoning decides the footprint before design does. We have not confirmed Needham's setback and coverage figures for each district, so get them from the building department or the zoning by-law for your parcel, along with a surveyed plot plan. If the house runs on a private septic system, a new bedroom goes to the Board of Health under Title 5; check whether your street is sewered.",
+    "State law since February 2, 2025 permits a single accessory apartment in a single-family zone without a special permit, capped at 900 square feet or half the floor area of the principal dwelling, whichever is less. It still takes a building permit and has to fit the site rules. Removing a large part of a listed old house first can bring a six-month hold under General By-law 2.11.5; the [Needham page](/service-areas/needham) sums up the town offices and filing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The porch on a Needham colonial",
+  "text": "The photo set shows excavation along the front of the house, a new concrete foundation, the porch posts going up and the roof framing taking shape against Tyvek house wrap. It ends before trim and finish, and since a porch is unheated, it says nothing about insulation or the energy code."
+ },
+ "faqs": [
+  {
+   "q": "Is going up cheaper than going out?",
+   "a": "Not by default. A second floor spares the yard but asks more of the existing foundation and walls; a ground-floor wing needs its own foundation."
+  },
+  {
+   "q": "Can the porch roof be tied into my existing roof?",
+   "a": "Often, but where the two meet becomes a valley or a wall joint that has to be flashed and framed for the snow that collects there."
+  },
+  {
+   "q": "Do I need a survey?",
+   "a": "For most additions, yes. The setback check is made against the lot lines, and an old plot plan may not show them accurately."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); Mass. DOER adoption list; 2025 state ADU law; 310 CMR 15.000; Needham Historical Commission (search copy, 2026-12-23).",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "needham",
+ "meta": "Home remodeling in Needham, MA: 1,995 homes in larger buildings, two-families, removing walls in post-war houses, and finishing basements.",
+ "answer": "Remodeling a Needham home can mean opening a single-family floor plan, reworking a unit in one of the town's larger condominium buildings, or turning a basement into living space. Waterfront Construction handles the walls, structure and trades that come with layout changes. What a general remodel covers is on our [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condominiums and multi-family buildings",
+   "paragraphs": [
+    "Needham has 1,995 homes inside buildings of five units or more, by the Census count, plus 317 in two-family houses and 110 in three- and four-unit buildings. In a condominium the board normally controls everything past the interior finishes: bearing walls, plumbing stacks, the floor-ceiling assembly between units and the fire separations. Go through the master deed and the rules first, and expect the board to ask for drawings and the contractor's state registration.",
+    "Work in a unit also has limits the owner of a house does not face: working hours, elevator use, parking for a dumpster, and sound rules for flooring. Hard floors over another unit often need an acoustic underlayment."
+   ]
+  },
+  {
+   "heading": "Opening walls in post-war houses",
+   "paragraphs": [
+    "Houses from the middle of the last century were built with small rooms. In a ranch or cape, the wall down the middle of the house usually carries the ceiling joists or the floor above. Removing it needs a beam sized by an engineer or by code tables, posts down to proper footings, and a building permit. A flush beam hidden in the ceiling costs more than one that drops below it.",
+    "Before any wall comes down, find what runs through it: ducts, a plumbing vent, wiring. Moving them requires the licensed trades and their permits.",
+    "Plaster walls in these houses are heavy and dusty to remove. Containing the dust with plastic and negative air keeps it out of the rest of the house, and in a home built before 1978 that containment is also part of the lead-safe rules for demolition."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A finished basement in Needham has to deal with ground moisture. With about 48 inches of precipitation a year, check the foundation for damp spots and efflorescence, grade the soil away from the house and confirm gutters drain well clear of the walls before framing. Insulate the walls with rigid foam against the concrete rather than fiberglass, which holds moisture.",
+    "Any new basement bedroom has to have an escape route to the outside, either a door or a window large enough for an adult to climb through, with a well dug out where the sill is below grade. How Needham handles permits is described on the [Needham page](/service-areas/needham).",
+    "Ceiling height and the location of the boiler, oil tank or water heater also shape a basement plan. Mechanical equipment needs clearance and service access, and an oil tank in a finished space should be checked for age and leaks before walls go around it."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at the joist direction above it and what sits on top. An engineer or experienced builder should confirm before any demolition."
+  },
+  {
+   "q": "Can I remodel my condo without the board's approval?",
+   "a": "Interior finishes are often allowed, but structure, plumbing and anything shared usually need approval. Check your documents."
+  },
+  {
+   "q": "Is a permit needed to finish my basement?",
+   "a": "Yes, once framing, wiring or plumbing is added. A bedroom down there also needs its own escape opening."
+  }
+ ],
+ "sources": "ACS 2020-24 units-in-structure table (B25024); NOAA ACIS precipitation normals; IRC R310.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "carlisle",
+ "meta": "Bathroom remodeling in Carlisle, MA: drains to a septic tank, fan ducts through a cold attic, waterproofing behind tile and the plumbing permit.",
+ "answer": "Waterfront Construction rebuilds bathrooms for Carlisle owners, about 21 miles northeast of Northborough. Every toilet and shower in town drains to a septic system on its own lot, and a bath fan here pushes warm, wet air through an attic that sits below zero on the coldest nights. Fixtures, tile and the order of work are explained on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The drain ends in the yard",
+   "paragraphs": [
+    "Carlisle has no sewer, so a bathroom drain runs to a tank and a leach field, both sized for the house when the system was approved. Replacing a vanity or a toilet in place changes little. Adding a second shower, a soaking tub or a full new bathroom adds water to a system that may be decades old, and the Board of Health has its own supplementary septic regulations, in force since June 1, 2024. Before a new bathroom is designed, ask the Board what review it needs, and have the tank inspected if it has not been pumped recently.",
+    "Fixture choice helps. A low-flow toilet and a shower valve with a restricted head lower daily volume, and a large tub filled every night is the fixture most likely to overload a small field. Relocating any drain, toilet, shower or sink, puts the job under a plumbing permit pulled by a licensed plumber, while new tile on the old layout is exempt from building permits."
+   ]
+  },
+  {
+   "heading": "Venting through a cold attic",
+   "paragraphs": [
+    "Climate normals for the town center record roughly 5 nights each winter when the thermometer reaches zero Fahrenheit or lower. A bath fan duct that runs through an unheated attic carries warm, saturated air into that cold, and if the duct is bare flex lying on the insulation, the moisture condenses inside it and runs back into the ceiling. Wrap the duct in insulation, run it as short as the framing allows with a slight fall toward the exterior, and terminate it at a dampered hood on a wall or the roof rather than dumping it under the eaves.",
+    "Code wants that air delivered outside the building and ground-fault protection on each outlet in the room. Ask the estimate to name the fan's airflow and the duct route, since a quiet fan that moves too little air is the usual reason mirrors stay fogged and grout grows mildew."
+   ]
+  },
+  {
+   "heading": "What goes behind the tile",
+   "paragraphs": [
+    "Water passes through grout over time, so the real barrier is the layer under the tile: a sheet membrane set in thinset or a brushed-on liquid, carried unbroken from the drain flange to above the shower head, on top of a pitched mortar bed or a preformed tray. Ask which system is used and whether it is flood-tested before tile goes on. In houses from the 1970s, the original tub surround may sit over plain drywall, and the wall behind it is worth opening.",
+    "If the well water leaves iron or scale, a lighter grout and a glass coating on shower panels make cleaning easier. Permit contacts are on our [Carlisle service area page](/service-areas/carlisle)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "The bathroom album we publish pulls finished pictures from more than one job: open tiled showers, a pair of corner neo-angle enclosures, and a tub fitted with one swinging glass panel, all without metal frames. Locations are left off, and nothing in those pictures reveals the waterproofing layer or the fan duct."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a bathroom in the basement?",
+   "a": "Often, but a basement drain below the septic outlet needs a pump to lift waste. Ask whether that is in the plan and how its alarm works."
+  },
+  {
+   "q": "Can an older floor take a zero-threshold shower?",
+   "a": "It needs the floor lowered or built up to slope to the drain. In wood-framed floors that can mean reworking joists, so it has to be checked on site."
+  },
+  {
+   "q": "Do I need a permit to replace a tub with a shower?",
+   "a": "If the drain moves or new piping goes in, a licensed plumber files a plumbing permit. A same-spot swap of finishes needs no building permit."
+  }
+ ],
+ "sources": "Carlisle Board of Health regulations and town documents; PRISM climate normals; state plumbing code, read 2026-12-23.",
+ "derived": {}
+}

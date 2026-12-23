@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "waltham",
+ "meta": "Painting inside Waltham, MA homes, half of them rented: tenant turnover, plaster repair, lead rules room by room, occupied units.",
+ "answer": "With renters in half of Waltham's occupied homes, much indoor painting here is timed around a lease: the week between tenants, or a unit with someone still living in it. We paint houses and apartments in the city, ceilings to baseboards; products and prep are described on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "When the unit is a rental",
+   "paragraphs": [
+    "The Census finds owners in 50% of Waltham's occupied homes; the other half are tenant households. For an owner of a two-family or a small building, interior paint is often a turnover job with a fixed window between leases. Ask for the scope in rooms and surfaces, not hours, so the work fits the gap.",
+    "Choose finishes for wear. Walls in a rental hold up longest in eggshell or satin, which wipe clean; trim and doors get semi-gloss so they survive scrubbing, and ceilings stay flat to hide joints. A single standard colour across units makes touch-up between leases quick and keeps leftover paint useful.",
+    "If a tenant is living in the unit, timing and dust control matter as much as the paint. Furniture is moved to the room's centre and covered, one room is finished before the next is opened, and the tenant gets the dates in writing beforehand."
+   ]
+  },
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "In a home built before 1978, Massachusetts lead-safe practices kick in once paid work disrupts over 6 sq ft of old paint inside a single room. Scraping a window sill, sanding a door frame and patching a cracked wall can pass that number quickly. Past that point, plastic goes up over doors and vents, surfaces are wet-scraped or sanded with a HEPA vacuum attached, and the cleanup is verified before the room is used again.",
+    "Rentals also fall under the Massachusetts lead law that protects young children, a separate statute from the work-practice rule. If a child under six lives in the unit, ask a licensed lead inspector before painting begins."
+   ]
+  },
+  {
+   "heading": "Old plaster",
+   "paragraphs": [
+    "Walls in older Waltham houses are often plaster on wood lath. Hairline cracks take mesh tape and setting compound; a ceiling that sags or bounces when pressed has lost its keys and needs plaster buttons, or a new layer of drywall before paint. Paint applied over loose plaster fails with it. No building permit is required for painting in Massachusetts; other city rules are on our [Waltham page](/service-areas/waltham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How many coats does a turnover need?",
+   "a": "One coat over the same colour in good condition; two where colour changes or the old paint shows through. Stains need a primer first."
+  },
+  {
+   "q": "Can you paint while the tenant is home?",
+   "a": "Yes, one room at a time, with notice. Lead-safe work in a pre-1978 unit keeps occupants out of the room being worked on."
+  },
+  {
+   "q": "Do ceilings need primer?",
+   "a": "Water stains and smoke marks do, with a stain-blocking primer. Clean, sound ceilings take the finish coat directly."
+  }
+ ],
+ "sources": "Tenure: Census ACS, table B25003. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "waltham",
+ "meta": "Adding on in Waltham, MA: tight-lot setbacks, the by-right accessory unit, the stretch energy code since 2012 and the demolition delay.",
+ "answer": "Adding space in Waltham is mostly a zoning puzzle: lots are tight, and only 9,898 of the city's homes are detached houses with room around them. Waterfront Construction designs and builds additions here. For kinds of additions and the build sequence, see the [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Where the lot leaves room",
+   "paragraphs": [
+    "New floor area takes a building permit and must clear Waltham zoning: the yard setbacks on each side, the height limit and the share of the lot that may be built on. On a narrow lot the side setback often rules out going wider, which leaves three directions: back, up, or over a porch that already counts as footprint.",
+    "Going up means checking the existing foundation and first-floor framing for the new load, and running a new stair that eats floor area on both levels. A rear addition means digging new footings below frost depth, tying a new foundation to an old one, and deciding whether the roof lines up or steps down. Order a surveyed plot plan at the start; the setbacks are measured from the true lot line, not the fence.",
+    "A state law in force from February 2, 2025 lets an owner in a single-family zone add one accessory apartment by right, capped at 900 square feet or half the main home's floor area, whichever is less. A converted garage or a rear addition can qualify; the ADU still needs a building permit, and the city can apply reasonable dimensional rules."
+  ]
+  },
+  {
+   "heading": "Code level and matching the old house",
+   "paragraphs": [
+    "The city adopted the stretch energy code on July 1, 2012. New walls, roofs and windows in the addition are built to that level, which in practice means thicker insulation, air sealing that is tested, and often a separate heat pump rather than stretching the old boiler. Plan the mechanical system with the drawings, not after framing.",
+    "The Census median value of an owner-occupied home in the city is $748,700. On a house in that range, an addition that copies the old siding exposure, trim width, roof pitch and window proportions protects the value better than one that looks bolted on. Ask that those details be drawn, not left to the framer."
+   ]
+  },
+  {
+   "heading": "When part of the house comes down",
+   "paragraphs": [
+    "Removing a porch, an ell or a back wall to make room can count as demolition. The city's Delayed Demolition ordinance lets the Historical Commission hold a demolition permit for twelve months on a building it finds preferably preserved, so ask about it before design is final. Details are on our [Waltham page](/service-areas/waltham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition 6 miles away",
+  "text": "Six miles south in Needham, our photos track a covered porch built along the front of a colonial: digging beside the house, pouring its concrete foundation, then framing posts and roof against wrapped sheathing. They document that foundation and carpentry, not a Waltham zoning decision."
+ },
+ "faqs": [
+  {
+   "q": "Is a second-story addition cheaper than building out back?",
+   "a": "It skips the new foundation but adds structural work below, temporary roofing and a new stair. Price both on the same drawings to compare."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "For most additions, stamped or detailed drawings are needed for the permit. A designer and, for beams or new loads, an engineer usually prepare them."
+  },
+  {
+   "q": "Can an addition be used as a rental unit?",
+   "a": "The 2025 law permits one accessory apartment without a special permit in single-family districts. Check the city's dimensional limits first."
+  }
+ ],
+ "sources": "Detached homes and value: Census ACS. Energy code: DOER list. Demolition: Waltham code Ch. 23.",
+ "derived": {}
+}

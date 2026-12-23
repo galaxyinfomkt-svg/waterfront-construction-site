@@ -1,0 +1,43 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "norfolk",
+ "meta": "Bathroom remodeling in Norfolk, MA: fan ducts through cold attics, shower waterproofing, drains in 1980s houses and which work needs permits.",
+ "answer": "Bathroom remodels in Norfolk, MA, take place in a housing stock whose typical year built, per the Census, is 1984. Waterfront Construction plans them around three things you will never see when the room is done: the membrane behind the tile, the drain routes, and the path the fan exhaust takes outdoors. Our full sequence is on [the bath remodel page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Moving damp air through a cold attic",
+   "paragraphs": [
+    "NOAA's normals put about 4 nights a year at zero degrees or colder in Norfolk. A fan duct that crosses an unheated attic is the coldest run in the house on those nights, and warm shower air condenses inside it. The water then drains back into the fan housing or drips through the ceiling as a brown ring.",
+    "The fan must vent directly outdoors, never into the attic or toward a soffit vent. Insulated duct, the shortest path that works, a slight fall toward the outside and a damper at the roof or wall cap keep it dry. Ask where the duct will exit, how the fan is sized for the room, and whether it runs on a timer or a humidity switch."
+   ]
+  },
+  {
+   "heading": "Waterproofing and drains",
+   "paragraphs": [
+    "A tiled shower is only as dry as the layer behind the tile. Cement board by itself is not waterproof; it needs a liquid or sheet membrane, with the pan sloped to the drain and the membrane carried over the curb. Find out which product is planned and whether the pan gets filled with water and left to stand before any tile goes down.",
+    "A house of the town's typical age often has a fiberglass tub-shower, one vanity and a toilet set close to a wall. Relocating any of those drains is a job for a licensed plumber on the plumber's own permit, and which way the floor joists run decides whether a drain can travel inches or feet. New tile over the same layout stays outside the building permit.",
+    "Each outlet in the room has to be ground-fault protected, and a fixture above the shower needs a wet-location rating. How Norfolk handles permit filing is on our [Norfolk page](/service-areas/norfolk)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Pictures of our bath work come from a set of Massachusetts jobs posted without their town names: tile showers you step straight into, a pair of corner enclosures with angled glass, and a tub fitted with a swinging glass screen. Not one is in Norfolk, and each shows the finished surface, not the waterproofing beneath it."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub become a walk-in shower?",
+   "a": "Usually, if the drain can reach the new spot and the curb is kept low or the floor is recessed. The joist layout decides which."
+  },
+  {
+   "q": "Why is my ceiling discolored around the bath fan?",
+   "a": "Condensation in an uninsulated duct is a frequent cause in cold attics. Insulating and resloping the duct, with a damper at the cap, is the usual fix."
+  },
+  {
+   "q": "Does swapping a vanity in the same spot need a permit?",
+   "a": "The building office is not involved when nothing moves. Hooking up the drain and supply lines is plumbing work, so let the plumber say what your scope calls for."
+  }
+ ],
+ "sources": "NOAA climate normals; ACS (B25035); state plumbing code."
+}

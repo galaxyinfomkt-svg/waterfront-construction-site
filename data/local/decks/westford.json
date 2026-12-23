@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "westford",
+ "meta": "Deck building in Westford, MA: footings for 144 frost nights a year, a 50 psf ground snow load, ledger flashing and wetland review. Free written estimate.",
+ "answer": "A Westford deck sits through about 144 nights of frost a year and carries a ground snow load the state code puts at 50 psf. We design and build decks in Westford from the footings up. Boards, railings and stairs are weighed against each other under [deck building](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings and frost",
+   "paragraphs": [
+    "NOAA's 1991-2020 averages give Westford 144 frost nights a year, anywhere from 123 to 165 depending on the winter. Each freeze and thaw works on a footing that sits too shallow. A post that heaves one season and settles the next leaves the deck out of level and the house connection under strain.",
+    "Concrete piers have to reach past the frost depth the building official enforces and bear on firm native soil, with the hole inspected before the pour. A low freestanding platform on surface blocks may be acceptable; a deck fastened to the house is not, so ask the building official before planning one."
+   ]
+  },
+  {
+   "heading": "Snow load and the house connection",
+   "paragraphs": [
+    "The 50 psf ground figure, 35 psf for a flat roof, becomes a design load for the framing. A deck under the eaves of a two-story house also catches what slides off the roof above, so joists, their spacing and the beam spans should be worked out for that spot, not repeated from the frame being torn out.",
+    "Attached decks most often fail at the ledger board. It needs through-bolts or structural screws into the house rim joist, never into siding alone, with flashing tucked behind the siding above so water runs over it. Hangers on each joist, and posts that carry the beam on brackets rather than nails, finish the load path."
+   ]
+  },
+  {
+   "heading": "Lot lines and damp ground",
+   "paragraphs": [
+    "The Census counts 7,317 detached houses in Westford. On a detached lot the questions are distance to the side and rear lines and whether wet ground is close. On a townhouse unit, the association's approval comes before any of that.",
+    "Work inside the 100 foot buffer around a wetland, stream or pond edge may go before the Conservation Commission ahead of the building permit. The commission meets on its own calendar, so put that step at the start of the plan. Permit filing for the town is covered in our [Westford notes](/service-areas/westford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Photos of a deck we built",
+  "text": "Our closest deck with a complete set of photos wraps an above-ground pool in Salem, NH: a treated-lumber frame, gray boards with a border run around the edge, white rails with black balusters, and steps from both the house and the yard. It shows framing and finish, not a Massachusetts permit file."
+ },
+ "faqs": [
+  {
+   "q": "Will Westford require a permit for my deck?",
+   "a": "An attached deck needs one, issued by the Building Department at Town Hall."
+  },
+  {
+   "q": "Which decking holds up under snow?",
+   "a": "Composite and treated pine both carry snow when the frame is sized for it. The difference is upkeep: composite wants a wash each spring, treated wood a fresh sealer every couple of years, and it will check and cup."
+  },
+  {
+   "q": "Should my deck be freestanding?",
+   "a": "A freestanding deck on its own beam beside the house avoids the ledger. It costs another row of footings and makes sense when the house rim is hard to reach or the siding is new."
+  }
+ ],
+ "sources": "NOAA 1991-2020 normals; 780 CMR Table 301.2(2); 310 CMR 10.02; Census ACS 2020-24."
+}

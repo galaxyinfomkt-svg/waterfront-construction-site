@@ -302,6 +302,15 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Waltham Building Department, Arthur J. Clark Government Center, 119 School Street, 2nd floor, Waltham, MA 02451. A third-party permit guide (verified March 2026) says applications are paper forms signed and handed in at the counter; an online filing option was not confirmed.",
+  "permitSource": "https://www.city.waltham.ma.us/building-department (refused the connection on 2026-12-23); address and filing method read in third-party guides https://www.jaspector.com/permits/massachusetts/middlesex/waltham/ and https://permitsaige.com/directory/ma/waltham-ma ; a person should confirm with the department",
+  "demolitionDelay": "City Ordinances Chapter 23, Delayed Demolition (Ord. No. 29687, 2008, amended 2011): the Historical Commission advises the Building Inspector on demolition permit applications; a building it finds preferably preserved is subject to a twelve-month demolition delay. Demolition in violation can bring fines and a two-year bar on permits.",
+  "demolitionSource": "https://ecode360.com/26936021 ; https://ecode360.com/26936031 (ecode360 refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Waltham has twelve National Register districts and properties in the MHC data but no local historic district (M.G.L. c.40C), so a National Register listing alone brings no local design review of paint or siding.",
+  "checked": "2026-12-23",
+  "notConfirmed": "whether permits can be filed online, office hours, the age threshold of the demolition delay (a code fragment mentions 75 years), what counts as partial demolition"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -317,6 +326,7 @@
   "07",
   "10",
   "11",
+  "12",
   "14",
   "15",
   "19",
@@ -339,6 +349,7 @@
   "53",
   "63",
   "69",
+  "75",
   "80",
   "93",
   "107",
@@ -348,6 +359,7 @@
   "150",
   "201",
   "268",
+  "360",
   "548",
   "736",
   "780",
@@ -355,6 +367,8 @@
   "1700",
   "1961",
   "1991",
+  "2008",
+  "2011",
   "2012",
   "2020",
   "2024",
@@ -366,6 +380,7 @@
   "5993",
   "8310",
   "9898",
+  "02451",
   "13624",
   "25003",
   "25024",
@@ -374,7 +389,10 @@
   "25040",
   "25498",
   "26728",
+  "29687",
   "301.2",
-  "748700"
+  "748700",
+  "26936021",
+  "26936031"
  ]
 }

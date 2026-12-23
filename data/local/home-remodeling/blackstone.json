@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "blackstone",
+ "meta": "Home remodeling in Blackstone, MA: opening up pre-1960 floor plans, basements with oil tanks, apartment buildings and the permits layout work needs.",
+ "answer": "In all, 39% of Blackstone's homes were built before 1960, when houses were laid out as rows of small closed rooms. Waterfront Construction takes on whole-house and multi-room remodels in Blackstone, from opening a floor plan to finishing a basement; scope and process are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Changing the layout of an older house",
+   "paragraphs": [
+    "Pre-1960 houses here include the prewar stock and the modest capes and ranches of the 1940s and 1950s, the 1940s alone adding 6% of today's homes. Their rooms are small and their walls often do structural work. Before any wall comes down, someone should go into the basement and attic and trace what it carries: floor joists that lap over it, a roof load from a cape's knee wall, or a chimney that ties to it.",
+    "Plaster on wood lath, knob-and-tube or early cloth wiring, and galvanized pipe are all possible once walls are opened in a house this old. None of that is a reason not to remodel, but the estimate should say how surprises are priced: a set allowance, a unit rate, or a change order with your signature before work continues."
+   ]
+  },
+  {
+   "heading": "Basements and the heating plant",
+   "paragraphs": [
+    "With oil heating more than half the town's homes, many basements have a fuel tank and a boiler or furnace sitting where a finished room would go. Finishing around them takes planning: clearances to the burner, a fire-rated enclosure where required, combustion air that the new walls do not cut off, and access for the oil delivery fill and vent pipes outside.",
+    "Moisture is the other basement question. Test the walls with a taped sheet of plastic for a few days; water on the wall side points to seepage, on the room side to condensation. Insulation goes on with a vapor-control layer suited to a foundation wall, never fiberglass pressed against damp concrete. A basement bedroom needs an emergency escape window or door that meets IRC R310, which usually means cutting the foundation for an egress well."
+   ]
+  },
+  {
+   "heading": "Apartment buildings and permits",
+   "paragraphs": [
+    "The Census counts 462 Blackstone homes in buildings of five or more units. Remodeling one unit in a building like that brings fire separation between units, sound control in floors and shared plumbing stacks into the job, and the owner or association usually has to approve the plans.",
+    "In any house, moving or removing walls needs a building permit, and new or moved plumbing, gas or wiring goes on permits pulled by Massachusetts-licensed trades. The town office that issues them is on our [Blackstone page](/service-areas/blackstone)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at what sits above and below it. Joists that rest on or lap over the wall, a beam or post under it in the basement, or a wall that runs down the centre of the house are signs it carries load."
+  },
+  {
+   "q": "Should the oil tank be moved before finishing the basement?",
+   "a": "If it is old, near a wall you want, or the house may switch fuel, it is easier to deal with before framing. A tank replacement has its own rules and permit, so ask the fuel company and the fire department."
+  },
+  {
+   "q": "Can a remodel be done in phases?",
+   "a": "Yes. Running new wiring and plumbing for the whole house in the first phase saves opening finished walls later."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024, B25040); IRC R310.",
+ "derived": {}
+}

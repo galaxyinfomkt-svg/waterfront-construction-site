@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "waltham",
+ "meta": "Remodeling and exterior work in Waltham, MA: 26,728 homes, half rented, a twelve-month demolition delay and twelve National Register listings.",
+ "answer": "Waterfront Construction works in Waltham, a Middlesex County city about 21 miles east of our shop at 44 Bearfoot Road in Northborough. Waltham is denser than the suburbs around it: only 37% of its homes are single-family houses, and half are rented. The service pages below take each kind of job and say what this housing stock changes about it.",
+ "sections": [
+  {
+   "heading": "What the Census says about Waltham housing",
+   "paragraphs": [
+    "The American Community Survey counts 26,728 homes in the city. The middle one was built around 1961, and 49% predate 1960, so a typical project here opens walls framed before modern insulation, wiring or plumbing codes. A larger share than that is old enough for the state lead rule, which applies to anything built before 1978.",
+    "The building mix is the part that sets Waltham apart. Detached houses number 9,898. Another 8,310 homes sit in buildings of five or more units, and the rest are attached houses, two-families and three- or four-unit buildings. Owners occupy 50% of the homes that are lived in. For a contractor that means condo associations, landlords and tenants are often part of the conversation before any work is scheduled, and the services pages cover how that plays out room by room.",
+    "The Census median value for an owner-occupied home is $748,700. At that level, a written estimate that lists materials and the order of the work is worth asking for from anyone you call."
+   ]
+  },
+  {
+   "heading": "The building office and the demolition rule",
+   "paragraphs": [
+    "Permit guides published by third parties place the Waltham Building Department on the second floor of the Arthur J. Clark Government Center at 119 School Street, and one of them, checked in March 2026, describes paper applications signed and handed in at the counter. The city's own site refused our connection when we tried to read it, so call the department to confirm how filing works today before you plan around it.",
+    "Waltham has a Delayed Demolition ordinance, Chapter 23 of the city code. The Historical Commission advises the Building Inspector on demolition permit applications, and a building it finds preferably preserved waits twelve months before it can come down. Tearing down without following the chapter can bring fines and a two-year bar on permits. We read the text through a search-engine copy of the city code; the age threshold and what counts as partial demolition should be checked with the Commission early in design.",
+    "The Massachusetts Historical Commission lists twelve National Register districts and properties in the city, among them the Moody Street, Central Square and Piety Corner districts. Its data show no local historic district, the kind created under M.G.L. c.40C, so a National Register listing does not by itself put paint or siding choices in front of a design board."
+   ]
+  },
+  {
+   "heading": "Code, climate and utilities",
+   "paragraphs": [
+    "The city adopted the stretch energy code on July 1, 2012, and has not moved to the specialized code, according to the state DOER list. Electricity is from Eversource (NSTAR Electric) and gas from National Grid. Waltham sits about 63 feet above sea level and roughly 14 miles from the coast. The state building code assigns it a 40 psf ground snow load and a 119 mph design wind speed; the deck and siding pages explain where those two figures change the work."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The nearest project we have documented",
+  "text": "No Waltham job of ours is published yet. About 6 miles south, in Needham, our photos follow a covered front porch built across a two-story colonial, from excavation and a new concrete foundation to the post and roof framing. That case shows the carpentry and sitework, not a Waltham permit."
+ },
+ "faqs": [
+  {
+   "q": "Which nearby places do you also cover?",
+   "a": "Watertown, Newton and Belmont, each about 3 miles from Waltham; Weston at 4; Arlington, Lincoln and Lexington at 5; and Wellesley at about 6."
+  },
+  {
+   "q": "Can you work on a unit in a condo building?",
+   "a": "Yes, inside the unit and, with the association's written approval, on shared parts like windows or entry doors. Bring the association's rules to the estimate so the scope matches them."
+  },
+  {
+   "q": "Who pulls the permit, me or the contractor?",
+   "a": "Normally the contractor files for the work it performs, and licensed plumbers and electricians file for their own trades. Our Massachusetts home improvement registration is #196540."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034, B25035, B25003); MHC MACRIS via MassGIS; Mass. DOER code list; MassGIS utility layers; USGS; Waltham code Ch. 23 and third-party permit guides (search copies, 2026-12-23).",
+ "derived": {}
+}

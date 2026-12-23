@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "westford",
+ "meta": "Bathroom remodeling in Westford, MA: small older baths, fixed drains, waterproofing behind tile, outdoor-vented fans, pipes in cold walls. Free estimate.",
+ "answer": "A quarter of Westford homes predate 1960, and a bathroom of that age was often laid out around a window rather than an exhaust fan. We remodel bathrooms in Westford, from a retile to a full gut. Fixtures and shower options are covered under [bathroom remodeling](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms, fixed drains",
+   "paragraphs": [
+    "In a small bath the drains decide the layout. The toilet flange, the tub drain and the vanity line run through the floor framing, sometimes through joists notched deeper than an inspector would pass today. New tile and fixtures set where the old ones were require no building permit. Shifting the toilet or the shower drain is plumbing-permit work for a plumber with a Massachusetts license, and usually means opening the ceiling below.",
+    "A curbless shower in an older house means lowering the subfloor between the joists or building up the rest of the floor. Settle that before choosing tile, as it changes the framing work and the door threshold."
+   ]
+  },
+  {
+   "heading": "Waterproofing and venting",
+   "paragraphs": [
+    "Tile and grout let water through. The waterproofing is the layer behind them: a sheet membrane or a liquid-applied coat over a cementitious or foam backer, tied into the shower pan and carried up the walls past the shower head. Ask the estimate to name the system and whether the pan is flood-tested before tile.",
+    "Every bathroom needs an exhaust fan ducted straight to the outside air, never ending in attic insulation, and GFCI protection on every receptacle. A fan on a humidity sensor or a timer runs long enough to dry the room after a shower, which a wall switch someone forgets rarely does."
+   ]
+  },
+  {
+   "heading": "Pipes in cold walls",
+   "paragraphs": [
+    "Westford averages 30 days a year when the temperature never climbs above freezing. A supply line in an outside wall, common under the window of an older bath, is the one that freezes. While the wall is open, move the lines to an interior wall or put the insulation between the pipe and the outdoors, never between the pipe and the warm room.",
+    "If the work grows into moved walls or new circuits, the permits multiply; the town's filing route is in our [Westford notes](/service-areas/westford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Our bathroom photo set gathers several remodels whose towns are not published: tile showers with no tub, a pair of five-sided glass corner enclosures and a tub with a single swinging glass panel. None is shown as a Westford job, and the photos show completed rooms, not the membrane behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace my only tub with a walk-in shower?",
+   "a": "Think about resale and about bathing small children first. If another bath has a tub, the swap is easier to justify."
+  },
+  {
+   "q": "How can I tell if my fan vents outside?",
+   "a": "Look for a hood on the roof or a wall, or follow the duct in the attic. If it ends in the insulation, it needs extending to the outside."
+  },
+  {
+   "q": "Which bathroom jobs need a Westford permit?",
+   "a": "Retiling does not. Moving plumbing or walls, or adding circuits, does, each from the right trade."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); NOAA 1991-2020 normals."
+}

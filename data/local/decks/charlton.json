@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "charlton",
+ "meta": "Decks in Charlton, MA: piers set below frost for 135 frost nights a year, joists and beams for 50 psf snow, the house connection and wetland review.",
+ "answer": "Charlton averages 135 nights below freezing a year at the town centre, and the state building code sets its ground snow load at 50 pounds per square foot. Those two figures decide how deep a deck's piers go and how stout its frame must be. Waterfront Construction designs, builds and replaces decks in Charlton; board, rail and stair choices are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Piers that stay put through a long frost season",
+   "paragraphs": [
+    "NOAA's normals for the town put the yearly frost-night count anywhere from 113 to 152, and on about 5 nights each winter the thermometer touches zero or lower. Wet soil swells when it freezes. A pier whose base sits inside that frozen layer is lifted a fraction each winter and settles back unevenly in April, and after a few seasons the landing tilts, the beam rides off one post and the stairs no longer meet square.",
+    "The cure is a footing bearing on undisturbed soil below the local frost line, with a wider pad at the bottom of a form tube or a precast base, and the inspector looks at the open holes before any concrete goes in. On a replacement job, an old pier should be dug beside and measured; some older decks rest on concrete blocks set right on the lawn.",
+    "Charlton is upland country, and an auger can stop on a buried boulder or bedrock. At that point a crew can relocate the post and resize the beam, drill and dowel a pad onto solid rock, or turn to a screw pile. Each route carries a different cost, so a trial dig at one or two post locations is worth doing before the final price."
+   ]
+  },
+  {
+   "heading": "Frame size and the connection to the house",
+   "paragraphs": [
+    "A 50 psf ground snow value is what the span tables work from, so joist depth, the spacing between joists, the beam and the distance between posts all scale up from it. A deck sitting under a roof edge can receive a slide of packed snow far heavier than the open-yard number. When two bids differ widely, ask each one to write out the lumber schedule: joist dimension and on-center spacing, beam build-up, number of posts and post dimension. Different prices usually turn out to be different frames.",
+    "Most deck collapses start at the board bolted to the house. A sound attachment means removing siding where the band board will go, probing the house rim for rot, fastening with lag bolts, carriage bolts or rated structural screws on a set pattern, and running flashing up behind the weather barrier and down over the band board so water cannot reach the rim. Galvanized or stainless connectors are needed because treated lumber eats bare steel."
+   ]
+  },
+  {
+   "heading": "Wetlands and the permit",
+   "paragraphs": [
+    "An attached deck always needs a building permit, and Charlton files decks and porches on its application for additions and remodeling. If any part of the work falls inside 100 feet of a wetland, the state rule may send it to the Conservation Commission before the building permit. The town's online mapping tool includes a DEP wetlands layer, a quick check worth doing before a design is drawn. Office details are on our [Charlton page](/service-areas/charlton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Deck work you can see",
+  "text": "Our pool deck in Salem, NH, roughly 60 miles northeast of Charlton, wraps an above-ground pool: treated framing, gray boards edged with a border course, white rails with black balusters, and one stair from the house and another from the yard. Those photos show framing and finish, not a Charlton yard."
+ },
+ "faqs": [
+  {
+   "q": "Is it enough to resurface a tired deck with new boards?",
+   "a": "Only when the house connection, joists and piers pass inspection first. Composite decking is often rated for tighter joist spacing than older wood frames used."
+  },
+  {
+   "q": "Does a low platform deck in Charlton need a permit?",
+   "a": "Ask Building Inspectional Services. Whether the deck is attached, how high it stands and how big it is all bear on the answer."
+  },
+  {
+   "q": "Composite or wood for a deck that sees heavy snow?",
+   "a": "Composite and PVC skip the staining; treated pine and cedar cost less to start. A plastic shovel blade spares either surface."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM normals 1991-2020; 780 CMR 10th ed. Table 301.2(2); 310 CMR 10.02; Charlton Permitting Guide (CMRPC, 2025).",
+ "derived": {}
+}

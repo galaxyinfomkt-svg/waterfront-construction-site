@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "westford",
+ "meta": "Interior painting in Westford, MA: old plaster, newer drywall, the lead limit per room in pre-1978 homes, and painting with people at home. Free estimate.",
+ "answer": "Westford has houses the state dates to 1700 and subdivisions from this century, and the walls inside them take paint very differently. We paint interiors in Westford and price the preparation room by room. Finishes and the order of work are set out under [interior painting](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster or drywall",
+   "paragraphs": [
+    "State records date 40 Westford buildings to before 1800. Rooms that old have plaster troweled over wooden lath strips, often with cracks that open and close with the seasons. Those take a setting-type joint compound and mesh tape, not lightweight spackle, and the patches need primer before the finish coat or they show through as dull spots.",
+    "Drywall in later houses has its own faults: nail pops, taped seams that show under shiny paint, and corner bead dented by furniture. A flat finish on ceilings hides small flaws; walls usually get eggshell, and kitchens, baths and trim a harder satin or semi-gloss that stands up to washing."
+   ]
+  },
+  {
+   "heading": "The lead limit inside",
+   "paragraphs": [
+    "Census figures place 45% of Westford homes before 1980. Where a house predates 1978, the state lead rules start once paid work disturbs over 6 square feet of old paint within a single room. Sanding a door, scraping a window stool and stripping a stair rail can pass that number together.",
+    "Ask whether old trim will be tested or treated as lead-coated, how the room will be sealed off, and how it will be cleaned before you walk back in."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "About 14% of Westford homes are rented, and a tenant should be told in advance which rooms are off-limits and when. In a house with the owner at home, work through a couple of rooms before starting more, push furniture to the middle under plastic, and agree on working hours at the start.",
+    "Low-odor waterborne paint lets a bedroom be slept in sooner, but fresh paint still needs time to cure before a dresser goes back against it. If a project grows past painting into walls or wiring, local filing is in our [Westford notes](/service-areas/westford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need to empty the room?",
+   "a": "No. Furniture moves to the middle and gets covered; pictures, curtains and outlet covers come off."
+  },
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "Well-adhered paper can take paint over an oil primer, but removing it gives a better wall, and in old houses the plaster under it may need repair."
+  },
+  {
+   "q": "Will one coat cover?",
+   "a": "Plan on two over a primed or sound surface. Going from a dark wall to a pale one may need a primer tinted toward the new colour."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; Census ACS 2020-24 (B25034, B25003).",
+ "derived": {
+  "14": "100-86"
+ }
+}

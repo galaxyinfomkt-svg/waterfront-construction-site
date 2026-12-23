@@ -2,7 +2,7 @@
  "service": "door-installation",
  "town": "hopkinton",
  "meta": "Entry and patio doors in Hopkinton, MA: townhouse association approval, sill pans, threshold height, swing and the local permit question.",
- "answer": "Hopkinton has 981 attached single-family homes such as townhouses, and on those a new front or patio door is often an association decision as much as an owner's. Waterfront Construction replaces entry, storm and sliding doors in town from Northborough, 9 miles up the road; door types are on our [door installation page](/services/door-installation).",
+ "answer": "Hopkinton has 981 attached single-family homes such as townhouses, and on those a new front or patio door is often an association decision as much as an owner's. We work out of Northborough, 9 miles away, swapping out front doors, storm doors and sliders; the [door installation page](/services/door-installation) compares the main kinds.",
  "sections": [
   {
    "heading": "Townhouses and the association",
@@ -13,35 +13,35 @@
   {
    "heading": "Sill, threshold and swing",
    "paragraphs": [
-    "A rotted sill is the classic door failure, and it starts when water runs off a step or a deck into the bottom of the frame. A new unit should sit on a sloped sill pan that sends water outward, never into the floor framing. Threshold height is a trade-off: a low one is easier underfoot, while a taller sill with a good sweep keeps melting snow out of an entry that faces drifts.",
-    "Decide the swing before measuring. In-swinging doors are standard on entries; out-swing units seal better against wind-driven rain but need hinges whose pins cannot be pulled from outside. Doors facing north or west take the hardest weather, and there a storm door or a deeper overhang protects the finish."
+    "Doors usually die from the bottom up: a step or deck board throws rain at the jamb feet until the sill goes soft. The replacement belongs on a pan that pitches toward the outside, so any water that gets past the sweep drains out instead of soaking the rim joist. Threshold height is a trade-off: a low one is easier underfoot, while a taller sill with a good sweep keeps melting snow out of an entry that faces drifts.",
+    "Decide the swing before measuring. In-swinging doors are standard on entries; out-swing units seal better against wind-driven rain but need hinges whose pins cannot be pulled from outside. On a north or west elevation the finish fades and checks fastest; a storm door or a wider roof overhang buys it years."
    ]
   },
   {
    "heading": "Does Hopkinton want a permit?",
    "paragraphs": [
-    "Massachusetts leaves it to the local building official whether swapping an exterior door needs a permit, so ask the town's inspections office before work starts; how it is organized is on the [Hopkinton page](/service-areas/hopkinton). Widening or narrowing the opening is structural work and needs one either way."
+    "The state code puts exterior door replacement in the may-need-a-permit column and lets each town's building official decide, so a call to Hopkinton's inspection office comes first; its setup is described on the [Hopkinton page](/service-areas/hopkinton). Widening or narrowing the opening is structural work and needs one either way."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-exterior-lynnfield-ma",
   "heading": "Doors in a documented job",
-  "text": "Door installation is part of our Lynnfield case study, an addition and exterior remodel about 32 miles northeast that also added a front porch and rewrapped the house."
+  "text": "The Lynnfield project, around 32 miles to the northeast, is where our door work is documented: new doors went in as part of an addition, a new front porch and fresh siding over the whole house."
  },
  "faqs": [
   {
    "q": "Fiberglass or steel for a front door?",
-   "a": "Steel costs less and secures well but dents and can rust at the bottom edge. Fiberglass shrugs off dents and moisture and can take a wood-grain stain."
+   "a": "Steel is the budget pick and resists forced entry, though a dent stays and the bottom edge can rust. Fiberglass shrugs off dents and moisture and can take a wood-grain stain."
   },
   {
-   "q": "Can a slider be swapped for a hinged patio door?",
-   "a": "Often, if the rough opening keeps its width. A change in width means new framing and a permit."
+   "q": "Could French doors replace my slider?",
+   "a": "Usually yes when the new unit fits the existing opening. A change in width means new framing and a permit."
   },
   {
    "q": "Is an old painted door a lead issue?",
-   "a": "Only if the work disturbs painted surfaces past the state thresholds, 6 square feet in a room or 20 outside, on a pre-1978 home."
+   "a": "On a house older than 1978 it is, once removal breaks more than 6 square feet of paint in one room or 20 on the exterior."
   }
  ],
- "sources": "Census ACS 2020-24 (B25024); state building code table on door permits; 454 CMR 22.00."
+ "sources": "Attached-home count: Census ACS 2020-24, B25024. Permit question: the Massachusetts building code's list of work that may need a permit. Lead: 454 CMR 22.00."
 }

@@ -2,40 +2,40 @@
  "service": "bathroom-remodeling",
  "town": "harvard",
  "meta": "Bathroom remodeling in Harvard, MA: small baths in pre-1960 houses, drains, fans vented outdoors, waterproofing under tile. Free itemized estimate.",
- "answer": "Waterfront Construction remodels bathrooms in Harvard, 13 miles north of our Northborough shop. About a quarter of Harvard's houses predate 1960, and their baths tend to be small and boxed in by the original framing, so the drain locations and the venting decide what the new room can be. Fixtures and finishes are covered on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "answer": "Harvard is 13 miles north of our Northborough shop, and Waterfront Construction rebuilds bathrooms there. Roughly a quarter of the town's houses are older than 1960, with baths squeezed in by the original framing, so where the drains run and how the room can be vented set the limits of the new design. Fixture and finish options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
  "sections": [
   {
-   "heading": "Small rooms in older houses",
+   "heading": "Pre-1960 bathrooms",
    "paragraphs": [
-    "Census data put 26% of Harvard's housing before 1960. Baths from that period are often a small room with a tub on the long wall, cast-iron drains and no exhaust fan. Keeping the toilet and tub drains where they are keeps the plumbing scope small; moving them means cutting floor joists or rerouting under the floor, and that needs a plumbing permit from a licensed plumber.",
-    "Swapping a tub for a walk-in shower fits the same footprint in most of these rooms, as long as the drain can be moved to the shower's centre or one end. A bath above a crawlspace or garage also needs its supply lines kept inside the heated space so they cannot freeze."
+    "In Harvard, 26% of homes went up before 1960. Their bathrooms are typically compact, a tub across the far wall, cast-iron waste lines, and no fan at all. Leaving the toilet and tub where they sit keeps the plumbing modest; relocating either means notching or heading off joists or running pipe below, which is licensed-plumber work under a plumbing permit.",
+    "Most of those rooms will take a walk-in shower in place of the tub, provided the drain can shift to the middle or end of the new pan. Over a crawlspace or garage, route the water lines on the warm side of the insulation so January does not split them."
    ]
   },
   {
    "heading": "Water, air and power",
    "paragraphs": [
-    "Behind tile, a sheet or liquid membrane or a properly lapped liner keeps water out of the studs; cement board alone is not waterproof. The exhaust fan must vent all the way outdoors, and in Harvard's winters the duct through a cold attic should be insulated so it does not drip back into the ceiling.",
-    "Each bath receptacle needs GFCI protection. Tile, a vanity swap or new fixtures in the same spots need no building permit; walls moving do. See our [Harvard page](/service-areas/harvard) for the building office."
+    "Cement board is not a water barrier. Under the tile goes a sheet or roll-on membrane, or a liner lapped correctly, to keep the studs dry. The fan duct has to end outside, and where it crosses a cold attic it needs insulation, or condensation runs back down and stains the ceiling.",
+    "All bathroom outlets must be ground-fault protected. Retiling or swapping the vanity and fixtures in their current spots needs no building permit, but relocating walls does; the building office is listed on our [Harvard page](/service-areas/harvard)."
    ]
   }
  ],
  "job": {
   "projectId": "bathroom-remodels",
-  "heading": "Baths we have photographed",
-  "text": "Our bathroom set gathers photos from several remodels: tiled walk-in showers, two neo-angle glass enclosures and a tub-shower with a hinged panel. The town of each one is not published."
+  "heading": "Our bathroom photos",
+  "text": "That gallery combines several projects, with tiled walk-ins, a pair of neo-angle glass showers and a tub-shower fitted with a hinged panel. Their locations are not published."
  },
  "faqs": [
   {
    "q": "Can a second bathroom be added?",
-   "a": "Often, if a drain can reach the stack. A house on septic may also need the Board of Health to look at it when the work adds a bedroom."
+   "a": "Usually, when a new drain can tie into the stack. On septic, the Board of Health gets involved only if a bedroom is added too."
   },
   {
    "q": "Is radiant floor heat worth it in a small bath?",
-   "a": "In a small room an electric mat under the tile is a modest add and helps with cold floors over a crawlspace or garage."
+   "a": "For a compact bath, an electric mat beneath the tile is a small addition that warms a floor sitting over a crawlspace or garage."
   },
   {
-   "q": "Do you need to move out during the work?",
-   "a": "Not if there is another working bathroom in the house."
+   "q": "Will we have to stay elsewhere during the remodel?",
+   "a": "No, as long as a second bathroom keeps working. If it is the only one, plan the order of work so the toilet is reconnected at the end of each day."
   }
  ],
  "sources": "Census ACS 2020-24 B25034; MA plumbing code; 780 CMR; NEC 210.8.",

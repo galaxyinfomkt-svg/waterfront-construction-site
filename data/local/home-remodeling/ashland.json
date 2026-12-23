@@ -2,31 +2,31 @@
  "service": "home-remodeling",
  "town": "ashland",
  "meta": "Home remodeling in Ashland, MA: moving walls in 1950s ranches, finished basements with escape openings, condo units and the permits involved.",
- "answer": "Waterfront Construction takes on layout changes and whole-house remodels in Ashland, 10 miles southeast of Northborough. Homes here range from 1950s ranches to condominium buildings, and each type limits which walls can move. Our [home remodeling page](/services/home-remodeling) describes the process.",
+ "answer": "Ashland sits 10 miles southeast of our Northborough shop, and the remodels asked for there are mostly walls moved, basements finished and condo units reworked. Homes here range from 1950s ranches to condominium buildings, and each type limits which walls can move. How a job runs from first visit to final inspection is laid out on the [home remodeling page](/services/home-remodeling).",
  "sections": [
   {
    "heading": "Ranches from the 1950s",
    "paragraphs": [
-    "The 1950s added 13% of Ashland's homes, more than the 1940s and 1960s combined at 9%. Ranches and small capes from that decade often have a centre bearing wall and a low basement. Opening the kitchen to the living room means replacing part of that wall with a beam and posts carried down to footings, which needs a building permit and a sized design."
+    "The 1950s added 13% of Ashland's homes, more than the 1940s and 1960s combined at 9%. Ranches and small capes from that decade often have a centre bearing wall and a low basement. Taking out the section between kitchen and living room calls for a header or flush beam, posts under each end and footings below them, all drawn and sized before the town will issue the permit."
    ]
   },
   {
    "heading": "Basements",
    "paragraphs": [
-    "A finished basement is a common way to add room. A new bedroom there needs an emergency escape window or door under IRC R310, and new wiring, plumbing or gas lines need permits from licensed trades. Check for water first: a basement that takes on water each spring needs that fixed before any wall goes up.",
-    "Low ceilings under ducts and beams limit how a basement can be laid out, so measure the clear height before planning rooms, and keep the furnace and water heater reachable for service."
+    "Most of these houses gain their extra room by finishing the lower level. Call a room down there a bedroom and IRC R310 requires an egress window or door out of it; each new circuit, drain or gas run is pulled separately by the electrician, plumber or gas fitter. Check for water first: a basement that takes on water each spring needs that fixed before any wall goes up.",
+    "Ducts and girders hang low in many of these basements. Tape the clear height under them first, then sketch rooms around it, leaving a path to the furnace and water heater wide enough for a technician with tools."
    ]
   },
   {
    "heading": "Condominium units",
    "paragraphs": [
-    "The Census counts 1,331 Ashland homes in buildings with five or more units. In a condo, the walls between units, the structure and often the plumbing risers belong to the association, so a remodel stays inside the unit and needs association approval before the permit. Ashland permit contacts are on our [Ashland page](/service-areas/ashland)."
+    "Per the Census, 1,331 Ashland dwellings are in structures of five units or more. In a condo, the walls between units, the structure and often the plumbing risers belong to the association, so a remodel stays inside the unit and needs association approval before the permit. Who to call at town hall is listed on the [Ashland page](/service-areas/ashland)."
    ]
   },
   {
    "heading": "Permits and trades",
    "paragraphs": [
-    "A layout change brings a building permit for the walls and separate permits for each licensed trade: plumber, gas fitter and electrician. Plans should show which walls carry load and how a new beam is supported down to the foundation. In a pre-1978 house, demolishing painted walls brings in the state lead-safe rules for partial demolition."
+    "A layout change brings a building permit for the walls and separate permits for each licensed trade: plumber, gas fitter and electrician. The drawings mark every bearing line and trace the load path from a new beam to concrete. Built before 1978? Tearing out painted plaster or trim then falls under the Massachusetts lead-safe renovation rules."
    ]
   }
  ],
@@ -37,19 +37,19 @@
  },
  "faqs": [
   {
-   "q": "How do I know if a wall is load-bearing?",
-   "a": "Joists resting on it from above are the usual sign. A look in the attic or basement during the site visit confirms it."
+   "q": "Which of my walls hold up the house?",
+   "a": "Usually the ones with joists landing on top; a look from the attic and from below at the estimate settles it."
   },
   {
-   "q": "Can I live in the house during a remodel?",
-   "a": "Often, room by room, with dust walls and one working bathroom kept available."
+   "q": "Do we have to move out?",
+   "a": "Most families stay. Work goes one area at a time behind plastic, and one bathroom stays usable."
   },
   {
-   "q": "What does a basement bedroom need?",
-   "a": "An escape window or door that meets IRC R310, plus smoke alarms and a heat source."
+   "q": "Rules for a bedroom below grade?",
+   "a": "Egress per IRC R310, smoke alarms, and heat."
   }
  ],
- "sources": "ACS 2020-24 (B25034, B25024); IRC R310; Ashland Inspection Services, 2026-12-10.",
+ "sources": "Census ACS 2020-24 tables B25034 (year built) and B25024 (units in structure); IRC R310 egress; Ashland Inspection Services, checked 2026-12-10.",
  "derived": {
   "9": "3+6"
  }

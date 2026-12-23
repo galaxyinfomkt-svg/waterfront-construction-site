@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "charlton",
+ "meta": "Interior painting in Charlton, MA: walls in owner-occupied homes, soot and residue from wood heat, lead limits per room and how prep is priced.",
+ "answer": "Wood is the main heating fuel in 226 occupied Charlton homes, and oil in well over half, by the Census count. Both leave a film on walls and ceilings over time, and paint applied over it peels or stains through. Waterfront Construction paints interiors in Charlton, and any estimate for that work should name washing and priming as steps of their own; products and steps are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Walls in a house heated by wood or oil",
+   "paragraphs": [
+    "A wood stove or fireplace insert deposits fine soot and creosote residue, heaviest on the ceiling above the stove and in the corners where air stalls. An oil burner in good tune leaves little, but a puff-back or a poorly adjusted boiler can coat a whole floor in a greasy black layer. Latex paint will not stick to either.",
+    "Washing with a degreasing cleaner, rinsing and letting the surface dry comes first. Stains that survive washing, from smoke, water or old marker, need a stain-blocking primer, often shellac- or oil-based, before the finish coats; otherwise they bleed through the new paint soon after. Painted ceilings above a stove deserve a flat, washable finish rated for the room.",
+    "Older plaster has its own needs: cracks are opened with a knife, taped or filled with setting compound, and sanded before priming, and loose plaster keys may need adhesive and washers to pull the plaster back to the lath."
+   ]
+  },
+  {
+   "heading": "Lead in rooms painted before 1978",
+   "paragraphs": [
+    "Forty percent of Charlton homes date from before 1980. Where the house predates 1978, the state lead-safe rules start once hired work breaks up more than 6 square feet of old paint per room. Sanding a banister, scraping the sash and stool of two windows, or stripping a single door gets there fast.",
+    "The rules call for plastic sheeting, sealed doorways, wet scraping or HEPA-shrouded sanding, no dry sweeping and a cleanup check before the room is used again. That work belongs on the estimate as its own line, not folded into a per-room price, so it is clear what is being done. Ordinary repainting without disturbing old paint falls below the threshold."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "Owners live in 85% of Charlton's homes, which means most interior painting happens with the family at home. A sensible plan works room by room, keeps one bathroom and the kitchen in use, and agrees on where furniture goes and which rooms are closed off each day. Low-odor, low-VOC paints help in occupied rooms, and doors and trim painted in oil or alkyd-modified enamel need longer to cure before they are closed.",
+    "No building permit is involved for painting indoors. Our [Charlton page](/service-areas/charlton) covers the town's offices and the rest of our work in town."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint over wood-smoke stains?",
+   "a": "Only after cleaning and a stain-blocking primer. Paint applied straight over soot tends to peel or show the stain again."
+  },
+  {
+   "q": "Which finish sheen goes where?",
+   "a": "Dead-flat ceilings hide flaws, a low-luster finish on walls wipes clean, and a harder, glossier enamel suits casings, doors and stair parts that hands touch."
+  },
+  {
+   "q": "Does the family have to leave during lead-safe work?",
+   "a": "Rarely. The room being worked on is closed off with plastic, and it stays closed until cleanup passes its check."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25003, B25034); 454 CMR 22.00.",
+ "derived": {}
+}

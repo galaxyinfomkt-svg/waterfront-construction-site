@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "franklin",
+ "meta": "Home additions in Franklin, MA: setbacks on subdivision lots, sewer or septic, the 900 sq ft ADU rule, stretch code, and 35 psf roof snow.",
+ "answer": "Single-family houses make up 62% of Franklin's housing, and on those lots an addition is limited first by zoning setbacks and then by what the roof, foundation and energy code demand. Waterfront Construction starts an addition with the plot plan; how an addition moves from design to framing is outlined on the [additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room on the lot",
+   "paragraphs": [
+    "Franklin counts 8,129 detached houses. On a subdivision lot the house was often set near the minimum front and side setbacks, leaving less spare ground than the yard suggests. Before any sketch, a certified plot plan shows how far each wall sits from each lot line and where the remaining buildable area is. If the addition would cross a setback, it needs relief from the Zoning Board of Appeals, which adds a hearing and time to the schedule.",
+    "The second gate is wastewater. A septic house that gains a bedroom goes to the Board of Health for Title 5 review, and the system may need an inspection or a larger leach field. Homes tied into municipal sewer skip that review, so confirm how your lot is served before planning sleeping rooms. A sunroom or family room counts as no bedroom and normally sidesteps the septic question."
+   ]
+  },
+  {
+   "heading": "A separate apartment for family",
+   "paragraphs": [
+    "A state law in force from February 2, 2025 lets a Franklin owner in a single-family zone add one accessory apartment without a special permit. The cap is 900 square feet, or half the floor area of the existing house where that works out smaller. The town may still set reasonable conditions on parking, placement and appearance, so its bylaw is worth reading alongside the statute. Because the unit carries its own kitchen and bathroom, plumbing and wiring permits for both rooms end up folded into one job, and a lot on septic treats it as extra bedrooms."
+   ]
+  },
+  {
+   "heading": "Load, energy rules and a matching look",
+   "paragraphs": [
+    "The state code gives Franklin a flat-roof snow load of 35 pounds per square foot. Where a new roof meets the old one, snow drifts against the higher roof and loads the lower one beyond that figure, so rafters and headers at the joint deserve the engineer's attention. Footings go below the frost line, and a new foundation should be tied to the old one or separated by a designed joint.",
+    "Franklin has followed the stretch energy code since 2018, so a new wing gets a blower-door test for air leakage and has to meet its insulation levels. Matching is the visible part: roof slope, eave line, trim width, clapboard reveal and window pattern should all be drawn before the number is final. Filing details sit on the [Franklin page](/service-areas/franklin)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest addition on camera",
+  "text": "Roughly 16 miles northeast of Franklin, in Needham, we photographed a covered porch built across the front of a two-story colonial, from the digging and fresh foundation to the posts and roof frame set against wrapped walls. That is a porch, not a bedroom wing or an accessory apartment."
+ },
+ "faqs": [
+  {
+   "q": "Will the town want a surveyed plot plan?",
+   "a": "Building departments generally ask for one that shows setbacks, and when the addition runs close to a line, a stamped survey avoids arguments later."
+  },
+  {
+   "q": "Is an in-law apartment over the garage allowed?",
+   "a": "In a single-family zone the state law permits one accessory unit by right, inside the size cap and whatever local design conditions apply."
+  },
+  {
+   "q": "When does an addition need stamped drawings?",
+   "a": "Often for the foundation, beams and the tie-in to the old roof. The building official decides what engineering must be submitted."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR Table 301.2(2); DOER stretch code list; Title 5, 310 CMR 15.000; state ADU statute.",
+ "derived": {}
+}

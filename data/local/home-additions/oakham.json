@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "oakham",
+ "meta": "Home additions in Oakham, MA: a town of detached single-family houses, the by-right ADU rule, septic review for a new bedroom, and matching the old house.",
+ "answer": "Count Oakham's housing and 651 of 687 homes stand detached, so nearly every addition here grows a single-family home on its own lot. Waterfront Construction builds additions in town; the order of work from footing to finished room is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room on the lot",
+   "paragraphs": [
+    "A detached house has yard on every side, but zoning decides how much of it you can build on. Front, side and rear setbacks, plus any cap on lot coverage, set the outline an addition must stay inside. Measure from the property line, not from a fence or a stone wall, because an old wall is no proof of where the boundary runs. A plot plan from a surveyor settles it before design work is paid for.",
+    "Grade matters too. A slope can turn a one-story bump-out into a structure with a walkout basement under it, which changes the foundation price and the stairs."
+   ]
+  },
+  {
+   "heading": "Bedrooms, septic and the ADU rule",
+   "paragraphs": [
+    "Where a house runs on a private septic system, adding a bedroom triggers a review by the Board of Health under the state's Title 5 rules, because the system was sized by the number of bedrooms. A larger tank or field may be required. Ask how the Board of Health will count the new room before a guest room is drawn into the plans.",
+    "As of February 2, 2025, Massachusetts allows one ADU on a single-family lot without a special permit, capped at 900 square feet, or at half the existing home's area if that is less. Since 95% of Oakham's homes are single-family, that rule applies to almost any property here. The town can still regulate parking, setbacks and details, and septic capacity still applies."
+   ]
+  },
+  {
+   "heading": "Making it look like it was always there",
+   "paragraphs": [
+    "An addition reads as original when it repeats the house's roof pitch, eave depth, trim width and window proportions. On an older farmhouse, a slightly lower roofline and a step back from the main wall, the way connected farm buildings were built, often fit better than a matching block.",
+    "Inside, floor heights must line up or step deliberately. The new foundation has to go below frost and the joint between old and new walls must be flashed, since that seam is where leaks start. Every addition needs a building permit. Read our [Oakham page](/service-areas/oakham) for what we know about the town office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing an addition in winter",
+  "text": "We filmed a Lynnfield job, 52 miles east of Oakham, during the cold months: green ZIP System panels close in the new upper walls over the gray lower story while rafters and red roof panels go on. The clips stop mid-build, so finished rooms and permit work are not in them."
+ },
+ "faqs": [
+  {
+   "q": "Is it better to build up or out?",
+   "a": "Going up a story keeps yard and leach field clear, though the current foundation and walls have to be proven able to carry the extra weight. Building out is simpler structurally."
+  },
+  {
+   "q": "Can an ADU be a separate building?",
+   "a": "Yes, the state rule allows a detached unit. It still needs its own permit, utilities and, on septic, enough capacity."
+  },
+  {
+   "q": "Can new cladding blend with what is on the house now?",
+   "a": "New material can match the profile, but older siding has weathered. Re-siding one full wall or the whole house gives a cleaner match."
+  }
+ ],
+ "sources": "Census units-in-structure table; Title 5; state ADU statute.",
+ "derived": {}
+}

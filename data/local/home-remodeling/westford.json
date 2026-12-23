@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "westford",
+ "meta": "Home remodeling in Westford, MA: taking out bearing walls, beams and posts, legal basement bedrooms, condo and two-family work. Free written estimate.",
+ "answer": "Changing the layout of a Westford house changes its structure, its trades and sometimes what an association or the building official has to approve. We remodel whole floors and open up rooms in Westford, with every permit named on the estimate. The process is described under [home remodeling](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Before a wall comes out",
+   "paragraphs": [
+    "Find out what the wall carries. In a two-story colonial, a wall running under the middle of the floor above usually supports joists; in a ranch it may hold ceiling joists and the struts of the roof. It gets replaced by a beam an engineer specifies or the manufacturer's span charts allow, with posts that carry the load down to the foundation and not merely to the subfloor.",
+    "A flush beam hidden in the ceiling costs more than a dropped one, because the joists have to hang from it on hangers. The drawing should show which you are getting.",
+    "Walls also carry ducts, wiring and plumbing vents. A vent stack inside a wall you want gone is the expensive surprise, and a look into the attic and the basement usually finds it before demolition does."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Finishing a basement adds space without touching setbacks. A bedroom down there must have a way out in a fire, which IRC R310 spells out: a window big enough to climb through, set in a well, or a door straight to the yard. Deal with moisture first: look for white salt marks on the foundation, run a dehumidifier through a summer, and plan insulation that keeps warm air off the cold concrete."
+   ]
+  },
+  {
+   "heading": "Condos, two-families and larger buildings",
+   "paragraphs": [
+    "The Census counts 956 Westford homes in complexes with at least five units, 161 in two-family houses and 74 in three- and four-unit buildings. Inside a condominium unit, partition walls are often the owner's to change, but anything touching shared plumbing, structure or the fire-rated wall or floor between units goes through the association and often its engineer.",
+    "In a two-family, a new opening or stair can cut into that rated assembly, which the building official will check. State home improvement registration, ours is #196540, covers owner-occupied buildings of one to four units. Layout changes need a building permit, and new plumbing, gas and wiring each need their own trade permit; the town's filing route is in our [Westford notes](/service-areas/westford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take out a wall without a permit?",
+   "a": "Not a structural one. Layout and wall changes need a building permit, and the new beam and posts are inspected."
+  },
+  {
+   "q": "How can I tell which walls hold the house up?",
+   "a": "Check which way the joists above run and whether the wall sits over a beam or another wall below. Until someone has checked, treat it as bearing."
+  },
+  {
+   "q": "Is a basement bedroom worth it?",
+   "a": "Only with a legal escape opening and a dry foundation. Without the egress window it cannot be called a bedroom."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; M.G.L. c.142A."
+}

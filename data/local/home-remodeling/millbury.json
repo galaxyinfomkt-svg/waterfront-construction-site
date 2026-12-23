@@ -2,47 +2,47 @@
  "service": "home-remodeling",
  "town": "millbury",
  "meta": "Home remodeling in Millbury, MA: changing layouts in 1965-era and older houses, bearing walls, basements and work in multi-unit buildings.",
- "answer": "Waterfront Construction takes on whole-house remodels in Millbury, where the typical home dates to 1965. Moving walls in a house that age means finding what carries the floor above and what runs inside the walls. The scope of a full remodel is on our [home remodeling page](/services/home-remodeling).",
+ "answer": "The median Millbury house was built in 1965, and Waterfront Construction handles whole-house renovations in homes of that generation. Before a wall moves in one of them, someone has to trace what it holds up and which pipes, ducts and cables run through it. What a full renovation covers is on our [home remodeling page](/services/home-remodeling).",
  "sections": [
   {
-   "heading": "Opening up the plan",
+   "heading": "Turning closed rooms into one space",
    "paragraphs": [
-    "Splits, capes and ranches from the 1960s were built with rooms closed off from each other. Turning three rooms into one usually means removing at least part of a bearing wall, replacing it with a beam and posts that carry the load down to the foundation. That change needs a building permit and drawings that show the load path.",
-    "New or moved plumbing, gas and wiring each come with a permit from a licensed trade. A good estimate lists those as separate lines so the owner can see what each costs. Living in the house during the work is possible when the kitchen or a bath stays usable, and the order of rooms is planned around that."
+    "Sixties ranches, capes and split-levels were laid out as separate boxes: kitchen, dining room, living room. Merging them nearly always takes out some of a load-bearing partition, and a flush or dropped beam goes in with posts that bring the weight to footings in the basement. Expect stamped or framed drawings with the permit application showing how the load travels down.",
+    "Relocated plumbing, gas piping and circuits each get their own permit, pulled by the licensed plumber, gas fitter or electrician. A clear quote breaks them out line by line. Staying home through the job works if one bathroom and some way to cook remain in service, which sets the sequence of rooms."
    ]
   },
   {
    "heading": "Basements",
    "paragraphs": [
-    "A finished basement is a common way to gain room. A new bedroom below grade needs an emergency escape opening under IRC R310, usually a larger window with a well. Damp walls should be dealt with before any framing goes up.",
-    "In a house heated by oil, the tank and boiler often sit in the basement; the plan has to leave access and clearances for them.",
-    "Oil tanks of some age are also worth inspecting before walls go up around them. Moving or replacing one is easier while the basement is still open."
+    "Finishing the lower level is the cheapest square footage in most of these houses. A bedroom down there needs an escape and rescue opening under IRC R310, typically an enlarged egress window with a dug well outside it. Fix water coming through the foundation first; studs and drywall over a damp wall will mold.",
+    "Oil-heated homes usually keep the boiler and tank downstairs, and the new layout must keep service clearances and a path to both.",
+    "An older tank should be checked for corrosion before it gets boxed in, since swapping or relocating it is simple with the space still unfinished."
    ]
   },
   {
    "heading": "Larger buildings",
    "paragraphs": [
-    "Millbury has 435 units in buildings of five or more and over a thousand in two- to four-unit buildings. A remodel inside one of those units has to work around shared walls, fire separation and neighbours' schedules, and an association may need to approve it first. The [Millbury page](/service-areas/millbury) lists where permits are filed."
+    "Millbury has 435 units in buildings of five or more and over a thousand in two- to four-unit buildings. Renovating a unit in those buildings means respecting party walls and the fire-rated assemblies between homes, working hours the neighbors can live with, and in many cases getting the association's approval up front. The [Millbury page](/service-areas/millbury) lists where permits are filed."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-framing-lynnfield-ma",
-  "heading": "Framing in our videos",
-  "text": "The Lynnfield framing videos, about 43 miles northeast, show new walls sheathed in ZIP System panels and roof framing in winter. They document an addition, not an interior layout change."
+  "heading": "What our framing videos cover",
+  "text": "Our winter videos from Lynnfield, some 43 miles to the northeast, follow ZIP-sheathed walls and roof framing going up. That project is an addition; it does not show rooms being reconfigured inside a house."
  },
  "faqs": [
   {
    "q": "How do I know if a wall is bearing?",
-   "a": "Look at what sits on it from above; a builder or engineer confirms before any wall comes out."
+   "a": "Check what lands on it from the floor or roof above; have a builder or engineer verify before demolition."
   },
   {
-   "q": "Can a basement bedroom be legal?",
-   "a": "Yes, with an egress window and proper ceiling height, under a building permit."
+   "q": "Is a bedroom in the basement allowed?",
+   "a": "It is, given an egress window, enough headroom and a building permit."
   },
   {
-   "q": "Do condo remodels need association approval?",
-   "a": "Often. Check the master deed and rules before planning."
+   "q": "Will my condo association need to sign off?",
+   "a": "Frequently. Read the master deed and bylaws before design starts."
   }
  ],
  "sources": "ACS B25035, B25024; IRC R310; MA permit rules.",

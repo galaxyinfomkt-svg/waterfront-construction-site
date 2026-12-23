@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "oakham",
+ "meta": "Home remodeling in Oakham, MA: opening walls in a house from about 1979, bearing walls and beams, basement rooms, and shared walls in two-family buildings.",
+ "answer": "The median Oakham home was built in 1979, which puts the typical house at the age when layouts start to feel closed and dated. Waterfront Construction remodels whole houses and floors in Oakham, and the stages of that work are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out walls in a late-1970s house",
+   "paragraphs": [
+    "Houses from that period were usually framed with dimensional lumber, and roofs were increasingly built with factory trusses. That detail matters. Under a truss roof, interior walls on the upper floor often carry little load, while on a stick-framed roof a center wall can be holding up ceiling joists and rafters.",
+    "Before any wall is cut, trace the load: what sits on top of it in the attic, which way the floor joists run, and what sits under it in the basement. A bearing wall can still go, replaced by a beam sized by calculation, carried on posts down to footings that can take the point load. The ductwork, wiring and plumbing running through the wall need a new route as well. Wall and layout changes require a building permit."
+   ]
+  },
+  {
+   "heading": "The basement as living space",
+   "paragraphs": [
+    "Many houses keep their heating plant in the basement, and in a town where most homes burn oil that usually means a boiler or furnace and a tank. Finishing around them needs clearances for service, a fire-rated enclosure where required, and a plan for whether the tank stays or moves.",
+    "Moisture comes first. A basement that is damp in March will soak drywall and carpet within a season, so drainage, sealing and a dehumidifier should be settled before framing. A bedroom down there must have a way out other than the stairs under IRC R310, typically a large window opening into a dug well with a ladder or steps. Plumbing, gas and electrical changes each need their own licensed trade and permit."
+   ]
+  },
+  {
+   "heading": "Two-family and attached houses",
+   "paragraphs": [
+    "The Census counts 14 Oakham homes in two-unit buildings and 18 single-family homes attached to a neighbor. A remodel in one of those touches a shared wall or floor, and fire separation between units has to stay intact. Talk to the other owner before work starts, because noise, shutoffs and access affect both sides. More about the town's housing is on our [Oakham page](/service-areas/oakham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we have to move out?",
+   "a": "Not always. Phasing the work so a bath and a place to cook keep running, sealing off the work zone with plastic, and giving the crew its own door make staying possible."
+  },
+  {
+   "q": "Does an open plan make the house harder to heat?",
+   "a": "Not by itself. Heat may need new registers or radiators where walls came out, which should be part of the design."
+  },
+  {
+   "q": "How do I know if a wall is bearing?",
+   "a": "Look in the attic and basement for what rests on it and under it. A contractor or engineer should confirm before demolition."
+  }
+ ],
+ "sources": "Census median year built and structure type; IRC R310.",
+ "derived": {}
+}

@@ -2,7 +2,7 @@
  "service": "interior-painting",
  "town": "lancaster",
  "meta": "Interior painting in Lancaster, MA: plaster walls in pre-1940 houses, oil-based trim, the lead limit per room, and painting occupied homes.",
- "answer": "Waterfront Construction paints interiors in Lancaster, 10 miles north of our Northborough base. A fifth of Lancaster's houses were built before 1940, and their plaster walls and painted woodwork set the pace of the prep. Our [interior painting page](/services/interior-painting) walks through each step.",
+ "answer": "Lancaster is a 10-mile drive north from Northborough, where Waterfront Construction is based, and interior repaints there usually start in old rooms. A fifth of Lancaster's houses were built before 1940, and their plaster walls and painted woodwork set the pace of the prep. The general method, from patching to final coat, is on the [interior painting page](/services/interior-painting).",
  "sections": [
   {
    "heading": "Plaster and woodwork",
@@ -14,21 +14,21 @@
   {
    "heading": "Lead per room",
    "paragraphs": [
-    "In a house built before 1978, disturbing more than 6 square feet of painted surface in one room, for pay, triggers state lead-safe rules. Sanding a stair rail or scraping window stools reaches that limit fast, so the plan for an older Lancaster room should say how dust is contained and cleaned up.",
+    "Under Massachusetts rules, a hired job that breaks up over 6 square feet of old paint in a single room of a pre-1978 house becomes lead-safe work. Sanding a stair rail or scraping window stools reaches that limit fast, so the plan for an older Lancaster room should say how dust is contained and cleaned up.",
     "That usually means plastic over floors and doorways, misting instead of dry scraping, and a HEPA vacuum for the final cleanup."
    ]
   },
   {
    "heading": "Colour and sheen in old rooms",
    "paragraphs": [
-    "Old plaster walls are rarely flat, and a high sheen shows every wave. A matte or eggshell finish hides those irregularities on walls, while trim, doors and window sashes take a harder satin or semi-gloss. Ceilings in older rooms are often stained from past roof or plumbing leaks and need a stain-blocking primer before the finish coat.",
+    "Old plaster walls are rarely flat, and a high sheen shows every wave. Flat or eggshell keeps those waves quiet; save the tougher satin and semi-gloss for casings, doors and sash. Old ceilings tend to carry brown rings from a roof or pipe leak decades back, and they get spot-primed with a blocker or the ring ghosts through.",
     "Painting old windows so they still open means keeping paint off the sash edges and parting beads, and freeing any sash already painted shut before starting."
    ]
   },
   {
-   "heading": "Painting a lived-in home",
+   "heading": "Working around the family",
    "paragraphs": [
-    "Furniture should be moved to the middle and covered, floors protected, and rooms done a few at a time so the household keeps a place to sleep and cook. Bedrooms are easiest early in the day so they can air out before night. Town details are on our [Lancaster page](/service-areas/lancaster)."
+    "Pull the pieces to the center under cloths, run paper or canvas on the floors, and stage the house so a kitchen and a bedroom are always usable. Bedrooms go first in the morning, giving them a day to air before anyone sleeps there. Local offices and records are on the [Lancaster page](/service-areas/lancaster)."
    ]
   }
  ],
@@ -44,8 +44,8 @@
   },
   {
    "q": "Which finish suits old woodwork?",
-   "a": "Satin or semi-gloss wears well on trim and doors and wipes clean."
+   "a": "A satin or semi-gloss enamel; it takes knocks and washes off without burnishing."
   }
  ],
- "sources": "ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR."
+ "sources": "Year built: Census ACS 2020-24, B25034. Lead-safe renovation: 454 CMR 22.00. Building code on permits: 780 CMR."
 }

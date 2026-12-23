@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "norfolk",
+ "meta": "Remodels in Norfolk, MA: taking out bearing walls, old full-size lumber, shared walls in duplexes and condos, and egress for basement bedrooms.",
+ "answer": "Reshaping how a Norfolk, MA, house is laid out, by opening walls, reworking rooms or finishing a basement, is the remodeling Waterfront Construction does. Changes like these touch the structure and every trade, so they begin with what holds the house up. What that work covers is spelled out [on our remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Settle what a partition holds up before swinging a hammer at it. A wall under a joist splice, a second-floor wall or a point load from the roof is bearing, and taking it out means a new beam rated for the opening, posts carried to solid bearing, and a permit. The scope should say whether the beam sits flush in the ceiling or hangs below it, since that changes both the look and the labor.",
+    "Walls also hide ducts, drains and cable. A kitchen-to-living-room opening often meets a plumbing vent or a return-air duct, and rerouting those is licensed trade work with its own permits. How Norfolk takes applications is on our [Norfolk page](/service-areas/norfolk)."
+   ]
+  },
+  {
+   "heading": "Older houses and shared buildings",
+   "paragraphs": [
+    "The Census shows 8% of Norfolk's homes built before 1940 and 17% before 1960. In those houses the lumber is often full-dimension, joists may carry notches left by earlier plumbers, and plaster on lath is heavier and dustier to remove than drywall. Floors are seldom level, and the plan should say whether they will be leveled or worked with.",
+    "The Census also places 62 Norfolk homes in duplexes, 32 in three- and four-unit buildings and 34 in bigger ones. In a shared building, the fire separation between units must stay intact through the remodel, and in a condominium the association decides what may change. Settle early which walls belong to the unit and which to the building."
+   ]
+  },
+  {
+   "heading": "Finishing a basement",
+   "paragraphs": [
+    "Any sleeping room below grade must have an escape opening under IRC R310, sized for an adult to climb out, normally with an excavated well outside it. Before any framing, look for water: white mineral bloom on the foundation, a damp slab, or a sump that cycles often.",
+    "With most Norfolk homes heated by oil, a basement often holds a tank and a boiler. Plan the rooms around that equipment with the clearances it needs for service, rather than boxing it into a closet that the next technician cannot work in."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live in the house during a multi-room remodel?",
+   "a": "Often, if the work is phased so a bathroom and the kitchen stay usable. Dust walls and a set path for the crew help."
+  },
+  {
+   "q": "How do I know whether a partition holds weight?",
+   "a": "Check which way the joists overhead run and what stands on the floor above. A builder or engineer confirms before anything is cut."
+  },
+  {
+   "q": "My basement ceiling is low. Still worth finishing?",
+   "a": "Ducts and beams set the usable height. Measure under them, since the code sets minimum ceiling heights for habitable rooms."
+  }
+ ],
+ "sources": "ACS year-built and structure tables; IRC R310."
+}

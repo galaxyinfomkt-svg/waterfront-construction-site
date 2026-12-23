@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "blackstone",
+ "meta": "Interior painting in Blackstone, MA: old plaster, lead rules per room in pre-1978 homes, wood-stove soot, rentals between tenants and winter work.",
+ "answer": "Interior walls in Blackstone's older homes are often plaster under many coats of paint, some of it lead-based, and they need a different kind of prep than new drywall. Waterfront Construction paints walls, ceilings and trim in Blackstone homes; products and prep are described on [our page on interior painting](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, cracks and old paint",
+   "paragraphs": [
+    "In a house from before 1960, the walls are likely plaster on wood or metal lath. Plaster is hard and durable, but it cracks along the lath lines and around door heads, and loose sections pull away from the lath when the keys behind them break. Fine cracks are opened slightly, taped with mesh and skimmed; bulging areas are reattached with plaster washers before any skim coat, or they keep moving under the new paint.",
+    "Glossy oil paint on trim and old kitchen walls is the other common problem. Latex over unsanded oil peels off in sheets. A wipe test with rubbing alcohol tells which is there: latex softens, oil does not. Oil-painted surfaces get a scuff sand and a bonding primer before the topcoat.",
+    "Blackstone has 69 homes heated mainly with wood. Walls and ceilings near a stove or fireplace carry soot and creosote film that shows through new paint; washing with a degreaser and a stain-blocking primer comes first."
+   ]
+  },
+  {
+   "heading": "Lead rules, room by room",
+   "paragraphs": [
+    "The state's lead rules reach inside any pre-1978 home once paid work disrupts over 6 sq ft of paint within one room. Scraping a few window stools and one door casing gets there fast. That brings a sealed-off room, wet scraping in place of dry sanding, and a cleanup check before anyone uses the space again. With small children at home, ask how the rooms will be sequenced to keep them clear.",
+    "Paint that is intact and not being disturbed is not the hazard. Repainting over sound surfaces with light scuffing usually stays below the threshold; it is the scraping and sanding of failing paint that brings the rules in."
+   ]
+  },
+  {
+   "heading": "Occupied homes, rentals and winter",
+   "paragraphs": [
+    "A rented unit is often painted between tenants, when the rooms are empty and a full repaint can be done in one pass. With tenants in place, rooms are done one at a time, furniture moved to the centre and covered, and the schedule agreed in advance. Interior painting needs no building permit; the [Blackstone page](/service-areas/blackstone) has the town's other rules.",
+    "In the heating season, windows stay closed, so low-odor waterborne paints are the practical choice, and the heat has to stay on for the paint to cure. A cold back room or an unheated porch room can be too cold for the label's minimum temperature."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should old plaster be replaced with drywall?",
+   "a": "Rarely for painting alone. Sound plaster with repaired cracks takes paint well and blocks sound better than drywall. Only badly failed sections need replacing."
+  },
+  {
+   "q": "Should the ceiling match the walls?",
+   "a": "It can, and in a small room one color top to bottom makes it read taller. A flat sheen overhead hides the waves in old plaster."
+  },
+  {
+   "q": "How do I know if my paint contains lead?",
+   "a": "Assume it might in any house built before 1978. A lead inspection or a paint-chip test confirms it before the work is planned."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00.",
+ "derived": {}
+}

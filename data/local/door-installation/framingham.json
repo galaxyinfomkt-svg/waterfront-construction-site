@@ -2,33 +2,33 @@
  "service": "door-installation",
  "town": "framingham",
  "meta": "Entry and patio doors in Framingham, MA: 1,369 townhouse units, 48 inches of precipitation, sill and threshold work, and asking the City about permits.",
- "answer": "Waterfront Construction installs entry, storm and patio doors in Framingham. With 48 inches of rain and melted snow a year, the sill and the flashing under it deserve as much attention as the door slab itself. See our [door installation page](/services/door-installation) for door types.",
+ "answer": "Framingham door calls cover three jobs: a new front entry, a storm door over it, or a patio unit out back. The city averages 48 inches of precipitation a year, rain plus snowmelt, so what happens below the threshold decides how long a new door lasts. Steel, fiberglass and wood, and the frames they come in, are set side by side on the [door installation page](/services/door-installation).",
  "sections": [
   {
    "heading": "Water at the threshold",
    "paragraphs": [
-    "NOAA's 1991-2020 normals give Framingham about 48 inches of precipitation a year. Water that runs down a door or blows against it collects at the sill. A pan under the sill, sloped to drain outward and turned up at the back and ends, sends that water outside instead of into the subfloor.",
-    "When an old door comes out, the subfloor and rim under the threshold are checked. Soft wood there is replaced before the new unit is set, or the problem returns."
+    "NOAA's 1991-2020 normals give Framingham about 48 inches of precipitation a year. Water that runs down a door or blows against it collects at the sill. Set the unit on a formed pan with upturned back and side legs and a pitch toward the yard, and the water exits rather than wicking into the floor deck.",
+    "Once the old frame is out, probe the plywood and rim joist beneath it. Soft wood there is replaced before the new unit is set, or the problem returns."
    ]
   },
   {
    "heading": "Townhouses and shared entries",
    "paragraphs": [
-    "The Census counts 1,369 single-family attached units in Framingham, townhouses and similar homes that share a wall. In a condominium, the association may control door style, colour and the hardware finish, and may own the frame itself. Its written approval belongs in the file before the order is placed.",
-    "In a two- or three-family building, the common hall door gets daily traffic from every unit. A self-closing hinge and a sturdy strike plate matter more there than at a private entry."
+    "The Census counts 1,369 single-family attached units in Framingham, townhouses and similar homes that share a wall. Condo documents can reserve the look of the door, its paint and its handle finish to the board, and sometimes the frame is common property. Its written approval belongs in the file before the order is placed.",
+    "Where two or three households share a hallway, that one street door is opened by everyone, many times a day. A self-closing hinge and a sturdy strike plate matter more there than at a private entry."
    ]
   },
   {
-   "heading": "Swing, height and the permit",
+   "heading": "Clearances, step height, permit",
    "paragraphs": [
     "A patio slider needs clear space on its track side; a hinged door needs a swing clear of furniture and steps. The height of the step below should stay close to the old one, since a taller sill can create a tripping point.",
-    "Whether a straight door swap needs a building permit is the building official's call. Ask the City before work starts; the office is listed on our [Framingham page](/service-areas/framingham). Changing the opening's size counts as structural work and needs a permit."
+    "For a like-for-like replacement, Framingham's building official decides if a permit applies, so check with the City first; the department is listed on the [Framingham page](/service-areas/framingham). Changing the opening's size counts as structural work and needs a permit."
    ]
   }
  ],
  "job": {
   "projectId": "home-addition-exterior-lynnfield-ma",
-  "heading": "A door in our photos",
+  "heading": "Photographed door work",
   "text": "Our Lynnfield exterior remodel, 26 miles northeast, includes doors on a new two-story addition along with a front porch. The photos do not show a door swap in an older frame."
  },
  "faqs": [
@@ -38,13 +38,13 @@
   },
   {
    "q": "Can a window opening become a patio door?",
-   "a": "Yes, with a new header and a building permit, since the opening is widened."
+   "a": "It can. Cutting the wall wider takes a properly sized header, and that structural change is permitted."
   },
   {
    "q": "Does lead matter for door work?",
-   "a": "Only when the painted area disturbed passes the state threshold in a pre-1978 house."
+   "a": "On a house older than 1978, once removal breaks up more painted surface than the state limit allows without lead-safe practice."
   }
  ],
- "sources": "NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25024); 454 CMR 22.00.",
+ "sources": "Precipitation: NOAA RCC-ACIS, 1991-2020 normals. Townhouse count: Census ACS 2020-24, table B25024. Lead-safe rule: 454 CMR 22.00.",
  "derived": {}
 }

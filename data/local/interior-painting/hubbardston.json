@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "hubbardston",
+ "meta": "Interior painting in Hubbardston, MA: soot from wood stoves, trim gaps in dry winter air, lead limits per room, and painting around a family or tenants.",
+ "answer": "Inside a Hubbardston house, the walls often show how it is heated: 117 homes burn wood as their main fuel, and a stove leaves its mark on ceilings and trim. Waterfront Construction takes interior repaints here and schedules the rooms around whoever is living in them. Prep steps and coatings are described on the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Stove rooms and dry winter air",
+   "paragraphs": [
+    "Ash and smoke film collect overhead and on the chimney wall, and they ghost through new latex as a gray haze. Scrub them with a cleaner that cuts grease, give them a full day to dry, and seal the darkened areas with a shellac or oil-based blocker ahead of the topcoat. Skipping that step is how new paint ends up blotchy over the stove by the next spring.",
+    "A long heating season also dries the house out. Wood trim shrinks, and by late winter the caulk where trim meets wall has split open. Recaulk those joints while the heat is on and the gaps are at their widest, so the bead compresses rather than tears when the wood swells again in summer."
+   ]
+  },
+  {
+   "heading": "Lead limits counted per room",
+   "paragraphs": [
+    "For homes that predate 1978, Massachusetts lead rules kick in when hired work disturbs over 6 square feet of old paint inside one room. Prepping the sills of two windows, or sanding down a banister, reaches that figure fast. Ask for a written list of the rooms above the threshold, the containment for each, and the cleaning test the floors must pass before furniture returns."
+   ]
+  },
+  {
+   "heading": "Painting around the household",
+   "paragraphs": [
+    "With 93% of homes occupied by their owners, interior jobs in town mostly go on around a household that never leaves. Order the work so somewhere to sleep and somewhere to cook stay open each evening, close wet rooms to dogs and toddlers, and choose a low-solvent paint for the bedrooms.",
+    "Tenants make up the remaining 7%. A landlord repainting a rented unit should agree on entry days with the tenant in writing, and an apartment older than 1978 gets the same lead precautions in each room touched. No building permit is involved in painting; for anything else local, see the [Hubbardston page](/service-areas/hubbardston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen goes where?",
+   "a": "Doors and woodwork take a glossier finish because it washes; ceilings look smoother in dead flat. In a hallway or kitchen, eggshell survives scuffs that would mark flat paint."
+  },
+  {
+   "q": "Can a ceiling stained by an old roof leak be painted?",
+   "a": "Once the leak is fixed and the drywall is dry and firm, yes, over a stain-blocking primer. Soft or sagging board is cut out and patched first."
+  },
+  {
+   "q": "Paint before or after new flooring?",
+   "a": "Before, if you can. Drips land on the old floor, and the new floor's base trim goes on last against a finished wall."
+  }
+ ],
+ "sources": "Census tables B25040 and B25003; state lead regulations.",
+ "derived": {}
+}

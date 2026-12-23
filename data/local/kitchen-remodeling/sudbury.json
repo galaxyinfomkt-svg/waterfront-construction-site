@@ -2,19 +2,19 @@
  "service": "kitchen-remodeling",
  "town": "sudbury",
  "meta": "Kitchen remodeling in Sudbury, MA: 1950s and 1960s ranches and capes, National Grid gas, which trades need permits, and what is behind the cabinets.",
- "answer": "Waterfront Construction remodels kitchens in Sudbury, where 35% of houses were built during the 1950s and 1960s. Kitchens from that period were planned around smaller appliances and closed rooms. Our [kitchen remodeling page](/services/kitchen-remodeling) explains the sequence.",
+ "answer": "Over a third of Sudbury's houses, 35%, went up in the 1950s and 1960s, so a kitchen remodel here often starts from a room of that generation. Kitchens from that period were planned around smaller appliances and closed rooms. Step-by-step, the job is described on the [kitchen remodeling page](/services/kitchen-remodeling).",
  "sections": [
   {
    "heading": "Mid-century houses",
    "paragraphs": [
-    "The Census records 17% of Sudbury homes as built in the 1950s and 18% in the 1960s. Ranches and capes of that time often have a narrow galley or an L-shaped kitchen with a wall separating it from the dining room. An island usually needs that wall gone, and if it holds up joists above, a beam and posts carry the load instead.",
+    "Split by decade, that is 17% from the fifties and 18% from the sixties, per the Census. Ranches and capes of that time often have a narrow galley or an L-shaped kitchen with a wall separating it from the dining room. An island usually needs that wall gone, and if it holds up joists above, a beam and posts carry the load instead.",
     "Opening walls in a house of that age can reveal ungrounded wiring, steel water pipe and duct runs in the way. Those finds should be covered by a clear unit price in the estimate."
    ]
   },
   {
    "heading": "Gas, plumbing and electrical",
    "paragraphs": [
-    "Piped gas in Sudbury comes from National Grid. Moving a range from electric to gas involves the utility, the meter size and a licensed gas fitter who files a separate permit. Moving a sink involves a licensed plumber and a plumbing permit; new circuits for appliances involve a licensed electrician. Cabinets and counters alone need no building permit.",
+    "Piped gas in Sudbury comes from National Grid. Switching an electric range to gas brings in the utility first, to confirm the meter can carry the added load, and then a licensed gas fitter pulls a permit of his own. Relocate the sink and a licensed plumber files the plumbing permit; a dedicated appliance circuit goes to a licensed electrician. Swapping boxes and tops by themselves does not trigger a building permit.",
     "The town's permit office is listed on our [Sudbury page](/service-areas/sudbury)."
    ]
   },
@@ -22,30 +22,30 @@
    "heading": "Septic and the kitchen",
    "paragraphs": [
     "If the house drains to a septic system, a garbage disposal adds solids that the tank has to hold, so the Board of Health and the system designer can tell you whether one is suitable. A dishwasher and an added sink are a smaller concern.",
-    "The order of work matters more than speed. Rough plumbing, gas and wiring are inspected before insulation and drywall close the walls; cabinets follow, then counters measured off the installed boxes, then backsplash and appliances. A written schedule that names each inspection keeps the trades in sequence."
+    "The order of work matters more than speed. Inspectors sign off on pipe, gas line and wire while the studs are still open; only then do insulation and board go on. Base and wall units are hung next, the fabricator templates the tops off those set boxes, and tile and appliances come last. A written schedule that names each inspection keeps the trades in sequence."
    ]
   }
  ],
  "job": {
   "projectId": "kitchen-remodel-mansfield-ma",
   "heading": "Kitchen photos",
-  "text": "Our finished kitchen in Mansfield, 26 miles southeast, has white shaker cabinets, an island in dark veined stone that wraps down its sides, three glass pendants and gray tile behind the range. The photos do not show the rough-in."
+  "text": "The pictures are from a Mansfield kitchen we completed, 26 miles southeast: shaker doors painted white, a dark, heavily veined stone island whose slab runs down both ends to the floor, a row of three glass pendant lights, and a gray tile wall at the range. Nothing behind the walls was photographed."
  },
  "faqs": [
   {
    "q": "Is a permit needed for new cabinets?",
-   "a": "Not for cabinets and counters; walls, plumbing, gas and wiring each need their own."
+   "a": "Boxes and tops alone, no. Moving a wall, a pipe, a gas line or a circuit does, and each trade files separately."
   },
   {
-   "q": "Is lead a concern in a kitchen?",
-   "a": "In a pre-1978 house, disturbing more than 6 square feet of painted surface in the room brings in lead-safe rules."
+   "q": "Could old paint be an issue?",
+   "a": "Yes, if the house predates 1978: scrape or cut more than 6 square feet of painted wall or trim inside and the state's lead-safe work practices apply."
   },
   {
    "q": "Can I add a gas range if the house uses oil?",
-   "a": "If National Grid has a gas main on the street, a new service is possible; the utility decides."
+   "a": "Only where National Grid already runs a main down the street, and the call is theirs."
   }
  ],
- "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; 454 CMR 22.00.",
+ "sources": "Year-built shares: Census ACS 2020-24, table B25034. Gas provider: MassGIS utility map layers. Lead rules: 454 CMR 22.00.",
  "derived": {
   "35": "17+18"
  }

@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "blackstone",
+ "meta": "Kitchen remodeling in Blackstone, MA: postwar and 1960s kitchens, small rooms in old houses, panels, venting and the trade permits a new layout needs.",
+ "answer": "The median Blackstone home dates from 1967, and a kitchen from that period was built for far fewer appliances than people use now. Waterfront Construction remodels kitchens in Blackstone, from new cabinets in the same footprint to a rebuilt layout; the design and build process is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens from the 1950s and 1960s",
+   "paragraphs": [
+    "The Census dates 11% of the town's homes to the 1950s and 17% to the 1960s. Kitchens of that era were usually closed rooms with a single window over the sink, upper cabinets that stop short of the ceiling and counters on one or two circuits. Opening one to a dining room is a common request, and the first question is the wall between them: in a ranch or a cape it often carries ceiling joists or a roof load, and taking it out means a beam, posts down to the foundation and a building permit.",
+    "Electrically, a remodel brings the room up to the current code for whatever is touched. Expect separate circuits for the dishwasher, disposal and microwave, protected receptacles every few feet along the counter and a dedicated line for the range. Electricity here comes from National Grid. A panel with no spare space, or an old fuse box, can turn into a service upgrade that has to be scheduled with the utility, so look at the panel before settling the design."
+   ]
+  },
+  {
+   "heading": "Older and smaller rooms",
+   "paragraphs": [
+    "In the town's prewar houses and two-families, kitchens tend to be narrow, with doors on several walls, a chimney or a back stair taking a corner, and floors that are not level. Each unit in a two-family has its own kitchen, often stacked over the other, so a new sink drain or a vent route may have to pass through the other unit's ceiling. Plan that with both households before demolition.",
+    "Out-of-level floors are corrected before cabinets go in, usually by shimming the cabinet bases or sistering the joists below. Ask how the estimate handles a floor that drops an inch across the room; a stone counter will not hide it."
+   ]
+  },
+  {
+   "heading": "Permits by trade",
+   "paragraphs": [
+    "New cabinets, counters, tile and flooring alone do not need a building permit in Massachusetts. Taking out or moving a wall does. A sink moved to an island goes on a licensed plumber's permit, a new gas line for a range on a licensed gas fitter's, and new circuits on an electrician's. All of them go through Inspectional Services, listed on our [Blackstone page](/service-areas/blackstone). A good estimate splits these trades into separate lines so you can see where the money goes."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in our photos",
+  "text": "Our documented kitchen is in Mansfield, about 17 miles east of Blackstone. The photos show the completed room: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. They do not show demolition, rough wiring or plumbing."
+ },
+ "faqs": [
+  {
+   "q": "Can the wall to my dining room come out?",
+   "a": "Usually, but if it is a bearing wall the load has to go somewhere: a beam sized by a calculation, and posts that land on footings or the foundation. A look in the attic and basement shows which way the joists run."
+  },
+  {
+   "q": "Do I have to move out during a kitchen remodel?",
+   "a": "Rarely. A temporary sink and microwave set up in another room cover most of the weeks the kitchen is torn out."
+  },
+  {
+   "q": "Does the range hood have to vent outside?",
+   "a": "A ducted hood that exhausts outdoors removes moisture and cooking fumes; a recirculating one only filters grease. On an exterior wall the duct run is short and simple."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035); MassGIS utility layers.",
+ "derived": {}
+}

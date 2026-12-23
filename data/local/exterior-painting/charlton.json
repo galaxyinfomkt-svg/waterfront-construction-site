@@ -1,0 +1,41 @@
+{
+ "service": "exterior-painting",
+ "town": "charlton",
+ "meta": "Exterior painting in Charlton, MA: Federal-era trim, lead-safe prep on pre-1978 wood and Northside Historic Districts Commission review.",
+ "answer": "Federal is the style the state inventory records most often in Charlton, 25 of 171 listed properties, and 35 of those entries are dated before 1800. Old clapboard and hand-planed trim of that age take paint well only after careful, lead-safe preparation. Waterfront Construction repaints exteriors in Charlton; the full coating system is described on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Painting the older houses in town",
+   "paragraphs": [
+    "After Federal, the inventory's most common styles are Colonial Revival with 17 entries, Greek Revival with 14, Victorian Eclectic with 10, Colonial with 9 and Craftsman with 7. Another 59 entries are dated to the 1800s and 49 to the first half of the 1900s. On houses like these, decades of oil and latex layers often sit on top of each other, and the paint that fails first is at the bottom: lap edges of clapboards, window sills, the drip edge of the water table and the end grain where corner boards meet.",
+    "Good prep follows a sequence. Loose paint comes off by hand scraping or a low-speed tool with a shroud and HEPA vacuum; bare wood gets an oil-based or bonding primer; open joints are filled with a paintable sealant; and two finish coats go on in dry weather, above the temperature the label sets, with enough time before dusk for the film to set before dew. Painting over failing layers buys a single season.",
+    "Window glazing putty, crumbling sills and rotted trim pieces should be repaired before painting, ideally with matching profiles. A dutchman patch of new wood set into an old sill keeps more original material than replacing the whole piece."
+   ]
+  },
+  {
+   "heading": "Lead and the Northside districts",
+   "paragraphs": [
+    "On any house built before 1978, disturbing more than 20 square feet of painted exterior surface brings the work under Massachusetts lead-safe rules: ground sheeting, misting, containment, no open-flame burning or dry power sanding, and cleanup checks. That line should appear on the estimate.",
+    "Charlton has three local historic districts, Northside Historic District Central, East and South. Under Chapter 147 of the town bylaws, exterior changes there need a Certificate of Appropriateness, Non-Applicability or Hardship from the Historic Districts Commission, and section 147-7 lists the kinds of work that are exempt. We did not confirm whether a repaint in the same colors is exempt, so an owner inside the district should ask the commission before choosing new colors. More on the town's offices is on our [Charlton page](/service-areas/charlton).",
+    "Painting itself needs no building permit under the state code. Charlton Center and Northside Village are also on the National Register, which on its own brings no local review."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Oil or latex over old oil paint?",
+   "a": "A modern acrylic topcoat works well over old oil once the surface is cleaned, sanded dull and primed with a bonding or oil primer."
+  },
+  {
+   "q": "Can exterior painting be done late in the fall?",
+   "a": "Only on days that stay above the paint's minimum temperature through the evening. Cold nights and morning dew can ruin a fresh coat."
+  },
+  {
+   "q": "Should rotten trim be replaced or patched?",
+   "a": "Patched with epoxy or a wood insert when the rot is local; replaced when it runs deep. The estimate should list each repair."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; M.G.L. c.40C; Charlton Permitting Guide (CMRPC, 2025), Historic Districts Commission section.",
+ "derived": {}
+}

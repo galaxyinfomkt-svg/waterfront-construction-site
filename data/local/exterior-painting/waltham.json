@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "waltham",
+ "meta": "Exterior painting in Waltham, MA: 907 inventoried historic buildings, Colonial Revival to Second Empire trim, lead-safe prep and no local colour review.",
+ "answer": "Painting a house in Waltham often means painting a nineteenth-century one: the state's historic inventory lists 907 buildings in the city, 548 of them dated to the 1800s. Waterfront Construction paints exterior wood siding and trim here. Products and the full prep sequence are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The styles on the inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission records Colonial Revival most often in Waltham, with 147 entries, followed by Queen Anne at 93, Greek Revival and Italianate at 80 each, Second Empire at 46 and Federal at 33. Its oldest dated building goes back to 1700, and 21 date from before 1800.",
+    "Each style puts the work in a different place. Queen Anne houses carry shingles, spindles and brackets with dozens of edges where paint lets go first. Italianate and Second Empire buildings have deep cornices and paired brackets that need a lift or staging to reach. Greek Revival and Federal houses are plainer, but their wide corner boards and flat entablatures show every bump left by poor scraping.",
+    "On houses like these the estimate should say how each element will be handled: scrape and spot-prime, full strip on failed areas, or replacement of rotted pieces with matching profiles. A price that only says \"two coats\" leaves out the part that decides how long the job lasts."
+   ]
+  },
+  {
+   "heading": "Lead on an old painted house",
+   "paragraphs": [
+    "A building on that list has had well over a century of coats, and anything applied before 1978 may contain lead. In a home built before 1978, disturbing more than 20 square feet of painted exterior on a paid job brings in the state's lead-safe rules: ground cover, containment, wet scraping or shrouded tools, and a cleanup check at the end. Open-flame burning and dry sanding without dust collection are off the table.",
+    "Plan the season with that in mind. Containment slows a windy day's work, and wet prep needs time to dry before primer. Late spring through early fall gives the most usable days."
+   ]
+  },
+  {
+   "heading": "National Register is not a colour board",
+   "paragraphs": [
+    "Twelve districts and properties in the city are on the National Register, including the Lyman Street, Lawton Place and Charles Street Workers' Housing districts. The state data list no local historic district under M.G.L. c.40C here, so a Register listing alone does not put your colour choice in front of a commission. Exterior painting also needs no building permit under the state code. The city's demolition rule, which does reach older buildings, is on our [Waltham page](/service-areas/waltham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should I paint or replace rotted clapboard?",
+   "a": "Replace the rotted boards with the same profile and back-prime them; paint over soft wood fails within a season or two."
+  },
+  {
+   "q": "Oil or latex over old oil paint?",
+   "a": "A bonding primer over the sanded old oil coat, then acrylic latex topcoats. Latex straight over chalky oil peels."
+  },
+  {
+   "q": "Can you match an original colour?",
+   "a": "A paint store can match a scraped chip from a protected spot, like under a trim board, if you want the house's earlier colour."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

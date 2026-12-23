@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "needham",
+ "meta": "Deck building in Needham, MA: 129 frost nights a year, footings below frost, ledger flashing, and the town wetland by-law with its 25-foot limit.",
+ "answer": "A deck in Needham sits through about 129 nights of frost a year, so its footings and the joint where it meets the house decide how long it lasts. Waterfront Construction builds and rebuilds attached and freestanding decks in town. How we approach joists, boards and guards on any deck is laid out on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and the footings",
+   "paragraphs": [
+    "Averaged over 1991 to 2020, NOAA records 129 frost nights a year at the town center, as few as 105 in a mild year and as many as 149 in a hard one, plus 25 days when the temperature stays below freezing around the clock. Wet soil that freezes swells and heaves whatever rests on it. Piers poured too shallow, or a precast block simply set on the lawn, get jacked up a fraction each winter and drop back unevenly in the thaw, and over a few seasons the frame twists.",
+    "Every footing must bear beneath frost depth, on native soil that has never been dug. Right next to a foundation the ground is usually loose backfill from when the house was built, and a pier dropped into it can settle even at full depth. Drawings should give the diameter, depth and layout of each footing, and the inspector looks into the open holes before the pour.",
+    "Post bases that hold the wood off the concrete keep end grain from wicking water. Joist hangers and fasteners in ground-contact treated lumber need a coating rated for that chemistry, or they corrode."
+   ]
+  },
+  {
+   "heading": "The ledger, snow and the house",
+   "paragraphs": [
+    "An attached deck is carried at the house by a ledger fixed into the rim joist. Let water run behind that board and the rim decays where nobody sees it. The cladding has to come off along the ledger line, a self-adhered membrane goes onto the sheathing, a drip-edge flashing laps over the top of the board, and the fasteners are structural screws or through-bolts set on the spacing listed in the code tables; nails alone are never enough.",
+    "Needham's design ground snow, per 780 CMR, is 40 psf. Put a deck under the drip line of a steep main roof and it collects everything that sheds off, so the beam and joists in that strip need sizing for the heap, and the designer should note which figure was used."
+   ]
+  },
+  {
+   "heading": "Wetlands and the permit",
+   "paragraphs": [
+    "Needham adds its own wetland by-law, Article 6 of the General By-laws, on top of the state act. Any work closer than 100 feet to a freshwater marsh, bog, swamp, wet meadow or other wetland comes before the Conservation Commission, and the Commission's guidance for applicants states that the local by-law does not allow the land within 25 feet of a wetland to be altered. A back yard that ends at a brook or a soggy low corner can force the footprint away from that edge, so find out early.",
+    "An attached deck always needs a building permit. In Needham it is applied for online; the [Needham page](/service-areas/needham) explains the town's process."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "The only deck we have published with full photos wraps an above-ground pool in Salem, NH, roughly 35 miles to the north. Treated lumber forms the frame; the walking surface is gray boards edged with a border course, the guards are white with black spindles, and one stair comes down from the house while another climbs from the lawn. Being freestanding and out of state, it tells you nothing about ledger flashing or Needham's conservation review."
+ },
+ "faqs": [
+  {
+   "q": "How close to my property line can a deck be?",
+   "a": "That depends on the zoning district of your lot. The setback figures are in the town's zoning by-law and the building department checks them with the permit."
+  },
+  {
+   "q": "Is composite decking better in this climate?",
+   "a": "It does not rot or split, but it moves with heat and needs its maker's joist spacing. Treated wood costs less and needs regular sealing."
+  },
+  {
+   "q": "Can the old footings be reused?",
+   "a": "Only if they can be proven deep and sound. Old decks often sit on shallow piers, so new footings are common."
+  }
+ ],
+ "sources": "NOAA ACIS normals, PRISM grid 1991-2020; 780 CMR snow table; Needham wetland by-law Art. 6 and Commission applicant guidance (search copies read 2026-12-23).",
+ "derived": {}
+}

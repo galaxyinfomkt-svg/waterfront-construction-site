@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "charlton",
+ "meta": "Home remodeling in Charlton, MA: opening walls in post-1970 houses, basements, two- to five-plus-unit buildings and the stretch energy code.",
+ "answer": "Charlton is mostly detached houses, 4,286 of its 5,197 homes, yet 650 more sit in buildings of three or more units. A remodel that moves walls has different rules and different neighbors in each case. Waterfront Construction plans and carries out layout changes, basement finishing and whole-floor renovations in Charlton; how a remodel runs is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Moving walls in a younger house",
+   "paragraphs": [
+    "Most of Charlton was built after 1970, and common plans of that period include split-levels, raised ranches and center-hall colonials with separate kitchen, living and dining rooms. Turning those into one open space means finding out which walls carry the floor or roof above. In a raised ranch the center bearing wall usually runs the length of the house; in a colonial it often sits under the second-floor hallway.",
+    "Taking out a wall that carries weight calls for a header beam engineered for the span, columns that run the load down to the foundation, and a footing under each post that can take the concentrated weight. That is engineering, not guesswork, and it needs a building permit. Ask how the beam will be supported during the work and whether it will be flush with the ceiling or dropped below it, since that changes the look of the finished room.",
+    "Newer houses can still surprise. Engineered floor joists and trusses cannot be cut or notched like solid lumber, and a duct, drain or wire run often turns up inside a wall that looked empty."
+   ]
+  },
+  {
+   "heading": "Basements and the energy code",
+   "paragraphs": [
+    "A finished basement adds living space without changing the footprint. Moisture control comes first: grading and gutters that move water away, a vapor-tight approach to the slab and foundation walls, and rigid foam rather than fiberglass against concrete. Any sleeping room below grade has to offer a way out in a fire, through an egress window or door sized to code, and on many basements that means saw-cutting the concrete wall and digging a window well outside it.",
+    "Charlton has followed the stretch energy code since January 1, 2017. When a remodel opens exterior walls or the basement envelope, new insulation and air sealing have to meet the code that applies to that work, and the inspector will look at it before drywall. Ask the estimate to spell out what insulation goes where."
+   ]
+  },
+  {
+   "heading": "Two-families and larger buildings",
+   "paragraphs": [
+    "By the Census count Charlton has 154 homes in duplex-style two-family houses, 299 in buildings holding three or four, and 351 in larger complexes of five units and up, plus 11 mobile homes. Work in a unit that shares floors, ceilings or stairways with neighbors brings fire separation between units into play, and a building of three or more units falls outside the one- and two-family building code. Condominium rules may also require board approval before walls move.",
+    "Any relocated drain, gas pipe or circuit is permitted separately, by the licensed plumber, gas fitter or electrician doing it, and the town takes building applications on paper or online. Office details are on our [Charlton page](/service-areas/charlton). In a house built before 1978, cutting into painted walls falls under the lead-safe rules once the disturbed area passes the state threshold."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I live in the house during a remodel?",
+   "a": "Usually, if the kitchen or one bathroom stays working and dust walls separate the work area. Whole-floor jobs may need a short move-out."
+  },
+  {
+   "q": "Which of my walls are holding up the house?",
+   "a": "Joists that end or overlap on top of a partition, or a wall stacked under another wall upstairs, are the usual signs. Confirm from the basement and attic before drawing a plan."
+  },
+  {
+   "q": "Do I need permits for a basement finish in Charlton?",
+   "a": "Yes, a building permit for the framing and finish, plus electrical and plumbing permits for any new circuits or fixtures."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); Mass. DOER stretch code adoption list; IRC R310; Charlton Permitting Guide (CMRPC, 2025).",
+ "derived": {
+  "650": "299+351"
+ }
+}

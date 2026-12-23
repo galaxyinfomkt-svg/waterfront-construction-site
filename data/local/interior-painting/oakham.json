@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "oakham",
+ "meta": "Interior painting in Oakham, MA: wood-stove soot on ceilings, dry winter air and plaster cracks, lead-safe prep by room, and painting while you live there.",
+ "answer": "Wood is the main heat in 81 of Oakham's occupied homes, 13%, and a stove leaves a film on ceilings and walls that fresh paint will not hide on its own. For the scope of a full interior repaint in Oakham, see our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Soot, smoke and stains",
+   "paragraphs": [
+    "Smoke from a stove or fireplace settles as a greasy gray layer, darkest above the stove and along the ceiling where warm air moves. Paint rolled over it can fail to bond, and the stain bleeds back through a water-based topcoat within days. The fix is cleaning first with a degreasing cleaner, rinsing, and then a stain-blocking primer, shellac-based where the staining is heavy.",
+    "The same steps handle the yellow marks from old water leaks and the tobacco film in a house that had a smoker. Spot-priming only the dark patches can leave the finish uneven, so ceilings near a stove are often primed in full. Keep the stove cold for a day before that work, since a warm ceiling flashes primer dry before it levels."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and dry air",
+   "paragraphs": [
+    "Winter heat, particularly from wood, dries indoor air, and trim and plaster move with it. Hairline cracks open at the corners of doors and windows and along ceiling seams. Taping those with fiberglass mesh and setting compound before priming lasts longer than caulk or spackle pressed into the crack.",
+    "In older plaster, look for areas that sound hollow when tapped. Those have come loose from the lath, and plaster washers or an adhesive injection should secure them before any painting. Where a ceiling has been patched many times, a skim coat over the whole surface can give a more even result than more patches, and the estimate should say which approach is priced."
+   ]
+  },
+  {
+   "heading": "Lead and a lived-in house",
+   "paragraphs": [
+    "Inside a pre-1978 home the lead threshold is small: past roughly 6 square feet of disturbed paint in one room, that room is worked lead-safe. Expect poly on floors and doorways, kids and pets kept out, HEPA vacuuming and wet wiping at the end. The estimate should mark which rooms that applies to.",
+    "Owners live in 92% of Oakham's occupied homes, so painting usually happens around daily life. Taking a couple of rooms per stage, grouping furniture in the center under cloths, and using low-odor products keep things workable. Our [Oakham page](/service-areas/oakham) has the town background."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What sheen for a kitchen or bath?",
+   "a": "Satin or semi-gloss resists moisture and wipes clean. Flat paint hides wall flaws better and suits ceilings and bedrooms."
+  },
+  {
+   "q": "Can you paint while the stove is in use?",
+   "a": "It is easier when the stove is cold and the room is not too hot, since paint dries too fast near strong heat."
+  },
+  {
+   "q": "Do old wood trim and doors need special primer?",
+   "a": "If they carry oil-based paint, yes. A bonding primer stops new latex from peeling off the glossy old coat."
+  }
+ ],
+ "sources": "Census heating-fuel and tenure tables; state lead regulation.",
+ "derived": {}
+}

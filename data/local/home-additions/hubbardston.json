@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "hubbardston",
+ "meta": "Home additions in Hubbardston, MA: setbacks on detached lots, septic and the bedroom count, the state ADU rule, and matching a 1980s house.",
+ "answer": "Adding space in Hubbardston usually means building out from a detached house on its own lot, where setbacks and, if there is one, the septic system decide where the new rooms can go. Waterfront Construction takes on additions here. Foundation, framing and the phases of a build are set out on the [additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Where the addition can go",
+   "paragraphs": [
+    "Out of 1,686 homes in Hubbardston, 1,487 are free-standing houses and 88% hold a single household. An addition here is a question about one parcel: how near to each property line the new wall may stand under local zoning, and what lies under the lawn. Get the setback figures for your district from the town before design starts, along with a site sketch marking the house, the well, the septic tank and leach field, and the driveway.",
+    "With a private system, a new bedroom matters more than new square footage. Title 5 (310 CMR 15.000) sizes septic systems by bedroom count, so an addition that adds a bedroom goes to the Board of Health first, and a system already at its limit may need an upgrade. A family room or a bigger kitchen with no new bedroom has an easier path."
+   ]
+  },
+  {
+   "heading": "An apartment for family",
+   "paragraphs": [
+    "Since February 2, 2025, Massachusetts has allowed one accessory apartment on a single-family lot as of right, no hearing needed. It may be no bigger than 900 square feet, and no bigger than half the primary dwelling if that works out smaller. For a parent or a grown child, that can be an addition with its own kitchen and door. It still needs a building permit and, on septic, the same bedroom review."
+   ]
+  },
+  {
+   "heading": "Making it look like it belongs",
+   "paragraphs": [
+    "The typical house in town dates from 1986, so an addition usually meets a colonial, a cape or a raised ranch with standard framing and vinyl or wood siding. Matching the roof pitch, the eave line and the siding exposure is what makes new space look planned. Inside, the new floor should meet the old one without a step, and that is settled when the foundation height is set, not later.",
+    "For heat, a new zone off an existing oil-fired boiler is one option; a ductless heat pump is another and avoids running pipe through finished rooms. Town permit details are on the [Hubbardston page](/service-areas/hubbardston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Foundation to framing, in photos",
+  "text": "Of our case studies, the addition nearest in kind sits in Needham, 42 miles east: a roofed porch across a colonial's front, photographed while the trench was dug, the footing poured and the posts and rafters raised. You can see how fresh concrete meets an existing house in it. A bedroom wing on a septic lot it is not."
+ },
+ "faqs": [
+  {
+   "q": "Will a sunroom be treated as a bedroom?",
+   "a": "Usually not, though any room with a closet and a closing door might be counted toward septic capacity. That call belongs to the Board of Health, so put the question to it early."
+  },
+  {
+   "q": "What about adding a floor on top?",
+   "a": "Going up on a single-level house avoids setback and yard questions, but the walls and foundation must be checked for the added load, and the family often has to move out during part of the work."
+  },
+  {
+   "q": "Does an accessory apartment need its own septic system?",
+   "a": "Not automatically. It normally shares the house's tank and field, which then has to handle the combined bedroom count."
+  }
+ ],
+ "sources": "Census tables B25024 and B25035; Title 5; state ADU law of 2025.",
+ "derived": {}
+}

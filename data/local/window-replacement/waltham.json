@@ -1,0 +1,45 @@
+{
+ "service": "window-replacement",
+ "town": "waltham",
+ "meta": "Replacing windows in Waltham, MA: keep the old frame or tear it out, glass matched to gas, oil or electric heat, lead rules and the permit.",
+ "answer": "Replacing windows in Waltham starts with two questions: is the old frame worth keeping, and what heats the house. We replace windows throughout Waltham. The [window page](/services/window-replacement) covers unit types and the install; permit contacts are on the [Waltham page](/service-areas/waltham).",
+ "sections": [
+  {
+   "heading": "How Waltham homes are heated",
+   "paragraphs": [
+    "Of the 25,498 occupied homes in the city, the Census finds 53% heating with utility gas, 24% with electricity and 19% with fuel oil, plus a small share on bottled gas. That spread is wide enough that one glass package does not fit every house.",
+    "With electric resistance heat or oil, every lost BTU costs more, so a lower U-factor, a warm-edge spacer and argon fill earn their price faster. A home that has moved to a heat pump runs cooler supply air, and drafts at the glass become easier to feel; the same low U-factor helps comfort there. With gas heat the payback is slower, and the choice can lean on noise, condensation and maintenance as much as on the fuel bill.",
+    "Orientation counts too. South glass can take a higher solar gain rating (SHGC) for free winter warmth, while west windows that bake in summer do better with a lower one. Ask the estimate to list the U-factor and SHGC for every unit, not one number for the whole order."
+   ]
+  },
+  {
+   "heading": "Keeping the old frame, or not",
+   "paragraphs": [
+    "An insert sits inside the existing frame and keeps the interior casing and plaster intact. That only makes sense if the jambs are still square, the sill is sound and the old weight pockets can be filled with insulation once the cords and weights come out. It costs some glass area.",
+    "A full-frame job strips the opening back to studs and header. Choose it when the sill is soft, the jambs have racked, or new siding is planned, since the new unit can then be flashed into the wall with tape and a sill pan instead of relying on caulk.",
+    "Any window replaced in a home built before 1978 falls under the state lead-safe rule, whatever its size, since old sashes and stops rub painted surfaces every time they move. The work area is set up and cleaned to that standard, and Massachusetts also requires a building permit for replacement windows."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our case studies",
+  "text": "The Lynnfield project, roughly 15 miles to the northeast, put black windows (three with arched heads) into a new addition and into the wrapped upper story of the existing house. The pictures show new openings and a re-wrapped wall; fitting an insert into an old sash frame is not among them."
+ },
+ "faqs": [
+  {
+   "q": "Do we need storm windows after replacing?",
+   "a": "No. A double-pane unit replaces the old sash and storm pair. Some owners of very old houses keep the original sash and add interior storms instead."
+  },
+  {
+   "q": "Can we spread the windows over two years?",
+   "a": "Yes. Keep a record of the maker, series and exterior colour so the second round matches the first."
+  },
+  {
+   "q": "Are there tax credits for new windows?",
+   "a": "Not federally: 25C stopped covering anything installed after the end of 2025."
+  }
+ ],
+ "sources": "Heating fuel: Census ACS 2020-24, table B25040. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

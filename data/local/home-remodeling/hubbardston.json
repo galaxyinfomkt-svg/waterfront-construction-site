@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "hubbardston",
+ "meta": "Home remodeling in Hubbardston, MA: opening up 1980s floor plans, load-bearing walls, finishing a basement with egress, and small multi-family buildings.",
+ "answer": "Remodeling in Hubbardston is mostly reworking houses that already stand: barely 1% of the homes went up in the 2010s. Waterfront Construction takes on layout changes, basement finishing and whole-floor remodels in town. Scope and stages appear on the [whole-home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Turning separate rooms into one",
+   "paragraphs": [
+    "Houses of the 1980s and 1990s were often laid out with a separate living room, dining room and kitchen around a center stair. Before a partition between them goes, find out whether the floor or roof above rests on it. A wall crossing the floor joists near mid-span, or one with another wall stacked above it, usually does. Replacing it means a beam, often engineered lumber, posts carried down to footings, and a building permit with the framing shown.",
+    "Interior walls also hide ducts, plumbing vents and wiring. Ask that the estimate say how anything found inside will be rerouted and how a change to the price gets agreed before work continues."
+   ]
+  },
+  {
+   "heading": "The basement as living space",
+   "paragraphs": [
+    "If the house has a full basement, finishing it starts with water. Look for white mineral streaks on the concrete, damp corners in spring and soil that slopes toward the foundation outside. Fix the grading and gutters before framing a single wall.",
+    "Anyone sleeping down there needs a way out in a fire, so IRC R310 calls for an escape window or door, which in practice means saw-cutting the concrete wall for a larger window and digging a well outside it. Frame around the boiler and oil tank with the clearances their codes ask for, and leave an opening big enough to haul either one out some day."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "Hubbardston has 10 homes in duplex buildings, 71 in buildings holding three or four apartments and 13 in larger ones, per the Census. Work there can cut into the fire-rated assemblies separating one apartment from the next, and those walls and floor-ceilings have to be restored to the same rating. If tenants live there, plan access and notice in writing, and if the building predates 1978, keep lead-safe methods going in each apartment you open up.",
+    "Moving walls takes a building permit; relocating pipes, gas lines or circuits takes separate permits filed by the plumber, gas fitter or electrician. The [Hubbardston page](/service-areas/hubbardston) covers what we could confirm about filing."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the family stay put while the work goes on?",
+   "a": "Often, when the job is confined to one area and a bathroom and the kitchen keep working. Plastic barriers with zippered doorways and a daily sweep-up go a long way."
+  },
+  {
+   "q": "How do I know a wall is structural?",
+   "a": "Check the basement and attic: a beam, girder or wall directly under or over it, or joists that end on top of it, are signs. A builder or engineer confirms before anything is cut."
+  },
+  {
+   "q": "Is a permit required to finish the lower level?",
+   "a": "Yes, as soon as it involves framing, a sleeping room, pipes or circuits. The plans should show the egress window, smoke and carbon monoxide alarms and the clearances around the heating equipment."
+  }
+ ],
+ "sources": "Census tables B25024 and B25034; IRC R310; state lead rules.",
+ "derived": {}
+}

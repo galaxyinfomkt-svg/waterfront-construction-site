@@ -2,52 +2,52 @@
  "service": "bathroom-remodeling",
  "town": "millbury",
  "meta": "Bathroom remodeling in Millbury, MA: small baths in pre-1960 houses, drain and vent upgrades, waterproofing and plumbing permits.",
- "answer": "Waterfront Construction remodels bathrooms in Millbury, where 42% of homes were built before 1960. Baths from that period are often tight, with a single small window and drains sized for another era. Our [bathroom remodeling page](/services/bathroom-remodeling) explains what a full remodel includes.",
+ "answer": "In Millbury 42% of the housing stock went up before 1960, and Waterfront Construction rebuilds bathrooms in plenty of those houses. A bath of that vintage is usually cramped, lit by one little window, and plumbed with pipe sizes nobody uses today. The scope of a full gut-and-rebuild is set out on our [bathroom remodeling page](/services/bathroom-remodeling).",
  "sections": [
   {
-   "heading": "Small rooms, old drains",
+   "heading": "A 1950s footprint and its plumbing",
    "paragraphs": [
-    "A bath in a pre-1960 house may be five feet by seven, with a tub on the long wall and a window over it. Moving the toilet or the shower drain in such a room needs a plumbing permit from a licensed plumber, and the joists under it decide where the new drain can run.",
-    "Cast iron stacks and galvanized supply pipes are common in houses of that age. Opening the floor and walls is the moment to replace them, and the estimate should say what happens if they turn out worse than expected."
+    "Picture the classic five-by-seven room: tub across the back wall, window above the tub. Shifting the toilet flange or the shower drain in that space is plumbing-permit work done by a licensed plumber, and the direction of the floor joists sets where a new drain line can actually travel.",
+    "Expect a cast-iron vent stack and galvanized water lines behind the plaster. With the room open to the studs, swapping them costs far less than it ever will again, and the quote ought to explain how corroded pipe found mid-job gets priced."
    ]
   },
   {
    "heading": "Moisture and venting",
    "paragraphs": [
-    "A shower window does not replace a fan. Exhaust has to leave the house through a wall or roof cap, never into the attic, and each outlet near the sink and tub must be GFCI protected. Behind tile, a waterproof membrane or sealed board is what keeps the walls dry, since grout alone does not.",
-    "On a bathroom built against an outside wall, insulation behind the shower and a vapour plan help keep pipes from freezing on the coldest nights."
+    "A shower window does not replace a fan. The fan duct must end at an exterior hood or roof jack, not dump into attic insulation, and receptacles by the vanity and tub need ground-fault protection. Grout is porous; the real water barrier behind shower tile is a sheet or liquid membrane, or foam board with taped seams.",
+    "When the shower valve sits on an exterior wall, insulate that cavity and decide where the vapor retarder goes, or the supply lines may freeze in a January cold snap."
    ]
   },
   {
    "heading": "Shared buildings",
    "paragraphs": [
-    "With 1,017 Millbury homes in two- to four-unit buildings, a bath often sits over someone else's ceiling. Drains and waterproofing get extra care there, and the downstairs owner or tenant should know when water will be shut off. The [Millbury page](/service-areas/millbury) lists the permit office."
+    "With 1,017 Millbury homes in two- to four-unit buildings, a bath often sits over someone else's ceiling. The pan, the drain joints and the floor membrane deserve a second look there, and whoever lives below should be told ahead of any water shutoff. The [Millbury page](/service-areas/millbury) lists the permit office."
    ]
   },
   {
    "heading": "Sizing the new layout",
    "paragraphs": [
-    "Clearances drive a small bath plan: space in front of the toilet, room to open the shower door, and a vanity that does not block the entry. A curbless shower helps in a tight room, but the floor must be recessed or sloped for it, which is decided before the tile is chosen."
+    "Clearances drive a small bath plan: space in front of the toilet, room to open the shower door, and a vanity that does not block the entry. Dropping the curb opens up a narrow room, though it means lowering or pitching the subfloor, a framing decision that comes before anyone picks tile."
    ]
   }
  ],
  "job": {
   "projectId": "bathroom-remodels",
-  "heading": "Bathrooms in our photos",
-  "text": "The bathroom case study pulls photos from several jobs: tiled walk-ins, a pair of neo-angle enclosures and a tub with a hinged glass panel. Their towns are not published, so none of them is shown as a Millbury bath."
+  "heading": "What the bathroom case study shows",
+  "text": "That study gathers pictures from more than one project, among them tiled walk-in showers, two neo-angle glass units and a tub-shower behind a hinged panel. Where each was built is not published, so we do not present any of them as work in Millbury."
  },
  "faqs": [
   {
-   "q": "Can a tub be replaced with a walk-in shower?",
-   "a": "Usually. The drain may need to move, which brings a plumbing permit."
+   "q": "Can the old tub come out for a walk-in shower?",
+   "a": "In most rooms, yes. Relocating the drain is common and needs a plumbing permit."
   },
   {
    "q": "Is retiling alone a permit job?",
    "a": "No building permit for retiling; moving drains or walls is different."
   },
   {
-   "q": "Why does the fan have to vent outside?",
-   "a": "Moist air in the attic leads to mould and rot, and the code requires it."
+   "q": "What is wrong with venting the fan into the attic?",
+   "a": "Damp air condenses on cold roof boards and breeds mold and rot; code requires an outdoor termination."
   }
  ],
  "sources": "ACS B25034, B25024; MA plumbing code; NEC 210.8.",

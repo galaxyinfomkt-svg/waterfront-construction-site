@@ -607,5 +607,78 @@
   "historicDistrictRule": "East Main Street - Cherry Street and Spencer Town Center are National Register districts; the MHC data list no local historic district (M.G.L. c.40C) in Spencer, so a National Register listing alone brings no local design review.",
   "checked": "2026-12-23",
   "notConfirmed": "Office hours, the name of the building commissioner, and the terms of any demolition delay bylaw (the town posts a demolition permit form, terms not read)."
+ },
+ "norfolk": {
+  "permitOffice": "Norfolk Building Department, Town Hall, One Liberty Lane, Norfolk, MA 02056, phone 508-528-5088, open Monday through Thursday 8:00am-6:00pm. Building, electrical, plumbing, gas and mechanical permits are applied for through the town's Online Permitting Portal (register, apply, pay and track status online). The town publishes a submittal checklist of required documents by project type. Inspections are booked by phone, first come, first served. The Fire Department reviews residential plans that add living space or are substantial in scope, on the same portal.",
+  "permitSource": "https://norfolk.ma.us/departments/building/faq.php ; https://norfolk.ma.us/departments/building/inspections_schedule.php ; Master Submittal Doc List Rev011520 (norfolk.ma.us Document Center). Town site returned 403 to automated fetch on 2026-12-23; read through the search-engine copy.",
+  "historicDistrictRule": "No local historic district (M.G.L. c.40C) in the MHC/MassGIS layer; Rockwood Road, Sullivan's Corner and Wrentham State School are National Register listings only. Demolition delay bylaw not researched.",
+  "checked": "2026-12-23"
+ },
+ "blackstone": {
+  "permitOffice": "Inspectional Services (Building Department), Town Hall, 15 Saint Paul Street, Blackstone. Building, electrical, plumbing, gas and mechanical permits are applied for and inspected through the town online permitting portal (OpenGov, in use since August 2023); the same office enforces the town zoning bylaw.",
+  "permitSource": "https://townofblackstone.org/638/Inspectional-Services-Building-Code-Enfo ; https://townofblackstone.org/804/How-to-Research-Permits ; https://townofblackstone.org/Directory.aspx?did=31 (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Blackstone Canal, Blackstone Manufacturing Company, East Blackstone Village and Farnum's Gate are National Register districts and Southwick - Daniels Farm is a National Register listing; the MHC data list no local historic district (M.G.L. c.40C) in Blackstone, so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-23",
+  "notConfirmed": "The name of the building commissioner, whether a demolition delay bylaw exists, the direct portal link, and whether the posted fee schedule is current."
+ },
+ "westford": {
+  "permitOffice": "Westford Building Department, Town Hall, 55 Main Street, Westford. The department takes some permit types through its online permit application (permits.westfordma.gov) and asks for the rest in person or by mail; a demolition permit is applied for online, then printed, signed by the owner and brought to the department, with a separate Board of Health demolition permit.",
+  "permitSource": "https://westfordma.gov/Directory.aspx?did=6 ; https://westfordma.gov/168 ; https://westfordma.gov/181/Demolition-of-Existing-Structure ; https://westfordma.gov/DocumentCenter/View/16941/Small-Business-Resource-Guide (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Westford has a Demolition Delay Bylaw: a structure on the State Register of Historic Places, in the Massachusetts inventory, or shown on the 1855 Symmes Map is reviewed by the Westford Historical Commission, which may delay the demolition permit by six months. The MHC data list no local historic district (M.G.L. c.40C); Brookside, Forge Village, Graniteville, Parker Village and Westford Center are National Register districts.",
+  "checked": "2026-12-23",
+  "notConfirmed": "Office hours, the name of the current building commissioner (two town pages disagree), and exactly which residential permit types are filed online."
+ },
+ "waltham": {
+  "permitOffice": "Waltham Building Department, Arthur J. Clark Government Center, 119 School Street, 2nd floor, Waltham, MA 02451. A third-party permit guide (verified March 2026) says applications are paper forms signed and handed in at the counter; an online filing option was not confirmed.",
+  "permitSource": "https://www.city.waltham.ma.us/building-department (refused the connection on 2026-12-23); address and filing method read in third-party guides https://www.jaspector.com/permits/massachusetts/middlesex/waltham/ and https://permitsaige.com/directory/ma/waltham-ma ; a person should confirm with the department",
+  "demolitionDelay": "City Ordinances Chapter 23, Delayed Demolition (Ord. No. 29687, 2008, amended 2011): the Historical Commission advises the Building Inspector on demolition permit applications; a building it finds preferably preserved is subject to a twelve-month demolition delay. Demolition in violation can bring fines and a two-year bar on permits.",
+  "demolitionSource": "https://ecode360.com/26936021 ; https://ecode360.com/26936031 (ecode360 refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Waltham has twelve National Register districts and properties in the MHC data but no local historic district (M.G.L. c.40C), so a National Register listing alone brings no local design review of paint or siding.",
+  "checked": "2026-12-23",
+  "notConfirmed": "whether permits can be filed online, office hours, the age threshold of the demolition delay (a code fragment mentions 75 years), what counts as partial demolition"
+ },
+ "needham": {
+  "checked": "2026-12-23",
+  "permitOffice": "Needham Building Department, 500 Dedham Avenue, Needham, MA 02492 (not at Town Hall, 1471 Highland Avenue). Building permit applications and attachments are submitted electronically through the town's ViewPoint Cloud portal (needhamma.viewpointcloud.com); the department states it does not accept paper permits. Online permitting began in March 2020.",
+  "permitSource": "https://needhamma.gov/227/Building ; https://needhamma.gov/1228/Easy-Permits ; https://needhamma.gov/229/Applications (town site refused automated reading on 2026-12-23, connection refused; read through the search-engine copy)",
+  "historicDistrictRule": "The MHC data list no local historic district (M.G.L. c.40C) in Needham; McIntosh Corner, Needham Town Hall, Newton Upper Falls and the Sudbury Aqueduct Linear District are National Register districts, which bring no local design review by themselves. A proposed single-building local district at 3 Rosemary Street was on the May 2024 Town Meeting warrant; the outcome was not confirmed.",
+  "historicSource": "https://needhamma.gov/1109/Historical-Commission ; https://needhamma.gov/DocumentCenter/View/44738 (search-engine copies)",
+  "demolitionDelay": "General By-law 2.11.5: the Needham Historical Commission reviews proposed demolitions and may delay demolition for six months for structures listed on the town's historic inventory.",
+  "demolitionSource": "https://needhamma.gov/1109/Historical-Commission ; https://needhamma.gov/DocumentCenter/View/44738 (search-engine copies; full bylaw text not read)",
+  "wetlandsRule": "Needham Wetland Protection By-law (General By-laws Article 6), administered by the Conservation Commission with the state Wetlands Protection Act: work in or within 100 feet of a freshwater wetland, marsh, wet meadow, bog or swamp needs the Commission's review. The Commission's applicant guidance says that under the local by-law, altering a wetland or the land within 25 feet of one is not permitted. Commission regulations dated March 13, 2025.",
+  "wetlandsSource": "https://www.needhamma.gov/DocumentCenter/View/22100/Article-6-of-the-Town-of-Needham-General-By-Laws-Needham-Wetland-Protection-By-Law ; https://www.needhamma.gov/DocumentCenter/View/826/Information_for_Applicants ; https://needhamma.gov/591/Conservation-Commission (search-engine copies)",
+  "notConfirmed": "Office hours, permit fees, full text and inventory trigger of the demolition delay by-law, outcome of the 3 Rosemary Street district vote, whether the town sewer serves every street, zoning setbacks."
+ },
+ "franklin": {
+  "permitOffice": "Franklin Building & Inspections Department, Franklin Municipal Building, 355 East Central Street, 1st floor, Franklin, MA 02038. Permit applications are filed online through the town's Viewpoint (OpenGov) portal at franklinma.viewpointcloud.com; the forms page also says paper applications can be brought or mailed to the department at that address. Phone (508) 520-4926. Hours were not confirmed on a current page: not used.",
+  "permitSource": "https://franklinma.gov/436/Building-Inspections ; https://franklinma.gov/190/Online-Permitting ; https://franklinma.gov/187/Forms (search-engine copies; franklinma.gov refused the connection on 2026-12-23)",
+  "notConfirmed": "Office hours, fees, demolition delay bylaw, wetlands bylaw, sewer coverage, whether Viewpoint is still the current portal.",
+  "checked": "2026-12-23"
+ },
+ "carlisle": {
+  "permitOffice": "Carlisle Building Department, Town Hall, 66 Westford Street, Carlisle, MA 01741 (phone 978-759-7610 on the town site). The department issues permits for all types of construction and publishes a monthly report of building, electrical, plumbing and gas permits. The town's Applications, Inspections and Permits page links to a Carlisle Online Portal for online permitting; whether building permits (as opposed to fire department applications) are filed there is not confirmed.",
+  "permitSource": "https://carlislema.gov/359/Applications-Inspections-and-Permits ; https://carlislema.gov/1263/Monthly-Permit-Reports ; https://carlislema.gov/178/Building-Land-Use-Zoning (search engine copies; carlislema.gov refused the connection on 2026-12-23)",
+  "historicDistrictRule": "The Carlisle Historical Commission acts as the Historic District Commission for the Carlisle Historic District, which mainly covers the town center. It reviews exterior alterations and hardscaping changes in the district and issues a Certificate of Appropriateness, Non-Applicability or Hardship (M.G.L. c.40C s.10) on one application form. Its 2024 annual report lists a shed that received a Certificate and a proposed picnic table and deck that was not approved.",
+  "historicSource": "https://carlislema.gov/182/Historical-Commission ; https://carlislema.gov/319/Historic-District ; https://www.carlislema.gov/DocumentCenter/View/212/Carlisle-Historical-Commission-Certificate-of-Appropriateness-Application-PDF ; https://carlislema.gov/DocumentCenter/View/7523/2024-HistComm-Annual-Report (search engine copies, 2026-12-23)",
+  "demolitionRule": "No adopted demolition delay bylaw confirmed: a draft Demolition Review Bylaw (buildings built before 1970, 12-month review) was still being prepared by the Historical Commission in March 2026.",
+  "demolitionSource": "https://carlislema.gov/1293/Demolition-Review-Bylaw ; https://www.cs.umb.edu/masshistpres/2026-March/012354.html (search engine copies, 2026-12-23)",
+  "wetlandsRule": "Carlisle Wetlands Protection Bylaw (home rule, beyond the state Wetlands Protection Act): a 100-foot buffer zone around wetland resource areas is itself treated as a protected resource area, and a 25-foot strip of undisturbed natural vegetation next to the resource area is a No Disturbance Zone. The Conservation Commission reviews work in these areas.",
+  "wetlandsSource": "https://carlislema.gov/DocumentCenter/View/8098 ; https://carlislema.gov/573/Wetlands-Permitting ; https://carlislema.gov/m/faq?cat=19 (search engine copies, 2026-12-23)",
+  "septicRule": "Carlisle has no public water or sewer; homes rely on private wells and septic systems. The Board of Health has Supplementary Regulations for Sewage Disposal Systems, effective June 1, 2024, written to avoid the need for a town water or sewer system.",
+  "septicSource": "https://carlislema.gov/DocumentCenter/View/336 ; https://carlislema.gov/532/Septic-Resources (search engine copies, 2026-12-23)",
+  "checked": "2026-12-23",
+  "notConfirmed": "whether building permits are filed on the online portal, office hours, zoning setbacks and minimum lot size, the 50-foot no-structure setback in the wetlands bylaw, the Board of Health setback table, the street list of the historic district"
+ },
+ "charlton": {
+  "permitOffice": "Building Inspectional Services, 37 Main Street, Charlton, MA 01507 (the town offices building, which also houses Planning, the Board of Health and the Conservation Commission), phone 508-248-2241. Building permit applications can be filed through the town online permitting system or on paper. The town guide lists separate application types: one for additions, interior remodeling, decks and porches on one- and two-family homes, and an accessory permit that covers siding, roofing, replacement windows, sheds and similar work. Town office hours: Monday, Wednesday and Thursday 7:30 a.m. to 5:00 p.m., Tuesday 7:30 a.m. to 7:00 p.m., closed Friday.",
+  "permitSource": "Charlton Permitting Guide, Central Massachusetts Regional Planning Commission with the Town of Charlton, January 2025, https://cmrpc.org/1-31-25-charlton-permitting-guide-final-copy (read 2026-12-23; townofcharlton.net refused the connection that day)",
+  "historicDistrictRule": "Most exterior changes to structures in the Northside Historic District need approval from the Charlton Historic Districts Commission: a Certificate of Appropriateness, Non-Applicability or Hardship. Chapter 147 of the town bylaws governs it, and section 147-7 lists the work that is exempt from review.",
+  "historicSource": "Charlton Permitting Guide (CMRPC, January 2025), pages on Historic / Preservation Regulations and the Historic Districts Commission; MHC MACRIS via MassGIS (measured block)",
+  "septicRule": "Any construction or repair of a septic system needs Board of Health permits, in stages: percolation test, plan review, disposal works construction permit, inspections, certificate of compliance. New construction without town sewer needs a percolation test. Town sewer is run by the Water / Sewer Commission, 8A Worcester Road.",
+  "septicSource": "Charlton Permitting Guide (CMRPC, January 2025), Board of Health and site-feasibility pages",
+  "wetlandsRule": "The Conservation Commission (37 Main Street) handles wetlands; the guide points owners to the town online mapping tool (Water Related, DEP Wetlands layer) to check for wetlands near a property.",
+  "wetlandsSource": "Charlton Permitting Guide (CMRPC, January 2025)",
+  "checked": "2026-12-23",
+  "notConfirmed": "Name of the online permitting system; whether Charlton has a demolition delay bylaw; local wetland buffer distances beyond the state rule; which streets have town sewer; the exact exemptions in section 147-7."
  }
 }

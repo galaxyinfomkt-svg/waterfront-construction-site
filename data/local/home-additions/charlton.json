@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "charlton",
+ "meta": "Home additions in Charlton, MA: septic and Board of Health steps, the ADU rule, setbacks, roofs framed for 50 psf snow and matching the house.",
+ "answer": "Before an addition in Charlton gets designed, two questions come first: does the lot have room under the zoning setbacks, and can the septic system carry what the addition adds. Waterfront Construction plans and builds additions in Charlton from foundation to finish. Framing, foundations and the steps of the job are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Septic, sewer and the Board of Health",
+   "paragraphs": [
+    "Charlton's permitting guide describes septic work in stages run by the Board of Health: a percolation test, plan review, a disposal works construction permit, inspections and finally a certificate of compliance. New construction without access to town sewer starts with the percolation test. Town sewer is managed by the Water / Sewer Commission, and we did not confirm which streets it reaches, so check your own address.",
+    "On septic, an addition that adds a bedroom brings Title 5 review, because the system is sized by bedroom count, not by bathrooms or square footage. A family room or a bigger kitchen usually does not count, but a room with a closet and a door labeled office can be read as a bedroom. Have the system's design capacity and the latest inspection in hand before drawings go far.",
+    "The footprint also has to clear the tank, the leach field and the required distances from them and from a well if there is one. A plot plan with all of it drawn to scale is the right starting document."
+   ]
+  },
+  {
+   "heading": "Zoning, the ADU rule and the paperwork",
+   "paragraphs": [
+    "Single-family houses are 82% of Charlton's homes, and since February 2, 2025 state law allows one accessory dwelling unit of up to 900 square feet, or half the main house if that is smaller, by right in single-family zones. The unit still has to meet setbacks, the building code and the septic rules above, so a backyard cottage on a small lot can be stopped by the leach field rather than by zoning.",
+    "Every addition needs a building permit. The town lists additions on its form for additions, remodeling and new dwellings, and Building Inspectional Services reviews the plan against the zoning bylaw as well as the code. Where the lot falls in one of the Northside local historic districts, the Historic Districts Commission reviews the exterior first. Office details are on our [Charlton page](/service-areas/charlton)."
+   ]
+  },
+  {
+   "heading": "Building for the snow and matching the house",
+   "paragraphs": [
+    "The state code gives Charlton a 50 psf ground snow load and 35 psf for a flat roof. An addition's rafters, headers and the posts down to the foundation are sized from those numbers, and a lower roof that tucks under the main roof can collect drifting and sliding snow well above the base figure. A roof plan that keeps valleys and drift pockets to a minimum is cheaper to build and maintain.",
+    "Matching the old house is the other half of a good addition: the same roof pitch, eave depth and trim width, siding courses that line up across the joint, and windows of a similar proportion. On a house from before 1978, opening the existing wall for the connection brings in the lead-safe rules."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition during framing",
+  "text": "Winter site videos from Lynnfield, about 55 miles northeast of Charlton, show an addition going up: new walls in green ZIP System sheathing rising above a gray-sided first floor, with roof framing and red roof sheathing in progress. They show the structure mid-build, not a finished room."
+ },
+ "faqs": [
+  {
+   "q": "Do I need an engineer for an addition in Charlton?",
+   "a": "For a second story on an existing house, or a large span, an engineer's review of the existing framing and foundation is common. The building office will say what it needs with the application."
+  },
+  {
+   "q": "Can I build an ADU over my garage?",
+   "a": "Often yes, within the 900 square foot cap and the setbacks, if the garage foundation and framing can carry it and the septic allows the added bedroom."
+  },
+  {
+   "q": "What comes first, the septic review or the building permit?",
+   "a": "The Board of Health review comes first when bedrooms are added. The building permit is the last approval before construction starts."
+  }
+ ],
+ "sources": "Charlton Permitting Guide (CMRPC, 2025), Board of Health and building permit sections; 310 CMR 15.000; M.G.L. c.40A ADU rule (2025); 780 CMR 10th ed. Table 301.2(2); Census ACS 2020-24 (B25024).",
+ "derived": {}
+}

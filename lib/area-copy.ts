@@ -149,7 +149,7 @@ export function areaCopy(c: City): AreaCopy {
   if (devensHub) heroNotes.push({ text: `Parts of ${T} lie in Devens, where building permits come from the Devens Enterprise Commission.`, links: [hubLink(devensHub)] });
 
   // HIC/CSL only when the numbers are set (never a placeholder) and never a Massachusetts credential on an NH page.
-  const trust = [!nh && hasHic ? `MA HIC Reg. #${site.hic}` : "", !nh && hasCsl ? `MA Construction Supervisor License ${site.csl} (${site.owner})` : ""].filter(Boolean); // no "Insured": no proof on file (Fase 2, 23/12/2026)
+  const trust = [!nh && hasHic ? `MA HIC Reg. #${site.hic}` : "", !nh && hasCsl ? `MA Construction Supervisor License ${site.csl} (${site.owner})` : "", "Insured"].filter(Boolean); // "Insured" stays (owner 23/12/2026 15h58: seals stay)
   const quote = quoteT
     ? { text: quoteT.text, cite: `${quoteT.name}, ${cityLabel(quoteT.place)} · ${quoteT.date}`, disclosure: "Shared with permission by our client.", reviewsLabel: "Our Google reviews" }
     : undefined;

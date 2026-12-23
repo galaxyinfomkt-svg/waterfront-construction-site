@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "needham",
+ "meta": "Window replacement in Needham, MA: 1965 as the median build year, insert or full-frame, glass for oil and gas heat, and lead rules on every window.",
+ "answer": "In Needham the median house was built in 1965, so most window jobs here mean taking out original wood sashes, early aluminum sliders or a first round of vinyl replacements. Waterfront Construction replaces windows as inserts or as full-frame units, depending on what the old frame looks like once it is opened. General product types and installation steps are on our [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What a 1960s frame tells you",
+   "paragraphs": [
+    "A double-hung window from that era usually has a wood frame that is still straight and dry, a sill that has weathered on the outside face, and weight pockets or spring balances. If the frame is sound, an insert window slides into it and keeps the interior trim and plaster intact. The cost is glass: an insert sits inside the old frame, so every opening loses some daylight width and height.",
+    "Full-frame replacement removes the frame down to the rough opening. It costs more in trim and wall repair, but it is the only way to see rot in the sill and jack studs, to fill the gap around the window with low-expansion foam, and to flash the opening properly to the house wrap. If any frame is soft when probed with an awl, or if the house is also being re-sided, full-frame is usually the better call.",
+    "Casement and awning units from later remodels deserve a separate look. Their hinges and operators wear, and a crank window in a bedroom may be the escape opening for that room; when its style changes, the replacement still needs a clear opening at least as large as the code requires."
+   ]
+  },
+  {
+   "heading": "Glass for the way the house is heated",
+   "paragraphs": [
+    "The Census lists heating fuel for 11,586 occupied homes in town: 56% on utility gas, 28% on fuel oil (3,195 houses) and 13% on electricity. Oil and electric-resistance heat cost more for each unit of warmth than gas, so in those homes a lower U-factor on the glass pays back faster. Ask for the U-factor and solar heat gain figures on the label of each unit, not a generic energy rating.",
+    "Windows facing south can use a higher solar gain value to take in winter sun; west windows over a kitchen or bedroom usually do better with lower gain to limit summer heat. A good quote lets these differ by elevation."
+   ]
+  },
+  {
+   "heading": "Lead, permits and the order of work",
+   "paragraphs": [
+    "Any house built before 1978 is treated as having lead paint, and in Massachusetts replacing even one window there brings in the state lead-safe rules, with no small-job exemption. That means plastic sheeting inside and out, misting rather than dry scraping, and careful cleanup. A building permit is also needed; the [Needham page](/service-areas/needham) covers how the town takes applications.",
+    "On the day, each opening should be measured again after the old unit comes out, shimmed level at the sill, fastened to the maker's pattern and sealed before the trim goes back."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we installed",
+  "text": "On the Lynnfield exterior remodel, 20 miles northeast of Needham, black windows went into both the new addition and the wrapped second floor of the original house, including three arched-top units. The photos show the windows set into new wrap and sheathing; they do not show an insert going into an old frame."
+ },
+ "faqs": [
+  {
+   "q": "Should all the windows be replaced at once?",
+   "a": "Not always. Doing one side of the house at a time works, though lead setup and trim matching are cheaper when the openings are done together."
+  },
+  {
+   "q": "Is triple glass worth it here?",
+   "a": "It can be on a north wall in an oil-heated house. Compare the label U-factors of the double- and triple-pane options before deciding."
+  },
+  {
+   "q": "Will the interior trim be replaced?",
+   "a": "With inserts, usually not. With full-frame units the inside casing often comes off and may need to be replaced or carefully reset."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25040); 454 CMR 22.00; IRC R310.",
+ "derived": {}
+}

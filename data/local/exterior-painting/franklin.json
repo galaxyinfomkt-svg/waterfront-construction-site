@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "franklin",
+ "meta": "Exterior painting in Franklin, MA: Victorian and Italianate trim, prep on pre-1940 clapboard, the 20 sq ft lead threshold, no local color review.",
+ "answer": "Franklin's state inventory is dominated by Victorian Eclectic and Italianate buildings, the two styles with the most painted trim per foot of wall, and the Census dates 14% of local homes to before 1940. On those houses the paint job is mostly preparation, and a sound estimate prices that prep apart from the coats; coating choices in general are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Trim-heavy houses from the 1800s",
+   "paragraphs": [
+    "The Massachusetts Historical Commission records 74 Franklin buildings as Victorian Eclectic and 62 as Italianate, with Colonial Revival and Greek Revival next. Italianate houses carry wide eaves on paired brackets, window hoods and corner boards; Victorian Eclectic ones add turned porch posts, spindles, shingled gables and several trim colors. Every one of those parts has end grain where paint lets go first.",
+    "Plan the job by surface. Clapboard walls are the large area; brackets, balusters and window hoods take most of the hours. A useful estimate splits the two and says how many colors the trim gets, because each additional color means another round of cutting in."
+   ]
+  },
+  {
+   "heading": "Preparation on old wood",
+   "paragraphs": [
+    "Paint on a nineteenth-century house is usually many layers thick, with oil-based coats underneath. Scraping to a sound edge, sanding the ridges flat, priming bare wood the same day and filling with a flexible product are what decide how long the new paint holds. Where paint has peeled to bare gray wood in large patches, the wood itself may need to be cleaned and treated before primer will bond.",
+    "Check for the reasons paint failed before covering them. Peeling concentrated under a bathroom or kitchen window points to moisture from inside; blistering low on a wall suggests splashback or a missing gutter. A clapboard that is split or soft is replaced, not filled, and that count belongs on the estimate as a per-board line."
+   ]
+  },
+  {
+   "heading": "Lead, review boards and the permit",
+   "paragraphs": [
+    "In a house built before 1978, scraping more than 20 square feet of painted exterior surface for pay brings the Massachusetts lead-safe rules into play: ground covers, containment, no dry power sanding without collection, and cleanup. On an 1800s house that threshold is reached on the first wall.",
+    "The Franklin Common and Dean Junior College areas are on the National Register, but the state layer shows no local historic district, so no commission reviews paint colors in town. Painting needs no building permit. Details on the town's offices are on our [Franklin page](/service-areas/franklin)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I have to strip my old house to bare wood?",
+   "a": "Rarely. Loose and failing paint comes off; well-bonded layers stay and are sanded smooth before priming."
+  },
+  {
+   "q": "Can I choose any color near Franklin Common?",
+   "a": "Yes, as far as the town is concerned. With no local historic district, color is the owner's choice."
+  },
+  {
+   "q": "How is lead paint handled on the porch spindles?",
+   "a": "Under lead-safe practices: wet scraping, collection of chips, and plastic below. Badly worn spindles may be cheaper to replace than strip."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

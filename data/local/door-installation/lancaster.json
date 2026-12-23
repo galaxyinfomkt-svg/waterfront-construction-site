@@ -2,13 +2,13 @@
  "service": "door-installation",
  "town": "lancaster",
  "meta": "Door installation in Lancaster, MA: old farmhouse entries, out-of-square openings, sill rot, side doors, storm doors and the local permit question.",
- "answer": "Lancaster entry and patio doors are fitted by Waterfront Construction from our Northborough base, 10 miles to the south. Many Lancaster door openings sit in old frames that have settled out of square, and that changes how a new door is hung. Styles and materials are on our [door installation page](/services/door-installation).",
+ "answer": "We drive 10 miles up from Northborough to hang front, side and patio doors in Lancaster. Many Lancaster door openings sit in old frames that have settled out of square, and that changes how a new door is hung. For slab and frame choices, see the [door installation page](/services/door-installation).",
  "sections": [
   {
    "heading": "Openings that have moved",
    "paragraphs": [
     "Older Lancaster houses were framed by hand, and their sills rest on stone or brick that has shifted over the years. A prehung unit needs a square, level opening, so the rough opening is checked first; shims take up a little, but a badly racked opening needs its framing corrected.",
-    "Rot shows up first at the sill where an old stoop pitched toward the house. The sill and the subfloor beneath it are replaced before the new unit goes in, over a pan flashing that drains outward."
+    "Where an old granite or concrete stoop tipped back toward the wall, the sill is usually the first thing to rot. Cut out the soft sill and floor sheathing, set a pan that pitches to the outside, and only then put the new unit in."
    ]
   },
   {
@@ -21,7 +21,7 @@
   {
    "heading": "Permits and lead",
    "paragraphs": [
-    "Whether replacing an exterior door needs a permit is decided by Lancaster's building official; the state code leaves it open. Contact details are on our [Lancaster page](/service-areas/lancaster). Lead rules reach door work in a pre-1978 house only above the painted-area limits."
+    "Massachusetts code does not settle whether a door swap needs a permit; in town, the building official makes that call, and how to reach that office is on the [Lancaster page](/service-areas/lancaster). On a pre-1978 house, lead-safe practice applies to door work only once disturbed paint passes the state's area thresholds."
    ]
   }
  ],
@@ -44,5 +44,5 @@
    "a": "Ask the building office; the state leaves door permits to the local official."
   }
  ],
- "sources": "ACS 2020-24 (B25024); MA building code permit table; 454 CMR 22.00; Lancaster Inspectional Services."
+ "sources": "Detached houses: Census ACS 2020-24, B25024. Permit question: the Massachusetts building code's permit table and Lancaster Inspectional Services. Lead: 454 CMR 22.00."
 }

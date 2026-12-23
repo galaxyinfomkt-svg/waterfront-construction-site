@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "carlisle",
+ "meta": "Kitchen remodeling in Carlisle, MA: utility gas or propane for the range, a private well behind the sink, septic below the drain, and the permits.",
+ "answer": "Waterfront Construction remodels kitchens in Carlisle, roughly 21 miles northeast of our Northborough office. A Carlisle kitchen is wired to the grid like any other, but its water comes from a well on the lot and its drain goes to a septic tank, and the cooking fuel may be piped gas or a propane tank. The room-by-room process is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Which fuel reaches the range",
+   "paragraphs": [
+    "National Grid supplies piped gas in Carlisle, and Eversource supplies the electricity. The heating figures show how far that reaches: 585 homes heat with utility gas, 105 with bottled propane and 219 with electricity. A kitchen that wants a gas range in a house without a main has two routes, a propane line from an outdoor tank or an induction cooktop on a new electric circuit.",
+    "A propane range needs the right orifices for that fuel, a line sized for the appliance and a clearance check on the tank. Any new or moved gas line, piped or bottled, is permitted work for a Massachusetts-licensed gas fitter. Induction needs a dedicated high-amperage circuit, and on an older panel that can mean asking whether there is room for it at all. Ask the estimate to say which trade pulls which permit."
+   ]
+  },
+  {
+   "heading": "Water from a well, waste to a tank",
+   "paragraphs": [
+    "Town documents confirm that Carlisle has no public water or sewer. The pressure tank and any filters or softener for the well often sit in the basement, so a sink moved across the room changes how far water travels and may call for re-routing those lines. If the well water carries iron or hardness, ask for a filter on the refrigerator and ice-maker line and choose a faucet finish that tolerates it.",
+    "On the drain side, everything poured down the sink goes to the septic tank. A garbage disposal adds solids and can shorten the interval between pumpings; ask the Board of Health whether your system was designed for one before adding it. Moving the sink itself is plumbing work under a licensed plumber's permit."
+   ]
+  },
+  {
+   "heading": "Walls, wiring and what else needs a permit",
+   "paragraphs": [
+    "New cabinets, counters and finishes need no building permit. Taking out a wall, widening an opening or adding a window does, and so does any change to structure. In houses from the 1970s and 1980s, the wall between kitchen and dining room may be a simple partition, but a wall under a bearing point above has to be confirmed before the plan depends on removing it. New circuits for an island, a dishwasher or a microwave drawer go through a licensed electrician.",
+    "Filing goes through the Building Department at Town Hall; contacts are on our [Carlisle page](/service-areas/carlisle)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "Our photographed kitchen is in Mansfield, about 35 miles south: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room; they say nothing about wells, septic or propane, which that house may not have."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from electric to a propane range?",
+   "a": "Yes, with a tank, a licensed gas fitter and a permit. The tank placement has clearance rules, so it needs a site look before pricing."
+  },
+  {
+   "q": "Do I need to shut off the well during the work?",
+   "a": "Only while lines are being cut or connected. The plumber turns off the supply at the pressure tank and restores it once the connection is made."
+  },
+  {
+   "q": "Will a bigger kitchen affect my septic?",
+   "a": "A kitchen alone does not add a bedroom, which is what usually sets septic capacity. A disposal or added fixtures can still matter, so ask the Board of Health."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); MassGIS utility layers; Carlisle town documents on water and sewer; MA plumbing, gas and electrical permit rules, 2026-12-23.",
+ "derived": {}
+}

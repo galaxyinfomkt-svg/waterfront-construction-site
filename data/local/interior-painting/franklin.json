@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "franklin",
+ "meta": "Interior painting in Franklin, MA: rentals between tenants, lived-in homes, the six square foot lead threshold per room, and drywall and plaster prep.",
+ "answer": "About 22% of Franklin's occupied homes are rented, according to the Census, so a fair share of interior painting here happens between tenants or around people still living in the rooms. Waterfront Construction plans the order of rooms, the prep and the lead question before the first can is opened; paint and sheen choices in general are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals and occupied homes",
+   "paragraphs": [
+    "A unit between tenants is the easiest case: empty rooms, no furniture to move and a fixed date to finish by. Landlords usually want durable finishes there, an eggshell or satin on walls that will be washed and a semi-gloss on trim and doors, with one color across the unit so touch-ups stay simple later.",
+    "Painting around a family takes more planning. Rooms are done in sequence so bedrooms are usable at night, furniture is moved to the center and covered, and switch plates, outlet covers and hardware are removed and bagged by room. Ask the estimate to say how many rooms are open at once and how ventilation is handled when low-odor paint is used on cold days with the windows shut."
+   ]
+  },
+  {
+   "heading": "Lead in homes built before 1978",
+   "paragraphs": [
+    "The Census places 41% of Franklin's housing before 1980, and any home built before 1978 is presumed to have lead paint somewhere under the newer coats. Once paid work disturbs more than six square feet of painted surface in a single room, by scraping, sanding or removing trim, the Massachusetts lead-safe rules apply: plastic sheeting, no dry sanding without dust collection, a HEPA vacuum and cleaning verified before the room is reopened.",
+    "For a rental, the stakes are higher, because a landlord with a child under six in the unit has duties under the state lead law beyond the renovation rules. A test by a licensed inspector answers whether the trim or the walls actually contain lead."
+   ]
+  },
+  {
+   "heading": "Prep is the job",
+   "paragraphs": [
+    "Drywall from the 1980s and 1990s needs nail pops reset and corner bead cracks filled; plaster from older houses has hairline cracks that come back unless they are taped or reinforced with mesh. Ceilings with water stains need a stain-blocking primer, or the mark returns through two coats. Glossy oil trim needs a deglosser or bonding primer before latex goes on.",
+    "Interior painting needs no building permit. Other details about the town are on our [Franklin page](/service-areas/franklin)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay home while you paint?",
+   "a": "Usually yes, if the rooms are done in order. Lead-safe work in a room means keeping people, especially children, out until cleanup is checked."
+  },
+  {
+   "q": "How many coats does a color change need?",
+   "a": "Normally a primer and two finish coats for a strong change, fewer when going from one light color to another."
+  },
+  {
+   "q": "Should the ceilings be painted with the walls?",
+   "a": "If they are stained or yellowed, yes, and before the walls, so drips from the ceiling are covered."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; Mass. lead law.",
+ "derived": {
+  "22": "100-78"
+ }
+}

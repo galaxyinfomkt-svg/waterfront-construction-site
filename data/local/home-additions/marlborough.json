@@ -2,21 +2,21 @@
  "service": "home-additions",
  "town": "marlborough",
  "meta": "Home additions in Marlborough, MA: zoning with the city, accessory dwelling units, and adding on to a single house. Free written estimate.",
- "answer": "Waterfront Construction builds additions in Marlborough, about 5 miles east of our Northborough office. The Census counts 7,513 detached single-family houses in the city, and those are the homes where an addition is most often possible. How an addition is planned and built is on our [home additions page](/services/home-additions).",
+ "answer": "From Northborough, Marlborough is about 5 miles east, close enough that addition projects there get the same crew attention as our own town. The Census counts 7,513 detached single-family houses in the city, and those are the homes where an addition is most often possible. Design, foundation, framing and tie-in are covered step by step on the [home additions page](/services/home-additions).",
  "sections": [
   {
    "heading": "Room to grow on the lot",
    "paragraphs": [
-    "An addition needs a building permit from the Office of Inspectional Services and has to meet the city's zoning: setbacks from the lot lines, height and coverage. On the smaller lots near the older parts of the city, setbacks can rule out building to the side, which leaves the back or up, a second story or a dormer.",
-    "State law now lets a single-family lot carry one accessory dwelling unit without a special permit, capped at 900 square feet or half the main house, whichever is less; the change took effect on February 2, 2025. In a city where the median home value is $513,100, an in-law unit is one way for a family to stay together on one lot.",
-    "A septic system is sized by bedrooms, so on a lot without city sewer the Board of Health has to sign off under Title 5 before one is added. The [Marlborough page](/service-areas/marlborough) lists the city offices involved."
+    "Inspectional Services issues the building permit, but only after the plan clears zoning on three counts: distance to each property line, overall height, and how much of the lot ends up built over. On the smaller lots near the older parts of the city, setbacks can rule out building to the side, which leaves the back or up, a second story or a dormer.",
+    "Since February 2, 2025, Massachusetts lets the owner of a single-family lot add one ADU by right, with no special permit, so long as it stays at or under 900 square feet or half the primary dwelling's size, the smaller figure governing. In a city where the median home value is $513,100, an in-law unit is one way for a family to stay together on one lot.",
+    "Where the house is not on city sewer, Title 5 ties septic capacity to bedroom count, and the Board of Health must approve any added bedroom first. The [Marlborough page](/service-areas/marlborough) lists the city offices involved."
    ]
   },
   {
    "heading": "Matching the house",
    "paragraphs": [
     "The city's houses range from 1800s Queen Anne and Italianate homes to the ranches and colonials of the 1960s and 1980s. An addition reads well when it repeats the roof pitch, the eave depth and the siding exposure of the house it joins, even if the materials are new.",
-    "On an older house, the floor of the addition rarely meets the old floor exactly; plan for a small step or a transition. Ask how the new roof will meet the old one, because that joint is where an addition leaks if it is rushed."
+    "Old floors have settled and sloped, so expect the new subfloor to land a little high or low and budget a threshold or a single step where they join. Ask how the new roof will meet the old one, because that joint is where an addition leaks if it is rushed."
    ]
   }
  ],
@@ -28,16 +28,16 @@
  "faqs": [
   {
    "q": "Is an in-law apartment allowed on my lot?",
-   "a": "On a single-family lot, usually yes under the 2025 state rule, within the size cap. Zoning details and the permit still go through the city."
+   "a": "Generally, if the lot holds a single-family house and the unit stays under the 2025 size limit. Zoning details and the permit still go through the city."
   },
   {
    "q": "Going up or out: which is simpler?",
-   "a": "Out is usually simpler if the setbacks allow it. Going up needs the existing walls and foundation checked for the new load."
+   "a": "Building out is easier when the lot lines leave room. A second story means an engineer confirms the existing footings and walls can carry the extra weight."
   },
   {
    "q": "Do I need an architect?",
-   "a": "For most additions an architect or engineer draws the permit plans. We build from those plans and keep the trades in order."
+   "a": "Usually an architect or an engineer prepares the drawings the city reviews, and the builder works from that stamped set."
   }
  ],
- "sources": "Census ACS 2020-24 (B25024, B25077); 310 CMR 15.000; mass.gov ADU guidance; City of Marlborough OIS, checked 2026-12-10."
+ "sources": "Housing type and value: Census ACS 2020-24, B25024 and B25077. Septic: Title 5, 310 CMR 15.000. ADU rule: mass.gov guidance. Permit office: City of Marlborough Inspectional Services, checked 2026-12-10."
 }

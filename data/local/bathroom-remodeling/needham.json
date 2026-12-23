@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "needham",
+ "meta": "Bathroom remodeling in Needham, MA: 45% of homes predate 1960, small original baths, waterproofing behind tile, drains, fans and frozen pipes.",
+ "answer": "In Needham 45% of homes were built before 1960, so many bathrooms here are small original rooms with cast iron tubs, tile set in mortar and no exhaust fan. Waterfront Construction rebuilds those rooms down to the framing and makes them watertight. The general scope of a bath project is on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Old baths and what they hide",
+   "paragraphs": [
+    "A bath from before 1960 often has wall tile set in a thick mortar bed over wire lath, a heavy cast iron tub and a window in the shower wall. The mortar bed is solid, but it means demolition is slow and heavy, and the floor framing under it may have sagged or been notched for drain lines. Once the floor is open, the joists should be checked for cuts and rot near the toilet flange.",
+    "Galvanized supply lines and lead or cast iron drains are common in houses of that age. Replacing them while the walls are open costs far less than it will later, so the estimate should list what is being replaced and what is being tied into.",
+    "A window inside a shower is a recurring leak point. If it stays, it needs a sloped sill, a waterproofed return and a vinyl or fiberglass unit; if it goes, the opening is framed and sided over outside."
+   ]
+  },
+  {
+   "heading": "Waterproofing, fans and drains",
+   "paragraphs": [
+    "Tile and grout let water through. A new shower needs an unbroken waterproof layer behind the tile, a sheet membrane or a liquid coat over cement board, lapped onto a pan that slopes to the drain, with every seam, corner and valve penetration sealed. Ask which system goes in and whether the pan is filled and left standing overnight to prove it holds.",
+    "In Massachusetts the bath fan has to discharge outdoors, never into the attic space, and all the outlets in the room need ground-fault protection. Relocating a toilet, a shower drain or a vanity drain takes a permit from a licensed plumber, and moving a wall takes a building permit. The [Needham page](/service-areas/needham) explains how the town takes applications.",
+    "In a small room, moving the toilet a few inches often means rerouting the drain through a joist bay. Check the direction of the joists before settling on the new layout."
+   ]
+  },
+  {
+   "heading": "Cold walls and frozen lines",
+   "paragraphs": [
+    "The town's climate normals include 3 nights a year at zero or colder. Water lines run through an exterior wall, as they often are where a vanity faces a window, can freeze on exactly those nights. With the wall opened up, reroute the lines to an interior partition, or keep the insulation on the cold side of the pipe so the room's heat can still reach it.",
+    "Radiant floor heat under tile is an option, though it needs its own circuit and ground-fault protection."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bath photos come from several projects grouped into one case study: tiled showers you walk into, a pair of neo-angle enclosures, a tub with a single hinged glass panel, and frameless glass on all of them. Their towns are not published, so none of it counts as proof of work in Needham."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub become a walk-in shower?",
+   "a": "Usually. Expect the drain to move and the floor framing to need work so the new pan can slope correctly."
+  },
+  {
+   "q": "Is it worth keeping the old cast iron tub?",
+   "a": "Many can be refinished in place, which avoids the work of moving one. Check for chips and rust around the drain first."
+  },
+  {
+   "q": "Do I need a new fan if I have a window?",
+   "a": "Yes. The code calls for mechanical exhaust to the outside in a remodeled bathroom."
+  }
+ ],
+ "sources": "ACS 2020-24 year-built table (B25034); NOAA ACIS normals, PRISM 1991-2020.",
+ "derived": {}
+}

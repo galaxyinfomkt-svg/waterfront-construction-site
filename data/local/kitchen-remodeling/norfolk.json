@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "norfolk",
+ "meta": "Kitchens in Norfolk, MA: street gas, propane tank or induction at the range, newer 2010s framing, and how the work splits among licensed trades.",
+ "answer": "A kitchen job in Norfolk, MA, can be as contained as new boxes and tops on the old footprint, or as large as a wall coming out for an island. Waterfront Construction asks one thing early in this town: is the range fed by the street gas main, a propane tank out back, or the electric panel? Our usual sequence for kitchens is explained [on the kitchen service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas, propane or electric at the range",
+   "paragraphs": [
+    "Only 19% of Norfolk's occupied homes, 648 by the Census count, heat with utility gas, which comes from Eversource. Another 368 use bottled gas. In the kitchen that changes the plan: a range on propane needs its own regulator and conversion parts, and moving it means rerouting a line on the tank side of the system, not tapping a street main.",
+    "Relocating the range means a gas fitter holding a Massachusetts license files for the work and runs new pipe. Swapping flame for induction trades a gas question for a panel question: the cooktop wants its own heavy circuit, wired by an electrician under that trade's permit.",
+    "Have the proposal split the money by trade, so carpentry, plumbing, gas and electrical each carry their own figure. Swapping boxes, tops and surfaces stays outside the building office; taking a wall out brings it in."
+   ]
+  },
+  {
+   "heading": "What the house age means behind the walls",
+   "paragraphs": [
+    "The Census places 16% of Norfolk's homes in the 2010s. In a house that recent, the walls generally hold modern wiring and supply lines, and the floor may be built on engineered I-joists. Those joists cannot be notched or drilled freely for a new drain, so check the floor system before a sink moves to an island.",
+    "In older houses, opening a wall can turn up a drain without a proper vent, ungrounded circuits behind the base cabinets, or a soffit hiding a duct or a beam. A fair proposal sets aside a stated sum for what demolition uncovers and explains how anything beyond it gets billed. See the [Norfolk page](/service-areas/norfolk) for how the town takes permit applications."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen near Norfolk",
+  "text": "The kitchen closest to Norfolk in our project files sits in Mansfield, roughly 8 miles to the southeast. Painted white Shaker doors line the walls, and a dark veined island turns down at its end to the floor, lit by a row of three glass lights. Those pictures were taken after the finish; plumbing, wiring and framing behind them are not shown."
+ },
+ "faqs": [
+  {
+   "q": "Will my propane range work in the new layout?",
+   "a": "Yes. A licensed gas fitter extends or moves the line, and the new range is set up for propane before it is lit."
+  },
+  {
+   "q": "Is a permit required just to change cabinets?",
+   "a": "Not for the boxes alone. Paperwork starts when a wall moves or a pipe, gas line or circuit changes."
+  },
+  {
+   "q": "Can a window be added over the sink?",
+   "a": "It depends on what runs through that wall. Vents and wiring often sit there, and any new opening needs a header."
+  }
+ ],
+ "sources": "ACS (B25040, B25034); MassGIS utility map."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hubbardston",
+ "meta": "Kitchen remodeling in Hubbardston, MA: propane or electric cooking, what 1980s to 2000s kitchens hide, the trades and permits, and the order of work.",
+ "answer": "Kitchens in Hubbardston are usually remodeled in houses with no gas main on the street, so propane or electric cooking gets settled before the layout is drawn. Waterfront Construction takes on kitchen remodels in town and lines up the licensed trades the room needs. What a remodel includes is set out on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Propane, electric and the range",
+   "paragraphs": [
+    "Only 42 homes in town heat with gas from a utility pipe. Bottled gas, meaning a propane tank in the yard, heats 128, and electricity 115. If you want to cook with flame, piping from the tank to the range is work for a gas fitter holding a Massachusetts license, under that fitter's permit, and the propane company has a say in where the tank and regulator sit.",
+    "Induction skips the piping altogether but wants a dedicated high-amperage circuit, and a breaker box from the 1980s can be full. Get an electrician to open it before any cabinet order goes in. With either fuel, a hood ducted outdoors clears the moisture that a tight house holds onto all winter."
+   ]
+  },
+  {
+   "heading": "What a builder kitchen from the 1980s, 1990s or 2000s hides",
+   "paragraphs": [
+    "Most of the town's houses date from those three decades, 17% from the 2000s alone. Their original kitchens tend to have particle-board boxes, a boxed-in bulkhead over the wall cabinets and only a couple of countertop circuits. That bulkhead is where surprises live: it may carry a duct, a vent stack or a wire run, so get it in writing how a find like that is handled and charged.",
+    "Moving the sink to an island means a new drain and vent, a plumbing permit from a licensed plumber, and a look at the floor framing to find where the drain can run between joists. Taking out the wall between kitchen and dining room is building permit work, and on a two-story colonial that wall often holds up the floor above."
+   ]
+  },
+  {
+   "heading": "Permits and the order of work",
+   "paragraphs": [
+    "Swapping cabinets, tops and surfaces without moving anything is not building permit work. When walls or fixtures move, the sequence runs: demolition, framing, rough plumbing, gas and wiring with their inspections, insulation in any outside wall that was opened, drywall, flooring, then cabinets and counters. In a house from before 1978, cutting out painted plaster or trim falls under the state's lead-safe practice.",
+    "The [Hubbardston page](/service-areas/hubbardston) covers what we know about filing in town."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One finished kitchen",
+  "text": "The one kitchen in our case studies is in Mansfield, 50 miles to the southeast. Its pictures were taken after the work: painted shaker doors, an island whose dark stone top turns down to the floor at one end, and pendant lights over it. Nothing in them shows the plumbing, wiring or framing behind the finished surfaces."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from an electric range to propane?",
+   "a": "Usually, after piping is run from the tank and a plain outlet is left behind the range for its igniter and clock."
+  },
+  {
+   "q": "Is a recirculating hood enough?",
+   "a": "It traps grease, but it leaves steam and combustion gases in the room. Ducting to the outside is the sounder choice, above all with gas."
+  },
+  {
+   "q": "Should new flooring run under the cabinets?",
+   "a": "Tile or hardwood under the whole room makes later changes easier. A floating floor should stop at the cabinets so it can move."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 248 CMR; 527 CMR.",
+ "derived": {}
+}

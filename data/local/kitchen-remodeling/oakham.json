@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "oakham",
+ "meta": "Kitchen remodeling in Oakham, MA: cooking on propane or induction where piped gas is rare, the trades and permits a new layout needs, and venting.",
+ "answer": "Only 7 occupied homes in Oakham heat with utility gas, while 64 use bottled gas, so a new kitchen here cooks on propane or electricity. What a kitchen job covers from demolition to the last cabinet pull is on our [kitchen remodeling page](/services/kitchen-remodeling), and Waterfront Construction takes that work on in Oakham.",
+ "sections": [
+  {
+   "heading": "Cooking without a gas main",
+   "paragraphs": [
+    "Those Census heating figures, 1% on utility gas and 10% on tanks, say piped gas reaches very little of the town. So a gas range here runs on propane, with a tank outside, a regulator and a run of pipe to the kitchen. Moving or adding that line is work for a gas fitter holding a Massachusetts license, under a permit that fitter pulls.",
+    "Induction is the other route. It needs its own heavy circuit sized for the cooktop, and in an older house that can mean checking whether the electrical panel has room and capacity. New circuits are a licensed electrician's job and permit. Pricing both options on the same estimate shows the real difference, including what happens to an existing propane tank."
+   ]
+  },
+  {
+   "heading": "Layout first, finishes later",
+   "paragraphs": [
+    "Draw the room before picking cabinets. Mark where the sink drain leaves the floor, where the range vents, which walls carry floor joists above, and where the windows fall. Keeping the sink on its current wall saves a plumbing permit and a trench across the subfloor. Taking out a wall to open the kitchen into a dining room is a structural change that needs a building permit and usually a beam sized by calculation.",
+    "Cabinets, countertops, tile and flooring on their own need no building permit. A new island with a sink or a cooktop is different: it brings drain, vent and power to the middle of the floor, which is easiest when the space below is an open basement."
+   ]
+  },
+  {
+   "heading": "Air in and air out",
+   "paragraphs": [
+    "A hood is only as good as its duct. Run it straight outside with smooth metal pipe, never into a cabinet or an attic. Very strong hoods can pull air backward down a chimney when the house is tight, which matters in a home with an oil boiler or a wood stove, so make-up air should be discussed for large units.",
+    "Opening the walls of a kitchen also exposes the wiring and plumbing of earlier decades. How old the town's houses are, decade by decade, is set out on our [Oakham page](/service-areas/oakham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Finished kitchen, Mansfield",
+  "text": "Our Mansfield job, 48 miles southeast of Oakham, ended with white shaker doors, an island in a dark stone whose top folds down both ends to the floor, a row of three glass lights and gray backsplash tile. Only the completed room was photographed, so the plumbing, wiring and layout work behind it is not visible."
+ },
+ "faqs": [
+  {
+   "q": "Will we have any kitchen while the work goes on?",
+   "a": "Some. A utility sink and a hot plate or microwave parked elsewhere in the house help, but plan for a stretch with no working kitchen while the core of the job is done."
+  },
+  {
+   "q": "Is a propane range safe indoors?",
+   "a": "Yes, when it is installed by a licensed fitter with a shutoff, and the hood vents outside. A carbon monoxide alarm near the kitchen is good practice."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not for most kitchens. Removing a bearing wall needs a beam calculation, which an engineer can provide on its own."
+  }
+ ],
+ "sources": "Census heating-fuel table; state plumbing, gas fitting and wiring rules.",
+ "derived": {}
+}

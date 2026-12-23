@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "waltham",
+ "meta": "Home remodeling in Waltham, MA: 8,310 homes in buildings of five or more units, condo approvals, bearing walls, basements and the trade permits.",
+ "answer": "Nearly a third of Waltham's homes are units in buildings of five or more apartments, so a whole-home remodel here is as often a condo renovation as a house project. Waterfront Construction takes on layout changes in both. Our [remodeling page](/services/home-remodeling) explains scope and sequence in general.",
+ "sections": [
+  {
+   "heading": "Remodeling a unit in a larger building",
+   "paragraphs": [
+    "The Census counts 8,310 Waltham homes in buildings with five or more units, about 31% of the housing. In those buildings the walls you can move are fewer than they look. Exterior walls, floors between units, the plumbing stacks and often the demising walls between neighbours belong to the association, and some larger buildings have concrete floors or steel framing that changes how anything is fastened.",
+    "Before a single drawing, read the master deed and the rules for alterations. An association may ask for plans, the contractor's registration and certificates from each trade, set work hours, elevator protection and a deposit for damage to common areas. Our Massachusetts home improvement registration is #196540, and you can ask the association what else it needs in writing.",
+    "Noise and dust travel through shared ducts and stairwells. A good plan seals return grilles in the unit, puts negative air at the door and schedules demolition for the hours the building allows."
+   ]
+  },
+  {
+   "heading": "Opening up a house or a two-family",
+   "paragraphs": [
+    "On a detached house or a two-family, joining kitchen, dining and living space comes down to the walls in between. Whether one can go depends on what it carries: joists landing on it from above, a point load from a post, or the floor of the unit upstairs. An engineer sizes the beam, the posts down to the basement need their own footings, and a building permit is required. New or moved plumbing, gas lines and wiring each need a permit pulled by the licensed trade.",
+    "Basements are the other place to gain room. A new basement bedroom needs an emergency escape and rescue opening under the code, usually an egress window with a well, and the foundation has to be dry first: check for efflorescence, a damp smell, or a sump that runs often. Fix the water before framing."
+   ]
+  },
+  {
+   "heading": "Renting units during or after the work",
+   "paragraphs": [
+    "In a building with tenants, a remodel that disturbs paint in a home from before 1978 falls under the state lead-safe rules, and occupied units need the work area closed off. Talk with tenants about schedule and access early. City office details are on our [Waltham page](/service-areas/waltham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I move the kitchen in my condo?",
+   "a": "Only as far as the drains and vents allow. Moving a sink far from the stack often needs a new vent path the association may not permit."
+  },
+  {
+   "q": "Do I need a permit to take out a closet?",
+   "a": "Removing a non-bearing partition may not, but moving walls generally does under the state code. Ask the building department for your case."
+  },
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often, if the work is phased so one bathroom and a place to cook stay usable. Lead work in a pre-1978 home may require you to stay out of the work area."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR and IRC R310; 454 CMR 22.00; M.G.L. c.142A.",
+ "derived": {
+   }
+}

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "franklin",
+ "meta": "Bathroom remodeling in Franklin, MA: condo baths with shared stacks, tub-to-shower conversions, waterproofing, fan venting and plumbing permits.",
+ "answer": "Franklin has 2,341 homes in buildings of five or more units, and a bathroom in one of those sits on a drain stack and a floor shared with the neighbors below. Waterfront Construction treats that bath as a wet room inside a larger building; tile, glass and fixtures in general are on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling a bath in a condominium",
+   "paragraphs": [
+    "Before any demolition, the association usually wants a written description of the work, the trades involved and the hours when noise is allowed. Many master deeds make the owner responsible for any leak that reaches a lower unit, so the waterproofing below the new floor and shower matters to two households.",
+    "The plumbing is often the constraint. A toilet or tub drain in a stacked building ties into a common stack, and moving it more than a short distance may mean cutting into a ceiling that belongs to someone else. Keeping fixtures on their existing drains is the simpler path; relocating them takes a plumbing permit, a licensed plumber and often the board's approval. Shutoff valves for the unit may not isolate the bath alone, so a water shutdown for the building may have to be scheduled."
+   ]
+  },
+  {
+   "heading": "Tub to shower and keeping water inside",
+   "paragraphs": [
+    "Swapping a five-foot tub for a walk-in shower frees floor space in a small bath where nobody needs to soak. It needs the drain moved to suit the new base or tiled floor, a mixing valve with anti-scald protection, and a waterproof layer under the tile: a sheet or liquid membrane over cement board or foam board, carried up the walls and lapped into the drain. Tile and grout are not waterproof on their own, and greenboard behind tile is a common reason old showers rot.",
+    "A curbless shower takes the floor framing into account, since the shower area has to drop below the rest of the room. In a condo with a concrete or shared floor assembly, that may not be possible, and a low curb is the honest alternative."
+   ]
+  },
+  {
+   "heading": "Venting, outlets and permits",
+   "paragraphs": [
+    "The exhaust fan has to vent directly outside, not into an attic or a soffit cavity, and in a larger building the available route may be a shared chase. Every receptacle in a bathroom needs ground-fault protection, and new circuits require a licensed electrician's permit. Retiling alone needs no building permit, but moving walls does. Our [Franklin page](/service-areas/franklin) shows where those applications go.",
+    "Units built before 1978 fall under the lead-safe rules once demolition disturbs more than six square feet of painted surface in the room."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bathroom gallery collects several remodels: tiled walk-in showers, two neo-angle glass enclosures and a tub-shower with a hinged glass panel. The town of each job is not published, so it does not show a Franklin condominium specifically."
+ },
+ "faqs": [
+  {
+   "q": "Does my condo board need to approve a bathroom remodel?",
+   "a": "Usually, if the work touches plumbing, the floor or anything shared. Check the master deed and rules first."
+  },
+  {
+   "q": "Can the toilet move to the other wall?",
+   "a": "Sometimes, but in a stacked building the new drain line may need to cross into the ceiling below. Keeping it in place is simpler."
+  },
+  {
+   "q": "Is a fan into the attic acceptable?",
+   "a": "No. The duct must run all the way outside through a wall or roof cap with a damper."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Mass. plumbing and electrical rules; 454 CMR 22.00.",
+ "derived": {}
+}

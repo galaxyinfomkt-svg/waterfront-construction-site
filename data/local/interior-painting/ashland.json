@@ -2,40 +2,40 @@
  "service": "interior-painting",
  "town": "ashland",
  "meta": "Interior painting in Ashland, MA: plaster in pre-1940 houses, the lead limit per room, painting rentals between tenants, and prep for walls and trim.",
- "answer": "Interior painting in Ashland is one of the services Waterfront Construction offers from Northborough, 10 miles to the northwest. Ashland's walls run from plaster in the 13% of homes built before 1940 to drywall in newer townhouses. Our [interior painting page](/services/interior-painting) lists the prep steps.",
+ "answer": "Interior painting in Ashland is one of the services Waterfront Construction offers from Northborough, 10 miles to the northwest. Ashland's walls run from plaster in the 13% of homes built before 1940 to drywall in newer townhouses. Surface preparation, product choice and the order of coats are covered on the [interior painting page](/services/interior-painting).",
  "sections": [
   {
    "heading": "Plaster and drywall",
    "paragraphs": [
-    "Plaster in older houses cracks along lath lines and at door corners; those cracks need to be opened, taped and filled before paint, or they return within a season. Drywall from the 1980s onward needs less, mostly nail pops, dents and seam cracks. Hairline cracks that open and close with the seasons take a paintable flexible caulk instead of hard filler.",
-    "Trim in older houses often carries oil-based paint under latex layers. A bonding primer goes on first so the new coat does not peel."
+    "Old plaster splits in straight runs that follow the lath behind it and fans out from the top corners of doorways. Paint straight over those and the line is back by the next winter; each one gets cut open with a knife, bridged with mesh tape and skimmed. Drywall from the 1980s onward needs less, mostly nail pops, dents and seam cracks. Hairline cracks that open and close with the seasons take a paintable flexible caulk instead of hard filler.",
+    "Trim in older houses often carries oil-based paint under latex layers. Latex rolled onto that slick oil base lets go in sheets, which is why an adhesion primer comes before color."
    ]
   },
   {
    "heading": "Lead inside, room by room",
    "paragraphs": [
-    "In a home built before 1978, state lead-safe rules apply once paid work disturbs more than 6 square feet of painted surface in a single room. Scraping a window sash or sanding a door frame can pass that limit quickly, and 42% of Ashland's homes were built before 1980.",
-    "Safe practice uses plastic sheeting, misting to keep dust down and a HEPA vacuum for cleanup."
+    "Massachusetts treats any pre-1978 house as possible lead territory: when a hired painter disturbs over 6 square feet of old finish in one room, the lead-safe renovation regulation governs the work. Two sashes scraped or one doorway casing sanded is often enough to cross it, and 42% of Ashland's housing predates 1980.",
+    "That means poly on the floor and over the doorways, a spray bottle to keep chips damp, and a HEPA-filtered vac instead of a broom at the end of each day."
    ]
   },
   {
    "heading": "Prep that shows",
    "paragraphs": [
-    "Holes from shelves and hooks are filled and sanded flush, glossy surfaces are scuffed, and kitchen walls are washed so grease does not bleed through. Caulk goes into the joint between trim and wall, not over the face of the trim. Water-stained ceilings, often found below old bathrooms, need a stain-blocking primer first or the mark returns through the new coat."
+    "Holes from shelves and hooks are filled and sanded flush, glossy surfaces are scuffed, and kitchen walls are washed so grease does not bleed through. Caulk goes into the joint between trim and wall, not over the face of the trim. A brown ring on the ceiling under an upstairs tub will bleed through two coats of latex; spot it with a shellac or oil-based blocker before the finish goes on."
    ]
   },
   {
    "heading": "Rentals and occupied homes",
    "paragraphs": [
-    "Roughly a quarter of Ashland homes are rented. Painting between tenants is the easiest window, with empty rooms and nothing to move. In an occupied home, furniture is grouped in the centre and covered, and the work moves one or two rooms at a time. Town details are on our [Ashland page](/service-areas/ashland).",
-    "Rooms in use should be dry to the touch before furniture goes back, and doors and windows rehung or freed so they do not stick to fresh paint."
+    "About one Ashland home in four is a rental. Painting between tenants is the easiest window, with empty rooms and nothing to move. With a family living there, pieces get pushed to the middle under drop cloths and the crew finishes a room or two before opening the next. For town offices and local records, see the [Ashland page](/service-areas/ashland).",
+    "Let the finish cure until it no longer feels tacky before the couch goes back against it, and work each door and sash open once it sets so the edges do not glue shut."
    ]
   }
  ],
  "job": null,
  "faqs": [
   {
-   "q": "Should ceilings be painted too?",
+   "q": "Is it worth doing the ceilings at the same time?",
    "a": "If the walls change colour, old ceilings can look dull next to them, so flat white ceilings are often redone at the same time."
   },
   {
@@ -44,8 +44,8 @@
   },
   {
    "q": "Is a permit needed for interior painting?",
-   "a": "No. Painting needs no building permit in Massachusetts."
+   "a": "No. The state building code, 780 CMR, does not require one for painting."
   }
  ],
- "sources": "ACS 2020-24 (B25034, B25003); 454 CMR 22.00; 780 CMR."
+ "sources": "Housing age and tenure: Census ACS 2020-24, B25034 and B25003. Lead-safe work: 454 CMR 22.00. Permit question: 780 CMR, the Massachusetts building code."
 }

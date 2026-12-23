@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "franklin",
+ "meta": "Decks for Franklin, MA yards: 132 frost nights yearly, piers set beneath frost depth, ledger flashing, a 40 psf snow figure and conservation review.",
+ "answer": "Franklin averages about 132 frost nights each year at the town center, by NOAA's 1991 to 2020 normals, and that cycle of freezing and thawing is what jacks up shallow piers and soaks badly flashed ledger boards. Waterfront Construction designs what sits under the boards first; framing and decking options for any yard are covered on the [decks service page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost decides the footings",
+   "paragraphs": [
+    "Those normals range from 115 frost nights in a gentle winter to 152 in a severe one, with roughly 24 days a season when the thermometer stays under freezing around the clock. Wet clay or silty soil under a post that stops short of frost depth swells a bit every winter, until the frame tilts and the stairs separate from their landing pad.",
+    "A sound footing is a concrete pier or a precast base set below frost depth on undisturbed soil, sized for the load that post carries. Helical piles are another option on lots with ledge, roots or a high water table. Whichever is chosen, ask the plan to show the depth, the diameter and how the post is anchored to it, since the inspector checks the hole before it is filled."
+   ]
+  },
+  {
+   "heading": "Where the deck meets the house",
+   "paragraphs": [
+    "Most rotted decks give out at the house connection. A ledger fastened against the rim joist needs that strip of siding cut away, a self-adhered membrane behind it, and a cap of aluminum or vinyl flashing lapped over the top so water runs outward. Through-bolts or rated structural screws at the spacing given in the code tables take the place of the nails older decks often hung on. On a raised ranch or a split-level, two shapes that builders of the 1970s and 1980s favored, the ledger can land on a rim over a concrete foundation wall, which calls for a different attachment.",
+    "Massachusetts assigns Franklin a ground snow load of 40 pounds per square foot. Beneath an eave, or next to a valley that sheds sliding snow, a deck carries more than that, so joist and beam sizes belong in the design for where drifts really pile up. Guards have to hold a person leaning on them, and railing posts notched to half their thickness will not."
+   ]
+  },
+  {
+   "heading": "Wet ground, setbacks and the application",
+   "paragraphs": [
+    "Massachusetts requires a building permit for any deck fastened to the house. When the yard borders a brook, a pond or swampy woods, construction within 100 feet of that resource area may need the Conservation Commission to look first, a step that can run longer than the permit itself. How Franklin accepts applications is explained on the [Franklin service area page](/service-areas/franklin).",
+    "Zoning setbacks apply to decks as well as houses, and a corner lot or a narrow side yard can limit how wide the deck can go. A plot plan with the deck drawn to scale avoids a surprise at the counter."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "Deck and stairs on video",
+  "text": "A 52-second walk-around video from one of our Massachusetts jobs shows a deck and stairs with pressure-treated railings and balusters, white lattice skirting, gray boards and treads with white risers. The town is not published, so it is not a Franklin yard, and the video shows the finished deck, not the footings beneath it."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my frame and just replace the boards?",
+   "a": "Only once posts, beams, joists and the ledger have been checked. Composite boards often call for tighter joist spacing than the original lumber had."
+  },
+  {
+   "q": "Would a deck that stands on its own posts be easier?",
+   "a": "It avoids the ledger detail at the wall, yet it still needs piers below frost, diagonal bracing and, in most cases, a permit."
+  },
+  {
+   "q": "My yard runs down to a stream. What changes?",
+   "a": "Work that close to water may need the Conservation Commission's sign-off before the building permit is any use."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; 780 CMR Table 301.2(2); 310 CMR 10.02 wetlands.",
+ "derived": {}
+}

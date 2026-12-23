@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "carlisle",
+ "meta": "Replacement windows in Carlisle, MA: oil heat in 43% of homes, glass ratings to ask for, insert or full-frame, and the lead rule. Free written quote.",
+ "answer": "Waterfront Construction replaces windows in Carlisle homes, about 21 miles northeast of Northborough. Heating oil warms more Carlisle houses than any other fuel, and that is the figure that should shape which glass goes into each opening. Frame types and how an install is sequenced are explained on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Glass chosen for the fuel you burn",
+   "paragraphs": [
+    "Of 1,776 occupied homes in the Census count, 772 heat with fuel oil, which is 43%. Another 33% use utility gas from National Grid, 12% heat with electricity and 6% burn bottled propane. An oil or propane house pays for every gallon by delivery, so heat lost through a single-pane sash or a leaky frame shows up directly on the tank bill.",
+    "That makes two numbers worth reading on any quote. The U-factor tells you how much heat leaks through the whole unit; lower is tighter. The solar heat gain coefficient tells you how much winter sun comes in; on a south wall a higher figure can help the furnace, while on a west wall that bakes in July a lower one keeps rooms cooler. Ask for both numbers per window, not one rating for the whole order, and ask whether triple glazing is offered on the north side where it earns the most."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame on a house from the 1970s",
+   "paragraphs": [
+    "The Census puts the typical Carlisle home's construction year at 1976. Original windows from that time are often wood double-hungs with aluminum or vinyl-clad sash, or early vinyl units whose seals have failed and fogged. An insert window slides into the existing frame and keeps the interior trim and plaster or drywall returns untouched. It works when the old frame is square, dry and solid.",
+    "Full-frame replacement removes the frame down to the rough opening. It costs more and disturbs trim inside and out, but it is the only way to see the condition of the sill, add a sloped sill pan and tie the new unit into the wall's flashing. Where the outside sill is soft when probed with an awl, or the drywall below the window shows old water stains, full-frame is the safer call. The estimate should state which method is used for each opening and why."
+   ]
+  },
+  {
+   "heading": "Lead, permits and the district",
+   "paragraphs": [
+    "A median year of 1976 means at least half of the houses in town predate 1978, and in Massachusetts every window replacement in a pre-1978 home falls under the lead-safe work rules, no matter how small the job. Expect plastic containment, dust control and a specialized cleanup on those houses, and expect it to be priced as its own line.",
+    "Window replacement also needs a building permit, issued by the Building Department at Town Hall. Inside the Carlisle Historic District, new windows on a facade seen from the street are an exterior alteration and need the Historical Commission's certificate before ordering, since lead times on custom units can be long. Office and district details are on the [Carlisle service area page](/service-areas/carlisle)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have photographed",
+  "text": "Our window photos come from an addition and exterior remodel in Lynnfield, about 15 miles east of here: black units, three of them with arched tops, installed in the new addition and in the re-wrapped second floor of the main house. The set shows new openings in a wrapped wall; it does not show an insert replacement inside an old frame."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace all windows at once?",
+   "a": "Not necessarily. Doing the worst openings first is common; doing them together usually lowers setup and containment cost per window. Ask for the quote both ways."
+  },
+  {
+   "q": "Is triple-pane glass worth it in Carlisle?",
+   "a": "It lowers heat loss further but adds weight and cost. It tends to pay back faster in an oil or propane house than in one heated with cheap fuel."
+  },
+  {
+   "q": "Do I lose glass area with an insert window?",
+   "a": "Some, because the new frame sits inside the old one. Full-frame keeps more glass. Ask for the visible glass size of each option."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25035); MassGIS utility layers; 454 CMR 22.00; Carlisle Historical Commission pages, 2026-12-23.",
+ "derived": {}
+}

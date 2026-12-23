@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "charlton",
+ "meta": "Kitchen remodeling in Charlton, MA: propane or electric cooking with no gas main, 1980s kitchen layouts, panel capacity and trade permits.",
+ "answer": "State utility maps show no gas company serving Charlton, so a new range here runs on electricity or on propane from a tank, and that choice shapes the kitchen plan early. Waterfront Construction remodels kitchens in Charlton, working from layout through cabinets, counters and finishes. Our [kitchen remodeling page](/services/kitchen-remodeling) covers the process in full.",
+ "sections": [
+  {
+   "heading": "Cooking without a gas main",
+   "paragraphs": [
+    "Bottled gas heats 555 Charlton homes, and a house heated by oil or electricity may still keep a small tank for its range or dryer. Moving a propane range, adding a cooktop or running a line to a new island needs a gas fitter licensed in Massachusetts and a gas permit, and the tank supplier often has to sign off on the regulator and line size.",
+    "Switching to electric cooking is the other common route. An induction or electric range typically wants its own heavy-gauge, double-pole circuit, and an older panel may not have the room or the capacity once a heat pump, an EV charger or a second oven is in the picture. Have the electrician check the service size before cabinets are ordered, not after.",
+    "A range hood on a propane or gas range should vent outside. Ask how the duct will leave the house, how long the run is and what makeup air the hood needs at its rated size, because a powerful hood in a tight new house can pull air down the chimney or a fuel-burning appliance flue."
+   ]
+  },
+  {
+   "heading": "What a 1985 kitchen leaves behind",
+   "paragraphs": [
+    "The median Charlton home was built in 1985. A kitchen of that vintage often has particleboard cabinet boxes, a peninsula closing off the dining area, a soffit above the uppers, too few outlets on the counter and lighting from one ceiling fixture. Taking the soffit down can expose ductwork or a plumbing vent, and the estimate should say what happens if it does.",
+    "Opening the wall to a dining or family room is the change people ask about most. Whether that wall carries load is the first question: if it does, a beam and posts sized for the span go in, and a building permit is required. Cabinets, counters, flooring and finishes alone need no building permit, while new circuits need an electrician's permit and relocated sinks a plumber's.",
+    "Older floors may hide a sheet-vinyl layer with asbestos-containing backing in houses built before about 1980. Testing before demolition is inexpensive and avoids a stop mid-job."
+   ]
+  },
+  {
+   "heading": "Planning and estimates in town",
+   "paragraphs": [
+    "A remodel goes faster when appliance choices are final before cabinet drawings are, since panel widths, the hood and the fridge depth all set cabinet sizes. Charlton's permitting guide lists interior remodeling on the town's additions and remodeling application; office details are on our [Charlton page](/service-areas/charlton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our documented kitchen is in Mansfield, about 39 miles east of Charlton: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room, not the trade work behind the walls."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my propane range and remodel around it?",
+   "a": "Yes. If the range stays in the same spot, the gas line may not need to change; moving it needs a licensed gas fitter and a permit."
+  },
+  {
+   "q": "Is induction practical for a Charlton kitchen?",
+   "a": "It is, once the electrical service can carry it. Induction also needs magnetic cookware."
+  },
+  {
+   "q": "Do I need a permit just for new cabinets and counters?",
+   "a": "No building permit for those alone. Any new circuit, moved drain or gas work needs its own trade permit."
+  }
+ ],
+ "sources": "MassGIS utility provider layers; Census ACS 2020-24 (B25040, B25035); MA building code permit table; Charlton Permitting Guide (CMRPC, 2025).",
+ "derived": {}
+}

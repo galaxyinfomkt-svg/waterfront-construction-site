@@ -297,6 +297,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Inspectional Services (Building Department), Town Hall, 15 Saint Paul Street, Blackstone. Building, electrical, plumbing, gas and mechanical permits are applied for and inspected through the town online permitting portal (OpenGov, in use since August 2023); the same office enforces the town zoning bylaw.",
+  "permitSource": "https://townofblackstone.org/638/Inspectional-Services-Building-Code-Enfo ; https://townofblackstone.org/804/How-to-Research-Permits ; https://townofblackstone.org/Directory.aspx?did=31 (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Blackstone Canal, Blackstone Manufacturing Company, East Blackstone Village and Farnum's Gate are National Register districts and Southwick - Daniels Farm is a National Register listing; the MHC data list no local historic district (M.G.L. c.40C) in Blackstone, so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-23",
+  "notConfirmed": "The name of the building commissioner, whether a demolition delay bylaw exists, the direct portal link, and whether the posted fee schedule is current."
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -312,10 +319,12 @@
   "03",
   "10",
   "11",
+  "12",
   "15",
   "17",
   "21",
   "22",
+  "23",
   "24",
   "25",
   "26",
@@ -351,13 +360,16 @@
   "462",
   "479",
   "583",
+  "638",
   "780",
+  "804",
   "1213",
   "1725",
   "1967",
   "1991",
   "2014",
   "2020",
+  "2023",
   "2024",
   "2026",
   "2077",

@@ -1,0 +1,50 @@
+{
+ "service": "interior-painting",
+ "town": "needham",
+ "meta": "Interior painting in Needham, MA: 64% of homes built before 1980, lead rules per room, plaster repair, oil-painted trim, and winter work with windows shut.",
+ "answer": "64% of Needham homes were built before 1980, so interior painting here often means old plaster, oil-painted trim and lead in the lower layers. Waterfront Construction prepares and paints walls, ceilings and trim in occupied homes. The general scope of interior painting is on our [painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, trim and old paint",
+   "paragraphs": [
+    "Many walls in older Needham houses are plaster over wood or gypsum lath. Hairline cracks are cosmetic, but loose plaster that moves when pressed needs to be reattached with plaster washers or cut out and patched before paint. Ceiling cracks along a straight line often follow a lath joint and come back unless taped.",
+    "Trim from before the 1980s was almost always painted with oil. Latex rolled straight onto glossy oil peels off in sheets. The trim should be cleaned, sanded dull and primed with a bonding primer first. Test an inconspicuous spot with rubbing alcohol: if paint comes off on the rag, it is latex; if not, it is oil.",
+    "Older rooms also show water stains on ceilings under baths and at exterior corners. Those need the leak fixed first and a stain-blocking primer before paint, or the mark bleeds through the new coat within weeks."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "In a house built before 1978, Massachusetts lead-safe rules apply to paid work once more than 6 square feet of paint is disturbed in a single room. Scraping a window sash, sanding stair rails or cutting out a patch can cross that line quickly. The room then needs plastic sheeting, no dry sanding or heat guns, and a cleanup with a HEPA vacuum and wet wipe.",
+    "Ask whether the painter has lead-safe certification for renovation and how the containment will be set up in each room."
+   ]
+  },
+  {
+   "heading": "Working in an occupied home",
+   "paragraphs": [
+    "Owners live in 83% of Needham homes, so most interior painting happens with people at home. Plan rooms in sequence so there is always somewhere to sleep and eat, and move furniture to the center rather than out. The remaining 17% are rentals, where the landlord has a duty to tenants on lead and access.",
+    "The town averages 25 days a year when the air never rises above freezing. Painting in winter means windows stay shut, so low-odor paint and fans matter. Drying times also lengthen when the house is cold. Permits are not needed for painting; the [Needham page](/service-areas/needham) covers other town rules.",
+    "Expect the estimate to list rooms, surfaces and number of coats separately, so it is clear whether closets, ceilings and doors are in or out."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do ceilings need primer?",
+   "a": "New drywall and stained areas do. A clean painted ceiling usually takes paint directly."
+  },
+  {
+   "q": "Can wallpaper be painted over?",
+   "a": "It can, but seams often show and the paper may bubble. Removing it is usually better."
+  },
+  {
+   "q": "Which sheen should trim get?",
+   "a": "Satin or semi-gloss, because both wipe clean. Higher gloss shows every flaw left by the prep."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 454 CMR 22.00; NOAA RCC-ACIS, PRISM 1991-2020.",
+ "derived": {
+  "17": "100-83"
+ }
+}

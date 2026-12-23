@@ -2,7 +2,7 @@
  "service": "decks",
  "town": "hopkinton",
  "meta": "Decks in Hopkinton, MA: 135 frost nights a year, piers below the frost line, 40 psf snow, ledger flashing and wetland review. Free estimate.",
- "answer": "Hopkinton averages about 135 nights a year at or below freezing, and that cycle is what a deck's footings have to survive. Waterfront Construction builds decks in town from our Northborough base, 9 miles northwest; boards and railings are compared on the [decks page](/services/decks).",
+ "answer": "A typical Hopkinton year brings about 135 nights at or below freezing, and a deck footing has to ride out every one of those freeze cycles. We come from Northborough, 9 miles to the northwest, to build them; decking and rail options are weighed on the [decks page](/services/decks).",
  "sections": [
   {
    "heading": "Frost and the piers",
@@ -14,14 +14,14 @@
   {
    "heading": "Snow load and the ledger",
    "paragraphs": [
-    "Residential framing in Hopkinton is designed for 40 psf of ground snow. A deck under a roof edge collects more than that from slides, so joist size and spacing should come from a plan drawn for this site, not copied from the old deck.",
-    "Where the frame hangs off the house, the ledger needs through-bolts or structural screws into the rim joist and flashing above it. On a newer house with vinyl siding, that means cutting the siding back and flashing the band, never bolting through the vinyl."
+    "The code ground snow figure for homes in town is 40 psf. Snow sliding off a roof piles well past that on a deck below the eave, so size and space the joists from drawings made for this lot instead of repeating whatever the old deck had.",
+    "If the deck hangs on the house, its ledger is fastened to the rim with through-bolts or rated structural screws and capped with flashing. On a newer house with vinyl siding, that means cutting the siding back and flashing the band, never bolting through the vinyl."
    ]
   },
   {
-   "heading": "Wetlands and the permit",
+   "heading": "Conservation land and permits",
    "paragraphs": [
-    "An attached deck requires a building permit. Lots near a pond, brook or marsh may also need the Conservation Commission to review the work under the state wetlands rules before any digging, so settle that first. The [Hopkinton page](/service-areas/hopkinton) explains how the town's inspections are organized."
+    "A deck tied to the house is permitted work. If the yard is near a brook, pond or marsh, the Conservation Commission may have to review it under the Wetlands Protection Act regulations before a shovel goes in, and that review comes before anything else. The [Hopkinton page](/service-areas/hopkinton) explains how the town's inspections are organized."
    ]
   }
  ],
@@ -44,5 +44,5 @@
    "a": "Only after the ledger, posts and footings are opened up and checked. Fresh decking on a weak frame just hides the problem."
   }
  ],
- "sources": "NOAA RCC-ACIS normals 1991-2020; 780 CMR snow table; 310 CMR 10.02."
+ "sources": "Frost nights: NOAA RCC-ACIS, 1991-2020 normals. Ground snow load: the 780 CMR table. Wetlands jurisdiction: 310 CMR 10.02."
 }
