@@ -31,7 +31,7 @@ const NAME = site.owner;
 // ONE role string everywhere (V2.3): <title>, og/twitter title, the visible role line, ProfilePage.name and the
 // Person.jobTitle all come from lib/schema.ts ownerNode().jobTitle ("Owner & Lead Builder").
 const ROLE = String(ownerNode().jobTitle);
-const LEAD = `${NAME} is the owner of ${site.name}, a general contractor based in Northborough, Massachusetts. He founded the company in ${site.founded} and has ${site.experience}+ years of hands-on construction experience.`;
+const LEAD = `${NAME} owns and runs ${site.name}, a general contractor in Northborough, Massachusetts. He started the company in ${site.founded}; his own hands-on construction work goes back ${site.experience}+ years.`;
 
 export const metadata = pageMeta({
   title: `${NAME}, ${ROLE} | Waterfront Construction`, // keeps the company in the title (61 chars)
@@ -125,20 +125,20 @@ export default function OwnerPage() {
           <div>
             <h2 className="text-h2 text-navy">The company he leads</h2>
             <p className="mt-8 text-lead text-ink/80 max-w-[34em] mx-auto">
-              {`${site.name} has completed ${site.projectsCompleted}+ projects in ${site.townsWithProjects}+ towns in Massachusetts and southern New Hampshire. It is owner-led, and every project starts with a free, itemized estimate.`}
+              {`Projects finished so far: ${site.projectsCompleted}+, in ${site.townsWithProjects}+ towns across Massachusetts and southern New Hampshire. Estimates are free and itemized.`}
             </p>
-            <h3 className="mt-10 text-h3s text-navy">Services</h3>
+            <nav aria-label="Services"><h3 className="mt-10 text-h3s text-navy">Services</h3>
             <ul className="mt-4 rule-list grid sm:grid-cols-2 gap-x-8 sm:border-t-0 sm:[&>li:nth-child(-n+2)]:border-t sm:[&>li:nth-child(-n+2)]:border-line">
               {services.map((s) => (
                 <li key={s.slug}><Link href={`/services/${s.slug}`} className="link-nav flex items-center justify-center min-h-12 py-2">{s.short}</Link></li>
               ))}
-            </ul>
+            </ul></nav>
             <CtaRow className="mt-10" />
           </div>
         </div>
       </section>
 
-      <section className="section bg-stone" aria-labelledby="projects-h">
+      <nav className="section bg-stone" aria-labelledby="projects-h">
         <div className="container-x">
           <div className="section-head">
             <h2 id="projects-h" className="text-h2 text-navy">Projects documented on this site</h2>
@@ -159,13 +159,13 @@ export default function OwnerPage() {
             })}
           </ul>
         </div>
-      </section>
+      </nav>
 
       {/* MID-PAGE ESTIMATE FORM — paper between the stone case studies and the stone guides list */}
       <FormBand tone="paper" />
 
       {guides.length > 0 && (
-        <section className="section bg-stone" aria-labelledby="guides-h">
+        <nav className="section bg-stone" aria-labelledby="guides-h">
           <div className="container-x">
             <h2 id="guides-h" className="text-h2 text-navy">Homeowner guides on our blog</h2>
             <ul className="mt-10 rule-list max-w-[48rem] mx-auto">
@@ -174,13 +174,12 @@ export default function OwnerPage() {
               ))}
             </ul>
           </div>
-        </section>
+        </nav>
       )}
 
       <section className="section bg-navy text-white on-dark" data-cta-zone>
         <div className="container-x">
           <h2 className="text-h2 text-white max-w-[18em] mx-auto text-balance">Talk to us about your project</h2>
-          <p className="mt-5 text-lead text-white/80 max-w-[34em] mx-auto">Free, no-obligation estimates. <span className="whitespace-nowrap">{site.hours}</span>.</p>
           <div className="mt-8 flex flex-col sm:flex-row sm:justify-center gap-3">
             <EstimateLink className="btn btn-primary w-full sm:w-auto">Get a free estimate</EstimateLink>
             <a href={site.phoneHref} className="btn btn-on-dark tel w-full sm:w-auto"><PhoneIcon /> {site.phone}</a>

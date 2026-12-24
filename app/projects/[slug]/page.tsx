@@ -350,7 +350,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <h2 id="photos-h" className="text-h2-doc text-navy">
               {p.stages.length > 1 ? "The job, stage by stage" : "Photos"}
             </h2>
-            <p className="mt-5 mx-auto text-muted max-w-[38em]">{`${p.photos.length} photo${p.photos.length === 1 ? "" : "s"}${p.stages.length > 1 ? ", in the order the work happened" : ""}. Select a photo to see it larger.`}</p>
+            <p className="mt-5 mx-auto text-muted max-w-[38em]">{`${p.photos.length} photo${p.photos.length === 1 ? "" : "s"}${p.stages.length > 1 ? ", in the order the work happened" : ""}.`}</p>
             {p.stages.map((st, i) => {
               const ph = p.photos.filter((x) => x.stage === st.id);
               if (!ph.length) return null;
@@ -512,7 +512,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       {/* CTA — the page's one navy band, last (after More projects) */}
       <section className="section bg-navy text-white on-dark">
         <div className="container-x">
-          <h2 className="mx-auto text-h2 text-white max-w-[18em]">Planning a similar project?</h2>
+          <h2 className="mx-auto text-h2 text-white max-w-[18em]">{`Planning a ${p.category.toLowerCase()} of your own?`}</h2>
           <div className="mt-8 flex flex-col sm:flex-row sm:justify-center gap-3">
             <EstimateLink className="btn btn-primary w-full sm:w-auto">Get a free estimate</EstimateLink>
             <a href={site.phoneHref} className="btn btn-on-dark w-full sm:w-auto"><PhoneIcon className="w-4 h-4" /> <span className="tel">{site.phone}</span></a>

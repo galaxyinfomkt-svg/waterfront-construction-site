@@ -133,7 +133,7 @@ export default function GalleryPage() {
       </section>
 
       {/* CASE STUDIES */}
-      <section className="section bg-paper" aria-labelledby="cases-h">
+      <nav className="section bg-paper" aria-labelledby="cases-h">
         <div className="container-x">
           <div className="section-head section-head--split">
             <div>
@@ -145,7 +145,7 @@ export default function GalleryPage() {
             {projects.map((p, i) => <ProjectCard key={p.slug} p={p} featured={i === 0} />)}
           </ul>
         </div>
-      </section>
+      </nav>
 
       {/* MID-PAGE ESTIMATE FORM — stone between the paper case studies and the paper photo browser */}
       <FormBand tone="stone" />

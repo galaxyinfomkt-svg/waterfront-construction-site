@@ -78,7 +78,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="section bg-paper" aria-labelledby="services-h">
+      <nav className="section bg-paper" aria-labelledby="services-h">
         <div className="container-x">
           <h2 id="services-h" className="sr-only">{`Our ${servicesCountWord} services`}</h2>
           {/* The 01–10 index is drawn by a CSS counter on an aria-hidden span: decorative, never page text.
@@ -119,7 +119,7 @@ export default function ServicesPage() {
           </ul>
           <CtaRow className="mt-14" />
         </div>
-      </section>
+      </nav>
 
       <section className="section bg-stone" aria-labelledby="how-h">
         <div className="container-x grid lg:grid-cols-12 gap-x-8 gap-y-14">
@@ -135,9 +135,9 @@ export default function ServicesPage() {
           <div className="lg:col-span-4 lg:col-start-9 lg:border-l lg:border-line lg:pl-8">
             <h2 className="text-h3 text-navy">Before you hire any contractor in Massachusetts</h2>
             <ul className="mt-5 dash-list space-y-3 text-[15px] text-ink">
-              <li>Home improvement work over $1,000 on an owner-occupied home needs a written contract with the price, payment schedule, start and completion dates, and the contractor&apos;s registration number.</li>
-              <li>The deposit can be no more than one-third of the total price, or the cost of special-order materials if that is greater.</li>
-              <li>The contractor must be registered with the state Home Improvement Contractor program; you can check a registration with the Office of Consumer Affairs and Business Regulation.</li>
+              <li>Above $1,000 of work on a house you live in, Massachusetts wants it on paper: the signed contract lists the price, when each payment is due, the start and finish dates and the contractor&apos;s state registration number.</li>
+              <li>An up-front payment is capped at a third of the job, unless special-order materials cost more than that.</li>
+              <li>Look the company up in the state Home Improvement Contractor registry, run by the Office of Consumer Affairs and Business Regulation, before you sign.</li>
               <li>Let the contractor pull the building permit: homeowners who pull their own permit for a contractor&apos;s work generally lose access to the state Guaranty Fund.</li>
             </ul>
             {/* Long source titles in a narrow column: stacked (one per line, centered) at every width. */}

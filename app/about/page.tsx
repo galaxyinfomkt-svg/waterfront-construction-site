@@ -9,7 +9,7 @@ import FormBand from "@/components/FormBand";
 import CtaRow from "@/components/CtaRow";
 import { EstimateLink } from "@/components/chrome-client";
 import Typeset from "@/components/Typeset";
-import { site, services, stats, serviceArea, testimonials } from "@/lib/site";
+import { site, services, stats, serviceArea } from "@/lib/site";
 import { servicesCountWord } from "@/lib/services";
 import { projects } from "@/lib/projects";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
@@ -66,7 +66,6 @@ const projectSpan = (i: number, n: number) => (i < (n % 3 === 1 ? 4 : n % 3 === 
 
 export default function AboutPage() {
   const counties = countyGroups();
-  const shownTestimonials = testimonials.slice(0, 3);
   const profiles = [
     { label: "Google Business Profile", href: site.gbp },
     { label: "Facebook", href: site.facebook },
@@ -140,7 +139,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <dt className="eyebrow">Services</dt>
-                <dd>
+                <dd><nav aria-label="Services">
                   {/* Stacked links. The list commas stay in the text (screen readers, copy, visible-text parity) but are not
                       drawn; absolute at their static place (no width), so each centered link stays exactly centered. */}
                   {services.map((s, i) => (
@@ -149,7 +148,7 @@ export default function AboutPage() {
                       {i < services.length - 1 && <span className="absolute opacity-0">, </span>}
                     </span>
                   ))}
-                </dd>
+                </nav></dd>
               </div>
               <div><dt className="eyebrow">Address</dt><dd>{displayAddress}</dd></div>
               <div><dt className="eyebrow">Phone</dt><dd><a href={site.phoneHref} className="link tel">{site.phone}</a></dd></div>
@@ -192,7 +191,7 @@ export default function AboutPage() {
 
       {/* OUR WORK — the documented case studies, real photos only (the stone form band above separates it from the
           values, so it no longer opens on its own hairline) */}
-      <section className="section" aria-labelledby="work-h">
+      <nav className="section" aria-labelledby="work-h">
         <div className="container-x">
           <div className="section-head">
             <p className="eyebrow">Our work</p>
@@ -215,7 +214,7 @@ export default function AboutPage() {
           </ul>
           <CtaRow className="mt-14" />
         </div>
-      </section>
+      </nav>
 
       {/* TESTIMONIALS — verbatim, with permission, no stars (stone; the page's one navy band is the closing CTA) */}
       <section className="section bg-stone" aria-labelledby="clients-h">
@@ -223,18 +222,8 @@ export default function AboutPage() {
           <div className="section-head">
             <p className="eyebrow">Client testimonials</p>
             <h2 id="clients-h" className="text-h2 text-navy">What clients say</h2>
-            <p>Shared with permission by our clients.</p>
+            <p>Client testimonials, shared with permission, are collected on one page.</p>
           </div>
-          <ul className="grid lg:grid-cols-3 gap-y-12 lg:-mx-8">
-            {shownTestimonials.map((t) => (
-              <li key={t.name} className="max-w-[34rem] mx-auto lg:max-w-none lg:mx-0 lg:px-8 lg:border-l lg:first:border-l-0 border-line">
-                <figure className="h-full flex flex-col">
-                  <blockquote className="flex-1 font-display text-[1.375rem] md:text-2xl leading-[1.4] text-navy text-balance"><p>&ldquo;{t.text}&rdquo;</p></blockquote>
-                  <figcaption className="mt-6 pt-4 border-t border-line"><span className="block text-sm font-semibold text-ink">{t.name}</span><span className="block text-[13px] text-muted">{t.town}</span></figcaption>
-                </figure>
-              </li>
-            ))}
-          </ul>
           <div className="mt-12 flex flex-wrap justify-center gap-x-8 gap-y-2">
             <Link href="/reviews" className="link-arrow"><ArrowLabel text="All testimonials" /></Link>
             <a href={site.hasGoogleReviews ? site.gbp : site.googleReview} target="_blank" rel="noopener" className="link-arrow"><ArrowLabel text={site.hasGoogleReviews ? "Our Google reviews" : "Leave a Google review"} external /></a>
@@ -243,7 +232,7 @@ export default function AboutPage() {
       </section>
 
       {/* WHERE WE WORK */}
-      <section className="section pb-0" aria-labelledby="where-h">
+      <nav className="section pb-0" aria-labelledby="where-h">
         <div className="container-x">
           <div className="section-head">
             <p className="eyebrow">Where we work</p>
@@ -263,7 +252,7 @@ export default function AboutPage() {
           <p className="mt-8"><Link href="/service-areas" className="link-arrow"><ArrowLabel text="See every town we serve and its distance from Northborough" /></Link></p>
           <CtaRow className="mt-10" />
         </div>
-      </section>
+      </nav>
 
       {/* FIND US ONLINE — the visible counterpart of the business sameAs */}
       <section className="pt-14 md:pt-20 pb-[var(--section-y)]" aria-labelledby="online-h">

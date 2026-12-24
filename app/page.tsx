@@ -8,7 +8,7 @@ import { PhoneIcon, CheckIcon, ArrowUpRightIcon, ArrowLabel } from "@/components
 import StatsRow from "@/components/StatsRow";
 import WaveDivider from "@/components/WaveDivider";
 import Typeset from "@/components/Typeset";
-import { services, testimonials, site, stats, serviceArea } from "@/lib/site";
+import { services, site, stats, serviceArea } from "@/lib/site";
 import { PHOTO_CAPTIONS, servicesCountWord } from "@/lib/services";
 import { homeFaqs } from "@/lib/faq";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
@@ -17,7 +17,6 @@ import { displayAddress } from "@/lib/address";
 import { posts } from "@/lib/posts";
 import { pageMeta } from "@/lib/seo";
 import { pageGraph, webPageNode, imageNode, BUSINESS_ID, OWNER_PAGE } from "@/lib/schema";
-import FaqList from "./faq/FaqList";
 import { countyGroups, AREA_SENTENCE } from "./service-areas/areas";
 
 // Home (/). Owns "general contractor Northborough MA" (every service, inside and outside the house, not remodeling alone) + the brand entity (audit 01 H3/H6, 09 AEO-H2).
@@ -343,7 +342,7 @@ export default function Home() {
       </section>
 
       {/* COST GUIDES — sourced Massachusetts cost guides (blog B-08: give the guides contextual inlinks) */}
-      <section className="section bg-stone" aria-labelledby="guides-h">
+      <nav className="section bg-stone" aria-labelledby="guides-h">
         <div className="container-x">
           <div className="section-head">
             <p className="eyebrow">Plan your budget</p>
@@ -359,7 +358,7 @@ export default function Home() {
             ))}
           </ul>
         </div>
-      </section>
+      </nav>
 
       {/* TESTIMONIALS — THE navy band. Verbatim, shared with permission, no stars, link to public Google reviews (01 C3) */}
       <section className="section bg-navy text-white on-dark" aria-labelledby="testimonials-h">
@@ -367,23 +366,8 @@ export default function Home() {
           <div className="section-head">
             <p className="eyebrow">Client testimonials</p>
             <h2 id="testimonials-h" className="text-h2 text-white">What clients say</h2>
-            <p className="text-white/80">Shared with permission by our clients.</p>
+            <p className="text-white/80">Every testimonial is shared with permission and collected on one page.</p>
           </div>
-          <ul className="grid lg:grid-cols-3 gap-y-12 lg:-mx-8">
-            {testimonials.slice(0, 3).map((t) => (
-              <li key={t.name} className="max-w-[34rem] mx-auto lg:max-w-none lg:px-8 lg:border-l lg:first:border-l-0 border-white/14">
-                <figure className="h-full flex flex-col">
-                  <blockquote className="flex-1 font-display text-[1.375rem] md:text-2xl leading-[1.4] text-white">
-                    <p>&ldquo;{t.text}&rdquo;</p>
-                  </blockquote>
-                  <figcaption className="mt-6 pt-4 border-t border-white/14">
-                    <span className="block text-sm font-semibold text-white">{t.name}</span>
-                    <span className="block text-[13px] text-white/72">{t.town}</span>
-                  </figcaption>
-                </figure>
-              </li>
-            ))}
-          </ul>
           <div className="mt-12 flex flex-col sm:flex-row sm:justify-center gap-3">
             <Link href="/reviews" className="btn btn-white w-full sm:w-auto">Read all testimonials</Link>
             <a href={site.hasGoogleReviews ? site.gbp : site.googleReview} target="_blank" rel="noopener" className="btn btn-on-dark w-full sm:w-auto">{site.hasGoogleReviews ? "Our Google reviews" : "Leave a Google review"}<ArrowUpRightIcon /></a>
@@ -392,7 +376,7 @@ export default function Home() {
       </section>
 
       {/* FAQ — answer-first, the same text as /faq (the FAQPage markup lives on /faq only, V4.1) */}
-      <section className="section" aria-labelledby="faq-h">
+      <nav className="section" aria-labelledby="faq-h">
         <div className="container-x">
           <div className="max-w-[40rem] mx-auto">
             <p className="eyebrow">Good to know</p>
@@ -403,9 +387,9 @@ export default function Home() {
               <Link href="/faq" className="link-arrow"><ArrowLabel text="All questions" /></Link>
             </div>
           </div>
-          <div className="mt-12 max-w-[48rem] mx-auto"><FaqList items={homeFaqs} /></div>
+          <div className="mt-12 max-w-[48rem] mx-auto"><ul role="list" className="rule-list">{homeFaqs.map((f) => (<li key={f.id}><Link href={`/faq#${f.id}`} className="link-nav block py-3.5 text-[17px]">{f.q}</Link></li>))}</ul></div>
         </div>
-      </section>
+      </nav>
 
       {/* WHERE WE WORK — county index linking the /service-areas county sections (replaces 39 town chips, 01 H4).
           County names never wrap (nowrap). Every row is centered: the name, then its meta line under it, at every width

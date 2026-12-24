@@ -10,7 +10,6 @@ import { displayAddress } from "@/lib/address";
 import { contactFaqs } from "@/lib/faq";
 import { pageMeta } from "@/lib/seo";
 import { pageGraph, webPageNode, breadcrumbNode, BUSINESS_ID, type Crumb } from "@/lib/schema";
-import FaqList from "../faq/FaqList";
 import ServiceAreaMap from "../service-areas/ServiceAreaMap";
 import { documentedTowns } from "../service-areas/areas";
 import HeroPhoto from "@/components/HeroPhoto";
@@ -128,15 +127,15 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="section bg-stone" aria-labelledby="contact-faq-h">
+      <nav className="section bg-stone" aria-labelledby="contact-faq-h">
         <div className="container-x">
           <div className="max-w-[40rem] mx-auto">
             <h2 id="contact-faq-h" className="text-h2 text-navy">Before you call</h2>
             <p className="mt-5 text-muted max-w-[38em] mx-auto">Quick answers to common questions. More on our <Link href="/faq" className="link">FAQ page</Link>.</p>
           </div>
-          <div className="mt-12 max-w-[48rem] mx-auto"><FaqList items={contactFaqs} /></div>
+          <div className="mt-12 max-w-[48rem] mx-auto"><ul role="list" className="rule-list">{contactFaqs.map((f) => (<li key={f.id}><Link href={`/faq#${f.id}`} className="link-nav block py-3.5 text-[17px]">{f.q}</Link></li>))}</ul></div>
         </div>
-      </section>
+      </nav>
 
       <section className="section" aria-labelledby="map-h">
         <div className="container-x grid grid-cols-1 lg:grid-cols-[1.1fr_.9fr] gap-x-12 gap-y-10 items-center">
