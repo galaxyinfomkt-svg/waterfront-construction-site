@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "cambridge",
+ "meta": "Kitchen remodeling in Cambridge, MA: stacked kitchens in multi-unit buildings, plaster walls, old wiring and which trades pull permits. Free estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Cambridge, many of them in apartments and condos where the kitchen sits directly over or under a neighbor's. That stacking, and what a building from the middle of the last century or earlier hides behind its plaster, set the limits of the layout. The steps of the service are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Stacked kitchens and where the sink can go",
+   "paragraphs": [
+    "In a two-, three- or larger building, the kitchens usually line up floor over floor so they share one drain stack and one vent. A sink can move along the wall near that stack without trouble. Moving it to an island across the room means running a drain with enough slope through the floor joists, which may mean opening the ceiling of the unit below, and that needs the downstairs owner's or the association's consent.",
+    "Where the range runs on gas, relocating it means a gas line extended by a licensed gas fitter under their own permit, and a hood vented outdoors may need a path through an exterior wall rather than up through the units above. Ask for a sketch showing exactly where the duct leaves the building."
+   ]
+  },
+  {
+   "heading": "What a 1950 average hides behind the walls",
+   "paragraphs": [
+    "The Census places the typical Cambridge home in 1950, and the bulk of the stock is older still. Walls are often plaster on wood lath, which cracks and dusts heavily when opened. Older wiring, sometimes knob-and-tube or ungrounded circuits, may turn up, along with galvanized supply pipe and cast-iron drains.",
+    "A kitchen needs several dedicated circuits for the counters and appliances that an old panel may not have room for. The estimate should say whether a panel upgrade is included, priced separately, or assumed unnecessary, and how electrical work found once walls are open will be handled. A contingency line in writing beats a vague promise.",
+    "Floors in old buildings are seldom level. Long runs of cabinets and stone counters show every dip, so ask how the floor will be shimmed or flattened before the base cabinets go in."
+   ]
+  },
+  {
+   "heading": "Permits and paperwork for a Cambridge kitchen",
+   "paragraphs": [
+    "Cabinets, counters and finishes can be replaced without a building permit. Taking down a wall, plumbing a sink in a new spot or adding circuits each brings a permit, and the plumbing, gas and electrical ones are pulled by the licensed trades doing that work. In a condo, the association usually wants drawings, a schedule and working hours agreed before day one. Where permits are filed is listed on our [Cambridge page](/service-areas/cambridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we documented",
+  "text": "The kitchen we have documented is in a Mansfield house roughly 24 miles south: shaker-style cabinets in white, an island topped in dark veined stone that drops to the floor at the ends, a row of three glass pendants and gray backsplash tile. It shows finish work in a single-family home, not the constraints of a stacked kitchen."
+ },
+ "faqs": [
+  {
+   "q": "Can I take out the wall between kitchen and dining room?",
+   "a": "Often, but in old buildings that wall may carry the floor above. An engineer or builder should confirm it, and removing it needs a building permit and usually a beam."
+  },
+  {
+   "q": "Will the downstairs neighbor be affected?",
+   "a": "Noise and dust, yes, and their ceiling if drains move. Agree on hours and access with them or the association first."
+  },
+  {
+   "q": "Is lead a concern in a kitchen remodel?",
+   "a": "In a pre-1978 building, opening painted walls and trim can trigger the state's lead-safe rules once more than 6 square feet in the room is disturbed."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25035); Massachusetts building, plumbing, gas and electrical permit rules; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "mansfield",
+ "meta": "Kitchen remodeling in Mansfield, MA, home of our published kitchen: layout, trades and permits, and what a 1980-era house hides behind the cabinets.",
+ "answer": "Mansfield is the town where our one published kitchen remodel stands. Most kitchens here sit in houses from around 1980, the typical build year the Census gives, and that age shapes what the walls hold once the cabinets come out. The full service is described on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What a 1980 kitchen hides",
+   "paragraphs": [
+    "A kitchen built when the typical Mansfield house went up usually has a soffit above the wall cabinets that may hide a duct, a vent pipe or nothing at all, a range hood that recirculates instead of venting outdoors, and far fewer countertop circuits than a cook expects today. Copper supply lines and plastic or cast-iron drains are normal for that age.",
+    "Open the soffit carefully: if it carries a duct or plumbing, removing it is a design change, not a demolition detail. Count the circuits too. An induction cooktop, a microwave drawer and an island with outlets will usually need new lines from the panel, and the panel's spare capacity has to be checked."
+   ]
+  },
+  {
+   "heading": "Gas, trades and the permit question",
+   "paragraphs": [
+    "Half the town's occupied homes, 50%, heat with utility gas, and many cook with it. Moving a gas range is work for a Massachusetts-licensed gas fitter, a relocated sink for a licensed plumber and new circuits for a licensed electrician, each filing their own permit. Cabinets, counters and finishes by themselves need no building permit; removing or moving a wall does, at the Town Hall office on our [Mansfield page](/service-areas/mansfield)."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask whether the cabinet price includes fillers, crown and light rail; whether the counter is templated after the base cabinets are set; and who patches floor and ceiling where old cabinets stood. A hood ducted outdoors, with makeup air considered for a large one, belongs on the drawing before demolition starts.",
+    "Lighting is the other item that gets skipped. Under-cabinet strips, recessed cans laid out over the counters instead of the middle of the floor, and a pendant circuit for the island are cheap while the ceiling is open and costly once it is closed. Ask to see the lighting plan next to the cabinet drawing, so the cans do not land over a door or a hood."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen in Mansfield",
+  "text": "This is the one remodel we have published in Mansfield. The photos show the finished kitchen: white shaker-style cabinets, a dark veined island whose top turns down its end in a waterfall edge, three glass pendant lights above it and a gray tile backsplash. They show the result only; the record does not cover the room before, the trades, the permits or the cost."
+ },
+ "faqs": [
+  {
+   "q": "Where can I see the Mansfield kitchen?",
+   "a": "The photos are on its [project page](/projects/kitchen-remodel-mansfield-ma). The homeowner's name and address are not part of the record."
+  },
+  {
+   "q": "Is a waterfall island practical?",
+   "a": "The stone ends shield the island's sides from chairs and shoes and make it read as one piece. They add slab and weight, so the cabinet base and the floor under it should be checked."
+  },
+  {
+   "q": "Do new cabinets alone need a permit?",
+   "a": "No. Massachusetts does not require a building permit for cabinets, counters or finishes; walls, gas, plumbing and wiring do."
+  }
+ ],
+ "sources": "Year built and heating fuel: Census ACS 2020-24, B25035 and B25040. Trade permits: 248 CMR. Project record: our Mansfield case study."
+}

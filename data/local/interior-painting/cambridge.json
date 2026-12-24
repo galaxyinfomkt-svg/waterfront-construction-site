@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "cambridge",
+ "meta": "Interior painting in Cambridge, MA apartments and condos: plaster repair, lead-safe prep per room, and painting around tenants. Free written estimate.",
+ "answer": "Waterfront Construction paints interiors in Cambridge, most often in units people are still living in, many of them rented. Old plaster and layers of older paint mean the prep, not the topcoat, decides how long the job lasts. The service in general is described on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting in occupied and rented units",
+   "paragraphs": [
+    "About 67% of Cambridge households rent rather than own, according to the Census. For a landlord, interior painting often happens between tenants on a tight turnover, or room by room while someone lives there. Ask the contractor for a room order, the hours of work, how furniture will be moved and covered, and when each room can be used again.",
+    "Paints sold as low-VOC make it easier for people to stay put, but they still need ventilation and drying time. Hallways and stairs shared with other units need the other residents told in advance and the route kept clear."
+   ]
+  },
+  {
+   "heading": "Plaster walls and old trim",
+   "paragraphs": [
+    "Walls in prewar buildings are typically plaster on wood or metal lath, not drywall. Hairline cracks are normal; cracks that open again after filling, or plaster that moves when pressed, mean the keys behind it have broken. Reattach those areas with plaster washers or injected adhesive, then skim, or the patch will crack through the new paint.",
+    "Trim in these buildings often has many coats, some of them oil-based. Latex will not bond to old oil gloss unless the surface is lightly scuffed and given a bonding primer. Windows painted shut, doors that stick from paint buildup, and radiator covers each take time that a per-room price should account for."
+   ]
+  },
+  {
+   "heading": "Lead-safe prep, room by room",
+   "paragraphs": [
+    "Massachusetts treats paid work that breaks up over 6 square feet of old paint in any one room of a pre-1978 home as lead work. Scraping a window sill and some trim can reach that figure quickly. The quote should name the containment, the cleaning method and how dust is checked at the end, especially in a unit where children live.",
+    "No building permit is involved in painting. For the city's historic districts and permit office, see our [Cambridge page](/service-areas/cambridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint while the tenant is home?",
+   "a": "Yes, with a room-by-room plan, low-odor paint and a clear schedule agreed with the tenant beforehand."
+  },
+  {
+   "q": "Should old wallpaper come off first?",
+   "a": "Usually. Painting over it risks bubbles and seams showing through; if it will not release cleanly, it can be sealed and skimmed instead."
+  },
+  {
+   "q": "Which sheen holds up between tenants?",
+   "a": "A washable eggshell on walls and a harder semi-gloss on doors and trim take scrubbing and touch-ups after a move-out; flat paint hides wall flaws but marks easily."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003); 454 CMR 22.00; Massachusetts building code (780 CMR).",
+ "derived": {
+  "67": "100-33"
+ }
+}

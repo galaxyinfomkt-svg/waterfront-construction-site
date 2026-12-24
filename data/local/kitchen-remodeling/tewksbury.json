@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "tewksbury",
+ "meta": "Kitchen remodels in Tewksbury, MA: opening postwar kitchens, bearing walls, aging wiring and pipes, gas lines, and which trade files each permit.",
+ "answer": "Fifteen percent of Tewksbury's homes date from the fifties and 10% from the sixties, and their kitchens were built as small, closed rooms. Waterfront Construction rebuilds Tewksbury kitchens, from fresh cabinets in the old footprint to a new floor plan; the general run of a project is described under [kitchen remodels](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens in postwar houses",
+   "paragraphs": [
+    "A kitchen from that era was typically a separate room beside the dining area, with one window over the sink, upper cabinets on one or two walls and wiring sized for a range and a refrigerator. Opening it to the dining or living room is the change people ask for most, and the first question is whether the wall in the way carries ceiling joists or roof load. In a ranch with a center bearing wall it often does, and the opening then calls for a header engineered for that load, with posts that land on solid support in the basement.",
+    "Behind the plaster or early drywall, plan for galvanized or tired copper supply, drains of cast iron, and outlets shared across rooms on one breaker. A dishwasher, disposal, microwave and induction range each want their own circuit, and an old panel may have no free slots. Ask the estimator to open the panel cover at the first visit rather than after demolition."
+   ]
+  },
+  {
+   "heading": "Gas, trades and permits",
+   "paragraphs": [
+    "Gas heats 67% of the town's occupied homes, so a supply pipe is often close to the cooking wall already. Shifting the range to an island is still filed by a gas fitter holding a state license; a relocated sink is filed by a licensed plumber, and added wiring by an electrician. Swapping cabinets, tops and surfaces where they stand involves no building permit, whereas taking out or shifting a wall does. The [Tewksbury page](/service-areas/tewksbury) explains how the town takes applications.",
+    "If the house predates 1978, pulling out old painted casing or painted cabinet boxes turns into lead-safe work as soon as the disturbed paint in that one room passes 6 square feet."
+   ]
+  },
+  {
+   "heading": "The order of the work",
+   "paragraphs": [
+    "A remodel that changes the layout runs in a fixed sequence: demolition, framing changes, rough plumbing, gas and electrical, rough inspections, insulation and drywall, then cabinets, countertop templating, counters, backsplash and appliance hookup. A stone top is measured only after the base cabinets are set and level, so it arrives after them, not alongside.",
+    "Decide the appliances before the cabinets are ordered. A wider range, a column refrigerator or a drawer microwave changes cabinet sizes and outlet positions, and a change after the order is placed reopens both."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen case study",
+  "text": "Mansfield, roughly 40 miles south, is where our finished kitchen was photographed: painted white shaker doors, an island in dark stone whose veining runs down over the end, a row of three pendants in glass, and gray tile behind the counters. Only the completed room appears; none of the framing, piping or electrical work that a postwar kitchen involves is visible."
+ },
+ "faqs": [
+  {
+   "q": "Can my ranch kitchen be opened to the living room?",
+   "a": "Often, with a header designed for what the wall holds up and posts that reach solid support. An engineer or the original plans show which walls bear load."
+  },
+  {
+   "q": "Will my old electrical panel handle a new kitchen?",
+   "a": "That depends on its free spaces and the service size. Have a licensed electrician check it before the layout is final."
+  },
+  {
+   "q": "Do new cabinets and counters need a permit?",
+   "a": "Massachusetts asks for no building permit there, provided walls, pipes and gas stay put."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "medford",
+ "meta": "Bathroom remodeling in Medford, MA: small prewar baths, waterproofing over a neighbor's ceiling, venting outdoors, rented units. Free estimate.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Medford, where 64% of homes date from before 1960 and many baths sit directly over someone else's ceiling. In a room that small and that old, the drain, the waterproofing and the fan matter more than the tile. The full list of what a bath remodel covers is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms from the first half of the century",
+   "paragraphs": [
+    "A bath from that era is often five feet wide, with a cast-iron tub wedged between two walls, a tile floor set in a thick mortar bed and a window inside the shower area. Each of those affects the plan. The tub may have to be broken up to come out. The mortar bed adds height that a new floor has to meet at the hall threshold. The window in the shower needs a sill sloped to drain and a waterproof surround, or it rots from the inside.",
+    "Where space allows, swapping the tub for a curbless or low-curb shower changes how the room is used. Ask how far the floor framing can be lowered or the drain moved before choosing that design."
+   ]
+  },
+  {
+   "heading": "Water over someone else's ceiling",
+   "paragraphs": [
+    "A large part of Medford's housing is in two-families, triple-deckers and condominium buildings. In a stacked bath, a failed shower pan shows up as a stain in the neighbor's kitchen. A sheet or liquid membrane over the whole wet area, a flood test of the pan before tile, and a clear note of who inspected it cost little next to repairing a ceiling downstairs.",
+    "Moving the toilet or the shower drain means a plumbing permit from a licensed plumber, and in a stacked building it can also mean opening the ceiling below. The exhaust fan has to vent straight outdoors, never into an attic or a wall cavity, and every outlet in the room needs GFCI protection. Permit details for the city are on the [Medford page](/service-areas/medford)."
+   ]
+  },
+  {
+   "heading": "Rented units",
+   "paragraphs": [
+    "Census figures put 54% of Medford homes in owner hands, so about 46% are rented. For a landlord, a bath that holds up to hard use matters more than a showpiece: a porcelain tile that hides wear, a solid-surface or tiled shower without fussy niches, a fan on a humidity control that runs whether the tenant remembers or not. If the unit is occupied, agree beforehand on how long it will be without a working toilet and arrange a fallback."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Our bath gallery collects several remodels without a published town: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, all with frameless glass. They show finished work; they do not show a stacked bath in a two-family or the membrane under the tile."
+ },
+ "faqs": [
+  {
+   "q": "Can the old cast-iron tub be reused?",
+   "a": "If the enamel is sound it can be reglazed and left in place, which avoids breaking it out. Retiling around it still needs a proper backer and membrane."
+  },
+  {
+   "q": "Does a new vanity need a permit?",
+   "a": "Swapping a vanity on the same drain usually does not. Moving its drain does, and that work goes to a licensed plumber."
+  },
+  {
+   "q": "Why vent the fan outdoors if the attic is big?",
+   "a": "Moist air dumped in an attic condenses on the roof boards in winter and grows mold. The code requires the duct to end outside."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003, B25024); MA plumbing and electrical code.",
+ "derived": {
+  "46": "100-54"
+ }
+}

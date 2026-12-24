@@ -1,0 +1,47 @@
+{
+ "service": "siding",
+ "town": "somerville",
+ "meta": "Siding in Somerville, MA on two-families and triple-deckers: three-story walls, staging in narrow side yards, 119 mph design wind and the permit.",
+ "answer": "Waterfront Construction replaces siding in Somerville, where 55% of homes are in buildings of two to four units. On those buildings height and access weigh on the price at least as heavily as the panel, and every elevation has to end up matching. Materials in general are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Walls that climb three stories",
+   "paragraphs": [
+    "The Census places 10,654 Somerville homes in duplex buildings and 10,189 more where three or four units share a roof, 20,843 together. A stacked two-family or triple-decker puts the eave three floors above the sidewalk, and porches are often stacked at the front, the back or both.",
+    "Getting a crew safely up that wall is a cost of its own. Pipe staging or pump jacks go up on each elevation, and where a side yard is only a few feet wide the setup may need the neighbour's agreement to stand on their side of the line. Ask for staging and any access arrangement as separate lines, so two quotes can be compared on the same terms.",
+    "Expect layers when the old cladding comes off a house of this age: original clapboard, sometimes asbestos-cement shingle, then aluminum or vinyl applied over the top. Asbestos shingle has its own removal rules and is handled by an abatement contractor, so the estimate should say who deals with it and how it is priced if found."
+   ]
+  },
+  {
+   "heading": "Wind, exposure and the panel",
+   "paragraphs": [
+    "Somerville sits about 104 feet above sea level and 8 miles from the coast, and the state building code assigns it a design wind speed of 119 mph. A third-floor wall that stands above the roofs around it takes the full gust. Pick a product whose rated wind resistance clears that figure, and fasten starter strips, corners and the last course under the eave as carefully as the open field.",
+    "Tall plain walls show every wave. Fiber cement or engineered wood stays flatter in afternoon sun than a thin vinyl; a thicker vinyl with a rolled nailing hem is the lower-cost route. Order for every elevation at once, because a building re-sided one wall a season seldom matches by the last side.",
+    "Old paint on clapboard and trim in a pre-1978 building brings the state lead rules into play once more than 20 square feet outside is disturbed, which a tear-off always passes. Re-siding also needs a building permit, filed online with the city; more on that is on our [Somerville page](/service-areas/somerville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "The siding in our case studies is on a two-story addition and exterior remodel in Lynnfield, about 11 miles north: white lap siding applied over walls that had been wrapped and sheathed beforehand, beside new black windows. It is a single-family house, so it shows the layering of the wall, not staging on a three-story building."
+ },
+ "faqs": [
+  {
+   "q": "Could the two owners of a duplex each do their side separately?",
+   "a": "On a side-by-side building it can be done if both owners agree on product, profile and colour first. On a stacked two-family each wall belongs to both units, so the elevation goes together."
+  },
+  {
+   "q": "What happens around the stacked porches?",
+   "a": "Each porch ledger and every joint where a porch roof meets the wall gets flashing lapped into the new housewrap before siding goes back. Those joints are the usual entry point for water behind cladding."
+  },
+  {
+   "q": "Is a historic district a concern for siding?",
+   "a": "Inside one of Somerville's local historic districts, a change of exterior material needs the Historic Preservation Commission's approval before the building permit. Check your address against the district maps first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); USGS elevation; 454 CMR 22.00; Somerville ISD, read 2026-12-24.",
+ "derived": {
+  "20843": "10654+10189"
+ }
+}

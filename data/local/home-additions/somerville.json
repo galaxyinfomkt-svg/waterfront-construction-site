@@ -1,0 +1,45 @@
+{
+ "service": "home-additions",
+ "town": "somerville",
+ "meta": "Home additions in Somerville, MA: demolition review for houses 75 years or older, zoning on tight lots, snow on low roofs and the specialized energy code.",
+ "answer": "Building out a Somerville house means clearing city reviews before anyone sizes a beam: zoning on a small lot, and in many cases the demolition review that covers older buildings. Waterfront Construction builds additions there once those answers are in. How an addition is planned and built in general is on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Demolition review comes first",
+   "paragraphs": [
+    "Somerville's Demolition Review Ordinance gives the Historic Preservation Commission authority over demolishing buildings 75 years old or older, and it counts partial demolition of 25% or more of a property. A rear addition that removes a back wall, an old ell or a porch enclosure can reach that share, so check it with the city before design goes far.",
+    "The review runs in steps. The commission first decides whether the building is historically significant; if it then finds the building Preferably Preserved, demolition can be held under a delay of 12 or 24 months depending on the structure. Ask early, because that time cannot be made up later in the schedule.",
+    "Zoning comes next: setbacks, lot coverage and height on lots that are often narrow. The state's by-right ADU rule is written for single-family zones, so confirm with the city how it reads for a lot in a multi-family neighbourhood."
+   ]
+  },
+  {
+   "heading": "Snow, structure and energy",
+   "paragraphs": [
+    "The state code sets a ground snow load of 40 pounds per square foot for Somerville and 30 for a flat roof. A one-story bump-out set below a taller wall catches snow that blows and slides off the main roof, so the designer sizes rafters and headers for that drift on top of the flat figure.",
+    "Somerville adopted the state's specialized energy code as of July 1, 2023. Added rooms are drawn and inspected under whichever version the city has adopted, so ask the designer at the start how the addition will show compliance and what that means for insulation, windows and heating in the new rooms.",
+    "Matching the old house matters on a street of Queen Annes and two-families. Floor heights rarely line up exactly with older framing, so the transition step, siding exposure and trim profiles are drawn before the foundation is poured. Septic review under Title 5 matters only for a house on a septic system; on a sewered lot, have the plumber confirm the existing sewer line can take an added bathroom.",
+    "An addition needs a building permit; how Somerville takes applications is on our [Somerville page](/service-areas/somerville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed while framed",
+  "text": "In Lynnfield, about 11 miles north, we filmed an addition through a winter of framing: green ZIP System sheathing on the new upper walls over a gray-sided ground floor, and the roof being framed and decked in red panels. They show a single-family house, not an addition behind a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Is a second story over the existing house possible?",
+   "a": "Sometimes. An engineer has to confirm the old foundation and bearing walls can take the extra weight, and zoning height limits apply."
+  },
+  {
+   "q": "Does the demolition review apply to my house?",
+   "a": "Only if the building is 75 years old or older and the work removes enough of it. The Historic Preservation Commission staff can say which applies."
+  },
+  {
+   "q": "Can we stay in the house during an addition?",
+   "a": "Usually. The new rooms are built outside the existing walls, and the opening between old and new is cut late and sealed with a temporary dust wall."
+  }
+ ],
+ "sources": "somervillema.gov/dro, read 2026-12-24; 780 CMR 10th ed. Table 301.2(2); Mass. DOER energy code adoption list; 310 CMR 15.000."
+}

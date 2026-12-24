@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "tewksbury",
+ "meta": "Home remodeling in Tewksbury, MA: removing walls, condo and multifamily layout changes, finished basements with egress, and the permits involved.",
+ "answer": "Changing the layout of a Tewksbury home means knowing which walls carry weight, what the basement can become and, in a condo, what the association owns. Waterfront Construction reworks floor plans in Tewksbury houses and units; the way such a job is staged is explained under [whole-house remodels](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condos and multifamily buildings",
+   "paragraphs": [
+    "Per the Census, 1,740 Tewksbury dwellings sit in complexes holding five units or more, 234 in buildings of three or four, and 90 in two-families. Inside a condo, the walls between units, the floor structure and any pipe serving more than one unit usually belong to the association. A layout change therefore starts with the master deed and the board's approval process, and the building department may want that approval in the permit file.",
+    "Sound and leaks matter more when someone lives below. Moving a kitchen or bath over a neighbor's bedroom calls for a plan for isolating the floor and for how the new drains meet the building's stack. In a two-family, the shared stairs and the separation between units limit what can move."
+   ]
+  },
+  {
+   "heading": "Walls and structure in a house",
+   "paragraphs": [
+    "About 24% of the town's homes were built before 1960. In those houses and the colonials that followed, a wall sitting over the main beam in the basement usually carries load, and a wall running parallel to the joists usually does not, but only a look from both the attic and the basement settles it. Removing one that does carry weight calls for a header engineered to the opening, posts that continue down to footings, and temporary supports holding the joists while the studs come out. Heating ducts, a plumbing vent or a run of wiring often sit inside the same wall, and rerouting them belongs in the price from the start, not in a change order once the drywall is off.",
+    "Layout and wall changes need a building permit, and any plumbing, gas or wiring moved along the way needs its own permit from a licensed trade."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Turning a cellar into living space gains room without new foundation or roof, since the walls and floor already exist. Check for water before anything else: a damp basement needs grading, drainage or a sump before framing starts. Against the foundation, use insulation that tolerates moisture, and keep framing lumber off the bare slab.",
+    "Anyone sleeping down there needs a way out besides the stairs: IRC R310 asks for an escape and rescue opening, which often means cutting the foundation for an egress window with a well outside. The [Tewksbury page](/service-areas/tewksbury) explains how the town takes the permit."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is removing a partition in my condo allowed?",
+   "a": "Only with the association's consent if the wall is shared or structural, and with a building permit in either case."
+  },
+  {
+   "q": "Which of my walls hold up the house?",
+   "a": "See what rests on it from the attic and what lies under it in the basement, and have a contractor or engineer confirm before any demolition."
+  },
+  {
+   "q": "Could the finished cellar count as a bedroom?",
+   "a": "It can, given a code-sized way out to the yard, the required headroom, and interconnected smoke and carbon monoxide alarms."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310.",
+ "derived": {}
+}

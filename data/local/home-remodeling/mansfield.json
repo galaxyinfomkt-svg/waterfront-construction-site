@@ -1,0 +1,44 @@
+{
+ "service": "home-remodeling",
+ "town": "mansfield",
+ "meta": "Home remodeling in Mansfield, MA: removing walls with beams and posts, finishing basements, and working inside condos and multi-family buildings.",
+ "answer": "A multi-room remodel in Mansfield usually means changing walls: opening a kitchen to the family room, moving a stair, finishing a basement. Each of those touches the structure or the systems, and in a condominium the building sets limits of its own. The whole service is laid out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Before a wall comes down, find out what it carries. In a two-story colonial, the wall near the middle of the house often holds up the floor above; in a ranch it may carry the ceiling joists or nothing at all. The attic and the basement tell the story, where joists lap or break over the wall.",
+    "A bearing wall can still go, replaced by a beam set flush in the ceiling or dropped below it, with posts taking the load down to a footing in the basement. Ask the bid to say who sizes the beam, where the posts land and how the floor under them is reinforced. The building permit covers the structural change; moved plumbing, gas and wiring each need a permit from a licensed trade."
+   ]
+  },
+  {
+   "heading": "Condos and multi-family buildings",
+   "paragraphs": [
+    "Mansfield has 2,159 homes in buildings of five or more units, plus 668 in two-family and 282 in three- and four-unit buildings. In a condominium, walls between units, the floor and ceiling assemblies and everything outside the unit belong to the association. Work inside a unit usually needs the board's written consent, and many associations set working hours and ask for hallway protection.",
+    "Fire separations between units cannot be cut for new wiring or ducts unless the rating is restored, and sound matters too: a hard floor laid over a carpeted one can carry footsteps into the unit below, so check the association's rules on underlayment."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "A basement in a house from the 1970s or 1980s is often dry enough to finish, but check first: white crust on the block, a musty smell or a stained slab near the walls means water comes before drywall. Insulate foundation walls with rigid foam, not fiberglass pressed against concrete. A bedroom down there needs an emergency escape opening that meets IRC R310. Where to file is on our [Mansfield page](/service-areas/mansfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay at home during a remodel?",
+   "a": "Often, if the work is phased so a bathroom and some way to cook stay usable. Dust walls with zipper doors and a plan for the heating system keep the rest of the house livable."
+  },
+  {
+   "q": "Does removing a wall need an engineer?",
+   "a": "If the wall is load-bearing, the beam has to be sized, and the building official may ask for an engineer's calculation with the permit."
+  },
+  {
+   "q": "Can a basement get a bathroom?",
+   "a": "Yes. If the sewer line leaves the house above the slab, an ejector pump lifts the waste; otherwise the floor is cut to tie into the drain."
+  }
+ ],
+ "sources": "Building types: Census ACS 2020-24, B25024. Escape openings: IRC R310 as adopted in 780 CMR."
+}

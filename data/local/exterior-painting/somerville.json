@@ -1,0 +1,44 @@
+{
+ "service": "exterior-painting",
+ "town": "somerville",
+ "meta": "Exterior painting in Somerville, MA: Queen Anne and Second Empire trim, lead-safe scraping on pre-1978 wood and the city's twelve local historic districts.",
+ "answer": "Exterior painting in Somerville often means Victorian trim: brackets, cornices, lathe-turned columns and mansard edges that are scraped by hand. Waterfront Construction prepares and paints wood siding and trim there, with the lead rules and Somerville's local districts in the plan from the start. Coatings and the usual sequence are described on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The styles on the state inventory",
+   "paragraphs": [
+    "Of the Somerville buildings the Massachusetts Historical Commission has recorded by style, the most common are Queen Anne (168), Second Empire (155), Italianate (150) and Colonial Revival (137), followed by Greek Revival and Victorian Eclectic. Every one of those styles carries more trim per foot of wall than a plain colonial.",
+    "That trim is where the hours go. Brackets under an Italianate eave, the curb and dormer casings of a Second Empire mansard and the spindles of a Queen Anne porch each have to be scraped, sanded smooth at the paint edges, spot-primed on bare wood and caulked at joints, though never at the laps of clapboard, which need to breathe. Ask for the wall surfaces, the trim and the porches priced as three lines so you can see where the cost sits."
+   ]
+  },
+  {
+   "heading": "Prep, lead and wet weather",
+   "paragraphs": [
+    "Paint applied before 1978 is assumed to contain lead. Outside, the state rules apply once more than 20 square feet of painted surface is disturbed, and a whole-house scrape passes that on the first wall. Ground cover, misting, no open-flame burning and a careful daily cleanup are part of the job, not extras.",
+    "Rain and snow add up to 49 inches a year in the city on average. Wood that is still wet from rain will push new paint off, so check the boards with a moisture meter and wait out wet spells before priming. Paint goes on within the temperature range on the can, with time to dry before the evening dew."
+   ]
+  },
+  {
+   "heading": "Local historic districts",
+   "paragraphs": [
+    "Somerville has twelve local historic districts on the state list, among them East Somerville, Bow Street, Dane Street, Chester Street and Harvard Hill. Inside them the Historic Preservation Commission must approve changes to exterior features before work starts. Whether it reviews paint colour is something we have not confirmed, so ask Preservation Planning before choosing a new scheme. Painting needs no building permit; more on the districts is on our [Somerville page](/service-areas/somerville)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the same colours be repainted without any approval?",
+   "a": "Outside the districts, yes. Inside one, we have not confirmed how the commission treats a repaint in the same colours, so a short email to Preservation Planning before scraping starts settles it."
+  },
+  {
+   "q": "Should rotten trim be replaced before painting?",
+   "a": "Yes. Paint over soft wood fails within a season or two. Small spots can be consolidated and filled; longer runs of trim are replaced to match the profile."
+  },
+  {
+   "q": "Can aluminum or vinyl siding be painted?",
+   "a": "Aluminum can, after cleaning and a bonding primer. Vinyl needs a paint rated for vinyl and a colour no darker than the maker allows, or it can warp in sun."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; 454 CMR 22.00; Somerville HPC pages, read 2026-12-24."
+}

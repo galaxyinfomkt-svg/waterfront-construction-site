@@ -885,5 +885,79 @@
   "demolitionSource": "Sharon bylaws on ecode360, search-engine copy read 2026-12-24",
   "checked": "2026-12-24",
   "notConfirmed": "permit portal vendor and URL; demolition delay length and age threshold; whether the HDC reviews paint colour; whether exterior door replacement needs a permit in Sharon; local wetland bylaw beyond the state rule; exact district boundaries"
+ },
+ "medford": {
+  "checked": "2026-12-24",
+  "permitOffice": "Medford Building Department, City Hall, Room 115A, 85 George P. Hassett Drive, Medford, MA 02155, phone 781-393-2509. Building, plumbing and gas, electrical, sheet metal/mechanical and periodic inspection permits are applied for online through the city's CitizenServe portal, and contractors register their licenses with the city.",
+  "permitSource": "https://www.medfordma.org/departments/building-department and https://www.medfordma.org/departments/ (refused with 403 on 2026-12-24); read through the search-engine copy of those pages; a person should confirm with the department",
+  "notConfirmed": "office hours (staff page is old); the demolition-delay ordinance text and length (an 18-month delay for buildings 75 years or older appears only in third-party sources); how the local historic district commission reviews exterior work and paint colour; whether exterior door replacement needs a permit in Medford; local wetland rules beyond the state rule"
+ },
+ "cambridge": {
+  "checked": "2026-12-24",
+  "permitOffice": "Cambridge Inspectional Services Department, 831 Massachusetts Avenue, Cambridge, MA 02139, phone 617-349-6100. Hours listed: Monday 7am-6pm, Tuesday to Thursday 7am-3:30pm, Friday 7am-12pm. Permits are filed through the city Online Permitting System (cambridgema.portal.opengov.com). Demolition permits are also issued by ISD.",
+  "permitSource": "https://www.cambridgema.gov/inspection read 2026-12-24",
+  "demolitionDelay": "The demolition review ordinance (Chapter 2.78, Article II of the Cambridge Municipal Code, adopted 1979) covers all buildings over 50 years old, city-wide. When the Cambridge Historical Commission finds a building significant and preferably preserved, demolition can be delayed up to twelve months (extended from six months by the City Council on November 18, 2019).",
+  "demolitionSource": "https://cambridgema.gov/historic/districtsHistoricProperties/demolitiondelay read 2026-12-24",
+  "historicDistrictRule": "Cambridge has two local historic districts (Old Cambridge and Fort Washington) and four neighborhood conservation districts (Avon Hill, Half Crown-Marsh, Harvard Square, Mid Cambridge). Any work in a district or on a landmark needs a certificate from the Historical Commission before a building permit is issued; in the conservation districts the commissions review new construction, demolition and alterations visible from a public way. Work that matches existing conditions, interior work and changes not visible from a public way generally get a Certificate of Non-Applicability, usually issued by staff on the spot. Commission phone 617-349-4683.",
+  "historicSource": "https://www.cambridgema.gov/historic/districtsHistoricProperties read 2026-12-24",
+  "notConfirmed": "whether the commissions review paint colour; whether partial demolition (porch, ell, rear wall) triggers demolition review; whether exterior door replacement needs a permit in Cambridge; exact district boundaries; local wetland rules beyond the state rule"
+ },
+ "fiskdale": {
+  "parentTown": "Fiskdale is a village and Census designated place inside the Town of Sturbridge, west of Sturbridge center, with no town government of its own. Building permits, zoning, the Conservation Commission and the Board of Health are Sturbridge's (see the sturbridge entry): Building Department and Zoning Enforcement Office, Center Office Building, 301 Main Street, 2nd floor, Sturbridge.",
+  "parentSource": "https://en.wikipedia.org/wiki/Fiskdale,_Massachusetts ; https://www.sturbridge.gov/inspectional-services (search engine copy, 2026-12-24)",
+  "village": "A mill village: the mill built by Josiah and Henry Fiske on the Quinebaug River, with mill buildings and worker housing along present Route 20, gave the village its name. A Sturbridge Historical Commission inventory places the Fiskdale Upper and Lower mills along Main Street (Route 20) between Bates Hill Road and Holland Road; the main mill building, several outbuildings and the canal have been demolished, and the corridor is now a heavily traveled mixed-use strip. Big Alum Pond, Long Pond and part of East Brimfield Lake lie in Fiskdale.",
+  "villageSource": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/stu.pdf ; https://www.sturbridge.gov/sites/g/files/vyhlif12111/f/uploads/fiskdalemillarea.pdf ; https://en.wikipedia.org/wiki/Fiskdale,_Massachusetts (search engine copies, 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "Which Fiskdale streets have town sewer; the inventory date and exact boundary of the mill area; ground snow and wind figures for the village (not in the sheet); any Fiskdale-specific bylaw."
+ },
+ "somerville": {
+  "permitOffice": "Somerville Inspectional Services Division (ISD), Building Division, 1 Franey Road, Somerville, MA 02145, phone (617) 625-6600 ext. 5600, isd@somervillema.gov. Public office hours Monday-Thursday 9-11 a.m. and 1-3 p.m., Friday 9-11 a.m. Building permits are applied for online through the city's CitizenServe portal (somervillema.gov/citizenserve): create an account, choose building permit, and pay a review fee that is credited to the permit fee when no plan review is needed. A total teardown needs a demolition permit; interior gutting needs a building permit, not a demolition permit. Work on Local Historic District properties is filed in CitizenServe as a Historic Permit.",
+  "permitSource": "https://somervillema.gov/departments/isd/building-division read directly 2026-12-24; Historic Permit application type from the search-engine copy of somervillema.gov/citizenserve, 2026-12-24",
+  "historicDistrictRule": "Under the city Historic Districts Ordinance (M.G.L. c.40C), alterations to exterior features of Local Historic District properties need review and approval by the Somerville Historic Preservation Commission, judged against its Design Guidelines; the commission gives priority to portions visible from public ways. Questions go to Preservation Planning, historic@somervillema.gov.",
+  "historicSource": "search-engine copy of HPC decisions and staff reports on somervillema.gov (s3 somervillema-live), read 2026-12-24",
+  "demolitionDelay": "Demolition Review Ordinance (Code ch. 7, art. VII, sec. 7-28): the Historic Preservation Commission reviews demolition of buildings 75 years old or older (raised from 50); partial demolition of 25% or more of a property and serial demolition are covered; a building found Preferably Preserved can be held under a delay of 12 or 24 months depending on the structure; abutter notice reaches 300 feet; after an unlawful demolition, no new building for three years.",
+  "demolitionSource": "https://somervillema.gov/dro read directly 2026-12-24 (amendment page; hearing 2018); HPC rules of policy and procedure (Aug. 2023) via search-engine copy",
+  "checked": "2026-12-24",
+  "notConfirmed": "whether the HPC reviews paint colour; current delay lengths (a 2026 decision for 333 Highland Ave shows an 18-month delay); whether exterior door replacement needs a permit in Somerville; local wetland rules beyond the state rule; current ordinance text"
+ },
+ "north-attleborough": {
+  "permitOffice": "North Attleborough Building Department, Town Hall, 43 South Washington Street, North Attleborough, MA 02760, phone 508-699-0100 ext. 2527. Hours listed: Monday-Thursday 8am-4:30pm, Friday 8am-noon. Permit applications are filed through the town's ViewPoint Cloud online permitting system; inspections are scheduled through the portal or by phone. The department also enforces the town zoning by-laws.",
+  "permitSource": "https://nattleboro.com/992/Building-Department, search-engine copy read 2026-12-24; the town site refused a direct connection",
+  "historicDistrictRule": "No local historic district (M.G.L. c.40C) in North Attleborough, per the Historical Commission chair quoted in 2019 and the MHC inventory (no local district listed).",
+  "historicSource": "North Star Reporter, Max Bowen, 2019-12-31 (https://northstarreporter.com/?p=1375), read 2026-12-24; MACRIS via MassGIS",
+  "demolitionDelay": "A town demolition delay bylaw lets the Historical Commission delay demolition of buildings 80 years or older (and National Register sites) for six months.",
+  "demolitionSource": "North Star Reporter, 2019-12-31 (https://northstarreporter.com/?p=1375), news report, not the bylaw text; read 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "bylaw text of the demolition delay (only a 2019 news report); whether it changed since 2019; whether exterior door replacement needs a permit; local wetland bylaw beyond the state rule; permit processing time"
+ },
+ "tewksbury": {
+  "checked": "2026-12-24",
+  "permitOffice": "Tewksbury Building Department, Town Hall, 1009 Main Street, Lower Level, Tewksbury, MA 01876, phone 978-640-4430, building@tewksbury-ma.gov. Permits are applied for through the town online permit portal (tewksburyma.viewpointcloud.com); the town says kiosks in the lower level of Town Hall are available for online permit submittals, and permit records can be searched by property address.",
+  "permitSource": "https://tewksbury-ma.gov/189/Building-Department ; https://tewksbury-ma.gov/573/Building-Permits ; https://tewksbury-ma.gov/m/faq?cat=17 (town site refused the connection on 2026-12-24; read through the search-engine copy)",
+  "localRuleNote": "Tewksbury has its own Wetland Protection Bylaw and Wetland Protection Regulations (2024 versions posted), administered by the Conservation Commission together with the state Wetlands Protection Act; the bylaw text sets a buffer zone with inner no-disturb and no-build zones close to a resource area. Sources: https://tewksbury-ma.gov/DocumentCenter/View/7177/Town-Wetland-Bylaw-Update-2024 ; https://tewksbury-ma.gov/DocumentCenter/View/7176/Town-Wetland-Protection-Regulations--2024 ; https://www.tewksbury-ma.gov/810/Conservation-Commission (search-engine copy, 2026-12-24).",
+  "notConfirmed": "Office hours, the current Building Commissioner, the buffer-zone widths (sources disagree) and whether the 2024 bylaw update was adopted, any demolition delay bylaw, any local historic district (MHC lists none)."
+ },
+ "canton": {
+  "permitOffice": "Canton Building Department, Memorial Hall, 801 Washington Street, Canton, MA 02021, phone (781) 821-5003. Building permit applications go to this office; inspections are booked by phone at the same number once the permit fee is paid. The Conservation Commission and Public Works Engineering are listed at the same address.",
+  "permitSource": "https://www.mass.gov/doc/permittingguidetownofcantonguidepdf/download (Town of Canton permitting guide hosted on mass.gov) and https://www.jaspector.com/permits/massachusetts/norfolk/canton/ ; search-engine copies read 2026-12-24; town.canton.ma.us refused the connection and mass.gov returned 403",
+  "checked": "2026-12-24",
+  "notConfirmed": "online permit portal (one aggregator names ViewPoint Cloud, not confirmed on a town page); demolition delay bylaw text, threshold and length (a 2014 MHC map lists Canton among towns with one; not used); local wetlands bylaw; fees; whether exterior door replacement needs a permit in Canton"
+ },
+ "mansfield": {
+  "permitOffice": "Mansfield Building Department, Town Hall, 6 Park Row, 1st floor, Mansfield, MA 02048, phone 508-261-7360 (Town Hall main line 508-261-7466). The Inspector of Buildings also serves as Zoning Enforcement Officer. Building, electrical, plumbing/gas and mechanical applications are reported to be filed online through a PermitEyes account (third-party guide; not read on the town site).",
+  "permitSource": "https://www.mass.gov/doc/mansfield-business-development-permitting-guide/download (Town of Mansfield Business Development & Permitting Guide, 2018, hosted on mass.gov) ; https://www.jaspector.com/resources/permits/massachusetts/bristol/mansfield (third-party). mansfieldma.com returned 522 and mass.gov 403 to automated fetch on 2026-12-24; read through the search-engine copy.",
+  "historicDistrictRule": "MHC data list no local historic district (M.G.L. c.40C) and no National Register district in Mansfield.",
+  "checked": "2026-12-24",
+  "notConfirmed": "Current inspector name and office hours (2018 guide may be dated); PermitEyes portal on the town site; demolition delay bylaw; local wetland bylaw beyond the state rule; fee schedule; which streets have town sewer."
+ },
+ "hollis-nh": {
+  "permitOffice": "Hollis Building Department (Building / Code Enforcement), Town Hall, 7 Monument Square, Hollis, NH 03049, phone (603) 465-2209 ext. 501, weekdays 8am-3pm. Building permit applications are submitted in person during business hours (not by mail) and paid by check only; electrical, plumbing and mechanical work each need a separate permit. Work may not start until the permit is issued, and inspections are booked by phone (email requests are not accepted), with 24 hours notice on the electrical form.",
+  "permitSource": "https://www.hollisnh.org/1268/Building-Code-Enforcement ; https://www.hollisnh.org/1277/Building-Permits-Forms ; https://hollisnh.org/FAQ.aspx ; https://hollisnh.org/DocumentCenter/View/414/Electrical-Permit-PDF , search-engine copy read 2026-12-24; the town site refused a direct connection",
+  "historicDistrictRule": "Hollis Zoning Ordinance: in the Historic District, a Certificate of Approval from the Historic District Commission is needed for changes visible from a public road, including alterations to buildings, architectural features, siding, windows and doors, and painting unpainted brick, stone, masonry or concrete; no building permit issues without it, and it is in addition to any building permit.",
+  "historicSource": "https://www.hollisnh.org/1623/Zoning-Ordinance-PDF (Zoning Ordinance recodification May 20, 2025) and https://www.hollisnh.org/historic-district-commission , search-engine copy read 2026-12-24",
+  "wetlandRule": "Hollis Wetland Conservation Overlay Zone: a buffer of one hundred (100) feet around wetlands, hydric soils and surface waters, measured from the most restrictive of the mean high-water mark, the delineated wetland edge or the limit of hydric soils; the town has jurisdiction over the buffer. Impermeable surfaces in the overlay are capped at 15% of the lot (outside the Industrial Zone). A conditional use permit for minor wetland impact generally keeps a non-disturbance buffer of at least 50 feet, unless the lot existed before March 11, 1997.",
+  "wetlandSource": "https://www.hollisnh.org/1623/Zoning-Ordinance-PDF , search-engine copy read 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "which building code edition is in force; permit fees; whether exterior painting or a like-for-like door or window swap needs a building permit in Hollis; Historic District boundaries; whether the HDC reviews paint colour on painted wood; sewer or septic share of homes"
  }
 }

@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "somerville",
+ "meta": "Interior painting in Somerville, MA rentals and owner units: plaster repair, lead-safe prep room by room in pre-1978 homes, painting between tenants.",
+ "answer": "Roughly two of every three Somerville homes are rented, so much interior painting in the city is squeezed between one lease and the next, or done around people still living there. Waterfront Construction handles walls, ceilings, doors and trim for landlords and owner-occupants alike. Our [interior painting page](/services/interior-painting) lays out the usual sequence.",
+ "sections": [
+  {
+   "heading": "Turnovers and lived-in units",
+   "paragraphs": [
+    "Owners occupy 34% of Somerville's homes, which leaves about 66% rented. A landlord repainting at turnover has a short gap, and the order matters: patch every room first so compound dries while priming starts elsewhere, then finish coats from the back of the unit toward the entry. Share the move-out and move-in dates when asking for a price.",
+    "In an occupied apartment the crew works one space after another. Belongings are pulled to the middle and draped, floors are protected, and the kitchen and the only bathroom are never out of use on the same day. A tenant should get written notice of which rooms are affected on which dates."
+   ]
+  },
+  {
+   "heading": "Pre-1978 paint and the 6 square foot line",
+   "paragraphs": [
+    "In a home painted before 1978, Massachusetts lead-safe rules start once a job disturbs over 6 square feet of painted surface inside any one room. A scraped sill, a planed sticking door and a plaster repair together can cross that line in a single bedroom.",
+    "Rooms over the line are sealed with sheeting, dust is kept down with misting and HEPA vacuums, and nobody moves back in until cleanup is verified. The estimate should list which rooms are treated that way, since it changes the cost of those rooms."
+   ]
+  },
+  {
+   "heading": "Old plaster, calcimine and oil trim",
+   "paragraphs": [
+    "Most Somerville walls of this age are three-coat plaster over wood lath. Fine cracks get raked open, bridged with mesh tape and skimmed; where plaster has let go of the lath, it is screwed back with plaster buttons before any patch, otherwise the crack returns with the next heating season.",
+    "Some ceilings still carry calcimine, a powdery distemper that latex paint peels off. It is scrubbed away with warm water or locked down under an oil-based sealer before the finish coat.",
+    "Decades of oil enamel usually sit on the doors, casings and baseboards. A rag with denatured alcohol tells you which you have: latex softens, oil does not. New latex over old oil needs a bonding primer, or it scratches off with a fingernail. Radiators take a heat-rated finish, applied cold. No building permit is needed for painting; other city requirements are on our [Somerville page](/service-areas/somerville)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the work go on while my tenant lives there?",
+   "a": "Yes. Give notice, agree the order of rooms, and keep any room under the lead rule closed until it passes cleanup."
+  },
+  {
+   "q": "Which sheen suits wavy plaster?",
+   "a": "Flat finish hides an uneven wall; eggshell wipes clean more easily in hallways and kitchens. Ceilings normally get flat."
+  },
+  {
+   "q": "Should old trim be stripped to bare wood?",
+   "a": "Seldom. Stripping lead-bearing paint adds containment and cost. Sound layers are washed, hand-sanded lightly and primed instead."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00; Somerville ISD, read 2026-12-24.",
+ "derived": {
+  "66": "100-34"
+ }
+}

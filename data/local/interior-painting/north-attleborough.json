@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "north-attleborough",
+ "meta": "Interior painting in North Attleborough, MA: plaster and trim prep, the lead threshold per room in older homes, and working around tenants or family.",
+ "answer": "Inside North Attleborough houses and apartments, Waterfront Construction paints walls, ceilings, doors and trim. How a room is prepared and how old its paint is decide the setup, the materials and the order of work. The products and steps we use are covered on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Owners, landlords and the people living there",
+   "paragraphs": [
+    "About 28% of homes in town are rented. A vacant unit between leases is the easy job: bare rooms, open access and one schedule. An occupied home is a different plan. Furniture goes to the middle of the room under plastic, a path to the kitchen and bathroom stays clear, and bedrooms are sequenced so nobody loses a place to sleep on the same night.",
+    "For a landlord, ask the painter to put the room order and dates in writing, so tenants can be told ahead and the work does not stall on a locked door."
+   ]
+  },
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "Since 57% of homes were built before 1980, plenty of interiors carry lead under newer coats. In a house older than 1978, Massachusetts lead-safe rules apply as soon as paid work disturbs more than 6 square feet of painted surface in a single room. That threshold is small: sanding a window stool, planing a sticking door or cutting out a cracked strip of plaster can pass it.",
+    "When it does, the room gets plastic on the floor and over doorways, surfaces are misted before scraping, and the last pass is a HEPA vacuum followed by a wet wipe. A test kit or a lab chip sample before work starts tells you whether that setup is needed."
+   ]
+  },
+  {
+   "heading": "Prep that shows through",
+   "paragraphs": [
+    "A crack in old plaster has to be widened with a blade, bridged with mesh tape and skimmed over, since caulk alone lets them reappear. Gloss enamel on trim needs a degreaser and a scuff-sand or an adhesion primer, or the new coat peels. Water stains on a ceiling bleed through unless a stain-blocking primer goes on first, and a ceiling with a sag needs re-fastening before paint.",
+    "Order matters as much as products. Ceilings go first so drips land on walls not yet finished, then walls, then trim and doors last, cut in by hand. Doors come off their hinges when the edges need work, which also keeps paint off the hardware. Leave fresh enamel on window stools a full day before setting plants or lamps back on them.",
+    "Painting takes no building permit; town contacts and other services are on the [North Attleborough page](/service-areas/north-attleborough)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What sheen works on walls and trim?",
+   "a": "A low sheen on walls hides small dents; trim, doors and kitchen walls handle cleaning better in semi-gloss."
+  },
+  {
+   "q": "Can an apartment be painted with tenants at home?",
+   "a": "Yes, one room at a time with that room sealed off. Tenants need notice and the dates in writing."
+  },
+  {
+   "q": "Does plaster take paint differently from drywall?",
+   "a": "It usually needs more patching and a primer, but once repaired it holds paint very well."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00."
+}

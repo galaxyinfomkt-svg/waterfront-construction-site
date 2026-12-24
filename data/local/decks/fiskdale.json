@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "fiskdale",
+ "meta": "Building a deck in Fiskdale, MA: footings below frost, ledger or freestanding frame, lots near Big Alum Pond and Long Pond, and the Sturbridge permit.",
+ "answer": "Fiskdale averages 144 frost nights a year, with a range from 125 to 163 in the NOAA normals, so a deck here stands or falls on its footings. Waterfront Construction builds new decks and rebuilds tired ones in the village, and on lots near Big Alum Pond or Long Pond the first call is about wetlands, not boards. Our [decks page](/services/decks) compares boards and rail systems.",
+ "sections": [
+  {
+   "heading": "Footings deep enough for this ground",
+   "paragraphs": [
+    "Every frost night pulls moisture in the soil toward the surface as ice, and a footing that is too shallow gets lifted a little each winter. A few winters on, a level frame starts to lean, the bottom stair separates from its pad and the ledger fasteners carry loads nobody designed them for.",
+    "The fix is depth and bearing. Footings go below the local frost depth, sit on undisturbed soil and grow in diameter with the weight each post brings down. Ask the estimate to show the footing count, depth and diameter, and whether the posts sit on brackets above the concrete so end grain never rests in water."
+   ]
+  },
+  {
+   "heading": "Ledger or freestanding",
+   "paragraphs": [
+    "A deck attached to the house hangs one side on a ledger board bolted to the rim joist. That joint must be flashed above and behind, with the siding cut back, or water will rot the rim from the inside. On a 1990s or 2000s house the rim is often an engineered or dimensional joist that can take through-bolts; on an older place, open the wall first and check.",
+    "A freestanding frame sets its own row of posts a short distance off the foundation and puts no load on the house. It costs a little more in footings and saves the rim joist. It also suits a house where the rim cannot be reached or confirmed."
+   ]
+  },
+  {
+   "heading": "Ponds, swales and paperwork",
+   "paragraphs": [
+    "Digging inside 100 feet of a pond, its bank or a wetland puts the job in a buffer zone where the Conservation Commission may need to review it first. Big Alum Pond and Long Pond both lie in Fiskdale, and a wet swale at the back of a lot can count too. Measure from the outermost post, not from the house, and ask Sturbridge's commission before anyone digs.",
+    "Hanging a deck on the house is permit work, filed with the Town of Sturbridge; its office is listed on our [Fiskdale page](/service-areas/fiskdale). On the village's 684 detached houses the owner decides; on a shared building, a deck is normally up to the condominium association.",
+    "On a sloping lot, draw the stairs early. They can run out farther than expected and need their own footings at the bottom."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "The deck we have documented wraps an above-ground pool in Salem, NH, 66 miles northeast. Its treated lumber frame carries gray decking edged by a border course, with white posts and black spindles and stairs on two sides. It shows carpentry, not Fiskdale soil or a pond setback."
+ },
+ "faqs": [
+  {
+   "q": "Can I put new boards on my old frame?",
+   "a": "Only if joists, hangers, ledger flashing and footings all pass a close look. Probe joist tops where old screws went in, since rot starts there."
+  },
+  {
+   "q": "Is a Long Pond deck a conservation matter?",
+   "a": "If any post lands inside 100 feet of the shore or a wetland, ask the commission first. It decides what filing, if any, is needed."
+  },
+  {
+   "q": "What goes under a low deck?",
+   "a": "Fabric and crushed stone with airflow at the sides. Soil against the frame keeps it damp."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; 310 CMR 10.02; Census ACS 2020-24, B25024; Fiskdale CDP description.",
+ "derived": {}
+}

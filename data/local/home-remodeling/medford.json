@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "medford",
+ "meta": "Home remodeling in Medford, MA: opening walls in old houses, condo units in larger buildings, two-family conversions and basement rooms.",
+ "answer": "Waterfront Construction takes on layout changes in Medford homes, from opening a first floor to reworking a condominium unit. In a city where three homes in four were built before 1980, the walls and floors you want to move were framed to older rules. Our [home remodeling page](/services/home-remodeling) explains the general process and permits.",
+ "sections": [
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "The Census counts 6,388 Medford homes in buildings of five units or more. Remodeling one of those is mostly a matter of rules before it is a matter of carpentry. The condominium documents say which walls belong to the unit and which to the building, when noisy work may happen, how materials come in, and whether the association wants to see drawings. Plumbing and heating risers that pass through a unit usually belong to everyone and cannot be moved freely.",
+    "Read the bylaws and get the board's approval in writing before demolition. A permit from the city does not override what the association requires."
+   ]
+  },
+  {
+   "heading": "Opening walls in an older house",
+   "paragraphs": [
+    "About 76% of Medford's homes were built before 1980. In houses from the first half of that span, a wall between rooms may be carrying the floor above even when it does not look like it, and older framing often runs continuously from sill to rafters. Before a wall is taken out, someone should trace what lands on it from above and size a beam with a post at each end down to a footing.",
+    "Taking out plaster in a pre-1978 house is partial demolition of a painted surface, which brings in the state lead rule. Plan for containment and cleanup as part of the demolition line, not as an afterthought."
+   ]
+  },
+  {
+   "heading": "Two-families and basements",
+   "paragraphs": [
+    "Turning a two-family into a single house, or the reverse, is a zoning matter as much as a construction one. The floor and walls between units are a fire separation in code terms, and removing or adding a unit changes what the building has to meet. Ask the city how its zoning treats the change before anyone designs around it.",
+    "In a dense city, a finished basement is one way to gain a room without building out. A bedroom below grade needs an emergency escape opening of the size the code sets, which may mean cutting the foundation for a larger window and a well. Old basements also need a plan for water before finishes go in: a grade that drains away from the house, a sealed floor and a dehumidifier. Wall and wiring changes need permits; the city's office is on the [Medford page](/service-areas/medford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at what sits above it: joists that end on it, a wall stacked over it, a beam that lands on it. In older houses only opening a bit of ceiling settles the question."
+  },
+  {
+   "q": "Can a condo association stop my remodel?",
+   "a": "It can set conditions under the bylaws, such as hours, approved contractors or a review of plans. Get those terms before you sign a contract."
+  },
+  {
+   "q": "Is converting the attic a remodel or an addition?",
+   "a": "Inside the existing roof it counts as a remodel, though stairs, egress and floor strength still apply. Adding dormers that create new floor area moves it toward an addition."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "cambridge",
+ "meta": "Bathroom remodels in Cambridge, MA condos and rentals: small old baths, shared stacks, venting through masonry, waterproofing. Free written estimate.",
+ "answer": "Waterfront Construction remodels bathrooms in Cambridge, where the bath is often small, sits above another unit's ceiling and belongs to a condo or rental rather than a single house. A leak there is the neighbor's problem within days, so the drain, the waterproofing and the fan matter more than the tile. The full scope of the service is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Rentals, condos and a bath over someone's ceiling",
+   "paragraphs": [
+    "Only 33% of Cambridge households own their home, so a large share of bathroom work is done for landlords and condo owners. In both cases there is someone downstairs. Agree before demolition on who gets notified, when water to the stack will be shut off, and how the ceiling below will be checked once the old floor is up.",
+    "In a rental the schedule matters as much as the finish. Someone living in the unit still has to wash and use a toilet, so ask the contractor to say in writing which days the room will be out of service and whether a second bath in the unit stays usable."
+   ]
+  },
+  {
+   "heading": "Drains, joists and the old cast iron",
+   "paragraphs": [
+    "Prewar Cambridge buildings often have a cast-iron stack with lead or oakum joints and branch lines in galvanized steel or old brass. Having the floor open is the time to replace the branch to the stack with PVC, and to inspect the hub where it connects. Shifting a toilet far from its old flange usually means cutting a joist, which needs a header and the building official's approval as well as a plumbing permit taken out by a licensed plumber.",
+    "Floors in these baths often carry a mortar bed laid on boards. Removing it lightens the load, but the joists underneath may be notched from earlier plumbing. Plan for sistering any damaged ones before a new heavy tub or a tiled shower pan goes in."
+   ]
+  },
+  {
+   "heading": "Small rooms, waterproofing and the fan",
+   "paragraphs": [
+    "A bath laid out around a standard tub is often barely wider than the tub is long. Trading that tub for a walk-in shower is one way to gain elbow room. The pan and walls then need a continuous waterproof membrane, sheet or liquid, sealed to the drain flange and run higher than the shower head, since grout and tile let water through over time.",
+    "Moist air from the fan must leave the building; dumping it into an attic or an interior chase rots framing. On a brick building, or a bath with no exterior wall, that may mean a long duct run to the roof, so ask where the duct ends and how its cap is flashed. Outlets in the room all go on ground-fault protection. Permit and district contacts for the city are on our [Cambridge page](/service-areas/cambridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished bathroom work, for reference",
+  "text": "What we can show is a set of Massachusetts bath projects grouped in one gallery, with frameless glass on curbed and curbless showers, two corner units cut on the angle, and a tub enclosure behind a hinged panel. The photos carry no town names, so treat them as a look at finish quality rather than as Cambridge examples."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be swapped for a shower in a rental?",
+   "a": "Yes. Check that the unit keeps the bathing setup the lease and any affordability rules require, and plan the days the room is down."
+  },
+  {
+   "q": "Is a permit needed just to replace tile and fixtures in place?",
+   "a": "New tile over the same layout is outside the building permit. Once a drain shifts, a licensed plumber files for a plumbing permit; relocating a wall brings a building permit too."
+  },
+  {
+   "q": "Who pays if the ceiling below is damaged?",
+   "a": "That should be written into the contract and the condo or lease rules before work starts, along with proof of the contractor's coverage that the association asks for."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003); Massachusetts plumbing and electrical permit rules.",
+ "derived": {}
+}

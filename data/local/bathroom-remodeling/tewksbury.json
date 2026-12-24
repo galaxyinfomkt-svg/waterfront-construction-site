@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "tewksbury",
+ "meta": "Bathroom remodeling in Tewksbury, MA: stripping 1970s fiberglass baths, drains and vents, shower waterproofing, pipes in cold walls, GFCI and permits.",
+ "answer": "Tewksbury bathrooms range from compact 1950s baths to the fiberglass surrounds of the 1970s and 1980s. We redo Tewksbury bathrooms at every scale, from fresh tile in a shower to relocated fixtures; products and the step-by-step order are described under [bath remodels](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a 1970s bath",
+   "paragraphs": [
+    "The 1970s account for 14% of the town's homes. Bathrooms from that decade often have a one-piece fiberglass tub surround or tile glued to plain drywall, a fan ducted into the attic or no fan at all, and a toilet flange sitting on particleboard. Once the surround comes out, look hard at the studs and floor near the tub drain and around the toilet: slow leaks over decades soften particleboard and even the sill plate long before a stain shows downstairs.",
+    "Plumbing from those years is usually copper supply with plastic drains, easier to alter than cast iron, but a fixture added later may have an undersized vent or none. If the shower or vanity moves, the drain's slope and vent tie-in are redesigned, and a Massachusetts-licensed plumber pulls the permit."
+   ]
+  },
+  {
+   "heading": "Waterproofing and air",
+   "paragraphs": [
+    "Tile is not a water barrier. Behind it goes a membrane, either fabric-faced sheets or a coat that is rolled on, over a backer board, lapped into the shower floor and wrapped through every niche. Ask which product is planned and whether the floor will be filled with water and left overnight to prove it before any tile goes down.",
+    "Moist air has to leave the house. The fan should discharge through a dedicated duct to the outside, never into attic space, at an airflow matched to the room. Each outlet in the room has to be protected by a ground-fault device."
+   ]
+  },
+  {
+   "heading": "Pipes in cold outside walls",
+   "paragraphs": [
+    "NOAA's 1991-2020 averages put Tewksbury at about 4 nights a year at or below zero Fahrenheit. A supply line in an outside wall, common where a bath sits on a gable end, can freeze on one of those nights. With the wall open, the remodel is the moment to move the lines to an inside wall or put the insulation on the outdoor side of the pipes.",
+    "Retiling alone needs no building permit; moving a wall does. The [Tewksbury page](/service-areas/tewksbury) covers how permits are filed in town."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bath gallery gathers finished rooms from a handful of Massachusetts jobs, none tied to a published town. In it are tiled showers you walk straight into, a pair of corner showers with angled glass fronts, and a tub enclosure closed by one hinged pane, all without metal frames. What sits under the tile, the membrane and the pan, cannot be seen in any of them."
+ },
+ "faqs": [
+  {
+   "q": "Can tile go over my old fiberglass surround?",
+   "a": "No. The surround comes out so the framing behind it can be inspected and a waterproof backer installed."
+  },
+  {
+   "q": "Why does my bathroom mirror stay fogged?",
+   "a": "The fan is often too small or ducted into the attic. One vented straight outdoors at the right airflow usually solves it."
+  },
+  {
+   "q": "Is a permit needed to move a toilet?",
+   "a": "Yes, a plumbing permit taken out by a Massachusetts-licensed plumber."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS normals 1991-2020; MA plumbing and electrical rules.",
+ "derived": {}
+}

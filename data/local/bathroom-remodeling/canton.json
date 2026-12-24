@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "canton",
+ "meta": "Bathroom remodeling in Canton, MA: 1970s and 1980s baths, drains and venting, waterproofing behind tile, and pipes on cold outside walls.",
+ "answer": "Waterfront Construction rebuilds Canton bathrooms down to the studs or keeps the layout and replaces the finishes. About 12% of the town's homes date from the 1970s and another 12% from the 1980s, and those houses are now on their first or second bathroom, often a fiberglass tub surround, a builder-grade vanity and an exhaust fan blowing its moisture somewhere it should not. The full sequence, demolition through final trim, is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What a 1970s or 1980s bath usually hides",
+   "paragraphs": [
+    "Behind a molded tub surround from that period there may be plain drywall, sometimes soft at the bottom from years of small leaks at the corners. Ceramic tile set directly on drywall, or on a mortar bed with no membrane, shows the same story at the grout lines. The subfloor around the toilet flange deserves a look too, and the estimate should say what happens if part of it is soft.",
+    "The exhaust fan is the other common fault. When the duct ends in the attic space or just stops inside a joist bay, the damp air wets the insulation and feeds mold on the roof sheathing. State code wants that air carried all the way outside through a roof jack or wall hood, and it wants ground-fault protection on each outlet near the sink."
+   ]
+  },
+  {
+   "heading": "Waterproofing, drains and cold walls",
+   "paragraphs": [
+    "A shower that lasts is built as a waterproof box before any tile goes on. That means a cement or foam backer board with a liquid-applied or sheet membrane over it, sealed at every seam, screw and pipe, and a floor that slopes to the drain without dips. Ask each bidder which waterproofing system they plan to use and whether they follow its maker's details at the niche, the bench and the curb.",
+    "Relocating the toilet, the shower or the vanity drain is plumbing work under a licensed plumber's permit. In a small bath, sliding the toilet a few inches can open up room for a larger shower, but the drain has to keep its slope and the vent has to stay connected, which is easier from an unfinished basement than over a finished ceiling.",
+    "Cold matters too. NOAA normals put about 24 days a year at the town centre on which the air never climbs above freezing. Supply lines in an outside wall, common under a window in an older bath, can freeze on those days. A remodel is the time to move them to an interior wall or insulate the cavity on the cold side of the pipe. Town contacts are on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom work in photos",
+  "text": "For bathrooms we have one gallery drawn from several Massachusetts jobs whose towns are not named. In it: walk-in showers finished in tile, a pair of neo-angle glass corners, and a tub combination closed by one hinged glass door. What you see is the final surface; the membrane under the tile, and any Canton address, are not part of it."
+ },
+ "faqs": [
+  {
+   "q": "Can new tile go over the old tile?",
+   "a": "Rarely a good idea in a shower, since you cannot see or fix what is behind it. On a dry wall in sound condition it is sometimes possible."
+  },
+  {
+   "q": "Is a permit needed to relocate the toilet?",
+   "a": "Yes. Relocating any drain is plumbing work, filed by a plumber licensed in Massachusetts."
+  },
+  {
+   "q": "Our fan dumps into the attic. Does that need fixing?",
+   "a": "It does. Code calls for venting outdoors, and with the ceiling open a new duct run is simple."
+  }
+ ],
+ "sources": "ACS year built (B25034); NOAA normals 1991-2020; state plumbing and wiring code.",
+ "derived": {}
+}

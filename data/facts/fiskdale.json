@@ -236,6 +236,14 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "parentTown": "Fiskdale is a village and Census designated place inside the Town of Sturbridge, west of Sturbridge center, with no town government of its own. Building permits, zoning, the Conservation Commission and the Board of Health are Sturbridge's (see the sturbridge entry): Building Department and Zoning Enforcement Office, Center Office Building, 301 Main Street, 2nd floor, Sturbridge.",
+  "parentSource": "https://en.wikipedia.org/wiki/Fiskdale,_Massachusetts ; https://www.sturbridge.gov/inspectional-services (search engine copy, 2026-12-24)",
+  "village": "A mill village: the mill built by Josiah and Henry Fiske on the Quinebaug River, with mill buildings and worker housing along present Route 20, gave the village its name. A Sturbridge Historical Commission inventory places the Fiskdale Upper and Lower mills along Main Street (Route 20) between Bates Hill Road and Holland Road; the main mill building, several outbuildings and the canal have been demolished, and the corridor is now a heavily traveled mixed-use strip. Big Alum Pond, Long Pond and part of East Brimfield Lake lie in Fiskdale.",
+  "villageSource": "https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/stu.pdf ; https://www.sturbridge.gov/sites/g/files/vyhlif12111/f/uploads/fiskdalemillarea.pdf ; https://en.wikipedia.org/wiki/Fiskdale,_Massachusetts (search engine copies, 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "Which Fiskdale streets have town sewer; the inventory date and exact boundary of the mill area; ground snow and wind figures for the village (not in the sheet); any Fiskdale-specific bylaw."
+ },
  "_allowedNumbers": [
   "0",
   "2",
@@ -251,8 +259,10 @@
   "14",
   "16",
   "17",
+  "20",
   "22",
   "23",
+  "24",
   "28",
   "30",
   "34",
@@ -273,6 +283,7 @@
   "144",
   "163",
   "296",
+  "301",
   "330",
   "559",
   "613",
@@ -283,6 +294,8 @@
   "1991",
   "2020",
   "2024",
+  "2026",
+  "12111",
   "25003",
   "25024",
   "25034",

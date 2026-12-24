@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "cambridge",
+ "meta": "Decks in Cambridge, MA on small city lots: frost and footings, 40 psf snow, roof decks over flat roofs, setbacks and wetland review. Free written estimate.",
+ "answer": "Waterfront Construction designs and frames decks in Cambridge, where yards are small, lot lines are close and some outdoor space ends up on a roof instead of the ground. Freezing soil and snow weight drive the structure either way. For decking and railing choices, see our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings in ground that freezes most of the winter",
+   "paragraphs": [
+    "Averaged over 1991 to 2020, NOAA data show Cambridge dropping to freezing or lower on about 109 nights each year, with ordinary years ranging from 84 to 126. About 25 days never climb above freezing, and roughly 2 nights reach zero Fahrenheit.",
+    "Each of those freeze-thaw swings pushes on a post that is not anchored below the frost line. Concrete piers dug to the required depth, poured on undisturbed soil and capped with a galvanized post base hold their line; a deck block on the surface does not. In a tight backyard the digging is often by hand, around old foundations, buried drain lines or the base of a fence, so ask the contractor how each footing location will be checked before the inspector's visit."
+   ]
+  },
+  {
+   "heading": "Snow load, ledgers and decks on flat roofs",
+   "paragraphs": [
+    "State code tables put Cambridge's ground snow load at 40 psf and its flat-roof snow load at 30 psf. A deck below the eaves of a three-story building also catches what slides off the main roof, so joist size and spacing should come from a framing plan, not from copying the old deck.",
+    "A ledger bolted to the house is only as good as the rim it lands on. In older wood-frame buildings that band can be soft behind the paint, and flashing has to lap under the siding above it. Where the rim is doubtful, a self-supporting frame on a second line of piers avoids leaning on it.",
+    "A roof deck over a flat roof is a separate kind of project. The membrane underneath has to stay watertight, the sleepers or pedestals must spread the load without piercing it, and the roof framing below needs a structural check for the added weight of people, furniture and snow. Ask the building department early whether it will want an engineer's letter with the application."
+   ]
+  },
+  {
+   "heading": "Lot lines, wet ground and the permit",
+   "paragraphs": [
+    "A deck fastened to the building is permitted work, and on a small Cambridge lot the zoning setback from the side and rear lines is often the first limit on size. The city centre lies only about 22 feet above sea level, and on a parcel within 100 feet of a pond, brook or other wetland the Conservation Commission may review the work before any digging starts. Permit and contact details are on our [Cambridge page](/service-areas/cambridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built, in photos",
+  "text": "The deck we have photographed in most detail wraps an above-ground pool in Salem, NH, about 29 miles north: a treated frame, gray decking edged with a contrasting border board, white posts and rails with black spindles, and steps at both ends. That yard is open and level, nothing like a narrow Cambridge lot or a rooftop."
+ },
+ "faqs": [
+  {
+   "q": "Can a new deck go on the back of a triple-decker's porch stack?",
+   "a": "Porches on multi-unit buildings can serve as a way out, so changes may fall under exit and fire rules. Raise it with the building official before designing."
+  },
+  {
+   "q": "Composite or treated lumber on a shaded city lot?",
+   "a": "Shade and close walls keep boards damp longer. Capped composite resists that mildew better; treated lumber costs less up front but needs cleaning and sealing more often."
+  },
+  {
+   "q": "How close to the property line can a deck go?",
+   "a": "That is set by the zoning district, not the building code. Ask the city for the setbacks on your parcel before any drawing is finished."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; 780 CMR 10th ed. Table 301.2(2); USGS elevation; 310 CMR 10.02.",
+ "derived": {}
+}

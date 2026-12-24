@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "canton",
+ "meta": "Decks in Canton, MA: footings for 123 frost nights a year, a 40 psf ground snow figure, ledger flashing and Conservation Commission review.",
+ "answer": "Waterfront Construction designs and builds decks for Canton yards. NOAA's 1991-2020 normals give the town centre about 123 nights a year with frost, so the part of a deck nobody sees, its footings, decides how straight it stays. Framing lumber, boards and railings are compared on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings that stay put",
+   "paragraphs": [
+    "The count of frost nights runs from 102 in a mild year to 141 in a hard one. Each freeze pulls water in the soil into ice lenses that lift whatever sits on them, and a shallow pier rises a little every winter until a stair stringer cracks or the beam tilts away from the house. The code answer is a footing whose bottom sits below the local frost depth, on undisturbed soil, wide enough to spread the load.",
+    "Ask how each footing will be formed. A poured concrete pier in a tube over a wider base, or a helical pile driven to a tested resistance, both qualify. Precast deck blocks set on the surface do not belong under a deck attached to a house, because the house never heaves and the deck will.",
+    "Where an old deck is being rebuilt, have the existing piers dug out at one corner. If they stop a foot or so down, reusing them saves nothing in the long run."
+   ]
+  },
+  {
+   "heading": "Snow on the frame and the ledger",
+   "paragraphs": [
+    "Canton's ground snow load in the state code is 40 pounds per square foot. That figure sizes the joists and beam, and drifting makes it worse below a roof valley or a high wall where snow slides off and piles. The plan should show joist size, spacing and span, and where the beam bears.",
+    "The ledger board bolted to the rim of the house is the connection that matters most for safety. It should be fastened with through-bolts or structural screws on a printed pattern, never with nails, and covered with a metal or membrane flashing that runs up behind the siding. If the house has vinyl, the panels come off along that line so the flashing can lap correctly."
+   ]
+  },
+  {
+   "heading": "Wet ground and the permit",
+   "paragraphs": [
+    "Any attached deck needs a building permit. If a brook, pond or marshy edge lies within 100 feet of the work, the Conservation Commission may have to review it first under the state wetlands regulation, and its timeline can run longer than the building review. Canton's commission is listed at Memorial Hall, 801 Washington Street, the same building as the Building Department; more on the town offices is on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built, in photos",
+  "text": "Our photographed deck is around an above-ground pool in Salem, NH, about 44 miles north of Canton and outside Massachusetts: a pressure-treated frame, gray boards with a picture-frame border, white railings with black balusters and two sets of stairs. It shows framing and finish; it does not document a Canton footing or a wetland filing."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my old deck frame and only replace the boards?",
+   "a": "Only if the ledger fastening, flashing, joists and footings check out. Boards are the easy part; the structure under them is what fails."
+  },
+  {
+   "q": "Do I need the Conservation Commission for a deck near a stream?",
+   "a": "Possibly. Within 100 feet of a wetland, its review can be required before the building permit is any use."
+  },
+  {
+   "q": "Is a freestanding deck simpler?",
+   "a": "It drops the ledger detail, but it still needs frost-proof footings and, in most cases, a permit."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020; 780 CMR 10th ed. Table 301.2(2); 310 CMR 10.02; Canton permitting guide, read 2026-12-24.",
+ "derived": {}
+}

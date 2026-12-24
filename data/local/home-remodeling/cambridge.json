@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "cambridge",
+ "meta": "Whole-home and layout remodels in Cambridge, MA: condos in large buildings, shared walls, structure, basements near sea level and permits. Free estimate.",
+ "answer": "Waterfront Construction remodels homes in Cambridge, where the space being changed is usually one unit inside a larger building. Moving walls there means working around shared structure, shared pipes and an association's rules, not only a floor plan. What a remodel covers in general is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling one unit in a bigger building",
+   "paragraphs": [
+    "More than half of the city's housing, 29,910 units, is in buildings with five or more homes, against 5,416 detached houses. A remodel in a condo or co-op starts with the master deed and the association's alteration rules: which walls are the owner's, which are common elements, and what paperwork, hours and notice the board requires.",
+    "Party walls between units usually carry fire separation and sound insulation, and often the floor joists too. Those walls stay. Partitions inside the unit can often move, but in older buildings a wall that looks like a partition may be holding up the floor above. Ask for it to be checked from the basement or an opened ceiling, and for a beam size from an engineer if it comes out.",
+    "Mechanical lines are the other constraint. Radiator risers, gas lines and drain stacks run through every floor, and moving them affects the neighbors above and below. Plan the new layout around them unless the association agrees to a building-wide change."
+   ]
+  },
+  {
+   "heading": "Converting and combining units",
+   "paragraphs": [
+    "Two- and three-family houses are sometimes turned back into one home, or a large unit is split into two. Either change goes beyond a remodel permit: zoning, the number of units allowed, fire separation and exits all come into it. Settle the zoning answer before paying for design."
+   ]
+  },
+  {
+   "heading": "Basements near sea level",
+   "paragraphs": [
+    "Cambridge sits about 22 feet above sea level and roughly 8 miles from open coast. Low basements in the city can take on water during heavy rain or a high water table, so finishing one starts with drainage: a perimeter drain, a sump with a backup, and a vapor barrier under any new floor. Avoid organic materials like wood studs against foundation walls that have shown damp.",
+    "A new bedroom in a basement needs an emergency escape opening of code size, and in a building with tenants above it also needs proper fire separation from the units overhead. Layout changes need a building permit, and new plumbing, gas or wiring needs permits from licensed trades. Permit and district contacts are on our [Cambridge page](/service-areas/cambridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a condo owner remove an interior wall?",
+   "a": "If the master deed makes it part of the unit and it carries no structure, usually yes with a permit. The association still wants plans first."
+  },
+  {
+   "q": "Is the lead rule different for a whole remodel?",
+   "a": "Partial demolition of painted surfaces in a pre-1978 building falls under the state's lead-safe rules, so the whole job plan should include them."
+  },
+  {
+   "q": "Do I need a Historical Commission review for an interior remodel?",
+   "a": "Interior work is generally outside its review, though in a district or on a landmark staff may still issue a non-applicability certificate before the permit."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); USGS elevation; IRC R310; 454 CMR 22.00; Cambridge Historical Commission site, 2026-12-24.",
+ "derived": {}
+}

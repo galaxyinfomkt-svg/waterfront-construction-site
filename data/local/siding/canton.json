@@ -1,0 +1,44 @@
+{
+ "service": "siding",
+ "town": "canton",
+ "meta": "Siding in Canton, MA: a 122 mph design wind, walls 13 miles from the coast, and sheathing that changes with each decade of house. Free written estimate.",
+ "answer": "Waterfront Construction re-sides and repairs exterior walls on Canton houses. The town sits about 13 miles inland from the coast, and the state code assigns it a design wind speed of 122 mph, so the way cladding is fastened matters more here than on a job farther west. Material choices in general are compared on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Wind pressure near the shore",
+   "paragraphs": [
+    "Table 301.2(2) of the Massachusetts residential code, 780 CMR, puts Canton at 122 mph. Siding rarely blows off in the middle of a wall. It lets go at the edges: outside corners, the rake of a gable, and the last course tucked under the soffit, where gusts pull outward instead of pressing in. When you compare bids, have each contractor name the exact product and the wind rating its manufacturer publishes, and check that the rating clears the town's figure.",
+    "Vinyl stands up to that when it is hung the way its installation guide prints it: nails centred in the slots, left slightly proud so the panel can move with temperature, at the stated spacing, with every lock engaged. Fiber cement and engineered wood lap behave differently. They are rigid, and their weak points are nails overdriven through the face, too few fasteners per stud, and butt joints left without a flashing strip behind them.",
+    "Rain arrives sideways in a coastal storm. NOAA's normals for the town centre, which sits about 115 feet above sea level, show around 51 inches of precipitation a year. The layer that keeps that water out is the housewrap and its laps, the head flashing over each window, and a kick-out flashing wherever a roof edge dies into a wall. A quote that only prices boards has skipped the part that fails first."
+   ]
+  },
+  {
+   "heading": "What the old siding is hiding",
+   "paragraphs": [
+    "Canton grew evenly rather than in one rush, and that is the useful fact for a re-side. Behind aluminum or vinyl on a postwar house there may be board sheathing and the original cedar shingles. Houses from the 1970s and 1980s may have fiberboard or plywood under the vinyl, and the newer ones carry OSB. Fiberboard is the one to watch: once wet it crumbles and stops holding nails, so the estimate should carry a per-sheet price for replacing soft sections found during tear-off.",
+    "On any house older than 1978 with painted siding or trim, removing more than 20 square feet of it outside puts the work under the state's lead-safe rules. Ask how the old material comes down and where the debris goes. Massachusetts requires a building permit to re-side; the Canton office is listed on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding we have photographed",
+  "text": "The siding in our case studies is on a Lynnfield project, about 27 miles north of Canton: a two-story addition and the main house wrapped, fitted with new windows and finished in white siding. It shows the wrap, trim and window sequence on a whole wall. It is not a Canton house, and it does not document a wind-rated fastening detail."
+ },
+ "faqs": [
+  {
+   "q": "Is vinyl strong enough for a 122 mph wind zone?",
+   "a": "It can be, if the specific panel's published rating meets that figure and the crew follows the maker's nailing schedule. Ask to see the installation guide for the product being bid."
+  },
+  {
+   "q": "Can new siding go over my old aluminum?",
+   "a": "Over a flat, dry wall it sometimes can, but a tear-off is the only way to see the sheathing and fix the flashing around windows and doors."
+  },
+  {
+   "q": "Does re-siding need a permit in Canton?",
+   "a": "Yes. State rules require a building permit for re-siding, and the inspector looks at the work before it is signed off."
+  }
+ ],
+ "sources": "780 CMR 10th ed. Table 301.2(2); NOAA RCC-ACIS 1991-2020; USGS elevation; 454 CMR 22.00.",
+ "derived": {}
+}

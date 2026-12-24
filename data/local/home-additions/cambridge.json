@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "cambridge",
+ "meta": "Home additions in Cambridge, MA: tight zoning, the specialized energy code, demolition review, snow load and matching an old frame. Free written estimate.",
+ "answer": "Waterfront Construction plans and builds additions in Cambridge, where adding floor area runs into zoning limits, the state's strictest energy code and, for older buildings, the city's demolition review. Settling those three early decides what can be built. The general steps of an addition are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning first, design second",
+   "paragraphs": [
+    "Every addition needs a building permit and has to meet the zoning for its lot: setbacks, height and how much floor area the parcel allows. On small Cambridge lots that is often the tightest limit, and an addition that fails it needs relief from the zoning board, which adds a public hearing before any permit. Order a certified plot plan from a surveyor before any design work.",
+    "From February 2, 2025, Massachusetts lets an owner in a single-family zone build one accessory apartment without a special permit, capped at 900 square feet or half the size of the principal dwelling, whichever is less. In a city where single-family houses are about 10% of the housing, check which zone the parcel is actually in before counting on that rule. Septic review under Title 5 matters only where a house is not on sewer, so verify the parcel's connection with the city before adding bedrooms."
+   ]
+  },
+  {
+   "heading": "Demolition review and opening an old wall",
+   "paragraphs": [
+    "Cambridge's demolition ordinance covers every building over 50 years old in the city, and the Historical Commission can delay demolition of a significant one by up to twelve months. A plan that takes down a rear ell, a porch or a large part of the back wall to make room may raise that question. The city's page speaks of total or substantial destruction and does not say how partial work is treated, so ask the commission about the specific plan before the design is final.",
+    "Where a new section ties into an old balloon frame, check the sill, the floor heights and whether the old walls have fire blocking. Floors seldom line up exactly, and a step or a ramp at the joint is better planned than discovered."
+   ]
+  },
+  {
+   "heading": "Specialized energy code and snow on a new roof",
+   "paragraphs": [
+    "Cambridge adopted the state's stretch energy code in 2010 and moved to the specialized code on July 1, 2023. Any square footage added now has to comply with it, which reaches into wall and roof insulation, airtightness testing and the heating system chosen for the new rooms. The permit drawings should name how the addition complies, often through an energy model.",
+    "State tables give the city a ground snow load of 40 psf and a flat-roof figure of 30 psf. Where a low roof meets a taller wall, wind piles snow into a drift along that joint, so the rafters there should be sized for drift rather than the flat number alone. Permit and commission contacts are on our [Cambridge page](/service-areas/cambridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed while framing",
+  "text": "Our Lynnfield footage, shot in winter about 12 miles north of Cambridge, follows a new wing going up over a gray-sided ground floor: green ZIP System sheathing on the walls and rafters being set overhead. Use it to judge framing and sheathing work; it involves no city zoning hearing or historic review."
+ },
+ "faqs": [
+  {
+   "q": "Is building up a better option than building out?",
+   "a": "On a narrow lot it may be the only option, though height caps and allowed floor area still govern, and an engineer has to confirm the old foundation and walls can carry another story."
+  },
+  {
+   "q": "Do I need an architect for an addition?",
+   "a": "Expect the permit application to need drawings; ask the building department what it requires and the builder whether design is included or separate."
+  },
+  {
+   "q": "Will heat pumps be required in a new addition?",
+   "a": "The specialized code shapes the heating choice for new space. The designer's compliance path will say what the addition needs."
+  }
+ ],
+ "sources": "Cambridge Historical Commission demolition review page, read 2026-12-24; Mass. DOER energy code list; 780 CMR 10th ed. Table 301.2(2); Census ACS (B25024).",
+ "derived": {}
+}

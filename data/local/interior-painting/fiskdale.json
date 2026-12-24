@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "fiskdale",
+ "meta": "Interior painting in Fiskdale, MA homes and rental units: wall and trim prep, lead rules room by room in older houses, and painting between tenants.",
+ "answer": "Renters live in 30% of Fiskdale's occupied homes, so a good share of interior painting in the village happens between tenants or around them. Waterfront Construction paints walls, ceilings and trim inside village homes and apartments, with prep doing most of the work. Paint sheens and the steps of a repaint are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Turnover and occupied units",
+   "paragraphs": [
+    "An empty unit between leases is the easiest room to paint well: no furniture, full access to baseboards and closets, and time for coats to cure. If the turnover window is short, ask which rooms come first and whether a low-odor paint will let the next tenant move in soon after.",
+    "In an occupied apartment the plan changes. Furniture moves to the middle of the room and gets covered, work goes room by room, and the tenant should know each day which space is closed. In a two-family building, of which the village has 78, a landlord may want both units done in one visit to save on setup."
+   ]
+  },
+  {
+   "heading": "Lead, measured room by room",
+   "paragraphs": [
+    "Houses built before 1978 can have lead under newer coats, especially on window trim, doors and baseboards that have been repainted many times. Under Massachusetts rules, paid work that disturbs more than 6 square feet of painted surface in one room must follow lead-safe practice. Scraping a couple of window sills may stay under it; stripping a room of trim will not.",
+    "For a rental, that matters twice. Landlords have their own duties under state lead law when children under six live in the unit, and paperwork from lead-safe work is worth keeping."
+   ]
+  },
+  {
+   "heading": "Prep, sheen and the finish",
+   "paragraphs": [
+    "Most of the job is preparation: patching nail holes and cracks, sanding glossy trim so new paint grips, caulking gaps where trim meets the wall and priming stains so they do not bleed through. Water stains and smoke need a stain-blocking primer, not another coat of wall paint.",
+    "Flat or matte hides wall flaws and suits ceilings; eggshell and satin clean easier in halls and kitchens; semi-gloss is for trim and doors. Before the first coat, agree on how nail pops in drywall and hairline cracks at ceiling corners will be handled, since those return if only filled and painted. Painting needs no building permit. For more on the village and its housing, see our [Fiskdale page](/service-areas/fiskdale)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my trim has lead paint?",
+   "a": "A certified inspector or risk assessor can test it. If the house predates 1978, assume it might until tested."
+  },
+  {
+   "q": "Do I need to move out while rooms are painted?",
+   "a": "Not usually. Rooms are done one at a time, and modern low-odor paints let you use them again soon after."
+  },
+  {
+   "q": "Should ceilings be the same white as trim?",
+   "a": "Not necessarily. A flat ceiling white hides flaws better than a glossy trim paint."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Fiskdale CDP, B25003 and B25024; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

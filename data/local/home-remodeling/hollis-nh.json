@@ -1,0 +1,43 @@
+{
+ "service": "home-remodeling",
+ "town": "hollis-nh",
+ "meta": "Home remodeling in Hollis, NH: removing bearing walls, engineered framing in 1990s houses, basements and egress, and work in two-family buildings.",
+ "answer": "Waterfront Construction handles layout changes and whole-house remodels in Hollis, NH, including opened-up floor plans, finished basements and updates to the town's handful of two-family and multi-unit buildings. In this kind of project the framing and the permits get settled before any finish is picked; the general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a floor plan",
+   "paragraphs": [
+    "The first question about any wall slated for removal is whether it is structural. In a two-story colonial, the partition running down the middle of the house frequently supports the upstairs floor, and taking it out means a new beam, posts that bring the load down to proper footings, and a size calculated rather than guessed. Ductwork, plumbing vents and electrical runs hidden in that partition must be rerouted, often through the basement ceiling. Ask that the permit set show the beam, where its ends bear, and how the floor above is shored while the old wall is out.",
+    "Homes from the 1990s make up 18% of Hollis's stock in the Census count. Houses of that era often rely on I-joists and roof trusses, and those members cannot be cut, notched or drilled the way solid lumber sometimes can; any alteration needs the manufacturer's published detail or a stamped repair from an engineer."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Turning a basement into living space starts with water control: grading that falls away from the foundation, gutters that discharge well clear of it, and a slab that stays dry through a wet spring before framing begins. Rigid foam glued to the concrete holds up better than fiberglass batts behind a plastic sheet, which traps condensation against the wall. A sleeping room below grade must have an emergency escape opening under IRC R310, meaning a window or door a person can climb out of, and the boiler or furnace area has to keep its combustion air and service clearances once walls enclose it."
+   ]
+  },
+  {
+   "heading": "Two-family and small multi-unit buildings",
+   "paragraphs": [
+    "Single-family houses dominate Hollis, yet the Census still records 142 homes in two-unit buildings, 41 in three- and four-unit buildings and 53 in larger ones. Rework between dwellings raises fire-rated separation, separate meters and shutoffs, and sound control between floors, and in Hollis each trade (electrical, plumbing, mechanical) files its own permit. The office and its hours are on our [Hollis page](/service-areas/hollis-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Look at what sits on it: joists that end or splice over the wall, a wall stacked directly above, or a beam or girder below it in the basement. A contractor or engineer should confirm before anything is cut."
+  },
+  {
+   "q": "Should the electrical panel be upgraded during a big remodel?",
+   "a": "If the existing panel is full or undersized for added circuits, the remodel is the cheapest time to do it, while walls are open. An electrician can run a load calculation."
+  },
+  {
+   "q": "Is a half bath worth adding?",
+   "a": "Where a drain and vent can reach the spot, a half bath near the living space is a practical gain; space under the stairs or in a closet sometimes fits."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25024); IRC R310; Hollis Building Dept. permit forms, search-engine copy read 2026-12-24."
+}

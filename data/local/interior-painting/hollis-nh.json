@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "hollis-nh",
+ "meta": "Interior painting in Hollis, NH: working room by room in occupied homes, soot from wood heat, lead in old trim, and textured ceilings to test first.",
+ "answer": "Waterfront Construction paints interiors in Hollis, NH: walls, ceilings, trim, doors and stairways. Nearly every home in town is lived in by its owner, so interior work usually goes on around a household, and the plan has to allow for that. What an interior job includes is listed on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting around the people who live there",
+   "paragraphs": [
+    "The Census finds 92% of Hollis homes occupied by their owners and 8% rented. In an occupied house the work moves room by room: furniture pulled to the middle and covered, floors protected with taped paper, cover plates off, and each room handed back before the next one opens. Ask how the work area will be closed off from the rest of the house and what happens with closet contents.",
+    "A rental has its own rhythm. Painting between tenants allows the full scope, ceilings included, while a unit with a tenant in place needs notice and a schedule built around them.",
+    "Ask, too, which rooms will be done first. Bedrooms finished early in the week give a household its sleeping space back, and the kitchen and stairway, used all day, are easier left for a stretch when the family can work around them."
+   ]
+  },
+  {
+   "heading": "Wood heat and stained ceilings",
+   "paragraphs": [
+    "Wood is the main heat source in 122 Hollis homes, about 4% of the total. Soot and creosote film on walls and ceilings bleed through latex unless the surface is washed with a degreaser and sealed with a stain-blocking primer. The same treatment applies to water marks left by an old ice dam and to smoke-yellowed ceilings."
+   ]
+  },
+  {
+   "heading": "Prep on older trim and ceilings",
+   "paragraphs": [
+    "In a house from before 1978, sanding old enamel trim can release lead dust. Test first; if lead is found, wet sanding, plastic sealed to the floor and HEPA cleanup belong in the scope for that room. Trim coated in oil-based paint decades ago also needs a bonding primer before latex will grip, and a cotton swab with rubbing alcohol tells the two apart.",
+    "Patching comes before color: nail pops screwed tight and spotted, cracks at drywall seams taped instead of filled with caulk, and every repair spot-primed so the finish coat does not flash dull over it.",
+    "Textured spray ceilings from the 1970s and 1980s may contain asbestos and should be tested before anyone scrapes them. The town's housing figures are summarized on our [Hollis page](/service-areas/hollis-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat or eggshell on the walls?",
+   "a": "Flat hides wall flaws and suits ceilings; eggshell or satin cleans better in halls and children's rooms. Trim and doors take semi-gloss."
+  },
+  {
+   "q": "Do the rooms have to be emptied?",
+   "a": "No. Small items, wall hangings and breakables should come out; heavy furniture can be moved to the middle and covered."
+  },
+  {
+   "q": "Which colors hide wear in a busy hallway?",
+   "a": "Mid-tone colors in a washable finish show fewer scuffs than bright white or very deep shades."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003, B25040)."
+}

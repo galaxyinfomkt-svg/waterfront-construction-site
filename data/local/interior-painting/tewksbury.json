@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "tewksbury",
+ "meta": "Interior painting in Tewksbury, MA: walls, ceilings and trim in lived-in homes and rentals, old plaster and oil paint, and lead rules room by room.",
+ "answer": "In Tewksbury 85% of homes are lived in by their owners, so most interior painting happens around a household that stays put. Waterfront Construction handles the walls, ceilings and woodwork inside Tewksbury houses and rented apartments; coatings and surface prep are detailed under [painting interiors](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting around the people who live there",
+   "paragraphs": [
+    "With the family at home, the crew should work through the house a room at a time. Furniture goes to the middle under covers, floors get taped paper or canvas, and each room is finished before the next is opened, so bedrooms are usable at night. Ask whether the estimate counts closets, ceilings and doors, and how many coats a color change assumes; a dark color over white usually needs a tinted primer first.",
+    "The remaining 15% of homes are rented. For a landlord the useful questions are timing between tenants, a washable finish in kitchens and halls, and a written record of colors and sheens so later touch-ups match."
+   ]
+  },
+  {
+   "heading": "Old plaster and old paint",
+   "paragraphs": [
+    "Around 6% of the town's homes predate 1940 and 3% come from the 1940s. Many of those have plaster walls with oil paint under later latex. Where latex peels off old oil gloss, it needs scraping, a bonding primer and patching, not one more coat. Fine cracks in plaster get widened slightly, bridged with mesh tape and skimmed; loose plaster is screwed back to the lath with plaster washers before anything is painted.",
+    "If the house dates from before 1978, state lead-safe practice (454 CMR 22.00) kicks in when hired work breaks up over 6 square feet of old paint within one room. Window stools, door jambs and stair parts are where lead paint tends to survive. Ask whether the estimate treats rooms with original trim as lead-safe work."
+   ]
+  },
+  {
+   "heading": "Drywall, ceilings and trim",
+   "paragraphs": [
+    "Drywall in newer houses shows its own faults: nail pops, and taped seams that crack where walls meet ceilings. Those are reset, taped and sanded before priming. A water mark on a ceiling bleeds through latex unless it is sealed first with a shellac or oil-based spot primer. Trim and doors take a harder enamel than walls so they stand up to hands and vacuums. Kitchens and baths do better with a satin or semi-gloss that can be wiped, while a flat finish hides the waves in older ceilings. Caulk goes into the gaps between trim and wall before the last coat, never after.",
+    "The state code asks for no permit to paint. For work that does require one, the [Tewksbury page](/service-areas/tewksbury) explains the town's process."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we need to move out while the rooms are painted?",
+   "a": "No. Closing off one space at a time until it has dried lets daily life go on around the work."
+  },
+  {
+   "q": "What if my trim has lead paint?",
+   "a": "Above the state threshold, the work is done with containment, careful scraping and a checked cleanup before the room is used again."
+  },
+  {
+   "q": "Do ceilings need primer?",
+   "a": "Stained or patched spots do, and a ceiling changing color benefits from one full coat of primer."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

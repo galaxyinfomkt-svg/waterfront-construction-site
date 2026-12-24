@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "cambridge",
+ "meta": "Exterior painting on Cambridge, MA Greek Revival, Queen Anne and Second Empire houses: prep, lead-safe rules and Historical Commission questions.",
+ "answer": "Waterfront Construction paints the exteriors of wood houses in Cambridge, a city whose recorded buildings span Greek Revival, Italianate, Second Empire, Queen Anne and Colonial Revival. Each style has its own trouble spots for prep. How the service works overall is on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Five recorded styles, five sets of weak points",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory for Cambridge lists 257 Colonial Revival buildings, 152 Greek Revival, 123 Queen Anne, 122 Second Empire and 99 Italianate, plus 56 row houses.",
+    "Greek Revival houses carry wide flat corner boards, deep frieze boards and pilasters, where paint peels in long sheets once water gets behind it. Italianate fronts add brackets under the eaves, and the end grain of each bracket drinks water, so it needs priming on every cut face. On Second Empire houses the mansard roof brings dormers with curved trim surrounded by slate or shingles, which calls for careful masking and some ladder work on the roof itself.",
+    "Queen Anne houses are the most labor in prep: fish-scale shingles, turned porch posts, spindles and layered trim colors. A quote that treats them like plain clapboard will be short. Ask for prep described per element, porch, gable, cornice, body, so the scope can be checked line by line."
+   ]
+  },
+  {
+   "heading": "Lead, weather and the right drying window",
+   "paragraphs": [
+    "Paint on a pre-1978 house can hold lead somewhere under the top coats. When scraping or sanding outside will disturb more than 20 square feet, state lead-safe rules govern the work: sheeting on the ground below, wet scraping, a ban on torches and dry power sanding, and a defined cleanup. Close neighbors and shared driveways make containment more important here.",
+    "Cambridge gets about 48 inches of precipitation in an average year. Bare wood must be dry before primer goes on, and the paint maker's minimum temperature applies at night as well as during the work, which narrows the calendar at both ends of the season."
+   ]
+  },
+  {
+   "heading": "Colour and the Historical Commission",
+   "paragraphs": [
+    "The state building code requires no permit to repaint. Inside one of the city's historic or conservation districts, though, check with the Historical Commission before choosing new colours; our research did not settle which districts look at colour choices, and the commission publishes guidance on historic paint schemes. Keeping the existing scheme is the kind of matching work that usually needs only a quick staff sign-off. Commission contacts are on our [Cambridge page](/service-areas/cambridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How many colours does a Queen Anne usually take?",
+   "a": "There is no rule, but body, trim and an accent are common, and the shingle gables may differ from the clapboard below. More colours mean more cutting in, which should show on the estimate."
+  },
+  {
+   "q": "Can the porches be painted in a separate season from the body?",
+   "a": "Yes, and on a building with stacked porches it can spread the cost. Buy the trim colour for the whole job at once so later coats match, and expect separate staging each time."
+  },
+  {
+   "q": "Can you paint the slate on a mansard?",
+   "a": "Slate is not painted. The work on a mansard is the dormer trim, the cornice and any wood shingles, done around the slate."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA PRISM normals 1991-2020; 454 CMR 22.00; Cambridge Historical Commission site, read 2026-12-24.",
+ "derived": {}
+}

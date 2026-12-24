@@ -1,0 +1,47 @@
+{
+ "service": "decks",
+ "town": "mansfield",
+ "meta": "Deck building in Mansfield, MA: 130 frost nights a year, footings below the frost line, ledger flashing and wetland review near streams and ponds.",
+ "answer": "A deck in Mansfield stands or falls on what holds it up: footings deep enough for a winter with about 130 frost nights, and a ledger that keeps water out of the house. Decking and rail materials are weighed on our [decks page](/services/decks); this page covers what the ground and the permits here change.",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals give Mansfield's town centre about 130 nights a year at or below freezing, from 112 in a mild winter to 144 in a hard one, and around 3 nights at zero Fahrenheit or colder. Each thaw and refreeze pushes up on anything sitting in the frozen layer. Depth is the defence. Each concrete pier should reach past the frost depth the code sets and rest on native soil nobody has dug, with a base sized for the weight its post brings down.",
+    "Two shortcuts give trouble in this ground. Precast blocks resting on the surface shift each winter, and a tube pier with straight slick sides can be grabbed by frozen soil and jacked upward; a bell-shaped footing at the bottom anchors it. The inspector looks at the open holes before concrete, so the schedule needs room for that visit."
+   ]
+  },
+  {
+   "heading": "Ledger and load path",
+   "paragraphs": [
+    "Where the deck hangs on the house, the ledger carries roughly half of it. It needs through-bolts or structural screws into a solid rim joist, never nails by themselves, with a metal or membrane flashing slipped behind the cladding and folded over the top edge of the board. Posts of 6 by 6 inches, beams that sit in post caps rather than on side bolts, and hangers rated for treated lumber finish the load path. A freestanding deck skips the ledger with an extra beam and row of piers near the house."
+   ]
+  },
+  {
+   "heading": "Wetlands and the lot",
+   "paragraphs": [
+    "Mansfield's 5,583 detached houses sit on every kind of lot, and the ones that back onto a stream, pond or wet woods carry an extra step. If any part of the work falls inside the 100-foot buffer around a wetland, expect the Conservation Commission to look at it under 310 CMR 10.02 before the building permit moves, and its conditions can shift the stair landing or the pier layout. Settle that before ordering lumber. The building permit office is on our [Mansfield page](/service-areas/mansfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "The most complete deck in our records wraps an above-ground pool in Salem, NH, some 52 miles north of Mansfield. Its photos show treated lumber framing, gray boards edged by a perimeter border, white railing posts and caps with black spindles, and two runs of steps, one down from the house and one up from the lawn. Nothing in that record was built in Mansfield."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated boards?",
+   "a": "Capped composite asks for a yearly wash and little else. Treated pine is the cheaper start and wants a repellent or stain every few seasons. Seeing both priced on one estimate makes the choice concrete."
+  },
+  {
+   "q": "Can I reuse the old frame under new boards?",
+   "a": "Sometimes. Probe the joist tops and the ledger for soft wood and check how it is fastened to the house first; fresh decking laid on a failing frame only covers the trouble."
+  },
+  {
+   "q": "Does every deck need a permit?",
+   "a": "Any deck attached to the house does in Massachusetts. For a low freestanding platform, ask the Building Department."
+  }
+ ],
+ "sources": "Frost and cold nights: NOAA RCC-ACIS, PRISM grid, 1991-2020. Wetlands: 310 CMR 10.02. Detached homes: Census B25024."
+}

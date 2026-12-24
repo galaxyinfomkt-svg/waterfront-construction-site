@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hollis-nh",
+ "meta": "Bathroom remodeling in Hollis, NH: what a pre-1980 bath hides, shower waterproofing, moving drains under a plumbing permit, and small-bath layouts.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Hollis, NH. Roughly half the town's houses date from before 1980, so a good number still carry their first tub surround, a fiberglass insert or an undersized fan. Fixtures, tile and glass are discussed on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind a pre-1980 bath",
+   "paragraphs": [
+    "By the Census count, 52% of Hollis homes were built before 1980. A bath of that age may have tile set on drywall or plaster with no waterproof backer, a toilet flange sunk below the finished floor, and a fan that dumps into the attic rather than through the roof. Each one is a moisture problem sitting behind the finish, and none of them shows until the old surround is torn out.",
+    "The estimate should say what happens if the subfloor under the tub is rotted: how much replacement is included and how anything beyond it is priced."
+   ]
+  },
+  {
+   "heading": "Waterproofing and drains",
+   "paragraphs": [
+    "Tile is not waterproof, and neither is grout. A shower that stays dry inside the wall has a single continuous membrane, sheet or brushed-on, over cement backer or foam panels, tied into a bonding-flange drain, with the mortar bed pitched toward that drain. If you want a zero-threshold entry, the joists under the shower area have to be dropped or a trench drain designed in before demolition, not improvised once the floor is open.",
+    "Shifting the toilet, tub or sink to a new spot means cutting into the floor, and Hollis requires a plumbing permit for that on top of any building permit. Each new fixture also needs a vent; a drain without one gurgles and siphons its trap dry. The exhaust fan belongs on its own duct to the outside, switched by a timer or humidity sensor, and outlets beside the sink need ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Gaining room without moving walls",
+   "paragraphs": [
+    "Where the footprint is tight, a door that slides into the wall, a vanity hung off the studs so the floor shows beneath it, a single fixed glass screen instead of a curtain, and shampoo shelves built into the wall cavity all free up space. Once a wall does have to move, framing and a building permit join the job. The town's permit office is listed on our [Hollis page](/service-areas/hollis-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished showers in our photos",
+  "text": "The bathroom photos we publish were taken on several Massachusetts jobs whose towns are not named: walk-in showers finished in tile, a pair of corner units with neo-angle glass, and a tub with a single hinged glass door. They record the finished surfaces only, not the waterproofing beneath."
+ },
+ "faqs": [
+  {
+   "q": "Should I keep a bathtub?",
+   "a": "If the house has only one tub, removing it can matter to families with small children and to some buyers later. Converting a second tub to a shower is the easier call."
+  },
+  {
+   "q": "Is tiling over existing tile a shortcut worth taking?",
+   "a": "Rarely. On a dry, flat floor it can work, but inside a shower the old wall may already be wet behind the tile, and only removal shows it."
+  },
+  {
+   "q": "Why does the ceiling keep growing mildew?",
+   "a": "Usually the fan is too small, not ducted outdoors, or switched off too soon. A properly vented fan on a timer, plus a bath-rated paint, solves most cases."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); Hollis Building Dept. permit forms, search-engine copy read 2026-12-24."
+}

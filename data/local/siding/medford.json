@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "medford",
+ "meta": "Siding in Medford, MA: two-families and three-deckers, what comes off an old wall, 119 mph design wind near the coast. Free written estimate.",
+ "answer": "Waterfront Construction re-sides houses in Medford, where a big share of the walls belong to two-family and three- or four-unit buildings rather than single houses. That changes the staging, the order of work and who has to agree on a colour. Materials are compared on our [siding page](/services/siding); permits and districts are on the [Medford page](/service-areas/medford).",
+ "sections": [
+  {
+   "heading": "Tall walls and shared buildings",
+   "paragraphs": [
+    "Census tables put 6,929 Medford homes in two-unit buildings and 1,832 in buildings of three or four units, about 8,761 together. Many of those are two-and-a-half or three stories to the eave, with stacked porches on the front or rear and a narrow driveway on one side. Ladders do not reach that safely, so the wall gets pump jacks or pipe staging, and the gap to the next house decides which one fits.",
+    "Before signing, ask how the side facing the neighbor will be reached and whether permission to stand staging on their lot is needed. A plan that skips this question tends to stall on day one.",
+    "When the building is a condominium, the exterior is usually a common element. The trustees choose the profile and colour, and the whole building should be bought from one production run so a wall finished later still matches."
+   ]
+  },
+  {
+   "heading": "What is under the old cladding",
+   "paragraphs": [
+    "The state inventory lists 81 Medford buildings as altered beyond recognition, and covering the original wall is one of the usual ways that happens. Tear-off on an older house can uncover asbestos-cement shingles, aluminum or vinyl over the first clapboards, and trim boards cut back to make room. Asbestos-cement shingles have their own removal and disposal requirements and should appear on the estimate as a separate line; painted clapboard on a house from before 1978 falls under the lead rule once more than 20 square feet is disturbed outside.",
+    "With the wall open, check the sheathing at window sills and under porch ledgers, where rot hides. A board-by-board allowance for replacement sheathing keeps the price honest when nobody can see behind the wall yet."
+   ]
+  },
+  {
+   "heading": "Wind and water this close to the shore",
+   "paragraphs": [
+    "Medford's town centre is about 13 feet above sea level, roughly 9 miles inland, and the residential code sets its design wind speed at 119 mph. Vinyl and fiber-cement both publish a wind rating that depends on nail spacing and on the sheathing behind them, so the installation sheet matters as much as the product. On an exposed upper wall, ask that fasteners follow the high-wind schedule.",
+    "Housewrap goes on with its laps shingled downhill, and every window head, porch roof and ledger gets flashing tied into that wrap before the first course. Re-siding needs a building permit in Massachusetts."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "The siding we have documented is on the Lynnfield remodel, about 9 miles north of Medford: white siding going on beside black windows, three of them arched, over a wrapped wall. It is a single house, so it does not show staging on a three-story two-family."
+ },
+ "faqs": [
+  {
+   "q": "Can each owner in a two-family re-side their own half?",
+   "a": "Only if the deed and any association rules allow it, and the result rarely matches. Pricing the whole building once, even if it is paid in parts, keeps the profile and colour consistent."
+  },
+  {
+   "q": "Is insulated vinyl worth it on an old house?",
+   "a": "It stiffens long walls and adds a little insulation. On walls with no cavity insulation, blowing cellulose in from outside while the siding is off usually does more."
+  },
+  {
+   "q": "Do the porches have to come off?",
+   "a": "Not always, but the wall behind a porch ledger should be opened and flashed. That is where water most often gets behind new cladding."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); MHC MACRIS via MassGIS; 780 CMR Table 301.2(2); USGS elevation; 454 CMR 22.00.",
+ "derived": {
+  "8761": "6929+1832"
+ }
+}

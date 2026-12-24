@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "canton",
+ "meta": "Kitchen remodeling in Canton, MA: closed postwar layouts, what older walls hide, which trades pull permits, and a finished Mansfield kitchen.",
+ "answer": "Waterfront Construction takes Canton kitchens apart and rebuilds them. Of all homes in town, 27% predate 1960 and 12% more went up during that decade, and kitchens of that age were built small and closed, and the wiring and pipes behind them deserve a hard look once the walls are open. The general sequence of a kitchen job is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a postwar kitchen",
+   "paragraphs": [
+    "The capes, ranches and split-levels of the 1950s and 1960s put the kitchen in its own room, reached through a doorway, with little counter space. The request is usually to remove the partition toward the dining area. Before anyone draws an island, learn what the partition supports: in a ranch the ceiling joists may land on it, and in a two-story house it may hold up a bedroom floor. Removing a bearing wall means a beam sized by calculation, posts down to a footing and a building permit.",
+    "Also check what runs inside. A soil stack from a bathroom above, a heating duct or gas piping can turn a clean opening into a reroute, so the layout should be fixed only after someone has looked into the wall from the basement or attic."
+   ]
+  },
+  {
+   "heading": "Behind the cabinets",
+   "paragraphs": [
+    "Homes built then may still have some two-wire circuits without a ground, galvanized steel supply pipe that narrows with rust, and a cast-iron or steel drain behind the sink. A kitchen today needs several dedicated circuits for the refrigerator, dishwasher, disposal, microwave and countertop outlets, and an older panel may not have the room. Ask the electrician to look at the panel before cabinets are ordered.",
+    "Massachusetts splits the paperwork by trade. Cabinets, countertops, flooring and tile need no building permit on their own. Relocating the sink calls for a permit pulled by a licensed plumber; shifting a gas cooktop, one from a licensed gas fitter; added wiring, one from an electrician. A wall change adds a building permit on top. The estimate should list each of those, and who files it.",
+    "A range hood that recirculates through a filter is easy to install and does little. One ducted to the outside, by the shortest path, is the one worth paying for, and in a house with a tight envelope a large hood may need makeup air. Town contacts for filing are on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Mansfield kitchen, after",
+  "text": "Nine miles southwest of Canton, in Mansfield, is the closest kitchen we have photographed. The pictures are of the finished space: white shaker doors, an island in dark stone with veining that drops to the floor at both ends, a row of three glass pendant lights and gray backsplash tile. Demolition, rough wiring and plumbing are not in them."
+ },
+ "faqs": [
+  {
+   "q": "Can the wall between my kitchen and dining room come out?",
+   "a": "Often, but if it carries joists it needs an engineered beam, posts to a footing and a building permit. Have it checked before the design is final."
+  },
+  {
+   "q": "Is a permit required for new cabinets and countertops alone?",
+   "a": "No building permit for those. Relocated plumbing or gas and any new circuit each carry a trade permit."
+  },
+  {
+   "q": "Is my old electrical panel a problem?",
+   "a": "It can be. A remodeled kitchen needs several dedicated circuits, so ask for the panel to be checked before ordering anything."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA building, plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

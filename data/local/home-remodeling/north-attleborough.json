@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "north-attleborough",
+ "meta": "Home remodeling in North Attleborough, MA: taking out walls, sizing beams, basement bedrooms with escape openings, and work inside multi-unit buildings.",
+ "answer": "Waterfront Construction reworks the layout of existing North Attleborough homes: walls taken out, basements turned into living space, whole floors of two- and three-family buildings rearranged. Structure and permits set the limits before any finish is chosen. How a remodel is scoped and run is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Before a wall comes out",
+   "paragraphs": [
+    "Start by learning what the wall supports. Floor joists landing on its top plate, a girder or post directly below in the basement, or a second-floor wall stacked over it all mark a bearing wall. Taking one out calls for an engineered beam, posts that bring the load all the way down to proper footings, and temporary shoring while the swap happens.",
+    "Partition walls can still hide heating ducts, drain vents and cable runs that must be moved, and a vent stack is often the reason an opening ends up a foot narrower than planned. A building permit covers any wall or structural change, and each trade, plumbing, gas and electrical, pulls its own permit through a licensed holder.",
+    "Older floors add their own surprises. Joists that were notched or drilled by past trades, a sagging girder carried on a single steel column, or floors that slope toward a chimney all change the beam plan once ceilings are open, so the estimate should say how such findings are priced."
+   ]
+  },
+  {
+   "heading": "Inside multi-unit buildings",
+   "paragraphs": [
+    "In town, 16% of homes are units in buildings holding two to four households, and 2,093 more belong to buildings with five or more. A remodel there reaches past one household: party walls, the fire separation between units, a drain stack that serves every floor, and footsteps heard through the ceiling. A condominium will usually want to approve anything touching structure or common pipes, and the master deed or bylaws say how.",
+    "With a tenant in place, decide early whether the unit stays occupied with work phased around them, or sits empty for the duration."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "For a bedroom below grade, IRC R310 calls for an emergency escape opening, which in practice means cutting the foundation for a larger window with a well, or adding a door to the outside. Water is the first problem to solve below grade: white mineral bloom on block walls, a damp slab or a sump pump that cycles often should be dealt with before studs and insulation go up. Where the permit is filed is shown on the [North Attleborough page](/service-areas/north-attleborough)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it possible to live at home through the remodel?",
+   "a": "Often, if work is phased and dust walls are up. A remodel of the kitchen or the only bathroom is harder to live through."
+  },
+  {
+   "q": "Which walls are safe to remove?",
+   "a": "Only the ones that carry nothing. Joist direction and what stands above and below give the first clue; a site check settles it before anything is cut."
+  },
+  {
+   "q": "When does a basement room count as a bedroom?",
+   "a": "When it has a code-sized escape opening, enough ceiling height and heat. Without those it is a bonus room."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310."
+}

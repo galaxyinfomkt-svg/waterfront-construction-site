@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "medford",
+ "meta": "Kitchen remodeling in Medford, MA: what a 1942-era kitchen hides in its walls, stacked kitchens in two-families, gas lines and permits.",
+ "answer": "Waterfront Construction remodels kitchens in Medford, where the typical home was built in 1942 and many kitchens sit directly above or below another unit's kitchen. Opening those walls tells you more about the budget than the cabinet catalog does. Layouts, trades and permits are covered in general on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "A house from every decade, but mostly from before the war",
+   "paragraphs": [
+    "Census figures for Medford show 49% of homes built before 1940, then 6% in the 1940s, 9% in the 1950s, 5% in the 1960s and 7% in the 1970s. Building slowed after that: 8% in the 1980s, 3% in the 1990s, 6% in each of the next two decades and 1% since 2020. So the odds are high that the kitchen you want to change has already been remodeled once or twice over an older room.",
+    "Pull the upper cabinets off a kitchen from before the war and you may find plaster keyed into wood lath, studs that rise past the floor line without a plate, and wiring from three or four generations spliced together. Cloth-jacketed cable, galvanized water pipe and cast-iron waste lines all turn up in houses of this age. They can all be dealt with; what matters is that the contract states, before demolition, how added electrical or plumbing replacement will be priced if the trades find it."
+   ]
+  },
+  {
+   "heading": "One kitchen above another",
+   "paragraphs": [
+    "Two-family houses usually put the upstairs kitchen on top of the downstairs one, with both sinks draining into one vertical pipe. Shift the upstairs sink toward a window and the new drain line may have to run through the ceiling of the first-floor unit. Keeping the sink within reach of that existing pipe is the single choice that most often keeps plumbing costs down.",
+    "Old floors in these buildings sag toward the middle of the room. Base cabinets get shimmed to a string line so a stone countertop sits flat, and tile needs a stiff, flat underlayment, or the grout cracks within a season."
+   ]
+  },
+  {
+   "heading": "Gas, power and the permits",
+   "paragraphs": [
+    "National Grid supplies gas in Medford. Relocating a range or running gas out to an island requires a permit taken out by a gas fitter holding a Massachusetts license, and relocating a sink requires one from a licensed plumber. An induction cooktop and a ducted hood each want their own circuit, so the electrician checks the panel for space. Removing the partition to a dining room is structural and needs a building permit, while new cabinets and counters on their own need none. The city office is listed on the [Medford page](/service-areas/medford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "The kitchen in our case studies is in Mansfield, roughly 27 miles south: shaker cabinets in white, a waterfall island in a dark veined stone, three glass pendant lights and gray backsplash tile. Only the finished room was photographed, so it says nothing about what the walls held."
+ },
+ "faqs": [
+  {
+   "q": "Will I have a kitchen during the remodel?",
+   "a": "Not a full one. Setting up a sink and a counter elsewhere in the house helps, and the schedule should mark the days without water or gas."
+  },
+  {
+   "q": "Should the wall to the dining room come out?",
+   "a": "It can, once you know whether it holds up the floor above and whether a pipe or duct runs inside it. A beam that fits within the ceiling depth keeps the room clean."
+  },
+  {
+   "q": "Do I need new electrical service for a remodel?",
+   "a": "Not always. The electrician should count the new circuits against the panel's capacity before the design is final."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035); MassGIS utility layers; MA plumbing, gas and building permit rules.",
+ "derived": {}
+}

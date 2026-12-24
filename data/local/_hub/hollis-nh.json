@@ -1,0 +1,50 @@
+{
+ "service": "_hub",
+ "town": "hollis-nh",
+ "meta": "Home projects in Hollis, NH: the town's housing by the Census, frost at the town centre, permits at 7 Monument Square and the local zoning rules.",
+ "answer": "Waterfront Construction takes home projects in Hollis, NH, about 29 miles north of our Northborough office, across the state line. Siding, windows, doors, decks, painting, kitchens, baths, additions and remodels are all on the list, and each starts with a free estimate written out line by line. Hollis works under New Hampshire law and its own zoning ordinance, not the Massachusetts code, and this page collects the local facts that shape a job here.",
+ "sections": [
+  {
+   "heading": "What the Census says about Hollis houses",
+   "paragraphs": [
+    "The American Community Survey counts 3,409 homes in Hollis. Of those, 3,027 are detached houses, which puts single-family buildings at 89% of the stock, and 92% of homes are lived in by the people who own them; only 8% are rented. In practice a Hollis project is nearly always on a freestanding house with its own lot, decided by one household.",
+    "The median year built is 1979, and the decades spread out on both sides of it. About 14% of homes predate 1940, the farmhouses and village houses that set the town's look. Building stayed quiet through the 1940s and 1950s, then picked up: 12% of today's homes date from the 1960s, 18% from the 1970s, 12% from the 1980s and another 18% from the 1990s. After that the pace fell to 9% in the 2000s and 6% in the 2010s. Two houses on one road can be forty years apart, and their framing, wiring and window openings differ with them.",
+    "The Census median home value in Hollis is $675,900. On a house carrying that much value, ask any contractor for a scope that names materials, quantities and what happens when rot or old wiring turns up, so two bids can be laid side by side and compared item by item."
+   ]
+  },
+  {
+   "heading": "Cold ground at 404 feet",
+   "paragraphs": [
+    "The town centre sits about 404 feet above sea level. NOAA's 1991-2020 climate normals for that spot give Hollis roughly 144 nights a year at or below freezing. Ground that freezes and thaws that often drives several decisions on outside work: how deep a pier goes, how a door sill is pitched, how long caulk and paint hold at the corners. Each service page below takes the one climate figure that matters to that job and explains what it changes."
+   ]
+  },
+  {
+   "heading": "Permits and zoning in Hollis",
+   "paragraphs": [
+    "Building permits are issued by the Hollis Building Department at Town Hall, 7 Monument Square. The town's own pages, which we read through a search-engine copy because the town site refused a direct connection, say applications are handed in at the office during business hours, weekdays 8am to 3pm, and are not accepted by mail; payment is by check. Electrical, plumbing and mechanical work each carry a separate permit, nothing may start before the permit is issued, and inspections are booked by phone at (603) 465-2209 ext. 501, since email requests are not taken.",
+    "Two parts of the Zoning Ordinance, recodified in 2025, reach into ordinary home projects. Inside the Historic District, a change that can be seen from a public road, siding, windows, doors and other architectural features among them, needs a Certificate of Approval from the Historic District Commission, and no building permit is issued without it. The Wetland Conservation Overlay draws a 100-foot buffer around wetlands, hydric soils and surface water, and the town, rather than the state, has jurisdiction over that buffer. Whether a lot falls in either area is settled by the district map and the wetland delineation, so check both before a design is drawn.",
+    "One more difference from our Massachusetts pages: the lead-paint regulations, permit tables and contractor registration rules quoted there are Massachusetts law. In Hollis the town's permit, its inspections and New Hampshire's codes are what a project answers to."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The closest finished work",
+  "text": "We have not yet published a case study from Hollis. The nearest one is a deck we built around an above-ground pool in Salem, NH, about 20 miles east: a pressure-treated frame, gray boards inside a picture-frame border and white railings. It shows a deck only; the other trades are documented on Massachusetts jobs, each with its real town, on the [projects page](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "Which nearby towns do you also cover?",
+   "a": "Nashua lies about 6 miles east, Amherst and Hudson about 8, Litchfield 9 and Merrimack 10. Over the line in Massachusetts, Groton is about 9 miles south and Lunenburg about 12 southwest."
+  },
+  {
+   "q": "Does the Historic District cover my whole street?",
+   "a": "Not necessarily. Compare your address with the town's district map or ask the Historic District Commission before planning any change to the outside of the house."
+  },
+  {
+   "q": "Can a permit application be mailed in?",
+   "a": "The town says no: building permit applications go to the Building Department in person during office hours, with a check for the fee."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25035, B25003, B25024); NOAA RCC-ACIS normals 1991-2020; Hollis Building Dept. pages and Zoning Ordinance (2025), search-engine copy read 2026-12-24."
+}

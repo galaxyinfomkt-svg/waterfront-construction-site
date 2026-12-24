@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "tewksbury",
+ "meta": "Exterior painting in Tewksbury, MA: prep on old clapboard and Victorian trim, lead-safe scraping above the state limit, and no district color review.",
+ "answer": "Exterior painting in Tewksbury runs from clapboard on houses as old as 1728 to the trim on a 1990s colonial. We scrape, prime and repaint existing wood cladding and trim around town; coatings and the order of the work are set out under [painting exteriors](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Houses on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has inventoried 276 buildings in Tewksbury: 17 dated before 1800, 108 from the nineteenth century and another 108 from the first half of the twentieth, the oldest from 1728. Colonial Revival is the style recorded most often, on 44 buildings, followed by Queen Anne on 21, Italianate on 20 and Federal on 17. Houses like these carry many coats of oil paint, often with lead in the lower layers, over old-growth clapboard that holds a coating well once it is properly prepared.",
+    "On such a house, preparation is most of the job. Failed paint is scraped and sanded back to a sound, feathered edge; bare wood gets an oil or bonding primer the same day; open joints are caulked; and clapboards too far gone are replaced with a matching profile rather than filled. Queen Anne and Italianate trim, with its brackets, spindles and shingle bands, takes far longer than plain lap siding, so it should appear on the estimate as its own line."
+   ]
+  },
+  {
+   "heading": "The lead limit outside",
+   "paragraphs": [
+    "On pre-1978 houses, hired work that loosens over 20 square feet of outside paint falls under the state's lead-safe regulation (454 CMR 22.00). On site that looks like tarps spread below the walls, no torches, no open sanding without a vacuum shroud, and a final inspection of the ground and sills. Ask whether the estimate assumes lead is present and how chips will be kept out of garden beds and play areas."
+   ]
+  },
+  {
+   "heading": "The color is your decision",
+   "paragraphs": [
+    "Apart from the National Register listing for the Tewksbury State Hospital grounds, the town has no historic district of its own, which means nobody on a board approves the color you choose for a private house. The state building code requires no permit to paint, either; the [Tewksbury page](/service-areas/tewksbury) lists what does go through the building office.",
+    "Season matters more than paperwork. Paint cures badly on damp wood or when nights fall near freezing, and Tewksbury has freezing nights deep into spring and again from mid-fall, so exterior work belongs in the warm, dry stretch between. A condominium association may also have its own color list, so check it first."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can new paint go over old lead paint?",
+   "a": "Yes, once loose paint is removed with lead-safe methods and the sound layers are primed. Intact old paint can stay under the new coats."
+  },
+  {
+   "q": "Does Tewksbury control what color I paint my house?",
+   "a": "Not through a historic district, since the town has none. An association may have its own rules."
+  },
+  {
+   "q": "Should rotten clapboards be replaced before painting?",
+   "a": "Yes. Paint will not stay on soft wood, and swapping a few boards for the same profile costs less than repainting early."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

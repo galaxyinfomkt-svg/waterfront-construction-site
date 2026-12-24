@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "somerville",
+ "meta": "Bathroom remodeling in Somerville, MA: small pre-1960 baths, drains shared with the unit below, waterproofing before tile and fans vented outdoors.",
+ "answer": "Waterfront Construction remodels bathrooms in Somerville, where 69% of homes predate 1960 and many bathrooms sit directly over a neighbour's ceiling. Both facts shape how the room is torn out, waterproofed and tested. Fixtures, tile and the usual order of work are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms with old plumbing",
+   "paragraphs": [
+    "A pre-1960 bath is often a narrow room with a cast-iron tub, a window inside the shower and a cast-iron drain stack in the corner. Beneath the toilet flange a lead closet bend may still be in service, and the joists below the tub have sometimes been cut deep to clear the original drain.",
+    "Plan for those findings at the estimate. Replacing the closet bend and a short run of stack while the floor is open is far cheaper than doing it later, and a notched joist is sistered or headered before new tile adds weight. A window in a shower wall needs a vinyl or well-sealed unit and a sill that slopes back into the pan."
+   ]
+  },
+  {
+   "heading": "A bathroom above someone else's ceiling",
+   "paragraphs": [
+    "The Census counts 10,654 Somerville homes in two-unit buildings. In a stacked two-family the upstairs bathroom usually sits right over the one below. A slow drip there does not stay in your floor; it becomes a brown ring on your neighbour's ceiling.",
+    "So the waterproofing gets the most attention. Shower walls and floor get a sheet or roll-on membrane over the backer board, and the pan is filled and left standing overnight before any tile is set, with that test written into the schedule. The fan duct runs to a wall or roof cap outdoors, not into an attic or shared chase, and each outlet in the room is GFCI protected.",
+    "Agree on access before demolition: the plumber may need to open a ceiling below to reach a joint, and the neighbour should know when the water to the building will be off."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "New tile and fixtures swapped in their existing spots are not permit work. Relocating a drain for the toilet, shower or sink brings in a licensed plumber and a plumbing permit; relocating a wall is building-permit work. The city office and filing are on our [Somerville page](/service-areas/somerville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Our bath gallery collects several Massachusetts remodels whose towns we have not published. It has tiled curbless and curbed showers, a pair of neo-angle enclosures, a tub with a hinged glass screen, all with frameless glass. Every shot is a completed room, and none is in a stacked two-family."
+ },
+ "faqs": [
+  {
+   "q": "Could the old tub be swapped for a shower?",
+   "a": "Often, within the tub's footprint. The drain shifts to the new pan's outlet, so it is plumbing-permit work, and the framing below has to leave room for proper pitch."
+  },
+  {
+   "q": "What if the floor under the tub is rotten?",
+   "a": "It is cut back to sound wood, the joists are repaired and new subfloor goes down before any backer board. That cost belongs in a contingency line on the estimate."
+  },
+  {
+   "q": "Does lead matter when gutting the bath?",
+   "a": "In a pre-1978 home, yes, once more than 6 square feet of painted wall or trim in the room is disturbed; demolition passes that quickly."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); 454 CMR 22.00; Somerville ISD, read 2026-12-24."
+}

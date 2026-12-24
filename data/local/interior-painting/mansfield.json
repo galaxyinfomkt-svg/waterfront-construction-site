@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "mansfield",
+ "meta": "Interior painting in Mansfield, MA: wall and trim prep, the 6 sq ft per room lead rule in pre-1978 homes, and painting occupied homes and rentals.",
+ "answer": "Interior painting in Mansfield is mostly preparation and protection: filling, sanding and priming walls and trim while floors, furniture and the household stay clean. In the older houses, the lead rule sets how that preparation is carried out. Paint systems and sheens are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals and lived-in homes",
+   "paragraphs": [
+    "The Census counts 27% of Mansfield's occupied homes as rented and 73% as owner-occupied. A turnover repaint in a vacant apartment can move fast, every room open at once. A lived-in house goes one or two rooms at a time: furniture grouped mid-room under drop cloths and plastic, outlet covers bagged and labelled, and the kitchen and at least one bathroom kept in service throughout.",
+    "Low-odour, low-VOC paints let a family sleep in a bedroom sooner after it is finished. In a rental, the landlord and tenant should agree in writing which days each room is off limits. Pets and small children belong in a closed room or out of the house on the days walls are sanded, since even lead-free dust and wet paint draw curious hands."
+   ]
+  },
+  {
+   "heading": "Lead, counted room by room",
+   "paragraphs": [
+    "About 49% of Mansfield's homes predate 1980, and any built before 1978 may carry lead beneath its newer coats. Indoors, the state measures each room on its own: when paid work disturbs over 6 square feet of old paint in a single room, lead-safe methods become mandatory. Scraping one window stool and sanding two door edges can cross that line before lunch. The fix is plastic containment, misting while sanding and HEPA vacuuming, never cutting the prep short."
+   ]
+  },
+  {
+   "heading": "Prep that shows in the finish",
+   "paragraphs": [
+    "Shiny old trim gets scuffed and coated with an adhesion primer before latex, or the topcoat will lift off in strips. In houses from the 1980s and 1990s, popped drywall screws are driven back and spotted, and cracked corner tape is cut out and redone. A brown ring on a ceiling from an old leak needs a shellac or oil-based blocker, or it ghosts through two new coats.",
+    "Ask for the coat count and the sheen of each surface in writing: flat on ceilings, eggshell or satin on walls, semi-gloss on trim and doors. Paint by itself requires no building permit, so our [Mansfield page](/service-areas/mansfield) only comes into play if the job grows into carpentry."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I find out whether my paint contains lead?",
+   "a": "Send a paint chip to a lab or hire a licensed lead inspector. Swab kits from the hardware store often miss lead sitting under several newer layers."
+  },
+  {
+   "q": "Can latex go over oil-based trim?",
+   "a": "Yes, after a light sand and an adhesion primer. A rag with denatured alcohol tells them apart: latex softens and smears, oil stays put."
+  },
+  {
+   "q": "What order do painters work in?",
+   "a": "Top down: ceilings, then walls, then trim and doors last, so spatter only lands on surfaces still waiting for paint."
+  }
+ ],
+ "sources": "Tenure and year built: Census ACS 2020-24, B25003 and B25034. Lead: 454 CMR 22.00."
+}

@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "cambridge",
+ "meta": "Home improvement in Cambridge, MA on old multi-unit buildings: siding, windows, decks, kitchens, baths, remodels. Permit and Historical Commission notes.",
+ "answer": "Waterfront Construction takes on exterior and interior work in Cambridge, 28 miles east of our Northborough office, from siding and windows to kitchens, baths, additions and remodels. Ernando Nunes, who founded the company in 2017, runs the jobs, and each estimate is free and written out item by item.",
+ "sections": [
+  {
+   "heading": "What the Census says about Cambridge housing",
+   "paragraphs": [
+    "Cambridge has 54,840 homes in the Census count, and very few of them stand alone on a lot. Detached houses number 5,416, and 3,549 more are attached row or town houses, so single-family homes make up about 10% of the city. The largest group by far, 29,910 units, sits in buildings with five or more apartments or condos.",
+    "Only a third of the households, 33%, own the place they live in. For a project that changes the outside of a building or anything shared, that usually means more than one decision maker: a condo association, a co-owner upstairs, or a landlord planning work around tenants. Getting their sign-off in writing before the estimate is final saves a redraw later.",
+    "Age is the other headline. Nearly half the housing, 47%, went up before 1940, and the Census puts the median home value at $1,092,100. Old frames with high value attached are where a detailed written scope earns its keep, because the surprises inside a wall cost real money on either side of the contract."
+   ]
+  },
+  {
+   "heading": "A city that has been building since 1630",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 1,325 Cambridge properties, the oldest dated to 1630. Thirty-seven of the recorded buildings are older than 1800 and 677 date from the nineteenth century. Those records cover houses all over the city, well beyond the Harvard Square streets most visitors picture.",
+    "Because so much of the stock is recorded, a project here often begins with a historical question before it reaches a structural one. Our individual service pages for Cambridge go into what that means for paint, windows, siding and additions."
+   ]
+  },
+  {
+   "heading": "Permits, districts and demolition review",
+   "paragraphs": [
+    "Building permits come from the Inspectional Services Department at 831 Massachusetts Avenue (617-349-6100). The city takes applications through its OpenGov online permitting system, and the same department issues demolition permits.",
+    "The Cambridge Historical Commission adds a step for some addresses. The city has two local historic districts, Old Cambridge and Fort Washington, plus four neighborhood conservation districts, among them Mid Cambridge, Half Crown-Marsh and Harvard Square. Work in any of them, or on a designated landmark, needs a commission certificate before ISD will issue the building permit. Interior work, changes no one can see from a public way, and repairs that match what is there now usually qualify for a Certificate of Non-Applicability, which staff often sign the same visit. The commission's number is 617-349-4683.",
+    "Separately, a citywide ordinance (Chapter 2.78, Article II, adopted in 1979) puts every demolition permit for a building over 50 years old in front of the commission. If it finds the building significant and worth keeping, demolition can be held for up to twelve months; the City Council lengthened that from six months in 2019. With most of the city past the 50-year mark, any plan that removes a large part of a structure should go by the commission early."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The nearest work in our records",
+  "text": "No Cambridge project is published yet. The closest documented one is a covered front porch on a two-story colonial in Needham, about 9 miles southwest, photographed from the digging and new concrete foundation through the post and roof framing. It shows how we record a job; it does not show a Cambridge building or a multi-unit property."
+ },
+ "faqs": [
+  {
+   "q": "Which places near Cambridge do you also cover?",
+   "a": "Somerville about a mile north, Medford and Boston about 3 miles away, Brookline 3 miles south, and Watertown, Arlington, Everett and Chelsea at around 4 miles."
+  },
+  {
+   "q": "Can I check your state registration?",
+   "a": "Yes. Waterfront Construction holds Massachusetts Home Improvement Contractor registration #196540, valid through June 8, 2028, and it appears on the state's public contractor lookup."
+  },
+  {
+   "q": "Do I need the Historical Commission for work inside my condo?",
+   "a": "Interior work generally does not need commission approval, though in a district or on a landmark staff may still issue a Certificate of Non-Applicability before ISD writes the permit. Call 617-349-4683 with the address to be sure."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024, B25034, B25003); MHC MACRIS via MassGIS; cambridgema.gov ISD and Historical Commission pages, read 2026-12-24.",
+ "derived": {}
+}

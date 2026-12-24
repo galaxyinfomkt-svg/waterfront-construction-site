@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "north-attleborough",
+ "meta": "Bathroom remodels in North Attleborough, MA: pre-1960 mortar-bed floors, cast-iron drains, the membrane behind a shower, fan ducting and plumbing permits.",
+ "answer": "Waterfront Construction rebuilds bathrooms in North Attleborough, often in houses whose bath has barely changed since the first owners moved in. Whether a new shower stays dry depends on what sits under the tile: drain, slope, membrane and the duct that carries steam out. Layout and fixture choices are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What an older bath is built on",
+   "paragraphs": [
+    "Roughly 36% of the town's homes were finished before 1960. A bath from that period often rests on a mortar bed, tile set in a thick layer of cement over wire lath, sometimes poured down between the joists. It is heavy, slow to break out and hides the framing until it is gone, so demolition and debris weight deserve their own lines in the estimate.",
+    "Once it is open, look for joists notched for a drain decades ago, a rotted floor around the closet bend under the toilet, and a cast-iron stack weeping at its hub joints. Where new PVC meets old cast iron, the transition should be a shielded coupling. If the old stack stays in the wall, a camera inspection is worth asking about before a finished ceiling closes over it."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout passes moisture, so the wall behind the tile has to stop it. Ask which system the bid uses, an adhered sheet membrane or a liquid coat built to the maker's thickness, and how the floor gets its pitch toward the drain before that layer goes down. Niches, benches and the curb add inside corners, and corners are where leaks begin, so each one should be named in the scope.",
+    "An old window inside the tub area is a common trouble spot in houses this age. Either replace it with a vinyl unit whose sill slopes into the room and is wrapped into the membrane, or close the opening and frame it solid."
+   ]
+  },
+  {
+   "heading": "Steam, outlets and paperwork",
+   "paragraphs": [
+    "Shower vapor belongs outside the building. The fan duct should run short and insulated across any unheated attic to a roof cap or wall hood; a duct that stops in the attic leaves frost on the roof boards in January. Receptacles in the room need GFCI protection.",
+    "Retiling alone needs no permit. Relocating the toilet, the shower drain or the vanity drain needs a plumber's permit, and moving a wall adds a building permit, filed as described on the [North Attleborough page](/service-areas/north-attleborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom work we can show",
+  "text": "The bathroom work we can show was photographed across several Massachusetts remodels, published without their towns. The set includes tiled walk-in showers, a pair of neo-angle enclosures and a tub fitted with one hinged glass panel. It does not show a house in this town or what was behind those walls."
+ },
+ "faqs": [
+  {
+   "q": "Can a mortar-bed floor be tiled over?",
+   "a": "If it is flat and uncracked it can carry new tile, but that raises the floor and the toilet flange. Breaking it out is the only way to see the joists."
+  },
+  {
+   "q": "Is the old cast-iron tub worth keeping?",
+   "a": "If the enamel holds and the size suits you, refinishing in place is an option. One that has to go usually leaves in pieces, since it rarely fits through the door whole."
+  },
+  {
+   "q": "How should a bath fan be sized?",
+   "a": "By the room's volume and the length of the duct run. A quiet model is more likely to be switched on."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Massachusetts plumbing and electrical permit rules."
+}

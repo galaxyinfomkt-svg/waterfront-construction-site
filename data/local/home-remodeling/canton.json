@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "canton",
+ "meta": "Home remodeling in Canton, MA: condos in larger buildings, two- to four-family houses, bearing walls, and basement bedrooms that need an egress window.",
+ "answer": "Waterfront Construction reworks floor plans in Canton homes, one floor or several. Census tables show 3,110 Canton homes in complexes with at least five units, plus 401 in two-family houses and 178 in three- and four-family buildings, so a new layout here is often drawn inside a building that several owners share. What a full remodel covers is set out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condos in complexes",
+   "paragraphs": [
+    "Condominium documents normally give a unit owner the surfaces and fixtures inside, and leave the frame, the outside walls and shared risers with the association. Read the deed and bylaws before sketching, so you know which partitions are actually yours to move. Associations commonly want drawings first and set the hours when noisy work is allowed.",
+    "Floors and party walls in larger buildings carry fire and sound separation. Opening them to run a new drain or move a wall has to restore that rating, and the inspector looks at it. Ask how the bid handles patching through a rated assembly."
+   ]
+  },
+  {
+   "heading": "Two- and three-family houses",
+   "paragraphs": [
+    "A multi-family house stacks its kitchens and baths floor over floor, sharing a single drain stack and often one stairway. Moving a kitchen on the second floor can mean opening the ceiling of the unit below. Plan the work so the tenant downstairs keeps water and a way out, and price the ceiling repair below as part of the job, not as a surprise.",
+    "Taking out a wall in any of these houses starts with what it holds. Joists that land on it need a beam and posts carried down to a footing, all under a building permit, and new plumbing, gas or wiring is permitted by the licensed trade that installs it."
+   ]
+  },
+  {
+   "heading": "Finishing a basement",
+   "paragraphs": [
+    "A basement only makes good living space if it stays dry. Before framing, check for water at the floor and walls after a heavy rain and deal with it from outside or with a perimeter drain. Calling a room down there a bedroom requires an emergency escape opening under the residential code: a window or door big enough for an adult to get out through, which in a poured foundation often means saw-cutting the wall and digging an egress well. The Canton building office is listed on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which walls can I take out of my condo unit?",
+   "a": "Non-structural partitions inside it, usually, with the board's sign-off and a building permit. Anything that carries load or divides you from a neighbor belongs to the association."
+  },
+  {
+   "q": "Can a basement room be called a bedroom?",
+   "a": "Only with a code-sized emergency escape opening, plus the smoke alarm and ceiling height the code requires."
+  },
+  {
+   "q": "Do my tenants have to move out during a remodel?",
+   "a": "Not necessarily. Work in one unit can be scheduled so the others keep water, heat and a safe exit."
+  }
+ ],
+ "sources": "ACS units in structure (B25024); IRC R310 via 780 CMR.",
+ "derived": {}
+}

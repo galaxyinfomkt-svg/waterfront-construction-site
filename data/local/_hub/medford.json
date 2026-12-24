@@ -1,0 +1,57 @@
+{
+ "service": "_hub",
+ "town": "medford",
+ "meta": "Home projects in Medford, MA: prewar houses, two-families, the City Hall permit desk and three local historic districts. Free written estimate.",
+ "answer": "Waterfront Construction takes siding, window, door, deck, painting, kitchen, bath, addition and remodeling work in Medford, 28 miles east of our Northborough office. The city's housing is old and mixed: nearly half of it went up before 1940, and buildings with two to four units hold as many homes as single-family houses do.",
+ "sections": [
+  {
+   "heading": "What the Census says about Medford's homes",
+   "paragraphs": [
+    "The American Community Survey counts 25,587 housing units in Medford. The median year built is 1942, and 49% of the stock dates from before 1940. Single-family houses make up 34% of it, and two-, three- and four-unit buildings another 34%. The remainder sits mostly in apartment and condominium buildings of five or more units.",
+    "Only 54% of homes are lived in by their owners. In practice that means a job here often touches more than one household: an owner on the first floor with a tenant above, or a condominium association whose documents control windows, porches and exterior colour. Sorting out who signs off, and which unit loses water or power on which day, belongs in the first conversation, before a scope is drawn up.",
+    "The Census puts the median value of an owner-occupied home at $755,500. With that much at stake, a bid you can lay next to another one, line by line, is the minimum to ask for. Our estimates are free, itemized and written, so you can see where the money goes."
+   ]
+  },
+  {
+   "heading": "The permit desk at City Hall",
+   "paragraphs": [
+    "The Medford Building Department is in City Hall, Room 115A, 85 George P. Hassett Drive, Medford, MA 02155, phone 781-393-2509. Building, plumbing and gas, electrical, sheet metal and mechanical, and periodic inspection permits are applied for online through the city's CitizenServe portal, and contractors register their licenses with the city before pulling permits. The city's website refused automated reading when we checked in December 2026, so this comes from the search-engine copy of its department pages; call the office to confirm the current process before you file.",
+    "Three places in Medford appear in the state inventory as local historic districts: the Hillside Avenue Historic District, the Marm Simonds Hill Historic District and the Jonathan Fletcher House. Inside a district created under Chapter 40C, an exterior change that can be seen from a public way needs the commission's approval before the building permit is issued. The city also has 9 National Register districts, Hillside Avenue among them, along with the Old Ship Street Historic District, the Mystic Valley Parkway and the Middlesex Canal Historic and Archaeological District. If your address is near one of these names, ask the city which kind of listing applies before you plan exterior work.",
+    "Medford also follows the state's specialized energy code, adopted here on July 1, 2024. It matters most for new floor area, and the page on [home additions in Medford](/services/home-additions/medford) explains why."
+   ]
+  },
+  {
+   "heading": "Low ground near the coast",
+   "paragraphs": [
+    "The town centre sits about 13 feet above sea level and roughly 9 miles from the coast. The state code gives Medford a design wind speed of 119 mph, and NOAA normals record about 48 inches of precipitation a year. Siding, flashing and roof edges take that weather, so our pages on [siding](/services/siding/medford) and [decks](/services/decks/medford) deal with it in detail."
+   ]
+  },
+  {
+   "heading": "Neighbors we also serve",
+   "paragraphs": [
+    "[Malden](/service-areas/malden) lies about 2 miles east and [Somerville](/service-areas/somerville) about 2 miles south. Within 3 miles are Arlington to the west, Everett to the east, Winchester to the northwest, Cambridge to the south and Melrose to the northeast; Belmont is about 4 miles southwest."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "The nearest job on film",
+  "text": "No Medford project is published yet. The closest case study is in Lynnfield, about 9 miles north: winter videos of an addition being framed, green ZIP System panels rising over a gray-sided first floor, with roof framing and red sheathing going on. It shows structure and sheathing; it does not show interior finishes or a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Can you work on a two-family while both units are occupied?",
+   "a": "Yes. The schedule should say which unit is affected on which days, and when water or power will be shut off, so the owner can tell the tenants ahead of time."
+  },
+  {
+   "q": "How do I find out if my house is in a historic district?",
+   "a": "Compare your street with the three local districts named above, then ask the city to confirm. Being listed only on the National Register is a different status from a local district under Chapter 40C."
+  },
+  {
+   "q": "Is Waterfront Construction registered in Massachusetts?",
+   "a": "Yes. Our Home Improvement Contractor registration is #196540, active through 2028, and anyone can look it up on the state's contractor search."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25077); MHC MACRIS via MassGIS; Mass. DOER; 780 CMR; NOAA; Medford Building Dept. pages (search copy), 2026-12-24.",
+ "derived": {}
+}

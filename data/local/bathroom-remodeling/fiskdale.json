@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "fiskdale",
+ "meta": "Bathroom remodeling in Fiskdale, MA homes from the 1960s and 1970s: drains, exhaust fans to the outside, shower waterproofing and Sturbridge permits.",
+ "answer": "One Fiskdale home in five was built in the 1960s or 1970s, and baths of that era often show the same faults: a tub wedged against the end wall, tile set over plain drywall, and a fan that is weak or missing. When Waterfront Construction scopes a village bath, the drains, the air and the waterproof layer get settled before anyone picks tile. Ideas for fixtures and layouts sit on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What a 1960s or 1970s bath hides",
+   "paragraphs": [
+    "The Census puts 13% of homes in the 1960s and 7% in the 1970s. Bathrooms from those decades were often tiled over gypsum board around the tub, and after decades of showers the board behind the grout is frequently soft. Press on the tile above the tub spout and along the bottom row; give or a hollow sound means the wall has to come down to the studs.",
+    "Drains of those years are often galvanized or early plastic with long, flat runs. Shifting where the toilet or shower empties means cutting joists or rerouting under the floor, and Massachusetts requires a licensed plumber's permit to do it. Keep fixtures where they are and the job is simpler; move them and plan for the floor to open."
+   ]
+  },
+  {
+   "heading": "Water stays inside the shower",
+   "paragraphs": [
+    "A modern shower relies on a waterproof layer behind the tile, either a sheet membrane or a liquid one over cement board, tied into a sloped pan or a preformed base. Find out which of the two the quote includes and whether the maker's flood test will be run before tile goes on. Niches and benches need the same membrane carried into every corner.",
+    "Every bathroom needs an exhaust fan that vents straight outdoors, never dumped into an attic or soffit space, where moist air settles on cold roof boards. Each outlet near the sink and tub must be GFCI protected. In an older bath both items are often missing, and both should be written into the estimate."
+   ]
+  },
+  {
+   "heading": "Small rooms and the permit",
+   "paragraphs": [
+    "Baths of that era are often tight. A curbless shower, a wall-hung vanity or a pocket door can buy floor space without moving walls. Pushing a wall out to gain space brings a building permit; in Fiskdale it is filed with Sturbridge, and our [Fiskdale page](/service-areas/fiskdale) has the office.",
+    "If the house predates 1978 and painted surfaces will be disturbed beyond the state's room threshold, the work falls under lead-safe rules."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have tiled",
+  "text": "The bath gallery collects several of our jobs without naming their towns. Walk-in showers in tile, a pair of neo-angle glass units and a tub fitted with one swinging glass panel appear there. What you see is surface work; the membranes underneath and any Fiskdale house are outside the frame."
+ },
+ "faqs": [
+  {
+   "q": "Could my old tub alcove hold a shower instead?",
+   "a": "In most cases the alcove is big enough. Expect the drain to shift toward the center, and have the joists under it looked at."
+  },
+  {
+   "q": "My fan runs into the attic. Is that a problem?",
+   "a": "Yes. The moisture settles on roof sheathing and feeds mold. It should be ducted outside."
+  },
+  {
+   "q": "Is new tile alone a permit job?",
+   "a": "Not for the building office. Permits come in once pipes or walls move."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Fiskdale CDP, B25034; Massachusetts plumbing code; 780 CMR; 454 CMR 22.00.",
+ "derived": {
+  "20": "13+7"
+ }
+}

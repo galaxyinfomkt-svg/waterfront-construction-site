@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hollis-nh",
+ "meta": "Kitchen remodeling in Hollis, NH: cooking on propane, what older walls hide, separate trade permits in town, and layout choices to settle first.",
+ "answer": "Waterfront Construction remodels kitchens in Hollis, NH. Few homes in town have utility gas, so the fuel for the range, the way the hood exhausts and the trade permits shape the plan as much as the cabinets do. Layouts and cabinet options are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Cooking on propane",
+   "paragraphs": [
+    "The Census counts 1,234 Hollis homes heated by bottled gas, 37% of those occupied, against 147 on utility gas. A gas range in a Hollis kitchen is therefore far more likely to run on propane from a tank outside than on a utility line. Moving the range means extending that line, a job for a gas fitter under its own permit, and the new range has to be converted with its propane orifices rather than the natural-gas parts it ships with.",
+    "Some owners switch to induction instead. That needs a dedicated circuit and enough spare capacity in the panel, which an electrician should confirm before cabinets are ordered."
+   ]
+  },
+  {
+   "heading": "What older walls hide",
+   "paragraphs": [
+    "About 22% of Hollis homes were built before 1960. In those kitchens, opening a wall can expose ungrounded wiring, galvanized supply pipe or a weak header from an earlier remodel, and the estimate should carry an allowance or clear unit pricing for that kind of discovery. Kitchens from the 1970s and 1980s tend to have more predictable framing, but often lack enough countertop receptacles and a hood ducted outdoors.",
+    "Hollis issues electrical, plumbing and mechanical permits apart from the building permit. A kitchen with a moved wall, a relocated sink and a new range circuit can therefore need four filings, and a plan that lists them up front avoids surprises at inspection."
+   ]
+  },
+  {
+   "heading": "Layout decisions to settle first",
+   "paragraphs": [
+    "Lighting deserves the same early attention: recessed fixtures for the room, strips under the wall cabinets for the counters, and a fixture over the sink, each on its own switch. Placing them after the cabinets are hung costs patches in a new ceiling.",
+    "The distances between sink, range and refrigerator, the clearance around an island, the swing of the refrigerator door and the spot for a trash pull-out cost little to change on paper and a lot once the boxes arrive. Bring a list of what you cook and how many people use the room at once. The town's permit office and hours are on our [Hollis page](/service-areas/hollis-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "Our documented kitchen is in Mansfield, MA, about 53 miles south: white shaker cabinets, a dark veined island with a waterfall end, three glass pendants and a gray tile backsplash. It shows the finished room, not the wiring or gas work behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can the sink move to an island?",
+   "a": "Often, if the drain can be vented properly and the floor framing lets the pipe reach the main stack. The plumber confirms the route before the layout is final."
+  },
+  {
+   "q": "Does a range hood need to vent outside?",
+   "a": "A ducted hood that exhausts outdoors removes moisture and combustion by-products; a recirculating hood only filters grease. Over a propane range, outdoor exhaust is the stronger choice."
+  },
+  {
+   "q": "Can we keep the cabinets and replace only the counters?",
+   "a": "If the boxes are level and sound. Stone tops are heavy, so the base cabinets must be shimmed and fastened firmly first."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040, B25034); Hollis Building Dept. permit forms, search-engine copy read 2026-12-24."
+}

@@ -1,0 +1,45 @@
+{
+ "service": "home-additions",
+ "town": "canton",
+ "meta": "Home additions in Canton, MA: the stretch energy code now, the specialized code from January 2027, setbacks, ADUs and sewer or septic.",
+ "answer": "Waterfront Construction puts new rooms onto Canton houses, out the back, over a garage or up a level. Canton adopted the stretch version of the state energy code on July 1, 2017, and it has adopted the specialized code that takes effect on January 1, 2027, so the date a permit is filed can change how the new walls and roof are insulated. How an addition moves from survey to final inspection is outlined on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Which energy code applies",
+   "paragraphs": [
+    "Massachusetts lets each town choose among the base, stretch and specialized versions of its energy code. According to the state energy department's adoption list, the town has been on its current code since 2017 and is scheduled to move to the specialized code at the start of 2027. New floor area is built to whatever code is in force when the building permit is applied for.",
+    "For an addition, that touches insulation levels, air sealing and how the new space is heated. Ask the designer or contractor which version the drawings assume, and whether a permit filed before or after that date changes the wall, roof or heating plan. The answer belongs in writing before construction drawings are finished."
+   ]
+  },
+  {
+   "heading": "Zoning, septic and the ADU rule",
+   "paragraphs": [
+    "Single-family houses make up 56% of Canton's homes, and that is where additions mostly get built. Before any design, pull the plot plan and check the side, rear and front setbacks, along with any limit on lot coverage, with the Building Department. A rear addition that looks easy on paper can stop at a setback line.",
+    "Confirm early how the house disposes of wastewater. A home with its own leach field needs the local health board's sign-off under Title 5 when a bedroom is added, and the tank and field may have to be proven big enough before a permit is issued.",
+    "Since early 2025, Massachusetts has let owners in single-family zoning add one accessory apartment as of right, with a size limit of 900 square feet, or half of the existing house when that is smaller. Planned as an in-law wing, it is still a permitted building project and still sits inside the setback lines.",
+    "Matching the old house is the last test. The new roof should share the old pitch, the eaves should meet at one height, and trim widths and siding exposure should continue across, or the seam shows from the street. The Canton permit office and nearby towns are listed on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented nearby",
+  "text": "Needham, roughly 10 miles northwest, holds our nearest documented addition. Along the face of a colonial the crew dug, poured a concrete foundation and framed posts and a roof for a covered porch, with Tyvek visible on the wall. The photos cover digging, concrete and framing for open porch space; they do not show a heated room or anything in Canton."
+ },
+ "faqs": [
+  {
+   "q": "Will the new energy code make my addition cost more?",
+   "a": "It can change insulation and heating requirements. Ask for the drawings to state which code they follow and what changes if the permit date moves."
+  },
+  {
+   "q": "Is an in-law unit allowed on my lot?",
+   "a": "In a single-family zone, one unit of up to 900 square feet is allowed without special approval; it still needs a building permit and must respect setbacks."
+  },
+  {
+   "q": "We are on a septic system. Does adding a bedroom matter?",
+   "a": "It does. Bedroom count sizes a septic system, so the health board looks at it under Title 5 first."
+  }
+ ],
+ "sources": "DOER energy code adoption list, read 2026-11-03; ACS (B25024); Title 5.",
+ "derived": {}
+}

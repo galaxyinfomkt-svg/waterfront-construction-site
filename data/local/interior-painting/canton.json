@@ -1,0 +1,40 @@
+{
+ "service": "interior-painting",
+ "town": "canton",
+ "meta": "Interior painting in Canton, MA: plaster walls in pre-1940 homes, the per-room lead threshold, and painting around tenants in rented units.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Canton homes. By the Census count 26% of homes in town are rented and 11% were built before 1940, so a good part of interior work here is either scheduled around tenants or done over plaster with generations of paint on it. General prep and products are covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster and what is under the top coat",
+   "paragraphs": [
+    "Houses from before the war were plastered over wood lath, and plaster ages in its own way. Hairline cracks open along the lath lines, ceilings sag where the keys have let go, and paint peels in sheets when a newer latex coat sits on old oil without a bonding primer. A quick test tells you which: rub a corner with a rag dampened in denatured alcohol, and if paint softens and comes off, it is latex; if not, assume oil.",
+    "Sound plaster with cracks is taped with mesh and skimmed, not covered with heavy caulk. A sagging ceiling needs plaster washers or a new layer of board before any paint touches it. The estimate should separate this repair from the painting itself, since it is often the bigger share of the hours.",
+    "In a home older than 1978, sanding or scraping more than 6 square feet of painted surface in any one room brings the job under the state's lead-safe rules. Window sills, stair treads and door jambs are where old coats wear through first, so look there before deciding a room is simple."
+   ]
+  },
+  {
+   "heading": "Painting around the people who live there",
+   "paragraphs": [
+    "With roughly one home in four rented, many interior jobs fall in the gap between one tenant and the next, or happen while someone still lives in the unit. Ask for a room-by-room plan: which rooms are closed off and when, where furniture goes, and how long each space stays out of use. Low-odor, low-VOC paint is worth specifying when occupants stay, and bedrooms are better painted early in the day so they can air out.",
+    "For a landlord, the order of work matters as much as the colour. Ceilings first, then walls, then trim and doors, with the floors protected end to end. No building permit is needed for painting in Massachusetts; the town's offices for anything beyond that are on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "My walls are plaster. Can they just be rolled?",
+   "a": "If the surface is sound and the old coat is the same type as the new paint, yes. Cracks, loose areas and an oil base all need work first."
+  },
+  {
+   "q": "Is a whole-room repaint covered by the lead rules?",
+   "a": "Rolling over intact paint is not the trigger. Scraping or sanding more than 6 square feet in a room of a pre-1978 home is."
+  },
+  {
+   "q": "Can a rental unit be painted while the tenant is home?",
+   "a": "Yes, room by room, with a schedule agreed in advance and a paint chosen for low odor."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {"26": "100-74"}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "fiskdale",
+ "meta": "Kitchen remodeling in Fiskdale, MA: older kitchens, propane and gas ranges, which trades pull which permits, and what an itemized estimate should list.",
+ "answer": "Close to a quarter of Fiskdale homes, 23%, were built before 1960, and the kitchen of such a house can hide undersized wiring and old drain lines behind its walls. Waterfront Construction takes on village kitchens by planning the layout first, then lining up the trades it needs. Our [kitchen remodeling page](/services/kitchen-remodeling) compares cabinet, counter and layout options.",
+ "sections": [
+  {
+   "heading": "Propane, gas and the range",
+   "paragraphs": [
+    "Piped gas is rare as a heating fuel in the village: only 46 occupied homes heat with utility gas, while 73 use bottled propane from a tank on the lot. A gas range in a Fiskdale kitchen is therefore likely to run on propane, and moving it means extending a line from the tank or the existing manifold.",
+    "Any new or relocated gas pipe in Massachusetts is permitted work for a fitter holding a Massachusetts license. If you are thinking of switching to induction to drop the gas line entirely, the trade becomes electrical: a dedicated range circuit and a check of whether the panel has room. Decide this early, because it changes which wall the range can go on and who has to be in the house."
+   ]
+  },
+  {
+   "heading": "Behind the walls of a pre-1960 kitchen",
+   "paragraphs": [
+    "Houses from before 1960 may still run ungrounded two-wire circuits, galvanized supply lines that narrow inside with rust, or cast iron drains that have thinned at the joints. None of that shows until the wall is open, so plan for it. Ask for allowances written as separate lines: electrical upgrade, drain replacement, subfloor repair.",
+    "Floors in older kitchens are often out of level, and long runs of new cabinets will show every dip. Shimming takes care of small differences; a larger slope may need sistered joists or a new underlayment before cabinets go in."
+   ]
+  },
+  {
+   "heading": "Which permits, and what the estimate lists",
+   "paragraphs": [
+    "Swapping boxes, tops and surfaces alone is permit-free. Moving a wall, cutting a new window or changing structure is not. A sink or dishwasher on a new wall needs a licensed plumber's permit, and added wiring calls for a licensed electrician's permit. In Fiskdale every one of these goes through the Town of Sturbridge; the office is on our [Fiskdale page](/service-areas/fiskdale).",
+    "A good estimate lists demolition, rough plumbing, rough electrical, gas, drywall, cabinets, counters, backsplash, flooring, paint and appliance hookup as separate items. If a line reads only \"kitchen package,\" ask for it broken out; that is the only way to compare two quotes."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "Our documented kitchen is in Mansfield, 46 miles east: shaker doors in white, an island whose dark stone wraps down both ends, glass pendants and gray backsplash tile. The photos show the result, not the rough-in behind it."
+ },
+ "faqs": [
+  {
+   "q": "Is it simpler to leave the layout alone?",
+   "a": "Yes, and it keeps the job out of the building permit. Plumbing and wiring stay where they are."
+  },
+  {
+   "q": "Does a propane range need a different hookup than natural gas?",
+   "a": "The appliance needs the conversion kit for propane, and the fitter sizes the line for it. Tell the estimator which fuel you have."
+  },
+  {
+   "q": "Where does the dumpster go on a Main Street lot?",
+   "a": "That is a question for the site visit. On a busy road, staging off the shoulder is safer and should be planned."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Fiskdale CDP, B25034 and B25040; Massachusetts plumbing and gas code; 780 CMR.",
+ "derived": {}
+}

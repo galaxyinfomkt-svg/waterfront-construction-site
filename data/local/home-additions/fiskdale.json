@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "fiskdale",
+ "meta": "Home additions in Fiskdale, MA: Sturbridge zoning and setbacks, septic review for a new bedroom, the accessory dwelling rule and joining old to new.",
+ "answer": "Single-family houses make up 61% of Fiskdale's housing, and for any of them the lot lines and Sturbridge zoning fix the size of an addition long before the framing does. Waterfront Construction plans additions in the village starting with setbacks, wastewater and the joint between old and new. Types of additions and the build sequence are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning comes from Sturbridge",
+   "paragraphs": [
+    "Fiskdale has no zoning of its own; the Sturbridge bylaw applies. How far the new wall must stay from each property line, how tall it may be and how much of the lot buildings may cover will draw the box the design has to fit inside. Because Sturbridge's inspector doubles as zoning officer, a plan that crowds a line can be stopped at the permit stage. Get a plot plan of the lot before design starts, and mark the existing house on it to scale.",
+    "A design that needs a variance or special permit goes before a board, with public hearings. A smaller footprint, or building up instead of out, often avoids that."
+   ]
+  },
+  {
+   "heading": "Septic, sewer and the bedroom count",
+   "paragraphs": [
+    "Some Fiskdale lots may drain to a municipal pipe and others to a tank and leach field in the yard, and this has to be checked address by address; our sheet does not yet show which streets have sewer service. On septic, a new bedroom sends the plan to Sturbridge's health board under the state's Title 5 code, since a leach field is designed around a bedroom count. A family room or a larger kitchen does not count the same way, so the room's use matters.",
+    "Find out early: check for a sewer charge on the water bill, or ask the health office for the septic file on the address. That single answer can reshape the floor plan."
+   ]
+  },
+  {
+   "heading": "An apartment for family, and a clean join",
+   "paragraphs": [
+    "A state law in effect from February 2, 2025 lets a single-family lot add an in-law apartment without special zoning relief, capped at 900 square feet or at half the size of the main dwelling, whichever is less. For a family wanting a parent nearby, that can be a small attached wing or a converted garage. Owners live in 70% of Fiskdale's occupied homes, which is the setting the rule was written for.",
+    "Joining new to old means matching the floor height, rooflines, siding and trim. On a 1990s or 2000s colonial that is straightforward; on an older cape, plan for floors that are not level and walls that are not plumb. The permit is filed with Sturbridge, and its address is on our [Fiskdale page](/service-areas/fiskdale)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the ground up",
+  "text": "The Needham case study, 47 miles east, follows a front porch addition on a colonial from the dug trench and fresh concrete to framed posts and rafters. It shows how an addition meets an existing wall, not a Fiskdale lot or its zoning."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a bathroom without septic review?",
+   "a": "A bathroom alone usually does not change the bedroom count, but confirm with the health office before design is final."
+  },
+  {
+   "q": "Does a condo owner have any route to an addition?",
+   "a": "Rarely. The land is usually common property, so the association would have to agree."
+  },
+  {
+   "q": "Is a second story easier than a wing?",
+   "a": "A second story keeps the yard and skips new foundation, but the roof comes off and the first-floor framing must carry the load. A wing leaves the roof alone. Setbacks and framing usually settle it."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Fiskdale CDP, B25024 and B25003; 310 CMR 15.000; MA ADU law (2024); Sturbridge inspectional services.",
+ "derived": {}
+}

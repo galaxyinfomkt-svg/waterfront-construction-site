@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "north-attleborough",
+ "meta": "Kitchen remodeling in North Attleborough, MA: what 1950s to 1970s walls hide, which trades pull permits, and a finished kitchen 7 miles away in Mansfield.",
+ "answer": "Waterfront Construction remodels kitchens in North Attleborough, where the median home dates from 1974 and a kitchen may already have been redone once or twice. What the walls hold, from wiring to drains, sets the order of work more than the cabinet choice does. Planning steps are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Houses from the 1950s through the 1970s",
+   "paragraphs": [
+    "A third of the town's homes went up in three decades: 12% in the 1950s, 8% in the 1960s and 13% in the 1970s. Kitchens of that era were usually small and closed off, built around one run of cabinets with few counter outlets.",
+    "Opening them often meets a bearing wall, galvanized or early copper supply lines, and a branch circuit shared with other rooms. Ask the estimate to spell out what happens if a wall comes down: the beam size, posts carried to the foundation, and patching the ceiling and floor where the wall stood.",
+    "Floors deserve a look too. A kitchen from those decades may have two or three layers of sheet vinyl or tile over the original subfloor, and old resilient flooring and its adhesive can contain asbestos. A sample before demolition decides whether the layers come up or are covered with new underlayment."
+   ]
+  },
+  {
+   "heading": "Trades, permits and sequence",
+   "paragraphs": [
+    "New cabinets, tops and finishes set where the old ones stood require no building permit. Moving a wall, the sink or a gas range, or adding circuits, does, and each trade pulls its own: a licensed plumber or gas fitter for supply, drain and gas lines, a licensed electrician for new circuits.",
+    "Inspections set the order of work: demolition, rough plumbing and wiring, inspection, insulation and wallboard, then cabinets, counters, backsplash and fixtures. A layout that keeps the sink on its current wall saves drain work. A range hood ducted outside needs a clear route through a wall or roof, which is easier to plan before the cabinets are drawn. Where the building permit is filed is on the [North Attleborough page](/service-areas/north-attleborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen nearby",
+  "text": "The nearest finished kitchen we have photographed is in Mansfield, about 7 miles northeast: white shaker cabinets, an island with a dark veined top that drops to the floor in a waterfall edge, three glass pendants above it and a gray tile backsplash. It shows the finished room, not the wiring or plumbing behind it, and not a permit in North Attleborough."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep using the kitchen during the remodel?",
+   "a": "Usually not the room itself. A temporary setup elsewhere with the fridge, a microwave and a nearby sink makes the gap easier."
+  },
+  {
+   "q": "Do new cabinets need a permit?",
+   "a": "Not cabinets, counters or finishes alone. Moving plumbing or gas or adding wiring needs permits from the licensed trades."
+  },
+  {
+   "q": "Should appliances be chosen first?",
+   "a": "Yes. Cabinet openings, outlets and gas or venting depend on exact models, so pick them before the layout is final."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035)."
+}

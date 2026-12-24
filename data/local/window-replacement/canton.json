@@ -1,0 +1,45 @@
+{
+ "service": "window-replacement",
+ "town": "canton",
+ "meta": "New windows for Canton, MA homes: picking glass by heating fuel, lead-safe work on pre-1978 openings, sash-weight pockets and the state permit.",
+ "answer": "Canton homeowners replacing windows should start from how the house is heated. Of 9,630 occupied homes the Census counts in town, 60% burn utility gas, 19% run on electricity and 16% on fuel oil, and Waterfront Construction prices glass with that in mind. The difference between a pocket insert and a full tear-out is laid out on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heating fuel decides the glass",
+   "paragraphs": [
+    "Turned into households, the survey shows 5,754 on gas, 1,859 electric and 1,574 on oil, with propane and wood making up a small remainder. Eversource is the supplier for both gas and power here; Canton has no town-owned light plant.",
+    "Where heat is electric, it is usually baseboard or wall heaters, and resistance heat charges full price for every bit of warmth lost through a leaky sash. Oil is the other exposed group, since its price swings season to season. For those homes, ask for a separately priced upgrade on the coldest elevations, either a lower-U glass package or a triple-glazed unit, so you can see what the extra performance costs. In a house on gas, the return usually comes more from sealing the gap between frame and rough opening than from exotic glass.",
+    "Brand names hide a lot. A proposal should copy the NFRC sticker figures for every opening, the U-factor and the solar gain number, so bids can be set side by side on performance."
+   ]
+  },
+  {
+   "heading": "Pre-1980 frames and lead dust",
+   "paragraphs": [
+    "Half the town's homes went up before 1980. For a house older than 1978, state rules make each window swap a lead-safe job regardless of size, because removing stops, parting beads and old sashes breaks painted surfaces. A written bid should name who sets up the plastic, how dust is controlled and how the old units leave.",
+    "Many older openings still have sash weights hanging in hollow pockets beside the jambs. A pocket insert keeps the interior casing and the surrounding plaster untouched, which is its main appeal, but those pockets must be stuffed with insulation before the new unit goes in, or cold air keeps pouring down them. Test the sill and the base of each jamb with an awl. Soft wood points to a complete tear-out with the new frame flashed into the wall.",
+    "Since the start of 2026 the 25C federal credit no longer applies to windows. Every replacement in Massachusetts runs under a building permit; Canton's office is named on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window photos from a recent exterior",
+  "text": "Our documented window work is a Lynnfield exterior remodel, roughly 27 miles north. Black units, three of them arch-topped, went into a new addition and a re-wrapped upper floor. The photos show new frames lapped into fresh housewrap; they do not show a pocket insert in an old weighted opening."
+ },
+ "faqs": [
+  {
+   "q": "We heat with electric baseboard. Is triple glazing worth the money?",
+   "a": "Get it quoted for the coldest walls with the U-factor of both choices printed, then judge by the price gap."
+  },
+  {
+   "q": "Will new windows mean new casing inside?",
+   "a": "A pocket insert normally leaves it alone. A full tear-out often replaces it, so ask which method each opening assumes."
+  },
+  {
+   "q": "What happens to the old aluminum storms?",
+   "a": "They are usually removed, since the new unit seals by itself and a storm in front of it can hold condensation. Mention it at the estimate if you want them kept."
+  }
+ ],
+ "sources": "ACS 2020-24 heating fuel (B25040) and year built; MassGIS; 454 CMR 22.00.",
+ "derived": {}
+}

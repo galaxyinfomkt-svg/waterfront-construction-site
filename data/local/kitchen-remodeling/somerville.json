@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "somerville",
+ "meta": "Kitchen remodeling in Somerville, MA: gas ranges and two gas utilities, old wiring behind plaster, kitchens stacked over kitchens, and which trades file.",
+ "answer": "A kitchen remodel in Somerville usually starts with a gas line and ends with a room that sits directly above or below another family's kitchen. Waterfront Construction plans kitchens there around both facts. Layout, cabinets and the steps of a typical project are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas, electric and who supplies them",
+   "paragraphs": [
+    "The Census counts 24,824 occupied Somerville homes heated by gas, which means a gas main already reaches most buildings and often the kitchen too. Gas reaches the city through Eversource (NSTAR Gas) or National Grid (Boston Gas), depending on the street, and Eversource supplies the electricity.",
+    "Moving a range, adding a gas cooktop on an island or capping a line for an induction cooktop is work for a Massachusetts-licensed gas fitter, who files the gas permit. Switching to induction or an electric range also means a new dedicated circuit. In a two- or three-family each unit has its own panel, sometimes an old and small one, so have the electrician check its capacity before you settle on appliances; a service upgrade goes through the electric utility and adds a step to the schedule."
+   ]
+  },
+  {
+   "heading": "What a pre-war kitchen hides",
+   "paragraphs": [
+    "Behind plaster and lath in a house of this age you may find knob-and-tube wiring, galvanized supply pipe that has narrowed inside, and a floor that slopes toward the centre of the house. Once a wall is open the inspector will expect old wiring in it to be replaced, so carry an allowance for that in the budget rather than spending it all on finishes.",
+    "Floors are levelled before cabinets go in, by sistering or shimming joists from below if the unit under it allows access, or by sleepers and new subfloor from above. Base cabinets set on an out-of-level floor never close right.",
+    "In a stacked building the sink drain usually ties into a stack shared with the kitchens above and below. Keeping the sink on the same wall avoids opening another unit's ceiling. The range hood should duct straight outside through the nearest exterior wall, not into a chase."
+   ]
+  },
+  {
+   "heading": "Permits and paperwork",
+   "paragraphs": [
+    "New cabinets, counters and finishes need no building permit. Taking out or moving a wall does, and so does any gas, plumbing or electrical change, each filed by the licensed trade. Somerville takes building applications online; our [Somerville page](/service-areas/somerville) has the office and how to file."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "Our kitchen case study is in Mansfield, about 25 miles south: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room; they do not show the rough-in behind the walls or a kitchen in a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen move to another wall in our unit?",
+   "a": "Yes, if a new drain can reach the shared stack with proper slope and venting. Ask the plumber to confirm that before the layout is drawn."
+  },
+  {
+   "q": "Does the condo association have a say?",
+   "a": "Usually over anything that touches shared pipes, structure or the exterior wall for a hood duct. Read the master deed and bylaws before ordering cabinets."
+  },
+  {
+   "q": "Is induction a good choice in an old unit?",
+   "a": "It can be, if the panel has room for a dedicated circuit. That check comes first; the appliance comes after."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); MassGIS utility provider layers; Somerville ISD, read 2026-12-24."
+}

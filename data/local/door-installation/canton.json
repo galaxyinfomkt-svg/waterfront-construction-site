@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "canton",
+ "meta": "Door installation in Canton, MA: townhouse entries, sills and thresholds that shed water, swing direction, and asking whether a permit applies.",
+ "answer": "Waterfront Construction installs entry, patio and storm doors in Canton. Beside its detached houses, the town has 651 attached single-family homes, and replacing a townhouse door is a different job from hanging one on a freestanding colonial. Door styles and frames in general are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Doors in attached homes",
+   "paragraphs": [
+    "A townhouse front door usually shares a wall on one side, sometimes both, and the frame may be tied into trim or a porch roof that belongs to the whole building. Before measuring, read the association's rules: many fix the door style, colour and hardware finish for every unit so the row stays uniform, and some require the board's written approval before work begins.",
+    "In attached rows, the door is often the only opening on that face, so it takes every storm from one direction. A recessed entry under an overhang is forgiving. A door flush with the facade on the weather side is not, and that is where the sill and threshold details below matter most.",
+    "Ask whether the new unit is a complete pre-hung door or a slab hung in the existing frame. A slab costs less but inherits any rot or twist in the old jambs."
+   ]
+  },
+  {
+   "heading": "Sill, threshold and swing",
+   "paragraphs": [
+    "Water does its damage at the bottom of a door. The rough opening should get a sloped sill pan or a formed membrane that turns up at the back and sides, so any water that gets past the sill drains out instead of into the subfloor. Check that the finished threshold sits high enough above the step to stay clear of packed snow, yet low enough that nobody trips on it.",
+    "Entry doors are typically hung to swing in. An out-swing door seals tighter as wind presses on it and keeps the interior floor clear, but its hinges are outside and need security pins, and it should not open over a step where a person would have to back down. Patio doors raise a separate question: a slider needs a clean track and a sill that drains, while a hinged French pair needs room to open.",
+    "On a house built before 1978, swapping a door alone does not normally trigger the state lead-safe rules; they apply once the painted area disturbed goes past 6 square feet in a room or 20 outside."
+   ]
+  },
+  {
+   "heading": "The permit question",
+   "paragraphs": [
+    "The state's permit table marks exterior door replacement as a maybe, leaving the decision to the local building official. Widening an opening or adding a new one changes the framing, and that needs a building permit. Ask the Canton Building Department about your specific door before the order is placed; how to reach it is on our [Canton page](/service-areas/canton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our documented work",
+  "text": "Our door work is photographed on the Lynnfield exterior remodel, about 27 miles north of Canton, where new entries went in along with a front porch, windows and white siding. It shows a door set into a new, wrapped wall. It does not show a townhouse unit or an association replacement."
+ },
+ "faqs": [
+  {
+   "q": "Do I need my condo association's approval for a new front door?",
+   "a": "Often, yes. Read the rules first, since many associations specify the style and colour and want approval in writing."
+  },
+  {
+   "q": "Is an out-swing entry door a good idea?",
+   "a": "It can seal better against wind-driven rain, but it needs secure hinges and space outside to open safely."
+  },
+  {
+   "q": "Will a door replacement need a permit in Canton?",
+   "a": "Not always. A straight swap is the local official's call; changing the size of the opening needs a permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); MA permit table for door replacement; 454 CMR 22.00.",
+ "derived": {}
+}
