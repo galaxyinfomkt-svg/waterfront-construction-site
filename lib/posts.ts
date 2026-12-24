@@ -135,16 +135,16 @@ export const posts: Post[] = [
     seoTitle: "Kitchen Remodel Cost in Massachusetts (2026 Guide)",
     description: "A midrange minor kitchen remodel averaged $28,936 in New England and recouped 134.3% (Cost vs. Value 2025). What drives kitchen prices in Massachusetts.",
     excerpt: "A New England cost benchmark for a minor kitchen remodel, how a major remodel differs, what moves the price in Massachusetts, permits, timing and a kitchen we remodeled in Mansfield.",
-    answer: `Remodeling magazine's 2025 Cost vs. Value report puts the New England average for a midrange minor kitchen remodel, which keeps the layout and cabinet boxes, at ${$("minorKitchen")}. A major remodel with new cabinets and a new layout costs more. In Massachusetts, new cabinets, layout changes and what turns up behind old walls move the price most.`,
+    answer: `For a midrange minor kitchen remodel, one that keeps the layout and the cabinet boxes, the 2025 Cost vs. Value report from Remodeling magazine gives a New England average of ${$("minorKitchen")}. Replace the cabinets or move the sink, range or walls and the job becomes a major remodel, which costs more. In Massachusetts houses, cabinetry, trade work and what turns up inside old walls swing the price hardest.`,
     category: "Cost guides",
     published: KITCHEN_COMMIT,
-    modified: REWRITE,
+    modified: "2026-12-24T20:00:00-05:00",
     image: `${PR}/kitchen-remodel-mansfield-ma-01.webp`,
     photo: {
       alt: "Remodeled kitchen in Mansfield, MA with white shaker-style cabinets, a stainless refrigerator, a dark stone-look island and three glass pendant lights",
-      caption: "A kitchen we remodeled in Mansfield, MA.",
+      caption: "Shaker cabinets, a stone-look island and glass pendants in a kitchen we remodeled in Mansfield, MA.",
       href: "/projects/kitchen-remodel-mansfield-ma",
-      hrefLabel: "See the Mansfield kitchen project",
+      hrefLabel: "Mansfield kitchen: more photos",
       place: MANSFIELD,
     },
     related: {
@@ -152,99 +152,107 @@ export const posts: Post[] = [
       projects: ["kitchen-remodel-mansfield-ma", "bathroom-remodels"],
       posts: ["bathroom-remodel-cost-massachusetts", "5-remodels-that-add-the-most-home-value", "do-you-need-a-permit-to-remodel-massachusetts", "how-to-choose-a-contractor-in-massachusetts"],
     },
+    bandHeading: "Price your kitchen line by line",
     sections: [
       {
-        id: "cost-table", h: "What does a kitchen remodel cost in New England?", blocks: [
+        id: "benchmark", h: "What a minor kitchen remodel averaged in New England", blocks: [
           { table: {
-            caption: "Minor kitchen remodel cost: New England average (Cost vs. Value 2025)",
-            head: ["Project", "Typical scope (about 200 sq ft kitchen)", "New England average, 2025", "Cost recouped at resale"],
+            caption: "Midrange minor kitchen remodel, New England (Cost vs. Value 2025)",
+            head: ["Project", "What the report's job includes (a kitchen of about 200 sq ft)", "2025 New England average cost", "Share of cost recouped when sold"],
             rows: [
-              ["Minor remodel, midrange", "New cabinet fronts and hardware, laminate counters, sink and faucet, oven and cooktop, flooring and paint; layout and cabinet boxes stay", $("minorKitchen"), pct("minorKitchen")],
+              ["Minor kitchen remodel, midrange", "Cabinet boxes and layout stay; new cabinet fronts and hardware, laminate counters, sink and faucet, oven and cooktop, flooring and paint", $("minorKitchen"), pct("minorKitchen")],
             ],
-            note: CVV_NOTE,
+            note: `${CVV_CREDIT} Treat it as a regional average for a standard job, not a quote for your kitchen.`,
           } },
-          { p: `The same report also prices midrange and upscale major kitchen remodels, with new cabinets, an island or a new layout. Those cost more than a minor remodel and recoup a smaller share of their cost at resale; we don't repeat their figures here, and ${FULL_REPORT}.` },
-          { p: "Use this number as a reference point, not a price list. It describes a standard project in a typical New England house. We don't publish our own price ranges; we price each kitchen from an itemized estimate after a free visit, so you can see where the money goes." },
+          { p: `Spread over the report's 200 sq ft kitchen, that comes to about ${perSqFt("minorKitchen", 200)} per square foot of floor. That is a standard refresh in a typical house, priced before anyone has looked behind your walls.` },
+          { p: "Cost vs. Value also tracks major kitchen remodels, with new cabinets and usually a new plan. They cost more and get back less at sale; their figures are left out here and sit in the free New England download at [costvsvalue.com](https://www.costvsvalue.com)." },
+          { p: "Our own kitchen prices are not posted: after a free visit, each part of your job is priced on its own line." },
         ],
       },
       {
-        id: "minor-vs-major", h: "What's the difference between a minor and a major kitchen remodel?", blocks: [
-          { p: "A minor remodel keeps the layout and the cabinet boxes. A major remodel replaces the cabinets and usually changes how the room works." },
+        id: "refresh-or-remodel", h: "Refresh or full remodel: how to tell which kitchen you have", blocks: [
+          { p: "The dividing line is the cabinet boxes. If they stay, the job is a minor remodel. If they go, it is a major one, and the layout usually changes with them." },
           { ul: [
-            "Minor: new doors and drawer fronts (or painted cabinets), new counters, sink and faucet, new appliances, flooring, lighting fixtures and paint. Plumbing and gas stay where they are.",
-            "Major: new cabinets, often an island or a new layout, new counters and appliances, new lighting circuits, and sometimes moved plumbing, a moved gas line or a removed wall.",
+            "Keep the boxes when they are square, solid and dry. Check under the sink: a swollen or stained cabinet floor there means a past leak, and that box may need replacing.",
+            "A refresh replaces doors and drawer fronts (or paints them), counters, sink and faucet, appliances, flooring, light fixtures and paint; water, drain and gas lines stay put.",
+            "A major remodel brings new cabinetry, often an island or a new plan, new circuits, and sometimes a moved sink, gas line or wall.",
           ] },
-          { p: "The extra cost of a major remodel is mostly new cabinetry, layout changes and the trade work that comes with them." },
+          { p: "The price gap is mostly the new cabinets plus the plumbing, electrical and framing a new layout drags along." },
         ],
       },
       {
-        id: "cost-drivers", h: "What drives the cost of a kitchen remodel in Massachusetts?", blocks: [
+        id: "line-items", h: "Where the money goes in a Massachusetts kitchen", blocks: [
           { ul: [
-            "Cabinets: stock, semi-custom and custom cabinets differ widely in price, and cabinetry is often the largest single line item.",
-            "Countertops: laminate, quartz and natural stone cover a wide range, and edge details and cutouts add to it.",
-            "Moving the sink, range or gas line: plumbing and gas work is done by licensed plumbers and gas fitters, who pull their own permits.",
-            "Electrical work: new circuits, under-cabinet lighting and outlets are done by a licensed electrician under an electrical permit.",
-            "Removing or moving walls: structural changes need a building permit, and a bearing wall may need an engineered beam.",
-            "Older houses: opening walls can uncover outdated wiring, old plumbing or water damage. In homes built before 1978, disturbing painted surfaces triggers lead-safe work rules.",
-            "Appliances: the step from standard to professional-grade appliances is a large swing on its own.",
+            "Cabinetry is usually the biggest line, and stock, semi-custom and custom lines sit far apart in price.",
+            "Counters run from laminate to quartz to natural stone; cutouts and upgraded edges add fabrication time.",
+            "Appliances: professional-grade units are a large price step over standard ones.",
+            "Plumbing and gas: a relocated sink, dishwasher or range brings in a licensed plumber or gas fitter, working under a permit they file themselves.",
+            "Electrical: new appliance circuits, under-cabinet lights and counter outlets are run by a licensed electrician on an electrical permit.",
+            "Walls: taking out or shifting a wall needs a building permit, and a wall that carries load may call for an engineered beam.",
+            "Old houses: the walls of an older Massachusetts house can hide ungrounded wiring, tired pipe or rot from an old leak, which can't be priced until it is seen.",
           ] },
-          { p: "Our [Massachusetts permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#kitchens-baths) explains which kitchen work needs which permit." },
+          { callout: `Kitchens in houses built before 1978 carry extra rules. If paid work disturbs more than 6 sq ft of painted surface in a room (20 sq ft on the exterior), or replaces any window, it has to be done lead-safe: the company needs a Massachusetts Lead-Safe Renovation Contractor license and a certified renovator directing the work. Details: ${LEAD_LINK}.` },
         ],
       },
       {
-        id: "permits", h: "Do you need a permit for a kitchen remodel in Massachusetts?", blocks: [
-          { p: "Usually, once the work goes beyond replacing finishes. Moving walls or changing the structure needs a building permit, and plumbing, gas and electrical work need separate permits pulled by the licensed tradespeople doing it. Replacing cabinets and counters in place usually doesn't need a building permit, but your town's building department has the final word." },
+        id: "sequence", h: "In what order a kitchen remodel happens", blocks: [
+          { ol: [
+            { t: "Selections and orders", d: "Cabinets, counters and appliances are chosen and ordered first. Cabinet lead time usually sets the start date." },
+            { t: "Permits and demolition", d: "Permits are filed, then the old kitchen comes out and any hidden damage is found and priced." },
+            { t: "Rough-in and inspection", d: "Pipes, gas and wiring are moved or added, then inspected while the walls are open." },
+            { t: "Cabinets, counters and finish", d: "Cabinets are set and leveled, stone or quartz tops are measured from them, then come the backsplash, trim, appliances and final inspections." },
+          ] },
+          { p: "With materials on site, the construction typically runs about 3 to 6 weeks. Permit review and cabinet lead time come before that window." },
         ],
       },
       {
-        id: "timeline", h: "How long does a kitchen remodel take?", blocks: [
-          { p: "Kitchens typically take about 3 to 6 weeks of work once materials are in. Cabinets are often the item with the longest lead time, so the order date matters as much as the construction schedule. Permits add time before work starts." },
+        id: "permits", h: "Which parts of a kitchen job need a permit?", blocks: [
+          { p: "New cabinets and counters set where the old ones stood usually need no building permit; moving or removing a wall does. Plumbing, gas and electrical work each carry a separate permit, filed by the licensed tradesperson doing it. The local building department makes the call, and the [kitchen and bath section of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#kitchens-baths) walks through each case." },
         ],
       },
       {
-        id: "save", h: "Where can you save on a kitchen remodel?", blocks: [
-          { p: `The resale data favors restraint: in New England, the midrange minor remodel recouped ${pct("minorKitchen")} of its cost, while major remodels recouped a smaller share. Ways to get the most change per dollar:` },
+        id: "value", h: "Getting the most kitchen for the money", blocks: [
+          { p: `Resale figures reward a lighter touch. The midrange minor remodel got back ${pct("minorKitchen")} of its cost in the 2025 New England data; the major remodels got back less. Where to hold back and where to spend:` },
           { ul: [
-            "Keep the sink, range and dishwasher where they are, so plumbing and gas lines don't move.",
-            "Keep solid cabinet boxes and replace the doors and drawer fronts, or paint them.",
-            "Choose mid-range counters and spend where you touch every day: drawers, hardware, the faucet and lighting.",
-            "Settle every selection before work starts. Changes after cabinets are ordered are the most expensive kind.",
+            "Leave the sink, range and dishwasher where they are, so no drain, supply or gas line moves.",
+            "Reuse sound cabinet boxes with new doors and drawer fronts, or have them painted.",
+            "Spend on what you handle daily (drawer slides, hardware, the faucet, lighting) and accept a mid-priced counter.",
+            "Finish every selection before ordering; a change after the cabinets are on order costs the most.",
           ], marker: "check" },
         ],
       },
       {
-        id: "example", h: "What did our Mansfield kitchen remodel include?", blocks: [
-          { p: "The kitchen in the photo at the top of this guide is a remodel we did in Mansfield. The finished room has white shaker-style cabinets, a large island with a dark stone-look countertop and a waterfall edge, stainless appliances and three glass pendant lights over the island. See more photos on the [Mansfield kitchen project page](/projects/kitchen-remodel-mansfield-ma)." },
+        id: "mansfield", h: "Our Mansfield kitchen: what the finished room has", blocks: [
+          { p: "The lead photo shows a kitchen we remodeled in Mansfield. It now has white shaker-style cabinets, stainless appliances and a large island with a dark stone-look waterfall counter under three glass pendants; the [Mansfield project page](/projects/kitchen-remodel-mansfield-ma) has more photos." },
           { figure: {
             src: `${PR}/kitchen-remodel-mansfield-ma-02.webp`,
             alt: "Kitchen island with a dark veined stone-look countertop and waterfall edge, white cabinets and a sliding door, Mansfield, MA",
-            caption: "The island's waterfall countertop edge in the Mansfield kitchen.",
+            caption: "Close-up of the waterfall edge on the Mansfield island.",
             href: "/projects/kitchen-remodel-mansfield-ma",
-            hrefLabel: "See the project",
+            hrefLabel: "Mansfield kitchen photos",
             place: MANSFIELD,
           } },
-          { p: "We remodel kitchens across our service area, including [kitchen remodeling in Mansfield](/services/kitchen-remodeling/mansfield) and [in Framingham](/services/kitchen-remodeling/framingham), where a client shared this about their new kitchen:" },
+          { p: "See also [kitchen remodeling in Mansfield](/services/kitchen-remodeling/mansfield) and [kitchen remodeling in Framingham](/services/kitchen-remodeling/framingham). A Framingham homeowner wrote this after their remodel:" },
           { testimonial: "Susan D." },
         ],
       },
       {
-        // Never use the id "estimate" for content: it is reserved for the estimate form (global "Free estimate" CTAs scroll to it; V5.1).
-        id: "accurate-estimate", h: "How do you get an accurate kitchen estimate?", blocks: [
+        id: "reading-bids", h: "How to compare kitchen bids line by line", blocks: [
           { ul: [
-            "Ask for an itemized estimate that lists cabinets, counters, appliances, trade work, permits and any allowances separately.",
-            "Ask what each allowance covers. A low allowance for cabinets or tile makes a bid look cheaper than it is.",
-            `Get it in writing. ${CONTRACT_RULE}`,
-            "Check the contractor before you sign: our [pre-hire checklist](/blog/how-to-choose-a-contractor-in-massachusetts) covers the registration, license and insurance to look up.",
+            "Ask for separate lines for cabinets, counters, appliances, each trade, permits and every allowance.",
+            "Ask what each allowance buys; a thin one makes a bid look low and returns as a change order.",
+            "Put it in a contract. Massachusetts law requires a written contract for home improvement work over $1,000 on an owner-occupied home, and caps the deposit at one-third of the price or the cost of special-order materials, whichever is greater.",
+            "Look the contractor up before signing; our [contractor checklist](/blog/how-to-choose-a-contractor-in-massachusetts) lists the registration, license and insurance records to check.",
           ] },
-          { p: "For the full scope of what we build, see our [kitchen remodeling service](/services/kitchen-remodeling)." },
+          { p: "Everything we build in kitchens is on the [kitchen remodeling service page](/services/kitchen-remodeling)." },
         ],
       },
     ],
     faqs: [
-      { q: "Is a kitchen remodel worth it for resale in Massachusetts?", a: `Smaller updates pay back more. In the 2025 Cost vs. Value data for New England, a midrange minor kitchen remodel recouped ${pct("minorKitchen")} of its cost at resale, while major remodels recouped a smaller share. A major remodel is usually about how you live, not resale.` },
-      { q: "What's the most expensive part of a kitchen remodel?", a: "Usually the cabinets, followed by counters, appliances and any trade work needed to move plumbing, gas or walls." },
-      { q: "Can we keep using the kitchen during the remodel?", a: "Not during demolition and installation. Many families set up a temporary kitchen in another room with the refrigerator and a microwave for those weeks." },
-      { q: "What should a kitchen remodel contract include?", a: "Both parties' names and addresses, the contractor's Home Improvement Contractor registration number, start and completion dates, the detailed scope and materials, the total price and payment schedule, and who obtains the permits. The deposit is capped at one-third of the price or the cost of special-order materials, whichever is greater." },
+      { q: "Does a kitchen remodel pay off when you sell in Massachusetts?", a: `The smaller job does. A midrange minor kitchen remodel recouped ${pct("minorKitchen")} in the 2025 New England figures, while the major remodels returned less of their price. A major remodel is mostly a choice about how you want to cook and live.` },
+      { q: "Which part of a kitchen remodel costs the most?", a: "Cabinetry, in most kitchens. Counters and appliances come next, then whatever plumbing, gas, electrical or wall work the plan requires." },
+      { q: "Can we cook at home while the kitchen is torn out?", a: "Not in the kitchen itself during demolition and installation. Families often set up the refrigerator and a microwave in another room." },
+      { q: "What belongs in a kitchen remodel contract?", a: "Both parties' names and addresses, the contractor's Home Improvement Contractor registration number, start and finish dates, the scope and materials, the price and payment schedule, and who pulls the permits. The deposit can't exceed one-third of the price, or the special-order materials cost if higher." },
     ],
     sources: [S.cvv, S.cvvData, S.c142a2, S.contract, S.lead],
     tags: ["kitchen remodeling", "remodeling costs", "Massachusetts"],
@@ -257,88 +265,98 @@ export const posts: Post[] = [
     seoTitle: "Bathroom Remodel Cost in Massachusetts (2026 Guide)",
     description: "A midrange 5x7-foot bathroom remodel averaged $27,559 in New England and recouped 90.5% (Cost vs. Value 2025). How tile, layout and plumbing move the price.",
     excerpt: "A New England cost benchmark for a midrange bathroom remodel, how an upscale remodel differs, what moves the price in Massachusetts, permits, timing and why waterproofing matters.",
-    answer: `Remodeling magazine's 2025 Cost vs. Value report puts the New England average for a midrange remodel of a 5-by-7-foot bathroom at ${$("bathMid")}. An upscale remodel that enlarges and re-plans the room costs more. In Massachusetts, moving plumbing, the amount of tile and water damage found behind old walls move the price most.`,
+    answer: `A midrange remodel of a 5-by-7-foot bathroom averaged ${$("bathMid")} across New England in 2025, according to the Cost vs. Value report published by Remodeling magazine. Enlarging or re-planning the room moves it into upscale territory, at a higher price. In Massachusetts the biggest swings come from relocating drains, how much wall gets tiled, and rot hidden around an old tub or toilet.`,
     category: "Cost guides",
     published: SIX_POSTS_COMMIT,
-    modified: REWRITE,
+    modified: "2026-12-24T20:00:00-05:00",
     image: `${PR}/bathroom-remodels-03.webp`, // the file itself is now cropped (no baked-in banner), so no CSS crop
     photo: {
       alt: "Walk-in shower with marble-look tile walls, a hexagon mosaic floor and a hinged glass door, next to a toilet",
-      caption: "A walk-in shower from one of our recent bathroom remodels in Massachusetts.",
+      caption: "Marble-look tile, a hexagon mosaic floor and a hinged glass door in one of our Massachusetts bathroom remodels.",
       href: "/projects/bathroom-remodels",
-      hrefLabel: "See more of our bathroom remodels",
+      hrefLabel: "More bathroom remodels",
     },
     related: {
       services: ["bathroom-remodeling"],
       projects: ["bathroom-remodels", "kitchen-remodel-mansfield-ma"],
       posts: ["kitchen-remodel-cost-massachusetts", "do-you-need-a-permit-to-remodel-massachusetts", "how-to-choose-a-contractor-in-massachusetts", "5-remodels-that-add-the-most-home-value"],
     },
+    bandHeading: "Have your bathroom measured and priced",
     sections: [
       {
-        id: "cost-table", h: "What does a bathroom remodel cost in New England?", blocks: [
+        id: "benchmark", h: "The 5-by-7 benchmark and what it buys", blocks: [
           { table: {
-            caption: "Bathroom remodel cost: New England average (Cost vs. Value 2025)",
-            head: ["Project", "Typical scope", "New England average, 2025", "Cost recouped at resale"],
+            caption: "The benchmark bathroom: Cost vs. Value 2025, New England division",
+            head: ["Project", "Work in the benchmark job", "Average job cost, New England 2025", "Resale value recouped"],
             rows: [
-              ["Bathroom remodel, midrange", "Update a 5 × 7 ft bathroom: new tub with ceramic tile surround, toilet, fixtures, vanity with solid-surface top and tile floor", $("bathMid"), pct("bathMid")],
+              ["Midrange bathroom remodel", "A 5 × 7 ft bathroom updated with a new tub and ceramic tile surround, toilet, fixtures, a vanity with a solid-surface top and a tile floor", $("bathMid"), pct("bathMid")],
             ],
-            note: CVV_NOTE,
+            note: `${CVV_CREDIT} It is a New England average for a standard job, not a quote: your bathroom is priced from its own measurements and selections.`,
           } },
-          { p: `The same report also prices an upscale bathroom remodel, which enlarges the room and moves fixtures, and bathroom additions. Those larger projects cost more and recoup a smaller share of their cost at resale; we don't repeat their figures here, and ${FULL_REPORT}.` },
-          { p: "We don't publish our own price ranges. Every bathroom is priced from an itemized estimate after a free visit, because tile choices, the shower design and what's behind the walls vary so much from house to house." },
+          { p: `Divide that by 35 square feet of floor and you get about ${perSqFt("bathMid", 35)} per square foot. A small bathroom still needs a plumber, an electrician, a tile setter and a carpenter, and their setup and inspections barely shrink with the room.` },
+          { p: "The report also covers an upscale bathroom remodel, which enlarges the room and relocates fixtures, and bathroom additions. Both cost more and win back a smaller part at sale; their figures are in the free New England download at [costvsvalue.com](https://www.costvsvalue.com)." },
+          { p: "There is no Waterfront price list for bathrooms: tile, shower design and framing condition vary too much, so each room is priced part by part after a free look." },
         ],
       },
       {
-        id: "midrange-vs-upscale", h: "What's the difference between a midrange and an upscale bathroom remodel?", blocks: [
+        id: "behind-the-tile", h: "What goes behind the tile, and why it decides how long a shower lasts", blocks: [
+          { p: "Tile and grout let water through. A shower stays dry inside the walls only because of the layer under the tile: a waterproofing membrane or a sealed backer-board system, lapped and sealed at every corner, niche and bench, over a shower floor that pitches to the drain. When that layer is missing or badly built, water can soak the framing for years unnoticed." },
+          { callout: "At each estimate, ask which waterproofing system goes behind the tile and how the shower pan is tested before any tile is set. If a bidder can't answer both plainly, get another bid." },
+        ],
+      },
+      {
+        id: "price-movers", h: "Choices that move a Massachusetts bathroom's price", blocks: [
+          { table: {
+            caption: "What raises the cost of a bathroom remodel, and why",
+            head: ["Choice or condition", "Why it adds cost"],
+            rows: [
+              ["Tile coverage and pattern", "Tile is set by hand; full-height walls, mosaics, niches and patterns add hours."],
+              ["Tiled shower instead of a tub", "A custom tile shower with a glass door costs more than a tub with a tile surround, and turning a tub into a shower changes the drain."],
+              ["Relocating the toilet, shower or vanity", "New drain and supply lines, run by a licensed plumber under a plumbing permit."],
+              ["Fan, lighting and outlets", "A licensed electrician installs the exhaust fan, the lights and the ground-fault (GFCI) protected outlets near water."],
+              ["Rot found at demolition", "Slow leaks rot the subfloor and framing around tubs and toilets, and the damage only shows once the old floor and walls are out."],
+              ["Glass and valves", "Frameless glass, thermostatic valves and designer trim widen the range quickly."],
+            ],
+          } },
+          { p: `In a house built before 1978, painted walls and trim add their own rules. Paid work that disturbs more than 6 sq ft of paint in a room, more than 20 sq ft outside, or that replaces any window falls under lead-safe requirements, carried out by a firm holding a Massachusetts Lead-Safe Renovation Contractor license with a certified renovator in charge. See ${LEAD_LINK}.` },
+        ],
+      },
+      {
+        id: "midrange-vs-upscale", h: "Midrange or upscale: what changes between the two", blocks: [
+          { p: "A midrange job keeps the room's size and footprint. New standard-grade tub, toilet, vanity, tile and fixtures go where the old ones were, so the pipes stay put. An upscale job enlarges or re-plans the room, which moves drains and supply lines, and it usually adds a custom tile shower behind frameless glass, a separate tub, a double vanity and better fixtures and lighting." },
+        ],
+      },
+      {
+        id: "without-the-bathroom", h: "How long you'll be without the bathroom", blocks: [
+          { p: "Plan on about 2 to 3 weeks of construction after the materials arrive. A frameless glass door is measured against the finished tile and made to fit, so it can't be ordered until the tile is done, and the last days often wait on the glass." },
+          { p: "In a one-bathroom house, decide before demolition where everyone will shower." },
+        ],
+      },
+      {
+        id: "permits", h: "Bathroom permits, trade by trade", blocks: [
           { ul: [
-            "Midrange: the bathroom keeps its size and layout. The tub, toilet, vanity, tile and fixtures are replaced with standard-grade products, and the plumbing stays where it is.",
-            "Upscale: the room gets bigger or is re-planned, so drains and supply lines move. It typically adds a custom tile shower with frameless glass, a separate tub, a double vanity and higher-end fixtures and lighting.",
+            "Plumbing: moving or adding a fixture needs a plumbing permit, pulled by the licensed plumber.",
+            "Electrical: a new circuit for a fan, lighting or a heated floor needs an electrical permit from a licensed electrician.",
+            "Building: changes to walls or the structure need a building permit.",
+            "Finishes: replacing tile, a vanity top or paint in place is usually treated as finish work.",
           ] },
+          { p: "Local practice varies, so confirm with your town's building department; the [kitchen and bath section of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#kitchens-baths) covers the details." },
         ],
       },
       {
-        id: "cost-drivers", h: "What drives bathroom remodel costs in Massachusetts?", blocks: [
-          { ul: [
-            "Tile area and pattern: tile is labor-heavy, and full-height walls, small mosaics and niches add hours.",
-            "Shower versus tub: a custom tile shower with a glass door costs more than a tub with a tile surround. Tub-to-shower conversions also change the drain.",
-            "Moving fixtures: relocating a toilet, shower or vanity means new drain and supply lines, done by a licensed plumber under a plumbing permit.",
-            "Electrical and ventilation: the exhaust fan, lighting and ground-fault (GFCI) protected outlets near water are installed by a licensed electrician.",
-            "Hidden damage: slow leaks often rot the subfloor or wall framing around a tub or toilet, and it only shows once the old floor and walls come out.",
-            "Older houses: in homes built before 1978, disturbing painted surfaces triggers lead-safe work rules.",
-            "Glass and fixtures: frameless glass, thermostatic valves and designer fixtures widen the range quickly.",
-          ] },
-        ],
-      },
-      {
-        id: "waterproofing", h: "Why does waterproofing matter in a tiled shower?", blocks: [
-          { p: "Tile and grout are not waterproof. What keeps water out of the wall and floor framing is the layer behind the tile: a waterproofing membrane or a sealed backer-board system, with the shower floor sloped to the drain and every niche, bench and corner sealed. When it is skipped or done poorly, leaks can go unnoticed for years." },
-          { callout: "When you compare bids, ask each contractor which waterproofing system goes behind the tile and how the shower pan is tested before tile is set." },
-        ],
-      },
-      {
-        id: "timeline", h: "How long does a bathroom remodel take?", blocks: [
-          { p: "Bathrooms typically take 2 to 3 weeks of work once materials are in. A frameless glass door is measured after the tile is finished and made to fit, which adds time at the end. If it's your only bathroom, plan for how the household will manage during those weeks." },
-        ],
-      },
-      {
-        id: "permits", h: "Do you need a permit to remodel a bathroom in Massachusetts?", blocks: [
-          { p: "It depends on the work. Moving or adding fixtures needs a plumbing permit pulled by a licensed plumber, and new circuits need an electrical permit pulled by a licensed electrician. Changes to walls or structure need a building permit. Replacing finishes in place, such as tile, a vanity top or paint, is usually treated as finish work. Our [permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#kitchens-baths) has the details, and your town's building department has the final word." },
-        ],
-      },
-      {
-        id: "examples", h: "What do our recent bathroom remodels look like?", blocks: [
-          { p: "The shower at the top of this guide is from one of our recent bathroom remodels: marble-look tile walls, a hexagon mosaic floor and a hinged glass door. Our [bathroom projects page](/projects/bathroom-remodels) shows more, including walk-in showers with frameless glass, a tub with a glass panel and subway tile, and a corner shower beside a soaking tub." },
-          { p: "We remodel bathrooms across our service area, including [bathroom remodeling in Hudson](/services/bathroom-remodeling/hudson) and [in Northborough](/services/bathroom-remodeling/northborough), where we're based. A client in Hudson shared this:" },
+        id: "our-bathrooms", h: "Bathrooms we've remodeled", blocks: [
+          { p: "The lead photo shows a walk-in shower from one of our recent remodels: marble-look tile on the walls, a hexagon mosaic floor and a hinged glass door. More are on our [bathroom projects page](/projects/bathroom-remodels), among them walk-in showers behind frameless glass, a tub with a glass panel and subway tile, and a corner shower next to a soaking tub." },
+          { p: "We're based in Northborough ([bathroom remodeling in Northborough](/services/bathroom-remodeling/northborough)) and also work in Hudson ([bathroom remodeling in Hudson](/services/bathroom-remodeling/hudson)), where this client had their bathroom redone:" },
           { testimonial: "Rafael C." },
-          { p: "See our [bathroom remodeling service](/services/bathroom-remodeling) for the full scope of what we do." },
+          { p: "The [bathroom remodeling service page](/services/bathroom-remodeling) lists everything we take on in bathrooms." },
         ],
       },
     ],
     faqs: [
-      { q: "Is a bathroom remodel worth it for resale?", a: `A midrange remodel comes close: in the 2025 Cost vs. Value data for New England, it recouped ${pct("bathMid")} of its cost at resale. An upscale remodel recoups a smaller share, so the extra spending is mostly for your own use.` },
-      { q: "Can I keep my tub and still update the bathroom?", a: "Yes. Keeping the tub and toilet where they are avoids moving drains, one of the bigger cost drivers. New tile, a new vanity, fixtures and lighting can go in around the existing layout." },
-      { q: "Do I need a permit to replace a vanity or toilet?", a: "When a contractor does the work, plumbing is done by a licensed plumber under a plumbing permit. Ask your plumber or your town whether a like-for-like fixture swap needs a permit; moving or adding fixtures does." },
-      { q: "How long will we be without the bathroom?", a: "Typically 2 to 3 weeks of work once materials are in, plus a short wait at the end if a custom glass door is made to fit after the tile is finished." },
+      { q: "Will a bathroom remodel pay for itself at resale?", a: `Almost, at the midrange level: the 2025 New England figures show ${pct("bathMid")} of the cost recouped. Upscale remodels recoup a smaller share, so the extra money mostly buys comfort for the people living there.` },
+      { q: "Can the old tub stay?", a: "Yes. Leaving the tub and toilet where they are means no drains move, which takes out one of the larger costs. New tile, a vanity, fixtures and lights can be fitted around the existing layout." },
+      { q: "Does swapping a toilet or vanity need a permit?", a: "When a contractor does it, the plumbing is done by a licensed plumber on a plumbing permit. Whether a like-for-like swap needs its own permit is a question for your plumber or your town; moving or adding a fixture does." },
+      { q: "How long is the bathroom out of use?", a: "Typically 2 to 3 weeks of work after materials arrive, plus a short wait at the end while a custom glass door is measured and made after the tile is finished." },
     ],
     sources: [S.cvv, S.cvvData, S.lead],
     tags: ["bathroom remodeling", "remodeling costs", "Massachusetts"],
@@ -448,16 +466,16 @@ export const posts: Post[] = [
     slug: "siding-replacement-cost-massachusetts",
     title: "How Much Does Siding Replacement Cost in Massachusetts?",
     seoTitle: "Siding Replacement Cost in Massachusetts (2026 Guide)",
-    description: "Re-siding 1,250 sq ft averaged $17,590 in vinyl and $20,678 in fiber cement in New England (Cost vs. Value 2025). What changes the price in Massachusetts.",
-    excerpt: "New England benchmarks for vinyl and fiber-cement siding, how to estimate your own wall area, what a proper siding job includes, and Massachusetts permit and lead-safe rules.",
-    answer: `In Remodeling magazine's 2025 Cost vs. Value report, replacing about 1,250 square feet of siding in New England averaged ${$("vinylSiding")} in vinyl and ${$("fiberCement")} in fiber cement. Your total scales with wall area, the number of stories, trim detail and any rotted sheathing found after tear-off. Houses built before 1978 also need lead-safe work practices.`,
+    description: `New England benchmark for re-siding 1,250 sq ft of wall: ${$("vinylSiding")} in vinyl, ${$("fiberCement")} in fiber cement (Cost vs. Value 2025). How to scale it to your house.`,
+    excerpt: "The 2025 New England re-siding benchmarks, how to measure your walls in squares, the line items a sound siding estimate shows, and the Massachusetts permit, lead and contract rules.",
+    answer: `Remodeling magazine's regional benchmark for 2025 prices a New England re-side of about 1,250 square feet at ${$("vinylSiding")} in vinyl and ${$("fiberCement")} in fiber cement. That benchmark house is small. Height, older trim, extra layers and rotted sheathing found once the walls are opened move a real Massachusetts price from there.`,
     category: "Cost guides",
     published: SIX_POSTS_COMMIT,
-    modified: REWRITE,
+    modified: "2026-12-24T20:00:00-05:00",
     image: `${PR}/home-addition-exterior-lynnfield-ma-17.webp`,
     photo: {
       alt: "Two-story addition in Lynnfield, MA with new white vertical siding on the upper walls and green sheathing still showing around three arched windows",
-      caption: "Siding going up on the addition in our Lynnfield project.",
+      caption: "Lynnfield, mid-job: white vertical siding on the upper walls, green sheathing still exposed around the arched windows.",
       href: "/projects/home-addition-exterior-lynnfield-ma",
       hrefLabel: "See the Lynnfield project",
       place: LYNNFIELD,
@@ -467,71 +485,84 @@ export const posts: Post[] = [
       projects: ["home-addition-exterior-lynnfield-ma", "exterior-remodel-siding-deck"],
       posts: ["vinyl-vs-fiber-cement-siding", "signs-its-time-to-replace-your-siding", "do-you-need-a-permit-to-remodel-massachusetts", "how-to-choose-a-contractor-in-massachusetts"],
     },
+    bandHeading: "Get your own walls measured and priced",
     sections: [
       {
         id: "cost-table", h: "What does siding replacement cost in New England?", blocks: [
           { table: {
-            caption: "Siding replacement: New England averages (Cost vs. Value 2025)",
-            head: ["Project", "Typical scope", "New England average, 2025", "About per sq ft of wall", "Cost recouped at resale"],
+            caption: "Re-siding benchmarks for New England, 2025 (Cost vs. Value)",
+            head: ["Material", "Average job cost", "About per sq ft of wall", "About per square", "Recovered at sale"],
             rows: [
-              ["Vinyl siding replacement", "Replace about 1,250 sq ft of siding with vinyl, including trim", $("vinylSiding"), perSqFt("vinylSiding", 1250), pct("vinylSiding")],
-              ["Fiber-cement siding replacement", "Replace about 1,250 sq ft of siding with fiber cement, including trim", $("fiberCement"), perSqFt("fiberCement", 1250), pct("fiberCement")],
+              ["Vinyl, about 1,250 sq ft with trim", $("vinylSiding"), perSqFt("vinylSiding", 1250), perEach("vinylSiding", 12.5), pct("vinylSiding")],
+              ["Fiber cement, about 1,250 sq ft with trim", $("fiberCement"), perSqFt("fiberCement", 1250), perEach("fiberCement", 12.5), pct("fiberCement")],
             ],
-            note: `${CVV_NOTE} The per-square-foot column is the benchmark job cost divided by 1,250 sq ft.`,
+            note: `${CVV_CREDIT} Each row is one standard job averaged across the region, not a price for your house. The "about" columns divide the job cost by 1,250 sq ft and by 12.5 squares of 100 sq ft.`,
           } },
-          { p: "1,250 square feet of wall is a small house. Many two-story houses have considerably more wall area, so measure yours before comparing. We don't publish our own price ranges; we measure the house and give you an itemized estimate after a free visit." },
+          { p: "A two-story colonial with gables usually carries more wall than the benchmark, so scale it by your own measured area before comparing quotes. Waterfront Construction does not post its own price ranges: each house is measured, and after a free visit you get an estimate broken into line items." },
         ],
       },
       {
         // Never use the id "estimate" for content: it is reserved for the estimate form (V5.1).
         id: "estimate-your-siding", h: "How do you estimate siding for your house?", blocks: [
           { ol: [
-            { t: "Measure each wall.", d: "Multiply length by height for each wall, and add the triangles of the gable ends (half the base times the height)." },
-            { t: "Subtract the large openings.", d: "Garage doors and big window groups come out; small windows usually don't, because of the waste around them." },
-            { t: "Add waste.", d: "Siding is cut around every opening and corner, so contractors add a waste allowance, more on complicated walls." },
-            { t: "Convert to squares.", d: "Siding is usually priced by the square, which is 100 square feet of wall." },
-            { t: "Price trim separately.", d: "Corner boards, window and door trim, soffit and fascia are usually priced by the linear foot." },
+            { t: "Measure every wall.", d: "Length times height to the eaves; for each gable, base times height to the peak, halved." },
+            { t: "Take out only the big openings.", d: "Garage doors and wide window groups come off. Ordinary windows stay in, because the cutting around them wastes nearly what the hole saves." },
+            { t: "Allow for waste.", d: "Dormers, bays and extra roof lines mean more offcuts than a plain box." },
+            { t: "Turn it into squares.", d: "Siding is bought and priced by the square, 100 sq ft of wall." },
+            { t: "Count trim on its own.", d: "Corners, casings, soffit and fascia go by the linear foot." },
           ] },
         ],
       },
       {
-        id: "included", h: "What's included in a siding replacement?", blocks: [
+        id: "what-moves-the-price", h: "What pushes a siding price above or below the benchmark?", blocks: [
           { ul: [
-            "Tear-off and disposal of the old siding.",
-            "Inspection and repair of rotted or damaged sheathing.",
-            "A water-resistive barrier (house wrap or taped sheathing) behind the new siding.",
-            "Flashing at windows, doors and roof-to-wall intersections, including kick-out flashing where a roof edge meets a wall.",
-            "Trim, corners, soffit and fascia.",
-            "Cleanup and a final walkthrough.",
-          ], marker: "check" },
-          { p: "Our [siding service page](/services/siding) explains how we install each part." },
+            "Height: third-floor gables, steep yards and walls above a porch roof need staging instead of ladders.",
+            "Older trim: wide corner boards, a frieze under the eaves and a water table at the base are replaced or wrapped by the running foot.",
+            "Extra layers: vinyl or aluminum over the original clapboards means two tear-offs.",
+            "Hidden rot: nobody sees the sheathing until the siding is off, so get a written price per replaced sheet.",
+            "Winter: caulks and paints list a minimum temperature, and vinyl cracks more easily in a hard freeze.",
+          ] },
         ],
       },
       {
-        id: "permits-lead", h: "Do you need a permit and lead-safe work for new siding in Massachusetts?", blocks: [
-          { p: "Usually, yes. Most Massachusetts towns require a building permit for re-siding, often a short-form permit, taken out by a Construction Supervisor License holder. Homes in a local historic district may also need the historic commission's approval first. See the [siding section of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#siding)." },
-          { p: `If the house was built before 1978 and the work disturbs more than 20 square feet of painted siding or trim, Massachusetts lead-safe rules apply, including a Lead-Safe Renovation Contractor license for the company doing the work; see ${LEAD_LINK}.` },
+        id: "included", h: "What should a siding estimate list, line by line?", blocks: [
+          { ul: [
+            "Removal of every layer, the dumpster and haul-away.",
+            "Sheathing repair at a per-sheet price.",
+            "The water-resistive barrier, named: which house wrap, or which taped-sheathing system.",
+            "Flashing at window and door heads and sills, step flashing along roof-to-wall joints, and a diverter at the low end of each.",
+            "Corners, casings, soffit and fascia, with the material named.",
+            "Permit, lead-safe plan on a pre-1978 house, daily cleanup and a nail sweep.",
+          ], marker: "check" },
+          { p: "When bids are far apart, the low one often skips the barrier, the flashing or the sheathing price. Our [siding service page](/services/siding) covers how each layer goes on." },
+        ],
+      },
+      {
+        id: "permits-lead", h: "Does re-siding in Massachusetts need a permit or lead-safe work?", blocks: [
+          { p: "In most towns, plan on a building permit, often a short-form application, pulled by a Construction Supervisor License holder. Inside a local historic district the commission may have to approve material and profile first. Our [permit guide's siding section](/blog/do-you-need-a-permit-to-remodel-massachusetts#siding) lists what to confirm in town." },
+          { p: `On a house built before 1978, stripping over 20 square feet of painted clapboard or trim brings in the lead-safe rules: a state Lead-Safe Renovation Contractor license for the firm, and a certified renovator running the crew. See ${LEAD_LINK}.` },
+          { p: "Over $1,000 on an owner-occupied house, the contract must be written, and the deposit can't top one-third of the price unless the special-order materials cost more, in which case that cost is the limit." },
         ],
       },
       {
         id: "material", h: "Which siding material should you choose?", blocks: [
-          { p: `Fiber cement costs more up front but recouped more at resale in the 2025 data (${pct("fiberCement")} versus ${pct("vinylSiding")} for vinyl); vinyl costs less and never needs paint. Our [vinyl vs. fiber-cement comparison](/blog/vinyl-vs-fiber-cement-siding) goes through durability, upkeep and looks. Engineered wood and cedar shingles, common on older New England houses, are other options to price separately.` },
+          { p: `In the 2025 figures fiber cement ran ${diff("fiberCement", "vinylSiding")} above vinyl yet recovered ${pct("fiberCement")} at resale, against ${pct("vinylSiding")}; vinyl wins on first cost and never needs paint. Our [vinyl vs. fiber-cement comparison](/blog/vinyl-vs-fiber-cement-siding) weighs cold, fire, upkeep and looks. Cedar shingles and engineered wood aren't in the report, so price them separately.` },
         ],
       },
       {
         id: "example", h: "What does a siding project look like in practice?", blocks: [
-          { p: "On our [Lynnfield addition and exterior project](/projects/home-addition-exterior-lynnfield-ma), the new two-story addition was sheathed and taped before new white siding went on, as the photo at the top of this guide shows. We do [siding work in Lynnfield](/services/siding/lynnfield) and across our service area, including [Westborough](/services/siding/westborough), where a client shared this:" },
+          { p: "The lead photo comes from our [Lynnfield addition and exterior project](/projects/home-addition-exterior-lynnfield-ma): green sheathing panels with taped seams, and white vertical siding already covering the upper walls. We take on [siding jobs in Lynnfield](/services/siding/lynnfield), in [Northborough](/services/siding/northborough), where the company is based, and in [Westborough](/services/siding/westborough), where this homeowner wrote to us:" },
           { testimonial: "Dave R." },
         ],
       },
     ],
     faqs: [
-      { q: "How long does siding replacement take?", a: "Most single-family re-siding jobs take about 1 to 2 weeks of work once materials arrive. The size of the house, the material and repairs found under the old siding set the exact schedule." },
-      { q: "Can new siding go over old siding?", a: "Sometimes, but tear-off is usually the better choice. Going over old siding hides rot and skips the chance to repair sheathing and fix the weather barrier and flashing. Check the manufacturer's instructions and your building department." },
-      { q: "What's the best time of year to replace siding in Massachusetts?", a: "Siding can go on most of the year. Very cold days limit some steps: sealants and paints have minimum application temperatures, and vinyl is more brittle in deep cold. Spring through fall is easiest to schedule." },
-      { q: "Will new siding lower my energy bills?", a: "Siding by itself adds little insulation. Savings come from sealing air leaks and fixing the weather barrier during re-siding, or from insulated siding or rigid foam added under it." },
+      { q: "How many days does a re-siding job take?", a: "Plan on 1 to 2 weeks of on-site work for a typical single-family house once materials arrive; a second layer or rot behind the old siding adds days." },
+      { q: "Can new siding go over old siding?", a: "Sometimes, but stripping it is usually worth it: covering over hides rot and keeps the old flashing. The manufacturer's instructions and your building department decide." },
+      { q: "What's the best time of year to replace siding in Massachusetts?", a: "Most of the year works. Winter can slow sealing and painting; late spring through early fall is simplest to schedule." },
+      { q: "Does re-siding cut heating costs?", a: "The cladding adds very little insulating value. Savings come from air sealing and a continuous barrier while the walls are open, or from rigid foam or an insulated siding product." },
     ],
-    sources: [S.cvv, S.cvvData, S.lead],
+    sources: [S.cvv, S.cvvData, S.lead, S.contract],
     tags: ["siding", "remodeling costs", "Massachusetts"],
   },
 
@@ -819,16 +850,16 @@ export const posts: Post[] = [
     slug: "signs-you-need-new-windows",
     title: "6 Signs It's Time to Replace Your Windows",
     seoTitle: "6 Signs It's Time to Replace Your Windows (New England)",
-    description: "Rotting frames, fogged glass, sashes that won't stay up: when window repair is enough, when replacement makes sense, and Massachusetts permit and lead rules.",
-    excerpt: "How to tell a window that needs repair from one that needs replacing, plus permits, lead-safe rules for older homes and what changed with the federal tax credit.",
-    answer: "It's usually time to replace a window when the frame or sill is rotting, the sash won't open, stay up or lock, or several sealed units have fogged between the panes. A single fogged unit can often be fixed by replacing just the glass. In Massachusetts, replacement windows generally need a building permit, and pre-1978 homes need lead-safe work.",
+    description: "Soft sills, fogged glass, sashes that drop or won't lock: how to check each window, what a repair can still fix, and the Massachusetts permit and lead rules.",
+    excerpt: "A window-by-window check for rot, failed seals, worn hardware and leaks, how to decide between repair and replacement, and what changes in an older Massachusetts house.",
+    answer: "Replacement is usually due when the sill or frame has rotted through, when a sash will not slide, hold its position or latch, or when the sealed glass in several windows has clouded between the panes. One clouded unit can often be swapped for new glass alone. Massachusetts towns generally require a permit, and pre-1978 houses need lead-safe work.",
     category: "Exteriors: siding & windows",
     published: SIX_POSTS_COMMIT,
-    modified: REWRITE,
+    modified: "2026-12-24T20:00:00-05:00",
     image: `${PR}/home-addition-exterior-lynnfield-ma-13.webp`,
     photo: {
       alt: "Three new arched windows with factory labels still on, set into green sheathing with taped seams, Lynnfield, MA",
-      caption: "New arched windows set into the addition's sheathing on our Lynnfield project, before trim and siding.",
+      caption: "Three arched units, labels still on, fastened into the taped sheathing of the Lynnfield addition before any trim or siding.",
       href: "/projects/home-addition-exterior-lynnfield-ma",
       hrefLabel: "See the Lynnfield project",
       place: LYNNFIELD,
@@ -838,55 +869,67 @@ export const posts: Post[] = [
       projects: ["home-addition-exterior-lynnfield-ma"],
       posts: ["window-replacement-cost-massachusetts", "do-you-need-a-permit-to-remodel-massachusetts", "how-to-choose-a-contractor-in-massachusetts", "signs-its-time-to-replace-your-siding"],
     },
+    bandHeading: "Have your worst windows looked at",
     sections: [
       {
         id: "signs", h: "What are the signs your windows need replacing?", blocks: [
           { ol: [
-            { t: "Rot in the frame or sill.", d: "Probe the sill and the bottom of the frame. Small soft spots can often be repaired; rot that runs through the frame usually means replacement." },
-            { t: "Fog between the panes.", d: "Fog or film you can't wipe off means the seal of an insulated glass unit has failed. One unit can often be fixed with new glass; many failed units in old frames point to replacement." },
-            { t: "Sashes that stick, won't stay up or won't lock.", d: "Broken balances, cords and locks are often repairable. Warped sashes or frames that keep binding usually aren't worth the labor." },
-            { t: "Drafts you can feel.", d: "First check the weatherstripping and the seal between the frame and the wall; both are cheaper to fix. Drafts through single-pane or worn units are a reason to replace." },
-            { t: "Heavy condensation or ice on the inside.", d: "It points to cold glass and high indoor humidity. Better glass helps, and so does controlling humidity." },
-            { t: "Water stains below the window or rotted trim.", d: "Water is getting in around the unit. Replacement is the time to flash the opening properly." },
+            { t: "Soft wood at the sill or the bottom of the frame.", d: "Press an awl into the sill, the lower corners and the bottom rail. A shallow soft patch can be cut out or the sill replaced; if the tip sinks in across the frame, the window is done." },
+            { t: "Cloudy glass you can't clean.", d: "Haze between the panes means the edge seal has let go. One such unit can take new glass; when many have clouded in aging frames, replace." },
+            { t: "A sash that drops, sticks or won't latch.", d: "Balances, cords, pulleys and locks can usually be replaced. A warped sash, or a frame that keeps binding after adjustment, rarely repays the labor." },
+            { t: "Cold air moving at the window.", d: "Run the back of your hand along the sash on a windy day. Worn weatherstripping or a failed seal at the wall costs less to fix than a new unit; drafts through single-pane glass or loose sashes are a reason to replace." },
+            { t: "Frost or a lot of water on the room side of the glass.", d: "Cold glass meets humid air. Warmer glass and bath fans help." },
+            { t: "Stains on the wall below, or rotted exterior trim.", d: "Water is getting around the unit at the sill or head. Replacement is the moment to flash the opening, lapped over the weather barrier." },
           ] },
         ],
       },
       {
         id: "repair-or-replace", h: "Should you repair or replace a window?", blocks: [
           { table: {
-            caption: "Window repair or replacement",
-            head: ["Problem", "Often repairable?", "When replacement makes sense"],
+            caption: "Fix it or replace it: common window problems",
+            head: ["What you find", "Can it be fixed?", "Replacement is the better call when"],
             rows: [
-              ["One fogged glass unit", "Yes: replace the glass unit", "Many units fogged, or the frame is failing too"],
-              ["Broken balance, cord or lock", "Yes: replace the hardware", "Parts aren't available, or the sash is warped"],
-              ["Soft spot on the sill", "Often, with a repair or a new sill", "Rot runs through the frame"],
-              ["Drafts", "Often, with new weatherstripping and sealing", "Single-pane or badly worn units"],
+              ["Clouding in one insulated glass unit", "Yes, with a new glass unit", "Clouding is widespread, or the frame is failing as well"],
+              ["Worn balance, cord, pulley or latch", "Yes, with new hardware", "Parts are no longer made, or the sash has warped"],
+              ["Small soft area on the sill", "Usually, with a patch or a new sill", "The rot goes through the frame"],
+              ["Air leaks", "Usually, with weatherstripping and sealant", "The glass is single-pane, or the units are badly worn"],
             ],
           } },
         ],
       },
       {
-        id: "cost", h: "What does window replacement cost in New England?", blocks: [
-          { p: `In the 2025 Cost vs. Value report, replacing ten 3-by-5-foot double-hung windows averaged ${$("vinylWindows")} in vinyl and ${$("woodWindows")} in wood in New England. Our [window replacement cost guide](/blog/window-replacement-cost-massachusetts) explains what changes the price.` },
+        id: "check", h: "How do you check your windows yourself?", blocks: [
+          { ol: [
+            { t: "Room by room on a cold day.", d: "Open, close and latch every sash; note the ones that drop, stick or won't lock." },
+            { t: "Look at the glass.", d: "Mark units with haze between the panes or frost inside." },
+            { t: "Probe the sills inside and out.", d: "Sunny and shaded walls wear sills differently, so check all four sides." },
+            { t: "Walk the outside after a rain.", d: "Look for peeling paint, open joints in the trim and stains under the sill." },
+            { t: "Write it down by window.", d: "A list by opening lets an estimator sort repairs from replacements and say which can wait." },
+          ] },
+        ],
+      },
+      {
+        id: "cost", h: "What does it cost to replace the windows you flagged?", blocks: [
+          { p: `As a regional yardstick, the 2025 Cost vs. Value report priced a ten-window double-hung job at ${$("vinylWindows")} for vinyl and ${$("woodWindows")} for wood in New England. The [window replacement cost guide](/blog/window-replacement-cost-massachusetts) breaks down what raises or lowers that number for each opening.` },
         ],
       },
       {
         // 25C end date (property placed in service after 2025-12-31): study/04 §8.5 — verify on irs.gov before next update
         id: "energy", h: "Will new windows lower your energy bills?", blocks: [
-          { p: "New windows can make rooms noticeably more comfortable and reduce drafts and condensation. Energy savings depend on what you're replacing and how well the new units are installed and sealed, so we don't promise a payback period." },
-          { p: "The federal Energy Efficient Home Improvement Credit (Section 25C), which covered qualifying windows, ended for property placed in service after December 31, 2025, so windows installed in 2026 don't qualify for it." },
+          { p: "Expect comfort first: warmer rooms near the glass, fewer drafts and wet sills. Fuel savings depend on how poor the old windows were and on the air sealing around the new ones, so we don't put a number on payback." },
+          { p: "Windows installed in 2026 no longer qualify for the federal Section 25C credit; it stopped at the end of 2025." },
         ],
       },
       {
         id: "insert-vs-full-frame", h: "What's the difference between insert and full-frame replacement?", blocks: [
           { ul: [
-            "Insert (pocket) replacement: a new unit fits inside the existing frame. Interior trim and siding stay in place, it costs less, and the glass area gets slightly smaller. It suits sound, square frames.",
-            "Full-frame replacement: the old window comes out down to the rough opening. It allows rot repair, new flashing and insulation around the unit, and it's the better choice when the frame or sill is damaged.",
+            "Insert (pocket) replacement: the old sashes and stops come out and a new unit sits inside the existing frame. Trim and siding stay, it costs less, and the glass shrinks a little. It fits sound, dry, near-square frames.",
+            "Full-frame replacement: everything comes out to the rough opening, so rot can be repaired, a sill pan and flashing go in and the gap is insulated. Use it when the frame or sill has rotted, or new siding is going on anyway.",
           ] },
           { figure: {
             src: `${PR}/home-addition-exterior-lynnfield-ma-14.webp`,
             alt: "New entry door in protective plastic, with flashing membrane at the sill and a wood form for the step, Lynnfield, MA",
-            caption: "Flashing membrane at the sill of a new entry door on our Lynnfield project. Openings for new windows get the same kind of sill flashing.",
+            caption: "Sill flashing membrane under a new entry door on the Lynnfield project. A full-frame window opening is flashed at the sill in the same way.",
             href: "/projects/home-addition-exterior-lynnfield-ma",
             hrefLabel: "See the project",
             place: LYNNFIELD,
@@ -895,25 +938,25 @@ export const posts: Post[] = [
       },
       {
         id: "permits", h: "Do you need a permit to replace windows in Massachusetts?", blocks: [
-          { p: "Usually, yes. Most Massachusetts towns require a building permit for replacement windows, often a short-form permit taken out by a Construction Supervisor License holder. New units must meet the energy code, a replacement in a bedroom's emergency escape opening must not make that opening smaller, and glass near doors, tubs and stairs must be safety glass. In a local historic district, visible changes may need the commission's approval. See the [windows section of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#windows)." },
+          { p: "In most towns, yes, even for the same-size openings. The permit is often the short form, pulled by someone holding a Construction Supervisor License. New units have to satisfy the energy code, a bedroom escape window can't end up with a smaller opening, and glass close to doors, tubs and stairs has to be safety glass. In a local historic district, visible changes may need the commission's sign-off. Our [permit guide covers windows](/blog/do-you-need-a-permit-to-remodel-massachusetts#windows) in more depth." },
         ],
       },
       {
         id: "lead", h: "What if your house was built before 1978?", blocks: [
-          { p: `Replacing even one window in a pre-1978 home falls under the lead-safe rules, however little painted surface it disturbs: in Massachusetts the company doing it needs a Lead-Safe Renovation Contractor license, and in New Hampshire the federal EPA renovation rule applies. See ${LEAD_LINK}.` },
+          { p: `Then even one replaced window counts as lead-safe work, however little paint comes off. In Massachusetts the firm needs a Lead-Safe Renovation Contractor license, with a certified renovator directing the work; in New Hampshire the federal EPA renovation rule applies. See ${LEAD_LINK}.` },
         ],
       },
       {
         id: "example", h: "What does a window installation look like on a real project?", blocks: [
-          { p: "On our [Lynnfield addition and exterior project](/projects/home-addition-exterior-lynnfield-ma), three arched windows went into the taped sheathing of the new addition before trim and siding (photo at the top). We do [window work in Lynnfield](/services/window-replacement/lynnfield) and across our service area; see our [window replacement service](/services/window-replacement)." },
+          { p: "In Lynnfield, our [addition and exterior project](/projects/home-addition-exterior-lynnfield-ma) set three arched windows into the addition's taped sheathing, then trim and siding followed (top photo). We take [window jobs in Lynnfield](/services/window-replacement/lynnfield) and throughout our service area; the [window replacement page](/services/window-replacement) lists what is included." },
         ],
       },
     ],
     faqs: [
-      { q: "Can I replace just the fogged glass instead of the whole window?", a: "Often, yes. If the frame and sash are sound, a new insulated glass unit can be made to fit, which costs much less than a new window." },
-      { q: "How long does window replacement take?", a: "Most window replacements take 1 to 3 days of installation, depending on the number of openings. Ordering made-to-size windows adds lead time before that." },
-      { q: "Are new windows eligible for a federal tax credit in 2026?", a: "No. The Section 25C Energy Efficient Home Improvement Credit ended for property placed in service after December 31, 2025." },
-      { q: "Do replacement windows need a permit in Massachusetts?", a: "Usually, yes: most towns require a building permit for replacement windows, often a short-form permit." },
+      { q: "Can I replace just the fogged glass instead of the whole window?", a: "Often, yes. When the frame and sash are still solid, a new insulated glass unit can be built to size for far less than a full window." },
+      { q: "How long does window replacement take?", a: "For most homes, 1 to 3 days on site, more openings meaning more days. Custom-sized units are ordered first, and that wait comes before the install." },
+      { q: "Are new windows eligible for a federal tax credit in 2026?", a: "No. The Section 25C credit only covered qualifying windows put in service by December 31, 2025." },
+      { q: "Do replacement windows need a permit in Massachusetts?", a: "In most towns, yes, usually on the short form." },
     ],
     sources: [S.cvv, S.cvvData, S.lead],
     tags: ["windows", "home maintenance", "New England"],
@@ -924,16 +967,16 @@ export const posts: Post[] = [
     slug: "vinyl-vs-fiber-cement-siding",
     title: "Vinyl vs. Fiber-Cement Siding: Which Is Better for a New England Home?",
     seoTitle: "Vinyl vs. Fiber Cement Siding: $17,590 vs. $20,678 in NE",
-    description: "Fiber cement recouped 144.9% at resale in New England vs. 92.7% for vinyl (Cost vs. Value 2025). Durability, upkeep and fire rating compared.",
-    excerpt: "A side-by-side comparison of vinyl and fiber-cement siding for New England homes: cost, resale, cold weather, upkeep, fire, installation and looks.",
-    answer: `For most New England homes, fiber cement is the more durable, fire-resistant and better-resale choice, and vinyl is the lower-cost, lower-maintenance one. In Remodeling magazine's 2025 Cost vs. Value report, replacing about 1,250 square feet of siding in New England cost ${$("fiberCement")} in fiber cement (${pct("fiberCement")} recouped) versus ${$("vinylSiding")} in vinyl (${pct("vinylSiding")}).`,
+    description: `Fiber cement recovered ${pct("fiberCement")} of its cost at resale in New England, vinyl ${pct("vinylSiding")} (Cost vs. Value 2025). Cold, fire, upkeep and installation compared.`,
+    excerpt: "Vinyl and fiber cement side by side for a New England house: first cost, resale, behavior in a freeze, painting, fire, how each is hung, and where cedar and engineered wood fit.",
+    answer: `Pick fiber cement if you plan to stay, want the look of painted wood and care about fire and impact; pick vinyl if first cost and never painting matter most. In New England's 2025 Cost vs. Value numbers, a 1,250-square-foot re-side ran ${$("fiberCement")} in fiber cement, ${pct("fiberCement")} recovered at sale, and ${$("vinylSiding")} in vinyl, ${pct("vinylSiding")} recovered.`,
     category: "Exteriors: siding & windows",
     published: SIX_POSTS_COMMIT,
-    modified: REWRITE,
+    modified: "2026-12-24T20:00:00-05:00",
     image: `${PR}/home-addition-exterior-lynnfield-ma-19.webp`,
     photo: {
       alt: "White vertical siding nearly finished around three arched windows and a new entry door on a home addition in Lynnfield, MA",
-      caption: "New siding on the addition in our Lynnfield project.",
+      caption: "Vertical siding nearly closed in around the three arched windows and the new entry door, Lynnfield.",
       href: "/projects/home-addition-exterior-lynnfield-ma",
       hrefLabel: "See the Lynnfield project",
       place: LYNNFIELD,
@@ -943,71 +986,77 @@ export const posts: Post[] = [
       projects: ["home-addition-exterior-lynnfield-ma", "exterior-remodel-siding-deck"],
       posts: ["siding-replacement-cost-massachusetts", "signs-its-time-to-replace-your-siding", "5-remodels-that-add-the-most-home-value"],
     },
+    bandHeading: "Price both materials on your own house",
     sections: [
       {
         id: "comparison", h: "How do vinyl and fiber-cement siding compare?", blocks: [
           { table: {
-            caption: "Vinyl vs. fiber-cement siding",
-            head: ["Feature", "Vinyl", "Fiber cement"],
+            caption: "Vinyl and fiber cement, feature by feature",
+            head: ["What matters", "Vinyl", "Fiber cement"],
             rows: [
-              ["Cost (New England average, about 1,250 sq ft, 2025)", $("vinylSiding"), $("fiberCement")],
-              ["Cost recouped at resale", pct("vinylSiding"), pct("fiberCement")],
-              ["Cold weather", "More brittle in deep cold; can crack on impact", "Stable in cold; resists impact better"],
-              ["Upkeep", "No painting; wash occasionally", "Needs repainting over time; factory finishes carry their own manufacturer warranty"],
-              ["Fire", "Softens and melts near high heat, such as a grill", "Noncombustible"],
-              ["Moisture and rot", "Doesn't rot, but water that gets behind it can reach the sheathing", "Resists rot; cut edges and clearances must follow the manufacturer's instructions"],
-              ["Weight and installation", "Light; hung loosely so it can expand and contract", "Heavy; more labor, special cutting tools and dust control"],
-              ["Looks", "Many colors and profiles; seams and trim show up close", "Closer to painted wood; can be painted any color"],
-              ["Best for", "Tighter budgets and owners who never want to paint", "Owners staying long-term who want durability and resale value"],
+              ["Regional job cost, about 1,250 sq ft (New England, 2025)", $("vinylSiding"), $("fiberCement")],
+              ["Share of cost recovered at sale", pct("vinylSiding"), pct("fiberCement")],
+              ["In a hard freeze", "Turns brittle; a ball, ladder or snowblower can crack it", "Holds its shape; takes knocks better"],
+              ["Paint", "None, ever; a wash now and then", "Repaint over the years; factory finishes have their own manufacturer warranty"],
+              ["Near high heat", "Softens and can melt, for example beside a grill", "Noncombustible"],
+              ["Water", "Can't rot, but water that slips behind it reaches the sheathing", "Resists rot if cut edges and clearances follow the instructions"],
+              ["Handling", "Light; hung loose so it can move with temperature", "Heavy; more labor, special blades and dust control"],
+              ["Appearance", "Wide color range; seams and plastic trim visible up close", "Reads as painted wood; any color you choose"],
+              ["Suits", "A tight budget and an owner who never wants to paint", "A long stay, durability and resale"],
             ],
-            note: `Cost rows: New England averages, 2025. ${CVV_CREDIT}`,
+            note: `${CVV_CREDIT} The two cost rows are averages for one standard regional job, not a quote for your house.`,
           } },
         ],
       },
       {
+        id: "money", h: "What does the price gap look like in dollars?", blocks: [
+          { p: `On the benchmark job fiber cement cost ${diff("fiberCement", "vinylSiding")} more, about $${((CVV.fiberCement.job - CVV.vinylSiding.job) / 1250).toFixed(2)} more per square foot of wall. The report's resale estimate runs the other way: about ${money(Math.round(CVV.fiberCement.job * parseFloat(CVV.fiberCement.rec) / 1000) * 10)} of added value for fiber cement and about ${money(Math.round(CVV.vinylSiding.job * parseFloat(CVV.vinylSiding.rec) / 1000) * 10)} for vinyl. Those are regional averages; the paint cycles fiber cement will need are not in them.` },
+        ],
+      },
+      {
         id: "vinyl", h: "When is vinyl the better choice?", blocks: [
-          { p: `When the budget is tight, you want no painting, and the house isn't exposed to frequent impacts. Vinyl was the less expensive job in the 2025 benchmark (${$("vinylSiding")} versus ${$("fiberCement")}) and still recouped ${pct("vinylSiding")} of its cost at resale. Thicker panels and good installation make a visible difference in how flat and straight it looks.` },
+          { p: `When the budget is fixed, nobody in the house wants to paint again, and the walls don't take regular knocks from kids, ladders or snow equipment. Vinyl was the cheaper benchmark job at ${$("vinylSiding")} and still recovered ${pct("vinylSiding")}. Panel thickness and the installer matter more than the brand: thin panels nailed tight wave in the sun and crack in the cold.` },
         ],
       },
       {
         id: "fiber-cement", h: "When is fiber cement worth the extra cost?", blocks: [
-          { p: `When you plan to stay, want a look closer to painted wood, or care about fire and impact resistance. In the 2025 data it cost ${diff("fiberCement", "vinylSiding")} more than vinyl for the same job and recouped ${pct("fiberCement")} of its cost at resale, against ${pct("vinylSiding")} for vinyl. Budget for repainting over the years.` },
+          { p: `When you expect to be in the house for years, want crisp painted-wood lines on an older New England house, or have a grill, a close neighbor or a wooded lot that makes fire resistance matter. It recovered ${pct("fiberCement")} of its cost in the 2025 data. Set money aside for repainting, and ask whether the boards come primed or factory-finished.` },
         ],
       },
       {
         id: "installation", h: "How is each material installed correctly?", blocks: [
           { ul: [
-            "Both go over a water-resistive barrier, with flashing at every window, door and roof-to-wall joint. The siding sheds most water; the layers behind it handle the rest.",
-            "Vinyl is hung, not nailed tight: nails go in the center of the slots and stop short of the panel so it can move, with gaps at trim and corners for expansion.",
-            "Fiber cement is fastened as its manufacturer specifies, with clearances from roofs, decks and the ground, and cut edges treated as the instructions require.",
-            "Cutting fiber cement creates silica dust, which OSHA's construction standard for respirable crystalline silica (29 CFR 1926.1153) regulates. Proper methods include fiber-cement shears or saws with dust collection.",
+            "Underneath, both need the same system: a water-resistive barrier lapped from the bottom up and flashing at every opening and roof line. The cladding turns most of the rain; the barrier drains what gets past it.",
+            "Vinyl expands and shrinks with temperature, so each nail sits in the middle of its slot with a little play under the head, and panels stop short of corners and channels to leave room to grow in summer.",
+            "Fiber cement goes on with the fasteners and spacing its maker lists, held off roofs, decks and grade, with every field cut sealed or painted as directed.",
+            "Cutting fiber cement throws respirable crystalline silica, which OSHA regulates in construction under 29 CFR 1926.1153; shears, or a saw with dust collection, keep it out of the air.",
           ] },
         ],
       },
       {
         id: "other-materials", h: "What about engineered wood and cedar shingles?", blocks: [
-          { p: "Engineered wood siding is lighter than fiber cement, comes primed or prefinished, and is painted like wood; it needs the manufacturer's clearances and a sound paint finish. Cedar shingles are traditional on older New England houses and look right on them, but they need regular maintenance. Neither is in the Cost vs. Value report, so ask for a separate price." },
+          { p: "Engineered wood weighs less than fiber cement, arrives primed or prefinished and is painted like wood; its clearances and a sound paint film decide how long it lasts. Cedar shingles are the traditional skin of many older houses here and suit them, but they ask for steady upkeep. The report doesn't price either, so get a separate number." },
         ],
       },
       {
         id: "example", h: "What does new siding look like on a real project?", blocks: [
-          { p: "On our [Lynnfield addition and exterior project](/projects/home-addition-exterior-lynnfield-ma), the new addition got white vertical siding and the main house's second floor got white lap siding, two profiles on one house." },
+          { p: "Our [Lynnfield addition and exterior project](/projects/home-addition-exterior-lynnfield-ma) used two profiles on one house: vertical siding on the new addition and horizontal lap on the main house's second floor." },
           { figure: {
             src: `${PR}/home-addition-exterior-lynnfield-ma-11.webp`,
             alt: "Upper story of a house in Lynnfield, MA with new white lap siding and black windows above a new front porch frame, in snow",
-            caption: "New white lap siding on the main house's second floor in our Lynnfield project.",
+            caption: "Horizontal white lap and black windows on the second floor of the main house, Lynnfield, with snow on the ground.",
             href: "/projects/home-addition-exterior-lynnfield-ma",
             hrefLabel: "See the project",
             place: LYNNFIELD,
           } },
-          { p: "We install vinyl, fiber-cement and engineered-wood siding through our [siding service](/services/siding), including [siding work in Lynnfield](/services/siding/lynnfield). If your house was built before 1978, read the [lead-safe section](/blog/signs-its-time-to-replace-your-siding#lead) of our siding signs guide, and see our [siding replacement cost guide](/blog/siding-replacement-cost-massachusetts) for what changes the price." },
+          { p: "Our [siding service](/services/siding) installs vinyl, fiber cement and engineered wood, including [siding in Lynnfield](/services/siding/lynnfield). For a house older than 1978, read the [lead section of our siding signs guide](/blog/signs-its-time-to-replace-your-siding#lead) before you pick a material; the [siding cost guide](/blog/siding-replacement-cost-massachusetts) shows how to scale these numbers to your walls." },
         ],
       },
     ],
     faqs: [
-      { q: "Is fiber-cement siding worth it in Massachusetts?", a: `For owners staying long-term, often yes. In the 2025 Cost vs. Value data for New England, fiber cement cost ${$("fiberCement")} for about 1,250 sq ft and recouped ${pct("fiberCement")} at resale, versus ${$("vinylSiding")} and ${pct("vinylSiding")} for vinyl.` },
-      { q: "Does vinyl siding crack in the cold?", a: "Vinyl becomes more brittle in deep cold, so a hard impact on a cold day can crack it. Correct installation that lets it move also prevents buckling." },
-      { q: "Which siding needs less maintenance?", a: "Vinyl. It never needs paint, only occasional washing. Fiber cement needs repainting over the years." },
+      { q: "Is fiber-cement siding worth it in Massachusetts?", a: `Often, for an owner who is staying. The 2025 New England figures show ${$("fiberCement")} for the benchmark job and ${pct("fiberCement")} recovered at sale, against ${$("vinylSiding")} and ${pct("vinylSiding")} for vinyl.` },
+      { q: "Does vinyl siding crack in the cold?", a: "It can. Vinyl stiffens in a hard freeze, so a sharp hit on a cold morning may split a panel. Hanging it loose enough to move also keeps it from buckling in summer." },
+      { q: "Which siding needs less maintenance?", a: "Vinyl: no paint, just an occasional wash. Fiber cement holds up well but needs a repaint every so often." },
     ],
     sources: [S.cvv, S.cvvData, S.lead],
     tags: ["siding", "vinyl siding", "fiber-cement siding", "New England"],
@@ -1150,16 +1199,16 @@ export const posts: Post[] = [
     slug: "window-replacement-cost-massachusetts",
     title: "How Much Does Window Replacement Cost in Massachusetts?",
     seoTitle: "MA Window Replacement Cost: ~$2,200 per Window (2026)",
-    description: "Ten vinyl double-hung windows averaged $21,922 in New England, wood $27,226 (Cost vs. Value 2025). Price by frame, style and full-frame vs. insert in MA.",
-    excerpt: "New England benchmarks for vinyl and wood replacement windows, what drives the price per window, permits, lead-safe rules and the end of the federal tax credit.",
-    answer: `In Remodeling magazine's 2025 Cost vs. Value report, replacing ten 3-by-5-foot double-hung windows in New England averaged ${$("vinylWindows")} with vinyl windows and ${$("woodWindows")} with wood windows, roughly ${perEach("vinylWindows", 10, 100)} to ${perEach("woodWindows", 10, 100)} per window. Frame material, size and shape, insert or full-frame installation and rot around the openings move the price most.`,
+    description: `Ten vinyl double-hung windows averaged ${$("vinylWindows")} in New England and wood ${$("woodWindows")} (Cost vs. Value 2025). What moves the price per opening in Massachusetts.`,
+    excerpt: "The 2025 New England benchmark for vinyl and wood windows, what raises or lowers the price of each opening, how to read a window estimate, and the permit and lead rules that come with the job.",
+    answer: `The 2025 Cost vs. Value report from Remodeling magazine puts a ten-window job in New England (3-by-5-foot double-hungs) at ${$("vinylWindows")} in vinyl and ${$("woodWindows")} in wood. That works out to roughly ${perEach("vinylWindows", 10, 100)} to ${perEach("woodWindows", 10, 100)} an opening. Frame material, odd shapes, insert versus full-frame work and rot found behind the old trim decide where your house lands.`,
     category: "Cost guides",
     published: REWRITE,
-    modified: REWRITE,
+    modified: "2026-12-24T20:00:00-05:00",
     image: `${PR}/home-addition-exterior-lynnfield-ma-18.webp`,
     photo: {
       alt: "Two-story addition in Lynnfield, MA with new white vertical siding on the upper story, three arched windows and bundles of siding staged in the yard",
-      caption: "New windows and siding on the addition in our Lynnfield project.",
+      caption: "Arched windows trimmed in and white siding going up on the Lynnfield addition.",
       href: "/projects/home-addition-exterior-lynnfield-ma",
       hrefLabel: "See the Lynnfield project",
       place: LYNNFIELD,
@@ -1169,69 +1218,79 @@ export const posts: Post[] = [
       projects: ["home-addition-exterior-lynnfield-ma"],
       posts: ["signs-you-need-new-windows", "do-you-need-a-permit-to-remodel-massachusetts", "5-remodels-that-add-the-most-home-value", "how-to-choose-a-contractor-in-massachusetts"],
     },
+    bandHeading: "Get each of your windows priced",
     sections: [
       {
-        id: "cost-table", h: "What does window replacement cost in New England?", blocks: [
+        id: "cost-table", h: "What do replacement windows cost in New England?", blocks: [
           { table: {
-            caption: "Window replacement: New England averages (Cost vs. Value 2025)",
-            head: ["Project", "Typical scope", "New England average, 2025", "About per window", "Cost recouped at resale"],
+            caption: "Replacing ten windows: 2025 benchmark for the New England region",
+            head: ["Frame", "Job the report prices", "Average for the whole job", "Roughly per opening", "Recouped at sale"],
             rows: [
-              ["Vinyl window replacement", "Replace ten 3 × 5 ft double-hung windows with vinyl windows", $("vinylWindows"), perEach("vinylWindows", 10), pct("vinylWindows")],
-              ["Wood window replacement", "Replace ten 3 × 5 ft double-hung windows with wood windows", $("woodWindows"), perEach("woodWindows", 10), pct("woodWindows")],
+              ["Vinyl", "Ten 3 × 5 ft double-hungs swapped for vinyl units", $("vinylWindows"), perEach("vinylWindows", 10), pct("vinylWindows")],
+              ["Wood", "Ten 3 × 5 ft double-hungs swapped for wood units", $("woodWindows"), perEach("woodWindows", 10), pct("woodWindows")],
             ],
-            note: `${CVV_NOTE} The per-window column is the benchmark job cost divided by ten.`,
+            note: `${CVV_CREDIT} Both figures are averages for a standard job across the region; they are a yardstick, and no one's quote. The per-opening column simply divides each total by ten.`,
           } },
-          { p: "A single window usually costs more per unit than ten done together, because setup, the permit and staging are shared across the job. We don't publish our own price ranges; we measure each opening and give you an itemized estimate after a free visit." },
+          { p: "One window costs more per unit than a batch, because the trip, permit, staging and cleanup are paid once either way. We keep no published price list: each opening is measured and priced line by line after a free visit." },
         ],
       },
       {
-        id: "drivers", h: "What drives the cost of replacement windows?", blocks: [
+        id: "drivers", h: "What moves the price of each window?", blocks: [
           { ul: [
-            "Frame material: vinyl costs least; wood, clad-wood and fiberglass cost more.",
-            "Size and shape: arched tops, bays, bows and made-to-size units cost more than standard rectangles.",
-            "Glass: double or triple glazing and low-E coatings change the price, and safety glass is required near doors, tubs and stairs.",
-            "Installation method: insert replacement keeps the old frame and costs less; full-frame replacement allows rot repair and new flashing. Our [window signs guide](/blog/signs-you-need-new-windows#insert-vs-full-frame) explains the difference.",
-            "Condition of the opening: rotted sills, framing or sheathing found during removal add repair work.",
-            "Trim and finish: exterior trim, interior casing, paint or stain.",
-            "Older houses: in pre-1978 homes, every window replacement follows lead-safe work rules.",
-            "Access: upper floors and steep grades need ladders or staging.",
+            `Frame: vinyl is the low end. In the benchmark the wood job ran ${diff("woodWindows", "vinylWindows")} higher, about ${money(Math.round((CVV.woodWindows.job - CVV.vinylWindows.job) / 10 / 10) * 10)} an opening; unclad wood also needs exterior paint through our freeze-thaw winters.`,
+            "Shape: arched heads, bays, bows and made-to-measure units cost more than a standard rectangle.",
+            "Glass: double or triple glazing and low-E coatings, plus safety glass where the code requires it beside doors, tubs and stairs.",
+            "Method: an insert keeps the old frame and trim and costs less; full-frame strips the opening so the sill, flashing and insulation can be redone. See [insert vs. full-frame](/blog/signs-you-need-new-windows#insert-vs-full-frame).",
+            "Behind the trim: on older houses, years of meltwater off the sill can leave soft sills, jack studs or sheathing, which can only be priced once the old unit is out.",
+            "Lead and reach: lead-safe practices on any pre-1978 house, and staging for upper floors or a steep yard.",
           ] },
         ],
       },
       {
-        id: "permits-lead", h: "Do replacement windows need a permit and lead-safe work?", blocks: [
-          { p: "Usually, yes, to both. Most Massachusetts towns require a building permit for replacement windows, often a short-form permit, and new units must meet the energy code, egress and safety-glass rules. See the [windows section of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#windows)." },
-          { p: `In a home built before 1978, every window replacement falls under the lead-safe rules, and in Massachusetts the company doing it needs a Lead-Safe Renovation Contractor license; see ${LEAD_LINK}.` },
+        id: "estimate", h: "What should a window estimate spell out?", blocks: [
+          { ul: [
+            "Unit, frame, glass and method for every opening. Quotes with different methods price different jobs.",
+            "A unit price or allowance for sill and framing repair, written before demolition.",
+            "Sill pan or flashing, head flashing and the air seal around each unit.",
+            "Inside and outside casing, painting, disposal, the permit, and lead-safe containment for houses older than 1978.",
+          ], marker: "check" },
+          { p: "Any home improvement job above $1,000 on an owner-occupied home needs a written contract under Massachusetts law, and the deposit may not exceed one-third of the total, or the cost of special-order materials such as custom windows when that is higher." },
+        ],
+      },
+      {
+        id: "permits-lead", h: "Does the price include a permit and lead-safe work?", blocks: [
+          { p: "In most Massachusetts towns, yes. Replacements usually go through on a short-form building permit, and the new units must meet the energy code, keep bedroom escape openings full size and use safety glass where required. More in the [windows part of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#windows)." },
+          { p: `In a house built before 1978, any window swap is lead-safe work regardless of how little paint is disturbed, and in Massachusetts the company doing it needs its own Lead-Safe Renovation Contractor license; see ${LEAD_LINK}.` },
         ],
       },
       {
         // 25C end date: study/04 §8.5 — verify on irs.gov before next update
         id: "tax-credit", h: "Are there tax credits for new windows in 2026?", blocks: [
-          { p: "Not federally. The Energy Efficient Home Improvement Credit (Section 25C), which covered qualifying windows, ended for property placed in service after December 31, 2025. Check with your electric or gas utility for any current incentive programs before you buy." },
+          { p: "Not federally. Section 25C, the Energy Efficient Home Improvement Credit, stopped applying to property placed in service after December 31, 2025. Ask your electric or gas utility about current programs before you sign." },
         ],
       },
       {
         id: "resale", h: "Do new windows pay back at resale?", blocks: [
-          { p: `Partly. In the 2025 data for New England, vinyl window replacement recouped ${pct("vinylWindows")} of its cost and wood ${pct("woodWindows")}. The rest of the value is comfort: fewer drafts, less condensation and windows that open and lock. Energy savings depend on what you're replacing and how well the new units are installed, so we don't promise a payback period.` },
+          { p: `Only in part: in the 2025 New England data vinyl recovered ${pct("vinylWindows")} of its cost at sale and wood ${pct("woodWindows")}. The rest is daily use, with sashes that slide and lock and less cold air at the sill. Fuel savings depend on the old units and on how well the new ones are sealed in, so we give no payback figure.` },
         ],
       },
       {
-        id: "timeline", h: "How long does window replacement take?", blocks: [
-          { p: "Most window replacements take 1 to 3 days of installation, depending on the number of openings. Made-to-size windows have to be ordered first, which adds lead time before installation." },
+        id: "timeline", h: "How long does a window job take?", blocks: [
+          { p: "On site, a typical job runs 1 to 3 days, depending mostly on the number of openings. Made-to-size windows are built after the final measure, so that wait comes first." },
         ],
       },
       {
         id: "example", h: "Where have we installed new windows?", blocks: [
-          { p: "On our [Lynnfield addition and exterior project](/projects/home-addition-exterior-lynnfield-ma), three arched windows and a new entry door went into the new addition before the siding (photo at the top). We do [window work in Lynnfield](/services/window-replacement/lynnfield) and [in Westborough](/services/window-replacement/westborough), where a client shared this after new siding and windows:" },
+          { p: "The [Lynnfield addition and exterior job](/projects/home-addition-exterior-lynnfield-ma) set three arched units and an entry door into the new walls ahead of the siding (photo above). We take on [window replacement in Lynnfield](/services/window-replacement/lynnfield) and [in Westborough](/services/window-replacement/westborough), where a homeowner wrote this after new siding and windows:" },
           { testimonial: "Dave R." },
-          { p: "See our [window replacement service](/services/window-replacement) for what's included." },
+          { p: "The full scope is on our [window replacement service](/services/window-replacement) page." },
         ],
       },
     ],
     faqs: [
-      { q: "Is it cheaper to replace all the windows at once?", a: "Often, per window, because setup, the permit and staging are shared. Replacing in phases, worst windows first, is also common." },
-      { q: "Should I choose vinyl or wood windows?", a: `Vinyl costs less and needs little upkeep: ${$("vinylWindows")} versus ${$("woodWindows")} for ten windows in the 2025 New England benchmark. Wood can be painted or stained and suits older houses, but the outside needs maintenance unless it is clad.` },
-      { q: "How much does it cost to replace one window?", a: `It depends on size, type and the condition of the opening, and a single window carries the same setup and permit costs as several. The 2025 benchmark works out to about ${perEach("vinylWindows", 10)} (vinyl) to ${perEach("woodWindows", 10)} (wood) per window when ten are replaced together.` },
+      { q: "Is it cheaper to replace all the windows at once?", a: "Per window, usually, since setup, staging and the permit are paid once. Doing the worst openings first is also common." },
+      { q: "Should I choose vinyl or wood windows?", a: `On price, vinyl: ${$("vinylWindows")} against ${$("woodWindows")} for the ten-window benchmark job in 2025. Wood fits an older house and can be painted to match, but unclad exteriors need upkeep.` },
+      { q: "How much does it cost to replace one window?", a: `It depends on size, frame, method and the opening, and a lone window still carries a full setup. Spread over ten, the 2025 benchmark comes to about ${perEach("vinylWindows", 10)} per vinyl window and ${perEach("woodWindows", 10)} per wood window.` },
     ],
     sources: [S.cvv, S.cvvData, S.lead],
     tags: ["windows", "remodeling costs", "Massachusetts"],
@@ -1244,16 +1303,16 @@ export const posts: Post[] = [
     seoTitle: "Deck Cost in Massachusetts: Composite vs. Wood (2026)",
     description: "A 16x20-foot deck averaged $25,817 with composite decking and $20,603 with wood in New England (Cost vs. Value 2025). What changes a Massachusetts deck's price.",
     excerpt: "New England benchmarks for composite and wood decks, what drives the price, Massachusetts permits and footings, and a pool deck we built in Salem, NH.",
-    answer: `In Remodeling magazine's 2025 Cost vs. Value report, adding a 16-by-20-foot deck in New England averaged ${$("compositeDeck")} with composite decking and ${$("woodDeck")} with pressure-treated wood decking, both on a pressure-treated frame. Size, height above the ground, stairs, railings, footings and the decking material move a Massachusetts deck's price most.`,
+    answer: `The 2025 Cost vs. Value figures for New England, from Remodeling magazine, price a 16-by-20-foot deck at ${$("compositeDeck")} with composite boards and ${$("woodDeck")} with pressure-treated wood boards, both framed in pressure-treated lumber. What pulls a Massachusetts deck away from those averages: its size and height, the stairs and railings, the footings and the board you walk on.`,
     category: "Cost guides",
     published: REWRITE,
-    modified: REWRITE,
+    modified: "2026-12-24T20:00:00-05:00",
     image: "/images/projects/deck-salem-nh-02.webp",
     photo: {
       alt: "Deck with gray decking, a contrasting border and white railings wrapped around an above-ground pool, on a pressure-treated frame, Salem, NH",
-      caption: "A pool deck we built in Salem, NH.",
+      caption: "A deck we framed around an above-ground pool in Salem, NH.",
       href: "/projects/pool-deck-salem-nh",
-      hrefLabel: "See the Salem, NH deck project",
+      hrefLabel: "Salem, NH pool deck project",
       place: SALEM_NH,
     },
     related: {
@@ -1261,71 +1320,87 @@ export const posts: Post[] = [
       projects: ["pool-deck-salem-nh", "exterior-remodel-siding-deck"],
       posts: ["do-you-need-a-permit-to-remodel-massachusetts", "5-remodels-that-add-the-most-home-value", "how-to-choose-a-contractor-in-massachusetts"],
     },
+    bandHeading: "Get your yard and deck plan priced",
     sections: [
       {
-        id: "cost-table", h: "What does a new deck cost in New England?", blocks: [
+        id: "benchmark", h: "Two benchmark decks, side by side", blocks: [
           { table: {
-            caption: "Deck additions: New England averages (Cost vs. Value 2025)",
-            head: ["Project", "Typical scope", "New England average, 2025", "About per sq ft of deck", "Cost recouped at resale"],
+            caption: "Two 16 × 20 ft decks priced by Cost vs. Value 2025 (New England)",
+            head: ["Deck", "What the benchmark includes", "New England 2025 average", "Roughly per sq ft", "Resale value recouped"],
             rows: [
-              ["Deck addition, composite", "Add a 16 × 20 ft deck on a pressure-treated frame, with composite decking, railing and stairs", $("compositeDeck"), perSqFt("compositeDeck", 320), pct("compositeDeck")],
-              ["Deck addition, wood", "Add a 16 × 20 ft deck with pressure-treated decking, railing and stairs", $("woodDeck"), perSqFt("woodDeck", 320), pct("woodDeck")],
+              ["Composite boards", "A 320 sq ft deck framed in pressure-treated lumber, with composite decking, a railing and stairs", $("compositeDeck"), perSqFt("compositeDeck", 320), pct("compositeDeck")],
+              ["Pressure-treated boards", "The same 320 sq ft deck with pressure-treated decking, a railing and stairs", $("woodDeck"), perSqFt("woodDeck", 320), pct("woodDeck")],
             ],
-            note: `${CVV_NOTE} The per-square-foot column is the benchmark job cost divided by 320 sq ft.`,
+            note: `${CVV_CREDIT} These are regional averages for a standard deck, not bids. The per-square-foot column is each job cost divided by 320 sq ft.`,
           } },
-          { p: "We don't publish our own price ranges. Every deck is priced from a site visit and a drawing, with an itemized estimate." },
+          { p: "Real decks rarely match the benchmark, so we price each one from a site visit and a drawing, part by part." },
         ],
       },
       {
-        id: "drivers", h: "What drives the cost of a deck?", blocks: [
+        id: "under-the-boards", h: "What you are paying for under the boards", blocks: [
+          { p: "Much of a deck's safety and labor sits below the surface." },
           { ul: [
-            "Size and shape: angles, curves and multiple levels take more framing and cutting than a rectangle.",
-            "Height above the ground: taller decks need longer posts, bracing and guards, and more stairs.",
-            "Decking: pressure-treated wood costs least; composite and PVC cost more but don't need staining.",
-            "Railings: wood, composite, aluminum and cable systems differ widely in price.",
-            "Stairs and landings: each run of stairs adds framing, treads and railings.",
-            "Footings: they must go below the frost line, commonly 48 inches in Massachusetts, and rock or poor soil makes digging harder.",
-            "Attachment: a deck attached to the house needs a properly flashed and bolted ledger; a freestanding deck needs more posts and footings instead.",
-            "Removing an old deck, and extras such as lighting, built-in benches or privacy screens.",
+            "Footings: in Massachusetts they commonly go 48 inches down, below the frost line, so frost can't heave the posts. Ledge, boulders and wet clay make each hole slower to dig.",
+            "The ledger: a deck fastened to the house hangs on a ledger board that has to be flashed against water and bolted to the house framing. A freestanding deck skips the ledger but needs another row of posts and footings.",
+            "Height: the higher the deck, the longer the posts, the more bracing, the more stair treads and the more guard rail.",
+          ] },
+          { p: "If a bid lists only square footage and a board type, ask how deep the footings go and how the deck attaches to the house." },
+        ],
+      },
+      {
+        id: "price-movers", h: "What else changes the price", blocks: [
+          { ul: [
+            "Shape: angles, curves, borders and a second level mean more cutting and framing than a plain rectangle.",
+            "Decking: pressure-treated wood is the least expensive; composite and PVC cost more and skip the staining.",
+            "Railings: wood, composite, aluminum and cable systems sit in very different price bands.",
+            "Stairs and landings: each run adds stringers, treads and a railing of its own.",
+            "Tearing out an old deck, plus lighting, built-in benches or privacy screens.",
           ] },
         ],
       },
       {
-        id: "composite-vs-wood", h: "Is composite decking worth the extra cost?", blocks: [
-          { p: `Composite cost ${diff("compositeDeck", "woodDeck")} more for the same 16 × 20 ft deck in the 2025 benchmark, and it recouped more at resale (${pct("compositeDeck")} versus ${pct("woodDeck")}). It doesn't need staining or sealing. Wood decking costs less up front but needs regular cleaning and a fresh stain or sealer every few years. In both cases the frame underneath is usually pressure-treated lumber, so the frame details matter as much as the decking.` },
+        id: "composite-or-wood", h: "Composite or pressure-treated: is the difference worth it?", blocks: [
+          { p: `On the same 16 × 20 ft deck, composite cost ${diff("compositeDeck", "woodDeck")} more in the 2025 benchmark and won back more at resale: ${pct("compositeDeck")} against ${pct("woodDeck")}.` },
+          { p: "The real trade is upkeep. Composite needs washing, not staining or sealing. Pressure-treated boards cost less on day one, but snow, ice and freeze-thaw cycles are hard on bare wood, and it needs cleaning and a new coat of stain or sealer every few years. Either way the frame is usually pressure-treated lumber, and it deserves as much attention as the boards." },
         ],
       },
       {
-        id: "permits", h: "Do you need a permit to build a deck in Massachusetts?", blocks: [
-          { p: "Yes for attached decks, and for most freestanding ones. The building department typically inspects the footing holes, the framing and the finished deck. Zoning setbacks apply, and decks near wetlands may need Conservation Commission approval. The residential code requires guards on decks more than 30 inches above the ground below. See the [deck section of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#decks)." },
+        id: "permits", h: "Permits and inspections for a Massachusetts deck", blocks: [
+          { p: "Attached decks need a building permit, and so do most freestanding ones. The building inspector typically comes at three points:" },
+          { ol: [
+            { t: "Footing holes", d: "Checked for depth before any concrete goes in." },
+            { t: "Framing", d: "Ledger, beams, joists and connectors, while everything is still in view." },
+            { t: "Finished deck", d: "Decking, stairs and guards at the end of the job." },
+          ] },
+          { p: "Zoning setbacks from the property lines apply, and a lot near wetlands may need Conservation Commission approval first. Guards are required where the walking surface is more than 30 inches above the ground below. The [deck section of our permit guide](/blog/do-you-need-a-permit-to-remodel-massachusetts#decks) goes further." },
           { figure: {
             src: "/images/projects/deck-salem-nh-03.webp",
             alt: "Pressure-treated posts and beams supporting a deck frame beside an above-ground pool, Salem, NH",
-            caption: "Posts and beams supporting the deck frame on our Salem, NH pool deck.",
+            caption: "The pressure-treated posts and beams that carry the frame beside the pool, Salem, NH.",
             href: "/projects/pool-deck-salem-nh",
-            hrefLabel: "See the project",
+            hrefLabel: "Salem, NH project",
             place: SALEM_NH,
           } },
         ],
       },
       {
-        id: "timeline", h: "How long does it take to build a deck?", blocks: [
-          { p: "Most decks take about 1 to 2 weeks to build, depending on size and features. The permit, the footing inspection and material orders come first, so plan a few weeks ahead if you want the deck ready for summer." },
+        id: "schedule", h: "When to start if you want the deck by summer", blocks: [
+          { p: "For most decks the build itself runs about 1 to 2 weeks, depending on size and features. The permit, the footing inspection and material orders come first, and footings need unfrozen ground, so start the paperwork early." },
         ],
       },
       {
-        id: "example", h: "What did our Salem, NH pool deck involve?", blocks: [
-          { p: "The deck at the top of this guide wraps an above-ground pool in Salem, New Hampshire. The photos on the [project page](/projects/pool-deck-salem-nh) show pressure-treated joists framed around the pool, gray decking angled to follow the pool's edge, white railings and stairs. In New Hampshire, deck permits come from each town's building department; see our [deck work in Salem, NH](/services/decks/salem-nh)." },
-          { p: "In Massachusetts we build decks from our base in [Northborough](/services/decks/northborough) and across our service area. A Northborough client shared this about their deck and small addition:" },
+        id: "salem-nh", h: "A pool deck in Salem, New Hampshire", blocks: [
+          { p: "The lead photo is a deck we built around an above-ground pool in Salem, NH. The [project page](/projects/pool-deck-salem-nh) shows pressure-treated joists framed around the pool, gray decking laid on an angle to follow the pool's edge, white railings and stairs. New Hampshire towns issue deck permits through their own building departments; more on our [deck work in Salem, NH](/services/decks/salem-nh)." },
+          { p: "In Massachusetts we build decks out of [Northborough](/services/decks/northborough), where this client had a deck and a small addition built:" },
           { testimonial: "Priya S." },
-          { p: "See our [deck design and construction service](/services/decks) for what we build." },
+          { p: "The [deck design and construction service](/services/decks) covers what we build." },
         ],
       },
     ],
     faqs: [
-      { q: "Is a new deck a good investment?", a: `Decks recoup more of their cost than larger remodels such as major kitchens and additions: in the 2025 Cost vs. Value data for New England, a composite deck recouped ${pct("compositeDeck")} of its cost at resale and a wood deck ${pct("woodDeck")}.` },
-      { q: "Can new decking go on my old deck frame?", a: "Sometimes. If the frame, ledger, footings and connectors are sound, new decking and railings can go on the existing frame. If the ledger isn't flashed and bolted, or the posts and joists are rotting, the frame should be rebuilt first." },
-      { q: "When does a deck need railings?", a: "The residential code requires guards where the deck surface is more than 30 inches above the ground below, with a minimum height and a limit on the gap between balusters. Stairs with four or more risers need a handrail." },
+      { q: "Does a new deck add value when you sell?", a: `More than most bigger projects. In the 2025 New England figures, composite decks recouped ${pct("compositeDeck")} of their cost and wood decks ${pct("woodDeck")}, ahead of larger remodels such as major kitchens and additions.` },
+      { q: "Can I re-deck over my existing frame?", a: "Only if the structure checks out. Sound footings, posts, joists and connectors, plus a ledger that is flashed and bolted, can take new boards and railings. Rot at the posts or joist ends, or a ledger without flashing or bolts, means rebuilding the frame first." },
+      { q: "At what height does a deck need railings?", a: "Once the surface is more than 30 inches above the ground below, the residential code calls for guards, with a minimum height and a maximum opening between balusters. Any stair with four or more risers needs a handrail." },
     ],
     sources: [S.cvv, S.cvvData],
     tags: ["decks", "remodeling costs", "Massachusetts"],
