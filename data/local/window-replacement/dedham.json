@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "dedham",
+ "meta": "Window replacement in Dedham, MA: 76% of homes built before 1980, gas heat in 68%, insert or full-frame on old sash, and the lead rule on every window.",
+ "answer": "In Dedham, 76% of homes were built before 1980, so a window project here usually starts with an old wood frame and painted sash. Waterfront Construction replaces windows as inserts in sound frames or as full-frame units when the frame has to go. How we measure, set and flash a new unit is on our [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Insert or full-frame on an old opening",
+   "paragraphs": [
+    "An insert unit fits inside the old jamb and leaves the casing indoors and the trim outdoors alone. That only works when the frame is still square, the sill holds firm when probed, and the weight pockets get insulated after the cords and weights are pulled. In a double-hung built before the Second World War those pockets are hollow chases straight into the wall cavity, and an insert installed without filling them keeps the draft.",
+    "A full-frame job strips the opening back to the framing. The extra trim and finish work raise its cost, yet it exposes the rough opening, allows a rotted sill to be replaced, and lets the installer build a sloped sill pan and shingle the flashing tape in the proper order. When new siding is planned too, do the windows at the same time.",
+    "The estimate should name the method opening by opening. Sheltered elevations can take inserts while the wall that faces the weather gets full-frame units."
+   ]
+  },
+  {
+   "heading": "Glass for how Dedham heats",
+   "paragraphs": [
+    "The Census puts 68% of Dedham's 10,530 occupied homes on utility gas heat, 15% on electricity and 13% on fuel oil. Heat escaping through glass is dearer on oil or baseboard electric than on gas, so a better U-factor earns its cost back faster in those houses. Compare quotes on the two figures printed on each unit's label, the U-factor and the solar heat gain coefficient, rather than on brand names.",
+    "The design wind speed under 780 CMR is 120 mph. Units should carry a design pressure rating suited to that, especially on a tall wall with no shelter from trees or neighbors."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Under state rules, swapping any window in a home built before 1978 is lead-safe work, however small the sash. Expect plastic on both sides of the wall, no dry sanding and a documented cleanup. A building permit is needed for replacement windows as well; how the town receives applications is on the [Dedham city page](/service-areas/dedham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we set in Lynnfield",
+  "text": "On a project 21 miles north in Lynnfield, black windows went into both a new addition and the wrapped second floor of the original house, including three units with arched tops. The photos show the units installed before siding. They do not show the interior trim, the old sash that came out, or any lead-safe setup."
+ },
+ "faqs": [
+  {
+   "q": "Could I keep the original sash and add storm windows?",
+   "a": "If sash and frames are sound, repair plus a tight storm window is a fair option on an old house. Get it priced alongside replacement."
+  },
+  {
+   "q": "Do all windows in the house have to match?",
+   "a": "Not by code. In a local historic district the commission may review visible windows, so check there first."
+  },
+  {
+   "q": "What should I compare between two window quotes?",
+   "a": "The U-factor and design pressure on the label, insert or full-frame per opening, how the sill is flashed, and how lead dust is contained."
+  }
+ ],
+ "sources": "U.S. Census five-year ACS ending 2024 (B25034, B25040); 780 CMR 10th ed. wind table; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "walpole",
+ "meta": "Interior painting in Walpole, MA: plaster and drywall repair, lead-safe limits room by room in pre-1978 homes, and working around families or tenants.",
+ "answer": "Inside Walpole homes, Waterfront Construction paints walls, ceilings and trim, working from our Northborough office about 24 miles away. The median house in town was built in 1977, a year before the state's lead-paint line, so on a lot of jobs the opening question is how much old paint each room will lose to scraping and sanding. Paint systems are covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, drywall and the prep",
+   "paragraphs": [
+    "Older houses have plaster on wood or metal lath. Cracks along ceilings and at window corners are common, and loose plaster has to be re-secured with washers or cut back before anything is skimmed over it. Painting over a hollow area only hides it until the next crack.",
+    "Later houses have drywall, where the trouble is popped nail heads, taped seams that show through flat paint and builder-grade flat finishes that do not scrub well. The prep is filling, sanding, spot-priming and caulking trim gaps, and it takes more of the time than the finish coats. Glossy old oil trim needs a deglosser or bonding primer, or the new acrylic will peel."
+   ]
+  },
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "Massachusetts puts interior work in a pre-1978 home under lead-safe rules once more than 6 square feet of painted surface in a single room is disturbed. Prepping a couple of window stools and door casings can cross that line fast. The room is then sealed with plastic, dust is kept down by misting and HEPA vacuums, and it is cleaned and checked before anyone uses it again.",
+    "The rules matter most where children live. If you are not sure when your house was built or whether old coats remain under newer paint, testing before prep is cheaper than treating every room as unknown."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "Owners live in 84% of Walpole homes and the other 16% are rented, so most interior jobs happen around people. Working one or two rooms at a time, moving furniture to the center and covering it, and keeping a clear path through the house helps. In a rental, tenants need notice, and lead rules for a pre-1978 unit protect them too. Town facts are on our [Walpole page](/service-areas/walpole)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen goes where?",
+   "a": "Flat on ceilings and in rooms that see little traffic, because it hides flaws. Eggshell or satin in halls, kitchens and children's rooms, where walls get washed. Semi-gloss on most trim."
+  },
+  {
+   "q": "Do I need a permit to paint inside?",
+   "a": "No. Painting needs no building permit under the Massachusetts building code."
+  },
+  {
+   "q": "Can you match an existing color?",
+   "a": "A paint store can scan a chip from the wall. Sheen and age affect the match, so painting the full wall gives a cleaner result than touching up."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25003); lead rules 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "16": "100-84"
+ }
+}

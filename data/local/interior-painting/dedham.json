@@ -1,0 +1,55 @@
+{
+ "service": "interior-painting",
+ "town": "dedham",
+ "meta": "Interior painting in Dedham, MA: 76% of homes built before 1980, cracked plaster, the 6 sq ft lead threshold per room, and painting rentals.",
+ "answer": "Inside a Dedham house the walls are often old plaster, since 76% of homes were built before 1980. Waterfront Construction paints walls, ceilings, trim, doors and stair parts in owner-occupied homes and rental units. The prep and coats we specify for interior work are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster and old paint",
+   "paragraphs": [
+    "Three-coat plaster on wood lath cracks along the lath and out from the corners of doors and windows as framing shrinks and settles. A crack that keeps opening must be widened, bridged with fiberglass mesh and filled with a setting-type compound; a smear of spackle shows again within a season. Sections that sound hollow under a knuckle have let go of the lath and need plaster washers screwed through them before any skim coat goes on.",
+    "Old oil-based enamel on trim is slick and chalky. Latex will not bond to it without cleaning, scuff-sanding and a bonding primer. Calcimine, a powdery coating used on some old ceilings, has to be washed off or sealed, or new paint will peel.",
+    "Ceilings in older rooms often show water stains from a past roof or plumbing leak. Those need a stain-blocking primer, and the source should be confirmed dry before painting, or the mark returns through the new coat."
+   ]
+  },
+  {
+   "heading": "Rooms in a 1956 house",
+   "paragraphs": [
+    "The median Dedham home was built in 1956, and a house of that age often mixes materials: original plaster in the main rooms, early drywall in a finished attic or a later addition, and painted wood paneling in a den. Each takes a different primer, and drywall joints of that era tend to show through new paint once the old tape loosens. Walk the house room by room at the estimate and agree on which walls get patching, which get a full skim, and which only need cleaning and two coats."
+   ]
+  },
+  {
+   "heading": "Lead in each room",
+   "paragraphs": [
+    "In any home built before 1978, paid work that disturbs more than 6 square feet of painted surface in a room falls under the state lead-safe rules. Scraping a window stool, sanding a door edge or patching a section of wall can pass that threshold. The work then needs plastic sheeting, wet methods, no dry power sanding without collection, and a specialized cleanup.",
+    "Ask how the crew will isolate the room and how they will verify the cleanup. In a home with young children this matters more than the choice of color."
+   ]
+  },
+  {
+   "heading": "Painting around the people who live there",
+   "paragraphs": [
+    "About 27% of Dedham's occupied homes are rented. Painting a rental between tenants is simple; painting around a tenant needs a schedule they agree to, rooms done in an order that leaves somewhere to live, and lead-safe steps that also protect them. In an owner-occupied house, plan furniture moves and which rooms will be out of use each day.",
+    "Interior painting needs no building permit. For other projects in town, see the [Dedham page](/service-areas/dedham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need to skim-coat my plaster walls?",
+   "a": "Only if the surface is rough or patched in many places. Sound plaster with small cracks can be repaired and painted directly."
+  },
+  {
+   "q": "What sheen should I use?",
+   "a": "Flat or matte on ceilings, eggshell or satin on walls, semi-gloss on trim and doors. Higher sheens show flaws but clean easier."
+  },
+  {
+   "q": "Can you paint while we live in the house?",
+   "a": "Yes, room by room. Lead-safe containment and low-odor paint make it easier on the household."
+  }
+ ],
+ "sources": "U.S. Census five-year ACS ending 2024 (B25034, B25003); 454 CMR 22.00.",
+ "derived": {
+  "27": "100-73"
+ }
+}

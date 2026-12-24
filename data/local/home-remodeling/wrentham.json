@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "wrentham",
+ "meta": "Home remodeling in Wrentham, MA: bearing walls and beams, basement bedrooms and egress, condo buildings, and when the demolition review applies.",
+ "answer": "Waterfront Construction remodels the layout of existing Wrentham homes: walls removed or moved, rooms rearranged, basements finished. Three things set the scope: what a wall carries, what the basement allows and, in a condo building, what the association will permit. Our full process is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out walls",
+   "paragraphs": [
+    "A wall that runs at right angles to the joists above it is often bearing, and one parallel to them often is not, but a small test hole at the top plate settles it better than the rule of thumb. When a bearing wall comes out, a beam takes its place, either dropped below the ceiling or flush with it, and the load it gathers is carried down through posts to footings in the basement.",
+    "That load path is what the building permit and the inspector check. Plumbing vents, ducts and wiring inside the wall also need a new route, and a duct that cannot be rerouted sometimes decides where the beam goes.",
+    "Houses from before 1940 can be balloon-framed, with studs running unbroken from sill to rafters and no fire blocking between floors, so an opened wall is the moment to add that blocking. In any house built before 1978, cutting out plastered walls counts as partial demolition of painted surfaces, and the state lead-safe rules come with it."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A finished basement turned into a bedroom needs an emergency escape opening under IRC R310: a window or door with a minimum clear size, a sill low enough to climb over, and a well with a ladder or steps if it sits below grade.",
+    "Moisture comes first. A basement that is damp each spring should have its drainage fixed and its walls insulated with materials that tolerate water, such as rigid foam, before any studs or drywall go up."
+   ]
+  },
+  {
+   "heading": "Condo buildings and older houses",
+   "paragraphs": [
+    "Three of every four Wrentham homes are single-family, but 508 units sit in buildings of five or more. In those, the walls between units, the plumbing stacks and the structure usually belong to the association, so a layout change needs its written approval before a permit is filed.",
+    "Interior changes are ordinary building-permit work. If a remodel includes taking down an older outbuilding or a large part of the house, ask the Building Department whether the town's demolition review by the Historical Commission applies; [the Wrentham page](/service-areas/wrentham) explains the bylaw."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know whether a wall is load-bearing?",
+   "a": "Look at what sits above it, then open a small hole at the top plate. A builder or engineer should confirm it before demolition starts."
+  },
+  {
+   "q": "Can the basement count as a legal bedroom?",
+   "a": "With an escape opening that meets R310, enough ceiling height, and smoke and CO alarms, it can be permitted as one."
+  },
+  {
+   "q": "Can we live in the house during the remodel?",
+   "a": "Usually, with the work zone sealed off in plastic under negative air, and with one bathroom and some way to cook kept running."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; Wrentham Historical Commission page, search copy 2026-12-23."
+}

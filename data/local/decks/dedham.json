@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "dedham",
+ "meta": "Deck building in Dedham, MA: about 125 frost nights a year, footings on undisturbed soil, ledger flashing, 40 psf snow and the 100-foot wetland buffer.",
+ "answer": "Frost reaches Dedham on about 125 nights in an average year, which is why a deck here is only as good as what holds it up. Waterfront Construction puts up new decks and rebuilds tired ones, ledgered to the house or carried on a beam of their own. Framing, boards, rails and stairs in general are covered on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings that stay put",
+   "paragraphs": [
+    "NOAA normals for 1991-2020, taken at the center of town, average 125 frost nights a year, ranging from 103 in a soft winter to 146 in a severe one. Wet soil grows as it freezes and lifts whatever concrete sits too high in it. Precast blocks set on the lawn, or tube piers that stop short, creep upward each winter until stair stringers pull away and the guards lean.",
+    "Each footing has to rest deeper than frost penetrates, on soil nobody has dug before. The fill pushed back against a foundation after construction is seldom compacted, so a pier sunk into it can settle even at full depth; next to the house a footing may need to go deeper or move out. The drawings should mark each footing's diameter and depth, and an inspector looks into the open holes before any pour.",
+    "On a sloped yard the downhill posts get tall, and tall posts need bracing or a beam layout that keeps them short. Ask how the design handles grade."
+   ]
+  },
+  {
+   "heading": "Where the deck meets the house",
+   "paragraphs": [
+    "Most decks that fail let go at the ledger, the board fastened to the house that carries one side of an attached deck. Pull the cladding along that line, cover the rim with self-adhered membrane, run a metal or membrane cap over the top edge of the ledger, and fasten it with through-bolts or listed structural screws on the spacing the code tables give. On an older house the rim may be a single board sitting on stone or brick; if there is nothing sound to bolt into, a freestanding deck with its own beam beside the wall is the safer layout.",
+    "Dedham's ground snow load in the state code is 40 psf. A deck that sits below a roof edge without a gutter or a valley also catches what slides down, so size the joists under that drop zone for the extra weight."
+   ]
+  },
+  {
+   "heading": "Wetlands and the permit",
+   "paragraphs": [
+    "Building an attached deck takes a permit. Where any of the work lands inside 100 feet of a wetland, state rules under 310 CMR 10.02 may send it to the Conservation Commission before the building permit, so a yard ending at a brook, pond or soggy low corner should be checked before anything is drawn. Town permit filing is explained on the [Dedham page](/service-areas/dedham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck in video",
+  "text": "One of our decks appears in a walk-around video just under a minute long: treated wood guards and spindles, white lattice closing in the space underneath, gray boards and stair treads with white risers, against a house in gray siding. The town is not named, and the camera never shows the footings or how the frame is tied to the house."
+ },
+ "faqs": [
+  {
+   "q": "Treated wood or composite boards?",
+   "a": "Composite skips sealing and resists rot, but it expands in heat and needs the joist spacing its maker specifies. Treated boards cost less and need regular sealing."
+  },
+  {
+   "q": "Can I put a deck over an existing patio?",
+   "a": "The slab cannot act as a footing. Posts still need their own concrete below frost, cut through the patio or placed beside it."
+  },
+  {
+   "q": "Does a low deck need a railing?",
+   "a": "The code requires guards once the surface is high enough above grade; the plan should show the measured height. Even on a low deck, a handrail on the steps is worth having."
+  }
+ ],
+ "sources": "NOAA ACIS PRISM 1991-2020; 780 CMR 10th ed. snow table; 310 CMR 10.02.",
+ "derived": {}
+}

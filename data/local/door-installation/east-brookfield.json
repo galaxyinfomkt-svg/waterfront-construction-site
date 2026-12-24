@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "east-brookfield",
+ "meta": "Entry and patio doors in East Brookfield, MA: sills that face 36 days below freezing, threshold height, swing and the permit question. Free estimate.",
+ "answer": "Waterfront Construction installs entry, storm and sliding patio doors in East Brookfield, about 22 miles west of our base in Northborough. In a winter with weeks of hard cold, the sill and the threshold decide whether a new door stays tight, so they get more space here than hardware and glass. Door styles and materials are on the [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Cold days and the sill",
+   "paragraphs": [
+    "Climate normals for the town center count about 36 days in an average year when the temperature never gets above freezing. On those days snow melted by the sun or tracked in on boots freezes again at the bottom of the door, and any water that got under the sill stays there until spring.",
+    "A replacement entry door should sit on a sill pan: a formed or flashed tray under the threshold, turned up at the back and sides, that sends water out to the face of the wall. Before the new unit goes in, the subfloor and rim under the old sill get checked, because a front step that held melting snow for decades often leaves soft wood under the threshold.",
+    "Threshold height is the other choice. A taller sill sheds water and drifting snow better; a low one is easier for strollers, wheelchairs and older visitors. If the door opens onto a stoop without a roof, keep the threshold up and the top step one rise below it, so slush does not sit level with the weatherstrip."
+   ]
+  },
+  {
+   "heading": "Which way it swings, and what faces the weather",
+   "paragraphs": [
+    "An inswing door keeps its hinges indoors and leaves room for a storm door on the outside. An outswing unit seals harder against wind but can be blocked by a snowbank on the step. On a side or back door that takes the brunt of storms, a storm door with its own sweep keeps the main door out of the worst of it.",
+    "Sliding patio doors need a level, solid track bed. A slider set on a deck that heaves even slightly will bind in winter, so check the deck frame before blaming the door."
+   ]
+  },
+  {
+   "heading": "Does it need a permit?",
+   "paragraphs": [
+    "The state building code leaves door replacement as a maybe: same size in the same opening is often treated differently from widening the opening or adding a new one, which changes the header. The local building official makes that call. The town's details and the places around it we cover are on the [East Brookfield page](/service-areas/east-brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A door job in our photos",
+  "text": "Door work appears in one case study, an addition and exterior remodel in Lynnfield, about 55 miles northeast of East Brookfield, alongside a new front porch and windows. The photos show the finished exterior, not the sill pan or flashing under the door."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel for an entry door?",
+   "a": "Both insulate well. Fiberglass resists dents and does not rust at the bottom edge where salt and slush sit; steel usually costs less and takes paint well."
+  },
+  {
+   "q": "Can the old frame stay?",
+   "a": "A slab-only swap keeps the frame but rarely fixes drafts. A prehung unit with a new frame and sill pan is what solves a leaking threshold."
+  },
+  {
+   "q": "Do lead rules cover door replacement?",
+   "a": "Only when the painted area disturbed on a pre-1978 home goes past the state thresholds. Removing a painted frame and casing can get there, so ask how it was measured."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; MA building code (780 CMR) permit table; lead rule 454 CMR 22.00.",
+ "derived": {}
+}

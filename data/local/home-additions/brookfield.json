@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "brookfield",
+ "meta": "Home additions in Brookfield, MA: zoning setbacks, Title 5 for added bedrooms on septic, the ADU rule and tying into 1990s-2000s houses. Free estimate.",
+ "answer": "Waterfront Construction plans and builds additions in Brookfield, about 25 miles west of Northborough. A third of the town's housing went up in the 1990s and 2000s, so many additions here attach to a fairly recent frame, while the older center brings its own matching problems. Phases, foundations and framing are covered in our [home additions guide](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Adding onto a 1990s or 2000s house",
+   "paragraphs": [
+    "Census data date 13% of Brookfield homes to the 1990s and 21% to the 2000s. Those houses usually have engineered floor joists or trusses, OSB sheathing, vinyl siding and a poured foundation, which makes tying in more predictable than on an old farmhouse.",
+    "Predictable is not the same as simple. A roof addition has to work with trusses that were never designed to be cut, so a new gable or a shed dormer often needs an engineer's letter. Matching siding on a house built a couple of decades ago means finding a profile and color that may no longer be made; many owners re-side one whole wall or the whole house rather than patch. And the existing heating system, often oil or electric in this town, may not have the capacity for the new rooms, so ask that heat for the addition be its own line, whether that is an extended loop or a ductless unit.",
+    "On the pre-1940 houses near the center, the addition meets rubble or fieldstone foundations, rough-sawn framing and floor heights that do not match modern lumber. The new floor should line up with the old one without a step, and the estimate should say how."
+   ]
+  },
+  {
+   "heading": "Zoning, septic and the ADU rule",
+   "paragraphs": [
+    "Every addition needs a building permit and must stay within the setbacks of the zoning district. Measure the lot first; a deed plan or a survey shows how much room the setbacks leave.",
+    "If the house is on a septic system, adding a bedroom triggers a Board of Health review under the state's Title 5 rules, because system size is based on bedrooms. A system sized for three bedrooms may need an upgrade before a fourth is approved, and that cost can rival the addition itself, so check the system's design before drawing plans.",
+    "Since February 2, 2025, a single accessory dwelling unit of up to 900 square feet, or half the main house if that is smaller, is allowed by right in single-family zones across Massachusetts. In Brookfield, where 88% of homes are owner-occupied, that opens a path for a parent's apartment or a rental unit without a special permit, though building code, septic and setbacks still apply. Where to apply is in our [Brookfield notes](/service-areas/brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from start to frame",
+  "text": "Our Needham porch addition, about 45 miles east of Brookfield, is documented from excavation along the house through the new concrete foundation and the framing of posts and roof, with house wrap on the wall behind. It shows how a new structure is tied to an existing colonial; it is not a septic or ADU project."
+ },
+ "faqs": [
+  {
+   "q": "Do I need an architect for an addition?",
+   "a": "The permit needs stamped or detailed drawings depending on size and structure. For a simple one-story room a designer's drawings often do; a second story usually needs an engineer."
+  },
+  {
+   "q": "Can an addition use the existing heating system?",
+   "a": "Sometimes. A heat-loss calculation for the new rooms shows whether the boiler or furnace can carry them or whether a separate unit makes more sense."
+  },
+  {
+   "q": "Is a garage apartment an ADU?",
+   "a": "It can be, if it meets the size limit and the building code for a dwelling. The town still reviews the permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 310 CMR 15.000 (Title 5); MA ADU law effective 2025."
+}

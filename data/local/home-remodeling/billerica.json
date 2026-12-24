@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "billerica",
+ "meta": "Home remodeling in Billerica, MA: opening walls, finishing a basement with a legal bedroom, and condo or multi-unit rules before a layout change.",
+ "answer": "Reworking floor plans in Billerica homes and condos is part of Waterfront Construction's work, about 25 miles from our Northborough office. Changing how a house is laid out means moving walls, rerouting systems and sometimes finishing a basement, and in Billerica's large stock of apartment and condo buildings it can also mean an association's approval first.",
+ "sections": [
+  {
+   "heading": "Condo and multi-unit buildings",
+   "paragraphs": [
+    "Billerica counts 2,554 homes in complexes of five units or more, 269 in small three- or four-family buildings and 78 mobile homes. A condo owner's limits are written in the association documents: interior walls often yes, anything structural, plumbing risers, shared walls and floor sound control usually only with board approval. Put them on the table at the first visit, since pricing a layout the board will reject wastes everyone's time.",
+    "Floors between units need sound control if hard flooring replaces carpet. Many associations specify an underlayment rating, and moving a bathroom or kitchen in a stacked unit often is not possible because drains have to stay on the existing stacks."
+   ]
+  },
+  {
+   "heading": "Taking out walls in a house",
+   "paragraphs": [
+    "In a single-family house, the open plan most people ask for starts with finding out which walls carry load. In a ranch with trusses, interior walls are often non-bearing; in a colonial or split-level with stick-framed rafters and floor joists lapping over a center wall, that wall is bearing. Look in the attic and basement, and have the plan show a beam sized for the span with posts carried all the way down to footings; a post that stops on the subfloor is a future sag.",
+    "Walls also hide ductwork, a plumbing vent or a gas line. Rerouting a vent or duct can be simple or can require a soffit, and the estimate should say which. Floors that were under a removed wall will not match; plan for new flooring across the opening or a patch."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "A finished basement adds living space without changing the footprint. Before framing, the basement should be dry through a wet spring: check for efflorescence, a damp smell and stains at the base of the walls. Insulate with rigid foam against the concrete rather than fiberglass with plastic, which traps moisture. Anyone sleeping down there needs a way out: IRC R310 calls for an escape-sized window or door, and in a poured wall that means saw-cutting concrete and digging an areaway.",
+    "Moving walls takes a building permit, and each trade that touches pipes, gas or circuits files its own. The permit office is on our [Billerica page](/service-areas/billerica); planning steps for a remodel are on our [home remodeling page](/services/home-remodeling)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Check whether joists or rafters rest on it from above. An inspection of the attic and basement, and if needed an engineer, settles it before demolition."
+  },
+  {
+   "q": "Can I finish my basement myself and have you do the rest?",
+   "a": "Owner work is possible on a single-family house with a homeowner permit, but trades work and inspections still apply. Discuss the split at the estimate."
+  },
+  {
+   "q": "Does my condo association need to approve interior work?",
+   "a": "Most want to hear about anything past paint and flooring. Send the board a written description and get its answer in writing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; MA building code.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "dedham",
+ "meta": "Kitchen remodeling in Dedham, MA: postwar houses from the 1940s and 1950s, gas service from Eversource, which trades pull permits, and what old walls hold.",
+ "answer": "Many Dedham kitchens sit in houses from the postwar building wave, when 28% of today's stock went up in the 1940s and 1950s. Waterfront Construction remodels kitchens from a cabinet and counter refresh to a full gut with a new layout. What a remodel includes, room by room, is on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the walls of a postwar kitchen",
+   "paragraphs": [
+    "The Census survey dates 8% of local homes to the 1940s and 20% to the 1950s. Kitchens from that period were built small and closed, often with a chimney chase or a back stair hemming one wall. Opening one up tends to reveal two-wire branch circuits without a ground, one circuit feeding the whole counter, galvanized supply pipe that has narrowed inside, and cast-iron drain stacks with rusted joints.",
+    "None of that has to be replaced just because it is old, but it has to be looked at before cabinets are ordered. The plan should show where the drain runs, whether the floor joists under a new island have been cut for old plumbing, and whether the panel has room for the circuits a modern kitchen needs: separate countertop circuits, a dedicated line for the dishwasher and disposal, and one for the microwave or range hood."
+   ]
+  },
+  {
+   "heading": "Gas, power and permits",
+   "paragraphs": [
+    "Utility gas heats 68% of the town's occupied homes, and Eversource supplies both gas and electricity here, so a gas range is usually an easy hookup. Relocating the range is gas fitter's work with its own permit and a pressure test; relocating the sink is a plumber's permit; any added circuit goes through a licensed electrician. Swapping cabinets, counters and floors alone is outside the building permit, while taking out or shifting a wall is not.",
+    "Plan the range hood early, and run it to the outside rather than recirculating. Over a gas burner it pulls combustion gases out with the grease, and the path the duct takes through an old wall or the roof must be fixed before upper cabinets go up. A large hood in a tightly sealed house may also need a make-up air supply."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask which trades are included and who pulls each permit, how long the kitchen will be out of use, where a temporary sink can go, and how lead-safe work is handled if the house predates 1978 and painted surfaces are being cut out. The [Dedham service area page](/service-areas/dedham) covers how the town files applications."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "Our finished kitchen in Mansfield, about 15 miles south, pairs white shaker cabinetry with a dark, veined island whose top wraps down the end in a waterfall, under three glass pendants, with gray tile on the backsplash. We only photographed the completed room, so the house's age, the wiring and the pipes behind the walls, and the permits pulled are not part of the record."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my layout and just replace cabinets?",
+   "a": "Yes. Keeping sinks and appliances where they are avoids most permits and plumbing work, and it is the sensible route when the room already works."
+  },
+  {
+   "q": "Is an island possible in a small postwar kitchen?",
+   "a": "It needs clearance on all working sides. If the room is too narrow, a peninsula or removing a wall may be the answer."
+  },
+  {
+   "q": "Gas or induction?",
+   "a": "Both work. Induction needs a dedicated high-amp circuit, so check panel capacity before choosing."
+  }
+ ],
+ "sources": "U.S. Census five-year ACS ending 2024 (B25034, B25040); MassGIS utility layers.",
+ "derived": {
+  "28": "8+20"
+ }
+}

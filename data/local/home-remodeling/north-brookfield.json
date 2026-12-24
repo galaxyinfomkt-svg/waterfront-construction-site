@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "north-brookfield",
+ "meta": "Home remodeling in North Brookfield, MA: opening walls in old houses, wood stoves and chimneys, finished basements, and work in apartment buildings.",
+ "answer": "Layout changes inside North Brookfield houses and apartments are the work this page covers: joining two cramped rooms, rebuilding a basement into living space, or redoing one unit in a larger building. In an old house, the structure, the heat source and the way out of each room set the limits. The general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Removing walls in old frames",
+   "paragraphs": [
+    "Any open plan starts with the question of what a given partition is holding up. In older North Brookfield houses a center wall often holds up the floor or the ceiling joists above it, and balloon-framed walls may run uninterrupted up two stories. Such a wall can still go, provided a beam calculated for the opening replaces it, with posts that carry the load down to the foundation. That calls for a building permit and, on larger spans, an engineer's sizing.",
+    "Old walls also hold pipes, ducts and wiring. Ask the estimate to say what will be rerouted and which licensed trades will do it, because each trade's rerouting goes under that trade's own permit."
+   ]
+  },
+  {
+   "heading": "Stoves, chimneys and basements",
+   "paragraphs": [
+    "Wood is the main heat in 116 occupied homes in town, 6% of the total. If a remodel moves walls near a wood stove or its chimney, the clearances to combustible materials change, and the stove's listing sets how close new walls, trim and shelving may come. A chimney that once served an old furnace can also hide in a wall slated to go; it needs to be found and dealt with before demolition.",
+    "Below grade is where many older houses have unused square footage. Where an oil tank and boiler share the basement, the new walls are laid out to leave them room for service and fuel delivery. Anyone sleeping down there must have a code-sized way out through a window or door, which on most foundations means cutting a new window well."
+   ]
+  },
+  {
+   "heading": "Remodeling inside an apartment building",
+   "paragraphs": [
+    "Some 210 homes in town are in buildings with five or more units. A remodel in one of those units touches walls and floors shared with neighbors, so fire separation, sound and the building's water and drain risers have to be planned with the owner or association. Expect the work hours and the elevator or stair use to be set by building rules.",
+    "Our [North Brookfield page](/service-areas/north-brookfield) explains where permits are filed in town."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which walls hold up the house?",
+   "a": "Check the basement and the attic. Joists ending on top of a wall, or a girder directly below it, point to a structural wall."
+  },
+  {
+   "q": "Can I sleep in a finished basement room?",
+   "a": "Only once the room has an egress window or door of the required size, working smoke and CO alarms, and a permit behind it."
+  },
+  {
+   "q": "Can I move a wall near my wood stove?",
+   "a": "Yes, if the new layout keeps the stove's listed clearances to combustible materials."
+  }
+ ],
+ "sources": "Census heating fuel and building size tables; state building code; IRC R310."
+}

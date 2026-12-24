@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "wrentham",
+ "meta": "Kitchen remodeling in Wrentham, MA: gas, propane or induction, what 1960s and 1970s walls hide, trade permits, and a finished Mansfield kitchen.",
+ "answer": "A Wrentham kitchen project can be as small as new cabinet boxes and a counter or as large as moving the sink, the range and a wall. Which of those a house needs depends on its decade and on which utilities reach the street. How we plan a kitchen in general is set out under [kitchen remodeling](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas, propane or electric cooking",
+   "paragraphs": [
+    "Piped gas in Wrentham comes from Eversource (EGMA) or Liberty Utilities, depending on the street, and electricity from National Grid. Where no gas main runs, a gas range means a propane tank outside. Extending or moving a gas pipe is left to a gas fitter holding a state license, who files the permit in his or her own name.",
+    "Induction is the other route. It needs a dedicated heavy circuit, so before choosing appliances, have the electrician look at the panel's spare capacity; a full panel can turn a range swap into a service upgrade with National Grid."
+   ]
+  },
+  {
+   "heading": "What the house age changes",
+   "paragraphs": [
+    "Homes from the 1960s and 1970s make up 14% of the town by the Census count. Behind their kitchen walls may be two-wire circuits with no ground, an occasional run of aluminum branch wiring, and galvanized drain pipe. None of that stops a remodel, but each is cheaper to replace while the walls are open, and the estimate should say how it will be handled if found.",
+    "Houses from 2000 onward, 26% of the stock, have newer wiring and drains, and the job is mostly the room itself: cabinet layout, an island, lighting and counters. Swapping cabinets, tops and surfaces is outside the building permit. Removing a wall is not, and above it there may be a splice in the ceiling joists or a beam carrying the floor above."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask that the estimate list each trade separately: carpentry, plumbing, electrical, gas, drywall and tile. Ask who pulls each permit, who receives and checks the cabinet delivery, and how much of the kitchen will be usable during the work. A temporary sink and microwave set up in another room make the weeks without a kitchen livable. The town offices are listed on [the Wrentham page](/service-areas/wrentham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen next door",
+  "text": "Six miles or so east, in Mansfield, sits the nearest kitchen we have photographed: painted white cabinetry in a shaker style around an island whose dark, marbled top folds down both ends to the floor, lit by a row of three glass pendants, with gray tile behind the counters. What went on behind the walls, wiring, drains and permits, is not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Can my kitchen move to another part of the house?",
+   "a": "Yes, but moving the sink means new drain and vent runs, and the plumber has to confirm the drain can reach the main stack with enough slope."
+  },
+  {
+   "q": "Does a range hood have to vent outside?",
+   "a": "A recirculating hood catches grease but not moisture or combustion gases. Over a gas range, ducting it outdoors is the stronger choice, and a large hood may need makeup air."
+  },
+  {
+   "q": "Is a permit needed just to replace cabinets?",
+   "a": "Not a building permit. A new circuit or a relocated drain, though, brings in the electrician's or plumber's own permit."
+  }
+ ],
+ "sources": "Census year-built table; MassGIS utility layers; state permit rules.",
+ "derived": {
+  "14": "5+9",
+  "26": "10+12+4"
+ }
+}

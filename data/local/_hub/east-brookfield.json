@@ -1,0 +1,57 @@
+{
+ "service": "_hub",
+ "town": "east-brookfield",
+ "meta": "East Brookfield, MA home improvement from a Northborough contractor 22 miles east: local housing data, permits, nearby towns, written estimates.",
+ "answer": "Our shop at 44 Bearfoot Road, Northborough, is roughly 22 miles east of East Brookfield. Waterfront Construction is an owner-led company started in 2017 by Ernando Nunes; in East Brookfield it takes on siding, windows, entry doors, decks, paint inside and out, kitchens, bathrooms, additions and larger remodels. Estimates are free, written and broken down item by item.",
+ "sections": [
+  {
+   "heading": "A small town of owner-occupied houses",
+   "paragraphs": [
+    "The Census Bureau's latest five-year survey puts the town at 1,002 homes. Of the occupied ones, 83% are lived in by their owners, and the survey estimates the middle home value at $381,200. The age of the housing is spread wide: a big share was standing before the Second World War, a thinner wave came in the postwar decades, and construction picked up again after 2000.",
+    "So two houses on one road can call for opposite approaches. A prewar house may hide knob-and-tube wiring, lath and plaster and two or three generations of siding. A house from the last twenty-odd years is more likely to need a second look at details: how the shower was waterproofed, how the deck ledger was fastened, whether the window heads were flashed. Each service page for East Brookfield picks up one piece of this record and shows how it changes that kind of job.",
+    "Heat comes mostly from delivered fuel, with oil far ahead of everything else, and 39 homes, about 4%, burn wood. Where a wood stove is in the house, clearances to the chimney and stovepipe become part of any plan that opens a nearby wall, ceiling or roof."
+   ]
+  },
+  {
+   "heading": "Its own town among the Brookfields",
+   "paragraphs": [
+    "East Brookfield is not part of Brookfield, North Brookfield or West Brookfield. It is a separate municipality with its own town government, even though the names sound alike, and a permit is issued for the town where the property actually sits. Confirm the town on the deed and the tax bill before anything is filed.",
+    "We could not confirm from the town's own website where building permits are submitted or when the office is open, so no office is named on this page. For any job that needs a permit, the estimate should state who applies for it and at which stages the inspector is expected on site."
+   ]
+  },
+  {
+   "heading": "Few listed buildings, no historic district",
+   "paragraphs": [
+    "Only 3 East Brookfield buildings appear on the Massachusetts Historical Commission inventory, all from the nineteenth century, the earliest dated 1860. No local historic district and no National Register district is recorded, so no district commission reviews exterior work here. Statewide rules still apply: lead-safe methods where pre-1978 paint is disturbed, and a Conservation Commission look at work close to a pond, brook or wetland."
+   ]
+  },
+  {
+   "heading": "Towns around it that we also serve",
+   "paragraphs": [
+    "Spencer, North Brookfield and Brookfield are each about 3 miles off, to the east, northwest and southwest. West Brookfield is about 5 miles west. Leicester, Rochdale, Warren and Charlton sit roughly 7 miles away in different directions.",
+    "Every one of those places has its own page on this site, with its own housing figures, so a project on the line between two towns can be checked against the right set of facts."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The nearest job with photos",
+  "text": "We have no case study in East Brookfield or any of the Brookfields so far. The closest one with photos is in Needham, about 42 miles east: a covered porch added to the front of a two-story colonial, documented from the dig and the new foundation to the framed posts and roof."
+ },
+ "faqs": [
+  {
+   "q": "How far is the drive to East Brookfield?",
+   "a": "About 22 miles west from Northborough. The office line, (508) 816-2726, is staffed Monday to Saturday between 7am and 6pm."
+  },
+  {
+   "q": "Is East Brookfield the same as Brookfield?",
+   "a": "No. They are separate towns that border each other, each a municipality of its own, so the address decides which town's permit applies."
+  },
+  {
+   "q": "Where can I check your contractor registration?",
+   "a": "In the state's Home Improvement Contractor lookup, under number #196540, held by Waterfront Construction, Inc. and valid through 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25024, B25040); MHC MACRIS via MassGIS.",
+ "derived": {}
+}

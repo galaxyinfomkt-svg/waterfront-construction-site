@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "east-brookfield",
+ "meta": "Remodeling East Brookfield, MA homes: bearing walls in pre-1960 houses, work inside a two-family, basement bedrooms and the permits layout changes need.",
+ "answer": "Waterfront Construction handles whole-house and multi-room remodels in East Brookfield, about 22 miles west of Northborough. Changing a layout here usually means working inside a house from before 1960, or inside one half of a duplex, and both change how walls, floors and utilities are handled. The general scope is described on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Duplexes and larger buildings",
+   "paragraphs": [
+    "The Census counts 120 East Brookfield homes in buildings with two units, 12% of the housing, and 22 in buildings holding five units or more. In a duplex, the wall or floor between the units is usually a fire separation, and pipes, wires and ducts for both sides often run through the same chases. Rearranging one side means keeping that separation whole and tracing which lines feed the neighbor before anything is cut.",
+    "If the other unit is rented or owned by someone else, agree in writing on access, shutoffs and working hours before demolition. In a condominium, the association may control any change to structure or shared systems."
+   ]
+  },
+  {
+   "heading": "Taking out walls in an older house",
+   "paragraphs": [
+    "Some 44% of the town's homes date from before 1960. Inside houses that old, a wall that looks like a simple partition can be holding up the joists above, especially in center-hall plans and older capes. Before it comes out, the framing over it is checked from the attic or through an opened ceiling, and a load-bearing wall is replaced by an engineered beam, with posts carried down to a footing.",
+    "Older houses also hold knob-and-tube or ungrounded wiring, plaster over wood lath, and open cavities where fire would travel between floors. A layout change is the cheapest moment to deal with those, since the walls are open anyway. Building, electrical and plumbing permits are each filed by the trade doing that part."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Turning a basement into living space starts with water: grading, gutters and a check of the foundation for seepage before any framing. A basement bedroom must have a code-compliant emergency escape and rescue opening, often a window cut into the foundation with a well dug outside. Low ceilings, ducts and beams set the final height, and they are worth measuring before plans are drawn. Nearby towns we also cover are listed on the [East Brookfield page](/service-areas/east-brookfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we keep living at home through the work?",
+   "a": "Often, when the job is staged so one bathroom and some way to cook stay in service. Zip-wall dust barriers and an agreed plan for shutoffs make it manageable."
+  },
+  {
+   "q": "What does a whole-house estimate break out?",
+   "a": "Demolition, framing, each trade, finishes and allowances for unknowns, room by room, so changes can be priced against the original line."
+  },
+  {
+   "q": "Is converting a two-family to a single home a remodel?",
+   "a": "It is a change of use as well as construction, so zoning and the building department are involved from the start."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); basement egress IRC R310.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "wrentham",
+ "meta": "Interior painting in Wrentham, MA: the 6 sq ft lead limit per room in pre-1978 homes, plaster and drywall repair, lived-in houses and rentals.",
+ "answer": "Inside a Wrentham house, our painters cover walls, ceilings, stairways and trim. Because a large part of the town predates 1980, two things get settled before a price: whether the old trim paint holds lead, and how the work fits around a household still living there. For paint systems and the prep sequence in general, read the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Older homes and the per-room limit",
+   "paragraphs": [
+    "The Census puts 44% of Wrentham homes before 1980. For any of them built before 1978, the state's lead regulation (454 CMR 22.00) starts to apply once a paid job opens up over 6 square feet of old paint within a single room. Scraping a few window stools, sanding a stair rail or pulling a door casing gets past that line fast.",
+    "The work then calls for plastic over floors and doorways, sanding with a shroud and HEPA vacuum, and a specialized cleanup, with dry scraping and open-flame stripping ruled out. A test of the trim, or an inspector's report, settles the question before the price is fixed."
+   ]
+  },
+  {
+   "heading": "Plaster and drywall",
+   "paragraphs": [
+    "Houses built before the 1940s were typically finished in plaster over wood lath. Cracks running from the corners of doors and windows come from movement in the frame, and they come back unless the plaster is screwed tight to the lath with plaster washers and patched over fiberglass mesh. Newer drywall shows nail pops and taped seams that bubble; those are reset and refinished before primer.",
+    "Ask the estimate to say which repairs are included and whether patched walls get a full primer coat. Sheen is a choice to make room by room: a dead-flat ceiling hides roller marks and old patches, a low-luster wall finish survives scrubbing in a hallway or a child's room, and a harder, shinier enamel suits doors, baseboards and stair stringers that get kicked."
+   ]
+  },
+  {
+   "heading": "Lived-in homes and rentals",
+   "paragraphs": [
+    "Owners occupy 82% of homes, so most interior painting happens with the family at home. A sensible plan works through the house a few rooms at a time, keeps the kitchen and one bathroom usable, and lets each room air out before anyone sleeps in it; low-odor paint helps in bedrooms. Pets and small children are kept out of any room where lead-safe work is under way until the cleanup has been checked.",
+    "The other 18% of homes are rented, and those units are usually painted in the gap between one tenant and the next, when rooms are empty and the work can move fast. The state building code does not require a permit for painting; town details are on [the Wrentham page](/service-areas/wrentham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we have to move out while rooms are painted?",
+   "a": "No. Furniture moves to the centre under plastic, and one or two rooms are done at a time."
+  },
+  {
+   "q": "Should wallpaper be painted over?",
+   "a": "It is better removed, since paint over paper tends to bubble at the seams. If it cannot come off cleanly, it is sealed with an oil-based primer first."
+  },
+  {
+   "q": "When can a freshly painted room be used?",
+   "a": "Once the paint is dry to the touch. It keeps hardening for a while after that, so clean it gently at first."
+  }
+ ],
+ "sources": "Census year-built and tenure tables; state lead regulation.",
+ "derived": {
+  "18": "100-82"
+ }
+}

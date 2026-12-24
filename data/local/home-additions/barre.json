@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "barre",
+ "meta": "Home additions in Barre, MA: sewer lot or septic lot, the 2025 ADU law, the town's dimensional table, and tying new rooms into an old farmhouse.",
+ "answer": "Before anyone draws an addition for a Barre house, two facts about the lot come first: what carries its wastewater away, and how much room the zoning leaves between the house and the lot lines. Waterfront Construction designs and frames additions in town, from one extra room to a small separate apartment. Our general approach is laid out on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Where the wastewater goes",
+   "paragraphs": [
+    "The town operates its own water and sewer divisions, which means parts of Barre are served by public sewer while other properties have a tank and leach field in the yard. On a sewered lot, an extra bedroom is mostly a question of zoning and the building code. On a septic lot it is also a health question: the state septic code, Title 5 (310 CMR 15.000), sizes each system by bedroom count, so the local health board has to look at any plan that adds one. A den or a bigger kitchen adds no bedroom, though a room with a closet and a door can be counted as one.",
+    "Dig out the septic plan and the last inspection report early. They show where the tank and field sit, and footings, excavation and delivery trucks must all stay clear of them."
+   ]
+  },
+  {
+   "heading": "Zoning, lot lines and a second unit",
+   "paragraphs": [
+    "Any addition calls for a building permit and must fit the zoning for its district. On the town's building page there is a link to a Table of Dimensional Requirements beside the Zoning Bylaws, and that table is where setbacks and coverage limits for your lot are found; check it before sketching. A state law in force from February 2, 2025 lets single-family zones have one ADU without a special permit, capped at 900 square feet or at half the size of the main house, whichever is less. Confirm the local details for your address with the building department.",
+    "Keep the cost in proportion. Barre's median home value in the Census is $394,300, and spending far past what houses on the same road are worth is money that is hard to get back."
+   ]
+  },
+  {
+   "heading": "Making the old house and the new part agree",
+   "paragraphs": [
+    "Hill-town farmhouses often grew one piece at a time, a kitchen ell here, a shed or carriage barn there, and an addition that follows that habit tends to look as if it belongs. Copy the pitch of the old roof, line up the eaves, and use the same clapboard exposure. Floor heights rarely match between nineteenth-century framing and new lumber, so decide on paper whether the step happens at a doorway, a landing or not at all. Heat is part of the design as well: a new zone off the oil boiler, a heat pump for the new rooms, or a woodstove each asks for different walls, ducts or chimneys. How permits are filed in town is on the [Barre page](/service-areas/barre)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the ground up",
+  "text": "The nearest addition in our photos is a covered porch built across the front of a two-story colonial in Needham, about 46 miles east. The pictures follow it from digging beside the house and pouring a concrete foundation to standing the porch posts and framing the roof. It shows how a foundation meets an existing house. It does not show a septic lot or a hill-town farmhouse."
+ },
+ "faqs": [
+  {
+   "q": "My lot has a septic tank. Can I still add a bedroom?",
+   "a": "Often, but the health board decides, and the system may have to be enlarged so its design matches the bigger bedroom count."
+  },
+  {
+   "q": "Could I build a small apartment for a parent?",
+   "a": "Under the 2025 state law, one unit of up to 900 square feet is allowed without a special permit in single-family zones. Ask the town how its site rules apply to your lot."
+  },
+  {
+   "q": "Is a second story cheaper than building out?",
+   "a": "Not by default. Going up spares the yard and the setbacks, but the old walls and foundation must be shown to carry the new floor, which can mean reinforcing them."
+  }
+ ],
+ "sources": "310 CMR 15.000; MA ADU law (2025); Census ACS 2020-24; townofbarre.com, read 2026-12-23.",
+ "derived": {}
+}

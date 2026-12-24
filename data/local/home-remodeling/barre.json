@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "barre",
+ "meta": "Home remodeling in Barre, MA: opening walls in pre-1960 houses, apartments in larger buildings, basement bedrooms and permits for each trade.",
+ "answer": "In Barre 45% of homes date from before 1960, so a new floor plan usually begins with working out how the old house holds itself up. Waterfront Construction handles remodels in town that move walls, join rooms or turn a basement into living space. How such a project runs, step by step, is described on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening walls in an older house",
+   "paragraphs": [
+    "Pre-1960 framing follows rules a modern plan does not expect. Older farmhouses may stand on hewn posts and beams joined with pegs; later ones were often balloon framed, each stud one long piece from foundation sill up to the rafters, leaving a chimney of open space inside every wall. An innocent-looking interior wall can be holding up joists overhead, and removing it lets the ceiling drop. Before a wall is removed, the framing above it should be checked from the attic or by opening a small section, and a new beam sized for the load.",
+    "Balloon framing also needs fire blocking where the open cavities pass each floor, which is easiest to add when walls are open. Tearing out plaster on lath raises a lot of dust; the plan should seal off the rest of the house while people live in it."
+   ]
+  },
+  {
+   "heading": "Apartments and mobile homes",
+   "paragraphs": [
+    "The Census also counts 195 Barre homes in buildings of five or more units and 63 mobile homes. In a larger building the owner or association decides what may change inside, and walls between units, shared plumbing and fire separation are off limits without their approval. A mobile home is built to manufactured-home standards rather than ordinary house framing, so its walls and floor follow the maker's design; ask before moving any wall."
+   ]
+  },
+  {
+   "heading": "Basements, trades and permits",
+   "paragraphs": [
+    "Layout and wall changes need a building permit, and new or moved plumbing, gas and wiring need permits from Massachusetts-licensed trades. A finished basement in an old house starts with water: check the stone or block for tide marks and the air for a musty smell after the spring thaw before planning anything. Sleeping rooms below grade need a way out in a fire, per IRC R310; in practice that is a large egress window and an excavated, drained window well. The [Barre page](/service-areas/barre) explains how the town takes applications, on paper."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing we have filmed",
+  "text": "We have no published interior remodel. The closest footage is from Lynnfield, about 54 miles east, where an addition was framed in winter with ZIP System walls and new roof framing. It shows framing and sheathing on a new structure. It does not show a layout change inside an existing house."
+ },
+ "faqs": [
+  {
+   "q": "Which interior walls hold up the house?",
+   "a": "Start in the attic and the cellar and note which way the joists run. A wall the joists land on is likely structural; have that confirmed before any demolition."
+  },
+  {
+   "q": "Is a damp cellar a dead end for finishing?",
+   "a": "Fix the water first: gutters, grading and any cracks. Finishing over a damp wall traps moisture behind the new surface."
+  },
+  {
+   "q": "Do I need an architect for a remodel?",
+   "a": "For moving a few interior walls, a drawn plan with the beam sizes is often enough for the permit. Larger structural changes may need an engineer's stamp."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310.",
+ "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+ "service": "home-additions",
+ "town": "wrentham",
+ "meta": "Home additions in Wrentham, MA: 40 psf ground snow, roof drift at the joint, the stretch energy code, septic and Title 5, the ADU rule.",
+ "answer": "In Wrentham, Waterfront Construction adds rooms, porches and whole upper floors to existing houses. The town's snow load, its energy code and the lot's sewage system shape an addition more than its floor plan does. The design and building sequence is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Roof framing for Wrentham's snow",
+   "paragraphs": [
+    "The state code designs a Wrentham roof for a ground snow load of 40 pounds per square foot, which comes to 35 on a flat roof. Where a new roof meets the old one, snow drifts into the valley and banks up against any higher wall, so rafters, headers and the beam at the joint are sized for that drift rather than for the flat-roof figure alone. A low shed roof tucked under a two-story wall collects the most.",
+    "Matching the house is the other half of the design. Rooflines, eave depth, trim width and siding exposure should carry on from the original, and the new floor should line up with the old one or step down on purpose."
+   ]
+  },
+  {
+   "heading": "Energy code and heat",
+   "paragraphs": [
+    "Wrentham has followed the state's stretch energy code since January 1, 2022, so new walls, ceilings and windows must meet its insulation and air-sealing targets and pass its testing. Heat is a separate decision: 47% of homes in town burn oil, and an addition on an oil-fired house can take a new zone off the boiler or get its own heat pump. The estimate should say which, and who sizes it."
+   ]
+  },
+  {
+   "heading": "Septic, zoning and an ADU",
+   "paragraphs": [
+    "On a lot with its own septic system, a new bedroom means a Title 5 review by the local health board, and possibly a larger system before framing starts. Zoning setbacks fix how close to each lot line the new walls may come. A state law in effect from early 2025 lets a single-family lot carry one accessory apartment without special approval, capped at 900 square feet or half the size of the existing house, whichever is less. Permits and town offices are on [the Wrentham page](/service-areas/wrentham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "In Needham, about 16 miles north, we documented a covered porch built across the front of a house: digging along the old foundation, pouring new concrete, then standing posts and framing its roof against a wrapped wall. It is an open porch, not heated living space."
+ },
+ "faqs": [
+  {
+   "q": "Can the new space go on top of the house?",
+   "a": "Adding a floor leaves the footprint and the septic area alone, but the existing walls and foundation are checked for the extra weight, and part of the roof is open while the new floor is framed."
+  },
+  {
+   "q": "Is a sunroom treated as an addition?",
+   "a": "Yes. It needs a building permit, and if it will be heated and used year-round it must meet the energy code like any other room."
+  },
+  {
+   "q": "Could the addition be a small apartment for a parent?",
+   "a": "Yes, within the state accessory-apartment limit described above and the town's site rules on parking and setbacks."
+  }
+ ],
+ "sources": "State code snow table; DOER stretch-code list; Census heating data; Title 5."
+}

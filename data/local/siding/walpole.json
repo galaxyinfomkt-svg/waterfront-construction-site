@@ -1,0 +1,50 @@
+{
+ "service": "siding",
+ "town": "walpole",
+ "meta": "Siding in Walpole, MA: what sits under old clapboards, the 121 mph design wind, vinyl vs fiber cement vs cedar, and the permit. Written estimate.",
+ "answer": "Waterfront Construction re-sides houses in Walpole, a Norfolk County town about 24 miles southeast of our Northborough shop. Here the material choice follows the age of the wall: 31% of Walpole homes were built before 1960, and those walls often hide a second or third layer of cladding. Products and trim details are compared on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Two kinds of wall in one town",
+   "paragraphs": [
+    "Census figures put about 13% of Walpole's homes before 1940 and 31% before 1960. The rest are mostly later, and the older and newer groups hide very different walls.",
+    "On a prewar house the original wood clapboard may still be under asbestos-cement shingles, aluminum or vinyl added in the 1950s to 1970s. Sheathing is usually boards, not plywood, and there may be no insulation at all in the stud bays. On a 1980s or 1990s colonial the sheathing is plywood or OSB, and the questions shift to whether the first vinyl job lapped the window flanges correctly and whether water got behind it at the corners.",
+    "Asbestos-cement shingles are a separate line item: they have to be handled under state asbestos rules before anything else comes off, and the estimate should say who does that and how it is disposed of."
+   ]
+  },
+  {
+   "heading": "Wind loads and the cladding choice",
+   "paragraphs": [
+    "Massachusetts' residential code sets Walpole's design wind speed at 121 mph. That number matters most to vinyl, which is rated by the manufacturer for a given wind speed and only reaches that rating with the specified nail spacing, nail length and a loose hang that lets each panel move. Fiber cement is heavier and does not lift, but it needs blind or face nailing into framing and painted, sealed cut ends. Cedar is the match for an older house where the neighbors' clapboards are wood, and it asks for paint or stain on a cycle.",
+    "Whatever goes on, the wall behind it should get a water-resistive barrier, taped seams and new flashing at every window head and at the roof-to-wall line. That layer, not the siding, is what keeps water out of the framing."
+   ]
+  },
+  {
+   "heading": "Permits and what to compare",
+   "paragraphs": [
+    "Re-siding is permitted work in Massachusetts. Where the Walpole application is filed is on our [Walpole page](/service-areas/walpole). When you compare quotes, check that each one says how many layers come off, what happens to rotten sheathing (priced per sheet, so a surprise has a known cost), the barrier and flashing products, and how trim at corners and windows is handled."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "An exterior we documented",
+  "text": "Our siding photos come from a two-story addition and exterior remodel in Lynnfield, about 29 miles north of Walpole: the addition sheathed in ZIP System panels, the main house wrapped, new windows set, and white siding finished. It shows new and existing walls tied together, not a tear-off on an older Walpole house."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old layer?",
+   "a": "Sometimes, but it hides rot and puts the new flashing on a bumpy plane. On a house that already has two layers, stripping to the sheathing is the cleaner start."
+  },
+  {
+   "q": "Is fiber cement worth the extra weight and labor?",
+   "a": "It does not sag in summer heat or crack in cold the way thin vinyl can, and it takes paint well. The cost is a heavier install and a repaint down the road."
+  },
+  {
+   "q": "Do I need to worry about lead on an older house?",
+   "a": "If the home predates 1978 and painted surfaces outside are disturbed beyond 20 square feet, lead-safe work rules apply. The estimate should state it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 780 CMR Table 301.2(2); Lead rules 454 CMR 22.00.",
+ "derived": {}
+}

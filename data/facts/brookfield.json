@@ -276,6 +276,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Building Inspector, Brookfield Town Hall, 6 Central Street, Brookfield. The town asks applicants to call the inspector before applying for any building permit; applications are accepted in person at the office during its posted hours, and mail-in or drop-off applications are no longer accepted. Separate forms cover one- and two-family homes and all other buildings.",
+  "permitSource": "https://www.brookfieldma.us/building-inspector ; https://www.brookfieldma.us/departments/building-inspector/building-inspector-permit-documents/ (town site refused automated reading (403) on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Brookfield Common Historic District, Elm Hill Farm Historic District and the Evangelical Congregational Church are National Register listings; the MHC data list no local historic district (M.G.L. c.40C) in Brookfield, so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-23",
+  "notConfirmed": "Office hours (search copy shows first and third Wednesdays in the late afternoon, not used), the inspector's name, plumbing/gas/wiring permit routes, and any demolition delay bylaw."
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -288,15 +295,18 @@
   "9",
   "10",
   "11",
+  "12",
   "13",
   "14",
   "17",
   "20",
   "21",
   "22",
+  "23",
   "25",
   "34",
   "36",
+  "40",
   "42",
   "45",
   "47",
@@ -319,6 +329,7 @@
   "279",
   "305",
   "327",
+  "403",
   "641",
   "860",
   "1122",
@@ -329,6 +340,7 @@
   "1991",
   "2020",
   "2024",
+  "2026",
   "25003",
   "25024",
   "25034",

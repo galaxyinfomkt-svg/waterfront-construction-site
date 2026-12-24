@@ -766,5 +766,76 @@
   "demolitionSource": "https://ecode360.com/10420969 ; https://ecode360.com/10420955 (ecode360 refused automated reading on 2026-12-23; read through the search engine copy)",
   "notConfirmed": "Building Office street address and how permits are filed: lexingtonma.gov refused connections on 2026-12-23. Search copies show the town offices at 1625 Massachusetts Avenue and a Building and Zoning Office inside the Department of Land Use, Health and Development, but no official page placing the Building Office there or naming its portal was read; not used. Length of the demolition delay: Historical Commission minutes describe a Town Meeting article raising it from 12 to 21 months for buildings listed as historically significant; codified text not read; not used.",
   "checked": "2026-12-23"
+ },
+ "dedham": {
+  "permitOffice": "Dedham Building Department, Town Hall, 2nd Floor, 450 Washington Street, Dedham, MA 02026 (mailing address P.O. Box 306, Dedham, MA 02027). Building permits are applied for online through the town OpenGov portal (dedhamma.portal.opengov.com), launched for the Building Department in August 2023; Building Department records from 2007 on can be viewed in OpenGov, older ones are requested from the department. The town GIS office requires an address request before any permit is issued.",
+  "permitSource": "https://dedham-ma.gov/departments/building ; https://www.dedham-ma.gov/how-do-i/apply-for-a-permit-license ; https://www.dedham-ma.gov/town-departments/engineering/gis/addressing (dedhamma.gov returned 403 and dedham-ma.gov did not resolve to automated reading on 2026-12-23; read through the search-engine copy)",
+  "checked": "2026-12-23",
+  "notConfirmed": "Office hours; whether paper applications are still accepted; whether Dedham has a demolition delay bylaw and its length (no Dedham text found); how the three local historic districts review paint colour; wetlands bylaw; zoning setbacks; fees."
+ },
+ "arlington": {
+  "checked": "2026-12-23",
+  "permitOffice": "Arlington Inspectional Services Department, 51 Grove Street, first floor, Arlington, MA 02476, main line 781-316-3390, Monday to Friday 8 a.m. to 4 p.m. Building, electrical, plumbing, gas and sign permits are filed through the town's online permitting system (OpenGov ViewPoint); payment by check or money order (no cash) can be dropped off in person at 51 Grove Street.",
+  "permitSource": "https://www.arlingtonma.gov/departments/inspectional-services and /contact (refused the connection with 403 on 2026-12-23); read through the search-engine copy of those pages and of the Zoning Board of Appeals page; a person should confirm with the department",
+  "historicDistrictRule": "Under M.G.L. c.40C and Town Bylaws Title VII, the Arlington Historic District Commissions review most exterior changes and demolitions in the local historic districts; without the certificate from the commission with jurisdiction, the building department cannot issue a permit for exterior work or demolition. The commission first decides whether a Certificate of Non-Applicability applies; otherwise a hearing and a Certificate of Appropriateness are needed, and minor work can get a Ten Day Letter of Approval if no abutter or commissioner objects. Contact listed: 781-316-3265.",
+  "historicSource": "search-engine copy of arlingtonma.gov Historic Districts Commission page and Title VII Historic Districts bylaw page, read 2026-12-23",
+  "demolitionDelay": "Outside the local historic districts, the Arlington Historical Commission keeps an inventory of historically or architecturally significant properties and administers the town demolition-delay bylaw through public hearings and meetings with owners of inventoried properties.",
+  "demolitionSource": "search-engine copy of arlingtonma.gov Historical Commission page, read 2026-12-23",
+  "notConfirmed": "length of the demolition delay; the current bylaw text; whether the commissions review paint colour; whether exterior door replacement needs a permit in Arlington; local wetland rules beyond the state rule; the exact online portal address"
+ },
+ "brookfield": {
+  "permitOffice": "Building Inspector, Brookfield Town Hall, 6 Central Street, Brookfield. The town asks applicants to call the inspector before applying for any building permit; applications are accepted in person at the office during its posted hours, and mail-in or drop-off applications are no longer accepted. Separate forms cover one- and two-family homes and all other buildings.",
+  "permitSource": "https://www.brookfieldma.us/building-inspector ; https://www.brookfieldma.us/departments/building-inspector/building-inspector-permit-documents/ (town site refused automated reading (403) on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Brookfield Common Historic District, Elm Hill Farm Historic District and the Evangelical Congregational Church are National Register listings; the MHC data list no local historic district (M.G.L. c.40C) in Brookfield, so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-23",
+  "notConfirmed": "Office hours (search copy shows first and third Wednesdays in the late afternoon, not used), the inspector's name, plumbing/gas/wiring permit routes, and any demolition delay bylaw."
+ },
+ "north-brookfield": {
+  "permitOffice": "North Brookfield Building Inspector, Town Offices, 215 North Main Street, North Brookfield, MA 01535. The inspector serves North Brookfield and East Brookfield, and residents of either town may apply at either office; office hours in North Brookfield are the 1st and 3rd Mondays, 5:30 to 7:30 PM, and inspections are done Monday through Friday. Paper applications (building permit form and the town requirements list) are dropped off or mailed with the fee and a self-addressed stamped envelope.",
+  "permitSource": "https://www.northbrookfield.net/building-inspector (town site refused automated reading on 2026-12-23; read through the search-engine copy)",
+  "localRules": "The town has a Conservation Commission (https://www.northbrookfield.net/conservation-commission). MHC data list Camp Atwater as a National Register district and no local historic district (M.G.L. c.40C).",
+  "checked": "2026-12-23",
+  "notConfirmed": "Online permit portal (none seen), current fee schedule (the posted one is dated July 2017), demolition delay bylaw, whether any street has public sewer."
+ },
+ "barre": {
+  "checked": "2026-12-23",
+  "permitOffice": "Barre Inspectional Services Building Department, Henry Woods Building, 40 West Street (Suite 370 / Box 370), Barre, MA 01005. Building office hours Monday-Thursday 7:00 am-4:00 pm. Electrical inspections Tuesday and Thursday afternoons; plumbing and gas inspections Tuesday and Thursday.",
+  "permitFiling": "The department does not accept permit applications or documents online or by email. Applications go in hard copy, by mail or dropped off at the Henry Woods Building; a self-addressed stamped envelope is needed for any document to be returned.",
+  "permitSource": "https://www.townofbarre.com/building (Building/Code Enforcement page, read 2026-12-23); Town Hall address from https://www.townofbarre.com/ (read 2026-12-23)",
+  "historicDistrictRule": "The building page names no local historic district, demolition delay or wetland bylaw; it links the Barre Zoning Bylaws and a Table of Dimensional Requirements (not read).",
+  "notConfirmed": "Fee amounts; whether a demolition delay bylaw exists; zoning lot sizes and setbacks; ADU bylaw."
+ },
+ "billerica": {
+  "checked": "2026-12-23",
+  "permitOffice": "Billerica Building Department, Town Hall, 365 Boston Road, Billerica, MA 01821, phone 978-671-0959. The town posts a residential permit application and a checklist of required documents by project type; for an addition the checklist asks for the completed application, two sets of building plans, the contractor's licence and home improvement contractor registration (or a homeowner affidavit), a workers' compensation affidavit and a signed contract. A cost affidavit for the estimate of construction is also posted.",
+  "historicDistrictRule": "The Billerica Historic Districts Commission, set up under M.G.L. c.40C, covers four local districts (Center, North Billerica Mills, Corner and Richardson's Mill). The town's application form says a certificate from the commission is required before any building permit is obtained or work begins on a project affecting the exterior of a property in a district; the form starts review for a Certificate of Appropriateness, Non-Applicability or Hardship.",
+  "permitSource": "https://billerica.gov/wp-content/uploads/2025/02/Residential-Permit-Application-Required-Forms.pdf ; https://billerica.gov/wp-content/uploads/2025/02/Residential-Permit-Application.pdf ; https://billerica.gov/wp-content/uploads/2025/07/New-HDC-Applicaton-2023.pdf ; https://billerica.gov/?p=55 (town site refused the connection on 2026-12-23; read through the search-engine copy)",
+  "notConfirmed": "Whether building permits are filed online or on paper today, office hours, a demolition delay bylaw, and whether the Historic Districts Commission reviews paint colour."
+ },
+ "wrentham": {
+  "permitOffice": "Wrentham Building Department, 350 Taunton Street, Wrentham, MA 02093, phone 508-384-5421; listed hours Monday-Thursday 7:00am-3:30pm, Tuesday afternoon by appointment only. Permit applications are filed online through the town OpenGov portal (wrenthamma.portal.opengov.com), which the town announced the department would begin using on June 13, 2024. The town building permit checklist asks for plan sets (one at 11x17) plus a PDF copy of the plans, and lists Fire Department review and DPW approval where water service or driveway work is involved.",
+  "permitSource": "https://townofwrentham.hosted.civiclive.com/business/inspections_department ; https://wrentham.gov/news/what_s_new/online_permitting_system_now_live_ ; https://www.wrentham.gov//Userfiles/DBFiles/server_18318834/202204/18461975/building_permit_checklist.pdf . Town site returned 403 / refused connection to automated fetch on 2026-12-23; read through the search-engine copy.",
+  "demolitionDelay": "The Historical Commission administers the town demolition bylaw (Town Code Chapter 297), which can delay demolition of a historically significant building for up to one year while alternatives are explored; the town page says it covers homes fifty years old or more proposed for demolition.",
+  "demolitionSource": "https://wrentham.gov/government/boards_committees/historical_commission ; https://ecode360.com/35993799 (search-engine copies, 2026-12-23)",
+  "notConfirmed": "Fees, permit lapse period, whether hours or portal changed after 2024, wetlands bylaw, sewer coverage.",
+  "checked": "2026-12-23"
+ },
+ "walpole": {
+  "permitOffice": "Walpole Building Department (Inspectional Services), Town Hall, 135 School Street, Walpole, MA 02081. The town page states that all building permits, commercial and residential, are filed entirely online; plumbing and electrical permits are also online, and public computers in the office can be used to fill out applications.",
+  "permitSource": "https://www.walpole-ma.gov/building-department-inspectional-services ; https://www.walpole-ma.gov/print/1992 (walpole-ma.gov refused the connection on 2026-12-23; read through the search-engine copy)",
+  "demolitionDelay": "The Walpole Historical Commission page says that under the current bylaw (Chapter 349, Demolition Delay) the Commission may vote to impose a delay of up to six months on the demolition of a historically significant structure more than 100 years old.",
+  "demolitionSource": "https://www.walpole-ma.gov/historical-commission (search-engine copy, 2026-12-23)",
+  "checked": "2026-12-23",
+  "notConfirmed": "Name of the current permit portal (a 2023 town overview names ViewPoint; a third-party 2026 guide says OpenGov), room number and phone (two numbers appear), office hours; a 2019 mailing-list post claims the demolition delay was raised to 12 months (not confirmed, not used); wetlands bylaw, zoning setbacks, fees."
+ },
+ "watertown": {
+  "permitOffice": "Watertown Inspectional Services (Building Division), Parker Building, 124 Watertown Street, 3rd floor, room 3D, Watertown, MA 02472, phone 617-972-6480. Hours listed: Monday, Wednesday and Thursday 7:30am-4pm, Tuesday 7:30am-6pm, Friday 7:30am-11:30am. Building, electric, plumbing, gas and sheet metal permits are filed through the city online permitting system (watertownma.viewpointcloud.com); approved permits are emailed. The department page lists as exempt from a building permit: minor repairs, painting, moving an interior non-structural office divider, removing an interior door, a shed under 200 sq ft and a retaining wall under 48 inches; new construction, razing and additions may need prior approval from Zoning and/or the Department of Public Works; plumbing and gas permits are issued only to MA-licensed plumbers and gas fitters.",
+  "permitSource": "https://watertown-ma.gov/inspectional-services and https://www.watertown-ma.gov/1346/Frequently-Asked-Questions, read 2026-12-23",
+  "historicDistrictRule": "The Watertown Historic District Commission (M.G.L. c.40C, Ord. 16 passed 2002, seven members) reviews and approves permits for all work on structures in the Mt. Auburn Street Historic District, established by the city in 2002, along the Mount Auburn Street corridor from Summer Street to Lincoln Street.",
+  "historicSource": "https://watertown-ma.gov/historic-preservation read 2026-12-23; boundaries from the search-engine copy of the ecode360 ordinance (Ord. 16, 4-23-2002)",
+  "demolitionDelay": "The Watertown Historical Commission (124 Watertown Street, 2A, 617-972-6426) administers the Demolition Delay Ordinance, which applies to buildings 50 years old or more proposed for demolition. The ordinance was replaced on August 8, 2023 (Ord. 2023-O-54); a building found significant and preferably preserved can be delayed up to 24 months.",
+  "demolitionSource": "https://watertown-ma.gov/historical-commission (50-year threshold) read 2026-12-23; 24-month maximum from the search-engine copy of ecode360 Ord. 2023-O-54 and Watertown News coverage",
+  "checked": "2026-12-23",
+  "notConfirmed": "whether partial demolition (porch, ell) triggers the delay; whether the HDC reviews paint colour; whether exterior door replacement needs a permit in Watertown; local wetland rules beyond the state rule; exact district boundaries from the map PDF"
  }
 }

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "walpole",
+ "meta": "Bathroom remodeling in Walpole, MA: 1980s and 1990s baths, drains and venting, waterproofing behind tile, and which work needs a permit.",
+ "answer": "Walpole bathroom remodels are part of our work at Waterfront Construction, roughly 24 miles southeast of the Northborough shop. A large share of Walpole houses went up in the 1980s and 1990s, so many baths here still have their first fiberglass tub, a builder vanity and a fan that may never have reached the outside. Shower and tile choices are compared on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The 1980s and 1990s bath",
+   "paragraphs": [
+    "Census data date 17% of Walpole's homes to the 1980s and 14% to the 1990s. A primary bath from that period usually holds a one-piece fiberglass tub, or a framed shower with tile laid over plain drywall or early cement board and no membrane at all.",
+    "When that tile comes off, look at the bottom plate of the wall and the subfloor around the toilet flange. Soft, dark wood there means water has been getting past the grout for years. Fixing it is part of the job, and it is cheaper to price a sheet of subfloor and a few feet of plate as an allowance than to argue about it later."
+   ]
+  },
+  {
+   "heading": "Waterproofing, drains and air",
+   "paragraphs": [
+    "Behind shower tile there has to be one unbroken waterproof layer, sheet or liquid-applied, sealed into the drain, with the floor pitched toward it. Grout and tile do not stop water. Ask which system the bid names and whether the shower pan is flood-tested before tile is set.",
+    "Swapping a tub for a walk-in shower moves the drain and usually changes its size, which is plumbing work under a licensed plumber's permit. Moving a toilet or vanity drain is the same. In a second-floor bath, the joists under it decide where a drain can travel, and cutting through them is not an option.",
+    "The fan has to discharge straight outdoors, never into the attic or a soffit, and all bathroom outlets need GFCI protection. A fan on a humidity sensor or timer is the kind that actually runs long enough to dry the room."
+   ]
+  },
+  {
+   "heading": "Permits for a Walpole bath",
+   "paragraphs": [
+    "Retiling, or replacing fixtures where they already sit, takes no building permit; moving walls does. Walpole's filing route is described on our [Walpole page](/service-areas/walpole)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom gallery",
+  "text": "The gallery gathers photos from several Massachusetts bathrooms we remodeled: tiled walk-in showers, a pair of neo-angle glass enclosures, a tub-shower behind a single hinged glass panel, all with frameless glass. Their towns are not published, so none of them is presented as a Walpole job."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the tub and change everything else?",
+   "a": "Yes, if the tub is sound and the valve behind it can take a new trim. Old cast iron tubs are often worth keeping."
+  },
+  {
+   "q": "Can the shower have no curb?",
+   "a": "On a slab, or where the joists can be dropped, yes. On standard framing it usually means changing the floor structure, which adds cost."
+  },
+  {
+   "q": "Do I need a second bath or a bigger one?",
+   "a": "A second bath usually means new drains and venting through the house. Enlarging the existing one keeps plumbing close and is often simpler."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Massachusetts plumbing and electrical rules as summarized on our service page.",
+ "derived": {}
+}

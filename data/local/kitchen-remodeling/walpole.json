@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "walpole",
+ "meta": "Walpole, MA kitchen remodels: reworking postwar layouts, who permits the plumbing, gas and wiring, and what old walls hide. Free itemized estimate.",
+ "answer": "For a Walpole kitchen, about 24 miles southeast of our Northborough base, Waterfront Construction handles the whole room: layout, trades, permits and finish. A good number of local kitchens belong to postwar houses, compact and closed off, wired for a fraction of today's appliances. Cabinets, counters and the full build order are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar kitchens, opened up",
+   "paragraphs": [
+    "The Census puts 13% of Walpole's houses in the decade after 1950 and 14% in the one after 1960. Kitchens of that era tend to be galley rooms with a doorway at both ends, one modest window above the sink, and two or three circuits trying to feed counters that now hold a microwave, coffee maker and air fryer together.",
+    "Once the plaster or drywall comes down, expect ungrounded wiring, galvanized supply pipe narrowed by scale, and a vent fan, if there is one, blowing into the attic. On a ranch the bearing wall usually runs down the spine of the house, the very wall people want gone to join kitchen and living room. Removing it calls for an engineered beam, posts carried down to footings and a building permit.",
+    "Plan on the estimate carrying an allowance for these finds, written as a line with a dollar figure, so the decision is made before the walls open and not in the middle of the job."
+   ]
+  },
+  {
+   "heading": "Trades and permits on a kitchen",
+   "paragraphs": [
+    "Replacing cabinets, counters and flooring on the same layout needs no building permit. Moving walls does. Moving the sink or a gas range line is plumbing or gas work that a Massachusetts-licensed plumber or gas fitter permits, and new circuits are pulled by a licensed electrician. Walpole's gas utility is Eversource, so a new gas range or an upgraded meter involves them too.",
+    "Ask who coordinates the sequence: rough plumbing and electrical, inspections, insulation and drywall, then cabinets, templating for the counters, and finish trades. A schedule that skips the inspections is not a real schedule. Where Walpole permits are filed is on our [Walpole page](/service-areas/walpole)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos from Mansfield",
+  "text": "In Mansfield, roughly 8 miles south, our photographed kitchen pairs Shaker-style white cabinetry with an island in dark veined stone that drops to the floor at one end, a row of three glass pendants and gray tile behind the counters. The pictures are of the completed space only; the rough-in stage was not recorded."
+ },
+ "faqs": [
+  {
+   "q": "Is an island possible in a small postwar kitchen?",
+   "a": "It needs clear aisles around it, roughly a comfortable walkway on each working side. In a narrow room a peninsula often fits better."
+  },
+  {
+   "q": "Does a new range hood have to vent outside?",
+   "a": "A ducted hood that exhausts outdoors removes moisture and cooking fumes far better than a recirculating one. Larger hoods can trigger make-up air questions."
+  },
+  {
+   "q": "Are lead rules a concern in an older kitchen?",
+   "a": "In a home built before 1978, tearing out painted walls or trim brings in the state lead-safe rules once more than 6 square feet of painted surface in the room is disturbed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; MA rules in 454 CMR 22.00.",
+ "derived": {}
+}

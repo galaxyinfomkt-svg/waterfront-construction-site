@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "east-brookfield",
+ "meta": "Bathroom remodeling in East Brookfield, MA: old drains in prewar houses, newer baths since 2000, venting, waterproofing and plumbing permits.",
+ "answer": "Waterfront Construction takes on bathroom remodels in East Brookfield, about 22 miles west of our Northborough office. The town's houses split between prewar homes and a large group built since 2000, and those two groups hide very different problems under the tile. Fixtures, layouts and finishes are covered on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Two kinds of bathroom",
+   "paragraphs": [
+    "About 28% of East Brookfield homes went up before 1940. A bath in one of those is often small, tucked under a roof slope or carved out of a bedroom, with an old iron soil stack, galvanized branch lines and joists notched long ago to pass a drain. Before planning a larger shower, have someone look at the joists under the tub and at the stack where the relocated drain will tie in.",
+    "At the other end, 26% of the town's homes were built in 2000 or later. Their baths usually have plastic drain lines and a fan already in place, so the common failure is not the pipe but the shower: tile set on plain drywall or a pan that was never tested, with water working into the wall behind the valve."
+   ]
+  },
+  {
+   "heading": "Waterproofing that can be inspected",
+   "paragraphs": [
+    "Whatever the age of the house, a tiled shower needs a continuous waterproof layer behind the tile, either a sheet membrane or a liquid one, carried onto the curb and around the niche and valve. A shower pan should be flood-tested for a day before tile goes on. Ask for that test in writing and, if you can, a photo of the membrane before it is covered.",
+    "Moist air from the shower has to leave the building through a dedicated duct ending at a roof or wall cap; dumping it into an attic rots the sheathing. Outlets near water are on GFCI protection under the code. Prewar baths frequently have no fan at all, so choosing where the duct exits is a design decision, made before the ceiling is closed."
+   ]
+  },
+  {
+   "heading": "Permits for a bathroom",
+   "paragraphs": [
+    "Swapping tile, a vanity or a toilet in place is outside the building permit. Relocate a drain, whether for the toilet, the shower or the sink, and a plumber holding a Massachusetts license files a plumbing permit; shift a wall and the building department gets involved too. Nearby towns we also cover are listed on the [East Brookfield page](/service-areas/east-brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have finished",
+  "text": "The bathroom photos we publish come from several Massachusetts jobs whose towns are not named: tile walk-in showers, a pair of neo-angle glass units and a tub-shower closed with a hinged glass panel. Finished rooms only; the membranes and pans underneath are not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Could our tub be replaced with a shower?",
+   "a": "In most cases, provided the drain can shift to the new spot and the framing allows a low curb or a recessed floor. In an older house, the size and condition of the joists set the limit."
+  },
+  {
+   "q": "Is a curbless shower possible in an older home?",
+   "a": "Sometimes, by recessing the floor between joists. It is easier over a basement than on a second floor."
+  },
+  {
+   "q": "Does a small bath need a fan if it has a window?",
+   "a": "A fan ducted outdoors removes moisture far better than an open window in winter and is expected in any remodel."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034).",
+ "derived": {
+  "26": "13+10+3"
+ }
+}

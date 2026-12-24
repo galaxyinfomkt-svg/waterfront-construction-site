@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "north-brookfield",
+ "meta": "Interior painting in North Brookfield, MA: plaster walls in old rooms, the per-room lead threshold, rentals between tenants and occupied homes.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside North Brookfield homes, a town where nearly a third of households rent and most of the housing predates 1980. Plaster repair, lead-safe prep and the schedule around the people living there make up most of the job. Products and our interior sequence are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old plaster comes first",
+   "paragraphs": [
+    "Many North Brookfield rooms still have original plaster. It holds paint well once it is sound, but cracks along the ceiling, bulges where the keys behind it have broken, and old wallpaper painted over several times all need work before color goes on. Cracks are cut out and taped, loose areas are anchored with plaster washers, and ceilings that have flaked from old calcimine paint are stripped or sealed so new paint grips.",
+    "Ask how much patching is included and how unseen damage is priced, because plaster often looks better before it is scraped than after. Woodwork painted many times may need its old layers stripped at doors and windows that no longer close.",
+    "Sheen is worth deciding room by room. Flat finishes hide the waves of old hand-troweled plaster on ceilings and living-room walls, while kitchens, baths and the trim on stairs take a satin or semi-gloss that can be washed. Tall stairwells in older houses need planks or a small scaffold to reach safely, and that equipment should appear on the quote."
+   ]
+  },
+  {
+   "heading": "The lead threshold, room by room",
+   "paragraphs": [
+    "About 72% of the homes in town were built before 1980. In a house built before 1978, paid work that disturbs more than 6 square feet of painted surface in one room falls under Massachusetts lead-safe rules. That covers scraping a window stool, sanding a stair rail or cutting out cracked plaster. Expect plastic on the floor, the room closed off and a cleanup with HEPA vacuums and wet wipes before anyone moves back in.",
+    "Because the rule counts each room, the estimate can show which rooms cross the line and which do not."
+   ]
+  },
+  {
+   "heading": "Rentals and occupied homes",
+   "paragraphs": [
+    "Renters occupy 31% of the homes in town, and owners 69%. Between tenants a unit can be painted top to bottom in one stretch. In an occupied apartment or house, the schedule goes room by room, with furniture moved and covered each day and bedrooms back in use each night.",
+    "Interior painting needs no building permit; if the work grows into wall changes, see our [North Brookfield page](/service-areas/north-brookfield) for permits."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can old plaster be painted, or does it need drywall?",
+   "a": "Sound plaster paints well after crack repair and priming. Drywall over it is an option only where it is badly broken."
+  },
+  {
+   "q": "Do lead rules apply to a small paint job?",
+   "a": "In a pre-1978 home, yes once more than 6 square feet of painted surface in a room is disturbed."
+  },
+  {
+   "q": "Can you paint a rental while tenants are living there?",
+   "a": "Yes, room by room, with a daily plan for covering furniture and returning rooms to use each evening."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR."
+}

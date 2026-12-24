@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "arlington",
+ "meta": "Home remodeling in Arlington, MA: opening up old floor plans, bearing walls in multi-unit buildings, basements, condo rules and trade permits.",
+ "answer": "Remodeling a whole floor or layout in Arlington often happens inside a building that other households share, where one wall can carry the unit above. Waterfront Construction plans and carries out layout changes in Arlington homes and lists structure, trades and finishes separately on the estimate. Scope and process are on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling a unit, not a house",
+   "paragraphs": [
+    "Arlington has 5,170 homes in buildings of five units or more, beyond the many two-families and three-unit houses. In a condominium, the walls, floors and ceilings around a unit usually belong to the association, so even a kitchen-to-living-room opening may need the board's written approval before a permit is filed. Read the master deed and rules before paying for drawings: some limit hours of work, require paperwork from every trade before it enters the building, or ban hard flooring without a sound underlayment.",
+    "In a two-family, the structure is shared even when ownership is not. A wall that looks like a simple partition on the first floor may hold up the second-floor kitchen, and its removal calls for a beam sized by an engineer, posts carried to footings in the basement, and temporary shoring while the work is done. Ask for the plan to show where each new load goes all the way down."
+   ]
+  },
+  {
+   "heading": "Basements and old systems",
+   "paragraphs": [
+    "Only a small part of Arlington, about 14%, was built after 1980, so a basement in town is more likely to have been dug for a coal bin and a boiler than for living space. Turning one into a finished room means dealing with water first: grading and gutters outside, then a perimeter drain or a sump if the floor takes on water in spring. Headroom under ducts and beams is often the limit that decides whether a room is practical.",
+    "A new bedroom in a basement needs an emergency escape opening, either an egress window with a well or a door to the outside. Cutting that opening through an old stone or block foundation is structural work and goes on the building permit. Moving the boiler or water heater to free up space brings in the plumber or gas fitter and their own permits.",
+    "Changing the layout also means meeting today's wiring, smoke and carbon monoxide alarm rules in the areas being worked on. In a house painted before 1978, removing painted plaster or trim falls under the state lead-safe rule, and that dust control should be written into the plan for an occupied building."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "Wall and layout changes need a building permit, and new or moved plumbing, gas and wiring need permits from licensed trades. Arlington files these online through Inspectional Services; the office and its details are on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a chimney to gain space?",
+   "a": "Sometimes, but an old chimney may still serve the boiler, and removing it takes structural support at every floor it passes."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For a simple wall change, a builder's drawing and an engineer's beam letter may do. For a full layout change, plans help the permit."
+  },
+  {
+   "q": "Can we live in the house during work?",
+   "a": "Often, if the work is phased and dust walls are put up. A tight schedule for kitchen and bath shut-downs matters most."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; 454 CMR 22.00.",
+ "derived": {
+  "14": "4+2+3+4+1"
+ }
+}

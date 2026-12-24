@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "watertown",
+ "meta": "Home additions in Watertown, MA: zoning sign-off first, the specialized energy code since 2023, the ADU rule, demolition delay on an old ell.",
+ "answer": "Adding space in Watertown starts with the lot and the paperwork more than the framing: the city can ask for Zoning or Public Works approval before it issues a building permit for an addition. We frame and finish additions and porches; what an addition project includes is on our [home additions page](/services/home-additions), and the permit office and historic boards are on the [Watertown page](/service-areas/watertown).",
+ "sections": [
+  {
+   "heading": "Zoning, lots and the ADU rule",
+   "paragraphs": [
+    "An addition needs a building permit and has to fit the zoning setbacks, height and lot coverage for its district. In a town where houses sit close together, a rear or second-story addition is often the only direction left, and a dormer that raises the roof changes the height calculation too. Ask for a zoning check against the plot plan before paying for full drawings.",
+    "Only about 17% of Watertown's homes are detached single houses. That limits who benefits from the 2025 state change on accessory apartments: starting February 2, 2025, a lot zoned for single-family use may add one ADU without a special permit, capped at 900 square feet or half the primary dwelling, whichever is less. The rule is written for single-family zoning districts, so on a two-family lot the zoning office is the place to ask what an extra unit would take."
+   ]
+  },
+  {
+   "heading": "The energy code and the roof",
+   "paragraphs": [
+    "Watertown adopted the state's stretch energy code in 2011 and the specialized code on July 10, 2023. The specialized code mainly governs new construction, and additions are handled under their own path. Ask the designer which one this addition follows, because it changes wall and roof insulation, air sealing and how the space is heated, which may point to a separate heat pump instead of tapping the existing boiler.",
+    "The state code sets a flat-roof snow load of 30 pounds per square foot here. A low-slope roof on a rear addition, or a new roof tied into the valley of the old one, is where drifting snow collects, so the rafters and the joint between the two roofs need to be designed for it. On a house from the 1940s or earlier, the existing foundation and framing where the addition meets the house should be opened and looked at before the connection is drawn."
+   ]
+  },
+  {
+   "heading": "Taking down an old ell or porch",
+   "paragraphs": [
+    "Many additions start by removing something: a rear shed, an enclosed porch, an old ell. Watertown's Historical Commission runs a demolition delay for buildings 50 years old or more. Whether removing part of a building triggers it is something to ask the commission before the design depends on the removal.",
+    "Matching the old house is the last test. Rooflines, trim profiles, siding exposure and window proportions that follow the original make the addition look like it was always there."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition near Watertown",
+  "text": "Seven miles southwest, in Needham, we photographed a roofed porch going onto the face of an older colonial, starting with the trench and poured foundation and ending with posts and rafters. Farther off, in Lynnfield, our photos follow a new two-level wing wrapped in green ZIP panels. Neither is in Watertown, and neither shows a zoning hearing or a demolition review."
+ },
+ "faqs": [
+  {
+   "q": "Can I build up instead of out?",
+   "a": "Often, if the foundation and lower walls can carry the load and the zoning height limit allows it. An engineer should check the existing framing first."
+  },
+  {
+   "q": "Does an addition need its own heating system?",
+   "a": "Not always. An older boiler may lack spare capacity for more rooms, so have a heating contractor run the load before deciding."
+  },
+  {
+   "q": "What comes first, the architect or the zoning check?",
+   "a": "The zoning check. A quick review of the plot plan shows how much room there is before money goes into drawings."
+  }
+ ],
+ "sources": "Mass. DOER code adoption list; 780 CMR 10th ed. Table 301.2(2); Census ACS 2020-24 (B25024); City of Watertown Inspectional Services and Historical Commission pages, read 2026-12-23.",
+ "derived": {}
+}

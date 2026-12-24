@@ -1,0 +1,45 @@
+{
+ "service": "home-additions",
+ "town": "arlington",
+ "meta": "Home additions in Arlington, MA: zoning on settled lots, the 900 sq ft ADU rule, sewer or septic, matching Colonial Revival and Craftsman houses.",
+ "answer": "Adding space to an Arlington house means fitting new rooms onto a lot that was laid out generations ago, against a building whose style the street already knows. Waterfront Construction builds additions in Arlington, from the foundation to the final siding, and lists each stage on the estimate. Types of additions and the build sequence are on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning first, design second",
+   "paragraphs": [
+    "Every addition needs a building permit, and before that it has to fit local zoning: front, side and rear setbacks, height, and how much of the lot can be covered. On a lot that was built out when the house went up, the room left may be smaller than the owner hopes, and going up over an existing one-story section can be easier than going out. If the plan breaks a setback, a request goes to the Zoning Board of Appeals, which means a public hearing before any digging.",
+    "Since February 2, 2025, state law lets one accessory dwelling unit of up to 900 sq ft, or half the size of the main house if that is smaller, be built by right in single-family zones. Arlington has 7,856 detached houses, and on some of them an attached or backyard ADU may now be an option. Ask the building department how the local bylaw applies the state rule on your lot.",
+    "Title 5, the state septic rule, makes added bedrooms a Board of Health question only where a house is on septic. Confirm whether your lot is tied to the town sewer before the plan adds bedrooms."
+   ]
+  },
+  {
+   "heading": "Matching the house that is already there",
+   "paragraphs": [
+    "Colonial Revival is the style the state's inventory records most often in town, and Craftsman houses are common as well. An addition that copies the roof pitch, eave depth, window proportions and trim widths of the main house reads as part of it; one that ignores them looks bolted on. Clapboard exposure, corner board width and the size of the window casings are details worth measuring off the old walls before the drawings are done.",
+    "Structure needs the same care. The new foundation has to go below frost, and where it meets the old one the two settle differently, so the joint is detailed to move. The roof of the addition is framed for the state's 40 psf ground snow load here, and where its roof meets the old one, the valley and any snow drift against the taller wall are planned for. Floor heights between old and new rarely line up exactly in an older house, so decide early whether a step or a ramp will bridge them.",
+    "Inside a local historic district, an addition visible from the street also needs the commission's certificate before the building permit can be issued. District and permit details are on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "An addition we built",
+  "text": "About 10 miles northeast of Arlington, in Lynnfield, we framed a two-story addition, sheathed it in ZIP System panels, and tied it into an exterior remodel of the main house with new windows, a front porch and white siding. It shows a two-story addition on a single-family lot; it does not show a zoning variance, an ADU or work inside a historic district."
+ },
+ "faqs": [
+  {
+   "q": "Can an ADU be rented?",
+   "a": "The state rule allows it by right in single-family zones, but local rules on use, parking and design still apply. Ask the town first."
+  },
+  {
+   "q": "Is going up cheaper than going out?",
+   "a": "Not always. A second story needs the walls and foundation below to carry it, which must be checked by an engineer."
+  },
+  {
+   "q": "Will the heating reach the new rooms?",
+   "a": "Often not without changes. A separate heat pump for the addition is one common answer."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); MHC MACRIS via MassGIS; 780 CMR snow table; MA ADU law; 310 CMR 15.000.",
+ "derived": {}
+}

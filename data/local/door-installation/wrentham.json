@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "wrentham",
+ "meta": "Door installation in Wrentham, MA: entries on townhouses and two-families, sills that shed water, swing direction, stoops, and the permit question.",
+ "answer": "Front entries, back doors and sliding patio units are the door work we take on in Wrentham. Besides its detached houses, the town has 283 attached homes and 360 units in two- to four-family buildings, where a door can open onto a shared landing or a facade the association controls. For door styles, materials and locksets, see the [door installation overview](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Attached homes and shared entries",
+   "paragraphs": [
+    "In a townhouse row the outside face of the front door often falls under the association's design rules, so colour, glass pattern and even the storm door may need approval before anything is ordered. Get that approval in writing; a door that arrives in the wrong finish is not returnable.",
+    "In the 252 two-family and 108 three- or four-family units the Census counts here, a rear door may open onto a stair that also serves the unit above, and a door swinging out over that stair blocks the way down. The door between a unit and a common hall can also be part of the fire separation between households, which may require a rated slab and a self-closing hinge."
+   ]
+  },
+  {
+   "heading": "Sills, thresholds and the weather side",
+   "paragraphs": [
+    "A door fails at the bottom first. The sill should sit on a pan that turns any water back outside, with a slight fall to the exterior. Choosing the threshold height means giving something up: a taller sill sheds wind-driven rain better, while a low one is easier to step over and to roll a stroller or wheelchair across.",
+    "On a wall that takes the weather, an in-swing door is pressed against its stops by the wind, and an out-swing door keeps rain off its sweep. Sliding patio doors need the same pan, and their track has to drain, or meltwater freezes in it. Where a concrete stoop has heaved over the years, the new sill height is set to the step as it is now, not to the old door."
+   ]
+  },
+  {
+   "heading": "Does the town need a permit?",
+   "paragraphs": [
+    "Massachusetts leaves this one open: its permit table marks a new exterior door as a 'maybe', and the town's building official makes the call. Ask before ordering: a same-size swap in the existing frame and a widened opening with a new header are different requests. The office to call is on [the Wrentham page](/service-areas/wrentham). Pulling an old painted jamb in a pre-1978 house becomes lead-regulated work once it crosses the state's square-foot thresholds."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our photos",
+  "text": "Doors were part of a larger exterior job we documented in Lynnfield, some 36 miles northeast, alongside siding, windows and a porch on a house that gained an addition. You see finished openings there; the pans and flashing under each sill are not visible."
+ },
+ "faqs": [
+  {
+   "q": "Does my condo association have to approve a new front door?",
+   "a": "If the exterior is a common element, yes in most cases. Read the master deed and rules, then ask for written approval of the style and colour."
+  },
+  {
+   "q": "Should an entry door swing in or out?",
+   "a": "In-swing is the norm and keeps the hinges inside. Out-swing suits a tight vestibule or a very exposed wall, with security hinge pins."
+  },
+  {
+   "q": "Why does my old door leak at the bottom?",
+   "a": "Water is probably getting under the sill, through a missing pan or a threshold that tipped inward as the house settled. A new door set on the same sill repeats the leak."
+  }
+ ],
+ "sources": "Census units-in-structure table; state permit table.",
+ "derived": {
+  "360": "252+108"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "arlington",
+ "meta": "Interior painting in Arlington, MA: plaster walls and ceilings, lead rules past 6 sq ft per room, rented units and painting with people at home.",
+ "answer": "Inside an Arlington house, painting usually means plaster walls, picture rail and layers of old trim paint, often in a home where people go on living during the work. Waterfront Construction paints interiors in Arlington and itemizes rooms, repairs and coats on the estimate. Paint types and the room-by-room process are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, cracks and old trim",
+   "paragraphs": [
+    "With 86% of Arlington homes built before 1980, and most of those well before, plenty of rooms still have plaster over wood or wire lath instead of drywall. Fine surface cracks take mesh tape and a skim coat. A crack that keeps opening, or a patch that rings hollow under a knuckle because the keys have broken off the lath, has to be pinned back with plaster buttons or cut out and filled before any paint can last. Ceilings show it first, most often below a bathroom.",
+    "Old trim often has oil paint hiding under a newer latex coat. Fresh latex over glossy oil lets go in strips unless the surface is dulled and given a bonding primer. To find out what is there, rub a hidden spot with rubbing alcohol on a rag: latex goes soft and comes off on the cloth, oil stays hard. The bid should state for each room whether the trim gets a bonding primer, a full strip, or a light sand and topcoat."
+   ]
+  },
+  {
+   "heading": "Lead in each room",
+   "paragraphs": [
+    "In a home painted before 1978, the state lead-safe rule applies once a job disturbs more than 6 sq ft of painted surface in any one room. Scraping a window stool, sanding a door edge and patching a few plaster cracks can pass that figure quickly. Over the threshold, the work needs plastic sheeting over floors and furniture, closed doorways, wet scraping instead of dry sanding, HEPA vacuuming and a cleaning check at the end. Ask for the bid to say which rooms will pass the threshold and how they will be handled."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "Owners occupy 62% of Arlington homes, so many painting jobs land in a rented apartment or under a tenant's floor. In a lived-in home the crew works through the rooms in turn: furniture pulled to the center under plastic, only a room or two closed off on any day, and low-VOC paint in bedrooms that will be slept in that night. When a tenant lives there, the notice and the hours of access go on the schedule before anyone starts.",
+    "Massachusetts does not require a building permit for interior painting. The town's offices and local rules are on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it worth painting ceilings flat white?",
+   "a": "Flat finish hides plaster flaws better than eggshell. Ceilings in kitchens and baths may need a moisture-resistant flat."
+  },
+  {
+   "q": "Is it safe to paint right over old wallpaper?",
+   "a": "Seldom. The seams curl and the paper blisters under wet paint. Stripping it and skimming the plaster lasts much longer."
+  },
+  {
+   "q": "When can furniture go back against fresh trim?",
+   "a": "Latex feels dry quickly, yet it takes time to harden, so keep bookcases and door stops off newly painted trim for the first stretch."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built and tenure; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

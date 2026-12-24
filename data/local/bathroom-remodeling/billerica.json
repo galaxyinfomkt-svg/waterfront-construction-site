@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "billerica",
+ "meta": "Bathroom remodeling in Billerica, MA: waterproofing a shower, moving a drain, venting outdoors, and what changes in a small pre-1940 or 1950s bath.",
+ "answer": "Billerica bathroom projects are part of what Waterfront Construction takes on, about 25 miles northeast of our Northborough base. A bath lasts or fails on the layers nobody sees after grouting, meaning the waterproofing, the drain slope and the fan duct, and in Billerica's older houses those pieces often need more work than the finishes.",
+ "sections": [
+  {
+   "heading": "Small baths in the older houses",
+   "paragraphs": [
+    "About a tenth of Billerica's housing predates 1940, and another 9% went up in the 1950s. Bathrooms in those houses are often barely wider than the tub itself, which is usually cast iron, with a window over it and one vent stack serving the room. A window set in the shower wall is the usual weak point, since spray runs down the glass, collects on the sill and rots the studs under it. The plan should pick one fix: relocate it, swap in a vinyl unit with a sloped solid-surface sill, or frame it closed.",
+    "Pipes from those decades are often cast-iron for waste and galvanized steel for water. Before new tile goes up, check the drain for scale and cracks with a camera, and replace galvanized pipe that will be behind finished walls."
+   ]
+  },
+  {
+   "heading": "Behind the tile",
+   "paragraphs": [
+    "Greenboard and ordinary drywall soak up water and have no place behind a shower. Over cement or foam backer, the wall needs a waterproof membrane, either liquid-applied or sheet, carried into a properly sloped shower pan with a drain whose flange the membrane laps into, or a factory pre-sloped tray. Have the proposal spell out which membrane and which pan system it prices, because grout and tile shed water but do not stop it.",
+    "Turning the old tub alcove into a shower without a tub means opening the floor to set a new drain at the right height and slope, and checking the joists, which are sometimes notched badly from earlier plumbing. Going curbless means lowering or recessing the joists under the wet area, a framing change that belongs on the drawings.",
+    "The exhaust fan has to discharge outside the house, at a roof jack or wall hood, through smooth duct with a backdraft damper; moist air dumped into an attic ends up as mold on the roof boards. All outlets in the room must be GFCI protected."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "New tile and like-for-like fixture swaps carry no building permit. Relocate any drain, for the toilet, the shower or the sink, and the plumber files a plumbing permit; shift a wall and a building permit follows. Tear-out in a pre-1978 house that breaks up over 6 square feet of painted plaster or trim in the bathroom puts the job under the state lead-safe rules. The permit office is on our [Billerica page](/service-areas/billerica); tile, glass and fixture options are on our [bathroom remodeling page](/services/bathroom-remodeling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bathroom page gathers photos from several Massachusetts remodels whose towns are not published, none of them in Billerica. The pictures are of finished showers and glass; what they cannot show is the membrane, pan and drain under the tile, which is what this page is about."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cast-iron tub?",
+   "a": "Often. Cast iron can be refinished in place while the surround is retiled. Moving one is heavy work that takes several people and protection for the floors on the way out."
+  },
+  {
+   "q": "Is a glass door better than a curtain?",
+   "a": "Glass keeps water in better and makes a small bath feel larger, but it needs a level, well-built curb and sill. A curtain costs much less."
+  },
+  {
+   "q": "Do I need a new fan if I have a window?",
+   "a": "A window does not replace a ducted fan for moisture. An exhaust fan vented outdoors is the reliable way to keep a bath dry."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; MA plumbing and electrical codes.",
+ "derived": {}
+}

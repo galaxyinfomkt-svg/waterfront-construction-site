@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "barre",
+ "meta": "Kitchen remodeling in Barre, MA: propane or electric for the range, what 1970s, 2000s and pre-war walls hide, and which trades need permits.",
+ "answer": "A Barre kitchen remodel usually starts in one of two houses: a pre-war house whose kitchen has been redone more than once, or a home from the 1970s or 2000s with its first cabinets still in place. When we price a Barre kitchen, each trade and each permit gets its own line. Layout ideas and the job sequence are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas, propane or electric for cooking",
+   "paragraphs": [
+    "Only 4% of occupied homes in Barre heat with utility gas, while 8% use bottled gas such as propane and 7% use electricity. So a gas range here usually means propane from a tank outside. Any new or relocated gas piping, including a switch from electric cooking to propane, is permit work for a gas fitter licensed in Massachusetts, and the estimate should say whether the propane supplier also has to visit for the tank side.",
+    "Going the other way, from propane to an electric or induction range, calls for a dedicated circuit, pulled under an electrician's permit, and may need panel space you do not have. Ask for the panel to be checked before you pick the appliance, not after."
+   ]
+  },
+  {
+   "heading": "What the walls hide by decade",
+   "paragraphs": [
+    "Pull the cabinets in a pre-war house and expect plaster on wood lath, ungrounded wiring, galvanized supply pipe and walls that are far from square, so a run of cabinets needs shimming and a scribed filler at the wall. A kitchen from the 1970s, the decade that added 12% of today's homes, may still have its original wiring with too few circuits for modern counter outlets. One from the 2000s, which built 16%, is usually sound behind the walls, and the work there tends to be finishes, layout and lighting.",
+    "In every case the estimate should state what happens when a wall opens on something unexpected: who decides, how it is priced and how you approve it."
+   ]
+  },
+  {
+   "heading": "Layout, permits and inspections",
+   "paragraphs": [
+    "New boxes, tops and surfaces can go in with no building permit, but a wall that comes out or moves brings one in. Relocating the sink is a plumber's permit; added circuits are an electrician's. Each trade's rough work gets inspected before insulation and drywall, so the schedule has to leave room for those visits. How Barre takes applications is on the [Barre page](/service-areas/barre).",
+    "Before signing, decide where the family will cook and wash dishes while the kitchen is out of use; a temporary setup in another room is easier to plan in advance than in week two."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "The kitchen we have photographed is in Mansfield, about 53 miles southeast, finished with white shaker doors, an island in dark veined stone that drops to the floor at the end, glass pendants over it and gray backsplash tile. You see the result, not the framing or wiring behind it, and not an older Barre house."
+ },
+ "faqs": [
+  {
+   "q": "What if the layout stays and only the cabinets change?",
+   "a": "That is the simplest version. Water, drain and gas stay put, so those trades usually need no permits."
+  },
+  {
+   "q": "Does moving the sink to an island cause problems?",
+   "a": "The drain needs slope and a vent, which an island makes harder. A licensed plumber should confirm the route before the layout is final."
+  },
+  {
+   "q": "Will the old panel handle new appliances?",
+   "a": "Not always. An electrician can tell you whether there is space and capacity for the new circuits."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MA plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

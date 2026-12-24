@@ -1,0 +1,50 @@
+{
+ "service": "siding",
+ "town": "arlington",
+ "meta": "Siding in Arlington, MA: two-family walls three stories tall, 119 mph design wind 11 miles from the coast, old layers to strip, district review.",
+ "answer": "Re-siding in Arlington often means a tall wall on a two-family or a three-unit building, with one or two older claddings stacked over the original clapboard. Waterfront Construction re-sides Arlington houses from our Northborough base and itemizes each wall on the estimate. Materials and the full installation sequence are on the [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Big walls on shared buildings",
+   "paragraphs": [
+    "In Arlington, 4,957 homes are in two-unit buildings and 1,151 more in buildings of three or four units. A stacked two-family or a three-decker puts two or three full stories of wall on each face, with porches, bays and stair towers breaking it up. That changes the job more than the choice of product does. Staging has to reach the top floor safely, the porch roofs have to be worked around or protected, and a tenant on one floor needs to know which days the crew will be outside their windows.",
+    "On a building that size, the estimate should split the work by elevation and list the trim separately: corner boards, frieze, window casings and the porch ceilings, which are often the most weathered wood on the house. Ask whether the porch columns and railings are included or excluded, because on a two-family they can be half the visible surface on the street side."
+   ]
+  },
+  {
+   "heading": "Wind loading and what the old layers hide",
+   "paragraphs": [
+    "The state building code assigns Arlington a design wind speed of 119 mph, and the town sits about 11 miles from open water. Height adds exposure: the third-floor wall of a tall building takes more uplift than a one-story ranch. Vinyl and fiber cement both carry wind ratings tied to the nailing pattern, so the product's installation instructions, not habit, should set fastener type and spacing, and the upper corners of the building deserve the closest attention.",
+    "Plenty of older walls have been covered more than once. Aluminum or vinyl over asphalt shingle over the original clapboard is a familiar stack, and under it there can be rotted sheathing boards at window sills, insect damage at the sill plate, or no air barrier at all. Stripping to the sheathing lets that be seen and fixed, and lets new housewrap be lapped properly into the window and door openings. Covering over old layers saves a day of tear-off but buries any rot. Old asphalt-type shingles can contain asbestos; testing a sample before removal is cheap compared with finding out mid-job.",
+    "Where the house went up before 1978, removing painted clapboard or trim counts as disturbing old paint, so lead-safe work practices apply once the outdoor area passes 20 sq ft."
+   ]
+  },
+  {
+   "heading": "Permits and district review",
+   "paragraphs": [
+    "Massachusetts requires a building permit for re-siding. In Arlington's seven local historic districts, a change of material visible from the street also needs the commission's certificate before that permit can be issued, and swapping wood clapboard for vinyl is the kind of change that can end up at a hearing. Filing details and district names are on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding from our project records",
+  "text": "About 10 miles northeast of Arlington, in Lynnfield, a two-story addition was framed and sheathed in ZIP System panels, the second floor of the main house was wrapped, and the exterior was finished in white siding with a new front porch. It shows new sheathing and siding on a single-family house; it does not show siding work on a multi-unit building or a tear-off down to old clapboard."
+ },
+ "faqs": [
+  {
+   "q": "Can only one side of a two-family be re-sided?",
+   "a": "It can, but matching later is hard. Write down the maker, profile and color so the rest of the building can follow."
+  },
+  {
+   "q": "Is fiber cement worth it on a tall wall?",
+   "a": "It holds paint and resists impact well, but it is heavy, so staging and handling on the upper floors take more time than vinyl."
+  },
+  {
+   "q": "What if rotted sheathing turns up?",
+   "a": "The estimate should say how it is priced: per sheet or per board replaced, so the change is measured rather than guessed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR wind table; 454 CMR 22.00.",
+ "derived": {}
+}

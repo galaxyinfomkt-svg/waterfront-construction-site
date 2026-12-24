@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "watertown",
+ "meta": "Whole-house remodeling in Watertown, MA: opening walls in old two-families, units in larger buildings, basement bedrooms, permits from each trade.",
+ "answer": "Changing the layout of a Watertown home often means working inside a building shared with other households: 5,147 of the town's homes are in buildings of five or more units, and many more are in two-families. Waterfront Construction plans and builds layout changes, from an opened-up first floor to a finished basement. What a remodel covers is on our [home remodeling page](/services/home-remodeling); permit details are on the [Watertown page](/service-areas/watertown).",
+ "sections": [
+  {
+   "heading": "Taking out walls in an older house",
+   "paragraphs": [
+    "The wall between the front parlor and the dining room is the one most people want gone. In a balloon-framed house from the early 1900s, studs run from sill to roof and floors hang off them, so a wall that looks like a partition may be carrying joists from above. Ask for the bearing walls to be identified in writing, and for an engineer's beam size where one comes out. The new beam needs posts down to a footing, not to a basement floor slab.",
+    "Opening walls also exposes what the house has been hiding: knob-and-tube wiring, galvanized supply pipe, missing fire blocking between floors, and old plaster that will not match a new patch without skim coating. A good estimate lists allowances for each and a rate for what is found, so the scope can move without a dispute."
+   ]
+  },
+  {
+   "heading": "Units in larger and shared buildings",
+   "paragraphs": [
+    "The Census dates 8% of Watertown's housing to the 1960s and 6% to the 1970s, and a remodel in a unit from those decades meets drywall, steel or concrete more often than lath. Inside a condominium unit in a larger building, the walls between units, the floor slab and the main risers usually belong to the association. A layout change needs the board's written approval, and the work hours, elevator use and noise rules come from the bylaws.",
+    "In a two-family, a remodel that changes one unit can affect the other through shared plumbing, a common stair or a party wall. Converting a two-family back to a single house, or the reverse, is a zoning and building question first and a construction job second."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Finishing a basement in an older house starts with water: check for efflorescence on the foundation, the grading outside and where the downspouts discharge before anything is framed. A new basement bedroom needs an emergency escape opening that meets the residential code, which usually means cutting a larger window and a well in the foundation.",
+    "Layout and wall changes need a building permit, and new or moved plumbing, gas and wiring each need a permit from a trade licensed in Massachusetts. In Watertown those applications are filed online, and each trade files its own."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often, if the work is phased so a kitchen or bathroom stays working. Dust walls and a clear plan for which rooms close when make it workable."
+  },
+  {
+   "q": "Do I need an architect for an open floor plan?",
+   "a": "For a bearing wall you need at least an engineer to size the beam. An architect helps when the change affects stairs, exits or the exterior."
+  },
+  {
+   "q": "Is a basement ceiling high enough to finish?",
+   "a": "Measure from the slab to the bottom of the joists and ducts. The code sets a minimum for habitable rooms, and lowering a floor is costly."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; MA permit rules; City of Watertown Inspectional Services page, read 2026-12-23.",
+ "derived": {}
+}

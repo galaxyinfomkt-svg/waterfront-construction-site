@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "watertown",
+ "meta": "Interior painting in Watertown, MA: plaster walls in 1940s-era homes, lead-safe prep room by room, painting around tenants and between leases.",
+ "answer": "The typical Watertown home was built in 1947, so interior painting here is mostly plaster walls, wood trim and many coats of old paint. Waterfront Construction paints inside Watertown houses and apartments, occupied or empty between tenants. Products and process are on our [interior painting page](/services/interior-painting), and the town's housing picture is on the [Watertown page](/service-areas/watertown).",
+ "sections": [
+  {
+   "heading": "Plaster, cracks and old trim",
+   "paragraphs": [
+    "Houses from the 1940s and earlier were plastered over wood or metal lath, and the 9% built in the 1940s often used gypsum lath, a board base with plaster on top. Both crack in predictable places: over doors and windows, along ceiling corners, and where a house has settled. A hairline gets opened with a knife and packed with a hardening joint compound and tape; plaster that flexes under your palm has let go of its lath and needs washers screwed through it, or a patch, before primer, otherwise the line reappears by the next heating season.",
+    "Ceilings in old houses are often painted with calcimine or other early coatings which modern acrylics cannot hold onto. Rub a damp rag on a closet ceiling: chalk on the rag means the coating must come off with warm water or be locked down by a primer sold for that purpose.",
+    "Trim tells you how much work the job is. Doors, casings and baseboards carrying ten or more coats have lost their detail and may have alligatored oil paint under latex. Sand, prime with an adhesion primer and use an enamel suited to doors and hands, and expect the trim to take as long as the walls."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "For a house older than 1978, the state lead-safe regulation starts once a paid job breaks up over 6 square feet of old paint within a single room. Prepping a sash and its stool, planing a sticking door or chiseling out loose plaster around a window can pass that mark in an afternoon. Above it, the room is sealed with plastic, sanding is done wet or with a HEPA-vacuum sander, and the cleanup is checked before the room is used. Ask the estimate to say which rooms cross the threshold, because it changes both time and setup."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rental turnovers",
+   "paragraphs": [
+    "With just under half of Watertown's homes lived in by their owners, a lot of interior painting happens around tenants or between leases. In an occupied unit, the order of rooms, where the furniture goes and how long each room is out of use should be written down before work starts, and the tenant should get notice of the dates.",
+    "A turnover is the easiest time to paint: empty rooms, no furniture to move, and a chance to fix plaster and trim properly. A landlord who repaints a unit that has children under six should know that the state's lead law also applies to the dwelling, apart from the work rules. Pick a washable finish for hallways and kitchens, and keep a record of the colors and products used in each unit for the next round."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do old plaster walls need a skim coat before painting?",
+   "a": "Only where the surface is badly cracked or patched. Most plaster just needs repairs, a primer on the patches and two finish coats."
+  },
+  {
+   "q": "Do we have to move out for the painting?",
+   "a": "No. Work goes a few rooms at a time; agree in advance which spaces close on which days, and sleep in rooms that are already finished or not yet started."
+  },
+  {
+   "q": "Which finish holds up in a rental?",
+   "a": "A dead-flat ceiling hides old plaster waves, a washable low-luster finish takes scuffs in halls and bedrooms, and trim does well in a harder, glossier enamel that wipes clean between tenants."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25034, B25003); 454 CMR 22.00.",
+ "derived": {}
+}

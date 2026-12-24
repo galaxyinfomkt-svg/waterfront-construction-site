@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "dedham",
+ "meta": "Exterior painting in Dedham, MA: 732 inventoried historic properties, Colonial Revival and Federal trim, lead-safe scraping, three local districts.",
+ "answer": "Exterior paint in Dedham is often going onto wood that the state has catalogued, with 732 properties listed in the Massachusetts Historical Commission inventory. Waterfront Construction scrapes, repairs, primes and repaints clapboard, shingles and trim on houses of every age. The steps of a full repaint are on our [painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the inventory says about Dedham trim",
+   "paragraphs": [
+    "Of those 732 entries, 45 are dated before 1800, 350 to the nineteenth century and 261 to the first half of the twentieth century. Colonial Revival leads the styles recorded, with 179, ahead of Greek Revival at 106, Federal at 67 and Italianate at 47. Each brings its own paint problems. Federal and Greek Revival houses have flat, wide boards at the corners and frieze where old oil paint alligators; Italianate brackets and Colonial Revival porch columns have end grain and joints that drink water.",
+    "Scraping should stop at a sound edge, not chase every hairline crack down to bare wood. Feather-sand the edges so the new coat does not telegraph them, prime any bare wood the same day, and replace or epoxy-fill soft wood before it is painted over. A glossy or chalky oil surface needs washing and a bonding primer, or a latex topcoat will peel in sheets."
+   ]
+  },
+  {
+   "heading": "Weather and lead",
+   "paragraphs": [
+    "The town gets about 50 inches of precipitation in an average year, and paint fails first where that water lingers: the tops of window caps, the lowest clapboard courses and porch floors. Those spots deserve extra prep and, where the design allows, a small drip edge or a back-primed replacement board.",
+    "Any paid exterior job on a pre-1978 house that disturbs more than 20 square feet of paint falls under the state lead-safe rules. Expect sheeting on the ground, wet scraping, no open-flame burning, and a daily cleanup. The estimate should say how chips are collected and disposed of."
+   ]
+  },
+  {
+   "heading": "Color and the district commissions",
+   "paragraphs": [
+    "Connecticut Corner, Federal Hill and Franklin Square - Court Street are local historic districts. Painting needs no building permit, but in a 40C district some commissions review color and some do not; we could not confirm how Dedham's handle it, so ask the commission before buying paint. The [Dedham city page](/service-areas/dedham) shows the district names alongside the town's other records."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "When is the painting season here?",
+   "a": "When surface and air stay above the minimum on the paint can through the drying period, and the wood is dry. Late spring through early fall is the usual window."
+  },
+  {
+   "q": "Should I strip the house to bare wood?",
+   "a": "Rarely. Full stripping is slow and raises lead exposure. Old paint that still grips the wood firmly is a good base for new coats."
+  },
+  {
+   "q": "Can rotted trim be repaired instead of replaced?",
+   "a": "Small soft spots can be consolidated and filled with epoxy. Long runs of rot, or rot at a joint that keeps getting wet, are better replaced."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA ACIS PRISM 1991-2020; 454 CMR 22.00; M.G.L. c.40C.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "brookfield",
+ "meta": "Brookfield, MA remodeling: moving walls in old and 1970s frames, basement bedrooms with egress, and units in multi-family buildings. Free estimate.",
+ "answer": "Waterfront Construction reworks layouts inside Brookfield homes, from a single floor to the whole house, about 25 miles west of Northborough. What a wall is carrying, and whether the unit shares walls with neighbors, decide most of the plan. The overall scope of this kind of project is explained in our [remodeling guide](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Before a wall comes out",
+   "paragraphs": [
+    "In a house from the 1800s, framing can be heavy timber with pegged joints, or balloon framing where studs run unbroken from the sill to the rafters and the second floor sits on a let-in ribbon. Taking out a partition there may mean picking up a floor and part of the roof load on a new header, with posts carried down to fresh footings in the cellar. Get the beam sized by an engineer and drawn on the permit set.",
+    "The 1970s houses, 11% of Brookfield's homes per the Census, tend to be platform-framed ranches and raised ranches with one bearing line down the middle over a steel or wood girder. Joining the kitchen and living room in one of them is direct work, though the girder and its lally columns below still set where a flush beam can bear.",
+    "Pre-1978 plaster is assumed to carry lead paint, and state rules control how it comes down. The plan should show how occupied rooms are kept sealed from the demolition."
+   ]
+  },
+  {
+   "heading": "Units that share walls",
+   "paragraphs": [
+    "Brookfield has 76 homes in two-family houses, 14 in three- and four-unit buildings, and 81 in buildings with five or more units. When one unit in such a building is remodeled, the walls and floors that separate it from the next unit are fire-rated assemblies, and every new recessed light, duct or pipe that passes through them has to keep that rating with listed firestopping.",
+    "Condominium documents often give the association control of common walls and of pipes and wiring serving other units. Get its written sign-off before demolition."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Finishing a cellar gains living space without touching setbacks. A sleeping room down there needs an emergency escape opening, normally an egress window with a proper well, and any history of water in the cellar has to be fixed at its source first.",
+    "Wall and layout changes are permitted work, and each trade moving pipe, gas or wire files its own permit under a Massachusetts license. Brookfield's filing process is in our [town notes](/service-areas/brookfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live at home while the remodel happens?",
+   "a": "Frequently, when the job moves area by area behind dust barriers and a bathroom and some kitchen stay working. Gutting the whole house usually means moving out for a while."
+  },
+  {
+   "q": "How can I tell which walls are structural?",
+   "a": "Check the basement and attic: joists bearing on the wall from above, or a girder beneath it, are the signs. Have a builder or engineer confirm before cutting."
+  },
+  {
+   "q": "Is a permit needed to finish a basement?",
+   "a": "Yes. Framing, wiring and plumbing are all permitted work, and a bedroom adds the egress requirement."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); 454 CMR 22.00; IRC R310 in 780 CMR."
+}

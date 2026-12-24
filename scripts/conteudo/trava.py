@@ -161,8 +161,13 @@ def check(path):
     # other places
     ok = {sheet["town"], "Northborough"} | {x["town"] for x in sheet["nearestServedPlaces"]} | {j["town"].split(",")[0] for j in jobs.values()}
     scrub = re.sub(r"\b[A-Z][a-z]+ (Street|Square|Avenue|Road|Common|County|Commission|River|Pond|Lake)\b", " ", text)
+    # a match that sits inside a longer allowed name ("Brookfield" inside an allowed "North Brookfield") is not a hit
+    ok_spans = [m.span() for n in ok for m in re.finditer(r"\b" + re.escape(n) + r"\b", scrub)]
+    def hit(name):
+        return any(not any(a <= m.start() and m.end() <= b and (b - a) > len(name) for a, b in ok_spans)
+                   for m in re.finditer(r"\b" + re.escape(name) + r"\b", scrub))
     for name in PLACE_NAMES - ok:
-        if re.search(r"\b" + re.escape(name) + r"\b", scrub):
+        if hit(name):
             (warns if name in AMBIGUOUS else errs).append("names a place that is neither a neighbour nor a job town: " + name)
     if not p["sources"]: errs.append("sources empty")
     links = [m.group(2) for x in raw_parts(p) for m in LINK.finditer(x)]

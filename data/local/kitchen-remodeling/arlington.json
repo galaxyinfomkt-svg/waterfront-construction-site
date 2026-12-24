@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "arlington",
+ "meta": "Kitchen remodeling in Arlington, MA: prewar and postwar kitchens, what opening the walls can reveal, trade permits, stacked units in two-families.",
+ "answer": "Two of every three Arlington homes were built before 1960, so a kitchen remodel here is likely to open a room that has been redone at least once already. Waterfront Construction remodels kitchens in Arlington and sets out the trades, permits and finishes as separate lines on the estimate. Layout choices and the order of work are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Three rounds of earlier work",
+   "paragraphs": [
+    "Of Arlington's homes, 65% were built before 1960, and 12% date from the 1950s alone. A kitchen in a house that age often has three generations of work behind the walls: original cloth-wrapped wiring left in place beside newer cable, a steel or cast-iron drain line that has been patched with plastic, and a gas line that was extended when the range moved. Plaster and lath ceilings can hide a sagging joist where a previous owner notched it for a pipe.",
+    "Nobody can price all of that before the walls come down, so the estimate should carry a named allowance for each likely discovery and explain how extra work gets priced once it is visible. Ask whether the electrician will measure the panel's spare capacity before appliances are chosen, since an induction cooktop, a dishwasher and a microwave drawer together can exceed an older service."
+   ]
+  },
+  {
+   "heading": "Layout in a shared building",
+   "paragraphs": [
+    "In a two-family or a three-unit building, kitchens are often stacked one above the other so that they share the same drain stack and vent. Keeping the sink near that stack is the cheapest layout, because moving it far away means a new drain run, opening the ceiling of the unit below, and sometimes a new vent through the roof. Where the kitchen sits over a finished room in someone else's unit, the plumber's work below has to be scheduled with that tenant or owner.",
+    "Owners of houses with closed-off rooms often want the kitchen opened to the dining room. Find out first whether that partition holds up the floor overhead. With a second unit upstairs it frequently does, and then a beam, posts and footings in the cellar join the scope."
+   ]
+  },
+  {
+   "heading": "Which permits apply",
+   "paragraphs": [
+    "New cabinets, counters, floors and paint do not call for a building permit; changing walls or framing does. Relocating the sink or the gas supply is filed by a Massachusetts-licensed plumber or gas fitter, and added circuits by a licensed electrician, all through the town's online system run by Inspectional Services, described on the [Arlington page](/service-areas/arlington). With paint older than 1978, tearing out painted walls and trim also brings in the state lead-safe rule."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Kitchen work on record",
+  "text": "The one kitchen we have fully documented is in Mansfield, about 27 miles south of here. It has white shaker doors, a waterfall island in a dark, veined surface, a row of three glass pendants and a gray tiled backsplash. The pictures were taken at the end of the job, so they show no demolition, no rough plumbing or wiring, and no work in a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Do the plaster walls have to go?",
+   "a": "Not when only the cabinets change. Where new wiring or pipes run through a wall, the opened sections are normally closed with drywall and skimmed to meet the old plaster."
+  },
+  {
+   "q": "Is a gas range still allowed?",
+   "a": "Yes, with the line run and permitted by a licensed gas fitter. A vent hood ducted outside is worth including."
+  },
+  {
+   "q": "Can we cook while the kitchen is torn out?",
+   "a": "Set up a spare sink, a counter and a few small appliances in another room before demolition, and plan simple meals for the weeks without a kitchen."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built; state plumbing, gas fitting and electrical permit rules; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "brookfield",
+ "meta": "Brookfield, MA bathroom remodels: compact pre-1980 baths, rotted flanges and old drains, membranes behind tile, fans ducted outside, GFCI. Free estimate.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Brookfield, about 25 miles west of our Northborough office. Close to half the town's houses date from before 1980, so a typical job here starts in a compact room with aging pipes and a window doing the ventilating. Fixture choices and the order of the work are set out in our [bathroom remodel guide](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What an older Brookfield bath hides",
+   "paragraphs": [
+    "Per the Census, 48% of homes in Brookfield were built before 1980. A bath from those decades was laid out around a five-foot tub with a toilet beside it and a small sink, and the only air exchange was usually an operable window. Below the floor, expect cast iron or galvanized steel for the drains; behind the tub, tile set in mortar or glued onto plaster or ordinary gypsum board.",
+    "Once the room is open to the framing, look hard at three places. The ring of subfloor around the toilet is the classic rot point, soft from years of slow seepage at a worn wax seal. Old galvanized lines close up inside with scale and are worth swapping while there is access. Joists under the room have often been notched or drilled for earlier plumbing, and new tile over a weakened joist cracks along the line within months unless the framing is sistered or blocked.",
+    "In the part of the stock older than 1978, cutting out painted plaster or trim beyond the small per-room threshold in state rules means lead-safe methods for that demolition."
+   ]
+  },
+  {
+   "heading": "Keeping water and steam where they belong",
+   "paragraphs": [
+    "Tile is a finish, not a barrier. Behind it a shower needs a continuous waterproof layer, either a sheet membrane or a roll-on coating over cement or foam backer, pitched toward the drain, and turned up well above the spray head. Plain gypsum board in a shower wall eventually turns to mush.",
+    "Steam has to be pushed outside the house. Massachusetts code wants the fan's duct to end at an exterior hood, not in the attic or a soffit, and in a town with this many cold nights the duct run through unheated space should be insulated so condensate does not drip back down. A humidity-sensing switch keeps the fan on until the mirror clears.",
+    "Each receptacle in the room must be GFCI-protected. New tile by itself needs no building permit; relocating the toilet, shower or sink drain needs a plumber's permit, and relocating a wall needs a building permit. How Brookfield handles permits is in our [town notes](/service-areas/brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our tiled showers",
+  "text": "Our bathroom case study gathers photos from several Massachusetts jobs: walk-in tile showers, a pair of neo-angle enclosures, and a tub with a hinged glass screen. The towns are not published for those jobs, and none of them is a Brookfield house."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub become a walk-in shower?",
+   "a": "In most rooms, provided the drain can shift and the joists allow the pitch. A no-curb entry means recessing the subfloor, which is more work."
+  },
+  {
+   "q": "Does it make sense to remodel a very small bath?",
+   "a": "It does. A floating vanity, a pocket door and fixed glass in place of a curtain open up a tight room without moving a wall."
+  },
+  {
+   "q": "What belongs on a bathroom estimate?",
+   "a": "Tear-out, subfloor and joist repair, the waterproofing system named, plumbing and wiring with permits, fixtures, tile, and the fan with where its duct exits."
+  }
+ ],
+ "sources": "Housing age: Census ACS 2020-24 (B25034). Lead: 454 CMR 22.00. Codes: MA building, plumbing, electrical."
+}

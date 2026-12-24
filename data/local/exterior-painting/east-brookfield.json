@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "east-brookfield",
+ "meta": "Exterior painting in East Brookfield, MA: 1800s buildings on the state inventory, no local historic district, lead-safe prep and a short paint season.",
+ "answer": "Waterfront Construction paints the outside of houses in East Brookfield, about 22 miles west of Northborough. The town has no local historic district, so the color is the owner's call, but the age of the wood and the paint already on it shape the job far more than the color chart. What a full repaint includes is on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the state inventory lists",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory, read through MassGIS, records 3 buildings in East Brookfield, all dated to the 1800s, the oldest to 1860. Each is a different style: one Greek Revival, one Victorian Eclectic and one Richardsonian Romanesque. The state shows no local historic district and no National Register district in town.",
+    "In practical terms, no commission has to approve paint colors or trim changes here. That freedom still leaves the material question. Nineteenth-century trim, corner boards and window casings are often old-growth pine with many coats on them, and the decisions that matter are how much of that build-up comes off and which boards are sound enough to keep."
+   ]
+  },
+  {
+   "heading": "Prep comes first",
+   "paragraphs": [
+    "A lasting exterior job is mostly preparation. Loose and peeling paint is scraped back to a firm edge, bare wood is primed the same day, failed glazing and open joints are filled, and rotted sections of sill or trim are cut out and replaced before any finish coat. Ask that the estimate separate prep, carpentry repairs and painting, with a unit price for replacement boards.",
+    "On a house built before 1978, paid work that disturbs more than 20 sq ft of painted surface outside falls under the state lead-safe rules. That means containment on the ground, misting instead of dry sanding, and no open-flame burning or high-pressure washing of old coatings. Those steps add time, and they should appear on the quote."
+   ]
+  },
+  {
+   "heading": "A paint season shaped by frost",
+   "paragraphs": [
+    "With roughly 146 frost nights a year at the town center, the window for exterior paint is narrower than the calendar suggests. Many acrylics need the surface and air to stay above a set temperature through the night after application, and dew on a cold fall morning can spoil a coat put on the afternoon before. Late spring and early fall jobs should be planned with the label's minimum in mind. No building permit is needed for painting in Massachusetts; nearby towns we cover are listed on the [East Brookfield page](/service-areas/east-brookfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know whether the old paint contains lead?",
+   "a": "On a pre-1978 house it is treated as lead-bearing unless a test shows otherwise. A certified inspector or a lead test kit for the specific surface can settle it."
+  },
+  {
+   "q": "Should clapboards be stripped to bare wood?",
+   "a": "Only where the paint has failed down to the wood. Sound, well-bonded old coats are better scuffed and primed than removed."
+  },
+  {
+   "q": "Stain or paint on old trim?",
+   "a": "Trim that has carried paint for decades should stay painted. Stain does not bond over old film and will not hide repairs."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA RCC-ACIS normals 1991-2020; lead rule 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

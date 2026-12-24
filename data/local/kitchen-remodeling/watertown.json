@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "watertown",
+ "meta": "Kitchen remodeling in Watertown, MA: older houses with plaster and gas, two-family kitchens stacked over each other, which trades pull which permits.",
+ "answer": "Most Watertown kitchens sit in houses built before 1960, 63% of the housing by the Census count, so a remodel opens plaster walls and old gas and drain lines as well as cabinets. We take on Watertown kitchens, with the plumbing, gas and electrical parts filed by licensed trades; the full scope is on our [kitchen remodeling page](/services/kitchen-remodeling), and permit filing is on the [Watertown page](/service-areas/watertown).",
+ "sections": [
+  {
+   "heading": "What the walls of a pre-1960 kitchen hold",
+   "paragraphs": [
+    "Behind the cabinets of a prewar or postwar kitchen you can expect plaster on wood or metal lath, a cast-iron or galvanized drain, and often a mix of wiring from several decades, with a two-wire branch or two that never got a ground. Floors may have three layers, the bottom one sometimes a 9-inch tile with asbestos in the backing or the mastic. None of it is a reason not to remodel, but each one needs a line in the estimate: test the flooring before it is pulled, price the drain replacement back to the stack, and plan the new circuits a modern kitchen needs for range, microwave, dishwasher, disposal and counter outlets.",
+    "Walls in houses this age are rarely flat or square. Long runs of cabinets and stone tops show it, so shimming and scribing time belongs in the quote, and the countertop template should be made after the base cabinets are set."
+   ]
+  },
+  {
+   "heading": "Gas, venting and the trades",
+   "paragraphs": [
+    "Two-thirds of Watertown homes heat with gas from National Grid, and many cook with it too. Moving a range, adding a gas cooktop on an island, or switching to induction changes who does what. Gas piping changes are filed by a gas fitter the state has licensed, a relocated sink or dishwasher drain by a licensed plumber, and added circuits by an electrician. Swapping cabinetry, tops and surfaces alone stays outside the building permit; removing or shifting a partition brings it in.",
+    "Ducting a range hood straight out through an exterior wall is simple on a freestanding house. On a two-family, the duct may have to cross a floor joist bay into the unit above or reach a wall shared with the neighbor, so the route should be settled before cabinets are ordered."
+   ]
+  },
+  {
+   "heading": "Stacked kitchens in a two-family",
+   "paragraphs": [
+    "In a two-family built as a pair of flats, the upper kitchen often sits right on top of the lower one, sharing the same plumbing stack and chase. Opening one ceiling can mean working on the other unit's floor or drain. Agree with the other owner or tenant before demolition on water shutoffs, access days and protection of their finishes. A layout change that moves the sink away from the shared stack is possible but adds venting and drain work through the building."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we documented",
+  "text": "The one kitchen we have on record sits roughly 23 miles south, in Mansfield. Its pictures show the completed space: painted shaker-door cabinetry, an island topped in dark stone that drops to the floor at the end, a row of three glass lights over it, and gray backsplash tile. They do not cover the demolition, the wiring or plumbing behind the walls, a two-family, or anything in Watertown."
+ },
+ "faqs": [
+  {
+   "q": "Is a same-footprint remodel worth considering?",
+   "a": "Often. Leaving the sink and range in place avoids most pipe and gas changes. With the wall cavities exposed anyway, have the old drain and circuits looked at before new cabinets close them in."
+  },
+  {
+   "q": "Does an induction range need anything special?",
+   "a": "Usually a dedicated higher-amp circuit, and a panel with room for it. Ask the electrician to check the service before choosing the range."
+  },
+  {
+   "q": "Where do we cook while the kitchen is torn out?",
+   "a": "Plan a temporary corner with a fridge, microwave and a sink nearby. In a two-family, the other unit's kitchen is not a fallback unless agreed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MassGIS utilities; MA plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "decks",
+ "town": "wrentham",
+ "meta": "Deck building in Wrentham, MA: 133 frost nights a year, footings, ledger flashing, snow on the boards, wetland review and the OpenGov permit.",
+ "answer": "Decks in Wrentham are something Waterfront Construction designs and builds from the footings up. Winters here bring a long frost season and real snow weight, so the footings and the connection to the house matter more than the board pattern. Framing, boards and railings in general are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals give the town centre about 133 nights a year at or below freezing, anywhere from 117 to 152 depending on the winter, with 23 days that never climb above freezing and 4 nights at or under zero. Ground that goes through that many freeze cycles heaves any footing set too shallow, or one that flares wider near the surface where frost can grip it, and the deck racks and pulls at the house.",
+    "Footings go to the depth the building official sets, rest on native, unexcavated ground, and should be straight-sided or wider at the base. Helical piles are an alternative in wet or stony ground; they are screwed in to a measured torque instead of dug and poured."
+   ]
+  },
+  {
+   "heading": "The ledger and the snow",
+   "paragraphs": [
+    "Where the deck hangs on the house, the ledger is through-bolted or lagged into the rim joist and flashed so water runs over it, never behind it. The siding comes off along that line first; a ledger fastened over vinyl traps water against the framing.",
+    "The state code's ground snow figure for Wrentham is 40 pounds per square foot. Snow sliding off a roof onto a deck below can pile far deeper than that, so joist spans and beam sizes are worked out for where the snow will actually land, and stairs are laid out away from the drip line."
+   ]
+  },
+  {
+   "heading": "Wetlands and the permit",
+   "paragraphs": [
+    "Decks fastened to the house are permitted work. In Wrentham the application goes in through the town's OpenGov portal to the Building Department at 350 Taunton Street. Where a pond, brook or soggy patch of yard lies within 100 feet, the town's wetland board may want to see the plan first, and its review can take longer than the permit, so walk the lot with that in mind. The town offices are on [the Wrentham page](/service-areas/wrentham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "Our documented deck wraps an above-ground pool in Salem, NH, roughly 50 miles north: framed in pressure-treated lumber, decked in gray with a contrasting border board, railed in white over black balusters, with one stair to the house and one to the yard. The footings are not in the photos."
+ },
+ "faqs": [
+  {
+   "q": "How deep do deck footings go here?",
+   "a": "To the frost depth the building official requires. The plan states it, and the hole is inspected before concrete goes in."
+  },
+  {
+   "q": "Can my deck stand on its own?",
+   "a": "Yes. Built freestanding, it avoids opening the wall for a ledger but needs a second beam and row of posts beside the house, still on footings below frost."
+  },
+  {
+   "q": "Do composite boards cope with the cold?",
+   "a": "They do, but they grow and shrink with temperature more than wood, so end gaps and fasteners follow the maker's spacing for cold-weather installs."
+  }
+ ],
+ "sources": "NOAA climate normals; state code snow table; wetlands regulations (310 CMR 10.02); town permit pages, read 2026-12-23."
+}

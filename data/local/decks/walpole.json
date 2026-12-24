@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "walpole",
+ "meta": "Walpole, MA deck building: footings for 129 frost nights a year, framing sized for a 40 psf ground snow load, stairs, rails and wetland review.",
+ "answer": "Waterfront Construction plans and builds decks for Walpole homes, roughly 24 miles southeast of our Northborough base. What lasts here is decided below the boards, in footings deep enough to sit out the frost and framing sized for New England snow. Decking and railing products are weighed against each other on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "A cold season measured in nights",
+   "paragraphs": [
+    "Climate normals for the town center (NOAA, 1991 to 2020) record about 129 frost nights in an average year, as few as 109 in an easy winter and as many as 147 in a tough one. There are also around 24 days when the thermometer stays below freezing from morning to night, and about 3 nights that reach zero.",
+    "Soil that freezes expands, and it grips whatever is buried in it. Concrete set only a foot or two down gets jacked up a fraction each season and settles back unevenly in spring. The symptoms show up years later: a gap where the stair stringer meets the landing, a gate that will not latch, a post leaning out of plumb.",
+    "So the pier has to bottom out below the depth where the ground freezes, on soil nobody has dug. Check the drawing for that depth and for the pier size, and ask whether the post bases are galvanized connectors that keep the wood from wicking water out of the concrete."
+   ]
+  },
+  {
+   "heading": "Framing for the snow that stays",
+   "paragraphs": [
+    "Walpole's ground snow load in the state code is 40 psf. A deck that sits under a roof edge collects extra snow that slides off the shingles in a thaw, and a covered deck adds roof weight onto the same posts. Joists, beams and spans belong on a plan worked out for the actual spot.",
+    "Where the frame meets the house, the ledger needs through-bolts or structural screws into the band joist, the siding cut back so the board bears on sheathing, and a flashing cap shedding water past it. Nails through clapboards into a rotted rim are the classic weak point of an older deck."
+   ]
+  },
+  {
+   "heading": "Permit and nearby water",
+   "paragraphs": [
+    "An attached deck requires a building permit in Massachusetts. A lot within 100 feet of a brook, pond or wetland can also need the Conservation Commission's review before work begins. Walpole's permit office is on our [Walpole page](/service-areas/walpole)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Photos from one of our decks",
+  "text": "The deck we documented most fully wraps an above-ground pool in Salem, NH, about 45 miles north: treated framing, gray boards inside a picture-frame border, white rails over black balusters and stairs on two sides. It was built in another state, so it says nothing about Walpole's permit process."
+ },
+ "faqs": [
+  {
+   "q": "Does a low deck still need a guard rail?",
+   "a": "It depends on how far the walking surface sits above grade; past the height the code sets, a guard is required. Settle that with the building official before designing a low deck without one."
+  },
+  {
+   "q": "Can a hot tub go on a new deck?",
+   "a": "Only if the frame and footings are designed for its full weight with water and people. Say so before the drawing is made, not after."
+  },
+  {
+   "q": "What about the space under the deck?",
+   "a": "Leave airflow so the framing dries, and grade the soil to drain away from the house. Lattice or skirting should not seal the space shut."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals 1991-2020; 780 CMR Table 301.2(2); 310 CMR 10.02.",
+ "derived": {}
+}

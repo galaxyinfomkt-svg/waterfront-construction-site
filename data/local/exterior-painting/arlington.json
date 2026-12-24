@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "arlington",
+ "meta": "Exterior painting in Arlington, MA: 1,222 inventoried buildings, Queen Anne and Craftsman trim, lead-safe prep over 20 sq ft, district review.",
+ "answer": "An Arlington repaint is mostly prep work on old wood: clapboard, shingle and trim layered with decades of paint, much of it containing lead. Waterfront Construction paints house exteriors in Arlington and itemizes prep, repairs and coats on the estimate. Products and the painting sequence are on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the historic inventory says about the trim",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has recorded 1,222 buildings and sites in Arlington. Of the dated ones, 15 come from before 1800, 595 from the nineteenth century and 506 from the first half of the twentieth century, and the oldest recorded date is 1637. Colonial Revival is the style named most often, with 307 entries, then Queen Anne with 128, Craftsman with 100, Victorian Eclectic with 98, Italianate with 83 and Greek Revival with 82.",
+    "Each style sets a different amount of work for the painter. A Queen Anne house carries turned porch posts, spindle friezes, fish-scale shingles in the gables and several trim colors, all of which have to be scraped and cut in by hand. Italianate brackets under the eaves trap water on their top faces and are often the first wood to rot. Craftsman houses put exposed rafter tails and brackets at the roof edge, where end grain soaks up moisture. A Colonial Revival is plainer, but its long runs of clapboard and wide corner boards show every missed patch of failing paint. The estimate should list carpentry repairs separately from painting so you can see what is being rebuilt and what is only coated."
+   ]
+  },
+  {
+   "heading": "Prep, lead and the weather window",
+   "paragraphs": [
+    "For a house painted before 1978, the state lead-safe rule applies once more than 20 sq ft of exterior paint is disturbed, and on a full repaint that threshold is passed within the first hour of scraping. That means ground covers extended well out from the wall, misting instead of dry sanding, no open-flame burning, and daily cleanup of chips. Ask the painter how chips will be contained on a lot where the neighbor's driveway or garden is only a few feet away.",
+    "Good adhesion depends on dry wood. Clapboard that has been wetted by rain needs time to dry before primer, and bare spots should get a primer suited to the existing coating. Caulk goes into the joints at casings and corner boards, not into the laps under each clapboard, which need to stay open so moisture can escape. Peeling that returns in the same spot every few years usually points to water coming from inside the wall or a gutter overflow, and repainting alone will not cure it."
+   ]
+  },
+  {
+   "heading": "Colors in a historic district",
+   "paragraphs": [
+    "Exterior painting needs no building permit in Massachusetts. In Arlington's local historic districts, the Historic District Commissions review most exterior changes visible from a public way; we could not confirm whether they review paint color, so ask the commission before picking a new palette. Contact details are on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How many trim colors make sense on a Queen Anne?",
+   "a": "Three or four is common for the style, but each extra color adds hand work and time on the estimate."
+  },
+  {
+   "q": "Should wood shingles be painted or stained?",
+   "a": "Shingles that were painted before have to stay painted. Stain will not soak into a painted surface."
+  },
+  {
+   "q": "Can rotted brackets be copied?",
+   "a": "Yes. A carpenter can mill new ones from the profile of a surviving bracket, in wood or cellular PVC."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

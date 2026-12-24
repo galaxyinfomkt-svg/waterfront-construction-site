@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "barre",
+ "meta": "Window replacement in Barre, MA: glass and air sealing for oil and wood heat, insert or full frame on old sash windows, and the lead rule.",
+ "answer": "Most Barre homes burn oil for heat, so window choices here are measured partly in gallons. In town we swap windows two ways: a pocket insert where the old frame is still dry and square, or a complete tear-out where it is not. Unit styles and how each goes in are explained on the [window replacement page](/services/window-replacement), and the [Barre page](/service-areas/barre) says how the town handles permit paperwork.",
+ "sections": [
+  {
+   "heading": "Glass and sealing in an oil-heated town",
+   "paragraphs": [
+    "According to the Census, oil is the primary fuel in 1,146 occupied Barre homes and firewood in 321. In both cases heat is bought or split in bulk, and a drafty window works against every load. Read the NFRC sticker on each unit: the smaller its U-factor, the slower heat escapes through glass and frame, and the air leakage number shows how well the sash seals when locked.",
+    "Glass is only part of it. On many older openings more air moves through the gap between the window frame and the rough opening than through the glass. Ask for that space to be packed with window-rated foam that will not bow the jambs, or with backer rod and caulk, and on a tear-out for the frame to be taped into the wrap. Ask to see how it will be sealed before trim covers it.",
+    "In a house heated with a woodstove, rooms near the stove run warm while far rooms stay cold. Low-e glass in the far rooms and on the north side gives the most comfort for the money; south windows can take glass that lets more winter sun in."
+   ]
+  },
+  {
+   "heading": "Pocket insert or complete tear-out",
+   "paragraphs": [
+    "Plenty of older Barre houses keep their original sash on ropes and pulleys, the weights hanging in hollow pockets beside the frame. A pocket insert slides into the old frame, so casings and plaster stay put, at the cost of a slightly smaller pane. When inserts go in, those weight pockets should be opened and filled with insulation, or the cold space stays.",
+    "A complete tear-out strips the opening to bare framing. Choose it if the exterior sill gives under a probe, the opening has racked out of square, or the wall under the window shows water stains. Measure corner to corner both ways; when the two diagonals disagree by much, no insert will seal."
+   ]
+  },
+  {
+   "heading": "Lead rule and permit",
+   "paragraphs": [
+    "Massachusetts treats each window swapped in a pre-1978 house as lead work, no matter how few: sheeting indoors and on the ground outside, no dry sanding, and a verified cleanup before anyone uses the room. The state also requires a building permit for replacement windows."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "In Lynnfield, about 54 miles east, our photos show dark-framed units, including a trio of arch-topped ones, going into a second floor already covered in wrap. That is new glass in prepared openings, not sash pulled from an old Barre frame."
+ },
+ "faqs": [
+  {
+   "q": "Are my old storms worth keeping?",
+   "a": "Over new double-pane units they add little and can trap moisture. Over old single-glass sash you plan to keep, a tight storm still helps."
+  },
+  {
+   "q": "Should I pay for a third pane of glass?",
+   "a": "A third pane cuts loss again but makes the sash heavier and pricier. It earns its keep mostly on cold, exposed walls; have both options priced side by side."
+  },
+  {
+   "q": "Will new windows stop all my drafts?",
+   "a": "Only the drafts at the windows. Leaks at the sill plate, attic hatch and outlets on outside walls need their own sealing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); 454 CMR 22.00; NFRC label terms.",
+ "derived": {}
+}

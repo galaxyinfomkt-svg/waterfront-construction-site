@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "walpole",
+ "meta": "Whole-house remodeling in Walpole, MA: opening walls, bearing beams, basement rooms, condo rules and the demolition delay for old buildings.",
+ "answer": "Waterfront Construction takes on whole-house and multi-room remodels in Walpole, about 24 miles southeast of our Northborough base. Changing a layout here can mean a detached colonial, a townhouse in an association or a unit among Walpole's 1,304 homes in larger buildings, and each has different limits. The general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls, beams and the load path",
+   "paragraphs": [
+    "Taking out a wall starts with knowing what it carries. Joists that land on it from above, a post in the basement directly below, or a wall stacked over it on the next floor all point to a bearing wall. Removing one means a beam sized by a qualified designer, posts that carry the load down to a footing, and temporary shoring while the work is done.",
+    "Ducts, pipes and wiring often run inside those walls too. Rerouting a supply duct or a vent stack can cost more than the beam, so it belongs on the estimate as a separate item."
+   ]
+  },
+  {
+   "heading": "Condos and multi-unit buildings",
+   "paragraphs": [
+    "Census figures show 1,304 Walpole homes in buildings with five or more units and 55 mobile homes. In a condominium, the walls between units, the floor and ceiling structure and the pipes serving more than one unit are usually common elements. Changing them needs the association's written approval, and many master deeds also require it for flooring changes because of noise between floors.",
+    "Read the governing documents, ask the manager what the approval process looks like, and get the association's sign-off before the permit is filed."
+   ]
+  },
+  {
+   "heading": "Basements, old buildings and permits",
+   "paragraphs": [
+    "Turning a basement into a bedroom requires an emergency escape opening, a window or door large enough to climb through, along with smoke and carbon monoxide alarms. Moisture is the other test: a basement that is damp in spring needs drainage before it gets finished walls.",
+    "Partial demolition on an older Walpole building can draw the Historical Commission's attention. The town page says the Commission can delay demolition of a historically significant structure over 100 years old by up to six months, so check before an old wing or ell comes down. Layout changes need a building permit, and new wiring, plumbing and gas lines need permits from licensed trades. Walpole's permit office is on our [Walpole page](/service-areas/walpole)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we remodel in phases?",
+   "a": "Yes, as long as the plan is drawn for the whole house first, so early phases do not block later ones with wiring or ducts in the wrong place."
+  },
+  {
+   "q": "Does an open floor plan need more heat?",
+   "a": "It changes how air moves, and a single return or supply may no longer be enough. Have the heating layout looked at with the design."
+  },
+  {
+   "q": "Will lead rules apply to the demolition?",
+   "a": "In a home built before 1978, partial demolition of painted surfaces is covered by the state lead-safe rules."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Walpole Historical Commission page (search copy, 2026-12-23); IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

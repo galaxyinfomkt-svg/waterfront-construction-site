@@ -1,0 +1,44 @@
+{
+ "service": "window-replacement",
+ "town": "arlington",
+ "meta": "Window replacement in Arlington, MA: weighted sash in prewar frames, glass chosen for gas, oil or electric heat, lead rules on every window.",
+ "answer": "Replacement windows in Arlington mostly go into frames built before the Second World War, in houses split almost evenly between oil and electric heat once gas is set aside. Waterfront Construction replaces windows in Arlington and prices every opening as its own line. How each unit type is installed is on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heat source decides how hard to push the glass",
+   "paragraphs": [
+    "Of 20,005 occupied homes, 11,835 heat with utility gas, which is 59%, supplied by National Grid. Fuel oil heats 3,646 homes and electricity 3,608, each about 18%, and bottled gas another 586. That split matters for the order sheet. Wherever oil is burned, every draft past a loose sash costs delivered-oil prices. A home on electric baseboard, or one about to switch to a heat pump, pays Eversource rates for the same lost heat, so a low U-factor unit earns back its extra cost faster there than under a gas bill.",
+    "Request a U-factor and a solar heat gain figure per window type, rather than one number for the whole order. North bedrooms deserve the tightest glass. South and west rooms tucked under the roof of an upper unit can bake in July, so glass that lets in less sun fits them. Windows put in service after December 31, 2025 no longer qualify for the federal 25C credit, which leaves fuel and comfort as the reasons to pay for better glass."
+   ]
+  },
+  {
+   "heading": "Weight pockets, inserts and tear-outs",
+   "paragraphs": [
+    "With 47% of Arlington homes built before 1940, the typical opening is a wood double-hung whose sash ride on cords over pulleys, balanced by iron weights hidden in the wall cavity beside each jamb. A replacement insert slips inside that old frame. Plaster, stool and casing stay put and the price is lower, at the cost of a little glass, and it is only a sound choice when the sill is firm and the jambs have stayed true. Once the cords are cut, those empty cavities should be stuffed with insulation before the insert is set; left open, they pull cold air down both sides of every opening.",
+    "A tear-out takes the old jambs, sill and stops out down to the studs. Choose it when the sill crumbles under a screwdriver, when the frame has twisted, or when the siding is coming off anyway: with the wall open, the new unit sits on a sloped pan and is taped into the weather barrier, which caulk alone never matches. Each opening on the bid should be marked insert or tear-out, with a reason.",
+    "If the paint on the house predates 1978, state lead-safe practice covers every single window swap, whatever the square footage, since pulling sash and stops sheds old paint as dust. The written bid should describe the plastic, the cleanup and the final check. Massachusetts requires a building permit for replacement windows; Arlington's filing route is on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have installed",
+  "text": "Our Lynnfield project, roughly 10 miles northeast, put black units into a two-story addition, three of them arch-topped, and fitted fresh units into the wrapped upper floor of the original house. Those openings were new or freshly wrapped walls. Nothing in the photos shows an insert going into an old cord-and-weight frame."
+ },
+ "faqs": [
+  {
+   "q": "Is restoring old sash ever the smarter choice?",
+   "a": "In one of the seven local districts it can be, since the commission may accept repaired sash with storm panels more readily than new units."
+  },
+  {
+   "q": "What happens to the old sash weights?",
+   "a": "They go out as scrap iron. The cavity they hung in is the part that needs attention."
+  },
+  {
+   "q": "Do both units of a two-family need the same windows?",
+   "a": "Matching keeps the street side consistent. Write down the maker, model, grille layout and outside color for whoever replaces the rest."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); MassGIS utility layers; 454 CMR 22.00.",
+ "derived": {}
+}

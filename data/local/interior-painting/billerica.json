@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "billerica",
+ "meta": "Interior painting in Billerica, MA: prep on old plaster and drywall, the per-room lead threshold, and working around tenants and occupied homes.",
+ "answer": "Inside painting for Billerica homes and rental units is one of Waterfront Construction's services, about 25 miles northeast of our Northborough base. What separates a clean result from a messy one is wall repair, dust handling and the lead limit that applies room by room; color is the last decision.",
+ "sections": [
+  {
+   "heading": "Rentals and occupied rooms",
+   "paragraphs": [
+    "Renters live in 21% of Billerica's homes. A vacant unit between leases can be done straight through. With someone still living there, the landlord owes written notice, and the crew needs a day-by-day room order the tenant has agreed to. On a pre-1978 rental, lead rules apply to the owner as well as the painter, and the paperwork for lead-safe work should be kept.",
+    "Owners living in the house deserve the same plan on paper: the room order, where furniture goes while walls are worked, and what covers floors, stair treads and door openings."
+   ]
+  },
+  {
+   "heading": "Prep on plaster and drywall",
+   "paragraphs": [
+    "Houses from before the 1950s were usually plastered over wood or metal lath; later ones are drywall. Plaster tends to split at door-head corners and in lines that follow the lath strips, and a skim of spackle over those cracks opens again by the next heating season. Wide cracks get mesh tape and setting compound, and loose plaster gets re-secured with plaster washers before patching. Drywall in later homes shows nail pops and taped seams that have lifted, which need resetting and re-taping before any coat goes on.",
+    "Old shiny trim is often oil-based enamel, and water-based paint will peel off it unless the surface is scuffed and primed with an adhesion primer. A rag wet with denatured alcohol tells you: latex softens and rubs off, oil does not. A brown ring on a ceiling from an old leak will ghost through two finish coats unless it is sealed with a shellac or oil primer first."
+   ]
+  },
+  {
+   "heading": "Lead and ventilation",
+   "paragraphs": [
+    "In a house built before 1978, once prep breaks up over 6 square feet of old paint inside a single room, Massachusetts lead-safe practice takes over, with poly sheeting sealed at doorways, wet scraping, HEPA vacuuming and bagged waste. A light scuff-and-paint job can stay below that line; stripping a run of baseboard or opening a damaged wall will not.",
+    "On roughly 29 days of an average Billerica winter the thermometer stays below freezing all day, and nobody opens windows then. Low-odor, low-VOC products and a box fan exhausting through one cracked window keep the air tolerable. Painting inside needs no permit. For more, see our [interior painting page](/services/interior-painting) and the [Billerica page](/service-areas/billerica)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay home while the rooms are done?",
+   "a": "Yes in most cases. Work moves one room or one floor at a time, with the rest of the house left open to you."
+  },
+  {
+   "q": "Which finish goes where?",
+   "a": "Ceilings look right in flat. Walls in living rooms take a low-luster finish, while kitchens, baths and woodwork hold up better with more shine because they get wiped."
+  },
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "Paper seams usually telegraph through paint and the paper can bubble from the moisture. Stripping it and sealing the wall gives a surface that lasts."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); NOAA RCC-ACIS normals 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "dedham",
+ "meta": "Bathroom remodeling in Dedham, MA: small baths in 1950s houses, cast-iron drains, waterproofing behind tile, fans vented outside and GFCI outlets.",
+ "answer": "One in five Dedham homes dates from the 1950s, and bathrooms of that decade were small rooms with tile set in mortar over cast-iron pipe. Waterfront Construction redoes bathrooms at every scale, from swapping a tub for a shower to stripping the room to studs and moving fixtures. Our [bathroom page](/services/bathroom-remodeling) explains the order the work follows.",
+ "sections": [
+  {
+   "heading": "Opening a 1950s bath",
+   "paragraphs": [
+    "Census figures date 20% of the town's homes to the 1950s. A bath from those years often has wall tile bedded in an inch or more of mortar over metal lath, an enameled iron tub boxed into an alcove, galvanized supply lines and an iron drain. That mortar bed is strong, but once it is broken out the studs behind it are rarely straight, and they may need sistering or shimming before new backer board can go up flat.",
+    "The drains deserve the most suspicion. Iron pipe corrodes from the inside, so a stack that looks solid in the basement can be paper-thin where it passes the floor, and older houses sometimes still have a lead bend under the toilet. Ask whether the lines will be camera-scoped before the walls close, and get a price for replacing a section so the decision is not made in a hurry."
+   ]
+  },
+  {
+   "heading": "Water, air and power",
+   "paragraphs": [
+    "Grout and tile shed most water, but what actually keeps a shower wall dry is the membrane behind them. That layer, a sheet product or a painted-on one, has to run unbroken into a sloped pan or a linear drain, and it fails most often at corners, niches and the curb. The tile setter should flood the pan for a day before setting the first tile.",
+    "Massachusetts requires the fan to discharge directly outside, never into an attic or soffit, and calls for ground-fault protection on every outlet in a bathroom. Size the fan to the room and place it near the shower; an operable window does little in January."
+   ]
+  },
+  {
+   "heading": "Layout changes and permits",
+   "paragraphs": [
+    "Retiling over the existing layout needs no building permit. Relocating the toilet, shower or vanity drain means a plumbing permit pulled by a licensed plumber, and moving a wall means a building permit. In a tight 1950s bath, shifting a toilet even slightly can land the new flange on a joist, which is why the layout should be settled before demolition. The [Dedham page](/service-areas/dedham) covers how the town takes permits."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers and glass from our jobs",
+  "text": "Our bathroom gallery collects photos from several Massachusetts jobs, with the towns not named: tiled walk-in showers, a pair of neo-angle enclosures, a tub with a hinged glass panel, all with frameless glass. Every photo is of a completed room, so none of them shows the drain work, membrane or framing that sits behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Can I tile over the existing tile?",
+   "a": "On a dry wall it is sometimes done, never inside a shower. It hides the backing and leaves no place for a waterproof layer."
+  },
+  {
+   "q": "Is a walk-in shower worth it in a small room?",
+   "a": "Removing the tub opens floor space. If families with small children are likely buyers, keep a tub elsewhere in the house."
+  },
+  {
+   "q": "Should the original iron tub go?",
+   "a": "Not necessarily. A sound one can be refinished; taking it out is heavy and often means breaking it in place."
+  }
+ ],
+ "sources": "U.S. Census five-year ACS ending 2024 (B25034); state plumbing and electrical code.",
+ "derived": {}
+}

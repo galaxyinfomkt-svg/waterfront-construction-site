@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "watertown",
+ "meta": "Bathroom remodeling in Watertown, MA: small prewar baths, stacked bathrooms in two-families, drains, exhaust to the outdoors, waterproofing a shower.",
+ "answer": "A bathroom remodel in Watertown often happens in a small room over someone else's ceiling, because so much of the town lives in two-families and older apartment buildings: 78% of its housing was built before 1980. Waterfront Construction takes on Watertown baths from a tub swap up to a strip-to-studs rebuild. The general scope is on our [bathroom remodeling page](/services/bathroom-remodeling), and permit filing is on the [Watertown page](/service-areas/watertown).",
+ "sections": [
+  {
+   "heading": "The small prewar bath",
+   "paragraphs": [
+    "Plans from the first half of the last century commonly gave each unit a single bathroom, often five by seven or a little bigger, with a cast-iron tub, a pedestal sink and a radiator. Tile was set in a thick mortar bed over wood boards, so the floor may sit higher than the hall and weigh far more than a modern assembly. Taking it out is heavy, dusty work, and the estimate should say whether the bed comes out or the new floor goes over a leveled one.",
+    "In a room that small, a few inches decide the layout. A standard five-foot alcove is usually what fits a tub or a tub-sized shower; a curbless shower needs the subfloor dropped or the floor built up elsewhere. Floating the vanity off the floor, or setting the medicine cabinet into the stud bay, frees a few inches where they count. Ask for a drawing with clearances in front of the toilet and the vanity before tile is chosen."
+   ]
+  },
+  {
+   "heading": "Drains, vents and the unit below",
+   "paragraphs": [
+    "In a two-family, the upstairs bath commonly sits over the downstairs one and shares the stack. A leak or an old lead or cast-iron drain upstairs shows up as a stain on the tenant's ceiling. When the floor is opened, replace the trap and drain arm back to the stack, and look at the closet flange and the joists under the toilet, which in older houses were often notched for pipes.",
+    "Relocating any fixture drain is plumbing work, filed by a plumber holding a state license; fresh tile on the same layout is exempt from a building permit, while shifting a partition is not. Fan ductwork has to end at an exterior hood rather than in the attic, and the outlets in the room all go on ground-fault protection. In a bathroom with a window and no fan, adding one is often the single biggest fix for peeling paint and mildew."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "A tiled shower is only as watertight as what sits behind the tile. The wall and floor need one unbroken waterproof skin, whether that is a roll-on coating or a fabric membrane set in thinset over backer, or a factory foam panel system, tied into a pan pitched to the drain and carried higher than the shower arm. Niches and benches are the places where a membrane is most often cut short. Ask which system is being used and whether the pan will be flood-tested before tile goes on.",
+    "Plan the work around whoever lives in the building. If the unit has only one bathroom, the household needs a fallback for the days it is out of service."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "One gallery collects finished baths from several of our jobs, posted with no town names: walk-in showers in tile, a pair of corner neo-angle enclosures, and a tub with a single swinging glass panel. The pictures cover the completed tile and glass. It does not show a Watertown bath, the waterproofing behind the tile or a stacked two-family."
+ },
+ "faqs": [
+  {
+   "q": "Is it worth saving the old cast-iron tub?",
+   "a": "Often, if the enamel is the only problem. It is very heavy to remove from an upper floor, so keeping it can simplify the job, but the drain and overflow should still be replaced."
+  },
+  {
+   "q": "Will the downstairs ceiling have to be opened?",
+   "a": "Sometimes, to reach the drain or fix a joist. If so, agree on access with the people below and include the ceiling repair in the price."
+  },
+  {
+   "q": "Is a tub-to-shower conversion a problem when the house is sold?",
+   "a": "Many buyers want at least one tub in the house. If this is the only bathroom, weigh that before taking the tub out."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing permit rules; 780 CMR (bathroom exhaust, GFCI).",
+ "derived": {}
+}

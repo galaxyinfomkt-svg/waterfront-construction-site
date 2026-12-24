@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "barre",
+ "meta": "Interior painting in Barre, MA: lead rules room by room in pre-1980 homes, plaster repair, woodstove soot, and painting with people still home.",
+ "answer": "Sixty percent of the housing in Barre went up before 1980, which makes cracked plaster and layered paint the usual starting point indoors. Waterfront Construction repaints rooms in town, from ceilings down to baseboards, and sets the preparation by what each room is made of. Finishes and our sequence are described on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "For a pre-1978 house, the state's lead-safe regulations kick in once hired work disturbs over 6 square feet of old paint inside one room. That threshold arrives quickly: a sticking door planed down, a peeling sill scraped and a repaired patch of wall together can exceed it. Inside, it means plastic sheeting on the floor, the room closed off, no dry sanding or heat guns on old paint, and a careful wet cleanup before the room is used again. Ask the estimate to say which rooms are treated that way.",
+    "Woodwork is where the most layers sit. Doors, casings and stair rails in old houses can carry dozens of coats, and a test for lead before any sanding tells you what you are dealing with."
+   ]
+  },
+  {
+   "heading": "Plaster walls and woodstove soot",
+   "paragraphs": [
+    "Plaster on wood lath tends to crack in straight runs and, where its grip on the lath has failed, to belly out. Hairline cracks take mesh tape and a skim coat. A loose, bulging patch gets screwed back with plaster washers, or removed and filled, since paint alone will split again along the same line. Some very old ceilings wear a chalky distemper finish that latex cannot grip; scrub it off or seal it with a primer sold for that purpose.",
+    "Wood is the main heat in 321 occupied Barre homes. Woodstoves leave a film of soot and smoke on walls and ceilings, heaviest above and near the stove. Painting over it without washing or priming lets stains bleed through; a stain-blocking primer on those areas is cheaper than a third coat."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "Owners live in most Barre homes, and about 24% are rented. In a rental, the landlord and the tenant both need the schedule, and in either case the plan should list which rooms are out of use on which days, where furniture goes, and how pets and children are kept out of rooms under lead-safe setup. Painting needs no building permit. For housing facts and the town's office, see the [Barre page](/service-areas/barre)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is one coat enough over an old colour?",
+   "a": "Rarely over a strong colour or a patched wall. Primer on repairs plus two finish coats gives an even result."
+  },
+  {
+   "q": "Can the stove room be done in the heating season?",
+   "a": "Yes, with the stove out and cold while painting, and the walls washed first. Heat from a stove dries paint unevenly."
+  },
+  {
+   "q": "Which finish holds up in kitchens and baths?",
+   "a": "Satin or semi-gloss wipes clean and resists moisture; flat hides wall flaws better and suits ceilings and bedrooms."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003, B25040); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

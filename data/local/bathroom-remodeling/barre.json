@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "barre",
+ "meta": "Bathroom remodeling in Barre, MA: stacked baths in two- to four-family buildings, old drains and vents, waterproofing and an outside fan vent.",
+ "answer": "About 9% of Barre's homes are in buildings of two to four units, where one bathroom often sits right over a neighbour's ceiling. We rebuild baths in Barre in multi-unit buildings and single houses alike, and settle the drain route, the fan duct and the water barrier before anyone picks tile. Fixture choices and the order of the work are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths stacked one over another",
+   "paragraphs": [
+    "The Census counts 152 Barre homes in two-family buildings and 49 in buildings of three or four units. In a two-family house the bathrooms are usually stacked on a shared drain and vent stack, so the remodel upstairs touches the ceiling, and sometimes the water supply, of the unit below. The plan should cover how long the water to the building is shut off, how the other household is told, and how the ceiling below is protected if a joint has to be opened from underneath.",
+    "A leak in an upper bath does its damage out of sight. Ask for the shower pan or membrane to be flood-tested and inspected before tile goes on, and for the toilet flange to be set on solid subfloor, not on patched boards."
+   ]
+  },
+  {
+   "heading": "Old drains, supply pipe and the vent",
+   "paragraphs": [
+    "Pre-war plumbing in town can still mean a cast-iron soil pipe, rusting galvanized supply and, under an old toilet, a soft lead elbow. Cast iron that is sound can stay; the connection from new plastic drain to old iron needs the correct shielded coupling. Galvanized supply narrows inside with rust, so replacing it back to the main line is usually part of a full bath. Relocating any fixture drain is permit work for a plumber holding a Massachusetts licence.",
+    "State rules send the fan's air directly outside. In a cold attic, a duct that ends in the insulation or under the roof deck sends warm, wet air into the coldest part of the house, where it condenses into frost and later drips back as stains on the ceiling. An insulated duct to a wall or roof cap avoids it. All outlets in the room must be GFCI protected."
+   ]
+  },
+  {
+   "heading": "Waterproofing in a small room",
+   "paragraphs": [
+    "Old-house baths tend to be tight, squeezed into the corner of a bedroom or tucked beneath the rafters. Grout and tile let water through; the shower walls need a sheet membrane or sealed board behind them, overlapping the pan, and a step-free shower needs the pitch to the drain framed into the floor itself. New tile over unchanged plumbing is permit-free, whereas relocating a wall is not. The [Barre page](/service-areas/barre) explains how the town takes applications."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "We have a gallery of finished baths from several jobs, with walk-in tile showers, frameless glass, a pair of corner neo-angle enclosures and a tub with a hinged screen. Their towns are not published, and none is a stacked bath in a Barre two-family."
+ },
+ "faqs": [
+  {
+   "q": "Is the old iron tub worth saving?",
+   "a": "Often yes. It can be refinished in place, though moving one is heavy work and the drain under it should be checked while the floor is open."
+  },
+  {
+   "q": "Do tenants need to leave during a bath remodel?",
+   "a": "Not always, but they need a working bathroom. In a building with one bath per unit, plan where the household washes while theirs is out."
+  },
+  {
+   "q": "Is a bigger fan better?",
+   "a": "A fan sized to the room and vented outdoors with a short, insulated duct works better than a large fan on a long run."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); MA plumbing and electrical rules.",
+ "derived": {}
+}

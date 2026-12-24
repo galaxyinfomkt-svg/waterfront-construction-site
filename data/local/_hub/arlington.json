@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "arlington",
+ "meta": "Contractor work in Arlington, MA: 20,746 homes, nearly half built before 1940, permits through 51 Grove Street, seven local historic districts.",
+ "answer": "Arlington lies about 26 miles east of our Northborough shop, ringed by Lexington, Winchester, Medford, Somerville and Belmont. Waterfront Construction, founded in 2017 and run by its owner, Ernando Nunes, takes on exterior and interior projects in Arlington homes, and each estimate comes in writing, broken into line items, at no charge.",
+ "sections": [
+  {
+   "heading": "Old houses, many of them shared",
+   "paragraphs": [
+    "The Census counts 20,746 homes in Arlington. The middle one dates from 1945, and 47% were standing before 1940. Add the next two decades and the share reaches 65%; by 1980 it is 86%. Only about 14% of the town was built in the four decades since. In practice that means a project here almost always opens a house that earlier owners have already rewired, replumbed, re-sided or partly gutted, and a careful estimate leaves room for whatever those earlier rounds of work left inside the walls.",
+    "How the homes are grouped matters as much as their age. Detached single houses hold 38% of them. Two-unit buildings account for 4,957 homes and three- and four-unit buildings for 1,151, which together make up 29% of the town. Another 5,170 homes sit in buildings of five units or more. Owners live in 62% of homes, so a good share of jobs touch a building where someone rents a floor: the tenant needs notice before anyone enters, the shared stairs and cellar stay passable, and the permit covers the building even when only one unit is being worked on.",
+    "The Census places the median home value at $933,800. Each Arlington service page picks up one piece of this picture and follows it into that trade; this page keeps to the town itself."
+   ]
+  },
+  {
+   "heading": "Where permits are filed",
+   "paragraphs": [
+    "Permits run through the Inspectional Services Department, first floor of 51 Grove Street, main line 781-316-3390, open Monday to Friday from 8 a.m. to 4 p.m. Building, electrical, plumbing, gas and sign permits are applied for on the town's online permitting system. Anyone who would rather not pay online can bring a check or money order to Grove Street; the office takes no cash.",
+    "We took these details from a search-engine copy of the town's pages, because arlingtonma.gov answered our request with a 403 refusal on December 23, 2026. Treat them as a starting point and confirm hours and filing steps with the department before an application goes in. Trade permits for wiring, piping and gas are pulled by the licensed electrician, plumber or gas fitter doing that part of the work, not by the general contractor."
+   ]
+  },
+  {
+   "heading": "Seven local districts and a demolition review",
+   "paragraphs": [
+    "Arlington has seven local historic districts, among them Broadway, Central Street, Jason-Gray, Mount Gilboa-Crescent Hill, Pleasant Street and Russell Street. Under the state's chapter 40C and Title VII of the town bylaws, the Historic District Commissions review most exterior changes and demolitions inside them, and the building department cannot issue a permit for that exterior work until the commission with jurisdiction has signed off. The commission first decides whether the job qualifies for a Certificate of Non-Applicability. If it does not, the owner goes to a hearing for a Certificate of Appropriateness, although smaller items can receive a Ten Day Letter of Approval when no abutter or commissioner objects. The commissions' contact line is 781-316-3265.",
+    "Five National Register districts also lie in town, among them Arlington Center, Kensington Park and the Mystic Valley Parkway. A National Register listing on its own does not add a local design hearing, so check which kind of district a street is in before assuming either way.",
+    "Outside the local districts, the Arlington Historical Commission keeps an inventory of significant buildings and runs the town's demolition-delay bylaw through public hearings and meetings with owners of inventoried properties. If a plan depends on taking down a rear ell, an old garage or an enclosed porch on an inventoried house, raise it with the commission before the drawings are final. We could not confirm the length of the delay, so it is not stated here."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Closest project on record",
+  "text": "There is no Waterfront case study inside Arlington yet. The nearest one is about 10 miles southwest, in Needham, where a covered porch was added along the front of a two-story colonial. The photos follow it from the trench and new concrete foundation through the posts, the roof framing and Tyvek on the wall behind. It shows porch and foundation work on an older house; it does not show a job in a multi-unit building or inside a historic district."
+ },
+ "faqs": [
+  {
+   "q": "Which neighbouring towns do you also cover?",
+   "a": "Belmont, about 2 miles away; Medford, Winchester, Watertown and Somerville, each near 3; and Cambridge, Lexington and Woburn, about 4 miles out."
+  },
+  {
+   "q": "How do I set up an estimate visit?",
+   "a": "Call (508) 816-2726, Monday through Saturday between 7am and 6pm. The office is at 44 Bearfoot Road in Northborough."
+  },
+  {
+   "q": "My house is in a National Register district. Do I need a hearing?",
+   "a": "Not because of that listing alone. A hearing comes from the seven local districts. Confirm your street's status with the Historic District Commissions before planning exterior work."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Arlington ISD and historic commission pages via search-engine copy.",
+ "derived": {
+  "14": "4+2+3+4+1"
+ }
+}

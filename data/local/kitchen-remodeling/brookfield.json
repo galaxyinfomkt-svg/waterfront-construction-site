@@ -1,0 +1,47 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "brookfield",
+ "meta": "Kitchen remodeling in Brookfield, MA: 36% of homes predate 1960, so plan for what hides behind the plaster; trades, permits, layout. Free estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Brookfield, a little over 25 miles west of Northborough. More than a third of the town's houses were standing before 1960, and in those the kitchen walls usually decide the budget before the cabinets do. Layouts, materials and the order of work are laid out in our [kitchen planning guide](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens in houses older than 1960",
+   "paragraphs": [
+    "Census figures date 36% of Brookfield's homes to before 1960: the large pre-1940 group, then 4% from the 1940s and 10% from the 1950s. A kitchen in that part of the housing has usually been redone once or twice already, each time over the previous layer.",
+    "Open a wall in one of these rooms and the usual finds are plaster over wood strips or metal lath, a soffit boxing in a drain or a duct, two-wire circuits with no ground, and a floor built up from linoleum, plywood and newer tile until the dishwasher no longer slides under the counter. In houses from the 1940s and 1950s, galvanized supply pipe and a cast-iron stack are common behind the sink. These finds are routine, and the estimate should carry an allowance for it, written as a separate line with what it covers, so the discovery does not arrive as a surprise bill.",
+    "Floors in older houses are rarely level. A long run of base cabinets and a stone top show every dip, so shimming, or sistering a sagging joist from the basement, comes before the boxes go in."
+   ]
+  },
+  {
+   "heading": "Moving things around: permits by trade",
+   "paragraphs": [
+    "Swapping cabinets, counters and finishes in the same footprint needs no building permit. Taking out or moving a wall does, and any wall that carries the floor above needs a beam sized for that load. A sink moved to an island needs a plumbing permit and a drain route with proper venting, which in a house with a low basement or a slab is the hard part. A gas range in a new spot needs a gas fitter's permit; new circuits for an induction cooktop, a microwave drawer or under-cabinet lighting need an electrician's.",
+    "Heat source matters here too. In an oil-heated house the kitchen often has a baseboard loop running under the window or along the wall where the new cabinets are going, and moving it is a heating job. Ask that the estimate show whether it stays, moves, or is replaced with a kick-space heater.",
+    "On a house older than 1978, tearing out painted plaster or trim above the state's small thresholds is lead-regulated demolition. How the room is sealed off from the rest of the house belongs on the estimate. Town permit details are on our [Brookfield notes](/service-areas/brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos",
+  "text": "The kitchen in our case studies is in Mansfield, about 47 miles east of Brookfield: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. Those images are of the completed room; nothing about wall conditions during demolition is recorded in them."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep using the kitchen during the remodel?",
+   "a": "Usually not for the main stretch. Setting up a temporary sink and counter in another room makes the weeks easier."
+  },
+  {
+   "q": "Should we move the sink to an island?",
+   "a": "Only after checking how the drain and vent will get there. In some older houses with a shallow basement it is simple; on a slab it may mean cutting concrete."
+  },
+  {
+   "q": "What should a kitchen estimate list?",
+   "a": "Demolition, any structural work, each trade with its permit, cabinets, counters, flooring, finishes, and an allowance for hidden conditions, each on its own line."
+  }
+ ],
+ "sources": "Housing age: Census ACS 2020-24, B25034. Lead: 454 CMR 22.00.",
+ "derived": {
+  "36": "22+4+10"
+ }
+}

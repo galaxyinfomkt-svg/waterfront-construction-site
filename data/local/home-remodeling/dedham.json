@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "dedham",
+ "meta": "Home remodeling in Dedham, MA: 58% of homes built before 1960, 2,002 units in buildings of five or more, bearing walls, basements and escape openings.",
+ "answer": "Dedham's housing is old: 58% of its homes were built before 1960, so reshaping the rooms of one usually means meeting framing methods that today's builders no longer use. Waterfront Construction handles whole-floor layout changes, wall removals, finished basements and the reworking of units in multi-family houses. Our [remodeling page](/services/home-remodeling) lays out the phases.",
+ "sections": [
+  {
+   "heading": "Taking out walls in an older house",
+   "paragraphs": [
+    "First find out what the wall is holding. A wall down the middle of an older house frequently carries the joists of the floor above, and in a balloon-framed house the studs climb unbroken from the sill to the rafters, so a wall that seems to divide two rooms can be working for two stories. The beam that replaces it may need posts carried down to new footings in the basement, and an engineer should size it.",
+    "Walls also hide services: knob-and-tube or cloth-sheathed wiring, a capped gas line to an old fireplace insert, plumbing vents, heating ducts or radiator pipes. The estimate should carry an allowance for rerouting them, and the drawings should show where each one ends up. Massachusetts asks for a building permit whenever walls or structure change, and plumbing, gas and electrical work each go under a permit from the licensed tradesperson doing it.",
+    "Old houses settle, so floors that meet after a wall comes out are rarely level with each other. Plan for leveling or a threshold where two rooms join, and check the floor framing once the boards are up."
+   ]
+  },
+  {
+   "heading": "Basements and multi-unit buildings",
+   "paragraphs": [
+    "A basement earns its finish only if it stays dry. Look for water lines, white mineral bloom on the concrete and downspouts that dump next to the foundation, and fix those before any framing. Below-grade walls take rigid foam or a similar approach that lets the wall dry, not fiberglass behind plastic. Turning part of the basement into a bedroom triggers the emergency escape requirement in IRC R310, which in practice means cutting the foundation for an egress window with a well outside.",
+    "The Census counts 2,002 Dedham homes in buildings of five or more units, and 1,109 more in buildings of two to four. Inside a condominium, the association usually has to sign off on anything past paint and flooring, and walls or floors shared with a neighbor bring fire separation and sound rules into the design. Get the association's renovation rules in hand before drawings start."
+   ]
+  },
+  {
+   "heading": "Energy code and permits",
+   "paragraphs": [
+    "The town is on the state's specialized energy code, so a gut job that opens outside walls should plan its insulation and air sealing to that standard from the start. The [Dedham page](/service-areas/dedham) explains how the town receives permit applications."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell if a wall carries load?",
+   "a": "Check which way the joists above run and what is under the wall in the basement. If there is any doubt, have it confirmed before demolition."
+  },
+  {
+   "q": "Does finishing a basement need permits?",
+   "a": "Framing, wiring and plumbing do. Paint and floor covering alone usually do not."
+  },
+  {
+   "q": "Can I remodel my condo without the association?",
+   "a": "Rarely. Most associations require written approval for work beyond paint and floors."
+  }
+ ],
+ "sources": "U.S. Census five-year ACS ending 2024 (B25034, B25024); DOER code list; IRC R310.",
+ "derived": {
+  "1109": "786+323"
+ }
+}

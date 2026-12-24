@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "billerica",
+ "meta": "Kitchen remodeling in Billerica, MA: what a 1970s kitchen hides behind its walls, which trades and permits a new layout needs, and the gas line question.",
+ "answer": "Kitchen rebuilds in Billerica are part of Waterfront Construction's work, about 25 miles from our Northborough office. The median Billerica home dates to 1973, and a cooking space laid out then tends to have the sink under the window, a closed wall to the dining room and wiring that was never planned for today's appliances.",
+ "sections": [
+  {
+   "heading": "Behind a 1970s kitchen wall",
+   "paragraphs": [
+    "With a typical build year of 1973, much of the town's housing is ranches, splits and colonials whose kitchens are now on their second or third set of cabinets but their first set of walls. Opening those walls tends to show the same things: two or three small-appliance circuits where today's code wants more, a range circuit that may not suit an induction cooktop, a drain line with a sag or a long run to the stack, and a range hood that recirculates or vents into a cabinet instead of outdoors.",
+    "Expect at least some of it and ask for an allowance line in the estimate for electrical and plumbing upgrades found once the walls are open, with a unit price, so you can decide on the spot instead of reopening the contract."
+   ]
+  },
+  {
+   "heading": "Layout first, then cabinets",
+   "paragraphs": [
+    "In houses of that age, the change that opens a kitchen up is usually taking out or widening the wall to the dining room. That wall is often bearing in a center-hall colonial and often is not in a ranch where rafters span to the outer walls, but only an inspection of the attic and basement framing settles it. A bearing wall comes out with a beam sized for the load and posts carried down to proper footings.",
+    "Keep the sink near its existing drain when you can; moving it across the room means a new vent and a longer, sloped drain, which may not fit within the joists. An island with a sink needs its own vent solution, usually an air admittance valve where the code allows or a loop vent.",
+    "Gas heats 71% of Billerica homes, so many kitchens already have a gas stub at the range. Relocating that stub belongs to a gas fitter under a separate permit, and a gas cooktop wants a hood ducted outdoors sized to its output. Switching to induction retires the gas pipe and calls for a heavy dedicated circuit, so open the panel and count spare capacity first."
+   ]
+  },
+  {
+   "heading": "Permits and trades",
+   "paragraphs": [
+    "Massachusetts does not ask for a building permit to replace cabinets, tops, floors or finishes. Removing or moving walls does, and moving a sink or gas line is permitted by the plumber or gas fitter who does it, and new circuits by the electrician. In a pre-1978 house, opening painted walls can cross the lead-safe threshold of 6 square feet per room. The permit office is listed on our [Billerica page](/service-areas/billerica); cabinet and counter options are on our [kitchen remodeling page](/services/kitchen-remodeling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos",
+  "text": "The kitchen we have documented is in Mansfield, 36 miles south of Billerica, and the photos were taken after the last cabinet door was hung. They show finish choices; the beam sizing, circuit count and gas permit discussed above happen out of sight and are not in those pictures."
+ },
+ "faqs": [
+  {
+   "q": "Where do we cook while the room is torn out?",
+   "a": "Set up a stand-in station in a dining room or garage with the old fridge, a microwave or hot plate and access to a laundry or bath sink. Zip-up dust walls keep the rest of the house livable."
+  },
+  {
+   "q": "Quartz or granite counters?",
+   "a": "Quartz is uniform and needs no sealing; granite is natural stone with more variation and needs resealing over time. Both handle heat better than laminate."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not for a cabinet swap. If a bearing wall comes out, a beam size from an engineer or a span table goes on the permit drawing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25040); 454 CMR 22.00; MA building, plumbing and gas codes.",
+ "derived": {}
+}

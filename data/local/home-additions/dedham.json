@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "dedham",
+ "meta": "Home additions in Dedham, MA: the specialized energy code since 2025, 40 psf ground snow, zoning setbacks, the ADU rule and OpenGov permits.",
+ "answer": "New floor area in Dedham falls under the specialized energy code, which took effect in town on January 1, 2025. Waterfront Construction designs and builds bump-outs, second floors, porches, garages and accessory apartments on existing houses. Our [additions page](/services/home-additions) walks through each stage, from the site survey to the last inspection.",
+ "sections": [
+  {
+   "heading": "Energy and snow targets for the new rooms",
+   "paragraphs": [
+    "The town ran on the stretch code from 2011 and switched to the specialized code when 2025 began. For an addition, that usually means a modeled energy path or a prescriptive one with tighter insulation and air-leakage numbers than the base code, verified with a blower test before the certificate of occupancy. The weak spot is the seam where the new framing meets the old wall: unless the air barrier is carried across it, the inspector's test and the first winter will both find the gap. Ask the designer to draw that junction as its own detail on the plans.",
+    "The 780 CMR snow table assigns Dedham 40 psf of ground snow and 35 psf on a flat roof. Where a one-story wing tucks under the eave of a taller house, snow slides and drifts into the valley between them, so the framing in that strip has to be sized for more than the flat figure. The foundation of the addition goes below frost on undisturbed soil, and if it meets an old fieldstone or brick foundation, the drawings should show how the two are separated or tied."
+   ]
+  },
+  {
+   "heading": "Lot rules, sewer or septic, and a second unit",
+   "paragraphs": [
+    "No addition goes up without a building permit, and the footprint must stay inside the setbacks and coverage limits of the zoning district your lot is in. Find out early whether your street is on town sewer or a private septic system: on septic, adding a bedroom brings in the Board of Health under Title 5, which can change the size of the plan.",
+    "State law since February 2, 2025 lets a single-family lot add one accessory apartment by right, capped at 900 square feet or at half the floor area of the existing house when that is less. A separate apartment may need an address of its own, and Dedham's GIS office handles that request ahead of any permit; building applications themselves go through the town's OpenGov portal. Both steps are laid out on the [Dedham service area page](/service-areas/dedham)."
+   ]
+  },
+  {
+   "heading": "Making it look like it belongs",
+   "paragraphs": [
+    "The Census survey puts the median Dedham home at $661,800. On a house in that range, an addition with the wrong roof pitch or mismatched siding exposure stands out when the house is sold. Carry the eave depth, window sizes and trim widths of the original over to the new wing, and pick the foundation height so the floors line up without a step. In one of the town's local historic districts, any part of the addition visible from the street goes to the district commission first."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "A porch addition four miles away",
+  "text": "In Needham, about 4 miles northwest, we added a covered porch across the front of a two-story colonial. Our photos follow the excavation beside the house, the poured concrete foundation and the framing of posts and roof against a wall in house wrap. A porch is not heated space, so it says nothing about the energy code testing that a Dedham room addition would face."
+ },
+ "faqs": [
+  {
+   "q": "Is it cheaper to add up or to add out?",
+   "a": "Each has its own cost. Going out needs a foundation and room inside the setbacks; going up needs proof that the current walls and footings can carry another floor."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "The permit needs stamped or detailed drawings. A designer or architect draws them, and an engineer sizes beams or footings when the loads call for it."
+  },
+  {
+   "q": "Will the new rooms be heated by my existing system?",
+   "a": "Sometimes. A heat-load calculation shows whether the boiler or furnace has spare capacity or whether the addition needs its own heat pump."
+  }
+ ],
+ "sources": "Mass. DOER adoption list (Nov. 2026); 780 CMR snow table; U.S. Census five-year ACS ending 2024; Dedham GIS and Building pages, search copies 2026-12-23.",
+ "derived": {}
+}

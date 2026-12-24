@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "barre",
+ "meta": "Exterior painting in Barre, MA: prep for Greek Revival and Federal trim, the lead rule on old paint, and why Barre Common colours need no vote.",
+ "answer": "Barre has 254 buildings on the state historic inventory, most of them Greek Revival or Colonial, and their trim is where an exterior paint job is won or lost. We repaint Barre houses with surface preparation chosen for wood of that age. Our general method is on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The styles on the inventory and their trim",
+   "paragraphs": [
+    "On the state's MACRIS list for Barre, 88 are listed as Greek Revival, 79 as Colonial, 21 as Federal and 15 as Italianate, and 48 carry a date earlier than 1800. Every style fails in its own places. Greek Revival houses have wide corner pilasters, deep frieze boards and cornice returns, flat surfaces where many coats have built up and where peeling shows from the road. Federal houses have fanlights and thin, delicate mouldings that sanding can blur. Italianate houses add brackets under the eaves with end grain that soaks up water.",
+    "On wood that old, paint usually fails from water more than from age. Before painting, look at gutters, the joint where the roof meets the wall, and any spot where the clapboard stays dark after rain. Paint applied over wood that stays wet will lift again."
+   ]
+  },
+  {
+   "heading": "Old paint and the lead rule",
+   "paragraphs": [
+    "Treat any coat older than 1978 as leaded. When hired work on such a house disturbs over 20 square feet outside, the state's lead-safe practices apply: plastic on the ground, wet scraping instead of dry sanding, no open-flame burning, and chips collected and bagged at the end of each day. The estimate should describe how the site will be set up and cleaned.",
+    "Loose paint comes off to a firm edge, bare wood gets primed the same day it is exposed, and joints are caulked after priming. A primer made for old, weathered wood helps the top coat hold. Ask how many coats of top coat are included and whether the window sash and storm frames are part of the price."
+   ]
+  },
+  {
+   "heading": "Colour near Barre Common",
+   "paragraphs": [
+    "The Barre Common Historic District is on the National Register. MACRIS records no c.40C local district in Barre, so no commission reviews exterior changes and no one approves a colour. The state building code does not require a permit for painting either. Colour still deserves thought: paint a large sample on two sides of the house, one sunny and one shaded, and look at it from the road before choosing. The [Barre page](/service-areas/barre) covers the inventory and the town's office."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over peeling paint?",
+   "a": "Not over loose paint. It has to come off to a sound edge and the bare spots must be primed, or the new coat lifts with the old one."
+  },
+  {
+   "q": "Is painting season shorter on a hill town?",
+   "a": "Usually. Read the minimum surface temperature on the paint can and watch for cold nights and dew, which slow drying in early spring and late fall."
+  },
+  {
+   "q": "Should I test my house for lead first?",
+   "a": "On a house built before 1978, plan as if it is present. A test can confirm it, but the safe work rules for disturbing paint start from the age of the house."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

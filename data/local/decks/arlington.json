@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "arlington",
+ "meta": "Decks in Arlington, MA: 120 frost nights a year, 40 psf ground snow, small lots behind older houses, ledger work and wetland review.",
+ "answer": "In Arlington, a new deck usually fits a narrow back yard behind an older house, and its long life depends on piers below frost and a ledger tied properly into old framing. Waterfront Construction builds decks in Arlington from our Northborough base. Decking, railings and upkeep are compared on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost, snow and the footings",
+   "paragraphs": [
+    "Thirty years of NOAA data for the town centre average about 120 nights a year at or below freezing, with 97 in an easy winter and 138 in a cold one. Roughly 26 days stay below freezing from morning to night, and about 3 nights reach zero or under. Ground that cycles like that heaves a shallow footing up a little more each spring, until the stair stringers separate from the landing and the outer beam sags toward the lawn.",
+    "Piers need to start below frost depth on soil nobody has dug before, and the inspector looks into the holes before any concrete arrives. The bid should name the diameter and depth of every pier, and a galvanized standoff base under each post so the end grain never sits in water. Massachusetts sets Arlington's ground snow load at 40 psf, which should drive the joist size, spacing and beam spans on the plan, plus extra where snow can slide off a roof onto the boards."
+   ]
+  },
+  {
+   "heading": "Tight yards and old rim joists",
+   "paragraphs": [
+    "Arlington's typical house dates from 1945. On a small lot behind a house of that age, a deck can hit the side setback before it runs out of yard, so the zoning check comes before the design, not after. Where a two-family has a back stair serving the upper unit, a new deck has to leave that route clear and meet the stair rules for guards and landings.",
+    "The ledger is where older houses cause trouble. The rim joist behind a decades-old deck or stoop may be soft from water that ran behind siding. Taking off that band of siding lets the rim be probed and, if needed, replaced before the ledger is bolted through it. Flashing goes over the top of the ledger, and fasteners go into solid framing, never just into sheathing or siding. If the rim cannot carry the load, a freestanding deck with its own beam along the house avoids the problem."
+   ]
+  },
+  {
+   "heading": "Permit and wetlands",
+   "paragraphs": [
+    "Any deck fastened to the house needs a building permit. When part of the job lands within 100 feet of a wetland, a brook or a pond edge, the state wetlands rules can send the plan to the Conservation Commission before work starts, and its conditions may shrink or shift the deck. Settle both questions before ordering material. The town's filing route is on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our deck photos",
+  "text": "The most complete deck in our photo records wraps an above-ground pool in Salem, NH, roughly 26 miles to the north. Gray boards with a contrasting border sit on treated framing, with white rails, black balusters, and steps both off the house and up from the yard. Because it stands close to grade on an open lot, it says nothing about tall posts or a ledger on an old rim."
+ },
+ "faqs": [
+  {
+   "q": "Is it enough to replace only the boards?",
+   "a": "Only when the ledger, posts, beam and piers are all sound. Otherwise new boards just hide a frame that will need rebuilding."
+  },
+  {
+   "q": "Does composite decking change the framing?",
+   "a": "Often, yes. Many composite boards call for closer joist spacing than wood, so check the maker's span table."
+  },
+  {
+   "q": "What keeps treated joists from rotting?",
+   "a": "Butyl tape over the top edge of each joist, and preservative brushed onto every cut end, since factory treatment does not reach the center."
+  }
+ ],
+ "sources": "NOAA climate normals, 1991-2020; 780 CMR snow table; 310 CMR 10.02.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "billerica",
+ "meta": "Home additions in Billerica, MA: setbacks on a detached-house lot, sewer or septic, the state ADU rule, permit papers, and matching an older house.",
+ "answer": "Adding floor area to Billerica houses is one of Waterfront Construction's services, about 25 miles northeast of our Northborough office. Most Billerica homes are detached single-family houses on their own lots, so there is often yard to build into, provided the setbacks and the septic or sewer question are settled before design.",
+ "sections": [
+  {
+   "heading": "Room on the lot",
+   "paragraphs": [
+    "Of the town's 15,632 housing units, 11,460 are detached houses, and 73% of all homes are single-family. Zoning sets the first boundary for building out: how close to each property line you may come, how much of the lot can be covered and how tall you may go. A survey or certified plot plan showing the existing house and the proposed footprint is the starting document; drawing a rear addition without one is how plans get redone.",
+    "Billerica's permit checklist for an addition asks for two sets of building plans, the contractor's state registration, a workers' compensation affidavit and a signed contract along with the application. If the lot sits inside one of the four local historic districts, the commission's certificate comes before the building permit, and a visible addition is exactly what it reviews."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and the ADU rule",
+   "paragraphs": [
+    "The fact sheet we work from does not say which Billerica streets are on town sewer, so confirm it for your lot with the Board of Health or on the utility bill. Where a septic system serves the house, each added bedroom goes to the health board under Title 5 (310 CMR 15.000), because system capacity is rated by bedrooms. Settle that before paying for final drawings.",
+    "State law changed on February 2, 2025: in single-family zones, one accessory apartment is now allowed by right, capped at 900 square feet, or at half the size of the main house when that is less. Allowed by right does not mean exempt; the unit still goes through the building permit and the setback check, and off sewer it reopens the septic math."
+   ]
+  },
+  {
+   "heading": "Matching the house you have",
+   "paragraphs": [
+    "Billerica's housing spans every decade, from 10% before 1940 to newer construction: 10% from the 2000s, 7% from the 2010s and 3% since 2020. An addition to a 1960s ranch can usually carry its low roof pitch and wide eaves; on an older colonial the trim, window proportions and roof slope matter more. Tying a new floor level to the old one is the hardest detail: old houses settle, so the new floor should be framed to the existing finished height, not to the plan.",
+    "The foundation choice, full basement, crawlspace or slab, should follow the existing house and the soil. The sequence from survey to final inspection is laid out on the [home additions page](/services/home-additions); Town Hall contacts sit on the [Billerica page](/service-areas/billerica)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition we documented",
+  "text": "Our winter videos from Lynnfield, 11 miles east of Billerica, follow an addition while its walls and roof were going up over an existing gray first floor. They document carpentry in cold weather; zoning, septic and Billerica paperwork are not part of what they show."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a second story instead of building out?",
+   "a": "Sometimes. The footings and lower walls must take the added weight, which an engineer confirms, and the zoning height cap still governs."
+  },
+  {
+   "q": "Does an ADU need a separate entrance?",
+   "a": "It needs its own means of egress and the fire separation the code requires. The layout decides whether that is a new door or a shared hallway."
+  },
+  {
+   "q": "Will the historic commission review my addition?",
+   "a": "Inside one of the four local districts, any addition seen from a street gets reviewed, and that certificate has to be in hand before the building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); 310 CMR 15.000; MA ADU law 2025; Billerica permit checklist and HDC form, search copy 2026-12-23.",
+ "derived": {}
+}

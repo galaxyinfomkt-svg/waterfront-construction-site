@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "billerica",
+ "meta": "Decks in Billerica, MA: 131 frost nights a year, footings and ledger done right, wet-yard rules near streams and the canal, and the deck permit.",
+ "answer": "New decks and rebuilt old ones in Billerica are part of Waterfront Construction's work, roughly 25 miles from our Northborough base. Billerica ground freezes on about 131 nights in a typical year, so the parts that matter most on a deck there are the ones you stop seeing after the first week: posts, footings and the ledger.",
+ "sections": [
+  {
+   "heading": "Frost under the posts",
+   "paragraphs": [
+    "The NOAA 1991-2020 grid at the town centre averages 131 frost nights a year, ranging from 107 in an easy winter to 151 in a severe one, with about 29 days when the air never climbs above freezing and roughly 4 nights at or below zero. Each freeze-thaw cycle jacks up whatever sits in the shallow soil. Deck blocks on the lawn and posts dropped into short holes with a sack of concrete creep upward season after season, and eventually the frame racks and the stair stringers separate from the landing.",
+    "Piers have to go deeper than the frost depth Billerica's inspector holds you to, rest on native soil that was never dug, and be wide enough for the share of deck each one carries. Ask for a framing plan showing beam size, post spacing and footing size and depth. On a lot with ledge or heavy roots, helical piles can replace dug piers; they still need the inspector's approval.",
+    "The town gets about 48 inches of precipitation a year. Grade under the deck should slope away from the foundation, and a layer of stone or landscape fabric keeps weeds and standing water off the framing."
+   ]
+  },
+  {
+   "heading": "Where the deck meets the house",
+   "paragraphs": [
+    "On an attached deck the ledger board carries the house side of the load. Through-bolts or listed structural screws, in the spacing the code tables give, tie it to the band joist; nails do not count. A self-adhered membrane over the band and a Z-flashing over the ledger, both lapped under the wrap, keep water out of the joint. Raised ranches and splits often have their main deck at the upper level, so the ledger sits high and the posts run tall; tall posts need bracing or a moment-resisting connection at the beam.",
+    "During tear-off, probe the band joist behind the old ledger. Any punky section is cut out and sistered or replaced before new hardware goes in."
+   ]
+  },
+  {
+   "heading": "Wetlands, the canal and the permit",
+   "paragraphs": [
+    "No attached deck in Massachusetts goes up without a building permit. Where the holes land inside 100 feet of a marsh, stream or pond, the wetlands regulations can put the Conservation Commission ahead of the building office, and that review can take longer than the permit. Lots along the old Middlesex Canal corridor are worth asking about early. Office contacts are on our [Billerica page](/service-areas/billerica); lumber, boards and railing choices are on our [deck building page](/services/decks)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our deck photos",
+  "text": "The deck we have photographed surrounds a pool in Salem, NH, 16 miles north. It shows our framing and railing work in daylight. Being across the state line, it tells you nothing about Massachusetts permits, Billerica frost depth or a conservation filing."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit for a freestanding deck?",
+   "a": "A detached deck may follow different rules than one fastened to the house, depending on height and size. Ask the Building Department before you plan around skipping one."
+  },
+  {
+   "q": "How do I know if my lot is near a wetland?",
+   "a": "The Conservation Commission can tell you whether the yard is inside a resource area buffer. Ask before the footing layout is settled."
+  },
+  {
+   "q": "Could I resurface the old frame instead?",
+   "a": "Only if the footings, ledger and joists check out. New composite boards often need tighter joist spacing than the old frame has."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM normals 1991-2020; 310 CMR 10.02; MA building code.",
+ "derived": {}
+}

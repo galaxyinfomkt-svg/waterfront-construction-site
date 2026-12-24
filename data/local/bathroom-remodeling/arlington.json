@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "arlington",
+ "meta": "Bathroom remodeling in Arlington, MA: small prewar baths, stacked drains in two-families, rented units, waterproofing, venting and GFCI.",
+ "answer": "Bathrooms in Arlington's older houses tend to be small rooms on a shared drain stack, and in many buildings the bath above or below belongs to another unit. Waterfront Construction remodels bathrooms in Arlington and itemizes demolition, plumbing, waterproofing and tile on the estimate. Fixture options and the work sequence are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "One stack, two or three households",
+   "paragraphs": [
+    "In Arlington, 29% of homes are in buildings of two to four units, and larger apartment buildings add more. Where baths are stacked floor over floor, they drain into one cast-iron stack running to the basement. Replacing the toilet flange or the tub drain often reaches that stack, and old cast iron can crack when a fitting is cut into it. The plumber should inspect the stack's condition before the layout is final and say in writing whether a section will be replaced.",
+    "About 38% of homes are rented. In a building with a tenant below, the shut-off of a shared supply riser has to be announced ahead of time, and a leak test of the new drain before the ceiling below is closed protects both units. Ask for the test to be part of the plan."
+   ]
+  },
+  {
+   "heading": "Small rooms, honest waterproofing",
+   "paragraphs": [
+    "A prewar bath can be five feet wide with a window right over the tub. Once that tub becomes a shower, the window sits in the spray, so its sill and jambs have to be wrapped in membrane and pitched outward, or the unit swapped for vinyl with a solid stone or composite sill. Shower walls want cement backer or foam panels under one continuous membrane that laps down into the pan. Moisture-resistant green drywall, which older remodels often used behind tile, breaks down when it stays wet.",
+    "Old bath floors seldom run flat. A mortar bed or a pourable leveler corrects that but adds height, so the door threshold and the toilet flange have to be reset to the new floor line.",
+    "Code wants the exhaust duct to end outdoors, never dumping into an attic or soffit, and each outlet in the room on a GFCI. Where an older bath has no fan, how the duct gets out through a finished ceiling or an outside wall deserves its own line early in the estimate."
+   ]
+  },
+  {
+   "heading": "Permits for the wet room",
+   "paragraphs": [
+    "New tile alone does not trigger a building permit. Relocating a toilet, shower or vanity drain does need a plumbing permit, which the licensed plumber files, and shifting a wall means a building permit. With paint older than 1978, removing painted plaster and trim brings the lead-safe rule into play. Arlington's filing steps are on the [Arlington page](/service-areas/arlington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Photos from our bathroom work",
+  "text": "The bathroom collection on our site draws on several finished jobs: walk-in showers in tile, two corner showers with neo-angle doors, a tub-shower closed by one hinged glass panel, all with frameless glass. Those photos carry no town names, none come from Arlington, and they do not show a shared stack being opened."
+ },
+ "faqs": [
+  {
+   "q": "Can the tub become a walk-in shower?",
+   "a": "Most of the time, once the drain is shifted to fit the new base. In a stacked building, the plumber also has to look at the ceiling of the unit below."
+  },
+  {
+   "q": "Is the old cast-iron tub worth keeping?",
+   "a": "If the enamel is sound it can be refinished, but it weighs a great deal, so removal and stairs need planning either way."
+  },
+  {
+   "q": "What fan size fits a small bath?",
+   "a": "Size it by the room's volume and duct length, and choose a quiet model so it actually gets used."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003); MA plumbing and electrical rules; 454 CMR 22.00.",
+ "derived": {
+  "38": "100-62"
+ }
+}

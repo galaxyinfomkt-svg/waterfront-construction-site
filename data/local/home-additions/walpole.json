@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "walpole",
+ "meta": "Home additions in Walpole, MA: zoning setbacks, sewer or septic and Title 5, the accessory dwelling rule, stretch energy code and matching the old house.",
+ "answer": "Waterfront Construction designs and builds additions for Walpole homes, 24 miles southeast of Northborough. Walpole has built slowly in recent decades, so an addition is often the way an older house gets the space a new one would have. The steps from drawings to closing in are laid out on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Few new houses, so the old ones grow",
+   "paragraphs": [
+    "According to the Census, only 8% of Walpole's homes were built in the 2000s, 7% in the 2010s and 2% since 2020. With so little new construction, a family room off the back, a primary suite over the garage or a second story on a ranch is how much of the town's housing gets updated.",
+    "Before design starts, the lot sets the limits. Zoning setbacks from the front, side and rear lines, maximum lot coverage and building height decide where an addition can go; a plot plan from the deed and the assessor's map is the starting point, and a variance from the Zoning Board of Appeals is a slow path to plan around rather than count on."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and the extra bedroom",
+   "paragraphs": [
+    "If the house is on a septic system, adding a bedroom brings in the Board of Health under Title 5, because the system is sized by bedroom count. Find out early whether the property is on town sewer or septic; it can change the scope more than any design choice.",
+    "Massachusetts has let single-family zones accept one accessory dwelling unit by right since February 2, 2025, capped at 900 square feet or half the main house, whichever is smaller. A building permit and the town's dimensional rules still apply."
+   ]
+  },
+  {
+   "heading": "Stretch code, roof snow and the seam",
+   "paragraphs": [
+    "Walpole has been under the Massachusetts stretch energy code since January 1, 2021, so the new walls, roof and windows of an addition must meet it, which shapes insulation levels and air-sealing. For a low-slope addition, the state code sets Walpole's flat-roof snow load at 35 psf, and the roof framing has to carry it.",
+    "Where new meets old, the floors should line up, the rooflines should make sense from the street, and the siding and trim should match or deliberately contrast. Ask how the foundation will tie in, how the existing wall will be opened, and how water will be kept out while the two roofs are joined. Taking down part of an old structure to make room can also bring in the town's demolition review; see our [Walpole page](/service-areas/walpole)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented nearby",
+  "text": "About 10 miles north in Needham we added a covered front porch across a two-story colonial: excavation along the house, a new concrete foundation, then framing for the posts and roof against a wall wrapped in Tyvek. The photos show the structure going up, not a finished interior room."
+ },
+ "faqs": [
+  {
+   "q": "Is it cheaper to build up or out?",
+   "a": "Building out needs a foundation; building up needs the existing walls and footings to carry a second floor. An engineer's look at the house decides which is simpler."
+  },
+  {
+   "q": "Can we stay in the house during the work?",
+   "a": "Often, until the old and new are joined. Expect dust, noise and a few days when part of the house is opened to the weather."
+  },
+  {
+   "q": "Does an addition need new heat?",
+   "a": "Sometimes the existing system can be extended; often a separate heat pump zone is easier. Either way, size it with the design, not after."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Mass. DOER adoption list; 780 CMR Table 301.2(2); 310 CMR 15.000.",
+ "derived": {}
+}

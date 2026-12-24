@@ -1,0 +1,54 @@
+{
+ "service": "home-additions",
+ "town": "east-brookfield",
+ "meta": "Home additions in East Brookfield, MA: setbacks, septic review for a new bedroom, the by-right ADU rule and tying new rooms into an old house.",
+ "answer": "Waterfront Construction designs and frames home additions in East Brookfield, 22 miles west of Northborough. With most of the town in detached single-family houses, a new wing, a second floor or an in-law apartment is often how a family gains room without selling. How an addition project runs from drawings to final inspection is on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning and the lot",
+   "paragraphs": [
+    "The Census puts 85% of East Brookfield's 1,002 homes in single-family buildings, 856 of them detached. Every addition requires a building permit and has to satisfy zoning: setbacks from the street and the side and rear lines, height limits, and the portion of the parcel buildings may cover. Start with a plot plan drawn from the deed or a survey, because it tells you early whether a side wing fits or the space has to go up or toward the back.",
+    "Ask for the zoning check before design drawings are paid for. A rear addition that crosses a setback by a few feet can mean a variance hearing before anything else moves."
+   ]
+  },
+  {
+   "heading": "Septic, and what counts as a bedroom",
+   "paragraphs": [
+    "Where the house drains to a septic system, the system was designed for a fixed number of bedrooms, and an extra one goes to the Board of Health for review under Title 5. A bigger kitchen or a family room is treated differently, but a room with a door and a closet may be counted as sleeping space. Pull the septic design plan out of the file before settling the floor plan; a house tied into a sewer skips this step."
+   ]
+  },
+  {
+   "heading": "An accessory apartment by right",
+   "paragraphs": [
+    "State law changed on February 2, 2025: a lot zoned for single-family use may now carry one accessory dwelling unit by right, no larger than 900 sq ft, or half the floor area of the main dwelling when that is smaller. Local bylaws may still regulate dimensions and require site plan review, and if the unit brings a new bedroom onto a septic system, the Title 5 question above comes back."
+   ]
+  },
+  {
+   "heading": "Making the old and new read as one house",
+   "paragraphs": [
+    "Where the addition joins the existing building is where most of the design effort goes. Matching the roof slope, eave line, head height of the windows and the reveal of the clapboards keeps the new part from looking bolted on. Floors should meet at the same level, or with a step that was drawn on purpose. On an older frame, open the wall at the planned connection early, so the drawings show the real sill, studs and foundation instead of guesses. Neighboring places we serve are on the [East Brookfield page](/service-areas/east-brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the ground up",
+  "text": "Our nearest documented addition is in Needham, about 42 miles east: a covered porch built across the front of a colonial with two floors. The photo set runs from excavation beside the house and fresh concrete footings and walls to the framed posts and roof, with Tyvek on the wall behind. It shows below-grade and framing work, though the space is an open porch and not heated living area."
+ },
+ "faqs": [
+  {
+   "q": "Should we build up or out?",
+   "a": "Going up saves foundation work and keeps lot coverage the same, yet the walls and footings below must be strong enough for the new floor, and the roof is open during framing. Have an engineer look at the existing structure before choosing."
+  },
+  {
+   "q": "Can an ADU be a detached building?",
+   "a": "The state rule covers attached and detached units. Local rules on placement and size still apply, so check them before design."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "A small addition can be drawn by a home designer, while beams, footings and any second floor may need an engineer's stamp. Ask the building official what the application must include."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Title 5, 310 CMR 15.000; state ADU rule in effect 2025.",
+ "derived": {}
+}

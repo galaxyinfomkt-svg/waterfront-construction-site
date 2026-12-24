@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "wrentham",
+ "meta": "Bathroom remodeling in Wrentham, MA: small mid-century baths, mortar-bed tile, drains and venting, shower waterproofing and the plumbing permit.",
+ "answer": "Bathroom work in Wrentham runs from compact baths in mid-century houses to primary baths in newer ones. Whether a new bathroom lasts is decided behind the tile, by the drain, the fan duct and the waterproofing. Fixtures, tile and the general process are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths from the 1940s to the 1960s",
+   "paragraphs": [
+    "The Census places 18% of Wrentham homes in the 1940s, 1950s and 1960s. Bathrooms of that era are often around five by eight feet, with a tub across the back wall, tile set in a thick mortar bed, and cast iron or galvanized drain lines below.",
+    "Breaking out that mortar bed is heavy work, and the joists under it are often notched where the old drain passed. Both belong in the price from the start instead of turning up as surprises. A tub-to-shower conversion fits that footprint with a low-threshold base; a curbless shower usually means lowering the floor framing between the joists."
+   ]
+  },
+  {
+   "heading": "Drains, vents and air",
+   "paragraphs": [
+    "Relocating where the toilet, shower or sink drains calls for a plumbing permit, filed by a plumber who holds a Massachusetts license, and each new drain has to tie into a vent. Fan exhaust goes straight outside through a roof or wall cap, not into attic space. In a cold attic, insulate the duct so condensation does not run back down into the fan housing.",
+    "Outlets anywhere in the bathroom must have ground-fault (GFCI) protection, and a heated floor or towel warmer adds a circuit of its own. Ask where the electrician will find room for it in the panel."
+   ]
+  },
+  {
+   "heading": "Waterproofing behind the tile",
+   "paragraphs": [
+    "Cement board is not waterproof on its own. A shower needs a membrane, sheet or liquid, continuous from the pan up the walls, with niches and the bench folded into it, and the pan should be flood-tested before tile goes down. Ask the estimate to name the system and include the test. New tile on its own is outside the building permit, yet the membrane under it deserves the most care. The town office for any permit is on [the Wrentham page](/service-areas/wrentham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our gallery",
+  "text": "No Wrentham bathroom is among our published jobs yet. The gallery gathers photos from several of our bathroom projects, locations not listed: tiled showers you step straight into, a pair of corner enclosures, a tub with a single swinging glass screen, all in frameless glass. Only the finished rooms appear; the waterproofing is out of sight."
+ },
+ "faqs": [
+  {
+   "q": "Can the tub become a shower?",
+   "a": "Usually, inside the same footprint. The drain shifts to the new position, a plumbing permit covers that, and floor and walls are sealed as one continuous system."
+  },
+  {
+   "q": "Why does the mirror stay fogged after a shower?",
+   "a": "The fan may be undersized, ducted into the attic, or switched off too soon. A fan on a timer or humidity sensor, ducted outside, normally clears it."
+  },
+  {
+   "q": "Should the old tile floor come out?",
+   "a": "If it sits on a thick mortar bed, removing it brings the floor back to the joists and exposes the drain. Tiling over it raises the floor and the toilet flange."
+  }
+ ],
+ "sources": "Census year-built table; state plumbing code; electrical code.",
+ "derived": {
+  "18": "4+9+5"
+ }
+}

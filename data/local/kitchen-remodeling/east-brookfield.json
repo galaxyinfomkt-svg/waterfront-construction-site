@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "east-brookfield",
+ "meta": "Kitchen remodels in East Brookfield, MA: the typical house was built in 1968, so plan for wiring, propane or induction cooking and the right permits.",
+ "answer": "Waterfront Construction redesigns and rebuilds kitchens in East Brookfield, roughly 22 miles west of Northborough. The middle house in town was built in 1968, and a kitchen of that vintage tends to need more work behind the walls than its cabinets suggest. What a kitchen project includes is set out on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a 1968 house",
+   "paragraphs": [
+    "The Census places the typical year built for East Brookfield homes at 1968, and 44% of them predate 1960. A kitchen from those decades was laid out for a smaller refrigerator, a single wall oven or range, and two or three outlets on the counter. Today's appliances and the current electrical code ask for more.",
+    "Expect the remodel to bring dedicated circuits for the dishwasher, disposal, microwave and refrigerator, at least two small-appliance circuits for the counters, and ground-fault and arc-fault protection where the code requires it. In older houses the panel itself may not have room, and a service upgrade is a separate line with its own permit from a licensed electrician.",
+    "Plumbing of that age can mean galvanized supply lines that have narrowed inside, or a drain without a proper vent at the sink. Opening the sink wall is the moment to replace both."
+   ]
+  },
+  {
+   "heading": "How the stove is fueled",
+   "paragraphs": [
+    "The Census heating figures hint at what is available on the street: only 9% of occupied homes heat with utility gas and 12% with bottled gas. Unless a main runs past the house, a gas range means a propane line from an outdoor tank. Moving that range, or converting from electric, needs a gas fitter's permit, and the appliance has to be set up for propane rather than natural gas. An induction cooktop avoids the fuel line but adds a heavy electric circuit."
+   ]
+  },
+  {
+   "heading": "Layout and what needs a permit",
+   "paragraphs": [
+    "New cabinets, counters, floors and finishes in the existing footprint are outside the building permit. Removing or opening a wall needs one, as does any structural change, and moving the sink adds a plumbing permit. A layout that keeps the sink on its current wall often frees a real share of the budget for better cabinets. Towns around East Brookfield that we serve are listed on the [East Brookfield page](/service-areas/east-brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "Our kitchen photos are from Mansfield, about 44 miles east: shaker doors painted white, an island topped in dark veined stone that drops to the floor in a waterfall end, three glass pendants overhead and gray tile on the backsplash. They show the finished room only, not the wiring or plumbing behind it."
+ },
+ "faqs": [
+  {
+   "q": "Will I need a bigger electrical panel?",
+   "a": "Often in a house from the 1960s, especially with an induction cooktop or electric range. A load calculation by the electrician answers it before cabinets are ordered."
+  },
+  {
+   "q": "Can the kitchen open into the dining room?",
+   "a": "Usually, once the wall is checked for joists or a beam above. A bearing wall needs a header sized on paper and a building permit."
+  },
+  {
+   "q": "What gets ordered first?",
+   "a": "Cabinets and appliances, since cabinet lead times set the schedule and the appliance specs fix the openings and circuits."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25034, B25040).",
+ "derived": {}
+}

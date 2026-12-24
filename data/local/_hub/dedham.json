@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "dedham",
+ "meta": "Home improvement in Dedham, MA: 10,828 homes, 732 inventoried historic properties, three local districts, and permits filed through OpenGov.",
+ "answer": "Dedham is a Norfolk County town about 25 miles east of our Northborough shop, and much of its housing predates the Second World War. Waterfront Construction, run by its founder Ernando Nunes since 2017, takes on exterior and interior work here, from siding and windows to kitchens, baths and additions, and puts every job in a written estimate split into line items at no charge.",
+ "sections": [
+  {
+   "heading": "Dedham's houses, by the numbers",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 survey puts the housing count at 10,828. Of those, 7,075 are detached houses and 65% of all units are single-family; owners occupy 73% of the lived-in homes, so roughly one in four is rented. The median value in that survey is $661,800, and the median year built is 1956.",
+    "Age is the figure that shapes work here. Close to a third of the stock, 30%, went up before 1940, which means balloon-framed walls, plaster on wood lath, knob-and-tube wiring that may still be live in a ceiling, and paint layers older than any lead rule. A job on a house that old should budget time to open, look and decide before anything new goes on, and the estimate should say what happens if the opening finds rot.",
+    "The town center sits about 13 miles from the coast, at an elevation near 108 feet. Distance from the water does not shelter a wall from wind-driven rain, so the [Dedham siding page](/services/siding/dedham) treats exposure as part of choosing cladding."
+   ]
+  },
+  {
+   "heading": "A town that keeps records of its old buildings",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory, read through MassGIS, holds 732 Dedham properties; the oldest is dated 1637. Three districts are local historic districts under Chapter 40C: Connecticut Corner, Federal Hill and Franklin Square - Court Street. Inside those, a change to the outside of a house that can be seen from a public way goes to the district commission before work starts. The Dedham Village and Mother Brook Lower Mill Pond districts, along with the Stony Brook Reservation Parkways, are on the National Register, which by itself brings no design review.",
+    "Anyone living near one of those three local districts should confirm which side of the boundary the lot falls on before choosing windows, doors or siding. Our [Dedham exterior painting page](/services/exterior-painting/dedham) goes through the inventory by style."
+   ]
+  },
+  {
+   "heading": "How Dedham handles permits",
+   "paragraphs": [
+    "The Building Department is on the second floor of Town Hall, 450 Washington Street. Since August 2023 building permits have been filed through the town's OpenGov portal, and permit records from 2007 forward can be looked up there; anything older is a request to the department. The town's GIS office also asks for an address request before any permit is issued, which matters for an addition or a new accessory unit that needs its own number.",
+    "Ask at the estimate who opens the OpenGov application and whose name goes on it, since that person deals with the inspector. Plumbing, gas and electrical permits are pulled by the licensed trades. Massachusetts registers contractors who work on one- to four-unit owner-occupied homes; our number is #196540, and the state's lookup will show it."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Our nearest published job",
+  "text": "Our closest documented project is in Needham, about 4 miles northwest: a covered porch built across the front of a two-story colonial. The photos cover digging along the house, the poured foundation, then posts and roof framing with house wrap on the wall. They end before trim and paint, and since Needham has no local historic district, they show nothing about a Dedham commission review."
+ },
+ "faqs": [
+  {
+   "q": "How far is Dedham from your shop?",
+   "a": "About 25 miles east of 44 Bearfoot Road, Northborough. Call (508) 816-2726, Monday to Saturday from 7am to 6pm."
+  },
+  {
+   "q": "Which nearby towns do you also cover?",
+   "a": "Westwood, Norwood and Needham, each about 4 miles away; Milton at 5; Canton and Dover at 6; Brookline and Newton at about 7."
+  },
+  {
+   "q": "How do I find out if my house is in a local historic district?",
+   "a": "Check the district maps with the town before choosing exterior materials. Being listed in the state inventory is not the same as being inside a 40C district."
+  }
+ ],
+ "sources": "ACS five-year estimates ending 2024 (B25024, B25003, B25035, B25034); MHC MACRIS via MassGIS; USGS elevation; Town of Dedham Building and GIS pages, search copies read 2026-12-23.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "walpole",
+ "meta": "Exterior house painting in Walpole, MA: scraping and priming old clapboard and trim, lead-safe prep on pre-1978 houses, and no district color review.",
+ "answer": "Waterfront Construction paints the outside of Walpole homes, about 24 miles southeast of our Northborough office. The town has a large stock of older wood houses, and around 50 inches of rain and melted snow a year find every open joint in their trim. Our [exterior painting page](/services/exterior-painting) covers coatings and what a full repaint includes.",
+ "sections": [
+  {
+   "heading": "The houses on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has recorded 389 buildings and sites in Walpole. Of those dated, 34 come from before 1800, 139 from the 1800s and 160 from the first half of the 1900s. The styles listed most are Colonial Revival (74 entries), Victorian Eclectic (43), Federal and Greek Revival (24 each) and Italianate (17).",
+    "Each style brings its own painting work. Federal and Greek Revival houses carry wide corner boards, flat cornices and sometimes a fanlight over the door, where old paint builds up thick. Victorian and Italianate houses add brackets, turned porch posts and layered trim with dozens of edges that hold water. Colonial Revival homes are simpler to coat but often have long runs of clapboard where failing paint shows the wall under it is staying wet."
+   ]
+  },
+  {
+   "heading": "Prep decides how long the paint lasts",
+   "paragraphs": [
+    "Peeling in strips down to bare wood usually means moisture from inside the wall or a missing drip edge, and paint alone will not fix it. Before a brush comes out, the bid should list the causes being addressed: caulking at trim joints, replacing split or rotted clapboards, clearing gutters that overflow onto the siding.",
+    "Bare wood gets an oil-based or bonding primer within days, before it weathers gray. Two finish coats of a quality acrylic follow. Painting in the shoulder seasons needs dry wood and overnight temperatures within the product's limit, so late-season jobs depend on the forecast.",
+    "On a house built before 1978, scraping or sanding more than 20 square feet of painted exterior surface brings the work under Massachusetts lead-safe rules: ground covers, contained scraping, no open-flame burning, and a clean-up check at the end."
+   ]
+  },
+  {
+   "heading": "Color choice is yours",
+   "paragraphs": [
+    "Walpole has no local historic district in the state inventory, so no commission reviews paint colors here, and painting needs no building permit. More on the town is on our [Walpole page](/service-areas/walpole)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I tell if the old paint contains lead?",
+   "a": "Assume it does on a pre-1978 house unless a test says otherwise. A lead inspector or an approved test kit can check before prep begins."
+  },
+  {
+   "q": "Should the trim be a different paint than the siding?",
+   "a": "Often a higher-sheen product goes on trim because it sheds water and cleans easier. Doors and window sashes take the hardest wear."
+  },
+  {
+   "q": "Is it worth repainting over vinyl or aluminum siding?",
+   "a": "It can be done with a coating made for those materials, in a color no darker than the original on vinyl, to avoid warping in summer sun."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA normals 1991-2020; lead rules 454 CMR 22.00.",
+ "derived": {}
+}
