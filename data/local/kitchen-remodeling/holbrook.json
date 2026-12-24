@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "holbrook",
+ "meta": "Holbrook, MA kitchen remodels: reworking a closed postwar galley, old wiring and pipe found once walls open, and who files which permit.",
+ "answer": "In Holbrook, a kitchen remodel usually starts with a room planned around one cook, a single sink window and far fewer appliances than a family runs today. Waterfront Construction remodels kitchens in houses like these, where framing and buried systems set the limits. The broader picture of cabinets, counters and trades sits in [our kitchen guide](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms from the building boom",
+   "paragraphs": [
+    "Holbrook is older than its size suggests: 19% of its homes predate 1940, and most of the remainder went up during the two decades that followed. Cooking spaces of that era tend to be enclosed, reached through a doorway from the dining room, with base cabinets on two sides and little counter between stove and fridge.",
+    "Taking out the partition to the dining area is the change people ask about first. On a one-story ranch that partition frequently runs the same way as the ceiling joists and holds up little; on a cape it can be propping the upstairs floor or the short knee walls under the roof. Get that answered with a calculation or an engineer's letter while the plan is still on paper.",
+    "When you compare bids, look for each partition to be labeled keep, remove or bearing, with any header or flush beam written into the number."
+   ]
+  },
+  {
+   "heading": "Surprises inside 1950s walls",
+   "paragraphs": [
+    "Cooking rooms built in that decade can still run on ungrounded two-conductor wire or cloth-sheathed cable, fed from a panel with no spare slots for a dishwasher, disposal and induction cooktop on dedicated lines. Supply piping was often galvanized steel, which closes up with scale over the years, and the cast-iron waste line may be split at a bend.",
+    "Stripped walls are the cheapest moment to deal with all of it. Have the new wiring and fresh supply runs priced as separate entries, so a discovery mid-demolition becomes a known cost instead of a stoppage."
+   ]
+  },
+  {
+   "heading": "Which filings belong to which trade",
+   "paragraphs": [
+    "Swapping cabinets, tops and floor finishes is not, by itself, permit work in Massachusetts. Relocating a partition is. A sink or range that moves brings in a Massachusetts-licensed plumber or gas fitter, who pulls that filing, and added circuits go through a licensed electrician.",
+    "Fuel matters for the cooktop. About two of every five houses in town have utility gas at the street; in an oil-heated home, the realistic choices are electric, induction or a propane tank outside. Holbrook's building filing process is summarized on [the Holbrook overview](/service-areas/holbrook)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Mansfield, 14 miles away",
+  "text": "The kitchen in our photo record is in Mansfield, roughly 14 miles to the southwest. Painted white cabinetry with recessed panel doors surrounds an island topped in dark stone whose slab wraps down one end, under a trio of glass pendants, with gray tile behind the counters. Only the completed room was photographed, so the pictures say nothing about the framing or wiring behind it."
+ },
+ "faqs": [
+  {
+   "q": "Is a galley kitchen worth widening, or should it stay put?",
+   "a": "Leaving the sink and range on their current walls avoids new drain and vent runs, which frees money for cabinetry. Widening pays off when the partition is non-bearing."
+  },
+  {
+   "q": "Will my old electrical panel handle new appliances?",
+   "a": "A load calculation by the electrician answers it. Full or outdated panels are often the limit once a range, dishwasher and microwave each want their own circuit."
+  },
+  {
+   "q": "Where does the range hood exhaust go?",
+   "a": "Outdoors, through the nearest wall or the roof, along the shortest duct run possible. A recirculating unit is the backup when no duct path exists."
+  }
+ ],
+ "sources": "US Census Bureau five-year survey ending 2024, Holbrook (B25034, B25040); state plumbing, gas and wiring permit rules; 780 CMR.",
+ "derived": {}
+}

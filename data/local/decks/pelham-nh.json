@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "pelham-nh",
+ "meta": "Decks in Pelham, NH: 146 frost nights a year, footings below the frost line, and the town's 50-foot no-disturb buffer around wetlands.",
+ "answer": "Two conditions settle a Pelham, NH deck design for Waterfront Construction before any board is picked: ground that freezes on about 146 nights a year, and a town wetland buffer that treats a strip of many backyards as off limits. Board and rail materials get their own rundown on the [decks overview](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings for a long freezing season",
+   "paragraphs": [
+    "Climate normals for the town center count about 146 frost nights per year, from 130 in a gentle winter to 163 in a severe one. Damp soil around a shallow footing swells as it freezes and grips the concrete, lifting it a little each cycle; after a few winters the surface tilts and the stair stringers separate from the frame.",
+    "Each footing should bear below frost on native ground nobody has dug, not on the loose fill that surrounds most foundations. Check with the Pelham inspector what depth the town requires before the holes are dug, and keep the inspection on the schedule before concrete is poured. A galvanized post base set in the wet concrete holds each post above the pier so its end grain does not sit in water."
+   ]
+  },
+  {
+   "heading": "The Wetland Conservation District",
+   "paragraphs": [
+    "Pelham's zoning puts a 50-foot buffer around any pond, brook, seasonal stream, or wetland larger than 2,000 square feet. The town calls it a no-cut, no-disturb zone, and its wetlands page lists disturbing soil and installing a pool, shed or any other structure among the activities that conflict with it. The buffer is enforced by the town; work in the wetland itself falls to the state Department of Environmental Services.",
+    "A deck that reaches toward a wet corner of the lot should be checked against the buffer before it is drawn. Moving stairs to the other side or shortening the frame is easy on paper and hard after the footings are in."
+   ]
+  },
+  {
+   "heading": "Ledger and the house",
+   "paragraphs": [
+    "If the frame hangs off the house, the ledger gets through-bolts or rated structural screws into the band joist, with flashing that carries water out over it, and the siding is removed along that line rather than bolted through. Dryer vents, meters and hose bibs along that wall can force a change in layout. How to file is summarized on our [Pelham page](/service-areas/pelham-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A pool deck next door in Salem",
+  "text": "Seven miles northeast, in Salem, NH, our crew framed a pressure-treated deck around a pool that stands above grade, with gray boards set inside a border course, white rails holding black balusters, and steps both off the back door and up from the lawn. The pictures record the completed deck. Footings, a wetland buffer and any Pelham site are outside that record."
+ },
+ "faqs": [
+  {
+   "q": "Are surface blocks acceptable footings in Pelham?",
+   "a": "Blocks resting on the surface move with the frost. Get the inspector's answer before designing around them."
+  },
+  {
+   "q": "How do I know if my yard is in the wetland buffer?",
+   "a": "Any pond, brook, seasonal stream or wetland over 2,000 square feet carries a 50-foot buffer. The Planning Department can tell you whether your lot is affected."
+  },
+  {
+   "q": "Does a ground-level patio deck need footings too?",
+   "a": "A low deck still rests on soil that freezes. Footings below frost keep it level; floating designs need the inspector's approval."
+  }
+ ],
+ "sources": "NOAA climate normals, 1991-2020 period; Pelham wetlands page and 2026 FAQ (cached copy, Dec. 2026).",
+ "derived": {}
+}

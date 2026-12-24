@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "revere",
+ "meta": "Kitchen remodeling in Revere, MA: 1940s and 1950s kitchens, gas lines, old wiring behind the walls, and which trades file which permits. Free estimate.",
+ "answer": "Waterfront Construction takes on kitchen rebuilds in Revere, where a sizable block of the housing went up right after the war and gas heats most of its homes. Those two facts set the trade list and the permits before cabinets are even chosen. The work in general is laid out on our [kitchens page](/services/kitchen-remodeling); the [Revere page](/service-areas/revere) has the city's permit office.",
+ "sections": [
+  {
+   "heading": "What a postwar kitchen hides",
+   "paragraphs": [
+    "According to the Census, 7% of Revere's homes date to the 1940s and another 12% to the 1950s. Postwar kitchens were built small and closed off, with one or two circuits feeding everything, ungrounded outlets, and galvanized steel or cast-iron drain lines. When the old cabinets come off, expect to find wiring that cannot carry a modern range hood, dishwasher and microwave on separate circuits, and a drain pipe narrowed inside by decades of buildup.",
+    "You cannot see any of it during a walk-through, so a fair estimate names it as an allowance: a set amount for electrical upgrades and drain replacement, priced openly, with the real figure settled once the wall is open. That beats a low number that grows later."
+   ]
+  },
+  {
+   "heading": "Gas, layout and the trades",
+   "paragraphs": [
+    "Gas warms about 58% of the city's occupied homes, and where gas already reaches the house, the range may run on it as well. Relocating the stove relocates its supply pipe, which only a gas fitter holding a Massachusetts license may permit and install. A sink moved to an island needs a licensed plumber's permit and a way to vent the new drain, often an air admittance valve where code allows it or a vent run up the nearest wall. Each added circuit is filed by an electrician licensed in the state.",
+    "Swapping boxes, tops and surfaces requires no building permit. Removing a partition to join kitchen and dining space does, and on a postwar house that wall may carry the floor above. Revere takes the building permit online; the trades file their own."
+   ]
+  },
+  {
+   "heading": "Small rooms and shared buildings",
+   "paragraphs": [
+    "In a two-family or a small apartment building, a kitchen often sits directly over or under another unit's kitchen. Noise, water shut-offs and the riser serving both floors all need a plan. Ask the estimate how long water will be off for the neighbor, and whether a leak test of the new drain will be done before the floor is closed. On a pre-1978 house, removing painted cabinets, trim or plaster may fall under the lead-safe rules."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The one kitchen in our case studies sits in Mansfield, roughly 28 miles south: white shaker-style doors, an island topped in dark veined stone that turns down to the floor at its end, a row of three glass lights over it and gray backsplash tile. Those pictures were taken after completion in a single-family home, so the circuits and pipes are out of view."
+ },
+ "faqs": [
+  {
+   "q": "Will new cabinets alone trigger a Revere permit?",
+   "a": "No. Permits start once walls, pipes, gas or circuits change."
+  },
+  {
+   "q": "Could my stove go on an island?",
+   "a": "Usually, provided a supply line and either a ducted or a recirculating hood can be brought to it. The fitter permits the pipe."
+  },
+  {
+   "q": "Gas or induction for a new kitchen?",
+   "a": "An induction cooktop wants its own heavy circuit, which can push an old panel past its limit. Gas needs the line to be sized and tested. Ask for both priced before choosing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MA plumbing and gas code (248 CMR); Revere Building Division page, read 2026-12-24.",
+ "derived": {}
+}

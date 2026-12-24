@@ -1,0 +1,54 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "randolph",
+ "meta": "Bathroom remodeling in Randolph, MA: small baths in pre-1950 houses, drains and venting, waterproofing behind tile, fans vented outdoors, and rental units.",
+ "answer": "One in five Randolph homes was built before 1950, and the bathrooms in those houses are usually small, with old drains and little ventilation. Waterfront Construction plans a Randolph bathroom from the drain lines and the waterproofing outward; the full scope of a remodel is broken down under [bathroom remodeling](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms in older houses",
+   "paragraphs": [
+    "The Census decade table puts 14% of Randolph homes before 1940 and another 6% in the 1940s. A bath from those years is often five feet by seven or smaller, with an enameled steel or iron tub boxed in on three sides, the toilet squeezed beside it and a window over the tub. Measure before picking tile. That footprint can usually take a curbless or low-curb shower where the tub was, a floating vanity that frees floor space, and a pocket door if the swing now catches the toilet.",
+    "A shower in the old window wall is a recurring source of rot. Either the window is replaced with a vinyl unit set in a waterproofed recess and sloped sill, or it is closed in. The estimate should say which."
+   ]
+  },
+  {
+   "heading": "Drains, vents and what is under the floor",
+   "paragraphs": [
+    "Older baths in town may still drain through cast iron or galvanized pipe, sometimes with a lead closet bend under the toilet. Once the floor is open, those pieces are cheap to replace and expensive to leave. Relocating any fixture drain means a licensed plumber files for a plumbing permit with the Randolph Building Department, listed on our [Randolph page](/service-areas/randolph).",
+    "Check the joists while the floor is up. Old drain cuts notched through the middle of a joist are common, and a tiled floor needs a stiff base or the grout will crack. Sistering a joist or adding blocking costs little at that stage.",
+    "Code wants ground-fault protection on each outlet in the room and a fan ducted all the way through the roof or a wall. Ask to see the duct route, with as few bends as the framing allows, before the ceiling closes."
+   ]
+  },
+  {
+   "heading": "Waterproofing and rented units",
+   "paragraphs": [
+    "Water passes through grout lines over time, so what keeps the framing dry is the layer behind the tile: a sheet membrane or a brushed-on liquid one wrapped into the pan, the niche and the bench. One maker's matched set of board, membrane and thinset is easier to hold to account than a mix.",
+    "About 29% of Randolph homes are rented. A landlord with tenants in place needs a firm finish date, or a second toilet kept working, written into the agreement. If the building predates 1978, disturbing over 6 square feet of painted wall or trim in that one room triggers the state lead rules."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our gallery",
+  "text": "That gallery mixes pictures from more than one job, with tiled stall showers, corner enclosures and frameless doors. We have not published where those houses are, and only the finished surfaces were photographed, so the waterproofing is not visible."
+ },
+ "faqs": [
+  {
+   "q": "Will a curbless shower work on my old floor?",
+   "a": "Only if the joists can be recessed or the floor built up to slope to the drain. That is decided once the subfloor is open."
+  },
+  {
+   "q": "Does new tile on the same layout need a permit?",
+   "a": "Not a building permit. Once a drain or a wall moves, the permit question changes."
+  },
+  {
+   "q": "How big a fan does a small bath need?",
+   "a": "Size it to the room volume and run length, and pick a quiet model so it actually gets used."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); MA plumbing and building code; 454 CMR 22.00.",
+ "derived": {
+  "20": "14+6",
+  "29": "100-71"
+ }
+}

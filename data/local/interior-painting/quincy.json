@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "quincy",
+ "meta": "Interior painting in Quincy, MA: 68% of homes built before 1980, plaster walls, the room-by-room lead threshold and painting occupied units.",
+ "answer": "Inside Quincy homes, Waterfront Construction handles painting from single rooms to whole apartments between tenants. With 68% of the housing older than 1980, a lot of rooms have plaster walls and layers that may hide lead, so the prep matters more than the color. How a room is prepared and finished is laid out on our [interior service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, lath and layers",
+   "paragraphs": [
+    "In the oldest part of the stock, plaster on wood lath is common. Over a century it splits along settlement lines, lifts away wherever the plaster grip on the lath has let go, and telegraphs every drip of earlier coats. Ask the painter how cracks will be treated: taping with a mesh and setting compound holds better than filling a crack with spackle, and plaster that has come loose gets screwed back with washers, or is cut out and replaced, before any coat goes on.",
+    "Ceilings in old houses may carry calcimine or a distemper finish that new latex will not stick to. A damp sponge test shows it quickly: calcimine softens and rubs off chalky, and it has to be washed off before any primer will hold. Trim and doors often carry oil-based paint under later coats, so a bonding primer is needed before a water-based finish."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "When paid work breaks up more than 6 square feet of painted surface in any one room of a pre-1978 home, the state's lead-safe work rules apply. Sanding one door plus scraping a sill and some patching can cross that line. The work then needs plastic sheeting, no dry sanding or heat guns above the allowed temperature, HEPA cleanup and a check at the end.",
+    "No building permit is involved. For a rental unit, keep the painter's written record of what was disturbed and how it was cleaned up, in case a later buyer or tenant asks."
+   ]
+  },
+  {
+   "heading": "Painting a home people live in",
+   "paragraphs": [
+    "When a home stays occupied during the work, plan which rooms go first, where furniture moves, how the space is ventilated and how long each room stays out of use. In a two-family or a triple-decker, stairwells and shared halls are common areas, so agree with the other household on when they can be painted. Between tenants, an empty apartment is the easiest time to do ceilings, trim and walls at once. For what applies to the building itself, see our [Quincy page](/service-areas/quincy)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do my plaster walls need to be skim coated?",
+   "a": "Only where the surface is rough or patched heavily. Sound plaster with a few cracks needs taping and priming, not a full skim."
+  },
+  {
+   "q": "How do I know if my old paint has lead?",
+   "a": "Treat it as lead in any pre-1978 house until a test says otherwise. A licensed inspector or an approved test kit can check."
+  },
+  {
+   "q": "Can I stay in the house while rooms are painted?",
+   "a": "Yes, if the work moves room by room and lead-safe areas are sealed off. Children and pregnant people should stay out of any room where old paint is disturbed."
+  }
+ ],
+ "sources": "Census year built; state lead rule (454 CMR 22.00)."
+}

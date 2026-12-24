@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "easton",
+ "meta": "Bathroom remodeling in Easton, MA: small older baths, drains that move, a fan vented outdoors, GFCI outlets and waterproofing behind the tile.",
+ "answer": "About 24% of Easton homes were built before 1960, and their bathrooms tend to be small, with old drains and no fan. Remodeling one well comes down to the drains, the venting and the waterproof layer behind the tile. Fixture and tile choices are covered on [our bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths in older houses",
+   "paragraphs": [
+    "Census decade figures place 16% of Easton homes before 1940, 1% in the 1940s and 7% in the 1950s. Baths from that era are typically narrow, with a cast iron tub under a window that sits in the shower spray and plaster on every wall. Underfoot there may be a lead closet bend or an iron stack, and joists that some past plumber notched to fit a drain. How those discoveries get priced belongs in the written estimate before demolition starts.",
+    "The houses from the 1970s and 1980s bring their own pattern: one-piece fiberglass tub surrounds, particleboard vanities and fans that vent into the attic instead of outdoors."
+   ]
+  },
+  {
+   "heading": "Drains, fan and outlets",
+   "paragraphs": [
+    "New tile and fixtures set in the same spots need no building permit. Relocating the toilet flange, the shower drain or the vanity waste is plumbing work, done under a licensed plumber's permit. A toilet shifted more than a few inches may need joists headed off rather than cut, and a curbless shower needs the floor lowered or built up to pitch toward its drain.",
+    "State code sends the exhaust fan's duct straight outdoors, never into the attic or a soffit, and all bathroom receptacles need GFCI protection. Wiring the fan to a humidity sensor or a timer keeps it running after the shower is off."
+   ]
+  },
+  {
+   "heading": "Waterproofing under the finish",
+   "paragraphs": [
+    "Grout and tile let water through. Behind a shower they should sit on cement or foam backer with a liquid or sheet membrane clamped or sealed into the drain flange and run up the walls, wrapping any niche or bench. Flooding the pan for a day before tiling exposes a leak while fixing it is still cheap. For the town permit office, see [our Easton page](/service-areas/easton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our records",
+  "text": "What we have on bathrooms is a photo set from several jobs: tiled walk-in stalls, a pair of neo-angle enclosures, a tub-shower closed by one hinged glass panel, all with frameless glass. No town is named for any of them, so none is tied to Easton, and every image is of a finished room rather than its membrane or drain."
+ },
+ "faqs": [
+  {
+   "q": "Can the window in the shower stay?",
+   "a": "It can, but it needs a sloped sill, a waterproof return and often a vinyl or fiberglass unit. Moving or shrinking it during the remodel is worth pricing too."
+  },
+  {
+   "q": "Does a new fan need its own permit?",
+   "a": "New wiring for it is electrical work done under a licensed electrician's permit. The duct must end outside the house."
+  },
+  {
+   "q": "Is retiling a bath a permit job?",
+   "a": "Retiling with fixtures left in place is not. Moving a drain or a wall makes it one."
+  }
+ ],
+ "sources": "Decades: Census ACS 2020-24 (B25034). Fan and GFCI: Massachusetts codes.",
+ "derived": {
+  "24": "16+1+7"
+ }
+}

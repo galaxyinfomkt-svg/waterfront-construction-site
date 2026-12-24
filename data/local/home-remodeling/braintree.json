@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "braintree",
+ "meta": "Home remodeling in Braintree, MA: removing walls, beams, basement bedrooms, two- to four-family buildings, condos and the demolition delay bylaw.",
+ "answer": "Waterfront Construction remodels the inside of Braintree homes, from opening a first floor to finishing a basement. The town mixes single houses with 794 two-family homes, 588 homes in three- and four-unit buildings and 3,339 in larger ones, and each kind of building puts different limits on what can move. The general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Houses from the 1960s and 1970s make up 10% of Braintree's housing in each decade. If yours is a ranch, raised ranch or split-level from those years, look for a wall running down the middle of the house, under the ridge or the floor joists, because that center wall is the likeliest one to be carrying load. Removing it means a beam, either dropped below the ceiling or flush with it, and posts that carry the load all the way to the foundation.",
+    "A flush beam looks cleaner but takes more work: the joists are cut and hung from the beam on metal hangers, and the ceiling is opened along its whole length. Ask which the estimate assumes, who sizes the beam, and whether an engineer's stamp will be on the permit drawings. Layout and wall changes need a building permit, and any plumbing, gas or wiring that moves needs the licensed trades' own permits."
+   ]
+  },
+  {
+   "heading": "Two-families and condo buildings",
+   "paragraphs": [
+    "In a two-family, the floor between units may also serve as the fire separation, so opening the ceiling of the lower unit means rebuilding that separation to the inspector's satisfaction before the job closes. In a three- or four-unit building or a condo, shared walls, the roof and the structure usually belong to the association, so plans that touch them need its written approval before the permit is filed.",
+    "Sound is the other issue. New flooring upstairs, especially hard surfaces, carries footsteps to the unit below, and condo rules can require an underlayment with a set sound rating. Get those rules in writing first."
+   ]
+  },
+  {
+   "heading": "Basements and old buildings",
+   "paragraphs": [
+    "A basement turned into a bedroom needs an emergency escape and rescue opening, a window or door large enough to climb out of, under the residential code's section R310. In a block or stone foundation, cutting that opening is often the hardest single task in the job.",
+    "Braintree also has a demolition delay bylaw, under which the Historical Commission can advise on permits to demolish significant buildings outside its historic district. A remodel that only changes interiors does not normally touch it; ask the Building Division if a plan removes a large part of an old structure. Office details are on our [Braintree page](/service-areas/braintree)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay in the house during a remodel?",
+   "a": "On a one-floor job, often yes, with the work area sealed off. When the only kitchen or bath is out of service, a short stay elsewhere is easier."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For moving a few walls, drawings from the builder and an engineer's beam calculation are often enough. Larger changes or a second story call for an architect."
+  },
+  {
+   "q": "Is a basement ceiling height a problem?",
+   "a": "It can be. Ducts and beams often hang low, and a living space needs enough clear height under them. Measure before planning a bedroom there."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); Braintree General Bylaw Chapter 5.7 summary, read 2026-12-24; IRC R310."
+}

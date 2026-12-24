@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "holbrook",
+ "meta": "Holbrook, MA interior painting: crack repair on old plaster, bonding over oil trim, the 6 sq ft per-room lead limit, and painting around tenants.",
+ "answer": "Inside many Holbrook homes, the paint sits on original plaster or first-generation drywall under several decades of layers. Waterfront Construction paints those rooms, and there the repair work and, where the paint predates 1978, the lead precautions make up the core of the job, with the color coats last. Sequencing for walls, ceilings and trim is covered in [our interior painting guide](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "What sits under the old paint",
+   "paragraphs": [
+    "Plaster over wood or gypsum lath develops fine cracks where walls meet ceilings, and early drywall pushes its nails out along the studs. Unless those are opened, taped or filled and primed, they telegraph back through fresh paint within a year.",
+    "Doors, casings and baseboards from the 1950s and 1960s were often finished in glossy alkyd. Latex will peel off it unless the surface is scuffed and coated with a bonding primer first. Rubbing a hidden spot with denatured alcohol shows which coating you have: latex softens, oil does not.",
+    "Have each proposal say how patching is counted, either an allowance per room or a written list of repairs, so there is no dispute when furniture comes away from the walls."
+   ]
+  },
+  {
+   "heading": "The per-room lead threshold",
+   "paragraphs": [
+    "About 79% of Holbrook houses were built before 1980, and coatings from before 1978 often hold lead in the bottom coats. In Massachusetts, paid work that disturbs more than 6 square feet of painted surface in any one room has to be done lead-safe: poly sheeting, no dry sanding or high-heat stripping, and a cleaning verification at the close.",
+    "Friction surfaces, such as sash, jambs and baseboard, are where old paint is already wearing through, so test those first. Rolling over sound walls may stay under the limit; scraping every window casing in a bedroom will not."
+   ]
+  },
+  {
+   "heading": "Rentals and lived-in rooms",
+   "paragraphs": [
+    "Roughly 16% of homes in town are rented. Repainting a vacant unit between leases is simple; repainting with occupants means one room at a time, furniture moved and covered, and bedrooms usable by nightfall. Owners of pre-1978 rentals carry added lead duties when a child under six lives there.",
+    "Painting is not permit work. If it is one piece of a bigger project, Holbrook's filings are outlined on [the Holbrook overview](/service-areas/holbrook)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen goes where?",
+   "a": "Flat on ceilings, where it hides flaws; eggshell or washable matte on walls; semi-gloss on doors and trim, which take the most handling."
+  },
+  {
+   "q": "Will a dark-to-light change take extra coats?",
+   "a": "Usually a primer and two finish coats. Repainting in the same shade often needs one."
+  },
+  {
+   "q": "Should anyone leave the house during lead-safe work?",
+   "a": "Young children and pregnant household members should stay out of the work area until the cleaning check passes. Low-odor paint makes the rest of the house livable."
+  }
+ ],
+ "sources": "US Census Bureau five-year survey ending 2024, Holbrook (B25034, B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

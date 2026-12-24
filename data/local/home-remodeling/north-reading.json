@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "north-reading",
+ "meta": "Whole-house remodeling in North Reading, MA: opening walls, finishing basements with legal egress, condo and apartment units, permits by trade.",
+ "answer": "Changing the layout of a North Reading house means deciding which walls can move, what the basement can become and which trades must pull permits. In a condominium or apartment building, the association joins that list. Structure and permits get sorted first; the full remodeling process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Apartments and condominiums in a town of houses",
+   "paragraphs": [
+    "North Reading has 1,040 housing units in buildings of five or more, according to the Census, against 90 in two-family houses and 53 in three- and four-unit buildings; those smaller multi-family types add up to just 2% of the stock. Another 39 homes are mobile homes. Multi-unit living here mostly means larger complexes, not old two- and three-deckers.",
+    "Remodeling inside one of those units is a different job from a house. Walls between units are usually fire-rated, ceilings may carry sprinkler lines, and plumbing stacks serve the neighbors above and below. The condominium documents typically say what an owner may change, and many associations want plans, a certificate of coverage from the contractor and set work hours before anything starts. Get that approval in writing before the building permit is filed."
+   ]
+  },
+  {
+   "heading": "Walls, beams and the open plan",
+   "paragraphs": [
+    "In a single-family house, the common request is to join kitchen, dining and living space. Whether a wall is bearing depends on what sits above it: ceiling joists that lap over it, a second-floor wall stacked on it, or a point load from the roof. When it is bearing, a beam (flush or dropped) replaces it, with posts carrying the load down to footings in the basement. That design comes from someone who has looked at the framing from below and above, and it is what the building permit reviews.",
+    "Open walls also expose old wiring and plumbing. Any new or moved circuit, drain or gas line is permitted separately by the licensed trade doing it."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "Turning basement space into a bedroom requires an emergency escape and rescue opening under IRC R310, typically a bigger window cut through the foundation with an areaway dug outside. Look for signs of water first, such as tide lines on the concrete, white mineral crust or a musty odor, and line the walls with rigid foam instead of fiberglass batts. The building office is listed on our [North Reading page](/service-areas/north-reading)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "A related project in Needham",
+  "text": "One structural job we have documented is a covered front porch added across a two-story colonial in Needham, about 22 miles south: excavation, a new concrete foundation and porch framing against a wall in Tyvek. It is an addition, not an interior remodel, so it does not show walls removed or a basement finished."
+ },
+ "faqs": [
+  {
+   "q": "Which of my walls carry load?",
+   "a": "Check what sits above each wall from the attic and what supports it from the basement, and whether a second-floor wall lines up over it. If it is unclear, an engineer decides before anything comes down."
+  },
+  {
+   "q": "Can we stay in the house while the work goes on?",
+   "a": "Usually, when the job is done in phases with dust walls and an exhaust fan keeping the work zone under negative pressure. Losing the kitchen or your only bathroom is what makes it hard."
+  },
+  {
+   "q": "Is lead a concern when we open walls?",
+   "a": "For a house built before 1978, partly demolishing painted walls or trim is regulated under the state lead rules, so the scope must include containment and cleanup."
+  }
+ ],
+ "sources": "US Census, 2020-2024 ACS (B25024); IRC R310; 780 CMR; 454 CMR 22.00.",
+ "derived": {}
+}

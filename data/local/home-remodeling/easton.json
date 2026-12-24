@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "easton",
+ "meta": "Home remodeling in Easton, MA: opening walls, beams and posts, a basement bedroom with an escape window, condos and manufactured homes.",
+ "answer": "Reworking the floor plan of an Easton house runs through three questions: which walls carry weight, whether the basement can become living space, and who besides the town must sign off in condos and factory-built homes. Those are the subjects here; the overall remodeling process is laid out on [the remodeling service page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking a wall out without losing the floor above",
+   "paragraphs": [
+    "Start by reading the framing. In a two-story colonial, a partition running down the middle of the first floor commonly supports upper joists lapping from each side; in a ranch, a central partition may pick up ceiling joists or part of the roof. Opening such a partition takes a beam calculated for the span and load, posts carried down to a footing or bearing wall beneath, and temporary shoring until the beam is in. Inspectional Services issues the building permit for that and will want framing drawings.",
+    "Partitions also carry wires, ducts, supply lines and plumbing vents. Each one gets rerouted by its own licensed trade under its own permit, and finding them with a small inspection hole before demolition day saves a stalled crew."
+   ]
+  },
+  {
+   "heading": "Turning a basement into rooms",
+   "paragraphs": [
+    "Water comes first. Look at the foundation walls and slab after a hard storm, and correct grading, downspouts or drainage before any stud goes up. Rigid foam glued to the concrete with framing inside it keeps warm room air off cold masonry, where it would condense. Any sleeping room below grade must have an emergency escape opening per IRC R310, which in practice means an egress window set in a well or an exterior door. The inspector will also look at headroom, smoke and CO alarms and how the room is heated."
+   ]
+  },
+  {
+   "heading": "Condominiums, apartment buildings and manufactured homes",
+   "paragraphs": [
+    "Easton has 1,346 homes inside buildings with five or more units and another 251 in three- or four-unit buildings, according to the Census. A condominium association normally owns the walls between units, the structure, the shared stacks and the exterior, so a plan that touches any of them needs the board's signature before the town sees an application. Walls between units may be rated fire separations that cannot be cut.",
+    "There are also 171 mobile or manufactured homes in town. They are built under a federal standard rather than the state building code, so any change to their frame, walls or systems should start with a conversation with the building official. For where that office sits, see [our Easton page](/service-areas/easton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which signs point to a bearing wall?",
+   "a": "Joists that stop on top of it or splice over it, a wall or beam directly below it in the basement, and a central position in the house. A framing check before opening it settles the question."
+  },
+  {
+   "q": "Will a standard basement window work for a bedroom?",
+   "a": "Usually not. Escape openings have a required clear size and a maximum sill height, and the small hopper units common in foundations fall short of both."
+  },
+  {
+   "q": "Is board approval needed for a condo kitchen move?",
+   "a": "If plumbing, walls between rooms or shared pipes are involved, expect so. The master deed and bylaws spell out what the unit owner controls."
+  }
+ ],
+ "sources": "Building types: Census ACS 2020-24 (B25024). Egress: IRC R310.",
+ "derived": {}
+}

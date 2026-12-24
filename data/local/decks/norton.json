@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "norton",
+ "meta": "Deck building in Norton, MA: footings under 127 frost nights a year, the ledger, wetland review and the permit. Free written estimate.",
+ "answer": "Waterfront Construction builds and rebuilds decks in Norton. The town's long freezing season, and the chance of a wetland behind any given lot, decide how a deck is anchored before any board choice comes up. Framing and decking options are on our [deck building page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and the footings",
+   "paragraphs": [
+    "NOAA's 1991 to 2020 normals put Norton at about 127 nights a year with frost, and the count ranged from 103 to 141 in the years measured. Each of those nights, water in the top layer of soil can freeze and expand. A post set on a shallow pad or a block on the lawn gets lifted a little every winter, and after a few seasons the deck slopes, the railing loosens and the stairs pull away from the frame.",
+    "Footings belong below the frost line, on undisturbed soil, sized for the load the post carries. Poured concrete in a tube form and helical piles screwed into the ground both do the job; helical piles cost more per post but avoid digging and can be installed close to a foundation or in a tight yard. The building inspector normally wants to see the holes before concrete goes in, so ask who schedules that visit.",
+    "Beams and joists should be sized for the span, not copied from the old deck. A deck that sags or bounces when someone walks across it usually has joists spanning too far or beams under-sized for the post spacing."
+   ]
+  },
+  {
+   "heading": "The ledger and the house",
+   "paragraphs": [
+    "Where a deck attaches to the house, the ledger board is fixed to the rim joist with through-bolts or structural screws, never just nails through the siding. The siding is removed along the ledger, a flashing is installed that laps over the top of the board and under the housewrap above, and spacers or a drainage gap keep wet wood from sitting tight against the wall.",
+    "If the rim cannot carry the load, for example on a house with a brick veneer or an overhang at that height, the deck can stand on its own beam and posts beside the house instead. That adds a row of footings and should appear as a choice on the estimate."
+   ]
+  },
+  {
+   "heading": "Permit and wetlands",
+   "paragraphs": [
+    "An attached deck requires a building permit in Massachusetts. When the work falls within 100 feet of a wetland, including a bordering pond, stream or marshy area, the Conservation Commission may need to review it first under the state wetlands rules, and that review can take longer than the permit itself. Start it early if water is near the yard. More about Norton's housing and rules is on our [Norton page](/service-areas/norton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "Our most complete deck record is a pool deck in Salem, NH, about 57 miles north of Norton: a pressure-treated frame, gray boards with a picture-frame border, white rails with black balusters and stairs on two sides. It sits around an above-ground pool, so it is freestanding in part and shows no house ledger."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated decking?",
+   "a": "Composite costs more up front and needs only washing. Treated boards cost less, but need a cleaning and a sealer on a regular cycle. Both sit on a treated frame."
+  },
+  {
+   "q": "Can the old frame stay under new boards?",
+   "a": "Only if the footings are below frost, the ledger is bolted and flashed, and the joists are sound. Probe them before deciding."
+  },
+  {
+   "q": "Does a ground-level deck need footings too?",
+   "a": "Yes. Even a low platform heaves in frost if its posts rest on the surface, and the gaps around a door sill open up."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 310 CMR 10.02; MA building code."
+}

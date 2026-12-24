@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "quincy",
+ "meta": "Home remodeling in Quincy, MA: condo and multi-family layouts, old framing behind removed walls, basement bedrooms and the permits involved.",
+ "answer": "Waterfront Construction reworks Quincy floor plans: walls moved or removed, basements finished, condo units rebuilt inside. The Census puts 19,464 of the city's homes in buildings with five units or more, where the condo documents and the neighbors on the other side of the wall set limits before any sketch. Whole-house scope in general is on the [remodeling service page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a condo",
+   "paragraphs": [
+    "In a large building, the walls around a unit, the floor structure and the pipes and ducts that serve other homes usually belong to the association. Read the master deed and rules before planning, then ask the manager in writing about hours, elevator use, debris removal and whether the board must approve plans. Changing hard floors in an upper unit may require a sound underlayment to protect the neighbors below.",
+    "Inside the unit, walls that are not structural and carry no shared pipes can often move. Changes to pipes, gas or wiring are filed by the licensed tradesperson doing them; the wall work goes on a separate building application."
+   ]
+  },
+  {
+   "heading": "Opening walls in older multi-families",
+   "paragraphs": [
+    "Two-families and triple-deckers from the early twentieth century often have balloon framing, with studs running from the foundation to the roof. When an interior wall comes out in a house like that, fire blocking at each floor is worth adding, and the bid should state who decides whether a wall is bearing and how the beam will be sized. In a building shared with another household, sound and fire separation between units also matter.",
+    "The newer end of the city's stock, about 9% built in the 2010s and 2% since 2020, is a different job: drywall, engineered joists and modern wiring, where the limits come from manufacturer rules for cutting joists, not from age."
+   ]
+  },
+  {
+   "heading": "Basements and the energy code",
+   "paragraphs": [
+    "Put a bedroom in a basement and IRC R310 calls for an escape route sized for an adult to climb through, either a big enough window or an exterior door. Check the floor for water first: a basement that gets damp in spring needs drainage before carpet or drywall.",
+    "Quincy works under the stretch energy code. If the remodel opens exterior walls or turns an unheated space into living area, ask how the code's insulation and air-sealing rules apply. The city takes building and trade permits online; our [Quincy page](/service-areas/quincy) has the details."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Will my association let me take down a wall?",
+   "a": "Possibly, when the wall sits wholly within the unit, holds nothing up and hides no common risers. Get the board's approval on paper and a city permit."
+  },
+  {
+   "q": "Can my basement count as a bedroom?",
+   "a": "Only with a proper escape opening, adequate ceiling height and a dry floor. Without them it can be a family room, not a bedroom."
+  },
+  {
+   "q": "Should I remodel both units of my two-family at once?",
+   "a": "Doing both together shares the cost of demolition and of opening the plumbing and electrical risers, but leaves both units out of use. Phasing keeps one rentable."
+  }
+ ],
+ "sources": "Census building types and year built; IRC R310; DOER adoption list."
+}

@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "easton",
+ "meta": "Easton, MA home improvement from our Northborough office, 33 miles away: the town's housing, two local historic districts and permits at 136 Elm Street.",
+ "answer": "Waterfront Construction takes on ten kinds of residential work in Easton, from new siding and windows to kitchens, baths, decks and additions. Our office is at 44 Bearfoot Road in Northborough, about 33 miles northwest of the town, and no Easton job of ours has been published yet; the nearest documented one is a kitchen in Mansfield.",
+ "sections": [
+  {
+   "heading": "The houses on record",
+   "paragraphs": [
+    "Census counts for 2020-2024 put Easton at 9,382 homes. Close to two in three (64%) are single-family houses, and owners live in 82% of the occupied ones. The median value the survey reports is $581,200, a figure that belongs in the planning of any large project: an addition or a full kitchen is judged against what the house is worth, and the written scope should make clear which parts add value and which are repairs.",
+    "The median construction year is 1979. Half the houses are older than that and half newer, which splits the town almost exactly on the year lead paint left the residential market. A contractor working here should expect to test for lead on one job and not need to on the next one down the street.",
+    "Under that modern middle lies a deep historic layer. The Massachusetts Historical Commission inventory lists 1,034 Easton buildings, the oldest dated to 1717 and 621 of them to the nineteenth century. The National Register names eight districts in town, among them Furnace Village, Bay Road, Borderland and the H. H. Richardson Historic District of North Easton."
+   ]
+  },
+  {
+   "heading": "Who issues permits, and the extra review in two districts",
+   "paragraphs": [
+    "Building permits are handled by Inspectional Services at Town Hall, 136 Elm Street, North Easton. The Inspector of Buildings there also acts as zone enforcement officer, so setbacks and the building application are answered at one desk. According to the town's permitting guide, applications are found and filed through Easton's online permitting system in its Building module; electrical, plumbing and mechanical work each take a separate permit, and a septic or other approval may have to come first.",
+    "Two parts of town carry a second gate. The Ames Local Historic District covers downtown North Easton Village, and the Hayward Pool Local Historic District follows Foundry Street and Morse Road in South Easton. For exterior work seen from a public way inside either one, the Easton Historical Commission issues a Certificate of Appropriateness before Inspectional Services will issue the permit. The guide says that review typically runs 14 to 30 days and asks for photos of the building plus the materials and measurements of the new work.",
+    "A separate rule reaches the whole town: knocking down all or most of any building over 75 years old goes to the same commission first, and a house it finds significant can be held for a 12-month delay."
+   ]
+  },
+  {
+   "heading": "One page per job",
+   "paragraphs": [
+    "Each Easton service page is built around the local fact that actually changes that kind of work. [Siding](/services/siding/easton) reads the decade mix of the houses against the rainfall; [window replacement](/services/window-replacement/easton) sorts glass by the fuel each home burns; [decks](/services/decks/easton) starts from the frost count and the Conservation Commission's wetland inquiry. [Exterior painting](/services/exterior-painting/easton) deals with the inventoried Victorian and Greek Revival wood, and [home additions](/services/home-additions/easton) with zoning, septic and the demolition review.",
+    "The rest follow the same pattern: [door installation](/services/door-installation/easton) for houses and attached units, [kitchen remodeling](/services/kitchen-remodeling/easton), [bathroom remodeling](/services/bathroom-remodeling/easton) for the older small baths, [home remodeling](/services/home-remodeling/easton) for layout changes and larger buildings, and [interior painting](/services/interior-painting/easton) in lived-in homes and rentals."
+   ]
+  },
+  {
+   "heading": "Distance and neighbors",
+   "paragraphs": [
+    "Easton is in Bristol County at roughly 119 feet above sea level, 33 miles southeast of our office as the crow flies. [Mansfield](/service-areas/mansfield) and [Norton](/service-areas/norton) are each 5 miles off, [Raynham](/service-areas/raynham) 6, Foxborough, Brockton, [Stoughton](/service-areas/stoughton) and [Sharon](/service-areas/sharon) about 7, and Bridgewater 8 miles to the east. Projects in those towns are on our list too."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The closest finished job",
+  "text": "Five miles west, in Mansfield, sits the nearest job in our published records: a remodeled kitchen. The photos are of the finished room, with white shaker doors, a dark veined island whose top wraps down its end, three glass pendants and gray backsplash tile. They prove nothing about Easton houses, and they skip the demolition, the wiring and plumbing and the permits. See the [project record](/projects/kitchen-remodel-mansfield-ma)."
+ },
+ "faqs": [
+  {
+   "q": "Is all of Easton under historic district rules?",
+   "a": "No. Only the Ames district in North Easton Village and the Hayward Pool district in South Easton need the commission's certificate for visible exterior work. The demolition review for buildings over 75 years old, though, applies anywhere in town."
+  },
+  {
+   "q": "How far away is your office?",
+   "a": "Northborough is about 33 miles northwest of Easton in a straight line. Road miles run longer, so site visits are planned ahead."
+  },
+  {
+   "q": "What comes with the estimate?",
+   "a": "A free written estimate with each part priced on its own line: materials, labor, permits and any licensed trade. That layout lets you hold it against another bid item by item."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25035); MHC MACRIS via MassGIS; Town of Easton permitting guide (Fall 2024), read 2026-12-24.",
+ "derived": {}
+}

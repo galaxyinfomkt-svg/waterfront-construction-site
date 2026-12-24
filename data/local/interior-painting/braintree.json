@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "braintree",
+ "meta": "Interior painting in Braintree, MA: plaster repair, lead-safe prep room by room in older homes, and work in occupied houses and rentals.",
+ "answer": "Waterfront Construction paints walls, ceilings and woodwork inside Braintree homes. The Census finds owners living in 78% of them and renters in the remaining 22%, so a paint job in town is often planned around a family that stays put, or squeezed into the gap between one lease and the next. Our general method is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster walls and old woodwork",
+   "paragraphs": [
+    "Many older rooms in Braintree are plaster over wood or gypsum lath rather than drywall. Before any roller touches a cracked ceiling, plaster that has let go of its lath should be pinned back with screws and plaster washers, then the cracks bridged with mesh tape and skimmed flat. That labor is hard to judge until furniture is out of the way, so ask whether the quote charges it per room or per hour.",
+    "Baseboards, casings and doors in an older house have often been coated in alkyd at some point. Water-based paint applied straight over alkyd tends to peel in sheets. The surface needs washing, a scuff sand to kill the gloss and a coat of bonding primer first. Rubbing a cotton ball wet with alcohol on an out-of-sight corner tells you which you have: water-based paint comes off on the cotton, alkyd stays put.",
+    "Ceilings deserve a separate line on the estimate. Old ceilings may carry calcimine or a textured finish that will not take new paint without its own primer, and stains from a past leak need a stain-blocking coat or they bleed through the finish."
+   ]
+  },
+  {
+   "heading": "The lead threshold inside each room",
+   "paragraphs": [
+    "Three quarters of the housing in town, 75%, predates 1980. For a home built before 1978, Massachusetts treats paid interior work as lead work as soon as more than 6 square feet of painted surface in a single room is disturbed. Scraping one window sash, sanding a door with its trim, or patching several cracked walls can cross that line faster than people expect.",
+    "Past that point the room gets plastic over the doorway and floor, dry sanding is kept to a minimum, and the clean-up finishes with a HEPA vacuum followed by a damp wipe of every surface. Ask the painter to walk you through that plan for each room and to say where children and pets should be while it is going on."
+   ]
+  },
+  {
+   "heading": "Painting around tenants or a family",
+   "paragraphs": [
+    "With people living in the house, the work usually goes one or two rooms at a time, so there is always somewhere to sleep and a working kitchen. Low-odor coatings help, though fresh paint still needs open windows or a fan while it cures.",
+    "A vacant apartment between tenants is the easy case: no furniture to protect, and containment goes up quickly. An owner refreshing a pre-1978 unit should still agree on the lead-safe steps before prices are set, and file the paperwork with the unit's records. Town offices and local rules are listed on our [Braintree page](/service-areas/braintree)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is a permit required to repaint inside?",
+   "a": "No. The Massachusetts building code does not require a permit for painting, inside or outside."
+  },
+  {
+   "q": "Which sheen should go where?",
+   "a": "A flat finish hides the waves in old plaster ceilings. Eggshell or satin on walls stands up to washing. Woodwork and doors usually take semi-gloss."
+  },
+  {
+   "q": "Do I need to empty the room?",
+   "a": "For ordinary work, furniture can be pushed to the center and covered. When lead-safe rules apply, the room is emptied or everything left in it is wrapped and sealed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "22": "100-78"
+ }
+}

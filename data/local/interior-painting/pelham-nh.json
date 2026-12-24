@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "pelham-nh",
+ "meta": "Interior painting in Pelham, NH: occupied homes and the 13% that are rented, drywall prep, and EPA lead limits per room in pre-1978 houses.",
+ "answer": "Inside Pelham, NH houses, Waterfront Construction's painters work on walls, ceilings and trim while families keep living there. Renters occupy 13% of the town's homes, and those jobs add a landlord, a tenant and a schedule to the plan. Primer, paint and sheen choices are explained on the [indoor painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting around people",
+   "paragraphs": [
+    "Census figures put renters in 13% of Pelham homes and owners in the rest. In both cases rooms are usually painted while the household lives there, so plan the order: one or two rooms at a time, furniture moved to the center and covered, beds and the kitchen back in service at the end of each day. In winter the windows stay shut, so ask for low-odor, low-VOC paint and a fan pulling air out of the room.",
+    "For a rental, the owner and tenant should agree in writing who empties closets, who lets the crew in, and what notice is given. A vacancy between leases makes the job far simpler."
+   ]
+  },
+  {
+   "heading": "What the walls are made of",
+   "paragraphs": [
+    "Most Pelham homes postdate 1960, so walls are mostly drywall. Typical repairs there are nail pops, cracked tape at corners and dents behind doors; each needs to be cut back, filled, sanded and spot-primed or it will flash through the new finish. The small group of older farmhouses may have plaster, which cracks differently and needs a bonding primer over patched areas.",
+    "Ceilings in kitchens and baths can carry grease or moisture stains that bleed through latex, so a shellac or oil-based stain sealer goes on first. Glossy trim needs a light sanding or a bonding primer before new paint will grip.",
+    "Trim and doors take the most wear. Factory-primed pine casings and hollow doors from recent decades often have a thin finish that chips at edges; a light scuff, a bonding primer and an enamel built for trim hold up far longer than wall paint used everywhere. Caulk the gaps where casing meets wall before the finish coat so the line reads clean."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "For pre-1978 houses, the federal EPA lead rule takes over once a room's prep disturbs over 6 square feet of old paint: that calls for a certified firm, rooms sealed off in plastic, sanding only with vacuum attachments, and a verified clean finish. Window sills and door jambs are common trouble spots. Town details live on our [Pelham page](/service-areas/pelham-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the family stay home during interior painting?",
+   "a": "Usually, when rooms are done one at a time with fresh air moving. Infants and pregnant household members should stay away from any lead work."
+  },
+  {
+   "q": "Flat or eggshell for walls?",
+   "a": "Flat finish masks ceiling imperfections; eggshell or satin wipes clean better in halls, kitchens and kids' rooms."
+  },
+  {
+   "q": "Who pays for painting in a rental?",
+   "a": "That is for the lease and the landlord to settle. The estimate can be written to whichever party orders the work."
+  }
+ ],
+ "sources": "Census ACS 2020-24, tenure (B25003); EPA RRP rule.",
+ "derived": {}
+}

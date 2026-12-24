@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "norton",
+ "meta": "Home remodeling in Norton, MA: removing walls, finishing a basement with a legal bedroom, and remodeling units in multi-family buildings. Free estimate.",
+ "answer": "Layout changes are the core of this service in Norton: knocking down a partition, turning a basement into finished rooms, or reworking a condo or a unit in a two-family. Waterfront Construction plans that work around the framing, the permitted trades and, in shared buildings, the board or owner that controls the structure. The service itself is described on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units in shared buildings",
+   "paragraphs": [
+    "The Census counts 845 Norton homes in complexes of five units or more, 206 in two-family houses and 129 in three- and four-unit buildings. In a condominium, the owner normally decides on interior finishes, while bearing walls, party walls and the main plumbing and electrical risers are common property. A plan that relocates a wall, a drain stack or a vent needs the board's approval first, and associations often limit work hours and ask for the contractor's papers in advance.",
+    "Noise and fire separation are the other limits. A wall between two units is usually rated for fire and sound, and cutting into it for an outlet or a pipe requires a fire-rated detail. Floors over a neighbor need an underlayment that meets the association's sound rules if hard flooring replaces carpet.",
+    "In a two-family house where the owner lives in one unit, a remodel of the other unit may also fall under rental rules. Ask whether the work affects the tenant's access, heat or water, and plan the schedule so the rented unit is never left without them."
+   ]
+  },
+  {
+   "heading": "Opening walls",
+   "paragraphs": [
+    "Changing a layout means knowing which walls carry load. A wall under the center of the joists above, or one that holds up a second-floor wall, is bearing; removing it takes a beam, posts down to footings and a building permit. A flush beam hidden in the ceiling costs more than a dropped beam, but it keeps the ceiling flat.",
+    "Inside any wall there may be wiring, a duct or a vent pipe. Opening a small inspection hole before the final design saves surprises. New or moved plumbing, gas and wiring each need a permit from a tradesperson licensed in Massachusetts."
+   ]
+  },
+  {
+   "heading": "A basement that becomes living space",
+   "paragraphs": [
+    "Finishing a basement starts with water. Check for efflorescence on the walls, a damp floor in spring and where the gutters discharge, and solve those first. Rigid foam glued to the concrete before the stud walls go up, keeps warm indoor air from condensing on cold masonry behind the drywall.",
+    "If a bedroom is planned down there, the code demands an emergency escape and rescue opening: a window or exterior door big enough to climb out of, usually with a dug well outside the window. Without it, the space cannot legally be listed as a bedroom. The town's housing figures are on our [Norton page](/service-areas/norton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is an engineer needed to remove a wall?",
+   "a": "For a bearing wall, someone has to size the beam, and the building department may want an engineer's letter or a calculation attached to the permit application."
+  },
+  {
+   "q": "What about a manufactured home?",
+   "a": "Interior finishes can be redone. Structural and some utility changes in a manufactured home follow separate rules, plus any park requirements."
+  },
+  {
+   "q": "Is it possible to split the work into stages?",
+   "a": "Yes, if every stage is permitted and inspected. Wires and pipes for future stages can be roughed in while the walls are open."
+  }
+ ],
+ "sources": "Census ACS 2020-24, table B25024; escape opening rule IRC R310 in 780 CMR; state trade permit rules."
+}

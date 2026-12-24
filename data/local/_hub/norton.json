@@ -1,0 +1,53 @@
+{
+ "service": "_hub",
+ "town": "norton",
+ "meta": "Home improvement in Norton, MA: what the Census and state inventory say about local homes, the Norton Center historic district, and free estimates.",
+ "answer": "Norton sits in Bristol County, about 34 miles southeast of our office at 44 Bearfoot Road in Northborough. Waterfront Construction, an owner-run company founded in 2017, takes on exterior and interior work on Norton homes, from cladding, windows, doors and decks to paint, kitchens, baths, additions and remodels, and prices each job in a written, itemized estimate that costs nothing.",
+ "sections": [
+  {
+   "heading": "What Norton's houses look like on paper",
+   "paragraphs": [
+    "The Census Bureau's latest five-year survey counts 6,791 homes in Norton. The middle year of construction is 1982, which tells you the town grew mostly in the last quarter of the twentieth century: the 1980s alone account for 19% of the stock and the 1990s for another 16%. Older housing is a minority but a real one, with 11% standing since before 1940.",
+    "Owners live in 84% of the occupied homes, and 69% of all homes are single-family houses. The rest is a mix that matters when planning work: 798 attached units such as townhouses, 335 homes in two- to four-unit buildings, 845 in buildings of five units or more, and 88 mobile homes. Where an association or a landlord is involved, someone other than the occupant usually has to approve exterior changes, so that conversation comes before any price.",
+    "The same survey puts the median home value at $501,400. Heating leans on utility gas, which warms 53% of occupied homes, while oil still heats 28%, a share large enough to shape decisions about windows, insulation and where the old tank or chimney sits when a room is rebuilt."
+   ]
+  },
+  {
+   "heading": "A center with a historic district",
+   "paragraphs": [
+    "The Massachusetts Historical Commission lists 292 Norton buildings in its inventory. Thirty-four of them are dated before 1800 and 202 to the nineteenth century, the oldest recorded in 1697. Greek Revival is the style recorded most often, followed by Victorian Eclectic and Federal.",
+    "Norton Center is protected twice. It is on the National Register, along with Old Bay Road, and it is also a local historic district created by a bylaw that Town Meeting adopted in 2018 under the state's historic districts law, chapter 40C. That bylaw set up a Historic District Commission with the powers chapter 40C gives it, which means exterior changes visible from a public way inside the district go to the commission before a builder starts. The National Register listing by itself does not add a review step for a private owner; the local district does. If your house is in the center, ask the commission which of your planned changes it reviews before you finalize materials."
+   ]
+  },
+  {
+   "heading": "Permits, and what we have not verified",
+   "paragraphs": [
+    "Norton's own website did not load when we checked it in December 2026, and the copies we found online disagree on the street number and phone line for Town Hall and say little about how permits are filed today. Rather than print details that might be wrong, this page leaves the building office's address out. Confirm the permit route with the town before a job is scheduled; each service page for Norton says which kinds of work need a permit under state rules.",
+    "The town sits at about 106 feet above sea level and receives roughly 51 inches of precipitation in an average year, according to the NOAA climate normals for 1991 to 2020. Each service page takes one of these facts and explains how it changes that particular job, so the pages do not repeat the same numbers."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our nearest published project",
+  "text": "We have no case study inside Norton yet. The closest is a kitchen in Mansfield, about 5 miles north, finished with white shaker cabinets, a dark veined island with a waterfall end, three glass pendants and a gray tile backsplash. The photos show the completed room only, not the work in progress."
+ },
+ "faqs": [
+  {
+   "q": "How far away is your office?",
+   "a": "Our base is 44 Bearfoot Road in Northborough, about 34 miles northwest of Norton in a straight line. Call (508) 816-2726, Monday through Saturday between 7am and 6pm."
+  },
+  {
+   "q": "Which towns around Norton do you also cover?",
+   "a": "Mansfield, Easton and Attleboro, each about 5 miles away, Raynham at about 6, and Taunton, North Attleborough and Foxborough at about 7. Plainville is roughly 8 miles west."
+  },
+  {
+   "q": "How do I look up your contractor registration?",
+   "a": "Search #196540 in the state's Home Improvement Contractor lookup. The registration belongs to Waterfront Construction, Inc. and is active through 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); MHC MACRIS via MassGIS; Norton historic district bylaw on eCode360, search copy read 2026-12-24; NOAA RCC-ACIS 1991-2020; USGS.",
+ "derived": {
+  "335": "206+129"
+ }
+}

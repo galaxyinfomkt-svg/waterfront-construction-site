@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "braintree",
+ "meta": "Kitchen remodeling in Braintree, MA: postwar galley layouts, gas and wiring, the trades and permits involved, and what walls of that era conceal.",
+ "answer": "Waterfront Construction remodels kitchens in Braintree, where more than a quarter of the homes were built in the 1940s and 1950s. Kitchens of that generation were laid out tight and closed, and wired for a refrigerator, a range and a toaster, not the appliance list a household runs today. The overall kitchen process is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar layouts and what sits behind them",
+   "paragraphs": [
+    "Census estimates place 10% of Braintree's housing in the 1940s and 18% in the 1950s. Capes and ranches of those years tended to put the kitchen along one or two outside walls, with doorways at both ends and the dining room on the far side of a partition. A plan that takes down that partition starts with one question: does it hold up joists or rafters? If it does, a beam and posts carrying down to the foundation replace it.",
+    "Open the plaster in a house of this age and several things can turn up: cloth-covered wiring, ungrounded outlets sharing a circuit with the next room, threaded steel water pipe, iron drain lines. None of them has to derail the job, but the quote should say how each will be handled, with an allowance or a unit price, instead of leaving the line empty."
+   ]
+  },
+  {
+   "heading": "Which trade files which permit",
+   "paragraphs": [
+    "Gas heats 51% of Braintree homes, and National Grid runs the gas service in town. Relocating a range, running a line to a cooktop in an island or capping a dead line is a job for a Massachusetts-licensed gas fitter, who files that trade's own permit.",
+    "Added circuits, for a wall oven, an induction cooktop or lights under the upper cabinets, come under a licensed electrician's permit, and a sink that changes place goes through a licensed plumber. Swapping cabinets, tops and flooring without touching walls needs no building permit at all. Removing or relocating a wall does, and if that wall is structural the beam has to be sized by calculation.",
+    "Ask for each trade on its own line, with its permit named, so the quote shows plainly that nothing has been left out."
+   ]
+  },
+  {
+   "heading": "Cooking while the kitchen is gone",
+   "paragraphs": [
+    "No room is missed more during a remodel. Set up a utility sink, a microwave and the coffee maker in another room before demolition, and ask how the crew will seal the doorway and protect the floors on the way in and out. Local permit details are on our [Braintree page](/service-areas/braintree)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "In Mansfield, 16 miles southwest, we photographed a completed kitchen: white Shaker doors, an island in dark stone whose top turns down to the floor at one end, three glass pendant lamps and gray backsplash tile. What the photos cover is the finished room; the framing and wiring behind it are not shown."
+ },
+ "faqs": [
+  {
+   "q": "Could the sink go in the island?",
+   "a": "Often, provided the drain and vent can be run beneath the floor, which is much easier with a basement or crawlspace underneath. A licensed plumber files for the change."
+  },
+  {
+   "q": "Will my electrical service be big enough?",
+   "a": "That depends on the panel and the new appliances. Have an electrician run a load calculation before you settle on an induction range or a second oven."
+  },
+  {
+   "q": "What do I need to know before asking for prices?",
+   "a": "Where things go, which walls if any come out, and the appliance list. Those three set most of the cost; colors and finishes can wait."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MassGIS utility provider layers; Massachusetts plumbing, gas and electrical permit rules."
+}

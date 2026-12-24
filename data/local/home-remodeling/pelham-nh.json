@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "pelham-nh",
+ "meta": "Home remodeling in Pelham, NH: opening walls, finishing basements with escape openings, and condo rules for the 268 homes in larger buildings.",
+ "answer": "Waterfront Construction handles whole-house and layout remodels in Pelham, NH, from opening a wall to finishing a basement. Most of the work is on single-family homes, but 268 of the town's homes sit in buildings of five or more units, where an association has its own say. Our [home remodeling page](/services/home-remodeling) explains how a remodel is scoped.",
+ "sections": [
+  {
+   "heading": "Opening up a floor plan",
+   "paragraphs": [
+    "Removing a wall starts with finding out what it carries. A wall running perpendicular to the floor joists above, or one sitting on a beam in the basement, is often bearing; ductwork, wiring and plumbing inside it have to be rerouted. The replacement is a beam, flush in the ceiling or dropped below it, with posts carrying the load down to footings that can take it. The estimate should name the beam size and who designed it.",
+    "Heating runs often live in the walls being removed. Ask how baseboard loops or duct runs will be rerouted and who does that work, since it is easy to leave out of a remodeling bid.",
+    "Floors tell their own story once a wall comes out. The two rooms may have been finished at different heights or in different materials, and a strip of bare subfloor remains where the wall stood. Decide early whether the new floor runs continuously through both spaces; that choice affects transitions, door clearances and the order in which trades work."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "A finished basement needs a plan for moisture first: check for water at the walls after heavy rain, and use rigid foam against the concrete rather than fiberglass, which holds damp. A basement bedroom needs an emergency escape opening under the residential code's R310 rule, which usually means cutting the foundation for an egress window and well. Smoke and carbon monoxide alarms follow the new rooms."
+   ]
+  },
+  {
+   "heading": "Condos and two-family buildings",
+   "paragraphs": [
+    "The Census counts 268 homes in buildings of five or more units in Pelham and 174 in two-unit buildings. In a condo, the association usually controls anything that touches common walls, floors or plumbing stacks, and may set work hours and paperwork it expects from contractors; get its approval in writing before ordering materials. In a two-family, a remodel that touches the wall or floor between units must keep the fire separation between them intact.",
+    "Pelham's application asks for plans no larger than 11 x 17 inches, signed by the owner, with separate electrical and plumbing permits. Office details are on our [Pelham page](/service-areas/pelham-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I tell if a wall is load-bearing?",
+   "a": "Look at the joists above and what sits under the wall below. When in doubt, have the framing checked before any demolition."
+  },
+  {
+   "q": "Can a basement bedroom use a small window?",
+   "a": "Not under R310. It needs an escape opening large enough to climb through, with a window well if it sits below grade."
+  },
+  {
+   "q": "Does my condo association have to approve a remodel?",
+   "a": "Check the bylaws. Work on shared structure or plumbing nearly always needs approval first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; Pelham permit form (cached copy, Dec. 2026).",
+ "derived": {}
+}

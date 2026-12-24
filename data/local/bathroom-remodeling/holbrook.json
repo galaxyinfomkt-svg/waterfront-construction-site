@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "holbrook",
+ "meta": "Holbrook, MA bath remodels: tight 1950s bathrooms, aging cast-iron and galvanized lines, a sealed layer behind the tile, and fan ducts run outside.",
+ "answer": "In a postwar Holbrook house, the bathroom is often a single compact room: tub across the end wall, toilet and lavatory beside it. Waterfront Construction remodels bathrooms like that, and most of what decides whether the new room lasts is hidden: the waste line, the vent and the membrane behind the tile. Fixture and finish options are explained in [our bathroom guide](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Planning a very small room",
+   "paragraphs": [
+    "Since 62% of Holbrook homes went up before 1960, a bath from that era is often narrow, wedged between two bedrooms with every fixture on one wall. Shifting a toilet even a hand's width can send its drain through joists never meant to be cut.",
+    "Start the design from the fixed points. Leaving the toilet on its current flange and the bathing area on its current wet wall avoids tearing up the floor and weakening the framing. A zero-threshold shower is appealing, but over wood joists it requires recessing the floor framing or raising the rest of the room, a decision to make before choosing any tile.",
+    "When the room simply feels cramped, try a floating vanity, a pocket door and a recessed niche between studs before thinking about moving walls."
+   ]
+  },
+  {
+   "heading": "Old pipe under the floor",
+   "paragraphs": [
+    "Bathrooms of that vintage often drain into a cast-iron stack and draw from galvanized supply. The iron itself can outlive several remodels, but at the tub and toilet connections it is prone to cracking or closing up with scale, while galvanized line chokes from inside and pressure fades.",
+    "With the floor opened, have the plumber camera or visually inspect the waste line, and list galvanized replacement as its own price. Any relocated drain is filed by a Massachusetts-licensed plumber under a plumbing permit; a moved partition adds a building permit. Holbrook's filing route is on [the Holbrook overview](/service-areas/holbrook)."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout and tile shed water but let moisture through. The real barrier is a continuous sheet or liquid membrane on the shower walls and floor, pitched toward the drain, with corners, seams and the valve penetration sealed. Bath fans have to discharge to open air rather than an attic, and each outlet in the room requires ground-fault protection."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "What our bath photos cover",
+  "text": "Our bathroom file collects pictures from several jobs in Massachusetts, towns unnamed. They show walk-in tile showers, a pair of corner neo-angle enclosures, a tub with a single swinging glass panel, and glass without metal frames throughout. These are completed rooms; the membranes and drain work underneath were not photographed."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub become a shower stall?",
+   "a": "Usually, since the drain already sits on that wall. Ask how the new shower pan and its membrane will be built."
+  },
+  {
+   "q": "Is new tile alone a permit job?",
+   "a": "Retiling needs no building permit. Relocating a drain or a partition does."
+  },
+  {
+   "q": "How should the bath fan be chosen?",
+   "a": "Match its airflow to the room size and duct it outside by the shortest route. A humidity-sensing switch keeps it running until the steam clears."
+  }
+ ],
+ "sources": "US Census Bureau five-year survey ending 2024, Holbrook (B25034); state plumbing and wiring rules; 780 CMR.",
+ "derived": {}
+}

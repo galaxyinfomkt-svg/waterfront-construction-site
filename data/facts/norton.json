@@ -277,6 +277,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "historicDistrictRule": "Norton Historic District Bylaw, adopted at the May 14, 2018 Annual Town Meeting (Article 20) under M.G.L. c.40C: it creates the Norton Center Historic District, bounded as described in the April 1975 final report of the Norton Historic District Study Committee, and a Historic District Commission of seven members and two alternates appointed by the Board of Selectmen, with the powers of a c.40C commission. Its list of excluded features (paint colour, storm windows and so on) was not read.",
+  "historicSource": "https://ecode360.com/28321064 ; https://ecode360.com/28320502 (ecode360 refused automated reading on 2026-12-24; read through the search-engine copy)",
+  "notConfirmed": "Building Department address and how permits are filed: nortonma.org refused connections on 2026-12-24; search copies disagree on the Town Hall number (70 or 72 East Main Street) and phone, and an older notice mentions an online permitting system without naming it; not used. Exclusions in the historic district bylaw; terms of the demolition delay chapter cross-referenced as Ch. 39; local wetland bylaw; sewer or septic share of homes.",
+  "checked": "2026-12-24"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -288,6 +294,7 @@
   "9",
   "10",
   "11",
+  "12",
   "14",
   "16",
   "19",
@@ -295,9 +302,11 @@
   "21",
   "22",
   "23",
+  "24",
   "28",
   "33",
   "34",
+  "39",
   "40",
   "46",
   "49",
@@ -306,6 +315,8 @@
   "53",
   "57",
   "69",
+  "70",
+  "72",
   "82",
   "84",
   "88",
@@ -319,15 +330,19 @@
   "206",
   "292",
   "336",
+  "360",
   "655",
   "798",
   "845",
   "1697",
   "1866",
+  "1975",
   "1982",
   "1991",
+  "2018",
   "2020",
   "2024",
+  "2026",
   "3507",
   "4712",
   "6650",
@@ -337,6 +352,8 @@
   "25034",
   "25035",
   "25040",
-  "501400"
+  "501400",
+  "28320502",
+  "28321064"
  ]
 }

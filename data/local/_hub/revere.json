@@ -1,0 +1,56 @@
+{
+ "service": "_hub",
+ "town": "revere",
+ "meta": "Home projects in Revere, MA: what the Census and the state inventory say about its houses, where the city takes permits, and a free written estimate.",
+ "answer": "Waterfront Construction takes home projects in Revere, a Suffolk County city about 33 miles east of our office at 44 Bearfoot Road in Northborough. The ten kinds of work we price here run from siding, windows and doors to kitchens, baths, additions and painting, and each estimate is written out line by line at no charge.",
+ "sections": [
+  {
+   "heading": "Revere's housing, by the numbers",
+   "paragraphs": [
+    "The Census counts 24,139 homes in Revere. Only a quarter of them, 25%, are single-family houses, and renters occupy 54% of the occupied units against 46% for owners. That split matters before anything is priced. A job in a rented unit has a tenant living around it, and a building with more than one owner raises a simple question that is worth settling on day one: who has to agree to the work, and who signs.",
+    "The typical home in the city dates from 1965, and the median value the Census reports is $597,400. The stock is not all postwar, though: 26% of the homes went up before 1940, and those older frames, chimneys and plaster walls behave differently from a 1980s condo when they are opened. Each service page for Revere picks up the part of this record that changes that particular job.",
+    "The centre of the city sits about 14 feet above sea level. Low ground is a reason to look at grading, sill height and where roof water lands on any exterior project, so an estimate for a door, a deck or new siding should say how water is kept away from the wood at the bottom of the wall."
+   ]
+  },
+  {
+   "heading": "Permits go to the Building Division on Broadway",
+   "paragraphs": [
+    "Revere is a city, so permits come from its Inspectional Services Department rather than a town office. The Building Division works out of the basement of the American Legion Building at 249R Broadway, phone 781-286-8196, Monday to Thursday from 8:15am to 5pm and Friday until 12:15pm. Applications are taken online only, through the city's e-permitting portal, and the permit has to be issued and posted at the site before work starts.",
+    "The division's own page draws a few lines that help when planning a project. Painting, wallpaper and carpet are treated as cosmetic and need no permit, while most other interior work does. A deck or a pool needs one. Changes such as an added bedroom, a deck or a fence may also call for a plan sent to the Site Plan Review Committee, which the city says does not by itself mean a zoning variance."
+   ]
+  },
+  {
+   "heading": "Historic listings, but no local district",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 662 Revere buildings, the oldest dated 1690. Four National Register districts lie in the city: Revere Beach Boulevard, Revere Beach Parkway, the Revere Beach Reservation Historic District and Winthrop Parkway. The state data shows no local historic district under M.G.L. c.40C here, which is the kind of district that reviews exterior changes on private houses. Owners whose lot touches one of those listed districts can still ask the Building Division whether any review applies before ordering materials."
+   ]
+  },
+  {
+   "heading": "What a Revere estimate should cover",
+   "paragraphs": [
+    "Owner-occupied buildings of one to four units fall under the Massachusetts home improvement contractor law, M.G.L. c.142A; our registration number is #196540. On any house built before 1978, the paperwork should also say how painted surfaces will be handled under the state lead rules, because the age figures above put a large part of the city on the wrong side of that date. Ask that the estimate name who files the building permit online, which licensed trades pull their own plumbing, gas or electrical permits, and how a tenant or a second owner will be kept informed while the work is open."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our nearest documented work",
+  "text": "No Revere job is on our projects page yet. The closest case study with photos is the two-story addition and exterior remodel in Lynnfield, about 9 miles north: ZIP System sheathing, black windows including three arched-top units, a front porch and white siding. It shows how we record a job from framing to finish; it tells you nothing specific about a Revere house."
+ },
+ "faqs": [
+  {
+   "q": "How far is Revere from your office?",
+   "a": "About 33 miles in a straight line, from our base in Northborough east to the centre of Revere."
+  },
+  {
+   "q": "Which nearby places do you also work in?",
+   "a": "Chelsea and Everett, each about 2 miles away, Winthrop and Malden at about 3, and Saugus, Boston and Melrose at about 4. Somerville is about 5 miles west."
+  },
+  {
+   "q": "Can I walk a permit application in to the Building Division?",
+   "a": "The city says permits handled by Building Department staff are applied for online only, through its e-permitting portal. Questions can go to the division by phone at 781-286-8196."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25034, B25035); MHC MACRIS via MassGIS; USGS elevation; Revere Building Division page, read 2026-12-24.",
+ "derived": {}
+}

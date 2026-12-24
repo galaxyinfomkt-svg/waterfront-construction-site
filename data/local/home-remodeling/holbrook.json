@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "holbrook",
+ "meta": "Holbrook, MA remodeling: taking down walls in capes and ranches, turning a basement into bedrooms with egress, and layout work in multi-unit houses.",
+ "answer": "For Holbrook owners who want a different floor plan rather than a bigger house, Waterfront Construction reworks what is already there: partitions removed, rooms reassigned, a basement made livable. Age of the frame and of the mechanical systems decides how far that can go. The complete remodeling scope is set out in [our remodeling overview](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "From a row of small rooms to one open space",
+   "paragraphs": [
+    "Postwar capes and ranches were laid out as compact, separate rooms off a short hall. Merging kitchen, dining and living areas is the most frequent goal, and it is the change where the frame needs the closest look. A partition that carries ceiling or roof load can only go once a replacement beam, its posts and a path for the load down to the basement footings are designed.",
+    "Two beam options exist. One recessed flush into the ceiling looks tidier but usually means opening joists from the floor above; a dropped beam below the ceiling line is quicker and less costly. A good proposal says which is assumed and includes temporary shoring while the wall comes out."
+   ]
+  },
+  {
+   "heading": "Living space below grade",
+   "paragraphs": [
+    "A full cellar under a modest footprint is often the least expensive area to finish. Moisture is the first test: white mineral bloom on block walls, tide marks where slab meets wall, or a musty odor mean drainage or a sealed wall system before any studs go up.",
+    "Any sleeping room down there needs an emergency escape and rescue opening meeting residential code section R310, typically an enlarged window with an excavated well or a door out to grade. Ducts, girders and a boiler or oil tank in the same space all push the layout around. Wall changes are permit work, and new wiring, piping or gas goes through licensed trades; filing in town is outlined on [the Holbrook overview](/service-areas/holbrook)."
+   ]
+  },
+  {
+   "heading": "Houses with more than one unit",
+   "paragraphs": [
+    "Most of Holbrook is single-family, though Census tables record 127 homes in two-unit buildings, 76 in three- or four-unit buildings and 351 in buildings of five or more. Reworking one apartment of a two- or three-decker affects party walls, the common stair and sometimes a shared meter or boiler.",
+    "Fire-rated separation between dwellings, sound control through the floors and a second way out all have to survive the new plan. In a condominium, the master deed and bylaws can restrict changes, so read them first. With neighbors living next door, schedule loud work and access with them in mind."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which walls in a cape or ranch usually carry load?",
+   "a": "Walls under the ridge or mid-span of the joists often do. Look at what rests on the wall above and below, then have it confirmed before demolition."
+  },
+  {
+   "q": "Can the family stay in the house during the work?",
+   "a": "Usually, when the job is phased and dust barriers go up. Losing the kitchen or only bath for a stretch is the hardest part to plan."
+  },
+  {
+   "q": "Does tearing out old plaster bring lead rules into play?",
+   "a": "Yes, in a home from before 1978. Partly demolishing painted surfaces is covered by the Massachusetts lead-safe regulations, so containment belongs in the scope."
+  }
+ ],
+ "sources": "US Census Bureau five-year survey ending 2024, Holbrook (B25024); IRC R310; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

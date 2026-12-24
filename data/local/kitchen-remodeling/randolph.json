@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "randolph",
+ "meta": "Kitchen remodeling in Randolph, MA: 1950s and 1960s kitchens, what their walls hide, gas and electric work by licensed trades, and permits.",
+ "answer": "More than a third of Randolph's homes were built in the 1950s or 1960s, and a kitchen from those years was laid out for a smaller household and a lighter electrical load. Waterfront Construction plans Randolph kitchens around what the walls and service panel can carry, and how a kitchen job runs from demolition to backsplash is covered under [kitchen remodels](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The postwar kitchen and its limits",
+   "paragraphs": [
+    "In the Census decade table, 17% of Randolph homes date from the 1950s and 19% from the 1960s. Kitchens of that era were often galley or U-shaped rooms closed off from the dining room, with one or two small-appliance circuits, a range on its own line and little else. Modern counters call for several dedicated circuits and GFCI protection, and a dishwasher, disposal, microwave drawer and induction range each add load.",
+    "Ask the electrician to look at the panel at the first visit. If the service is too small for the new kitchen, the upgrade has to be coordinated with National Grid, which supplies electricity in Randolph, and that lead time can set the schedule more than the cabinets do.",
+    "Behind the plaster or early drywall of a house this age, expect galvanized or early copper supply lines, cast iron drain stacks and ungrounded wiring in some outlets. The estimate should say what happens when they turn up, so an allowance exists before the walls are opened."
+   ]
+  },
+  {
+   "heading": "Opening the wall to the dining room",
+   "paragraphs": [
+    "Opening the kitchen to the dining room reshapes the job more than any finish choice. On a single-story ranch or the upper floor of a raised ranch, that partition frequently holds up the ceiling joists, so it gives way to an engineered beam, posts carried to solid bearing, and a permit. A wall that runs parallel to the joists is usually a partition and can go with less structure, but it may hold a plumbing vent or a heating run that has to be rerouted.",
+    "Cabinets, counters, flooring and finishes alone need no building permit. Moving the sink or a gas line does, pulled by a Massachusetts-licensed plumber or gas fitter, and new circuits need an electrician's permit. Randolph's Building Department handles all three; its address is on our [Randolph page](/service-areas/randolph)."
+   ]
+  },
+  {
+   "heading": "Gas, induction and ventilation",
+   "paragraphs": [
+    "Most Randolph homes already have utility gas from Eversource, so a gas range is an easy fit. Owners moving to induction should plan a dedicated heavy-duty circuit and can cap the gas line at the wall. Either way, a range hood should be ducted to the outside, sized to the cooktop, with makeup air considered for large hoods in a tight house.",
+    "Ask for the layout to be drawn with clearances: aisles wide enough for two cooks, the dishwasher door clear of the corner cabinet, and the refrigerator door able to swing fully open."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished nearby",
+  "text": "Mansfield, some 13 miles southwest, is where our kitchen pictures were taken: shaker doors in white, an island in dark veined material that runs down to the floor at each end, a row of three glass pendants, and gray tile on the wall. The camera caught the room after the work, so none of the circuits or pipes behind it appear."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cabinets and just change the counters?",
+   "a": "If the boxes are sound and level, yes. Stone counters are heavy, so the cabinets need to be checked for sag first."
+  },
+  {
+   "q": "Will moving my sink to an island need a permit?",
+   "a": "Yes. The drain and vent work needs a plumbing permit, and an island sink needs a venting method the plumber will choose."
+  },
+  {
+   "q": "Is an open kitchen possible in a raised ranch?",
+   "a": "Often, with a beam in place of the bearing wall. An engineer or a span table sizes it before the permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; 780 CMR; MA plumbing and electrical permit rules.",
+ "derived": {}
+}

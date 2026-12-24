@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "north-reading",
+ "meta": "Bathroom remodeling in North Reading, MA: small 1950s baths, moving drains, exhaust fans that vent outside, waterproofing, rental units.",
+ "answer": "Remodeling a bathroom in North Reading is mostly a matter of water: where it drains, where the steam goes and what stops it behind the tile. Drains, venting and waterproofing need settling before tile and fixtures are picked; the general process is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths in the oldest postwar houses",
+   "paragraphs": [
+    "About 15% of North Reading's present-day homes date from the 1950s, per the Census. In the capes and ranches of that decade the bath was often one tight room: tub tucked against the end wall, a pedestal or wall-hung sink, a window above the tub where shower water hits the sill. Lift the floor and there may be cast-iron drain pipe, galvanized supply, a thick mortar bed under the first tile and, near the toilet flange, planks that have been wet for years.",
+    "Keeping or losing the tub is the call that shapes everything else in a space that size. A low-threshold shower can usually take the same footprint, yet its drain has to fall between joists, not on top of one. Before settling on a linear drain or sliding the toilet over, find out which way the joists run; a look from the basement answers it."
+   ]
+  },
+  {
+   "heading": "Membranes, fans and permits",
+   "paragraphs": [
+    "Ceramic tile sheds water but grout lines absorb it, so the protection lives in the layer behind. A shower wall should get a sheet membrane or a roll-on waterproofing coat over cement board or foam panels, running higher than the showerhead and tied into the pan or the sloped mortar base. Recessed shelves and built-in seats leak most often; they belong inside the same waterproof skin, built at the same time.",
+    "Steam has to leave the house: the fan duct ends at an exterior wall or roof cap, never loose in the attic, and the fan is matched to the room's volume. Each outlet in a bathroom must be GFCI protected. A relocated toilet, vanity or shower drain is plumbing, permitted through a licensed plumber; a moved wall brings a building permit; swapping tile on existing walls requires neither. Where the town's building office sits is on our [North Reading page](/service-areas/north-reading)."
+   ]
+  },
+  {
+   "heading": "Rented units and condominiums",
+   "paragraphs": [
+    "Tenants live in 16% of the town's homes. Work in a rented unit or a condo has to respect the unit below, plumbing stacks shared with neighbors and association rules on quiet hours and when the water may be shut off. Settle who owns the shared drain lines and whether the board must approve the plans before a start date is set."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers from our bathroom projects",
+  "text": "Our bathroom gallery is drawn from several Massachusetts remodels without naming the towns, so none of it can be tied to North Reading. It shows tiled showers with no tub, two corner enclosures with angled glass fronts, a tub-shower closed by a hinged panel, and frameless glass in each. Only finished surfaces appear; nothing behind the tile was photographed."
+ },
+ "faqs": [
+  {
+   "q": "We want the tub out and a walk-in shower in. Will it fit?",
+   "a": "In most cases the shower fits where the tub was. The drain gets larger and may move, which means a plumbing permit and a look at the framing underneath."
+  },
+  {
+   "q": "Is the window enough ventilation?",
+   "a": "No. Windows stay shut much of the winter, so a fan ducted to the outside is what actually removes moisture. The window can stay for daylight."
+  },
+  {
+   "q": "Can radiant heat go under the new tile?",
+   "a": "Yes, and the floor is never more open than during a remodel. Electric mats need their own circuit and a thermostat, so plan them with the electrician."
+  }
+ ],
+ "sources": "US Census, 2020-2024 ACS (B25034, B25003); 248 CMR; NEC 210.8.",
+ "derived": {}
+}

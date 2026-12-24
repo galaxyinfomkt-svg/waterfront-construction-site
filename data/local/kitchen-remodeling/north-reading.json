@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "north-reading",
+ "meta": "Kitchen remodeling in North Reading, MA: 1970s-1990s kitchens, layout limits, gas and electrical permits, what hides behind the cabinets.",
+ "answer": "A kitchen remodel in North Reading usually means reworking a room laid out in the 1970s, 1980s or 1990s, where the cabinets come out easily and the surprises are in the wiring, venting and subfloor. The trades and permits deserve planning alongside the layout; the steps of a full remodel are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The age of the room you are starting from",
+   "paragraphs": [
+    "Half of North Reading's homes were built before 1975, the median year in the Census tables, and the 1980s and 1990s each added another 13% of today's stock. Kitchens from that span have a few habits in common: a room closed off from a separate dining room, boxed soffits above the wall cabinets, a hood that only filters and blows air back into the room, and fewer small-appliance circuits than current code requires.",
+    "Each of those changes the plan. A soffit may hide only air, or it may carry ductwork or a plumbing vent that has to be rerouted before cabinets can go to the ceiling. Recirculating hoods often sit on an interior wall with no clear path outdoors, so a vented hood can mean a duct through a joist bay or the roof. Taking down the wall to the dining room is the most common request, and the first question is whether it carries ceiling joists or a second floor; that answer comes from the attic or basement, not from knocking on the drywall."
+   ]
+  },
+  {
+   "heading": "Gas, power and the permits behind them",
+   "paragraphs": [
+    "Gas heats 2,944 homes in town by the Census count, and plenty of those kitchens cook on gas as well. Sliding a gas range onto a new island is gas-fitting work under its own permit, filed by a gas fitter licensed in Massachusetts; a sink that moves calls for a licensed plumber the same way. Added circuits for counters, the dishwasher and the microwave are an electrician's job on an electrical permit.",
+    "Cabinets, countertops and floors swapped in the same footprint need no building permit. Taking out or altering a wall does. The office that receives those applications is on our [North Reading page](/service-areas/north-reading).",
+    "A pre-1978 kitchen with painted cabinets or trim can also trigger the state lead rules during demolition; that should be checked before the first cabinet comes off."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our Mansfield kitchen",
+  "text": "The kitchen we have documented is in Mansfield, about 38 miles south: white shaker-style cabinets, an island in a dark veined stone wrapped down both ends, three glass pendants and gray tile behind the counters. Only the finished room was photographed; demolition, rough wiring and the earlier layout are not part of the record."
+ },
+ "faqs": [
+  {
+   "q": "Is a cabinet-and-counter swap a smaller project?",
+   "a": "Much smaller: no building permit and no plumbing moved. It is still worth replacing old shutoff valves and adding circuits while the walls are bare, if the panel has capacity."
+  },
+  {
+   "q": "Will an island fit in my kitchen?",
+   "a": "Measure the clearances first; every side you work from needs an open aisle. A sink or cooktop in the island also needs a drain, venting and power brought up through the floor."
+  },
+  {
+   "q": "How should the quote be broken down?",
+   "a": "Demolition, structural work if any, rough-in by each trade, cabinetry, countertops, finishes, and an allowance for conditions found once the old cabinets are off."
+  }
+ ],
+ "sources": "US Census, 2020-2024 ACS (B25035, B25034, B25040); 780 CMR; 454 CMR 22.00.",
+ "derived": {}
+}

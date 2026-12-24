@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "pelham-nh",
+ "meta": "Exterior painting in Pelham, NH: 41% of homes predate 1980, so lead-safe prep matters on older trim, and a short painting season.",
+ "answer": "Of Pelham, NH's homes, 41% went up ahead of 1980, and the older ones may still hide lead beneath later coats when Waterfront Construction preps them for paint. On those houses, how the old paint is removed matters more than the brand going on. Prep steps and coatings are detailed on the [outside painting service page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Older trim and the lead rule",
+   "paragraphs": [
+    "Residential lead paint was outlawed in 1978, so a house from those years can have it in the bottom layers of clapboard, trim and porch railings. Under the federal EPA lead rule, scraping or sanding more than 20 square feet of painted exterior on a pre-1978 house requires a certified firm, ground covering, no open-flame burning or high-speed sanding without a shroud and vacuum, and a cleanup check. Ask to see the firm's EPA paperwork and how sheeting stays put on a windy day.",
+    "Newer homes still need careful prep. Factory-primed trim from the last few decades often fails where the boards were cut and never sealed, so the ends of corner boards and the bottoms of casings deserve a close look."
+   ]
+  },
+  {
+   "heading": "A shorter season than it looks",
+   "paragraphs": [
+    "NOAA's normals count about 31 days a year in Pelham when the temperature never rises above freezing. Spring and fall add many more nights that drop below the minimum on the paint can. Check the label: most exterior latex needs surface and air above a set temperature while it cures, and dew on a cool evening can leave a soft, streaky film. Late-day work on north walls is where that goes wrong.",
+    "The order of work is wash, let dry, scrape, sand edges, spot-prime bare wood, caulk joints that move, then two finish coats. A clear estimate names the coat count, the primer for raw wood, and whether decayed trim gets new stock or filler.",
+    "Sun and water decide where paint fails first. South walls chalk and fade sooner, while the shaded north side and the band just above grade stay damp and grow mildew; those areas want a mildewcide wash and a longer drying day before primer. Window sills and the tops of horizontal trim hold standing water, so check them with an awl for soft wood before deciding to paint over."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "We found no Pelham rule on exterior paint color in the town pages we read, and painting is not structural work. For anything that changes the building, the office listed on our [Pelham page](/service-areas/pelham-nh) is the place to ask."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can old paint be tested for lead?",
+   "a": "A certified renovator or inspector can test it. If the house dates from before 1978, plan as if it does until a test says otherwise."
+  },
+  {
+   "q": "Can I paint vinyl siding?",
+   "a": "It can, using a vinyl-safe formula in a shade within the manufacturer's limits, since dark tones can make panels buckle in sunlight."
+  },
+  {
+   "q": "Should old caulk come out first?",
+   "a": "Cracked or loose caulk should be cut out. New sealant over old failing caulk lets go within a season or two."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built (B25034); NOAA normals; EPA RRP rule.",
+ "derived": {}
+}

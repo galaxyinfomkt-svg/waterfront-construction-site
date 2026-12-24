@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "easton",
+ "meta": "Interior painting in Easton, MA: plaster and drywall repair, the per-room lead limit in older homes, primers and sheens, and painting around tenants.",
+ "answer": "Half of Easton's housing, 51% by the Census decade count, went up before 1980, so many interior repaints start with a question about lead before a brush comes out. What follows covers that rule, the repair work that decides how walls look afterward, and painting in rooms people are living in; paint products and finishes are on [our interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "When the lead rule reaches inside",
+   "paragraphs": [
+    "Because the Census reports age by decade, 51% built before 1980 is as close as the data gets to the 1978 line. In any home older than 1978, layers under today's color may contain lead. Massachusetts treats paid work that disturbs over 6 square feet of painted surface in a single room as regulated renovation (454 CMR 22.00), and that includes scraping a peeling ceiling, sanding window stools or cutting out a cracked section of plaster.",
+    "The working routine then changes: sheeting on floors and over doorways, wet scraping instead of power sanding, HEPA vacuums and a cleaning check at the end. Testing a few surfaces at the estimate visit shows whether any of that applies before the price is set."
+   ]
+  },
+  {
+   "heading": "Repairs that show through paint",
+   "paragraphs": [
+    "Paint exaggerates what is under it. A crack in old plaster should be opened in a V, taped with mesh and filled in coats, since caulk alone splits again with the first winter. Plaster pulling off its lath can be pinned back with plaster washers or cut out and patched. On drywall, popped nails are driven back and screwed beside, then spotted.",
+    "Glossy trim gets washed and dulled with sandpaper, then a bonding primer, because latex laid over old oil enamel peels in sheets. Water rings and smoke stains need a stain-blocking primer or they bleed back through two topcoats. Flat paint hides flaws on ceilings, matte or eggshell suits most walls, and satin or semi-gloss stands up to scrubbing on doors, trim and baths."
+   ]
+  },
+  {
+   "heading": "Working around the people who live there",
+   "paragraphs": [
+    "Renters occupy about 18% of Easton's lived-in homes. Whether the occupant is a tenant or the owner, the work goes better one room at a time: furniture pulled to the center and wrapped, a clear way out of the house, and the room usable again by evening when the schedule allows. Low-odor, low-VOC products make that easier with children or pets in the house. A landlord should know the lead rule applies to the work in pre-1978 units no matter who signs the lease. Other town details are on [our Easton page](/service-areas/easton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is a permit needed to paint inside?",
+   "a": "No. Painting falls outside the permit requirements of the Massachusetts building code."
+  },
+  {
+   "q": "Can I paint over wallpaper?",
+   "a": "It is possible, but seams and loose spots telegraph through. Stripping the paper and sealing the wall with a primer gives a cleaner finish."
+  },
+  {
+   "q": "How do I find out whether there is lead in the walls?",
+   "a": "Have it tested before any scraping. A licensed lead inspector or a lab sample gives a firmer answer than a hardware-store swab."
+  }
+ ],
+ "sources": "Year built and tenure: Census ACS 2020-24 (B25034, B25003). Lead: 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "easton",
+ "meta": "Home additions in Easton, MA: zoning and nonconforming older lots, septic review for a new bedroom, the ADU rule and the demolition review.",
+ "answer": "Adding space in Easton usually depends on zoning first, then septic and sometimes the Historical Commission if part of an old house is removed. This page covers those steps and how to make new space match an older house; the general approach to additions is on [our home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning and older lots",
+   "paragraphs": [
+    "An addition needs a building permit and has to meet the town's zoning setbacks, height and lot coverage. In Easton the Inspector of Buildings is also the zone enforcement officer, so the zoning answer and the permit come from one office. The town's permitting guide notes that buildings put up before Easton adopted zoning are often nonconforming. Expanding one of those can call for a finding or a special permit from the Zoning Board of Appeals before the building permit, so check the plot plan against the bylaw early.",
+    "A state change in effect from February 2, 2025 lets an owner in a single-family zone build one accessory dwelling unit as of right, capped at 900 square feet or half the floor area of the existing house if that is less. For a garage apartment or a backyard cottage, the questions become setbacks and design, not a town vote."
+   ]
+  },
+  {
+   "heading": "Bedroom count and the septic system",
+   "paragraphs": [
+    "Where waste goes to a private septic tank and leach field, Title 5 sizes the system by bedrooms, so an extra bedroom goes before the Board of Health (310 CMR 15.000). A bigger kitchen or family room does not usually change the count, but a den with a door and closet can be treated as one. Pull the system's permitted bedroom number from the health department file before any design work."
+   ]
+  },
+  {
+   "heading": "Taking part of an old house down",
+   "paragraphs": [
+    "Easton's Historical Commission reviews complete or substantial demolition of any building over 75 years old, and the Building Department holds the demolition application until that review happens. An addition that replaces an old ell or rear wing can fall under that rule; a significant building can be delayed for 12 months. The guide gives a usual review time of 14 to 30 days.",
+    "Matching an older house means matching roof pitch, eave depth, siding exposure and window proportions, and stepping the new roofline down or back so the join reads cleanly. Contact details for the office are on [our Easton page](/service-areas/easton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "Our Needham record, 19 miles north, is a porch built across the front of a two-story colonial. The pictures follow excavation beside the house, the poured foundation, and posts and rafters going up against walls wrapped in Tyvek. It documents early-stage porch construction rather than a heated room, and nothing in it was built in Easton."
+ },
+ "faqs": [
+  {
+   "q": "Are stamped drawings required?",
+   "a": "The permit set has to show structure and code compliance. Whether a registered professional must stamp it depends on the scope, so raise it with Inspectional Services at the planning stage."
+  },
+  {
+   "q": "May the ADU be leased to a tenant?",
+   "a": "Under the state change it is allowed as of right in single-family zones. Short-term rental limits are set locally, so ask the town."
+  },
+  {
+   "q": "Will the addition need its own heat?",
+   "a": "Extending the existing system works if it has spare capacity. A ductless heat pump is a common choice when it does not."
+  }
+ ],
+ "sources": "Town of Easton permitting guide, Fall 2024; Title 5, 310 CMR 15.000; Massachusetts ADU rule.",
+ "derived": {}
+}

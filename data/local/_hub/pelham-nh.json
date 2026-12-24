@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "pelham-nh",
+ "meta": "Pelham, NH home projects: the Census on its 5,092 homes, oil and propane heat, frost at the town center, the Village Green permit desk.",
+ "answer": "Pelham, NH is on our map, roughly 33 miles northeast of the Northborough shop and pressed right up against the Massachusetts border. All ten of our services reach it, from cladding and windows to kitchens, baths and additions, and every one starts with a free estimate written out item by item. Construction in Pelham follows New Hampshire's building codes plus a local zoning ordinance, which means the Massachusetts regulations described elsewhere on this site stop at the state line.",
+ "sections": [
+  {
+   "heading": "Pelham's houses by the numbers",
+   "paragraphs": [
+    "Census survey data (ACS) tally 5,092 homes in Pelham. Detached houses account for 4,276 of them, so one-family houses make up 84% of everything standing; another 313 are attached houses and 268 sit in buildings of five or more units. Owners occupy 87% of homes and renters the remaining 13%, In plain terms, a job here usually means one detached house, one family deciding.",
+    "Pelham is a young town by New England standards. Its median house dates from 1987. Just 5% of homes predate 1940, and the two decades that followed added only 9% more. Construction picked up in the 1960s (13%) and 1970s (14%), held steady through the 1980s (13%), dipped to 11% in the 1990s and then peaked, with the 2000s contributing 18% and the 2010s another 14%. Two neighbors may stand four decades apart, framed with different sheathing, wired to different rules and fitted with different window sizes, so a sound estimate starts inside the particular house.",
+    "The Census puts the median home value at $552,600. At that price point, a bid worth signing spells out each material, how much of it, and what happens if rot or tired wiring appears once things are opened, so competing proposals can be held up against each other item for item."
+   ]
+  },
+  {
+   "heading": "Fuel, frost and weather",
+   "paragraphs": [
+    "Utility gas reaches very few Pelham homes: 168 of 4,971 occupied units. Fuel oil heats 2,215 of them and bottled propane 1,835, with 492 on electricity and 89 burning wood. With heat arriving by truck, drafts around sashes, door slabs and rim joists get paid for at every tank fill; the window page explains what that means for glass.",
+    "Elevation at the town center is about 149 feet. Federal climate normals for 1991-2020, read at that spot, average 146 nights per year reaching 32 degrees or colder (anywhere from 130 to 163), 31 days when the thermometer stays below freezing all day, and 46 inches of rain and melted snow. Every trade page picks the one figure that changes its own work."
+   ]
+  },
+  {
+   "heading": "Where permits are filed",
+   "paragraphs": [
+    "Building permits go through the Pelham Planning Department at 6 Village Green, Pelham, NH 03076, which houses the building and plumbing inspector and the electrical inspector; the office number is (603) 635-7811. Pelham's website would not load for us directly, so these details come from cached search-engine copies of its pages. The application form must be signed by the property owner and include a plot plan of the proposed work, with construction drawings no larger than 11 x 17 inches. Electrical and plumbing work are permitted separately from the building permit.",
+    "The town's Building Services page states that Pelham has worked under the 2021 International Building Code since February 25, 2025. Two local requirements touch everyday projects and are explained where they bite: the wetland buffer, on the deck and addition pages, and the energy code form filed with an addition. Office hours and fees were not in the copies we could read, so call before driving over."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Closest documented job",
+  "text": "Nothing in Pelham itself is in our published record yet. Seven miles northeast, in Salem, NH, we built a pressure-treated deck that encircles an above-ground swimming pool; gray boards are edged with a contrasting border and the white rails carry black balusters. That record covers decking only. Siding, windows, kitchens and our other trades appear on Massachusetts projects, each labeled with its true location, in [our projects](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "What other towns near Pelham are on your list?",
+   "a": "Windham is about 5 miles north, Hudson about 6 west, Salem 7 northeast, Nashua 8 west and Londonderry 9 north. Across the state line we also work in Methuen, Lawrence and Chelmsford."
+  },
+  {
+   "q": "Who signs the Pelham building permit application?",
+   "a": "The town's form calls for the property owner's signature, along with a plot plan showing where the work goes."
+  },
+  {
+   "q": "Do I need separate permits for the electrician and plumber?",
+   "a": "Yes. Pelham's application says electrical and plumbing work are not covered by the building permit and are filed on their own."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034/35, B25003, B25024, B25040); NOAA normals; Pelham Planning Dept. forms and Building Services page (cached copy, Dec. 2026).",
+ "derived": {}
+}

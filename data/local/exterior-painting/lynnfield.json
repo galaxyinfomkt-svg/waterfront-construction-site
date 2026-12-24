@@ -1,0 +1,40 @@
+{
+ "service": "exterior-painting",
+ "town": "lynnfield",
+ "meta": "Exterior painting in Lynnfield, MA: prep for Colonial Revival, Queen Anne and Federal trim, lead rules on older paint, and no district color review.",
+ "answer": "Painting the outside of a Lynnfield house is mostly preparation, and on the town's older Colonial Revival, Queen Anne and Federal homes the trim takes more of that time than the walls. Color is the owner's call here, because MACRIS lists no c.40C district in town. Coatings and the prep sequence in general are on the [service page for exterior painting](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old trim, many coats",
+   "paragraphs": [
+    "About 13% of Lynnfield's homes date from before 1940, according to the Census. The Massachusetts Historical Commission's inventory for the town records 60 Colonial Revival buildings, 22 Queen Anne and 16 Federal. Each style brings its own paint problems.",
+    "On a Federal house the trim is flat and crisp, but the clapboards are old-growth wood carrying a century or two of paint layers. Where those layers have built up thick, they crack across the grain and lift in sheets; spot scraping only finds the next loose edge. Queen Anne work is the reverse: spindles, turned posts on the porch, brackets and patterned shingles in the gables, with a great deal of surface packed into a small area and every edge a place for paint to fail. Colonial Revival trim sits between the two, with cornices, dentils and pilasters that hold water at their tops.",
+    "On all three, the long-lasting work happens before primer: scrape until the edge holds, feather it with sanding, replace or epoxy the soft spots on sills and the bottoms of corner boards, and prime bare wood before the dew falls. An oil-based or bonding primer is the usual choice over old oil paint, with acrylic finish coats on top. Caulk goes into joints that move, never into the gaps under clapboard laps, which need to breathe."
+   ]
+  },
+  {
+   "heading": "Lead and the paperwork",
+   "paragraphs": [
+    "Treat any paint on a pre-1978 house as leaded until a test says otherwise. On the outside, Massachusetts draws the line at 20 square feet of disturbed paint in total; past it, lead-safe practices are required, and a full repaint of any of these houses passes that mark early. The estimate should state how scrapings are contained on the ground, how dust is kept out of open windows, and how debris leaves the site.",
+    "No building permit is required to paint. Where a c.40C district exists, its commission may rule on color; Lynnfield has none on record, and the Meetinghouse Common area is a National Register listing, which is a different thing. More about the town sits on our [Lynnfield page](/service-areas/lynnfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How many coats does an old house need?",
+   "a": "Primer wherever wood is bare or repaired, then a pair of topcoats over everything. Each should be its own line in the estimate so bids can be compared."
+  },
+  {
+   "q": "Is it better to strip the old paint completely?",
+   "a": "Only where it has failed down to the wood. Stripping a whole lead-painted house is slow and tightly controlled, and paint that still grips the wood is a fine foundation after washing and sanding."
+  },
+  {
+   "q": "What months work for painting outside?",
+   "a": "Roughly May into October, on days inside the temperature range printed on the can, once morning dew has dried off the siding."
+  }
+ ],
+ "sources": "Age: Census B25034. Styles: Massachusetts Historical Commission. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

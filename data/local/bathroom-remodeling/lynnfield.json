@@ -1,0 +1,45 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "lynnfield",
+ "meta": "Bathroom remodeling in Lynnfield, MA: small postwar baths, cast-iron drains, waterproofing behind tile and venting the fan outdoors. Free estimate.",
+ "answer": "A bathroom in one of Lynnfield's postwar houses was laid out tight around a tub on an outside wall, and redoing it means sorting through the patches of three generations. Waterfront Construction has photographed several finished showers with frameless glass, linked below. Tile systems, fixtures and layouts get their own walk-through on [our bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms from the 1940s and 1950s",
+   "paragraphs": [
+    "By the Census count, 43% of Lynnfield homes were built before 1960, with 8% from the 1940s and 22% from the 1950s. Baths of that vintage were planned small: one window, a recessed tub and tile floated on a heavy mud base.",
+    "That mud base weighs a lot, and the floor framing below it was often notched by plumbers over the decades. Once the old tile is broken out, check the joists beneath the bathtub and around the toilet flange before anything new goes down. Sistering a cut joist now costs far less than a cracked tile floor later.",
+    "The drains are the other unknown. The original soil stack is usually iron and the smaller lines galvanized steel, and either may be thin, rusted or half closed. With the framing exposed, swapping the reachable runs costs little compared with a leak behind new tile; joining plastic to an older iron stack calls for proper transition couplings."
+   ]
+  },
+  {
+   "heading": "Keeping the framing dry",
+   "paragraphs": [
+    "Green board and tile alone do not keep a shower dry. A modern wet area gets a cement board or foam board backer with a waterproofing membrane rolled or glued over it, carried down into the base of a curbed or curbless shower, with every screw hole and corner sealed. Ask the contractor to describe that layer, and to flood-test the base before any tile is set.",
+    "Moisture has to leave the room too. State code sends the fan's duct all the way outdoors; humid air dumped in an attic or at a soffit grows mold on the roof boards. On a Cape that usually means a run up through the roof or out a gable end. Every outlet in a bathroom also needs GFCI protection.",
+    "Swapping tile over the same layout is permit-free. Relocating a drain, whether for the toilet, shower or sink, brings in a licensed plumber and a plumbing permit; shifting a partition brings in a building permit. For what we know about local offices, see the [Lynnfield page](/service-areas/lynnfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo files",
+  "text": "The photos come from several of our Massachusetts bathrooms: walk-in showers lined in tile, a pair of corner units with angled glass, and a tub with one hinged glass screen, all without metal frames. Which towns they came from is not listed, so none can be called a Lynnfield bath."
+ },
+ "faqs": [
+  {
+   "q": "Is the old iron tub worth saving?",
+   "a": "Often. A sound one can be reglazed and left where it sits while the surrounding walls are rebuilt; have the drain and overflow looked at first."
+  },
+  {
+   "q": "Can a cramped bath take a curbless shower?",
+   "a": "Frequently, once the tub comes out. Getting a flush entry may mean recessing the joists or raising the rest of the floor, and the written scope should spell out which."
+  },
+  {
+   "q": "Does lead matter when a bath is gutted?",
+   "a": "In a house older than 1978, yes: demolition easily disturbs over 6 square feet of painted wall or trim, the state's per-room trigger for lead-safe work."
+  }
+ ],
+ "sources": "Census table B25034; plumbing code 248 CMR; electrical code 527 CMR 12.00; lead, 454 CMR 22.00.",
+ "derived": {}
+}

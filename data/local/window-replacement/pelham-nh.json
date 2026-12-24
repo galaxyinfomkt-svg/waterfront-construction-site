@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "pelham-nh",
+ "meta": "Window replacement in Pelham, NH: oil and propane heat 82% of homes, so glass and air sealing pay off. Two ways to set the new unit, and the EPA lead rule.",
+ "answer": "In Pelham, NH, 82% of occupied homes burn fuel oil or delivered propane, and that shapes what Waterfront Construction recommends when windows are replaced there. Fuel paid for per gallon makes the glass package and the seal at each opening count for more than sash style. A side-by-side of the two install methods sits on the [windows service page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heat delivered by truck",
+   "paragraphs": [
+    "Census heating counts for Pelham's 4,971 occupied homes: 2,215 on fuel oil (45%), 1,835 on bottled propane (37%), 492 on electricity (10%) and only 168 on utility gas. Very few households have piped fuel at all; most watch the price on a delivery ticket.",
+    "For a house heated that way, start with air. A drafty frame, or an open joint where the unit meets the framing, wastes more heat than the gap between two glass grades, so the quote should say how that joint gets sealed (minimal-expansion window foam, or a foam rod with sealant) and how the outside is flashed. Then compare glass by its NFRC label: U-factor for heat loss, solar heat gain coefficient for sun. Low-E with argon fill is the usual baseline; triple glazing earns its cost on the cold-facing sides of a house and wherever baseboard electric heat is used."
+   ]
+  },
+  {
+   "heading": "Two ways to set the new unit",
+   "paragraphs": [
+    "A pocket unit slips inside the old frame, leaving casing and siding untouched. It suits a frame that is square, dry and sound, at the cost of a little glass. Tearing out to the studs instead strips the opening bare, which lets the installer pan-flash the sill, tape the unit to the wrap and insulate the gap properly. Rot at the sill, a racked frame, or new siding already planned all argue for the tear-out.",
+    "Vinyl or clad units from recent decades can fog between the panes. Fogging means the seal between panes has failed; replacing the sash or glass alone is sometimes possible, and a bid can price that next to a full unit."
+   ]
+  },
+  {
+   "heading": "Lead and permits",
+   "paragraphs": [
+    "In a pre-1978 home, pulling out a painted window counts as renovation under the federal EPA lead rule, whatever the size of the job, so the firm needs EPA certification, plastic containment and a verified cleanup. The town pages we could read are silent on whether replacement windows need a building permit; ask the office shown on our [Pelham page](/service-areas/pelham-nh). And the 25C tax credit stopped covering windows installed after December 31, 2025."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window units in our photo record",
+  "text": "On a Lynnfield, MA project, about 19 miles southeast, we photographed black units, including a trio with rounded heads, going into a new addition and into the freshly wrapped upper story of the original house. The pictures show completed installs. A pocket-style replacement and a pre-1978 home are not part of that record."
+ },
+ "faqs": [
+  {
+   "q": "Is triple glazing worth it in Pelham?",
+   "a": "On cold-facing walls of a house heated with oil, propane or electric baseboard it can be. Ask for both glass packages priced on the same quote."
+  },
+  {
+   "q": "Can I replace only the fogged glass?",
+   "a": "Often the sash or sealed unit can be ordered alone if the frame is sound. A bid can compare that against a new unit."
+  },
+  {
+   "q": "Why do my windows drip on cold mornings?",
+   "a": "Moist indoor air meets cold glass. Better glass raises the surface temperature, but running exhaust fans longer attacks the source."
+  }
+ ],
+ "sources": "Census ACS 2020-24, heating fuel (B25040); EPA lead renovation (RRP) rule; IRS 25C.",
+ "derived": {
+  "82": "45+37"
+ }
+}

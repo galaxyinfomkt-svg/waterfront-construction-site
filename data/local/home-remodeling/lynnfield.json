@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "lynnfield",
+ "meta": "Home remodeling in Lynnfield, MA: opening walls, finding the load path, basement rooms with egress, and work inside condo and multi-unit buildings.",
+ "answer": "A layout change in a Lynnfield home starts with one question: which walls carry the house. The town's stock runs from colonial-era frames to buildings finished in the last decade, and each hides its loads differently. Waterfront Construction itemizes the structural, trade and finish work in separate lines; the general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Removing or moving a wall needs a building permit in Massachusetts. Before that, someone has to trace the load. In a ranch or Cape, a center wall usually carries the ceiling joists, and opening it means a beam, flush or dropped, with posts that run continuously to the foundation. In a two-story colonial the bearing line on the first floor often stacks under the one above, so a new opening downstairs may need support for both floors.",
+    "The beam is only half the job. Each post needs a footing that can take the concentrated load; on a slab or an old basement floor that often means cutting the concrete and pouring a pad. Ask whether the price includes an engineer's letter for the beam and whether the footings are counted.",
+    "Opening a wall also exposes whatever runs through it: ducts, a plumbing vent, wiring. Moving those is trade work with its own permits, pulled by licensed plumbers, gas fitters and electricians."
+   ]
+  },
+  {
+   "heading": "Basements and newer construction",
+   "paragraphs": [
+    "Finishing a basement is the usual way to add living space without an addition. A new bedroom there must have an emergency escape opening under IRC R310, which in most foundations means cutting a larger window and digging an areaway outside. Moisture comes first: fix grading and gutters, and look for efflorescence on the walls before framing over them.",
+    "About 10% of Lynnfield homes date from the 2010s, according to the Census. Remodels in houses that young are different. Engineered joists and trusses cannot be cut or notched freely, so moving a wall or a drain in such a house needs the manufacturer's layout or an engineer's approval."
+   ]
+  },
+  {
+   "heading": "Condominiums and multi-unit buildings",
+   "paragraphs": [
+    "Lynnfield is mostly detached houses, but the Census also counts 458 homes in buildings of five or more units, plus 87 in two-family houses and 72 in buildings of three or four. Inside those, the owner's freedom ends at shared structure. Bearing walls, the floor between units, fire separations and common plumbing stacks usually belong to the association or need its consent, and many associations restrict work hours, noise and how materials come through shared halls.",
+    "In a two-family house the owner holds the whole building, but the wall and floor between the units still have to keep their fire and sound separation after any change. Town details are on our [Lynnfield page](/service-areas/lynnfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Look in the basement and attic: a wall sitting on a beam or girder below, or under joists that break or overlap above it, is usually bearing. An engineer settles doubtful cases."
+  },
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often, if the work is phased so one bathroom and the kitchen stay usable. Dust walls and negative air keep the rest of the house livable."
+  },
+  {
+   "q": "Do I need the condo board's approval?",
+   "a": "For anything touching structure, shared pipes or the exterior, almost always. Get their written approval before the permit is filed."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024, B25034); 780 CMR; IRC R310.",
+ "derived": {}
+}

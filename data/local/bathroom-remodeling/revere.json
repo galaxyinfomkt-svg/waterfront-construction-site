@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "revere",
+ "meta": "Bathroom remodeling in Revere, MA: small 1960s and 1970s baths, drains over the unit below, venting, waterproofing and rented units. Free estimate.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Revere, a city where renters outnumber owners and many baths sit directly above someone else's ceiling. A leak here is a neighbor's problem too, so drains and waterproofing get the most attention. What a full bath project includes is on our [bath remodel page](/services/bathroom-remodeling); local details are on the [Revere page](/service-areas/revere).",
+ "sections": [
+  {
+   "heading": "Small baths from the 1960s and 1970s",
+   "paragraphs": [
+    "The Census puts 11% of Revere's homes in the 1960s and 10% in the 1970s. Baths from those years tend to be tight rooms with a steel tub, wall tile set in a mortar bed or glued to plain drywall, and a window in the shower wall. Breaking out a thick mortar bed is slow, heavy labor and belongs on its own line. Tile glued to drywall usually hides soft, wet board behind it, so the estimate should assume the wall is replaced, not reused.",
+    "A window inside the shower is a weak point. It can be replaced with a vinyl unit and flashed into the waterproofing, made smaller and higher, or closed in; ask which one the estimate assumes."
+   ]
+  },
+  {
+   "heading": "Drains, venting and the floor below",
+   "paragraphs": [
+    "Renters occupy 54% of Revere's homes, and in a two- or three-unit building the bath on one floor is stacked over the bath on the next. Before the new floor goes down, the drain should be tested with water standing in it, and the shower pan flood-tested for a day where a pan is built on site. Relocating a toilet, shower or sink drain is licensed-plumber work with its own permit, and in a stacked building the common waste pipe sets the limit on how far anything can travel.",
+    "Steam needs a way out: duct the fan through a wall or roof cap to open air, never into an attic space, and put every outlet in the room on ground-fault protection. Behind the tile, a waterproof membrane, rolled on as a liquid or laid in sheets, should wrap the curb and tie into the drain flange so the studs stay dry."
+   ]
+  },
+  {
+   "heading": "Working in an occupied building",
+   "paragraphs": [
+    "If the bath is the only one in the unit, plan where the household washes while it is out of use. Ask for the water shut-off times for the building in writing so other units are warned. In a pre-1978 home, cutting into painted walls, trim or a window can pass the lead-safe thresholds for a room. New tile on its own is permit-free; shifting a wall is not, and Revere wants that filing online."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have finished",
+  "text": "The bath gallery on our site collects finished Massachusetts rooms: curbless and curbed tile showers, a pair of corner neo-angle enclosures, and a tub with one swinging glass panel. Their towns were never published, so none is offered as a Revere job, and nothing in those pictures shows the plumbing below the tile."
+ },
+ "faqs": [
+  {
+   "q": "Could my tub be swapped for a shower?",
+   "a": "Usually within the tub's own footprint. Shifting the drain toward the middle, or to a long trench drain, is plumbing that the plumber permits."
+  },
+  {
+   "q": "Who files the permits for a bathroom in Revere?",
+   "a": "The licensed plumber and electrician file their own trade permits; a building permit is filed online with the city only when walls or structure change."
+  },
+  {
+   "q": "How do I keep the bath below safe from a leak?",
+   "a": "Ask for a flood test of the shower pan and a test of the new drain lines before tile and flooring cover them."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 248 CMR; Revere Building Division page, read 2026-12-24.",
+ "derived": {}
+}

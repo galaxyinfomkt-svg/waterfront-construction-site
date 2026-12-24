@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "easton",
+ "meta": "Exterior painting in Easton, MA: prep for Victorian, Queen Anne and Greek Revival wood, the lead threshold outside and historic district questions.",
+ "answer": "Easton's state inventory is heavy on ornamented nineteenth-century wood: 139 Victorian Eclectic buildings, 78 Queen Anne and 55 Greek Revival among those recorded. Painting that kind of house is mostly preparation, and on anything older than 1978 the lead rule shapes how it is done. Coatings and the general process are on [our exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the inventory says about the wood",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's records for Easton list, by style, 139 Victorian Eclectic, 78 Queen Anne, 64 Colonial Revival, 55 Greek Revival, 49 Cape and 43 Federal buildings, with 32 dated before 1800. Those houses carry brackets, turned porch posts, shingled gables, wide corner boards and deep cornices. Every piece of that trim has end grain and joints where paint fails first.",
+    "Old-growth clapboard on a house like this often holds paint well where it is sound. The trouble spots are south and west walls that bake, sills and porch floors that catch water, and places where many coats have built up so thick they crack across the joints. A good scope names those areas and says what gets scraped, what gets stripped to bare wood and what gets replaced with matching profiles."
+   ]
+  },
+  {
+   "heading": "Prep, primer and weather",
+   "paragraphs": [
+    "The order matters more than the brand: wash, let dry, scrape loose paint, sand edges smooth, fix or replace rotten wood, prime bare spots the same day, caulk only the joints meant to be closed, then two finish coats. Laps under clapboards are left open so the wall can breathe.",
+    "Coatings need temperature to cure. With about 23 days a year that stay below freezing all day, the outdoor painting season here is spring to mid-fall, and the last coats should go on early enough in the day that dew does not land on wet paint."
+   ]
+  },
+  {
+   "heading": "Lead and the districts",
+   "paragraphs": [
+    "On a house built before 1978, disturbing more than 20 square feet of painted surface outside makes the job lead-regulated renovation under state rules: plastic on the ground, no open-flame burning or dry power sanding, and a set cleanup. Painting itself needs no building permit.",
+    "For homes inside the Ames or Hayward Pool districts, the town's guide requires the Historical Commission's certificate for visible exterior changes. It does not say whether a new paint color counts, so ask the commission before choosing; how to reach the office is on [the Easton page](/service-areas/easton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the whole house be stripped to bare wood?",
+   "a": "Rarely. Full stripping is slow, raises lead exposure and is only needed where the paint film has failed across the board. Sound, well-bonded paint is a good base."
+  },
+  {
+   "q": "Can a house built before 1978 be painted without lead work?",
+   "a": "Only if the painted area disturbed outside stays at or below 20 square feet. Most full repaints go past that."
+  },
+  {
+   "q": "How do you match missing trim on an old house?",
+   "a": "A mill can copy a sample piece. Bring the profile to the estimate so the replacement is priced, not guessed."
+  }
+ ],
+ "sources": "Styles and dates: MHC MACRIS via MassGIS. Freezing days: NOAA RCC-ACIS, PRISM, 1991-2020. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

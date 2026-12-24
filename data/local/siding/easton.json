@@ -1,0 +1,51 @@
+{
+ "service": "siding",
+ "town": "easton",
+ "meta": "Re-siding in Easton, MA: what pre-war, 1970s and 1980s walls hide, about 52 inches of yearly precipitation, and how water should leave the wall.",
+ "answer": "Siding in Easton goes onto two very different kinds of wall: pre-war houses framed with board sheathing, and the large group from the 1970s and 1980s that makes up 42% of the town. Below is what each one tends to reveal when the old cladding comes off, and how the local precipitation shapes the layers underneath; general material choices are on [our siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Three generations of walls",
+   "paragraphs": [
+    "The Census decade table for Easton reads like a profile of what a siding crew will open. Some 16% of homes predate 1940. The 1940s through 1960s add only small shares (1%, 7% and 8%). Then building takes off: 20% of homes date from the 1970s and 22% from the 1980s, followed by 11% in the 1990s and 7% in each of the two decades after.",
+    "Those groups come apart differently. A house from before the war is generally sheathed in boards, may still have original wood clapboard under a later skin of vinyl or aluminum, and was framed long before anyone spoke of a drainage plane. One built in the 1970s or 1980s more likely has plywood or early OSB panels, and some went up with felt or nothing at all between sheathing and cladding. A written bid should state how many layers come off, and what happens to the price if soft sheathing shows up below windows or along the sills."
+   ]
+  },
+  {
+   "heading": "Water before looks",
+   "paragraphs": [
+    "NOAA normals for 1991-2020 put the town centre at about 52 inches of precipitation a year. With that much rain and melt reaching the walls, the layers behind the siding matter more than the face. The checklist is short: a water-resistive barrier lapped like shingles so every seam sheds downward, flashing tape folded into window and door heads, kick-out flashing wherever a roof edge dies into a wall, and a starter course that lets water out at the bottom.",
+    "Material changes the details. Fiber cement should stop above roof lines and deck surfaces rather than touching them, and its cut ends get primed. Vinyl must hang loose enough on its nails to slide with heat and cold. Ask the bidder to point out where water exits at the foot of each wall; corners and casings are where a rushed job leaks first."
+   ]
+  },
+  {
+   "heading": "Permit and older houses",
+   "paragraphs": [
+    "Massachusetts requires a building permit to re-side a house. If yours sits inside one of the town's local historic districts, visible cladding goes before the Historical Commission first; the office and the districts are described on [our Easton page](/service-areas/easton). For anything built before 1978, stripping painted siding counts as renovation under the state lead-safe rule once more than 20 square feet outside is disturbed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our records",
+  "text": "Our only documented siding job is in Lynnfield, 36 miles north: an addition and exterior remodel where new walls were sheathed in ZIP System panels and the house was finished in white siding next to new black windows and a front porch. It shows the panel-and-tape layer going on before the cladding. It does not show an Easton house or the removal of old siding."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go over the old layer?",
+   "a": "It can be done, but it buries the sheathing. On houses of these ages, stripping to the boards or panels is the only way to see rot, missing wrap or old flashing before it is covered for another generation."
+  },
+  {
+   "q": "Vinyl or fiber cement on a 1980s colonial?",
+   "a": "Vinyl goes up faster and needs only washing. Fiber cement lies flatter and holds paint, but it is heavier and must be cut with dust control. Ask for both on one estimate."
+  },
+  {
+   "q": "Do a few damaged boards need a permit?",
+   "a": "A full re-side does under state rules. For patching a handful of boards, ask Inspectional Services whether it counts as repair."
+  }
+ ],
+ "sources": "Decades: Census ACS 2020-24 (B25034). Precipitation: NOAA RCC-ACIS, PRISM, 1991-2020.",
+ "derived": {
+  "42": "20+22"
+ }
+}

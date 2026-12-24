@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "revere",
+ "meta": "Home remodeling in Revere, MA: opening walls, condos in larger buildings, newer units, basement bedrooms and the permits each needs. Free estimate.",
+ "answer": "Waterfront Construction remodels the layout of homes in Revere, from opening walls in an older house to reworking a condo in a larger building. What can move depends on the structure and on who else owns the building. Our general process is on the [home remodeling page](/services/home-remodeling), and city contacts are on the [Revere page](/service-areas/revere).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a larger building",
+   "paragraphs": [
+    "Revere has 7,440 homes in buildings of five or more units, more than in any other building type the Census counts in the city. A remodel there starts with the association or the landlord, not the floor plan. Read the master deed or the bylaws before designing: many limit work hours, require proof of the contractor's paperwork, and forbid touching common walls, risers or the floor structure without board approval. The estimate should list which of those approvals the owner is getting and which the contractor needs to provide.",
+    "Inside the unit, walls between rooms are often non-bearing partitions, while the walls along the corridor and between units are fire separations that cannot simply be opened. Plumbing stacks and sprinkler lines fix the kitchen and bath in place unless the building allows rerouting."
+   ]
+  },
+  {
+   "heading": "Newer homes and older ones",
+   "paragraphs": [
+    "Not all of the city is old. The Census puts 13% of homes in the 1980s, 9% in the 2010s and 3% in the 2020s. A unit from those decades has drywall, modern wiring and engineered joists that must not be notched or drilled outside the maker's limits. An older house is the reverse: plaster, bearing walls that may not line up floor to floor, and framing that sometimes was cut long ago for pipes.",
+    "In either case, taking out a wall needs a building permit, and a bearing wall needs a beam sized for the span with posts carried down to the foundation. Moved plumbing, gas or wiring needs permits from licensed trades. Revere takes the building permit online."
+   ]
+  },
+  {
+   "heading": "Basements and small extras",
+   "paragraphs": [
+    "Finishing a basement adds space without an addition, but a new bedroom down there needs an emergency escape opening under the residential code, sized to let a person out and a firefighter in. That usually means cutting the foundation for an egress window with a well outside. Check the basement for water first: a finished room over a damp floor grows mold behind the drywall. On a pre-1978 home, the lead rules may apply wherever painted surfaces are cut."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my Revere condo?",
+   "a": "Only with the association's approval and a building permit. Corridor walls and walls between units are usually fire separations and stay."
+  },
+  {
+   "q": "Do I need a permit to finish my basement?",
+   "a": "Yes, layout changes need a building permit, and a bedroom there needs an emergency escape opening."
+  },
+  {
+   "q": "Who files the trade permits?",
+   "a": "The licensed plumber, gas fitter and electrician each pull their own; the building permit is filed online with the city."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; Revere Building Division page, read 2026-12-24.",
+ "derived": {}
+}

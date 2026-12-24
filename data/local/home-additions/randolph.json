@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "randolph",
+ "meta": "Home additions in Randolph, MA: 8,233 detached lots, the accessory dwelling rule, sewer or septic, roof snow loads and matching the house.",
+ "answer": "Randolph has 8,233 detached single-family houses in the Census count, and those lots are where an addition or an accessory apartment is most likely to fit. Waterfront Construction plans Randolph additions starting with zoning and utilities, before any drawing of rooms; design and construction steps are spelled out under [additions](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What the lot allows first",
+   "paragraphs": [
+    "Single-family homes make up 63% of Randolph's housing. On each of those lots the zoning bylaw sets how close a new wall may come to the property lines, how much of the lot may be covered and how tall the building may be. We have not confirmed Randolph's figures, so the first step is a plot plan and a check with the Building Department, whose address is on our [Randolph page](/service-areas/randolph). An addition that needs a variance adds a hearing and its waiting period to the schedule.",
+    "Settle the wastewater question before design: municipal sewer or a private leach field. A leach field sized for three bedrooms may not accept a fourth, and under Title 5 the health board reviews that before a new bedroom is approved, which can add a system upgrade to the cost. The assessor's card or the health office can tell you which you have."
+   ]
+  },
+  {
+   "heading": "An accessory apartment by right",
+   "paragraphs": [
+    "State law changed on February 2, 2025: a single-family property may now add one ADU without a special permit, capped at 900 square feet or half the primary home's floor area if that is less. For Randolph owners that makes room over the garage, a rear wing or a finished lower level realistic places for a parent or an adult child. The unit still needs a building permit and must meet code for egress, fire separation and its own heat.",
+    "Plan the utilities as if the unit will be rented someday: a separate electrical subpanel, a decision on whether to meter it separately, and a heating system that can serve it alone."
+   ]
+  },
+  {
+   "heading": "Building it to match",
+   "paragraphs": [
+    "Randolph's design figure for snow on a flat roof is 30 psf. Shed roofs on rear additions and the valley formed where a new roof ties into the old one both trap drifts, so rafter sizing, ice barrier coverage and the step flashing along that seam need to be shown on the drawings.",
+    "On a raised ranch or a split-level, matching floor heights is the hard part. The new floor has to line up with the old level inside, and the roof pitch and eave line should continue the old ones outside or the addition will look bolted on. Ask for elevation drawings, not only a floor plan.",
+    "New walls today go up with taped sheathing and continuous insulation that an old wall does not have, so the joint between them needs air sealing and careful flashing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Additions we have documented",
+  "text": "Thirteen miles to the northwest, in Needham, our camera followed a porch built across a colonial's front, from the trench along the house through poured concrete to posts and roof framing. Winter videos from Lynnfield, 26 miles north, show a larger addition rising in green ZIP panels. Neither job is in Randolph."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a zoning hearing for an ADU?",
+   "a": "Not for one unit within the state size cap on a single-family lot. The building permit is still required."
+  },
+  {
+   "q": "Should we add a second story instead of a wing?",
+   "a": "A second story saves yard and foundation work, but the existing footings, walls and first-floor framing must be confirmed strong enough first."
+  },
+  {
+   "q": "Does a home office count as a bedroom on septic?",
+   "a": "Health boards look at whether a room could be used as one, so a closet and door can make it count. Ask before you design it."
+  }
+ ],
+ "sources": "Census structure-type table; state building code snow figures; Title 5 septic code; 2025 state ADU statute.",
+ "derived": {}
+}

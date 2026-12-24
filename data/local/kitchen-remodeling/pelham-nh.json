@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "pelham-nh",
+ "meta": "Kitchen remodeling in Pelham, NH: a median house from 1987, what that era hides in the walls, and the town's separate electrical and plumbing permits.",
+ "answer": "Pelham, NH's median house went up in 1987, and that date frames a kitchen job for Waterfront Construction there. A kitchen from that era often needs more than new cabinets once the walls are open, and the town handles the electrical and plumbing permits apart from the building permit. What the work includes, step by step, is set out on the [kitchens service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the walls of a 1980s kitchen",
+   "paragraphs": [
+    "The Census places Pelham's median year built at 1987. A kitchen original to a house of that age was wired to an earlier edition of the electrical code; arc-fault protection and several countertop receptacle rules came later, so opening the walls can mean new small-appliance circuits, GFCI protection at the counter, and a dedicated line for the dishwasher, disposal and microwave. Plan the outlet spacing along every counter on paper, since moving a box after the backsplash is tiled costs a wall of tile.",
+    "Drain lines from that period may be ABS or PVC, and a sink moved to an island needs a vent solution, either a vent loop or an air admittance valve where the code allows it. A range moving to a new wall may need a new gas line if it burns propane, run by a licensed gas fitter, and a range hood that exhausts outdoors instead of blowing back into the room."
+   ]
+  },
+  {
+   "heading": "Layout and what the permits cover",
+   "paragraphs": [
+    "Replacing cabinets and counters in the same footprint is mostly carpentry. Taking out a wall between the kitchen and dining room is structural: the wall may carry floor joists or a ceiling load, and a beam sized for that span needs to be specified before demolition.",
+    "On Pelham's application form, wiring and plumbing are filed on their own permits, and that electrical permits are issued only to New Hampshire master electricians. Ask the bidder which trades are included, who pulls which permit, and how the inspections fit between rough-in and drywall. The office address is on our [Pelham page](/service-areas/pelham-nh)."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask how the floor under the old cabinets will be handled, since new flooring that stops at the cabinet line limits later changes. Settle appliance model numbers ahead of the cabinet order, because panel-ready and counter-depth units change the box sizes."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in Mansfield, MA",
+  "text": "The kitchen in our record is in Mansfield, MA, roughly 49 miles south: shaker doors painted white, an island topped in dark veined stone that drops to the floor at the ends, three glass pendant lights and a gray tiled backsplash. Only the completed room is pictured. Wiring, plumbing and any New Hampshire house fall outside it."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my kitchen usable during the remodel?",
+   "a": "Usually not the room itself. A temporary setup with the refrigerator and a microwave elsewhere in the house is common."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not for a same-footprint kitchen. Removing a bearing wall needs a beam specified by someone qualified to size it."
+  },
+  {
+   "q": "Is a vent hood required?",
+   "a": "The range maker's instructions and the mechanical code decide that; venting outside clears smoke and moisture far better."
+  }
+ ],
+ "sources": "Census ACS 2020-24, median year built (B25035); Pelham permit form (cached copy, Dec. 2026).",
+ "derived": {}
+}

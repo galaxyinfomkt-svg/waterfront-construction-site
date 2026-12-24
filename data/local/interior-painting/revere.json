@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "revere",
+ "meta": "Interior painting in Revere, MA: plaster walls in prewar and postwar homes, the per-room lead threshold, and painting rented units. Free estimate.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Revere homes, many of which are older apartments with plaster walls and someone living in them during the work. Planning around the occupants and the old paint matters as much as the color. How we prepare and paint in general is on our [interior painting page](/services/interior-painting), and the [Revere page](/service-areas/revere) covers the city.",
+ "sections": [
+  {
+   "heading": "Plaster and what is on it",
+   "paragraphs": [
+    "About 45% of Revere's homes were built before 1960, the years when most interiors were finished in plaster on wood lath or on gypsum lath rather than drywall. Plaster takes paint well, but it cracks along the lath lines, bulges where the keys have broken, and shows every old patch through a glossy finish. The estimate should separate ordinary filling from plaster repair: a loose ceiling needs to be screwed back with plaster washers or skimmed before it is painted; paint alone will not hold it.",
+    "Older trim often carries oil paint under later coats. Latex over unprimed oil peels off in sheets, so ask what bonding primer is planned on doors, casings and baseboards."
+   ]
+  },
+  {
+   "heading": "The lead threshold room by room",
+   "paragraphs": [
+    "In a home built before 1978, paid work that disturbs more than 6 square feet of painted surface in one room falls under the Massachusetts lead-safe rules. Sanding a window stool, scraping a door frame and patching a wall in the same room can add up past that quickly. When it does, the room gets sealed, the dust is controlled with misting and HEPA vacuums, and the cleanup is checked before people move back in. Ask the painter to count those square feet room by room and write the result into the estimate.",
+    "A rented unit raises the stakes, because the tenant and any child living there are in the space before and after each work day. Planning one room at a time, with furniture moved to the middle and covered, keeps the rest of the apartment usable."
+   ]
+  },
+  {
+   "heading": "Before the brushes come out",
+   "paragraphs": [
+    "Revere's Building Division lists painting among the cosmetic jobs that need no permit, so the paperwork here is the estimate and the lead plan. Ask for the paint line and sheen for each surface, who moves the furniture, how many coats on ceilings and walls, and how stair halls shared with another unit will be kept passable. Flat finishes hide plaster flaws on ceilings; eggshell or satin wipes clean on walls in kitchens and halls."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint while we still live in the apartment?",
+   "a": "Yes, room by room. Expect each room to be closed for its prep, paint and cleanup, and plan where furniture and people go meanwhile."
+  },
+  {
+   "q": "My walls are cracked plaster. Should they be replaced with drywall?",
+   "a": "Rarely. Cracks and loose areas can be reattached and skimmed for far less disturbance; replacement only makes sense where the plaster has failed over a large area."
+  },
+  {
+   "q": "Does painting a room need a permit in Revere?",
+   "a": "No. The city treats painting and wallpaper as cosmetic work without a building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; Revere Building Division page, read 2026-12-24.",
+ "derived": {}
+}

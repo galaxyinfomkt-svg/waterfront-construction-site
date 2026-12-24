@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "norton",
+ "meta": "Kitchen remodeling in Norton, MA: what a house from the early 1980s holds behind the cabinets, gas lines, trades and permits. Free written estimate.",
+ "answer": "Waterfront Construction rebuilds kitchens in Norton, where the median house dates to 1982. Kitchens of that generation tend to keep their first floor plan and their first electrical layout, and both weigh on the budget. How we approach the room is described on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a 1982 house",
+   "paragraphs": [
+    "Census data put the median construction year of Norton homes at 1982. A kitchen from then is commonly a galley or an L walled off from the dining area, and the partition between the two might carry the floor above. Before a plan removes it, check the direction of the joists overhead and whether a wall upstairs lands on it. A load-bearing partition can still go, replaced by a beam calculated for what it holds, with posts carried to the foundation and a building permit on file.",
+    "Electrical work of that era assumed a lighter appliance load: perhaps two countertop circuits, one for the range, and a dishwasher piggybacked with the disposal. An induction range, a built-in microwave, a dishwasher, a disposal and receptacles in an island each want their own circuit plus the protection today's code calls for, and the existing panel may lack the spaces. Have an electrician open the panel and count before anyone orders cabinets.",
+    "Supply lines in houses of that age are mostly copper, drains plastic or cast iron. Putting the sink in an island raises a venting question, answered with a loop vent or, where the plumbing code permits, an air admittance valve, and it should be drawn at the start."
+   ]
+  },
+  {
+   "heading": "Gas, trades and permits",
+   "paragraphs": [
+    "Some 3,507 Norton homes heat with utility gas, which often means a supply pipe already crosses the basement. Converting an electric range to gas, or shifting a gas range along the wall, tends to be simpler there than in an oil-heated house. A Massachusetts gas fitter does that work under a gas permit; a plumber files for a moved sink, and an electrician for added circuits.",
+    "Replacing cabinets, tops, floor and paint, without touching walls, does not call for a building permit. Removing or relocating a wall does. Housing figures and the historic district are covered on our [Norton page](/service-areas/norton)."
+   ]
+  },
+  {
+   "heading": "What to settle before demolition",
+   "paragraphs": [
+    "Decide the hood before demolition: ducted to the outside through a wall or the roof, matched to the cooktop's output, with makeup air looked at if the fan is large. Next, lighting: recessed fixtures placed above the work surfaces instead of mid-room, and under-cabinet strips on a separate switch. Last, the floor. Will new flooring continue beneath the cabinets or butt into them, and is the subfloor flat enough to take tile or stone?"
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The Mansfield kitchen, one town over",
+  "text": "The one kitchen we have published stands in Mansfield, about 5 miles north of Norton. Its photos show shaker doors painted white, an island topped in dark veined stone that drops down the end, three glass pendants and a gray tile backsplash. They document the completed room only: no before shots, no wiring, no permit record."
+ },
+ "faqs": [
+  {
+   "q": "Can I open the kitchen to the dining room?",
+   "a": "Usually. If the partition is load-bearing, a beam on posts replaces it under a building permit, and the inspector or an engineer may ask to see how the beam was sized."
+  },
+  {
+   "q": "Do the old floor layers have to come up?",
+   "a": "With two layers of vinyl already down, taking them up is often the cleaner choice. Old sheet vinyl and its glue can contain asbestos, so test before scraping."
+  },
+  {
+   "q": "Can we live in the house during the work?",
+   "a": "Staying is workable with a temporary kitchen in another room: a sink if one is handy, a microwave and the refrigerator."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25040); MA plumbing, gas and electrical permit rules."
+}

@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "braintree",
+ "meta": "Home additions in Braintree, MA: lot setbacks, the by-right accessory unit, roof snow and drifting, and joining new rooms to an older frame.",
+ "answer": "Waterfront Construction plans and builds additions in Braintree, where the median house is worth $656,800 and new construction has been sparse: 7% of today's homes went up in the 2000s and 7% in the 2010s. With so little fresh housing on the market, adding rooms is one way to gain space without changing address. Our general approach to an addition is on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The lot sets the limits",
+   "paragraphs": [
+    "Before drawings, check what the zoning bylaw leaves you: how far the new walls must stay from the street and each lot line, how tall they may rise, and how much of the parcel buildings may cover. On a narrow lot, those numbers can rule out a side wing entirely and leave a rear extension or a second story as the only choices. A plot plan prepared early, based on a survey when the boundaries are uncertain, saves a redesign later. The building permit comes after zoning is satisfied.",
+    "State law changed on February 2, 2025: any single-family lot may now add one accessory dwelling unit by right, capped at 900 square feet or at half the floor area of the principal house, whichever is smaller. By right means no special permit hearing, though the unit still has to meet setbacks and pass the ordinary building permit review.",
+    "Find out early how the house disposes of wastewater. A lot on a septic system brings the Board of Health into any plan that adds a bedroom, under the state's Title 5 rules; a lot on town sewer avoids that step."
+   ]
+  },
+  {
+   "heading": "New roofs, drifting snow and the original frame",
+   "paragraphs": [
+    "Braintree's design ground snow load is 35 psf, with 30 psf for flat roofs. Where a lower addition roof butts into a taller wall of the existing house, wind piles snow into that corner, well past the general figure. The rafters in that zone and the step and counter flashing along the wall should be detailed for the drift as well as the average load.",
+    "Joining old and new takes patience. An older floor can be out of level by a noticeable amount across a single room; older studs and joists can be full-dimension lumber, thicker than what the yard sells now; the existing eaves may be too shallow to copy. The quote should describe how the new floor will meet the old one at the doorway and how siding, trim and roof lines will be matched.",
+    "Going up instead of out raises its own question: can the existing foundation and walls take the extra story? A structural engineer's letter settles that before the design gets far along. Permit office details and the historic district are covered on our [Braintree page](/service-areas/braintree)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Additions we have documented",
+  "text": "Our Needham project, 13 miles northwest of Braintree, put a covered porch across the face of a two-story colonial; the photos follow it from digging along the house and pouring footings to standing the posts and framing the roof. Two Lynnfield jobs, 23 miles north, show a larger wing sheathed in green ZIP System panels, part of it filmed during winter framing."
+ },
+ "faqs": [
+  {
+   "q": "Is a second story less expensive than a ground-floor wing?",
+   "a": "Not necessarily. Building up avoids a new foundation but usually means reinforcing the existing frame and adding a staircase. An engineer's review shows which route suits your house."
+  },
+  {
+   "q": "May I rent out an accessory unit?",
+   "a": "The state law addresses the unit itself. Before counting on rental income, ask Braintree's zoning staff whether any local rule limits how it is used."
+  },
+  {
+   "q": "Will we have to move out while it is built?",
+   "a": "Rarely before the new rooms connect to the old. Expect noise and dust nearby from the day the connecting wall is opened."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 780 CMR 10th ed. Table 301.2(2); 310 CMR 15.000; Massachusetts accessory dwelling unit law (2025)."
+}

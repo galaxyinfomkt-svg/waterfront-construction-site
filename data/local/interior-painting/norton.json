@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "norton",
+ "meta": "Interior painting in Norton, MA: prep on old plaster, lead rules per room, ceilings in wood-heated homes, and painting rentals between tenants.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Norton homes, owner-occupied and rented. The surface under the old paint, and the year the house was built, decide most of the work before a color is picked. What the service covers is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Older rooms and the lead threshold",
+   "paragraphs": [
+    "The Census puts 23% of Norton's homes in houses built before 1960, with 9% from the 1950s alone. Rooms of that age often have plaster on wood or rock lath, several layers of paint on the trim, and at least one layer that contains lead. Paid work in a home built before 1978 that disturbs more than 6 square feet of painted surface in one room falls under the state's lead-safe rules, and on old window sills, doors and baseboards that threshold is easy to pass with scraping and sanding alone.",
+    "Lead-safe interior work means plastic on the floor and over doorways, a HEPA vacuum instead of a broom, wet sanding or scraping, and a cleaning check at the end. Ask whether the painter plans to test the trim first, and how the room will be closed off from the rest of the house while work goes on.",
+    "Cracks in plaster should be opened, taped with a mesh or paper and filled with setting compound; caulk alone cracks again within a season. Sections where plaster has pulled off its lath can be re-attached with plaster washers before skim-coating."
+   ]
+  },
+  {
+   "heading": "Ceilings in wood-heated homes",
+   "paragraphs": [
+    "Wood is the main heat for 192 Norton homes, about 3% of the town's occupied houses. A wood stove leaves a film of soot on the ceiling and upper walls that ordinary paint will not cover; stains come back through the new coat. Wash the surfaces first, then use a stain-blocking primer before the finish coats. The same prep applies to ceilings marked by an old smoke detector or a past leak."
+   ]
+  },
+  {
+   "heading": "Rentals between tenants",
+   "paragraphs": [
+    "Renters occupy 16% of Norton's homes. Painting an apartment between tenants has a fixed deadline, and on a pre-1978 unit the state lead law matters even more where a child under six will live there. Ask for a written scope that lists every room, the sheen for walls and trim, and how patching of nail holes and damage will be priced. A durable eggshell or satin on walls in a rental is easier to wash than flat paint. More about Norton is on our [Norton page](/service-areas/norton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay home while rooms are painted?",
+   "a": "Yes, if one or two rooms are done at a time. With lead-safe work, children and pregnant women should stay out of the work area until it is cleaned."
+  },
+  {
+   "q": "Is one coat ever enough?",
+   "a": "Rarely, if the color changes or the surface is patched. Two coats over primed patches give an even finish."
+  },
+  {
+   "q": "Which sheen for trim?",
+   "a": "Semi-gloss is common because it wipes clean, but it shows every dent; satin is a softer choice on old, uneven woodwork."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034, B25040); 454 CMR 22.00; MA lead law."
+}

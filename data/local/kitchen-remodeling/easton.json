@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "easton",
+ "meta": "Kitchen remodeling in Easton, MA: layout, which trades pull permits, and what a 1979-era house or an older one hides behind the cabinets.",
+ "answer": "A kitchen remodel in Easton starts with the house's age: the town's median home dates from 1979, and what sits behind the cabinets changes a great deal on either side of that year. This page covers the layout, the trades and permits, and what to look for when walls open; cabinet and counter choices are on [our kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Layout before finishes",
+   "paragraphs": [
+    "Decide what moves before picking any door style. Keeping the sink, range and refrigerator where they are keeps the job to cabinets, counters, flooring and lighting, which need no building permit. Moving the sink to an island, shifting a range to an outside wall or taking out a wall between kitchen and dining room turns it into a building, plumbing and often electrical job.",
+    "Draw the work zones with real clearances: room to open the dishwasher and stand at the sink, a landing spot beside the refrigerator and the cooktop, and an aisle wide enough for two people when the oven door is down. An island that crowds those aisles looks fine on paper and gets walked around for years."
+   ]
+  },
+  {
+   "heading": "Trades and permits",
+   "paragraphs": [
+    "In Massachusetts each system has its own licensed trade and its own permit. A relocated sink or dishwasher drain is a plumber's permit, a moved gas range line belongs to a licensed gas fitter, and new circuits for an induction range, island outlets or under-cabinet lights come from a licensed electrician. Taking out or opening a wall needs a building permit and, if it carries load, a beam sized for it. Easton files these through its online permitting system; the office is listed on [our Easton page](/service-areas/easton).",
+    "If the house is on a private septic system, ask about adding a garbage disposal before buying one. A range hood vented outdoors needs a clear path to an exterior wall or the roof, and a large one may need makeup air."
+   ]
+  },
+  {
+   "heading": "Behind the walls by era",
+   "paragraphs": [
+    "A kitchen in a house older than the town's 1979 midpoint can hold galvanized or early copper supply lines, cast iron drains, ungrounded outlets and, in older houses, plaster on wood lath. A home from the late 1960s or early 1970s may have aluminum branch wiring, which needs approved connectors at every device. Newer houses usually open to drywall, copper or PEX and grounded circuits, but a past owner's patch can surprise anyone. The estimate should say how hidden conditions will be priced once they are found."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen five miles away",
+  "text": "Our documented kitchen is in Mansfield, 5 miles west of Easton. The finished room has white shaker-style cabinets, an island in dark veined stone whose slab drops down the end in a waterfall edge, three glass pendants above it and a gray tile backsplash. It records the result, not the layout drawings, trade work or permits, and it is not in Easton. The full record is on the [project page](/projects/kitchen-remodel-mansfield-ma)."
+ },
+ "faqs": [
+  {
+   "q": "Does replacing cabinets need a permit?",
+   "a": "Not by itself. Cabinets, counters and finishes do not; moving plumbing, gas, wiring or walls does."
+  },
+  {
+   "q": "Can a wall between kitchen and dining room come out?",
+   "a": "Often, but first find out what it carries. A bearing wall needs a sized beam, posts down to support below and a building permit."
+  },
+  {
+   "q": "What should the estimate list?",
+   "a": "Cabinets, counters, demolition, each trade and permit on separate lines, and an agreed rate for anything found behind the walls."
+  }
+ ],
+ "sources": "Median year built: Census ACS 2020-24 (B25035). Permits: Massachusetts building, plumbing, gas and electrical codes.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "north-reading",
+ "meta": "Building a deck in North Reading, MA: 126 frost nights a year, footings below frost, a flashed ledger, low wet lots near wetlands, the permit.",
+ "answer": "On a North Reading deck the weak points are underground and where the frame meets the house, so footings, the ledger connection and any wetland paperwork should be worked out before anyone talks about boards or rails. Material choices for the surface and railing are laid out on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost under the footings",
+   "paragraphs": [
+    "NOAA's PRISM grid for the town centre averages 126 nights a year at or under freezing across the 1991 to 2020 normals, from 102 in a mild winter to 145 in a hard one, plus about 3 nights at zero or lower. Ground that cycles through freezing that many times will lift whatever is set shallow.",
+    "A concrete block resting on topsoil, or a pier stopped above frost depth, creeps upward each winter and drops back unevenly in spring. The damage shows up gradually as a bottom step that rocks, a widening crack at the house connection or a post that leans. Piers should reach below the frost depth the building official sets, sit on native undisturbed ground and flare out at the bottom under heavily loaded beams. Holes are inspected open, before any concrete, so schedule the dig around that inspection."
+   ]
+  },
+  {
+   "heading": "Low ground and the Conservation Commission",
+   "paragraphs": [
+    "USGS puts the town centre about 92 feet above sea level, low ground by inland standards, and a backyard that slopes toward a brook, pond or marsh deserves a check before any design work. Wetland jurisdiction under 310 CMR 10.02 reaches 100 feet from a resource area, and footings plus the soil disturbed to set them count. Inside that band the Conservation Commission may want its own application before a building permit, and its answer can shrink the deck or shift it.",
+    "Damp ground also argues for a frame that breathes: keep joists clear of grade, use ground-contact treated stock for posts and low members, and grade the soil beneath so water runs away from the foundation."
+   ]
+  },
+  {
+   "heading": "The ledger and the permit",
+   "paragraphs": [
+    "Any deck tied to the house needs a building permit. The ledger should be bolted through, or secured with structural screws rated for it, into a solid rim joist, with siding stripped where it lands and flashing lapped over its top edge. Older rims sometimes turn out thin or soft once exposed, and the quote ought to price that repair in advance. How to file in town is on our [North Reading page](/service-areas/north-reading)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A pool deck we built in Salem, NH",
+  "text": "The deck we have photographed most completely is in Salem, NH, about 16 miles northwest. Built around an above-ground pool, it has a treated frame, gray boards finished with a contrasting border, white rails with black balusters, and one stair to the house and another to the lawn. The images stop at the walking surface, so footings and ledger are not visible, and New Hampshire's permit process is not the one used here."
+ },
+ "faqs": [
+  {
+   "q": "My deck is sound but the boards are worn. Can I just resurface it?",
+   "a": "Possibly, if the posts are plumb, the footings have not moved and the ledger is flashed and bolted. Those three get inspected first; new decking over a frame that is already failing wastes the money."
+  },
+  {
+   "q": "How do I choose between wood and composite?",
+   "a": "Treated pine is the lower first cost and wants a fresh coat of stain on a regular cycle. Composite and PVC boards cost more and ask for little beyond cleaning. Have both priced on the same framing plan."
+  },
+  {
+   "q": "If the deck is not attached to the house, do I still need approval?",
+   "a": "Often yes. A freestanding deck avoids the ledger, yet its piers still go below frost and its height or area can trigger a permit, so confirm with the building office."
+  }
+ ],
+ "sources": "NOAA PRISM normals 1991-2020; USGS elevation; 310 CMR 10.02.",
+ "derived": {}
+}

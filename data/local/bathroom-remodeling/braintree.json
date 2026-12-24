@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "braintree",
+ "meta": "Bathroom remodeling in Braintree, MA: small pre-1960 baths, opening old drains, the membrane behind shower tile, outdoor fan ducts and GFCI.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Braintree, a town where 55% of the houses were standing before 1960. Plenty of those homes still have one compact bath upstairs, its tub against an outside wall and its drain lines never opened since the day they were set. For the scope of a bath job in general, see the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Working inside a five-by-eight room",
+   "paragraphs": [
+    "A postwar bath rarely leaves space to shuffle fixtures around. The gains come from what goes inside the walls and floor instead: a pressure-balanced shower valve in place of two separate taps, a recessed shelf framed between studs, a vanity a few inches wider, a pocket or outswing door that stops hitting the toilet.",
+    "Find out what holds up the old tile before it is chipped off. Baths of that period were frequently laid on a heavy mortar base poured over the joists. Once that base is gone, the finished floor can end up below the hallway, and the joists under it may have been cut deep to fit the first drain. Ask whether sistering or replacing a notched joist is in the bid or will be priced once the floor is open.",
+    "While the wall is down, have the plumber look at what feeds and drains the room. An original iron stack can still have years in it; threaded steel water lines of that age tend to close up with scale inside, which you notice as a weak shower even with a brand new valve."
+   ]
+  },
+  {
+   "heading": "Keeping water out of the framing",
+   "paragraphs": [
+    "Grout lets moisture through, and so does most tile over time. What actually protects the studs in a shower is the sheet membrane or liquid-applied layer behind the tile, tied into a sloped pan at the floor. Ask which product family the bid names, whether the seams, corners and valve openings use that maker's own pieces, and whether the pan will be filled with water and left overnight before any tile is set.",
+    "Relocating a toilet, a shower drain or a sink drain is plumbing work that a licensed plumber files for. Shifting a wall to gain a few inches is building work with its own permit. Replacing tile where it is, with every fixture staying put, calls for neither."
+   ]
+  },
+  {
+   "heading": "Exhaust and outlets",
+   "paragraphs": [
+    "The exhaust fan's duct has to finish at the exterior, through the roof or a side wall, and each outlet in the bathroom has to be GFCI protected. In an older house that can mean a new run of duct and a fresh circuit. Power in town is supplied by the Braintree Electric Light Department, worth knowing before you add a heated floor or a towel warmer. The town's permit desk is described on our [Braintree page](/service-areas/braintree)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bath work on our site",
+  "text": "Our bathroom page groups photos from more than one remodel: walk-in showers finished in tile, a pair of neo-angle enclosures, a tub-shower behind a hinged glass panel. Because the page does not say where each bath is, we do not offer any of it as a Braintree example."
+ },
+ "faqs": [
+  {
+   "q": "Is it a good idea to remove the only tub in the house?",
+   "a": "It can be done if the drain can reach the spot a shower pan needs. Think about resale, though: buyers with young children often look for at least one tub."
+  },
+  {
+   "q": "What happens if the fan just blows into the attic?",
+   "a": "Warm, wet air meets the cold underside of the roof in winter and turns to frost and then water, which feeds mold on the sheathing. That is why the duct must reach open air."
+  },
+  {
+   "q": "Is the original iron tub worth keeping?",
+   "a": "When the enamel is the only problem, yes. Having it reglazed in place spares you the work of hauling several hundred pounds down a staircase."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility provider layers; Massachusetts plumbing and wiring rules."
+}

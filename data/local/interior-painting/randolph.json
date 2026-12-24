@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "randolph",
+ "meta": "Interior painting in Randolph, MA: rentals painted between tenants, lead-safe prep room by room in pre-1978 homes, plaster and drywall repair.",
+ "answer": "About 29% of Randolph homes are rented, and many of the rest are lived in while the painting happens, so interior work there is planned room by room around the people in the house. Waterfront Construction prices Randolph interior painting after looking at the walls up close; the steps of an interior job are set out on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a rental between tenants",
+   "paragraphs": [
+    "With roughly three in ten Randolph homes occupied by renters, a good share of interior painting happens in the short gap between one lease and the next. That window sets the scope: patch and paint walls and ceilings, refinish trim where it is worn, and leave anything slower, like plaster rebuilding, for a planned vacancy. A landlord should ask for the work to be priced room by room so it can be trimmed to fit the days available.",
+    "Rental units painted again and again often have heavy buildup on trim and doors, and the top coats may be cheap flat paint over old oil gloss. Paint over gloss without sanding and a bonding primer, and it will scrape off with a fingernail. A test patch in a closet tells you before the whole unit is done."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "Most of Randolph's housing predates 1980; the 1970s alone account for 13% of it. In any home built before 1978, Massachusetts lead-safe rules apply when paid work disturbs more than 6 square feet of painted surface in one room. Sanding a window stool, scraping a door frame and stripping a baseboard can add up past that quickly.",
+    "Under the rule, the room is sealed with plastic, children and pets stay out, sanding is done wet or with a HEPA-attached tool, and the cleanup ends with a HEPA vacuum and a wet wipe. For a rental, a landlord also has separate duties under the state lead law when a child under six lives in the unit, which painting alone does not settle.",
+    "Ask how the job will be split so the household always has a usable bedroom and bath."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and finishes",
+   "paragraphs": [
+    "Randolph houses from before the 1950s were often finished in plaster on wood lath; later ones in drywall, sometimes over gypsum lath with a skim coat. Cracks in plaster that come back after filling usually mean the plaster has let go of the lath, and the fix is re-attaching it with plaster washers or adhesive before skim coating. Drywall nail pops and taped seams that show need their own repair.",
+    "Finish matters by room: eggshell or satin in hallways and kids' rooms, which scrub without burnishing, a semi-gloss or enamel on trim and doors, and flat on most ceilings. Painting needs no building permit; the town's contacts are on our [Randolph page](/service-areas/randolph) if a repair grows into carpentry."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint while we live in the house?",
+   "a": "Yes, with a room-by-room schedule. Bedrooms are usually done first so they can be used again the same night."
+  },
+  {
+   "q": "Do I need lead-safe work for a small touch-up?",
+   "a": "Below 6 square feet of disturbed paint per room the state rule does not apply, though careful cleanup is still wise in an older home."
+  },
+  {
+   "q": "Should old plaster be replaced with drywall?",
+   "a": "Usually not. Sound plaster is harder and quieter than drywall, and loose areas can be re-anchored and skim coated."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; Massachusetts lead law.",
+ "derived": {
+  "29": "100-71"
+ }
+}

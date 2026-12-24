@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "revere",
+ "meta": "Entry and patio doors in Revere, MA: rowhouse and duplex entries, sills on wet low ground, swing and threshold, and the permit question. Free estimate.",
+ "answer": "Waterfront Construction installs entry, storm and patio doors in Revere, including on the city's attached houses where two entries share a wall or a porch. On ground this low and wet, the sill and what sits under it decide how long a door lasts. Door types are covered on our [door installation page](/services/door-installation); the city's permit office is on the [Revere page](/service-areas/revere).",
+ "sections": [
+  {
+   "heading": "Doors on attached houses",
+   "paragraphs": [
+    "The Census counts 1,998 single-family attached homes in Revere, rowhouses and side-by-side duplexes where the front doors often sit a few feet apart. A new entry on one side is seen next to the old one on the other, so look at the height of the head trim, the color of the door and the line of the threshold before choosing a unit. Where both doors open onto one shared porch or stoop, a change in step height on one side becomes a trip point for both households.",
+    "Swing is the other early decision. Most entries swing in; an outswing door can save floor space in a narrow front hall and seals tighter against wind-driven rain, but its hinge pins sit outside and need security hinges. Ask which way the unit swings and why."
+   ]
+  },
+  {
+   "heading": "Sills, water and the bottom of the opening",
+   "paragraphs": [
+    "Revere averages about 48 inches of rain and melted snow a year, and the centre of the city sits around 14 feet above sea level. Water that runs toward the house ends up at the door sill. When an old door comes out, the subfloor and the framing under the threshold are the first things to check: soft wood there should be cut out and replaced before the new frame goes in. The estimate should name a sill pan, flexible flashing up the jambs and a sloped sill rather than a bead of caulk.",
+    "Threshold height matters inside too. A taller threshold keeps water out but adds a step, so think about who uses the door every day, a stroller, a walker or a delivery cart, before picking one."
+   ]
+  },
+  {
+   "heading": "Patio doors and the permit question",
+   "paragraphs": [
+    "A sliding or hinged patio door is a wider opening than the wall around it was built for. If the new door is wider than the old one, the header above it has to be sized for the span, and that is structural work that needs a building permit. For a same-size swap, Massachusetts leaves the call to the local building official, so ask the Revere Building Division before work starts. On a house built before 1978, cutting painted trim and casing may reach the lead-safe thresholds; the estimate should say whether it does."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work with photos",
+  "text": "The doors in our documented work are part of the two-story addition and exterior remodel in Lynnfield, about 9 miles north. The photos show the new openings framed in ZIP System sheathing and the finished front porch; they do not show a shared stoop or a rowhouse entry."
+ },
+ "faqs": [
+  {
+   "q": "Does a new front door need a permit in Revere?",
+   "a": "A same-size replacement is for the building official to decide; ask the Building Division before the door is ordered. A wider opening with a new header does need a permit."
+  },
+  {
+   "q": "Is a storm door worth adding?",
+   "a": "On an entry that faces driving rain it protects the main door's finish and weatherstrip. On a door that gets full afternoon sun, a storm door can trap heat against it, so check the door maker's instructions."
+  },
+  {
+   "q": "Can the new door match my neighbor's on a duplex?",
+   "a": "Usually close, if you start from the neighbor's door style, color and trim height. Bring a photo of the other entry to the estimate."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS / PRISM 1991-2020; USGS elevation; 454 CMR 22.00; Revere Building Division page, read 2026-12-24.",
+ "derived": {}
+}

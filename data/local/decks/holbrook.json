@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "holbrook",
+ "meta": "Holbrook, MA decks: roughly 114 freezing nights a year, piers below frost, bolting a ledger to an old rim board, and conservation review near wet ground.",
+ "answer": "A Holbrook deck fails from the bottom up: frozen soil shoves on its piers every winter long before the boards wear out. Waterfront Construction builds decks in town, and a sound plan for one begins in the ground and finishes with the surface. Board and rail materials are weighed in [our deck guide](/services/decks).",
+ "sections": [
+  {
+   "heading": "Months of frozen soil",
+   "paragraphs": [
+    "Climate normals for 1991 through 2020 put Holbrook's center at about 114 nights a year at or below the freezing mark, from 89 in a gentle winter up to 129 in a severe one. Around 24 days stay below freezing from dawn to dusk, and roughly 2 nights per winter fall to zero or colder.",
+    "Each freeze grips anything shallow and lifts it a fraction. Over several seasons a deck on surface blocks or short posts tilts, its stair stringers separate from the rim, and the boards ripple over the beams. Piers have to bear on undug soil below the frost line, and the inspector checks the open holes before concrete arrives, so excavation is booked around that inspection.",
+    "Questions worth putting to every bidder: pier diameter, pier depth, and whether a galvanized post base keeps each post end clear of standing water on the concrete."
+   ]
+  },
+  {
+   "heading": "Hanging the ledger on an older house",
+   "paragraphs": [
+    "On a ranch, the band joist can sit close to grade, and on a postwar house it is old full-dimension lumber that may have been wet for years. Siding comes off along the ledger line so that band can be probed; soft wood gets replaced before anything is fastened.",
+    "The ledger then takes through-bolts or rated structural screws into sound framing, with metal flashing lapped under the house wrap above it. If the band is questionable, a self-supporting deck with its own beam and piers along the wall sidesteps the problem. Joist size and spacing, beam spans, stair geometry and guard height belong on a drawing that follows the state residential code."
+   ]
+  },
+  {
+   "heading": "Permit and wetland check",
+   "paragraphs": [
+    "Every deck fastened to a house requires a building permit. When any part of the work falls inside 100 feet of a stream, pond or marsh, the Conservation Commission may need to review it first under the state wetlands rules, and that should be settled before materials are bought. How Holbrook takes filings is on [the Holbrook overview](/service-areas/holbrook)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Salem, NH: a pool deck",
+  "text": "The deck we documented most fully wraps an above-ground pool in Salem, New Hampshire, some 45 miles north. Its treated-lumber frame carries gray boards edged with a perimeter border, white railings with black spindles, one stair down from the house and another up from the lawn. The photos show the completed deck; the pier work is not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Capped composite or treated wood on top?",
+   "a": "Composite asks for a yearly wash; treated boards are cheaper to buy but need stain or water repellent on a regular cycle. Underneath, the framing is treated lumber in both cases."
+  },
+  {
+   "q": "Can I just replace the boards on an aging deck?",
+   "a": "Only once the ledger, posts and piers pass inspection. A new surface on a failing frame hides the defect."
+  },
+  {
+   "q": "My deck is barely off the ground. Does it still need deep piers?",
+   "a": "If it attaches to the house, yes, below frost like any other. A detached low platform may allow other footings, at the building official's discretion."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals, PRISM grid at the town center, 1991-2020; 780 CMR; 310 CMR 10.02.",
+ "derived": {}
+}

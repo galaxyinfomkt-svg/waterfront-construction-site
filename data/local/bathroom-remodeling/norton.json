@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "norton",
+ "meta": "Bathroom remodeling in Norton, MA: small 1970s baths, drains, waterproofing behind tile, a fan vented outdoors, GFCI and permits. Free written estimate.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Norton, a town where a good number of baths sit in houses put up in the 1970s and 1980s. After demolition, the condition of the drain, the exhaust route and the shower wall sets the scope more than the choice of faucet. A full outline of the work is on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The 1970s bath",
+   "paragraphs": [
+    "According to the Census, 14% of Norton homes were built in the 1970s. A bathroom from that decade is often about five feet by eight, with a steel or cast-iron tub along the back wall, a toilet beside it and a vanity near the door. The tile around the tub was often set in mortar or on plain drywall, and any leak at a grout line or a soap dish has had decades to reach the studs and the subfloor.",
+    "Expect to find some softened subfloor around the toilet flange and at the tub's drain end. An estimate written before demolition cannot know how much, so it should carry a per-sheet or unit price for subfloor replacement and say who approves it once the floor is open.",
+    "Under a tub of that vintage the waste line may be galvanized steel or cast iron spliced to later PVC. Converting the tub to a walk-in shower relocates that drain; the trap might need to sit lower within the joist bay, and a joist in the way may have to be headed off rather than notched. A Massachusetts plumber files the permit for that relocation."
+   ]
+  },
+  {
+   "heading": "Waterproofing and air",
+   "paragraphs": [
+    "A tiled shower is only as dry as the layer beneath the tile. That layer is either a liquid coating brushed in several coats over cement board or a sheet membrane set in thinset, and it should run continuously from the pan up beyond the shower head. On the estimate, look for the system's name, how inside corners and the mixing-valve hole are sealed, and a water test of the pan, plugged and filled overnight, before any tile is set.",
+    "Norton averages about 21 days a year when the air stays below freezing all day. The exhaust fan must discharge to the outdoors through insulated duct pitched so condensation runs out of the house, never back into the fan housing. Air dumped into the attic instead leaves frost on the underside of the roof boards on cold mornings and damp insulation by spring. Outlets in the room all need ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Which changes need paperwork",
+   "paragraphs": [
+    "New tile and fixtures swapped in their existing spots need no building permit. Relocating a drain brings in a plumbing permit, and shifting a wall brings in a building permit. What we could and could not verify about Norton's offices is explained on our [Norton page](/service-areas/norton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo gallery",
+  "text": "Our gallery groups several finished baths: walk-in showers tiled floor to ceiling, two corner enclosures in neo-angle glass, and a tub with a single hinged glass screen. Their towns were left off the record, so we do not present any of them as Norton work, and the pictures stop at the finished surface; the membranes behind the tile are not visible."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub become a shower?",
+   "a": "In most cases, provided the drain can move and the floor framing leaves room for the pan's slope. A curbless entry often means recessing the subfloor between joists."
+  },
+  {
+   "q": "Framed or frameless shower glass?",
+   "a": "Frameless glass is easier to wipe down and makes a tight room feel larger. It costs more, uses heavier panels and needs solid wood blocking behind the hinge points."
+  },
+  {
+   "q": "Large tiles or small ones in a tight room?",
+   "a": "Big floor tiles mean fewer grout joints but demand a very flat subfloor. Small mosaics follow the slope of a shower pan and grip wet feet better."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; MA plumbing and electrical rules."
+}

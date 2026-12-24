@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "north-reading",
+ "meta": "Exterior painting in North Reading, MA: Greek Revival and Federal trim, lead-safe prep on older clapboards, Center Village district review.",
+ "answer": "Most of the paint failure on a North Reading house starts in the prep, not the topcoat, and on older clapboards the prep is also where state lead rules apply. A sound scope lists scraping, repairs and primer before the finish coat; what a full exterior job includes is on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the historic inventory records",
+   "paragraphs": [
+    "The state's MACRIS inventory lists 195 buildings in town, 107 of them dated to the 1800s and 35 to the first half of the 1900s. Greek Revival is the style recorded most often, 37 times, followed by Victorian Eclectic (16), Federal (15), Colonial Revival (12), Georgian (11) and Italianate (7). About 10% of all homes in North Reading were built before 1940.",
+    "Those older houses carry a lot of trim for the amount of wall: corner boards wide enough to read as pilasters on a Greek Revival front, cornice returns, molded window caps, brackets under Italianate eaves. Every one of those surfaces has dozens of paint layers, and the joints between them are where water gets in first. Budget the job by trim length and detail, not only by wall area."
+   ]
+  },
+  {
+   "heading": "Prep that lasts on wood",
+   "paragraphs": [
+    "With about 48 inches of precipitation a year, wood siding here goes through repeated wetting and drying, and paint lets go where moisture gets behind it. Good prep means scraping to a sound edge, feathering or sanding the transitions, replacing soft clapboards and sills with matching profiles, and spot-priming bare wood the same day so it does not gray. Caulk belongs at vertical joints against trim, never along the bottom lap of a clapboard, where it traps moisture.",
+    "On a house built before 1978, any paid project disturbing more than 20 sq ft of painted exterior surface falls under the Massachusetts lead rules. That means ground sheeting, misting instead of dry sanding, no open-flame or high-heat removal, daily cleanup and a lead-safe renovator in charge. The estimate should state whether your job crosses that line.",
+    "Choose coatings for the substrate: an oil or shellac primer over chalky old oil paint, then two coats of acrylic finish, which stays flexible as the wood moves."
+   ]
+  },
+  {
+   "heading": "Center Village and color",
+   "paragraphs": [
+    "Paint needs no building permit under the state code. The one local review we found is for the nine buildings of the Center Village Historic District, where a commission checks exterior changes against its 2008 design guidelines; ask it whether repainting in a new color counts. More on the district is on our [North Reading page](/service-areas/north-reading)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How often does an exterior need repainting?",
+   "a": "It depends far more on prep, exposure and the coating than on the calendar. The south and west walls fail first, so touching up those sides early stretches the time between full jobs."
+  },
+  {
+   "q": "Can you paint vinyl or aluminum siding?",
+   "a": "Yes, with a coating rated for vinyl in a color no darker than the maker allows, since dark colors can make the panels warp in summer sun."
+  },
+  {
+   "q": "Is stripping to bare wood necessary?",
+   "a": "Rarely on the whole house. Removing failed paint to a sound edge is enough for most walls; full stripping is kept for badly built-up trim or areas where the paint has lost adhesion everywhere."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); NOAA PRISM 1991-2020; 454 CMR 22.00; 780 CMR; town Historic District page.",
+ "derived": {}
+}

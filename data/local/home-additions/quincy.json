@@ -1,0 +1,43 @@
+{
+ "service": "home-additions",
+ "town": "quincy",
+ "meta": "Home additions in Quincy, MA: small lots, the accessory dwelling rule, the stretch energy code since 2011, roof snow and winter framing.",
+ "answer": "In Quincy, Waterfront Construction takes on rear bump-outs, second stories, porches and accessory dwelling units. Only 33% of the city's homes are single-family houses, so the lots where an addition is possible are often small and close to their neighbors, and zoning is the first question. The general design and build sequence lives on the [additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room to build on a Quincy lot",
+   "paragraphs": [
+    "The Census counts 15,717 detached houses in the city. On many of them the yard is narrow, so before any drawing, measure the setbacks to the side and rear lot lines and the share of the lot already covered, and compare them with the zoning for that district. Building upward keeps the footprint unchanged but raises the question of whether the old foundation and framing can carry the load.",
+    "State law changed on February 2, 2025: a single-family zone now permits one ADU as of right, capped at 900 square feet or half the main house, whichever is less. A Quincy homeowner can now add a small separate unit for a parent or a tenant without a special permit, though it still needs a building permit and must meet the dimensional rules. Confirm with the city whether the house is on public sewer; if it is on septic, an added bedroom brings in the Board of Health under Title 5."
+   ]
+  },
+  {
+   "heading": "Energy code, snow and the winter build",
+   "paragraphs": [
+    "Quincy signed on to the stretch version of the state energy code on July 1, 2011, so a new addition is designed to stricter energy rules than the base code. Ask the designer which compliance path the plans follow and how the insulation, air sealing and windows will be checked at inspection.",
+    "Design snow here is 40 pounds per square foot on the ground and 30 on a flat roof. At the seam between old roof and new, drifting snow piles in the valley, so the framing at that junction is sized for it and the flashing between old and new is detailed with care.",
+    "On average, 23 days a year here never rise above freezing. Concrete poured in the cold needs blankets or heat, and framing that stays open through a winter needs a sheathing system that tolerates weather until the siding goes on. Building permits for additions are issued by Quincy's Inspectional Services Department, listed on our [Quincy page](/service-areas/quincy)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition framed in winter",
+  "text": "Our Lynnfield videos, about 20 miles north, were shot in cold weather: green-sheathed walls going up over a gray first floor, with rafters being set. It shows cold-weather framing on a detached house, not a Quincy lot."
+ },
+ "faqs": [
+  {
+   "q": "Can I add an in-law unit to my Quincy house?",
+   "a": "In a single-family zone, the state now allows one such unit by right within the size cap described above, though plans and a building permit are still required."
+  },
+  {
+   "q": "Is a second story cheaper than building out?",
+   "a": "It avoids a new foundation but may need the old one and the first-floor framing reinforced, and the house is opened to the weather while the roof is off. The estimate should price both options."
+  },
+  {
+   "q": "Will the new part match the old house?",
+   "a": "Matching means the same roof pitch, trim widths and siding exposure. Bring photos of the house to the estimate so those details are written into the scope."
+  }
+ ],
+ "sources": "Census building types; DOER code adoption list; state code snow table; NOAA normals; state ADU law; Title 5."
+}

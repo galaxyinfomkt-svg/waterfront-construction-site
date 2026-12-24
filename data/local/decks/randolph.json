@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "randolph",
+ "meta": "Decks in Randolph, MA: 117 frost nights a year, 35 psf ground snow, footings, ledger flashing, and the town's wetlands bylaw and delineation season.",
+ "answer": "Randolph averages about 117 nights a year at or below freezing, and the code expects decks there to carry 35 pounds of ground snow on each square foot, so a deck there is designed around frost and weight first. Waterfront Construction plans Randolph decks from the footings up; board and railing choices are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Ice in the ground and weight on top",
+   "paragraphs": [
+    "The thirty-year NOAA record puts Randolph's center at 117 nights a year below freezing, with gentle winters near 95 and harsh ones near 132. Freezing ground swells as moisture turns to ice, and a pier that stops short of the frost line rides up a fraction each season. Years later you see it as a gap opening between deck and house, or stairs that rock.",
+    "Each pier belongs below that line, on native soil nobody has dug before, wide enough for the load its post carries, with the inspector looking into the hole before it is poured. Helical piles are an option where digging is hard or the yard is full of roots, and they let the frame go up the same day.",
+    "On weight, the Massachusetts code assigns Randolph 35 psf of ground snow. A deck under a roof edge collects what slides off, so joist size and beam spans should be drawn for that drift, not copied from the deck being torn out."
+   ]
+  },
+  {
+   "heading": "The connection to the house",
+   "paragraphs": [
+    "On a raised ranch the deck often meets the upper level well above grade, sometimes with the ledger fastened to a rim board sitting on a block foundation. Confirm what the ledger will bolt into before the design is final. It should be through-bolted or fixed with rated structural screws, spaced off the house or covered by a flashing that laps under the siding, so rain does not soak the rim behind it.",
+    "Ask how the guard posts are anchored. A rail that wobbles on a deck eight feet up is a safety failure, and the post-to-joist connection is where most of them come loose."
+   ]
+  },
+  {
+   "heading": "Randolph's wetlands bylaw and the calendar",
+   "paragraphs": [
+    "Any deck fastened to the house is permitted work, filed with the Randolph Building Department as described on our [Randolph page](/service-areas/randolph). A yard that slopes toward a brook, a pond or a wet hollow brings a second review: the state buffer reaches 100 feet out from a wetland, and Randolph layers its own Wetlands Protection Bylaw, Chapter 196, on top, both handled by the Conservation Commission.",
+    "The Commission's winter delineation policy matters for scheduling: wetland boundaries are reviewed only between April 1 and December 1 unless it grants an exception. A spring deck on a wet lot should have its boundary question raised in the fall before."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Decks we have built",
+  "text": "The fullest deck series we have shot is across the New Hampshire line in Salem, some 44 miles north, a platform wrapped around an above-ground pool with gray boards, white rails and stairs on both the house and yard sides. A short video of another deck, with lattice around its base, has no town attached. Neither one involved a Randolph wetland filing."
+ },
+ "faqs": [
+  {
+   "q": "Who tells me how deep to dig?",
+   "a": "The Randolph building inspector enforces the frost depth. Get the number from that office with the permit, not from a neighbor's old deck."
+  },
+  {
+   "q": "Does a small deck near a brook involve the Commission?",
+   "a": "Size does not decide it; location does. Inside the buffer, expect a filing with the Commission."
+  },
+  {
+   "q": "Can I skip bolting the deck to the house?",
+   "a": "Yes, with an extra beam and row of piers next to the wall. That leaves the siding and rim board untouched."
+  }
+ ],
+ "sources": "NOAA frost normals; Mass. building code snow table; state wetlands regulations; Randolph Chapter 196 and delineation policy, cached copies 2026-12-24.",
+ "derived": {}
+}

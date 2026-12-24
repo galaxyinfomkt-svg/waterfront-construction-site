@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "quincy",
+ "meta": "Bathroom remodeling in Quincy, MA: small pre-1960 baths, stacked bathrooms in two-families and condos, drains, venting and waterproofing.",
+ "answer": "Quincy bathrooms are a regular request for Waterfront Construction. With 52% of the city's homes built before 1960 and more than half of all homes rented, a project here can mean a small, old bath that sits directly above another household's ceiling. The general scope of a bath project, from demolition to glass, sits on the [bathroom service page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small, older bathrooms",
+   "paragraphs": [
+    "A bath from before 1960 is usually compact, with a cast iron tub, a toilet close to the wall and a single window that served as the only ventilation. Under the tile there may be a mortar bed several inches thick, and under the floor, cast iron or galvanized drains that are near the end of their life. Opening the floor is the time to replace them.",
+    "In a room that small, layout choices are few. A tub swapped for a walk-in shower, a wall-hung vanity, a recessed niche or a pocket door can buy space without moving the drain. Shift the toilet even a few inches and the drain under it moves too, which is work a Massachusetts plumber files for; shifting a wall adds a building application. The [Quincy page](/service-areas/quincy) covers how the city takes those applications."
+   ]
+  },
+  {
+   "heading": "When there is a unit below",
+   "paragraphs": [
+    "Owners occupy 45% of Quincy's homes, so 55% are rented, and in two-families, triple-deckers and condo buildings the bathrooms are often stacked one above the other. A leak from a failed shower pan then shows up in a neighbor's ceiling. Ask what keeps water out behind the tile, a sheet membrane set in thinset or a painted-on one, and whether the pan will hold standing water for a day of testing before any tile is set.",
+    "An old window is not enough ventilation. Code wants the fan ducted all the way outside, never dumped into the attic, and in a stacked building finding that path is often the hardest part of the drawing. Outlets in the room all need ground-fault protection.",
+    "For a rented unit, agree with the tenant on dates and a backup bathroom before work starts. In a condo, check whether the association must approve plumbing changes and what hours it allows."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in photos",
+  "text": "Our bath photo set mixes several finished jobs, mostly tile showers behind clear glass, including corner units. Their towns are not listed, so treat them as examples of finish work, not as Quincy projects."
+ },
+ "faqs": [
+  {
+   "q": "Can a small bath fit a walk-in shower?",
+   "a": "Often, in the space of the old tub. The drain may move a short distance, which needs a plumbing permit."
+  },
+  {
+   "q": "Is my cast iron tub worth keeping?",
+   "a": "Sound enamel can be reglazed. Pulling the tub out, though, is the one chance to look at the drain and the joists under it."
+  },
+  {
+   "q": "How do I protect the apartment below during work?",
+   "a": "Shut off and cap the water where the work starts, protect the floor and, before tiling, test the shower pan with standing water."
+  }
+ ],
+ "derived": {"55": "100-45"},
+ "sources": "Census ACS 2020-2024 year built and tenure; state permit rules."
+}

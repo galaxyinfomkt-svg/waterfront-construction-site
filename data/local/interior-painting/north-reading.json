@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "north-reading",
+ "meta": "Interior painting in North Reading, MA: wall and ceiling prep, the 6 sq ft lead threshold per room in older homes, painting occupied homes and rentals.",
+ "answer": "Repainting rooms in North Reading comes down to what happens before the first coat: filling, sanding, spot-priming stains and protecting floors and furniture in a house people are living in. Where the paint underneath predates 1978, state lead rules also shape that prep. A written scope should go room by room, and our [interior painting page](/services/interior-painting) walks through the general sequence.",
+ "sections": [
+  {
+   "heading": "Older walls and the lead threshold",
+   "paragraphs": [
+    "Census tables show 57% of North Reading's housing went up before 1980, which puts a large share of the town's interiors inside the window when lead pigment was still sold. Massachusetts treats paid work in a pre-1978 home as regulated once it disturbs more than 6 sq ft of painted surface in a single room. Scraping a flaking bathroom ceiling, sanding a banister or pulling baseboard to replace it can pass that mark with very little work.",
+    "Crossing it changes the setup: plastic sealing off doorways and vents, drop sheets taped at the edges, hand scraping kept wet, any power sander fitted with a HEPA shroud, and a final pass with a HEPA vacuum followed by damp cloths. Rolling fresh paint onto intact old paint disturbs nothing and stays outside the rule, so a written scope ought to mark which rooms are repaint-only and which involve scraping or sanding."
+   ]
+  },
+  {
+   "heading": "Prep by surface",
+   "paragraphs": [
+    "Drywall in a 1980s or 1990s house needs nail pops reset, cracked tape joints cut out and refinished, and a primer over patched areas so the sheen stays even. Plaster in an older house calls for different handling: hairline cracks are routed and taped, loose plaster is reattached with washers, and a bonding primer goes over old calcimine or distemper ceilings that would otherwise flake.",
+    "Water stains, smoke and marker need a stain-blocking primer, or they bleed through two finish coats. Kitchens and baths take a satin or semigloss that can be wiped; ceilings take a flat that hides imperfections. Trim and doors painted with old oil-based enamel need a scuff sand and a bonding primer before any acrylic goes on, or the new coat peels like tape."
+   ]
+  },
+  {
+   "heading": "Painting around tenants and families",
+   "paragraphs": [
+    "Tenants occupy 16% of the town's homes. For an owner of a rented unit, lead matters at two moments: while the painters disturb old coatings, and later if a family with a child under six moves in. The gap between leases is the easiest time to deal with both. In a house where the owners stay put during the job, rooms are taken one or two at a time, furniture is grouped mid-floor under plastic, and the schedule says each morning which rooms are off limits. No building permit is needed for paint; local office details sit on our [North Reading page](/service-areas/north-reading)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should I clear out a room before the painters arrive?",
+   "a": "Pictures, curtains, small electronics and breakables are easier for you to pack. Larger pieces get pushed together and wrapped, and switch plates come off as part of the job."
+  },
+  {
+   "q": "Is one coat ever enough?",
+   "a": "Rarely. A sound wall staying close to its old color can sometimes take a single coat over spot primer, but a darker-to-lighter change or a lot of patching calls for primer plus two finish coats."
+  },
+  {
+   "q": "My ceiling has a brown ring from an old leak. Will paint cover it?",
+   "a": "Not by itself. Fix the leak first, then seal the ring with a stain-blocking primer; latex alone lets the stain bleed back through."
+  }
+ ],
+ "sources": "US Census, 2020-2024 ACS (B25034, B25003); 454 CMR 22.00.",
+ "derived": {}
+}

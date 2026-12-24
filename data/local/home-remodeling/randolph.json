@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "randolph",
+ "meta": "Home remodeling in Randolph, MA: opening walls, raised-ranch lower levels with legal egress, and layout changes in 2,481 condo and apartment units.",
+ "answer": "Changing the layout of a Randolph home depends on what kind of building it is: 2,481 units sit in buildings of five or more apartments or condos, where the walls you may move are limited, while a raised ranch or a 1980s colonial leaves more room to rework. Waterfront Construction plans those changes from the structure outward, and the sequence of a layout change is covered under [whole-home remodeling](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condos and apartments",
+   "paragraphs": [
+    "The Census count of 2,481 units in larger buildings covers apartment and condominium buildings of every size above four units. Inside one of those units, the walls between neighbors are fire-rated assemblies, the floors and ceilings usually belong to the association, and the plumbing stacks run through several homes. Removing an interior partition or relocating a kitchen is possible, but the master deed and the association's alteration rules come first, and some require drawings to be submitted before a contractor starts.",
+    "Sound matters here more than in a house. When a floor changes from carpet to hard flooring, associations often require an acoustic underlayment rated for impact noise. Ask for that rule in writing before choosing the floor."
+   ]
+  },
+  {
+   "heading": "Finishing the lower level of a raised ranch",
+   "paragraphs": [
+    "The raised ranch, a style the state inventory records often in Randolph, puts half its lower level below grade. That space is usually the least costly area of the house to finish, and it brings three questions. Is it dry? Look for efflorescence on the block, water lines on the bottom plate and a working sump or perimeter drain before framing anything. Is the ceiling high enough under the beams and ducts? And will a bedroom down there have a way out?",
+    "A new basement or lower-level bedroom needs an emergency escape and rescue opening under IRC R310, a window or door of the required size, sill height and well dimensions. Lower-level windows on a raised ranch are often short sliders set high in the wall, too small or too high off the floor to qualify, so plan on enlarging one.",
+    "Insulate block walls with rigid foam against the masonry, not batts against concrete, which trap moisture and grow mold."
+   ]
+  },
+  {
+   "heading": "Walls, beams and newer houses",
+   "paragraphs": [
+    "About 15% of Randolph homes were built in the 1980s and 9% in the 2010s. Houses from those decades often have engineered joists or trusses, which cannot be cut or notched the way sawn lumber can. Before a wall comes out, the bearing path has to be traced from roof to footing, and any new beam sized and shown on the permit drawings.",
+    "Layout and wall changes need a building permit, and new or moved plumbing, gas and wiring need permits from licensed trades. Randolph's Building Department handles them; how to reach it is on our [Randolph page](/service-areas/randolph)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my Randolph condo?",
+   "a": "Only with the association's approval and a building permit. Party walls and walls holding shared pipes are usually off-limits."
+  },
+  {
+   "q": "Does a finished lower-level room count as a bedroom?",
+   "a": "Only if it has a code-compliant escape opening, among other requirements. On septic, adding a bedroom also needs Board of Health review."
+  },
+  {
+   "q": "What tells you a partition carries weight?",
+   "a": "Joists or rafters landing on it from above, a girder or post lined up below it, or a wall stacked over it upstairs. Confirm on site before cutting."
+  }
+ ],
+ "sources": "Census units-in-structure and year-built tables; state historic inventory; IRC R310 egress rule.",
+ "derived": {}
+}

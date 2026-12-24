@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "braintree",
+ "meta": "Exterior painting in Braintree, MA: prep on old clapboard and trim, lead rules for pre-1978 homes, and Town Center Historic District review.",
+ "answer": "Waterfront Construction paints the outside of Braintree houses, a town where the state has inventoried 744 historic buildings and sites and where one local historic district reviews exterior changes. On an older house most of the work is preparation, and the paint is the short part. General scope and coatings are on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old wood and the styles on record",
+   "paragraphs": [
+    "The Massachusetts Historical Commission lists Colonial Revival as the style it recorded most often in Braintree, 162 times, followed by Queen Anne at 71, Federal and Craftsman at 47 each, and Greek Revival at 42. The oldest dated building on the list goes back to 1663.",
+    "Those styles carry a lot of trim: cornice returns, window caps, turned porch posts, shingled gables on the Queen Anne houses. Every piece of it holds layers of paint that have been put on over a century or more. Where the old film is cracked through to the wood, another coat on top will fail with it, so the estimate should say which areas get scraped and spot primed and which get taken down to bare wood.",
+    "Ask how failed caulk at the corner boards and window casings will be handled, whether loose glazing putty in old sash is part of the job, and which primer goes on bare cedar or pine. Paint applied over damp clapboard is a common cause of early peeling, so the crew should check the moisture after rain before starting a wall."
+   ]
+  },
+  {
+   "heading": "Lead on three quarters of the houses",
+   "paragraphs": [
+    "About 75% of Braintree's homes were built before 1980, and anything older than 1978 can carry lead paint somewhere under the newer coats. Massachusetts treats paid exterior work that disturbs more than 20 square feet of painted surface on such a house as lead work, which sets the rules for containment, ground covers and clean-up.",
+    "Ask how paint chips will be caught and bagged, whether power sanding is allowed and with what dust collection, and how the ground under each wall will be cleaned at the end of the day. A painter who cannot answer those three questions clearly should not be scraping a pre-1978 wall."
+   ]
+  },
+  {
+   "heading": "Color in the Town Center district",
+   "paragraphs": [
+    "Painting needs no building permit under the state code. Inside the Braintree Town Center Historic District, though, exterior changes seen from a public way go to the Historical Commission, which acts as the district commission. Whether a new color counts as such a change is a question to put to the commission before buying paint. The town's offices are listed on our [Braintree page](/service-areas/braintree)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How long between scraping and painting?",
+   "a": "Bare wood should be primed the same day or soon after, before it weathers. Leaving it gray for weeks weakens the bond of the primer."
+  },
+  {
+   "q": "Should I paint or stain cedar shingles?",
+   "a": "Shingles that were painted need paint again; stain will not hold over paint. Bare or previously stained shingles can take a solid or semi-transparent stain."
+  },
+  {
+   "q": "Do I need a lead test before painting?",
+   "a": "On a pre-1978 house it is safer to assume lead is present unless a test shows it is not. Either way, the crew should work as if it is."
+  }
+ ],
+ "sources": "MHC MACRIS inventory via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR; Braintree Historical Commission pages, read 2026-12-24."
+}

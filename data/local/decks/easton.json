@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "easton",
+ "meta": "Deck building in Easton, MA: 127 frost nights a year, footings that reach below frost, a flashed ledger and the town's wetland inquiry form.",
+ "answer": "An Easton deck has to survive about 127 nights a year at or below freezing, and in a town crossed by wetlands it may need the Conservation Commission before it needs a building permit. Those two facts shape the footings, the attachment to the house and the order of the paperwork; decking and railing materials are covered on [our decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings for this winter",
+   "paragraphs": [
+    "Thirty years of climate data (NOAA, 1991-2020) give Easton's town centre 127 frost nights in a typical winter, as few as 103 in a gentle one and up to 141 in a cold one. About 23 days pass without the thermometer getting above 32 degrees, and close to 3 nights each year drop to zero or lower. Each cycle of freezing and thawing heaves whatever is locked into the frozen crust of the yard.",
+    "Footings answer that by going under it. A poured pier should bear on undisturbed soil below the frost depth set by the code, with a base wide enough for the load its post carries. A flared or bell-shaped bottom resists the frozen ground grabbing the sides and lifting a smooth tube. Helical piles are another route on wet or soft ground, since they are screwed down to a measured resistance. Surface blocks have no place under a deck tied to a house; they move every spring."
+   ]
+  },
+  {
+   "heading": "Fastening to the house",
+   "paragraphs": [
+    "A deck tied to the house hangs roughly half its weight on one board, the ledger. That board should be fixed into a sound band joist with through-bolts or rated structural screws, with flashing tucked up under the siding and lapped down across its top edge, and spacers or a membrane behind it so trapped water can dry. Brick veneer and cantilevered floor overhangs cannot hold a ledger. On those houses an extra beam carried by its own line of piers lets the deck stand free of the wall.",
+    "From there the load travels down 6 by 6 posts set in metal bases, into beams notched or capped onto those posts, and through joist hangers made for treated wood. The inspector should be able to trace every step of that chain from the decking to the soil."
+   ]
+  },
+  {
+   "heading": "Wetlands come first",
+   "paragraphs": [
+    "State wetland rules can put any work within 100 feet of a resource area in front of the Conservation Commission (310 CMR 10.02). Easton's permitting guide recommends beginning with a Wetland Inquiry Form sent to the town's Environmental Planner. When a filing turns out to be required, it is made in the Conservation module of the online permitting system and ends in a public hearing that sometimes carries over to a later meeting. Clear that step before buying materials; Inspectional Services and its address are listed on [our Easton page](/service-areas/easton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "The deck we have recorded most fully circles an above-ground pool in Salem, NH, 53 miles north of Easton. In the photos: framing of treated lumber, gray boards edged with a border course, white posts and rails holding black balusters, and one stair from the back door plus another rising from the lawn. That deck is across the state line, and the pictures skip the digging of its footings."
+ },
+ "faqs": [
+  {
+   "q": "My deck sits a foot off the ground. Does it still need frost footings?",
+   "a": "When it is fastened to the house, yes: the house stays put through the winter and the deck would heave without them. A small platform standing on its own is a question for Inspectional Services."
+  },
+  {
+   "q": "How long does wetland review add?",
+   "a": "The town guide sets no fixed time and notes that a hearing can run across more than one meeting. Leave room for that in the plan."
+  },
+  {
+   "q": "Should the boards be pine or composite?",
+   "a": "Pressure-treated pine is cheaper to buy and wants a coat of stain every couple of seasons. Capped composite mostly asks for a wash. An estimate that prices both makes the trade-off plain."
+  }
+ ],
+ "sources": "Frost and cold: NOAA RCC-ACIS, PRISM, 1991-2020. Wetlands: 310 CMR 10.02; Town of Easton permitting guide, Fall 2024.",
+ "derived": {}
+}
