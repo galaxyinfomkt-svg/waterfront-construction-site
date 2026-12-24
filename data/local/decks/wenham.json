@@ -1,0 +1,45 @@
+{
+ "service": "decks",
+ "town": "wenham",
+ "meta": "Deck building in Wenham, MA: footings for about 120 frost nights a year, ledger flashing, wet low ground and Conservation Commission review. Free estimate.",
+ "answer": "Waterfront Construction designs and frames decks in Wenham, a low-lying town where the ground freezes and thaws through a long season. The parts that decide whether a deck stays level are below the boards: footings, the ledger and how water leaves the yard. Decking and railing choices are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost from fall into spring",
+   "paragraphs": [
+    "The 1991-2020 PRISM averages give Wenham about 120 frost nights a year, and the yearly count has run anywhere from 95 to 140. Every one of those nights pulls moisture in the soil into ice lenses, and soil that freezes around a shallow post lifts it a little each winter. A deck that has started to slope, or a stair that pulls away from the landing, is usually sitting on footings that stop short of the frost line or on blocks set on the lawn.",
+    "Ask how deep the footings go and what they bear on. A poured footing below the frost line, on undisturbed soil, with a metal post base that keeps the wood post off the concrete, is the standard to hold a quote to. Helical piles are an option where digging is hard or the soil is soft, and the estimate can price both.",
+    "At the house, the ledger board needs through-bolts or structural screws into the rim joist, with flashing that runs up behind the siding and over the top of the ledger. Vinyl or wood siding should come off where the ledger goes; bolting through it traps water against the framing."
+   ]
+  },
+  {
+   "heading": "Low ground and the wetland line",
+   "paragraphs": [
+    "The town center sits only about 62 feet above sea level, and low ground drains slowly, so on a Wenham lot the first question is where the nearest wetland edge lies. State rules let the Conservation Commission review work within 100 feet of a wetland before a permit issues, so a filing with the commission may come before the building permit. Starting that question early keeps lumber from sitting in the driveway.",
+    "Flat, damp yards also change the frame. Ground-contact rated lumber for posts and any joist close to grade, a gravel bed under a low deck so grass does not hold moisture against the wood, and enough clearance for air to move are cheap now and costly to add later.",
+    "Most Wenham houses are detached, 1,046 of them by the Census count, so the deck usually belongs to one owner and one yard. An attached deck still needs a building permit and must respect zoning setbacks from the lot line. How Wenham takes applications is on our [Wenham page](/service-areas/wenham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built",
+  "text": "About 20 miles northwest, across the state line in Salem, NH, we built a deck around an above-ground pool: pressure-treated framing, gray boards with a picture-frame border, white rails with black balusters, and stairs from the house and the yard. It shows framing and finish; it does not show a wetland filing."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if my Wenham yard is near a wetland?",
+   "a": "Ask the Conservation Commission or check the town's maps before drawing the deck. A wet corner, a stream or a pond behind the lot is a reason to ask."
+  },
+  {
+   "q": "Can a low deck sit on blocks instead of footings?",
+   "a": "A freestanding platform close to the ground sometimes can, but blocks on the lawn heave with frost. An attached deck needs real footings."
+  },
+  {
+   "q": "Is composite worth it on a shady, damp lot?",
+   "a": "Composite resists rot and needs less scrubbing, but it can grow mildew in shade too. Spacing the boards and keeping air moving under the deck matters for either material."
+  }
+ ],
+ "sources": "Frost nights: PRISM via NOAA RCC-ACIS, 1991-2020; USGS elevation; wetland buffer: 310 CMR 10.02; ACS 2020-24 (B25024).",
+ "derived": {}
+}

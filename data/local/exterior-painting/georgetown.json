@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "georgetown",
+ "meta": "Exterior painting in Georgetown, MA: 323 inventoried historic buildings, Greek Revival and Federal trim, scraping and the lead-safe threshold.",
+ "answer": "The state's historic inventory lists 323 buildings in Georgetown, nearly all of them from the eighteenth and nineteenth centuries, and the clapboards and trim on them carry many generations of paint. Exterior painting here is mostly preparation on old wood, done under the lead rule. The general process is on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The houses the inventory describes",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory, as mapped by MassGIS, records 31 Georgetown buildings dated before 1800 and 272 from the 1800s, with the oldest dated 1670. Among recorded styles, Greek Revival leads with 66 entries, Federal is close behind at 64, and then come Italianate with 27, Victorian Eclectic with 26 and Second Empire with 10.",
+    "Those styles carry the trim that takes the longest to paint: wide corner pilasters and returns on the Greek Revival houses, thin cornices and fanlights on Federal ones, bracketed eaves and window hoods on the Italianates. Each bracket and molding needs hand scraping and its own coats, and on a house of that age the trim can be the larger part of the labor, even though it is the smaller part of the surface."
+   ]
+  },
+  {
+   "heading": "Preparation on old clapboard",
+   "paragraphs": [
+    "Paint fails on old wood where moisture drives it off from behind, so the first question is why it is peeling. Look for missing flashing at the head of windows, gutters spilling against the wall, and interior humidity pushing out through uninsulated walls. Fixing the cause comes before any scraping.",
+    "Loose paint is then scraped and sanded to a firm edge, bare wood is primed the same day with a primer suited to old cedar or pine, open joints are caulked, and split clapboards are replaced to match. Two finish coats of exterior acrylic follow. The estimate should state how many coats, what gets primed, and which boards and trim pieces are being replaced."
+   ]
+  },
+  {
+   "heading": "Lead, color and the permit",
+   "paragraphs": [
+    "Paint on a house finished before 1978 is presumed to contain lead. On the outside, the state lead-safe rule applies once more than 20 square feet of painted surface is disturbed, which covers any real scraping job: plastic sheeting on the ground, no open-flame burning or dry power sanding, and cleanup of chips each day.",
+    "Painting is outside the building permit system under the state code. The state lists no local historic district in Georgetown, so color is left to the owner; the town's demolition delay bylaw covers demolition, not paint. More on the town is on our [Georgetown page](/service-areas/georgetown)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint over the old paint without scraping?",
+   "a": "Only where the old film is still stuck tight to the wood. A fresh coat laid over loose layers peels off with them, often within a season or two."
+  },
+  {
+   "q": "What is the right time of year to paint outside?",
+   "a": "Late spring through early fall, when the wood is dry and nights stay well above freezing so the paint can cure."
+  },
+  {
+   "q": "Does an old house need a special primer?",
+   "a": "Bare old wood takes an oil-based or bonding primer, and knots or stains may need a stain-blocking one. Ask which product the estimate names."
+  }
+ ],
+ "sources": "MHC MACRIS inventory via MassGIS; Georgetown demolition delay bylaw (ecode360, search-engine copy, 2026-12-24); lead rule 454 CMR 22.00."
+}

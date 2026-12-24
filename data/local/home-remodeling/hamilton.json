@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "hamilton",
+ "meta": "Whole-house remodeling in Hamilton, MA: opening walls, carrying loads, basement rooms with a fire exit, and work in two-families and condo buildings.",
+ "answer": "Waterfront Construction takes on layout changes in Hamilton houses: removing or moving walls, reworking floor plans and turning basements into living space. In an older house the structure sets the terms, so the plan should start with what each wall is carrying. How a remodel is planned and sequenced in general is set out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Before a wall comes out",
+   "paragraphs": [
+    "When a kitchen is opened to a living room in an older floor plan, the first question is whether the wall is bearing. In a gable-roofed house, the wall that runs down the middle parallel to the ridge usually supports the joists overhead. Taking it out means a beam, flush in the ceiling or dropped below it, with posts that carry the load down through the floor to a footing in the basement.",
+    "Older framing has its quirks. Balloon-framed walls in prewar houses run studs from the sill to the roof, so a fire could climb the cavity unchecked; any wall opened up should get fire blocking at the floor lines. Midcentury houses sometimes have joists spliced over a central girder that was never meant to lose its support. A layout change needs a building permit, and the drawings should show how each load is carried.",
+    "Walls also hide services. Ducts, a plumbing vent, a gas line or a junction box inside a partition all have to be rerouted, and moved plumbing, gas or wiring needs permits from Massachusetts-licensed trades."
+   ]
+  },
+  {
+   "heading": "Basements as living space",
+   "paragraphs": [
+    "A finished basement adds room without a new roof, but a few items are fixed by code. Any sleeping room below grade has to have a way out in a fire, a window or door big enough for an adult to climb through, with a window well that lets it open fully. Ceiling height after ducts and beams are boxed in has to meet the minimum. Moisture comes first: check for water stains, efflorescence and damp walls through a spring thaw before framing, and put rigid foam board directly on the concrete rather than fiberglass that can trap dampness."
+   ]
+  },
+  {
+   "heading": "Shared buildings",
+   "paragraphs": [
+    "Hamilton is mostly single-family, but the Census counts 127 two-family homes, 47 homes in three- and four-unit buildings and 207 in buildings of five or more. In those, one owner's remodel touches a neighbor's ceiling, a shared stair or the fire-rated assembly that divides units. Condo associations often have to approve structural and plumbing work, and a fire-rated wall or floor between units has to stay rated after the changes.",
+    "Listing is a separate matter. The Asbury Grove Historic District is one of Hamilton's two areas on the National Register; that listing records the area's history, while the local district is the one with a review board. The [Hamilton page](/service-areas/hamilton) explains the difference between that listing and the local district review."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Look in the basement and attic for what sits on or under it: joists that end or splice over it, or a girder below. A builder or engineer should confirm before any cutting."
+  },
+  {
+   "q": "Can a basement bedroom be legal?",
+   "a": "Yes, with an escape window or door, enough ceiling height, smoke and CO alarms and a dry space. A permit is needed for the work."
+  },
+  {
+   "q": "Does my condo association have to approve a remodel?",
+   "a": "Often, when the work touches structure, plumbing, shared walls or the exterior. Read the master deed and rules before getting prices."
+  }
+ ],
+ "sources": "Building counts from ACS 2020-24 table B25024; egress rule IRC R310; National Register data from MACRIS; Hamilton permit pages, search copy 2026-12-24."
+}

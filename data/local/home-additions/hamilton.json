@@ -1,0 +1,48 @@
+{
+ "service": "home-additions",
+ "town": "hamilton",
+ "meta": "Adding on in Hamilton, MA: zoning setbacks, septic or sewer for a new bedroom, the state ADU rule, and district commission approval near the center.",
+ "answer": "Waterfront Construction plans and builds additions in Hamilton. Ahead of any drawings, four questions set the limits: what the zoning allows on the lot, how the house handles wastewater, whether the new space could be an accessory apartment, and whether the house sits in the local historic district. How an addition goes from foundation to finish is explained on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Lot, setbacks and wastewater",
+   "paragraphs": [
+    "Every addition goes through a building permit and must satisfy zoning: how far the building must stay from each lot line, lot coverage and height. Those numbers belong to the zoning district of your lot, so ask the town for them, or have a plot plan drawn, before an architect's meter starts. A survey that shows the existing house and the lot lines is worth more at this stage than any rendering.",
+    "Wastewater is the next gate. On a private septic system, each added bedroom goes before the local health board under Title 5, the state septic code, and the system may need to be sized up or replaced to approve the new bedroom count. A home office or family room with no closet is treated differently from a bedroom, so be clear about the use. If the house is on a municipal sewer line, ask whether the connection needs anything for the added fixtures. We have not confirmed which Hamilton streets have sewer, so check yours early."
+   ]
+  },
+  {
+   "heading": "An apartment by right",
+   "paragraphs": [
+    "State law changed on February 2, 2025: a lot zoned for single-family use may now carry one accessory dwelling unit with no special permit, capped at 900 square feet, or at half the floor area of the primary dwelling when that is the smaller number. It still needs a building permit and has to meet the building code for a separate unit, including its own egress and smoke alarms. Ask the town how it applies the state rule before deciding between a family room and a small apartment over the garage."
+   ]
+  },
+  {
+   "heading": "Matching the old house",
+   "paragraphs": [
+    "Hamilton's Historic District Handbook says a new addition inside the district needs approval from the Historic District Commission before work begins. That review looks at massing, rooflines, windows and materials as seen from the street, so a design that steps the addition back from the front and keeps the old roof readable tends to fit. The [Hamilton page](/service-areas/hamilton) covers the district and the permit office.",
+    "Outside the district the goal is the same one a careful builder sets anyway. Match the roof pitch and the eave height or contrast them on purpose, keep the new floor at the old floor's height so the doorway between them stays flush, and pick siding, trim widths and window proportions from the old part of the house. Tying a new foundation to an old one also needs attention: the footing has to reach frost depth even where the old house sits on fieldstone, and the joint between them has to drain away from both."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition going up",
+  "text": "Our framing videos come from an addition in Lynnfield, about 11 miles southwest of Hamilton, filmed in winter: new walls in green ZIP System sheathing over the old first story with its gray siding, while the rafters and the red roof panels were still going on. They show the structure during framing, not zoning, septic or district review."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a bedroom if my house is on septic?",
+   "a": "Possibly, though the health board weighs the new bedroom count under Title 5, and the system may need upgrading first. Start with the septic records for the property."
+  },
+  {
+   "q": "Is an accessory apartment allowed on my lot?",
+   "a": "State law permits one ADU per single-family lot as of right, at 900 square feet at most or half the primary dwelling if that is less. Permits and the building code still apply."
+  },
+  {
+   "q": "Does an addition in the historic district need extra approval?",
+   "a": "Yes. The town's district handbook says a new addition there needs the Historic District Commission's approval before work begins."
+  }
+ ],
+ "sources": "780 CMR; 310 CMR 15.000 (Title 5); MA ADU law effective 2025-02-02; Hamilton HHDC handbook, search copy 2026-12-24."
+}

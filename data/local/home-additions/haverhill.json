@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "haverhill",
+ "meta": "Home additions in Haverhill, MA: plot plan from Engineering, setbacks, sewer or septic, the state ADU rule on single-family lots, matching an old house.",
+ "answer": "An addition in Haverhill starts with a plot plan from the city's Engineering Department and a zoning check on setbacks, ahead of any drawings for the new rooms. Waterfront Construction designs and builds additions from its Northborough office, and the nearest ones we have photographed are two Lynnfield projects about 16 miles south. Foundations, framing and the order of an addition are covered on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Lot, zoning and the paperwork order",
+   "paragraphs": [
+    "Any addition calls for a building permit and has to respect the zoning distances from the lot lines. In Haverhill, the plot plan that shows those distances comes from the Engineering Department in Room 300 at City Hall, and the permit itself is filed with Inspectional Services in Room 214. If the plan puts the addition inside a required distance, relief from the zoning board comes first, and construction drawings wait until that is settled.",
+    "Ask early whether the house is on city sewer or a private septic system. On septic, one more bedroom sends the plan to the Board of Health to check the system's capacity under Title 5, and an undersized system can change the plan or the budget more than the addition itself. In a local historic district, an addition visible from the street also goes before the district commission."
+   ]
+  },
+  {
+   "heading": "Accessory units on single-family lots",
+   "paragraphs": [
+    "Detached single-family houses make up 41% of Haverhill's homes, and those lots are where the state's accessory-unit law applies. Since February 2, 2025, an owner there may add one accessory dwelling unit by right, no larger than 900 square feet, or smaller if half the main house comes to less. It might be a wing with its own kitchen, a garage turned into living space or an apartment over a new garage; building code, setbacks and the reasonable parking and design limits a city may adopt still apply.",
+    "An ADU is planned like a small house: separate heat or a split system, its own egress, fire separation from the main house where the code calls for it, and utility capacity checked for the extra load."
+   ]
+  },
+  {
+   "heading": "Tying new to old",
+   "paragraphs": [
+    "A new wing on a nineteenth-century house rarely lines up. Floor heights differ, old walls lean, and the original roof pitch may not suit modern framing. Decide early whether the floors will meet level or with a step, how the new roof ties into the old one without trapping snow and water in a valley, and whether the siding, trim and windows will match the main house or deliberately read as new. City offices for the permit and zoning steps are on our [Haverhill page](/service-areas/haverhill)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed while it was framed",
+  "text": "Lynnfield, about 16 miles south of Haverhill, is where we filmed an addition going up in the cold months: new upper walls clad in green ZIP System panels, the existing ground floor still in its gray siding, roof rafters set and red sheathing partly on. A separate Lynnfield case study has the completed two-story addition with arched black windows. Neither one shows a Haverhill permit or an accessory unit."
+ },
+ "faqs": [
+  {
+   "q": "Should we go up or out?",
+   "a": "Out takes yard inside the setbacks plus a new foundation. Up keeps the yard, but someone has to confirm that the walls and footings already there can carry another story."
+  },
+  {
+   "q": "Can an addition be framed in winter?",
+   "a": "Yes, the Lynnfield footage was shot in winter. Fresh concrete has to be kept from freezing while it cures, and the shell should be closed in quickly."
+  },
+  {
+   "q": "Does an ADU need a separate address or meter?",
+   "a": "Ask the city. Utility meters and addressing are local decisions; the state rule covers whether the unit is allowed, not how it is metered."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR; 310 CMR 15.000; Haverhill City Hall pages (search copy), 2026-12-24.",
+ "derived": {}
+}

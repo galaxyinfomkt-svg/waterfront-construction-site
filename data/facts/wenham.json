@@ -276,6 +276,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Wenham Building Department (Town of Wenham). Building permits are filed online: the department page says the town uses the Accela Civic Platform for online permitting and asks applicants to review the fee schedule and call with fee questions before submitting. Wiring inspections go through the Inspector of Wires and plumbing and gas through the Plumbing & Gas Inspector, both listed on the same page. Office street address and hours not confirmed (wenhamma.gov refused connection on 2026-12-24), so name no address.",
+  "permitSource": "Wenham Building Department page, wenhamma.gov/town_government/departments/building_department.php, search-engine copy read 2026-12-24 (direct fetch refused)",
+  "localRule": "Wenham voters created a Main Street historic district in 1972 and a Historic District Commission under M.G.L. c.40C; the commission meets monthly to review applications for Certificates of Appropriateness (wenhamma.gov Historic District Commission page, search-engine copy, 2026-12-24).",
+  "notConfirmed": "office street address, phone and hours; whether a demolition delay bylaw is in force (a 2016 town meeting took no action on one, and the town site shows a later proposed draft); whether the district commission reviews paint color; permit fees; local wetlands bylaw"
+ },
  "_allowedNumbers": [
   "0",
   "2",
@@ -300,6 +307,7 @@
   "30",
   "36",
   "39",
+  "40",
   "43",
   "49",
   "52",
@@ -325,9 +333,12 @@
   "1334",
   "1658",
   "1961",
+  "1972",
   "1991",
+  "2016",
   "2020",
   "2024",
+  "2026",
   "25003",
   "25024",
   "25034",

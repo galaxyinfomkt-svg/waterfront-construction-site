@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "georgetown",
+ "meta": "Bathroom remodels in Georgetown, MA: small pre-war baths, cast iron drains, waterproofing a new shower, outdoor venting, GFCI and plumbing permits.",
+ "answer": "About one Georgetown home in seven was built before 1940, when a single small bathroom was squeezed into a house that was never planned around one. Remodeling those rooms, and the 1950s baths after them, is mostly about drains, water behind the tile and air. Fixtures and finishes are covered on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Old baths in a town of old and new houses",
+   "paragraphs": [
+    "The Census puts 15% of Georgetown's housing before 1940, 3% in the 1940s and 14% in the 1950s. In houses from those years the bathroom was often fitted into a former bedroom corner or a space under the eaves, with the tub wedged between two walls and the toilet set where the stack happened to run.",
+    "Under the floor, expect a cast iron stack with lead-caulked joints, a lead closet bend under the toilet in the oldest houses, and galvanized or early copper supply lines. Floor joists are frequently notched or cut for the drain. When the tile and subfloor come up, those joists should be inspected and sistered where they were weakened, because a new tile floor needs a stiff base or it will crack along the grout lines."
+   ]
+  },
+  {
+   "heading": "Keeping water out of the walls",
+   "paragraphs": [
+    "A tiled shower is only as good as what lies under the tile. Grout and tile let water through, so the wall behind them needs cement board or foam board covered with a continuous waterproofing membrane, with the seams and screw heads sealed and the membrane lapped into the shower pan or the curbed base. Ask which system the estimate uses and whether it is one manufacturer's tested assembly.",
+    "Many older baths were built with a window and no mechanical exhaust. A new fan must discharge straight outside, through a roof jack or a wall hood, so the steam does not condense on cold sheathing in the attic. GFCI protection is required at every outlet in the room, and an electric floor-warming mat gets a circuit of its own."
+   ]
+  },
+  {
+   "heading": "Moving fixtures and the permits",
+   "paragraphs": [
+    "New tile on the existing layout needs no building permit. Relocating a toilet, a shower or a vanity drain means a plumbing permit taken out by a licensed plumber, and shifting a partition to gain space means a building permit as well. In a small pre-war bath, a few inches found by moving a wall can be the difference between a tub and a walk-in shower. Town details are on our [Georgetown page](/service-areas/georgetown)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished baths we have photographed",
+  "text": "Our bath photo set gathers several remodels in Massachusetts, with the towns left off: curbless and curbed tiled showers, a pair of corner neo-angle enclosures, a tub with a single hinged glass panel, and glass with no frames. Each picture is of a completed room; none shows the membrane or the drain under the tile."
+ },
+ "faqs": [
+  {
+   "q": "Will a walk-in shower fit where my tub is now?",
+   "a": "In most cases, if the drain can be relocated beneath the floor. The depth of the joists and the slope the drain needs decide how low the base can sit."
+  },
+  {
+   "q": "Is the original cast iron stack worth keeping?",
+   "a": "If it is sound and the plan leaves it in place, it can stay. Cracks, rust-through or a relocation are the reasons to cut it out."
+  },
+  {
+   "q": "What causes paint to peel on a bathroom ceiling?",
+   "a": "Moist air that has nowhere to go. An exhaust fan sized to the room, ducted outdoors and run for a while after each shower, usually ends it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Massachusetts plumbing and electrical rules; building code 780 CMR."
+}

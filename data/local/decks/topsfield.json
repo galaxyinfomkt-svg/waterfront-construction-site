@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "topsfield",
+ "meta": "Deck building in Topsfield, MA: 123 frost nights a year, footings, ledger, the town wetlands bylaw, septic layout and the deck permit.",
+ "answer": "NOAA averages show 123 nights a year at or below freezing in Topsfield, ranging from 98 in a mild year to 141 in a hard one, so frost under the posts is the first thing a Topsfield deck has to beat. The second can be water: Topsfield has its own wetlands bylaw, which adds a local filing to the state one.",
+ "sections": [
+  {
+   "heading": "Footings that stay put",
+   "paragraphs": [
+    "Every one of those freezing nights pushes frost a little deeper into the yard, and soil that freezes around a shallow post lifts it. Footings need to go below the frost line onto undisturbed ground, with a concrete pier or a precast base sized for the load. Ask how the holes will be dug, when the inspector sees them, and what the plan is if the auger hits ledge or a boulder.",
+    "Watch the low corner of the yard. Ground that holds water freezes harder, so a post there may need a wider footing or a different spot."
+   ]
+  },
+  {
+   "heading": "The ledger and the frame",
+   "paragraphs": [
+    "Where the deck attaches to the house, the ledger should be bolted or screwed through the rim joist with structural fasteners, never nailed through the siding, and covered with flashing that sheds water past it. A freestanding deck on its own beams avoids the ledger entirely and can make sense on a house with brick, stone or an uncertain rim.",
+    "Joist size and spacing follow the decking you choose; composite boards usually need closer spacing than treated wood. Spans, rail heights and stair rules are laid out on our [deck page](/services/decks)."
+   ]
+  },
+  {
+   "heading": "Wetlands, septic and the permit",
+   "paragraphs": [
+    "Topsfield's Conservation Commission administers the state Wetlands Protection Act and the town's General Wetlands Bylaw, Chapter 62, and most filings are made under both. Under the state rule, work within 100 feet of a wetland can need review; we could not confirm the width the local bylaw uses. For a small deck in the buffer zone, the Commission's administrator permit (TCCAP) may apply. Call the Conservation Administrator before drawing plans if a stream, swamp or wet meadow lies behind the house.",
+    "If the lot is on septic, locate the tank, the distribution box and the leach field before marking footings, because posts and heavy machines do not belong over them.",
+    "An attached deck needs a building permit. Contact details for both commissions are on our [Topsfield page](/service-areas/topsfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Decks with full photo sets",
+  "text": "Our pool deck in Salem, NH, about 16 miles northwest, has photos of the treated frame, gray decking with a picture-frame border and white rails with black balusters. A separate walk-around video shows a deck with lattice skirting; that job is posted without its town."
+ },
+ "faqs": [
+  {
+   "q": "Does a ground-level deck need a permit?",
+   "a": "An attached deck does. A low freestanding platform may not, but the building official decides; ask before building."
+  },
+  {
+   "q": "What if my yard is near a wetland?",
+   "a": "Call the Conservation Administrator first. Some small projects qualify for the TCCAP; others need a full filing."
+  },
+  {
+   "q": "Can I reuse my old footings?",
+   "a": "Only if they are deep enough, sound and sized for the new load. Dig one out to check before deciding."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; Topsfield Conservation Commission pages (search-engine copy, 2026-12-24); 310 CMR 10.02.",
+ "derived": {}
+}

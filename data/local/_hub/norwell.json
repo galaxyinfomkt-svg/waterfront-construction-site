@@ -1,0 +1,59 @@
+{
+ "service": "_hub",
+ "town": "norwell",
+ "meta": "Norwell, MA home improvement: 3,827 homes with a 1968 median, the Building Department at 345 Main Street, the town wetlands bylaw, free written estimates.",
+ "answer": "Norwell sits in Plymouth County, roughly 45 miles east of our base at 44 Bearfoot Road in Northborough. Waterfront Construction, owned and run by Ernando Nunes since 2017, takes on exterior and interior work in Norwell: siding, windows, entry and patio doors, decks, painting, kitchens, bathrooms, additions and layout remodels. Each estimate is written out item by item and costs nothing.",
+ "sections": [
+  {
+   "heading": "The housing stock in numbers",
+   "paragraphs": [
+    "The Census survey for 2020 to 2024 counts 3,827 homes in Norwell. The middle one was built in 1968. Detached single-family houses account for 3,489 of them, or 91%, and 92% of the occupied homes are lived in by their owners. So in Norwell nearly every project is on a freestanding house whose owner makes the decisions, with no condominium board to clear first.",
+    "Age is where the variety shows up. About 18% of the homes predate 1940, the 1940s added only 3%, and then the town grew fast: the 1950s, 1960s and 1970s together account for 47% of what stands today. Building slowed after 1980, with 8% from the 1980s, 7% from the 1990s, 10% from the 2000s and 6% since 2010. A Norwell estimate therefore starts with one question, which era the frame belongs to, because a house from before 1940 and a 1970s colonial hide very different things behind the same kind of wall.",
+    "The Census estimate of the middle home value is $865,700. The town center lies at about 79 feet above sea level."
+   ]
+  },
+  {
+   "heading": "Building permits at 345 Main Street",
+   "paragraphs": [
+    "Permits are issued by the Norwell Building Department, part of the town's Division of Inspections, at 345 Main Street, Norwell, MA 02061. The department's page says building, plumbing and electrical permits are needed both for work on existing structures and for new ones, and it asks owners to check with the office before any work begins, since some small jobs may be exempt. Its permitting page says review can take up to 2 working days before a permit is issued. A gas permit that involves a propane tank also needs a fuel storage permit from the Norwell Fire Department, and the proposed work has to meet the Norwell Zoning Bylaw as well as the state building code.",
+    "We read these pages through search-engine copies on December 24, 2026, because townofnorwell.net refused a direct request that day. Whether applications can be filed online, and through which system, was not confirmed; call the office before planning around it.",
+    "For any owner-occupied home of one to four units, Massachusetts requires a registered home improvement contractor. Waterfront Construction, Inc. holds registration #196540, valid through 2028."
+   ]
+  },
+  {
+   "heading": "A town bylaw for wet ground",
+   "paragraphs": [
+    "Norwell runs its own wetlands bylaw alongside the state Wetlands Protection Act, and its Conservation Commission, also at 345 Main Street, administers both. Unless the Commission permits it, nobody may fill, dredge, alter or build on or within 100 feet of a bank or freshwater wetland. The Commission's regulations, amended in February 2024, add a 50-foot zone measured from a vegetated wetland and state that they apply in addition to the state rules. With the North River running along part of the town line, an owner who is unsure whether the yard is covered can ask the Commission in writing for a determination before anything is designed."
+   ]
+  },
+  {
+   "heading": "Old houses and the Norwell Village Area",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 510 Norwell buildings. The oldest carries a date of 1674, and 122 are dated before 1800. The Norwell Village Area is on the National Register of Historic Places, but the state inventory shows no local historic district in town. That matters for planning: a National Register listing records significance and does not, by itself, require a homeowner to get approval for paint, siding or windows. The exterior painting page for Norwell looks at the house styles the inventory records."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Nearest project with photos",
+  "text": "We have no published case study in Norwell yet. The closest is a covered porch added across the front of a two-story colonial in Needham, about 24 miles west, documented from the digging along the house and the new concrete foundation through the framing of posts and roof. It does not show the finished porch or any work in Norwell."
+ },
+ "faqs": [
+  {
+   "q": "How far away is your office?",
+   "a": "About 45 miles in a straight line, at 44 Bearfoot Road, Northborough. Call (508) 816-2726, Monday through Saturday, 7am to 6pm."
+  },
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "[Hanover](/service-areas/hanover) is about 3 miles south. Marshfield and [Rockland](/service-areas/rockland) are each about 7 miles away, and Weymouth and Abington about 9."
+  },
+  {
+   "q": "My house is near the Norwell Village Area. Do I need a commission's approval to change the outside?",
+   "a": "The state inventory shows no local historic district in Norwell, so no district commission reviews ordinary exterior work. Permits and the wetlands bylaw still apply where the work calls for them."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Norwell Building Dept. and Conservation Commission pages, search-engine copies read 2026-12-24.",
+ "derived": {
+  "47": "14+18+15"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "wenham",
+ "meta": "Bathroom remodeling in Wenham, MA: 1960s and 1970s hall baths, waterproofing behind tile, fans ducted outdoors, pipes off cold walls. Free estimate.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Wenham, where nearly a quarter of the houses date from the 1960s and 1970s and many baths still sit on the original drain lines. Rebuilding one is mostly about what goes under the tile: the drain, the waterproofing and the vent. Shower, tub and vanity options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The hall bath of a 1960s or 1970s house",
+   "paragraphs": [
+    "The Census places 12% of Wenham's homes in the 1960s and another 12% in the 1970s, 24% in all. A bath from those years tends to follow a pattern: a steel or cast-iron tub along an exterior wall, wall tile glued to greenboard or floated in mortar, a single vanity, and a window in the shower or no fan at all. Each piece has its own way of failing. Greenboard behind a shower softens once water gets past the grout, the steel tub's drain shoe corrodes, and a window inside the shower rots at the sill.",
+    "When the tile comes off, ask for the shower walls to go back on a tile backer, cementitious or foam, under a waterproofing layer, either a liquid membrane rolled to the stated thickness or a sheet membrane lapped at the seams, carried down into the pan or over the tub flange. A curbless or walk-in shower needs the floor recessed or built up so the slope reaches the drain, which is a framing question as much as a tile one.",
+    "Old drain lines deserve a look while the floor is open. Cast iron with a crack along the bottom, galvanized branch lines and a missing or undersized vent all show up as slow drains and gurgling, and a camera or a quick look through the opening tells you which."
+   ]
+  },
+  {
+   "heading": "Cold walls and moist air",
+   "paragraphs": [
+    "Wenham averages about 2 nights a year at zero Fahrenheit or below, and those are the nights a supply pipe in an outside wall freezes. If the tub or vanity sits on an exterior wall, insulate behind the pipe on the cold side, or move the lines into an interior partition while the wall is open.",
+    "Each bathroom's exhaust fan has to discharge outside the house, never just into attic space, and GFCI protection on every receptacle. Size the fan to the room and use a timer or humidity switch so it runs long enough after a shower to clear the air.",
+    "Retiling alone needs no building permit. Relocating the drain for a toilet, a shower or a vanity requires a plumber's permit, and moving walls means a building permit. The town schedules plumbing inspections with its own inspector; see our [Wenham page](/service-areas/wenham) for the department."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bath projects on file",
+  "text": "We have photos from several Massachusetts bathroom jobs posted without their towns: tiled showers you walk into, two neo-angle glass enclosures, and a tub-shower behind a hinged glass panel. Those pictures are of completed rooms; they do not include a Wenham bath or the layers behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub stay while the walls are retiled?",
+   "a": "Yes, if it is sound and level. The new wall board and membrane should lap over the tub flange so water runs into the tub rather than behind it."
+  },
+  {
+   "q": "Is a window in the shower a problem?",
+   "a": "It can be. If it stays, it needs a sloped, waterproof sill and a frame that tolerates water, or it can be replaced with a smaller unit set higher."
+  },
+  {
+   "q": "Will a new bath fan need a hole in the roof?",
+   "a": "Not always. A sidewall vent or a soffit vent with a proper fitting can work, as long as the duct ends outdoors."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Wenham (B25034); PRISM climate grid via NOAA ACIS; state plumbing and wiring codes.",
+ "derived": {
+  "24": "12+12"
+ }
+}

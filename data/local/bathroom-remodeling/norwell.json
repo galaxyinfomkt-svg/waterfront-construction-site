@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "norwell",
+ "meta": "Bathroom remodeling in Norwell, MA: tight baths in pre-1960 and 1970s houses, relocating drains, the membrane behind tile, outdoor-vented fans.",
+ "answer": "Waterfront Construction remodels bathrooms in Norwell, where a good part of the housing is old enough that the bath has already been redone once, often over the original. The job is about what happens to water: where it drains, where its vapor goes and what keeps it out of the walls. The general scope and sequence are on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Tight rooms and layered floors",
+   "paragraphs": [
+    "The Census puts 35% of Norwell's homes before 1960, and another 15% were built in the 1970s. Bathrooms of that vintage are tight, often five feet wide with the tub across the far end, and many were updated by covering rather than removing: tile laid on tile, a fiberglass surround over plaster, sheet vinyl over a mortar bed. Demolition tends to uncover those layers, and sometimes a spongy subfloor around a toilet whose wax seal gave out long ago.",
+    "In a small room, the layout gains come from moving fixtures, and moving fixtures means moving drains. Relocating a toilet, shower or sink drain is plumbing work that a licensed plumber must permit, and under an old floor the new pipe has to hold its pitch across joists never meant to be cut. Ask the estimate to say whether the joists will be notched, doubled or framed around, and whether the old cast-iron stack stays."
+   ]
+  },
+  {
+   "heading": "Keeping water in the shower",
+   "paragraphs": [
+    "Grout soaks up water, and so does the tile body at every hairline crack. What actually keeps the wall dry is a membrane, in sheet or liquid form, applied over cement board or foam board, tied into the shower pan and taken above the shower head, with seams and screw heads sealed. A tiled shower built over drywall or plain backer board can look perfect for a year and fail behind the tile. A curbless shower also needs a sloped floor and, in an old house, may need the subfloor dropped between the joists.",
+    "Moisture also has to leave the room. Code wants the fan ducted straight to the outside, out a wall or through the roof, never just dumped into the attic, and each receptacle in the bath on a ground-fault protected circuit. On an old house, routing that duct across the attic is part of the plan, not an afterthought.",
+    "New tile on the same layout is not building-permit work, while shifting a wall is. The town office is described on our [Norwell page](/service-areas/norwell)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Our bathroom photos come from a handful of Massachusetts jobs whose towns we have not published. They show finished rooms, among them walk-in showers in tile, a pair of neo-angle enclosures and a tub-shower behind one hinged glass panel, not the membrane or drain work behind the tile, and none is documented in Norwell."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub space become a shower?",
+   "a": "Usually, since the usual five-foot tub alcove makes a roomy shower. The drain shifts and the floor needs slope, so what is under the floor is checked first."
+  },
+  {
+   "q": "Is a bathroom fan into the attic acceptable?",
+   "a": "No. It has to discharge outdoors, or the moisture condenses on the roof sheathing."
+  },
+  {
+   "q": "Can new tile go over the old tile?",
+   "a": "It is possible on a sound floor, but it raises the height and hides whatever is underneath. On an older bath, removing it is usually wiser."
+  }
+ ],
+ "sources": "Year built: ACS 2020-24 (B25034). Plumbing, venting and GFCI rules: MA plumbing and electrical codes as summarized on our bathroom page.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "atkinson-nh",
+ "meta": "Kitchen remodeling in Atkinson, NH: propane in 747 homes against utility gas in 331, NH licensed trades on each permit, and what older walls hold.",
+ "answer": "A kitchen remodel in Atkinson, NH often turns on the fuel: 747 homes here heat with bottled gas and only 331 with utility gas, so a new range usually means a propane line, not a gas main. Waterfront Construction lays out the room, the trades and their permits at the estimate; how the work runs from demolition to final is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Propane, electric or gas from the street",
+   "paragraphs": [
+    "Those Census counts describe heating fuel, not cooking, but they show where gas comes from in town. Where a house already has a propane tank, a gas range can be fed from it with a new branch line, sized for the appliance and run by a licensed gas fitter. Where it has none, the choice is a new tank set to the propane supplier's clearance rules or an electric or induction range on its own dedicated circuit. Decide this before the cabinet layout is final, because it fixes where the range sits.",
+    "A range hood belongs in the same decision. A strong hood pulls a lot of air out of a tight house, and a large unit may need a makeup-air path so it does not backdraft the oil burner or water heater. Ask the hood's rating at the estimate, not after the duct is cut."
+   ]
+  },
+  {
+   "heading": "Which trades sign which permits",
+   "paragraphs": [
+    "Atkinson's Building Department issues trade permits only to New Hampshire licensed electricians, plumbers and gas fitters, who sign the application, show the license and pay when they pick it up at Town Hall. A kitchen that moves the sink, adds a dishwasher circuit and runs a gas line can involve three trade permits besides any building permit for walls. The estimate should name who pulls each one.",
+    "Cabinets, counters, flooring and paint on their own fall outside the town's building permit list, but taking out or moving a wall does not. If an opening goes into a bearing wall, expect a beam size from an engineer or a span table and a header detail the inspector can check. The filing steps are on our [Atkinson page](/service-areas/atkinson-nh)."
+   ]
+  },
+  {
+   "heading": "Behind walls from 1980 and earlier",
+   "paragraphs": [
+    "With a median build year of 1980, many Atkinson kitchens are on their first or second set of cabinets. Opening their walls tends to show the work of that era: two-wire circuits without a ground in the oldest rooms, counters with too few small-appliance circuits for modern use, and a few houses from the late 1960s and early 1970s wired with aluminum branch circuits, which need special connectors. Ask the electrician to look in the panel before the design is priced.",
+    "Plumbing often shows cast-iron or galvanized drains in the older houses and plastic in later ones, and a galvanized line is worth replacing while the wall is open. If the house is on a private well, keep any water treatment equipment reachable, under the sink or in the basement below."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen in Mansfield",
+  "text": "The kitchen we finished in Mansfield, MA, about 56 miles south, has white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash. The photos show the completed room. They do not show the rough-in, a propane line or an Atkinson house."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to replace kitchen cabinets in Atkinson?",
+   "a": "Cabinets and counters are not on the town's building permit list, but new wiring, plumbing or gas work needs a trade permit from a New Hampshire licensed tradesperson."
+  },
+  {
+   "q": "Can I switch from an electric range to gas?",
+   "a": "Yes, if propane is available or a tank can be placed. A licensed gas fitter sizes and permits the line, and the range location should be fixed before cabinets are ordered."
+  },
+  {
+   "q": "Will a bigger range hood cause problems?",
+   "a": "It can in a tight house. A high-capacity hood may need makeup air so it does not pull exhaust back down the chimney from the heating system."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040, B25035); Atkinson trade permit rules, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

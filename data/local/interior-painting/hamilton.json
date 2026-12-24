@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "hamilton",
+ "meta": "Painting inside a Hamilton, MA home: plaster and cracked ceilings, old trim, the 6 square foot lead threshold per room, and working in a lived-in house.",
+ "answer": "Inside Hamilton homes, Waterfront Construction repaints walls, ceilings and woodwork. With most of the town's houses built before 1980, interior work here often means plaster, many coats on the woodwork and lead in the oldest layers, and the prep decides how the finished rooms look. Paint types and the usual sequence of coats are covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, ceilings and old woodwork",
+   "paragraphs": [
+    "Plaster on wood or metal lath outlasts drywall but moves with the house. Hairline cracks open at the corners of doors and windows; a ceiling may sag where the plaster keys gripping the lath have snapped. A crack that only gets filled and painted comes back by the next heating season. The better repair cuts it open, bridges it with mesh tape and setting compound, and reattaches loose plaster with washers before any skim coat.",
+    "Trim in an older house has usually been painted many times, often in oil-based paint under newer latex. Latex over glossy oil peels in sheets. Test a hidden spot: if alcohol on a rag softens the paint, it is latex; if not, it is likely oil and needs a bonding primer after a light scuff. Windows that have been painted shut and doors that rub need their edges planed or scraped back before any new coat.",
+    "Ceilings are where the prep is easy to skimp. Old water stains bleed through new paint unless they are sealed with a stain-blocking primer, and a flat ceiling paint hides the waves of old plaster better than any sheen."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "The Census puts 79% of Hamilton homes before 1980. In a home built before 1978, the state's lead-safe requirements start once the work disturbs over 6 square feet of old paint within a single room. That threshold is small: scraping a window, a door and its casing in one bedroom can pass it. Under those requirements the floor and doorway get sheeted, surfaces are misted and hand-scraped, dust goes into a HEPA vacuum, and someone verifies the cleanup before the family moves back in. A lead test kit or an inspector's report on the trim tells you what you are dealing with before the work is priced."
+   ]
+  },
+  {
+   "heading": "Painting a house you are living in",
+   "paragraphs": [
+    "Repainting rooms requires no permit from the town, though it does call for planning. Ask the painter to work one or two rooms at a time so bedrooms stay usable, to say which furniture gets moved and who moves it, and how long each room stays out of use while paint cures. Low-odor, low-VOC paints help where children sleep. If anyone in the house is pregnant or a child under six lives there, lead-safe practice matters most, and the room being worked on should stay closed until it is cleaned. The [Hamilton page](/service-areas/hamilton) has more about the town's housing."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to paint inside my house in Hamilton?",
+   "a": "No. Massachusetts does not require a building permit for paint, though lead-safe rules can apply to the prep in an older house."
+  },
+  {
+   "q": "Can I paint latex over old oil trim?",
+   "a": "Yes, once the trim is washed, dulled with fine abrasive and coated with an adhesion primer. Without the primer the latex can peel away from the glossy oil."
+  },
+  {
+   "q": "Should cracked plaster be replaced with drywall?",
+   "a": "Rarely the whole wall. Most plaster can be reattached and skimmed, which keeps the trim and casings in place."
+  }
+ ],
+ "sources": "Housing age from ACS 2020-24 (B25034); lead rule 454 CMR 22.00; state building code 780 CMR."
+}

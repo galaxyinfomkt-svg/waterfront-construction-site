@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "topsfield",
+ "meta": "Re-siding a Topsfield, MA house built in the 1960s or 1970s: what sits under old cladding, sheathing and flashing, material choice and the permit.",
+ "answer": "In Topsfield, the 1960s alone produced 26% of today's houses and the 1970s another 15%, so the typical re-siding job here removes cladding from a wall framed during those two decades. What those walls were built with, and what fifty-odd years did to them, decides the work more than the panel you pick.",
+ "sections": [
+  {
+   "heading": "Walls from the 1960s and 1970s",
+   "paragraphs": [
+    "Taken together, 41% of Topsfield homes went up across the 1960s and 1970s, and the 1950s add another 12%. Builders of that period often sheathed with plywood or boards, stapled up asphalt felt or nothing at all, and nailed cedar clapboard or shingles straight to it. Many of those houses were later covered with aluminum or vinyl right over the cedar, so a tear-off can mean peeling back two claddings, not one.",
+    "Expect little or no insulation in some of these walls and gaps where old windows were set in plain casing without a pan. Original cedar under a later cover is usually still painted with whatever went on before 1978, which is why the lead question comes up even when the visible siding is vinyl."
+   ]
+  },
+  {
+   "heading": "Opening the wall, step by step",
+   "paragraphs": [
+    "Strip one elevation at a time so the house is never open on every side when weather turns. Once the old layers are off, walk the sheathing: probe below each sill, along the bottom course near the grade, and wherever a porch roof or garage roof meets the wall. Soft spots there are normal on a house this age and are cheaper to replace now than after new cladding hides them.",
+    "The written estimate should list sheathing repair as its own line priced by the sheet, name the house wrap and how its seams are taped, and describe the head and sill flashing at every opening plus kick-out flashing where a roof edge dies into a wall. A rainscreen gap behind the cladding helps the wall dry; ask whether it is included or offered as an option.",
+    "Removing old painted cedar disturbs far more than the 20 square feet that brings an outside job under the state lead-safe rules, so the crew needs to contain chips and dust from the start, with ground covers and daily cleanup."
+   ]
+  },
+  {
+   "heading": "Picking the cladding",
+   "paragraphs": [
+    "Vinyl tolerates a wall that is slightly out of plane and never needs painting. Fiber cement holds paint for a long time and resists dents, but it is heavy and has to be cut with dust control. Cedar keeps the original look and needs refinishing on a schedule. On a freestanding house, the corners, soffits and window trim often account for as much labor as the field of siding, so price the trim package separately.",
+    "Re-siding needs a building permit in Massachusetts. Panel types and profiles are compared on our [siding page](/services/siding), and the town's district and permit details are on the [Topsfield page](/service-areas/topsfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Fresh siding in Lynnfield, 8 miles away",
+  "text": "Our Lynnfield project shows white siding going onto a new two-story addition and onto the original second floor after it was rewrapped. The photos show the sheathing and wrap stage, the layer every finished wall hides. They do not show a tear-off of double-layered cladding like the one described above."
+ },
+ "faqs": [
+  {
+   "q": "My house has vinyl over cedar. Does all of it have to come off?",
+   "a": "For a proper job, yes. Leaving the cedar buries the sheathing and flashing where they cannot be checked, and it adds thickness at every window and door."
+  },
+  {
+   "q": "Is lead a concern if the outside is vinyl?",
+   "a": "It can be. The cedar underneath on a pre-1978 house was painted, and tearing it off disturbs that paint."
+  },
+  {
+   "q": "Can I mix materials, say shingles on the gables and clapboard below?",
+   "a": "Yes, and it is a common way to break up a tall wall. The estimate should then show each material and the transitions between them as separate items."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); lead rule 454 CMR 22.00; permit requirement from the Massachusetts building code table.",
+ "derived": {
+  "41": "26+15"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "haverhill",
+ "meta": "Whole-home remodeling in Haverhill, MA: opening walls in pre-1960 houses, units in larger buildings, basement rooms, the permits each change needs.",
+ "answer": "Nearly half of Haverhill's homes were built before 1960, and 6,502 of its homes are units in buildings with five or more apartments, so changing a layout here means dealing with old framing or with a condominium's rules. Waterfront Construction plans and carries out whole-house and partial remodels in the city from Northborough. How a remodel is staged from design to final inspection is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a house from before 1960",
+   "paragraphs": [
+    "The Census puts 47% of Haverhill's housing before 1960. The oldest of them were framed with rough-sawn lumber and, into the early twentieth century, often with balloon framing, where studs run from the sill to the roof without a break at each floor. Taking out a wall in one of them starts with finding out what it carries: joists from above, a post down to the basement, or nothing at all.",
+    "A bearing wall can come out, but a beam has to take its place, sized by a builder's tables or an engineer, with posts carried all the way to a footing in the basement. In a balloon-framed house the open stud bays also run between floors, and blocking them against fire at each level belongs on the list once the walls are open.",
+    "Expect the walls to hold the past as well: knob-and-tube or cloth wiring, abandoned gas pipe, plaster that comes down in sheets. An honest estimate names allowances for these, and the order of work puts wiring and plumbing rough-in, and their inspections, before insulation and drywall."
+   ]
+  },
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "In a condominium or apartment building, the unit owner usually controls only the interior finishes. Moving a wall, a bathroom or a kitchen may touch common plumbing, fire separations or structure that the association owns, and its rules often limit work hours, elevator use and how debris leaves the building. Have the board approve the plan in writing before the permit application, since the building department may ask for it.",
+    "In an owner-occupied two- or three-family, the remodel may cover one apartment while another stays rented. The fire-rated separation between apartments and the second way out of each one must stay intact throughout."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Finishing a basement in an old house begins with water. Check the walls and floor after a heavy rain, fix grading and gutters outside, and use materials that tolerate damp. A bedroom below grade must have an emergency exit, a window or door large enough and low enough to climb through, as the code sets out.",
+    "Layout and wall changes take a building permit, and new plumbing, gas and wiring each take a permit from the licensed trade as well, all issued by the city's Inspectional Services. More about the city's offices and districts is on our [Haverhill page](/service-areas/haverhill)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay home through the remodel?",
+   "a": "Often, if the work is phased room by room and one bathroom and the kitchen stay usable. Dust walls and a clean path in and out make it workable."
+  },
+  {
+   "q": "Which interior walls are load-bearing?",
+   "a": "Check what sits on it and under it: joists landing on its top plate, a girder or wall directly below in the basement. If that is unclear, cut a small inspection hole in the ceiling before deciding."
+  },
+  {
+   "q": "Is lead a concern when walls come out?",
+   "a": "In a home built before 1978, partial demolition of painted surfaces falls under state lead-safe rules, so containment and cleanup should be in the scope."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); 780 CMR; IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

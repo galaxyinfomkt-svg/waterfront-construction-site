@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "bedford-nh",
+ "meta": "Kitchen remodeling in Bedford, NH: gas, propane or induction for the range, trades and permits for moved pipes and wiring, and a $612,100 median value.",
+ "answer": "A kitchen remodel in Bedford, NH begins with a plain question: what fuel can reach the range. Utility gas heats 1,685 homes in town and propane 1,483, and the answer changes the plan for the cooktop, the hood and the trade permits. Cabinet, counter and layout options are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas line, propane tank or induction",
+   "paragraphs": [
+    "Census counts of heating fuel are the closest public measure of what piping a house already has. Where utility gas serves the furnace, a gas range usually means extending an existing line. On a propane house the range joins the same tank system, and the regulator and pipe sizing have to handle one more appliance. An oil-heated house may have no gas at all, which is where an induction cooktop on its own heavy circuit often makes more sense than adding a tank. In New Hampshire, gas piping is work for a gas fitter licensed by the state and new circuits for an electrician holding a state license, each under a trade permit.",
+    "Ventilation follows the fuel. A range hood should exhaust outdoors through smooth rigid duct rather than recirculate, and a powerful hood in a tight house can pull enough air to backdraft a chimney-vented boiler or water heater. Ask whether the hood size proposed needs make-up air."
+   ]
+  },
+  {
+   "heading": "Behind the walls",
+   "paragraphs": [
+    "In a house framed in the 1980s or 1990s, the kitchen walls can hide copper or early plastic supply lines, PVC drains, and wiring laid out before current rules for countertop outlets. Bedford's building pages note that New Hampshire works under the 2023 NEC, which requires GFCI protection at countertop receptacles and at least two small-appliance circuits. Opening the walls is the moment to bring that up to date and to check the subfloor under the sink and dishwasher for old leaks.",
+    "Moving the sink to an island means a new drain line with slope and a venting solution, either an air admittance valve where the code accepts one or a vent run through the floor system. Moving walls or structure needs a building permit; whether a cabinet-and-counter swap needs one was not stated on the town pages we read."
+   ]
+  },
+  {
+   "heading": "Comparing bids at Bedford prices",
+   "paragraphs": [
+    "Owners in town report a median home value of $612,100. At that level kitchen bids spread widely, and the useful comparison is line by line: cabinet boxes in plywood or particleboard, drawer construction and slides, counter material and edge profile, the appliance allowance, which trades are included, and who files each permit. Office details are on our [Bedford page](/service-areas/bedford-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "About 65 miles south, in Mansfield, MA, our photos show white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. They show the finished room; the plumbing, wiring and gas work behind it are not visible."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep cooking during the remodel?",
+   "a": "Partly. A temporary sink and counter in another room help, but water and power to the kitchen are off while the rough work is open."
+  },
+  {
+   "q": "Quartz or granite?",
+   "a": "Quartz is uniform and needs no sealing. Granite is natural stone, varies from slab to slab and should be sealed. Both need level, solid cabinets under them."
+  },
+  {
+   "q": "What kind of hood suits an island cooktop?",
+   "a": "A ceiling-hung canopy ducted outside captures the most. Downdraft units fit where a canopy cannot, but they catch less smoke and steam."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040 and median home value); 2023 NEC as noted on the Bedford building pages."
+}

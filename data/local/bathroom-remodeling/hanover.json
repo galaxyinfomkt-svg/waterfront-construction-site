@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hanover",
+ "meta": "Bathroom remodeling in Hanover, MA: small baths in pre-1960 houses, old drain lines, waterproofing behind tile, outdoor fan venting and permits.",
+ "answer": "In Hanover, Massachusetts, Waterfront Construction rebuilds bathrooms down to the studs or refreshes them in place. Close to one Hanover home in five predates 1960, and a bath of that era is compact, often tiled over a thick mortar bed, and drained through pipe that may never have been replaced. Shower, tub and glass options in general are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths in older Hanover houses",
+   "paragraphs": [
+    "The Census dates 19% of Hanover's homes to before 1960: 9% before 1940, 2% from the 1940s and 8% from the 1950s. A bath from those years is typically one room about five by eight feet, a tub spanning the narrow end, the toilet next to it and a small vanity by the door. Fixtures have little room to move, so a sound redesign usually leaves the drains in place and finds space with a recessed medicine cabinet, a wall-mounted vanity, or a curbless shower where the tub was.",
+    "Demolition tells the real story. Tile set in a mortar bed over metal lath can be two inches thick and very heavy; once it is gone, the floor joists under it are sometimes notched or cut for an old drain and need sistering. Cast-iron drain stacks and galvanized supply lines are common in houses of this age. Galvanized pipe rusts from the inside and loses flow, so if the wall is open, replacing it with copper or PEX while there is access costs far less than doing it later."
+   ]
+  },
+  {
+   "heading": "Waterproofing and venting",
+   "paragraphs": [
+    "A tiled shower depends on what sits under the tile. Over cement backer or foam panels, a continuous liquid-applied or sheet membrane should run unbroken down into the pan, with fabric reinforcement at inside corners and around any niche. The pan itself needs a pre-slope to the drain so water cannot pond beneath the tile. Ask the estimate to name the membrane system and to say if the pan gets a flood test before tiling.",
+    "Older baths frequently have no exhaust fan at all, or one that blows into the attic. The duct now has to reach the outdoors, the fan should be sized to the room, and a timer or humidity control keeps it running after a shower. Each receptacle in the room needs ground-fault (GFCI) protection."
+   ]
+  },
+  {
+   "heading": "Permits and occupied homes",
+   "paragraphs": [
+    "Retiling and replacing fixtures where they stand need no building permit. Relocating a drain for the toilet, shower or vanity is plumbing work, permitted by a licensed plumber, and moving a wall brings in a building permit as well. With 16% of Hanover homes rented, some of these baths are in occupied units; when a home has a single bath, arrange a temporary toilet and shower for whoever lives there. Permit filing in town is covered on the [Hanover town page](/service-areas/hanover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths we have finished",
+  "text": "The bath photos we can show were taken on several Massachusetts jobs whose towns are not published: walk-in showers in tile, two neo-angle enclosures, a tub with a hinged glass screen, and frameless glass on each. They show finished tile and glass work, not a Hanover house."
+ },
+ "faqs": [
+  {
+   "q": "Can the tub become a walk-in shower in a small bath?",
+   "a": "In most cases, within the same footprint and on the existing drain. A low curb or curbless pan and a fixed glass panel keep the room feeling open."
+  },
+  {
+   "q": "Does heated tile make sense in a small bath?",
+   "a": "In a room that size, an electric heating mat under the floor tile covers very little area. It needs a GFCI-protected circuit of its own and a floor-sensing thermostat."
+  },
+  {
+   "q": "Should I worry about old tile containing asbestos?",
+   "a": "Some older adhesives and sheet flooring did. If the age is unclear, have a sample tested before demolition."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 248 CMR plumbing code; 780 CMR."
+}

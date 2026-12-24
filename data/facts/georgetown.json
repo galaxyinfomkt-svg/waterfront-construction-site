@@ -272,6 +272,14 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Not confirmed on an official page: the town's Building Inspector page (georgetownma.gov/node/58) returned 403 on 2026-12-24. The search-engine copy says the Building Services department issues permits, reviews plans and inspects work for compliance with Massachusetts codes and town bylaws; it gives no address, hours or filing method in the snippet. Pages name no office address.",
+  "permitSource": "https://www.georgetownma.gov/node/58 (403 on 2026-12-24; search-engine copy only)",
+  "otherRule": "Demolition delay bylaw (adopted 5-1-2006 Annual Town Meeting, Art. 32) to preserve significant buildings in Georgetown. Within seven working days of receiving any demolition permit application the Building Inspector forwards a copy to the Georgetown Historical Commission and no demolition permit is issued in that time; the Commission then has 10 working days to determine whether the building is significant. The text refers to a six-month demolition delay period for significant buildings.",
+  "otherSource": "https://ecode360.com/7980084 ; https://ecode360.com/7980124 (search-engine copies, 2026-12-24; ecode360 returned 403)",
+  "notConfirmed": "building department address, hours, phone and online filing method; the age threshold and definition of demolition in the demolition delay bylaw; local wetlands bylaw; sewer or septic share of homes; whether siding, door or window swaps need a local permit beyond the state code"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -288,11 +296,13 @@
   "15",
   "16",
   "17",
+  "24",
   "26",
   "27",
   "28",
   "29",
   "31",
+  "32",
   "33",
   "44",
   "48",
@@ -300,6 +310,7 @@
   "51",
   "52",
   "56",
+  "58",
   "59",
   "64",
   "66",
@@ -317,13 +328,17 @@
   "284",
   "286",
   "323",
+  "360",
+  "403",
   "884",
   "1670",
   "1799",
   "1974",
   "1991",
+  "2006",
   "2020",
   "2024",
+  "2026",
   "2668",
   "3227",
   "3275",
@@ -332,6 +347,8 @@
   "25034",
   "25035",
   "25040",
-  "651200"
+  "651200",
+  "7980084",
+  "7980124"
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "georgetown",
+ "meta": "Remodeling a Georgetown, MA house: moving or removing walls, beams and posts, basement finishing with egress, and work in multi-unit buildings.",
+ "answer": "Georgetown has 284 homes in buildings with five or more units and another 6% in two-to-four-family buildings, next to a large stock of single houses. A remodel that moves walls or finishes a basement is planned differently in each. The broader service is described on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a floor plan",
+   "paragraphs": [
+    "Taking out a wall between rooms begins with what rests on it. A partition near the middle of the house that crosses the floor joists frequently supports the floor or ceiling joists overhead, and removing it calls for a beam sized by an engineer or the code span tables, with posts that bring the load to a footing in the cellar. Any duct, vent pipe or cable running inside the wall has to be moved as well.",
+    "The estimate should show the beam size and material, whether it sits below the ceiling or is flush with it, and how the posts reach the foundation. Patching the floor where the wall stood, and the ceiling where it met, is part of the job and belongs on the price."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A finished basement starts with water. Check for staining on the walls, efflorescence and a damp floor after heavy rain before any framing goes up, and fix grading, gutters or drainage first. Walls are then insulated with foam board against the concrete, never fiberglass directly on it, and framed with a gap or treated plate at the floor.",
+    "Any basement bedroom needs an emergency escape opening, set out in IRC R310: a window or door big enough to crawl through, with a sill low enough to reach, and a well outside if the opening is below grade. That usually means cutting the foundation for a larger window, which is a structural change in its own right."
+   ]
+  },
+  {
+   "heading": "Multi-unit buildings and permits",
+   "paragraphs": [
+    "In a condominium or a two- or three-family building, a remodel touches walls, floors and systems shared with neighbors. Fire separation between units, sound between floors and the association's rules on hours and contractors all come into the plan, and some associations require their approval before a permit is filed.",
+    "Moving or removing walls needs a building permit, and any new or relocated plumbing, gas or wiring is done under permits from licensed trades. For contacts and local rules, see our [Georgetown page](/service-areas/georgetown)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which walls in my house are holding it up?",
+   "a": "Look from below. If the joists in the cellar or attic land on top of a wall or splice over it, it is probably bearing. Have it confirmed before any demolition."
+  },
+  {
+   "q": "Does a remodel need an architect?",
+   "a": "A single opening or a basement can usually be drawn by the builder or an engineer. Large changes to the layout or the structure benefit from an architect."
+  },
+  {
+   "q": "How low is too low for a finished basement?",
+   "a": "Measure from the slab to the bottom of the lowest beam or duct. If that clear height is short, the plan has to move ducts or accept a lower ceiling in part of the space."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); emergency escape openings, IRC R310; permits under 780 CMR."
+}

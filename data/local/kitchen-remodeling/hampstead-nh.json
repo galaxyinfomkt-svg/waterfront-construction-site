@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hampstead-nh",
+ "meta": "Kitchen remodeling in Hampstead, NH: layouts in 1980s and 2000s homes, which trades need state licenses, and budgeting against a $521,100 median value.",
+ "answer": "Kitchen work in Hampstead, NH runs from new cabinets in the same footprint to a gutted room with moved walls, and the permits change with that line. Waterfront Construction scopes each trade as its own item; the stages of a kitchen job are described on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What the house age puts behind the cabinets",
+   "paragraphs": [
+    "The 1980s built 21% of Hampstead's homes and the 2000s another 19%. A kitchen from the earlier group can have one long counter run with a peninsula, an electrical panel with no spare slots and few dedicated appliance circuits. Opening its walls typically shows copper supply lines and plastic drains, which reroute more easily than the cast iron found in older houses. A kitchen from the 2000s more often has panel capacity to spare but may have a cramped island or soffits over the wall cabinets that hide ductwork.",
+    "Ask the estimate to say what happens if the soffits hold a duct or vent stack, since moving one changes the cabinet plan."
+   ]
+  },
+  {
+   "heading": "Trades and permits in New Hampshire",
+   "paragraphs": [
+    "Swapping cabinets and counters in place is finish work. Moving a sink, adding a gas range or running new circuits is different: New Hampshire licenses plumbers, gas fitters and electricians, and their permits are separate from the building permit. Removing or opening a wall needs a building permit and, if the wall carries load, a beam sized for the span with posts down to a footing. The estimate should list which permits it includes and who pulls each one.",
+    "Sequence the work so inspections happen before anything is closed in: rough plumbing, gas and electrical first, then insulation, then drywall, cabinets and counters."
+   ]
+  },
+  {
+   "heading": "Layout against the budget",
+   "paragraphs": [
+    "With the Census median home value at $521,100, a kitchen budget is worth weighing against what the house is worth and how long the owners plan to stay. The costliest layout changes move the sink and range, because drains, vents and gas move with them. Keeping the plumbing wall where it is and changing the cabinets, island and lighting around it often gets much of the improvement for less. The town permit office is listed on our [Hampstead page](/service-areas/hampstead-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we have photographed",
+  "text": "Our documented kitchen is in Mansfield, MA, 58 miles south of Hampstead: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room only, not the rough-in or a New Hampshire permit."
+ },
+ "faqs": [
+  {
+   "q": "Can we live at home during the remodel?",
+   "a": "Usually, with a temporary sink and microwave set up in another room. Ask where the dust walls go and which days the water or power will be shut off."
+  },
+  {
+   "q": "Quartz or granite counters?",
+   "a": "Both handle heat and daily use. Quartz is uniform and needs no sealing; granite varies from slab to slab and should be sealed. Choose the slab in person."
+  },
+  {
+   "q": "Will the electrical panel need replacing?",
+   "a": "Only if a load calculation for the new appliances and circuits exceeds its capacity. A licensed electrician can check it at the estimate."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034) and median home value; New Hampshire trade licensing.",
+ "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+ "service": "home-additions",
+ "town": "wenham",
+ "meta": "Additions in Wenham, MA: setbacks under the town bylaw, septic and bedroom count, the by-right ADU rule and matching an older house. Free estimate.",
+ "answer": "Waterfront Construction designs and frames additions for Wenham houses, in a town where little has been built since 2000 and new floor area nearly always meets an older structure. Two lot questions decide the plan first: how near the line a wing may go, and whether waste goes to septic. Our framing, roofing and finish sequence is described on the [additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Adding onto a town that rarely builds new",
+   "paragraphs": [
+    "Wenham's Census profile shows 5% of its homes built in the 2000s, 8% in the 2010s and none yet counted for the 2020s, so only 13% of the housing is from this century. With so little new housing, extra room in Wenham has to come out of the houses already standing.",
+    "That also means the addition is judged against the house next to it. Slope of the roof, how far the eaves overhang, where the window heads line up and how much clapboard shows per course decide whether the new space looks original or bolted on. Draw the elevations before pricing, and ask for the drawing to show the old and new rooflines together, with the point where the two roofs meet flashed and drained rather than left as a valley that holds snow.",
+    "The joint between old and new structure is where most problems start. Old framing is rarely level or plumb, so the new floor should be set to a level line and the transition handled with a threshold or a ramped subfloor. A new foundation carried below frost, pinned to the existing one only at the points an engineer specifies, keeps the two parts from cracking apart as they settle at different rates."
+   ]
+  },
+  {
+   "heading": "Lot, septic and the ADU rule",
+   "paragraphs": [
+    "Wenham's Building Department enforces the town Zoning Bylaw along with the building code, so the addition permit and the zoning check travel together. Side and rear setbacks fix the footprint a wing can occupy, which is why a surveyed plot plan should exist before anyone draws a floor plan.",
+    "Find out at the start whether the house drains to a septic tank. State Title 5 rules tie the size of a septic system to the bedroom count, so adding a bedroom on septic sends the plan to the local health board, and the outcome can turn a planned bedroom into a den or a study. Houses connected to sewer do not face that review.",
+    "Massachusetts law since February 2, 2025 lets an owner in a single-family zone build one accessory apartment without a special permit, capped at 900 square feet or half the size of the primary dwelling, whichever is less. Families planning room for an aging parent or an adult child can use that path; the building and fire codes still govern the construction. How Wenham accepts filings is explained on our [Wenham page](/service-areas/wenham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition going up in winter",
+  "text": "Our videos from Lynnfield, about 9 miles southwest, follow an addition being framed in winter: new walls in green ZIP System sheathing over a gray-sided first floor, with the roof framing and red roof sheathing in progress. They show the structure going up; they do not show a septic review or a finished interior."
+ },
+ "faqs": [
+  {
+   "q": "Can an addition in Wenham be built in winter?",
+   "a": "Walls and sheathing can be framed in cold weather, which our Lynnfield videos show. Concrete for the foundation needs unfrozen ground or blankets and heat while it cures."
+  },
+  {
+   "q": "Should I build up instead of out?",
+   "a": "Going up saves foundation work and yard space, yet the old walls and footings must take the added weight and the roof has to come off during the work. Have an engineer look before deciding."
+  },
+  {
+   "q": "Does an ADU have to look like the main house?",
+   "a": "The state rule does not demand that, but on a property in the Main Street historic district, visible new construction goes to the commission first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Title 5, 310 CMR 15.000; state ADU law; Wenham Building Department page via search copy.",
+ "derived": {
+  "13": "5+8"
+ }
+}

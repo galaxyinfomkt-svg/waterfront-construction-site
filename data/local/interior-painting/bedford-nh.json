@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "bedford-nh",
+ "meta": "Interior painting in Bedford, NH: prep on drywall and trim, the EPA lead threshold per room in older homes, and painting rentals between tenants.",
+ "answer": "Interior painting in Bedford, NH is mostly drywall and trim in houses built since 1970, where the work is resetting nail pops, sanding and picking the right sheen. In the smaller group of older homes and in the town's rentals, the federal lead rule and occupied rooms add steps. Paint systems and prep are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Prep on drywall and trim",
+   "paragraphs": [
+    "Drywall shows its age in predictable places: screw and nail pops along ceiling joists, cracked tape at inside corners where the framing dried and shrank, and dents along hallways and stairs. Each one has to be reset, re-taped or filled, sanded and spot-primed before finish paint, or it shows through the new color. Glossy trim needs a scuff-sanding or a bonding primer so the new coat does not peel off in sheets.",
+    "Ask the painter to list the sheen for each surface: flat on ceilings, matte or eggshell on walls, semi-gloss on trim and doors, and a scrubbable finish in kitchens, baths and children's rooms. In winter, with the windows shut, a low-odor, low-VOC paint and a box fan pulling air out of the room help the paint cure and keep the house livable. Bathrooms take a coat rated for humidity, with the exhaust fan running while it dries."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "In a home built before 1978, the EPA Renovation, Repair and Painting rule applies to paid work that disturbs more than 6 square feet of paint in a single room. Scraping a few window stools, sanding a stair rail or cutting into an old plaster wall crosses that line quickly. The room is then sealed with plastic, the floor covered, dust collected with HEPA vacuums, and a cleaning check made before the family moves back in. Testing the trim first tells you whether any of that applies."
+   ]
+  },
+  {
+   "heading": "Owners, renters and occupied homes",
+   "paragraphs": [
+    "Owners occupy 83% of Bedford homes and renters 17%. In a rental, the gap between tenants is the moment to patch and paint without moving around people's furniture, and for a unit built before 1978 the EPA's lead pamphlet has to reach the occupants before work starts.",
+    "In a lived-in house, plan the rooms in sequence, decide what furniture stays covered in the middle of each room, and keep a path to the kitchen and a bathroom open. Ceilings near a wood stove or fireplace usually need a stain-blocking primer before paint will cover them evenly. Questions about related work in town are answered on our [Bedford page](/service-areas/bedford-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Are ceilings included?",
+   "a": "Only if the scope lists them. Ask for ceilings to be priced separately so you can decide room by room."
+  },
+  {
+   "q": "How many coats does a color change take?",
+   "a": "One coat over primer rarely covers a strong change. Two finish coats is the common specification, and the bid should say so."
+  },
+  {
+   "q": "Can you match my current wall color?",
+   "a": "A paint store can scan a chip cut from the wall. Touch-ups on aged paint still tend to show, so painting a full wall corner to corner looks better."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25003); EPA Renovation, Repair and Painting rule."
+}

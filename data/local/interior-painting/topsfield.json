@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "topsfield",
+ "meta": "Interior painting in Topsfield, MA: the 6-square-foot lead line per room, plaster and drywall prep, electric baseboards and painting around a family.",
+ "answer": "Nine in ten Topsfield homes are lived in by their owners, and 69% were built before 1980, so an interior paint job in Topsfield usually means working around a household in a house old enough to carry lead in its trim. Prep and containment take more of the schedule than the rolling.",
+ "sections": [
+  {
+   "heading": "Where the lead line falls",
+   "paragraphs": [
+    "Inside a pre-1978 house, the state threshold is small: disturbing more than 6 square feet of painted surface in any one room puts the work under the lead-safe rules. Sanding a stair stringer, stripping a window stool or scraping a flaking ceiling can each reach that number on its own. Once past it, the room is sealed with plastic, sanding is done wet or with HEPA-vacuum tools, and the cleanup is verified before the room is used again.",
+    "A lead inspection, or at least test swabs on trim and doors, tells the crew which rooms need containment and which can be prepped normally. Ask for those results to be written into the estimate."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and old gloss",
+   "paragraphs": [
+    "Plaster on wood lath cracks in straight lines along the lath and diagonally off door corners. Loose areas need plaster washers or adhesive to reattach them before the crack is cut open, taped with mesh and skimmed; caulk only hides it until the next heating season. Drywall from the 1960s on tends to show popped nails and ridged seams, which need resetting and a fresh skim.",
+    "Trim in older Topsfield houses is often coated in oil paint. Latex will peel off it unless the surface is deglossed and primed with a bonding primer. Water stains on ceilings need a shellac or oil-based stain blocker, or they bleed through two new coats.",
+    "Stairwells and two-story foyers in newer homes need staging rather than a tall ladder leaned on fresh walls. Ask how the crew will reach the high wall above the stairs and how the treads will be protected."
+   ]
+  },
+  {
+   "heading": "Painting in a lived-in house",
+   "paragraphs": [
+    "Sequence the rooms so the family always has a place to sleep, keep furniture grouped in the center under drop cloths and leave a clear walkway. Electric heat warms 201 Topsfield homes, often through baseboard units; shut each one off at the thermostat or breaker and let it cool before painting behind it, and use a heat-rated finish on the covers.",
+    "About one home in ten here is rented. In a pre-1978 rental the same lead rules apply, and the tenant needs notice and a plan for access. The finishes and our sequence are on the [interior painting page](/services/interior-painting), and the town's offices are on the [Topsfield page](/service-areas/topsfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should children leave during lead work?",
+   "a": "Yes. Keep children and pregnant people out of a contained room until the cleanup is verified."
+  },
+  {
+   "q": "What sheen for an old plaster ceiling?",
+   "a": "Flat. It hides the waves and patches that any sheen would show."
+  },
+  {
+   "q": "Can paint go over wallpaper?",
+   "a": "It can, but it often bubbles as the paste softens. Removing the paper and priming the wall works better."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034, B25040); 454 CMR 22.00.",
+ "derived": {}
+}

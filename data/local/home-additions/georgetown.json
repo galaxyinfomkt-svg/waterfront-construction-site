@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "georgetown",
+ "meta": "Home additions in Georgetown, MA: setbacks, septic capacity for a new bedroom, the accessory dwelling rule and joining new framing to an older house.",
+ "answer": "With a median home value the Census puts at $651,200 in Georgetown, an addition is often weighed against the cost of moving to a larger house in the same town. The planning starts on paper with zoning, then wastewater, then how the new wing meets the old one. What an addition project includes is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning, lot and wastewater first",
+   "paragraphs": [
+    "Georgetown's housing is 81% single-family. Every lot carries required distances from its front, side and back boundaries, and a new wing has to stay inside them, along with any cap on how much of the lot buildings may cover. A surveyor's plot plan, drawn with the existing house, the proposed footprint and each measured distance, is usually the first sheet the building department asks for, and it shows quickly whether the house can grow outward or only upward.",
+    "If the house is served by a septic system, an added bedroom tests that system's design flow. Title 5 sizes septic capacity by bedroom count, so the Board of Health reviews the change, and the site plan has to keep heavy equipment off the tank and the leach field. The septic plan on file with the town is worth pulling before the architect starts."
+   ]
+  },
+  {
+   "heading": "Accessory units and the older parts of town",
+   "paragraphs": [
+    "For extra living space with its own kitchen, state law since February 2, 2025 lets an owner add one accessory dwelling unit by right in a single-family zone. The ceiling is 900 square feet, or half of the main dwelling when that number is lower. By-right means no zoning hearing; the building permit, the setback lines and the Board of Health's review of bedroom count all remain.",
+    "Georgetown adds one local step for older houses. Under the town's demolition delay bylaw, an application to demolish goes to the Historical Commission, which decides whether the building is significant. If the plan takes down an ell, a shed wing or an old porch to make room, ask the building department early whether that removal counts as demolition there."
+   ]
+  },
+  {
+   "heading": "Making the new part meet the old",
+   "paragraphs": [
+    "The difficult joints on any addition are where new meets old: getting the finished floors to line up with no step at the doorway, bringing the new roof into the existing one so snow and ice do not pile in a trapped corner, and running the siding courses and trim straight across the seam. An older frame is seldom level or square, so the carpenter has to choose where to split the difference and where to shim.",
+    "The foundation for the addition goes below frost depth, and the new wall sheathing gets lapped and taped to the old wall's wrap at the joint. Ask the estimate to describe that seam. The town's own page is [Georgetown, MA](/service-areas/georgetown)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Site footage of new framing tied to an old house",
+  "text": "In Lynnfield, MA, about 13 miles south, we filmed an addition during framing one winter. The clips show green ZIP System panels on the new walls rising over the original gray siding, plus rafters and red roof panels. They document the connection between the new frame and the existing house, and they include nothing about septic or zoning approval."
+ },
+ "faqs": [
+  {
+   "q": "Does an addition on an old Georgetown farmhouse need any special review?",
+   "a": "Only if part of the existing building is torn down. Then the demolition delay bylaw can send the application to the Historical Commission first."
+  },
+  {
+   "q": "Can an in-law apartment share the house's septic?",
+   "a": "It can, if the system's design covers the total bedrooms afterward. That is the Board of Health's decision."
+  },
+  {
+   "q": "Can the family stay in the house while the addition is built?",
+   "a": "In most cases, with a sealed temporary wall over the opening until the new rooms are weathertight."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (home value, B25024); Title 5, 310 CMR 15.000; ADU law effective February 2, 2025; Georgetown demolition delay bylaw (ecode360, search-engine copy, 2026-12-24)."
+}

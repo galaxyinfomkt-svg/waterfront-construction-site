@@ -1,0 +1,51 @@
+{
+ "service": "interior-painting",
+ "town": "georgetown",
+ "meta": "Interior painting in Georgetown, MA: 84% owner-occupied homes, renter turnovers, the per-room lead threshold, plaster and drywall repair, sheen choice.",
+ "answer": "Owners live in 84% of Georgetown's occupied homes and tenants in the other 16%, so most interior paint jobs in town are scheduled around a household that stays put. That changes the order of the rooms, the dust control and how each day ends. Our general method for inside work is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Sequencing an occupied house",
+   "paragraphs": [
+    "With the family at home, the job goes more smoothly in zones. Bedrooms can be done one or two at a time so nobody loses a place to sleep, and the kitchen and the main bath are usually left for days when the household can work around them. Furniture goes to the middle of each room under plastic, floors get rosin paper or drop cloths taped at the edges, and switch plates and outlet covers come off and are bagged by room.",
+    "Before signing, ask the painter to write down the room order, how many rooms will be open at once, where paint and tools are stored overnight, and what condition each space is left in at the end of the day. Pets and children are easier to plan around when that schedule is on paper."
+   ]
+  },
+  {
+   "heading": "Tenant turnovers and occupied rentals",
+   "paragraphs": [
+    "For the roughly one Georgetown household in six that rents, repainting usually happens in the gap between leases or with a tenant still living in the unit. A turnover leaves a few days at most, so the landlord should settle colors, sheens and the list of patched surfaces before the old tenant moves out. With a tenant in place, the work needs notice, set hours and a clean room returned each evening."
+   ]
+  },
+  {
+   "heading": "Where the lead threshold sits",
+   "paragraphs": [
+    "Inside a house finished before 1978, the state lead-safe rules begin once paid work disturbs more than 6 square feet of painted surface in any single room. Scraping a window stool, sanding the edges of two doors and cutting out a damaged patch of wall can reach that figure together. Above it, the room is sealed with plastic, sanding is done wet or with a HEPA-filtered sander, and the space is cleaned and checked before the family uses it again.",
+    "This comes up often in Georgetown, where 59% of the housing was built before 1980. A rental with a child under six also carries separate owner obligations under the Massachusetts lead law, which a landlord should check before any painting starts."
+   ]
+  },
+  {
+   "heading": "Surfaces and finish",
+   "paragraphs": [
+    "Old plaster cracks along the lath and at the corners of door openings. Sound plaster with hairline cracks is taped and skimmed; plaster that has let go of the lath is screwed back with plaster washers or cut out and filled. Every patch is primed, or it flashes through the finish as a dull spot. In drywall houses from the 1990s and 2000s, the usual work is resetting popped screws and refilling seams that opened as the framing dried.",
+    "A flat finish on ceilings hides small flaws, matte or eggshell on walls holds up to cleaning, and semi-gloss on trim and doors takes scrubbing. No building permit is needed for painting. Town information is on our [Georgetown page](/service-areas/georgetown)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay home while the inside of the house is painted?",
+   "a": "Yes. Splitting the house into zones, and finishing each before opening the next, keeps the rest of it usable."
+  },
+  {
+   "q": "Should I test for lead before painting a pre-1978 house?",
+   "a": "A lead inspection or a risk assessment tells you which surfaces carry lead paint. Without one, the work should follow the lead-safe rules on the assumption that it is there."
+  },
+  {
+   "q": "Is it worth stripping old wallpaper instead of painting over it?",
+   "a": "Usually. Paint over paper can loosen the old paste and make the seams lift, and the paper shows through as texture."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); lead rule 454 CMR 22.00."
+}

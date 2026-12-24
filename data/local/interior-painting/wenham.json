@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "wenham",
+ "meta": "Interior painting in Wenham, MA: plaster repair, lead-safe prep room by room, painting while you live there and rental turnovers. Free estimate.",
+ "answer": "Inside Wenham houses, most of them older than 1980, Waterfront Construction paints walls, ceilings, doors and woodwork. On aged plaster and trim most of the hours go to patching, sanding and keeping lead dust contained, and the finish coat comes last. Sheens and finish options are discussed on our [interior paint service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, trim and old paint",
+   "paragraphs": [
+    "Census data put 73% of Wenham's homes before 1980, and the state's lead cutoff is 1978, so for most houses the first question is the build year. In a pre-1978 room, paid work that disturbs more than 6 square feet of painted surface falls under the lead-safe rules. Scraping a window stool, sanding a stair rail or cutting out a cracked patch of plaster passes that quickly, so treat any room with old trim as if it qualifies.",
+    "In practice that means plastic over the floor and doorways, misting before scraping, hand sanding or sanders with HEPA collection instead of open dry sanding, and a HEPA vacuum and wet wipe at the end of the day. Ask the estimate to state those steps and say who is trained to supervise them.",
+    "Plaster laid over strips of lath cracks along those strips and at the corners of doors and windows. Loose plaster that pulls away from the lath can be reattached with plaster washers and screws, then skimmed; filling a live crack with spackle alone lets it reopen within a season. Old trim with many coats of oil paint has to be scuffed and given an adhesion primer before any latex finish, or the new coat peels off in sheets."
+   ]
+  },
+  {
+   "heading": "Living in the house, or renting it out",
+   "paragraphs": [
+    "With 86% of Wenham homes lived in by their owners, interior painting usually happens around a family. Moving through the house a room or two at once, keeping a clear path to the kitchen and the bath, and sealing off the lead work zone from children and pets matter as much as the color.",
+    "The other 14% are rented. A turnover between tenants is the easiest window for painting because the rooms are empty, but in a pre-1978 rental the lead-safe steps still apply, and Massachusetts has separate obligations for owners who rent to families with young children. Painting itself needs no building permit. Town contacts and our coverage around Wenham are on the [Wenham page](/service-areas/wenham)."
+   ]
+  },
+  {
+   "heading": "Before the estimate",
+   "paragraphs": [
+    "Walk the rooms with whoever prices the job and point at every crack, stain and sticking door. A water mark on a ceiling needs the leak found first and then a shellac or oil primer over it; otherwise it shows through fresh paint."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my Wenham house has lead paint?",
+   "a": "If it was built before 1978, assume it does until a test says otherwise. A licensed inspector or a certified test kit can check specific surfaces."
+  },
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It can be done with an oil-based primer, but seams and bubbles often show through. Removing the paper and repairing the wall underneath gives a cleaner result."
+  },
+  {
+   "q": "What sheen should old plaster walls get?",
+   "a": "Flat or matte hides waves and patches on old plaster. Trim and doors take satin or semi-gloss, which wipes clean."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Wenham (B25034, B25003); lead-safe work, 454 CMR 22.00.",
+ "derived": {}
+}

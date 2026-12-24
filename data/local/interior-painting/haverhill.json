@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "haverhill",
+ "meta": "Interior painting in Haverhill, MA: plaster walls in pre-1940 homes, lead-safe prep room by room, turnover painting in rental units, occupied houses.",
+ "answer": "Haverhill has a large stock of houses older than 1940, and that puts plaster walls, painted woodwork and old layers of lead paint into a lot of interior jobs. Waterfront Construction paints walls, ceilings and trim inside homes and rental units across the city from its Northborough office; how a room is prepared and coated step by step is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, woodwork and old paint",
+   "paragraphs": [
+    "In the 38% of Haverhill housing that predates 1940, walls are usually plaster on wood or metal lath, and the trim is solid wood carrying many coats of paint. Sound plaster holds paint without trouble, but hairline cracks, bulges where the plaster has let go of the lath, and old water stains come first: cracks taped and skimmed, loose areas reattached with plaster washers, stains sealed with a stain-blocking primer so they do not bleed through.",
+    "On woodwork, glossy oil-based layers are common under newer latex. Latex over oil peels unless the surface is scuffed and given a bonding primer, so test a hidden spot first. A quote that lists only two coats of finish, with no line for patching and priming, is pricing a different job from one that does.",
+    "Ceilings in old rooms are often cracked in a web pattern. Skim coating fixes it for good; painting over it only shows the same lines again."
+   ]
+  },
+  {
+   "heading": "The lead rule, counted per room",
+   "paragraphs": [
+    "In a home built before 1978, Massachusetts measures lead paint disturbance room by room. When paid work scrapes, sands or cuts through more than 6 square feet of painted surface within one room, that room comes under the state lead-safe rules: plastic sheeting, no dry sanding without dust collection, and a cleaning check before anyone uses it again. Window sills, door jambs and stair treads, where paint rubs, are where the most dust comes from.",
+    "In an occupied house, that means painting in sections, keeping children and pets out of the work area, and pushing furniture together under plastic instead of carrying it out."
+   ]
+  },
+  {
+   "heading": "Rentals and multi-unit buildings",
+   "paragraphs": [
+    "A large share of Haverhill homes are rented, and in a rental unit painting often happens between tenants with a tight window. Settle the scope before the unit is empty: wall color held across units, a washable finish in kitchens and halls, and lead-safe prep where the unit is pre-1978, since a landlord carries the duty to tenants with young children. Interior painting needs no building permit. City contacts and the local historic districts are on our [Haverhill page](/service-areas/haverhill)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What finish works on old plaster walls?",
+   "a": "A flat or matte wall paint hides the waves of old plaster. Trim and doors take satin or semi-gloss, which washes without wearing through."
+  },
+  {
+   "q": "Can the house stay occupied while it is painted?",
+   "a": "It can be done in sections: one room closed off, covered and cleaned before the next is opened, so the rest of the house stays usable. Ask for that sequence in the estimate."
+  },
+  {
+   "q": "Can stained or painted-over woodwork be stripped?",
+   "a": "It can, but on pre-1978 trim stripping is lead work. Chemical strippers and wet methods are safer than heat or dry sanding, and the cost rises fast."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

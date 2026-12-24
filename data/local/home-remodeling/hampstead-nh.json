@@ -1,0 +1,44 @@
+{
+ "service": "home-remodeling",
+ "town": "hampstead-nh",
+ "meta": "Home remodeling in Hampstead, NH: which walls can come out, basement bedrooms and egress, and layout changes inside 2- to 4-unit and larger buildings.",
+ "answer": "A remodel in Hampstead, NH generally rearranges the floor plan: a wall removed, a basement turned into living space, or a unit reworked within a larger building. Waterfront Construction checks the structure before a layout is priced; the scope of whole-house work is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which walls can move",
+   "paragraphs": [
+    "In many houses built since the 1970s the roof rests on trusses that span from one outside wall to the other, so partitions on the top floor may carry no roof load at all. The first floor is another matter: a wall near the middle of the house often holds up the floor joists above it. Before any wall comes out, check which way the joists run from the basement and the attic. If the wall bears load, plan a beam, posts and a footing under each post, all under a building permit.",
+    "A beam recessed into the ceiling plane leaves a smooth ceiling but means cutting joists and hanging them in steel hangers, while a beam below the ceiling is simpler. The drawing should show which one and the reason."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Finishing a basement usually adds living space for less money than building an addition. Sleeping rooms below grade must have a rescue opening meeting IRC R310, large enough for an adult to get out, and a dug-out well where the sill is under the soil line. Deal with water first: white mineral deposits on the concrete or a history of puddles call for drainage or a dehumidifier plan before framing. Ask whether the walls get rigid foam against the concrete, which tolerates damp, rather than fiberglass, which holds it. Ducts and beams set the finished ceiling height, so measure the lowest point before promising a bedroom."
+   ]
+  },
+  {
+   "heading": "Shared buildings",
+   "paragraphs": [
+    "Single-family houses are 66% of Hampstead's housing and 2- to 4-family buildings 6%. Broken down further, 85 homes are in duplexes, 144 in three- and four-family buildings and 374 in structures with five units or more. In any of those, a layout change can reach shared walls, the fire separation between units and common plumbing stacks, and a condominium unit adds the association's written approval. Ask for the fire-rated assembly between units to be identified on the plan and kept intact, and for any new penetration through it, a duct, a pipe or a recessed light, to be sealed with a listed firestop. Where the unit next door is rented, agree on the hours for noisy demolition before work starts. The town office and its owner-occupant rule are on our [Hampstead page](/service-areas/hampstead-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is an open floor plan worth the beam?",
+   "a": "If it removes a bearing wall, the beam, posts and footing are the main cost. Ask for the plan with the beam drawn before deciding."
+  },
+  {
+   "q": "Do basement walls and wiring need permits?",
+   "a": "New walls, electrical and plumbing are permitted work. Ask the town office before the first stud goes up."
+  },
+  {
+   "q": "Could the work be split into stages?",
+   "a": "Staging it level by level lets the family keep using the rest of the house. Find out which stage shuts off water or power."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); IRC R310.",
+ "derived": {}
+}

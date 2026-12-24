@@ -1,0 +1,53 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "topsfield",
+ "meta": "Kitchen remodeling in a Topsfield, MA house from before 1960: old wiring and drains, propane and oil lines, opening walls and the trade permits.",
+ "answer": "Some 27% of Topsfield's housing predates 1960, and 13% predates 1940. In a Topsfield kitchen of that age, the cabinets are the easy part; the planning goes into the wiring, the drains, the heat pipes and the walls the new layout wants to move.",
+ "sections": [
+  {
+   "heading": "What older kitchens hide",
+   "paragraphs": [
+    "A pre-1940 house can still have runs of knob-and-tube wiring, balloon-framed walls open from sill to attic, and galvanized water pipe narrowed by scale. The 1940s and 1950s, which built another 15% of today's homes, left ungrounded two-wire cable and cast-iron or galvanized drains. Opening one kitchen wall can show all of it.",
+    "Before pricing, walk the house with the contractor: the electrical panel and its spare capacity, the basement ceiling under the kitchen and the attic over it. Expect the estimate to separate fixed items from allowances for anything only demolition will reveal, and ask how those allowances will be billed."
+   ]
+  },
+  {
+   "heading": "Propane, oil heat and the layout",
+   "paragraphs": [
+    "Bottled gas serves 119 homes in town. A propane range is fed from an outdoor tank through a regulator and a line through the wall, so moving the cooktop means a gas fitter's permit. In oil-heated houses, the kitchen's outside walls often carry baseboard loops; mark them before the cabinet plan is final, because a run of base cabinets or a dishwasher can land right where the heat has to go.",
+    "Fixtures and finishes alone need no building permit. Taking down or relocating a wall does, and in older houses the wall between kitchen and dining room often carries the floor above. Relocating a sink means a plumbing permit, and added circuits need an electrician's permit.",
+    "Plan the hood too. It should duct outside along the shortest path, and a large one may need makeup air. Ask where the cap will land on the outside wall or roof."
+   ]
+  },
+  {
+   "heading": "Order of work",
+   "paragraphs": [
+    "Tearing out painted cabinets, casings and a plaster wall in a house finished before 1978 almost always disturbs more painted surface than the small per-room limit in the state lead rule, so demolition in an older Topsfield kitchen should start with the doorways sealed in plastic and a plan for bagging debris, not with a sledgehammer.",
+    "Demolition, framing changes, rough plumbing and wiring, inspections, insulation, drywall, then cabinets, templating for counters and the finish trades. Each permit should be named on the estimate with who pulls it. Design steps are on our [kitchen remodeling page](/services/kitchen-remodeling), and town office contacts are on the [Topsfield page](/service-areas/topsfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One finished kitchen, photographed",
+  "text": "Our documented kitchen is in Mansfield, roughly 44 miles south of Topsfield: white shaker cabinets, a dark veined island with a waterfall end, glass pendants and gray backsplash tile. The photos show the completed room only, nothing of the walls behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can an island go into an older kitchen?",
+   "a": "If the room is big enough. The floor framing may need doubling under it, and a sink or outlet in the island means a run through the floor."
+  },
+  {
+   "q": "Can I keep cooking during the remodel?",
+   "a": "Set up a temporary station elsewhere with a microwave and a hot plate. Water will be off during rough-in."
+  },
+  {
+   "q": "Should I switch from propane to electric?",
+   "a": "It is a choice of cooking style and cost. An induction range needs a dedicated circuit and may need a panel upgrade."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040).",
+ "derived": {
+  "15": "3+12"
+ }
+}

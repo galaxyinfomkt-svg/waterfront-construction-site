@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "atkinson-nh",
+ "meta": "Interior painting in Atkinson, NH: no permit needed, the 6 sq ft per room lead threshold on pre-1978 homes, and soot from the 48 houses heated with wood.",
+ "answer": "Interior painting in Atkinson, NH needs no permit; the town names painting and carpeting among exempt work. In a house built before 1978, though, disturbing more than 6 square feet of painted surface in one room brings in the federal lead rule. Waterfront Construction plans each room around who is living in it; the full method is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "The EPA's Renovation, Repair and Painting rule measures interior work room by room. Sanding a door and its casing, scraping a window stool and patching a cracked ceiling can together pass 6 square feet in a single bedroom. Once it does, the work needs an EPA-certified firm, the room sealed with plastic, doorways closed off, and a final cleaning check before the family goes back in.",
+    "Owners occupy 93% of homes in town and renters 7%, so most interior painting here happens around people living in the house. Painting one floor at a time, with a clean bedroom kept free for children, makes the work manageable. In a pre-1978 rental, the firm doing covered work has to give the tenants the EPA's Renovate Right pamphlet before it starts."
+   ]
+  },
+  {
+   "heading": "Wood heat, soot and stains",
+   "paragraphs": [
+    "The Census counts 48 Atkinson homes heated mainly by wood, 2% of the total, and a stove or fireplace lit only on cold weekends counts too. Smoke and candle soot leave a gray film on ceilings and above heat registers that new paint will not cover. Wash those surfaces with a strong detergent first, and where the stain has soaked into the old paint, seal it with a shellac-based or other stain-sealing primer under the finish.",
+    "Water stains on a ceiling call for the same primer, but only after the leak above has been found and dried. Paint over a wet stain and it bleeds back through, often larger than before."
+   ]
+  },
+  {
+   "heading": "Sequence and finish",
+   "paragraphs": [
+    "Ceilings go first, then walls, then trim and doors, so drips fall onto surfaces that have not been finished. Flat paint hides drywall seams on ceilings; a low-sheen finish wipes clean on walls; semi-gloss or a waterborne enamel holds up on trim, doors and cabinets. Older oil-based trim needs a bonding primer or a light scuff before latex will stick, and rubbing a hidden spot with alcohol shows which kind is there: latex softens, oil does not.",
+    "A room-by-room estimate that names coats, primer and patching for each space is the one worth signing. That turns a single lump price into something you can compare. Atkinson's permit list and filing steps for any work that does need one are on our [Atkinson page](/service-areas/atkinson-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to repaint rooms in Atkinson?",
+   "a": "No. The town lists painting among exempt work. On a pre-1978 house the federal lead rule can still apply, depending on how much paint is disturbed in each room."
+  },
+  {
+   "q": "Why is there a gray film on my ceiling?",
+   "a": "Usually soot from a wood stove, fireplace or candles, drawn toward cold spots and around registers. Wash it and prime with a stain blocker before painting."
+  },
+  {
+   "q": "Can we stay in the house while you paint?",
+   "a": "Usually yes, if work goes one area at a time. For lead-covered work in a pre-1978 house, keep children and pregnant family members out of the sealed room until it passes cleaning."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040, B25003); EPA Renovation, Repair and Painting rule; Atkinson permit pages, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

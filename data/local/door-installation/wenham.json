@@ -1,0 +1,45 @@
+{
+ "service": "door-installation",
+ "town": "wenham",
+ "meta": "Entry and patio doors in Wenham, MA: sills built for frozen weeks, swing and threshold height, shared entries and the permit question. Free estimate.",
+ "answer": "Waterfront Construction installs entry, storm and patio doors in Wenham, where the climate record shows about 27 days a year that never climb above freezing. A door that seals in October and binds in February usually failed at the sill or the shims, not the slab itself. Door styles and materials are compared on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Built for the cold weeks",
+   "paragraphs": [
+    "PRISM climate averages for 1991-2020 count roughly 27 days a year when the Wenham town center stays below freezing all day, and about 2 nights that reach zero Fahrenheit or colder. Those stretches are when a door shows how it was hung. Frost lifts a stoop that sits on shallow footings, a wood threshold that was never sealed on its end grain swells, and weatherstrip that was set too loose lets the cold through as a draft along the latch side.",
+    "Three details carry most of the weight. The rough opening should get a sill pan, either preformed or built from flexible flashing turned up at the back and the corners, so water that gets past the sill drains out instead of into the subfloor. The frame should be shimmed solid at the hinges and the strike, with long screws through the top hinge into the framing, so the slab cannot sag. And the gap between jamb and framing should be filled with low-expansion foam, not stuffed fiberglass, which lets air pass.",
+    "On the weather side of a house, usually the north and west, a storm door or a small roof over the entry takes a beating that would otherwise land on the door itself. If one of those is part of the plan, price it on the same estimate."
+   ]
+  },
+  {
+   "heading": "Swing, threshold and shared entries",
+   "paragraphs": [
+    "Most entries in town lead into a detached house, but the Census also counts 80 attached single-family homes, 53 in two-family buildings and 24 in three- and four-unit buildings. Where a door opens onto a shared porch or hall, the swing direction, the closer and the lockset should be agreed with whoever shares that space, and a condominium may have its own rule on color and hardware.",
+    "Threshold height is worth measuring before ordering. A new prehung unit can sit higher than the old sill, which puts a step at the door where there was none, or traps the bottom of a storm door. Ask for the finished floor height inside and the landing height outside to be written down.",
+    "In a pre-1978 house, replacing a door touches the state lead-safe rules only if the paint disturbed passes the small-area thresholds, so an old painted casing that comes off counts. Whether a door swap needs a building permit is the Wenham building official's call; ask when you file anything else, and see our [Wenham page](/service-areas/wenham) for how the town takes applications."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work in our project files",
+  "text": "The Lynnfield exterior remodel, about 9 miles southwest, includes door work alongside a new front porch, windows and siding. The photos focus on the porch, the wrap and the windows; they do not walk through a door being hung step by step."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel for a north-facing entry?",
+   "a": "Both insulate well. Fiberglass does not dent and handles cold without the skin feeling icy; steel costs less and is stiffer. Either needs the same sill pan and shimming."
+  },
+  {
+   "q": "Can an old patio slider be replaced with a hinged door?",
+   "a": "Often, if the opening width works and there is room for the door to swing. A hinged patio door seals tighter at the sill than most sliders."
+  },
+  {
+   "q": "My storm door hits the new threshold. What happened?",
+   "a": "The new sill likely sits higher than the old one. The storm door may need a new expander sweep or to be reset higher on the frame."
+  }
+ ],
+ "sources": "PRISM via NOAA RCC-ACIS (1991-2020); ACS 2020-24 (B25024).",
+ "derived": {}
+}

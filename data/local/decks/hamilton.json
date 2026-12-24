@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "hamilton",
+ "meta": "Building a deck in Hamilton, MA: about 120 frost nights a year, footing depth, ledger flashing on older houses, and conservation review near wet ground.",
+ "answer": "New decks and rebuilt ones in Hamilton are part of what Waterfront Construction does. The town averages around 120 nights of frost a year, so the footings and the connection to the house are where a deck here is won or lost, long before anyone picks a board color. Lumber, composite boards and rail systems are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost, footings and heave",
+   "paragraphs": [
+    "Climate normals for the middle of town (1991-2020) show about 120 frost nights in a typical year, ranging from roughly 95 in a mild year to 140 in a cold one. Each freeze and thaw works on anything set in the ground. A post sunk in a shallow hole or a concrete block set on the grass creeps upward each winter; after a few seasons the surface is out of level, the stair stringers have separated and the guard posts wobble.",
+    "Footings for an attached deck go below the frost line set by the building code, on undisturbed soil, with the post held above grade on a metal base so the end grain stays dry. On a low, damp lot the hole may fill with water before the concrete goes in; the plan should say how that is handled. Helical piles are an option where digging is hard or roots and ledge get in the way, and they need no curing time."
+   ]
+  },
+  {
+   "heading": "The ledger on an older house",
+   "paragraphs": [
+    "A deck that hangs off the house is only as strong as its ledger. On a house from the middle of the last century, the rim joist behind the siding can be undersized, notched for old wiring or soft from decades of splash. Before bolting anything to it, the siding at that spot should come off so the rim can be checked and, if needed, reinforced.",
+    "The ledger is held with bolts that pass through the rim, or with rated structural screws in the spacing the maker specifies, and nails by themselves do not count, and it gets flashing that tucks behind the wrap above and drapes over the ledger's top edge. Spacers that hold the ledger off the sheathing let water drain behind it. Missing ledger flashing is one of the most common reasons decks rot from the house side.",
+    "If the old deck is coming down, look at the house wall it covered. Water that ran behind a failed ledger for years may have reached the sill plate, and that repair belongs in the price before the new frame goes up."
+   ]
+  },
+  {
+   "heading": "Marsh edges and paperwork",
+   "paragraphs": [
+    "Attached decks require a building permit, submitted in Hamilton through the town's online application. If a brook, pond, marsh or wet meadow lies inside 100 feet of the planned footings, Hamilton's conservation board may have to sign off under the state wetlands regulations before construction, a step that often runs on a slower clock than building review. Check where the wetland line falls before the design is final. Offices are listed on the [Hamilton page](/service-areas/hamilton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our documented deck",
+  "text": "The deck we have documented wraps an above-ground pool in Salem, NH, some 21 miles northwest. Treated lumber forms the frame; the gray boards are edged with a border course, the white rails carry black balusters, and one stair comes down from the house while another climbs from the lawn. It shows the framing and finish, not a Hamilton lot or its soil."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace only the deck boards and keep the frame?",
+   "a": "If the joists, beams, footings and ledger are sound, yes. Probe the joist tops and the ledger first, because new boards on a tired frame rarely last."
+  },
+  {
+   "q": "Does a freestanding deck avoid the ledger problem?",
+   "a": "Yes, because a beam on its own posts stands beside the wall, though the footings still go to frost depth and a permit is typically required."
+  },
+  {
+   "q": "My yard backs onto a marsh. What comes first?",
+   "a": "Start with the conservation board and ask if the footprint falls under its review. Their answer can change the footprint before any building drawings are worth making."
+  }
+ ],
+ "sources": "Frost normals from NOAA RCC-ACIS (PRISM, 1991-2020); wetlands rule 310 CMR 10.02; Hamilton permit pages via search copy, 2026-12-24."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "topsfield",
+ "meta": "Topsfield, MA bathroom remodels: freeze-prone supply lines, fan ducts crossing cold attics, shower waterproofing, tight older baths and permits.",
+ "answer": "NOAA's averages give Topsfield 27 days a year that stay below freezing all day and about 3 nights at zero or colder. A Topsfield bathroom remodel should treat that cold as a design input: where the water lines run, how the fan duct crosses the attic and how the shower is sealed against moisture driven into chilly walls.",
+ "sections": [
+  {
+   "heading": "Planning around the coldest weeks",
+   "paragraphs": [
+    "Put a vanity sink on an outside wall and its hot and cold lines sit a few inches from January air. Route them through a partition between two heated rooms where the plan allows. Where it does not, pack the stud bay so the insulation sits on the cold side of the tubing, seal the bay against drafts and keep the room side uninsulated so house heat reaches the pipe. PEX tubing tolerates ice better than copper, yet a frozen line of either kind can still split a fitting.",
+    "Bath fans must discharge straight outside. On a cold attic run, an uninsulated duct sweats, and the water runs back to the fan housing and stains the ceiling. Use insulated duct, keep the run short with a slight pitch toward the exterior cap, and size the fan to the room volume. A fan wired to a humidistat keeps running after a shower without anyone remembering to switch it."
+   ]
+  },
+  {
+   "heading": "Under the tile",
+   "paragraphs": [
+    "Grout absorbs water and cement board passes it through, so a shower depends on a waterproof layer behind the finish. A sheet membrane set in thinset, or a roll-on coating built up to the maker's thickness, should run unbroken over the walls, the bench, the niche and the curb, and the drain flange has to clamp or seal into it. Ask whether the pan will hold standing water for a day before any tile is set.",
+    "Swapping tile on the same layout is not building-permit work. Shifting where a toilet, shower or sink drains is plumbing work that the plumber permits under their own license, and relocating a partition calls for a building permit. Every outlet in a bathroom has to sit on GFCI protection.",
+    "In houses from before 1960, the drain under the floor may be cast iron with a lead-and-oakum joint at the closet bend. Look at it while the floor is open; it is far easier to replace then."
+   ]
+  },
+  {
+   "heading": "Small baths, more room",
+   "paragraphs": [
+    "Houses built before 1960 were commonly given a single compact bath. A curbless shower with a linear drain, a wall-mounted vanity or a sliding door that does not swing into the room can make it feel larger without moving a single fixture. Adding a second bathroom raises septic questions for the Board of Health, listed on the [Topsfield page](/service-areas/topsfield). Fixture and tile choices are on the [bathroom remodeling page](/services/bathroom-remodeling)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos from several jobs",
+  "text": "Our bathroom gallery gathers photos from several remodels: walk-in tiled showers, two neo-angle enclosures and a tub-shower behind a hinged glass panel. Their towns were never published, so none is presented as work in Topsfield."
+ },
+ "faqs": [
+  {
+   "q": "Will a heated floor work in a cold bathroom?",
+   "a": "Yes. An electric mat set in thinset under the tile warms the floor; it runs on a dedicated circuit with a GFCI thermostat, which the electrician permits."
+  },
+  {
+   "q": "Can I keep my old cast-iron tub?",
+   "a": "Usually. It can be refinished, but it is heavy, so plan how the floor will be protected while work happens around it."
+  },
+  {
+   "q": "Do I need a permit to replace a vanity?",
+   "a": "Not when the drain and supply stay where they are. Moving the drain or adding an outlet changes that."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; Massachusetts plumbing and electrical rules.",
+ "derived": {}
+}

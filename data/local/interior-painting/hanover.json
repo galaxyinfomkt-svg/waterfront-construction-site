@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "hanover",
+ "meta": "Interior painting in Hanover, MA: owner-occupied and rented homes, plaster and drywall prep, lead thresholds per room, and painting around a household.",
+ "answer": "For Hanover, Massachusetts, Waterfront Construction takes interior painting from ceilings down to baseboards. In a town where 84% of homes are lived in by their owners and 16% are rented, the job is nearly always done around people who are still living there, and in a pre-1978 house the lead rules start at a smaller area indoors than outside. Products and prep in general are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a home that stays occupied",
+   "paragraphs": [
+    "The Census counts 84% of Hanover homes as owner-occupied and 16% as rented. Either way, interior painting is rarely done in an empty house. That shapes the plan: which rooms first, where furniture goes, how bedrooms are returned by night, and how pets are kept away from wet paint and open doors.",
+    "A workable order is ceilings first, then walls, then trim and doors, room by room, so each space can be finished and handed back. Furniture is moved to the center and covered, floors are protected with taped paper or canvas rather than thin plastic, and switch plates come off. In a rented unit, the tenant should get written notice and a schedule, and work in a shared hallway may need the owner's or association's approval."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and old trim",
+   "paragraphs": [
+    "Hanover's older houses mix finishes. Pre-war rooms often have plaster on wood lath, which cracks along the ceiling and at door corners as the house moves; those cracks should be cut out, taped with mesh and set with joint compound before any paint goes on. Later houses have drywall, where the usual issues are nail pops, dented corners and patched holes that show through flat paint.",
+    "Trim in any older house likely hides oil-based enamel under later coats. Latex skates on that surface unless it is scuffed and given an adhesion primer first. To tell which you have, wipe a hidden spot with denatured alcohol on a rag: softening paint is latex, while paint that stays hard is probably oil. Sheen matters too. Flat on ceilings, eggshell or matte on walls, and semi-gloss on trim and doors is a common, durable mix."
+   ]
+  },
+  {
+   "heading": "Lead in rooms painted before 1978",
+   "paragraphs": [
+    "Indoors in a home built before 1978, the state's lead-safe work rules begin when a paid job disrupts over 6 square feet of paint in one room. Stripping a sill, planing a sticking door or cutting into old plaster reaches that faster than expected. From that point the room gets sealed with sheeting, dust stays inside it, and a verification wipe happens before anyone uses the space again. Landlords of older units housing small children carry further duties under the state lead law. The [Hanover town page](/service-areas/hanover) explains local rules and permits."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do interior painters need a building permit?",
+   "a": "No. Painting is not permitted work under the Massachusetts building code."
+  },
+  {
+   "q": "How long should paint dry before furniture goes back?",
+   "a": "Follow the can's recoat and cure times. Most latex is dry to touch quickly but stays soft for a while, so keep heavy items off fresh trim."
+  },
+  {
+   "q": "Is painting over old wallpaper a good idea?",
+   "a": "Only when the paper is stuck down tight and sealed first with an oil-based or shellac primer. Peeling or multi-layer paper should be stripped."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00; 780 CMR."
+}

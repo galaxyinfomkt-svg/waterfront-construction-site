@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "norwell",
+ "meta": "Home additions in Norwell, MA: zoning setbacks, septic capacity for a new bedroom, accessory apartments allowed by right, tying into an older frame.",
+ "answer": "Waterfront Construction adds floor area to Norwell houses: a family room off the back, a primary suite over the garage, a second story, an accessory apartment. The Census puts the middle Norwell home at $865,700, so new space is joined to a house that already carries real value, and the design has to respect what is there. How we run additions in general is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What decides how big it can be",
+   "paragraphs": [
+    "According to the town's building pages, every project in Norwell has to comply with the Norwell Zoning Bylaw and not only the state code. For an addition that means the setback lines come first. A surveyed plot plan shows how far the house already sits from each lot line, and on many lots the honest answer is that the room has to grow upward or toward the rear because the side yard is used up.",
+    "Waste water is the second limit. If the property is served by a septic system rather than a sewer line, adding a bedroom sends the plan to the Board of Health for a Title 5 review, and a tank and leach field designed for three bedrooms may not be allowed to serve four. A call to the Board of Health about the system's design flow, before an architect is hired, can save a set of drawings. A den, an office or a larger kitchen does not count as a bedroom, which is why some owners reshape the program to stay within the existing count.",
+    "State law also changed in 2025. In single-family zones an owner may now build one accessory apartment without a special permit, capped at 900 square feet or half the floor area of the main house if that is less. In a town where 91% of homes are single-family houses, that opens an option on most properties, although a building permit is still required."
+   ]
+  },
+  {
+   "heading": "Making new work look like it belongs",
+   "paragraphs": [
+    "Among the styles the state inventory records for Norwell, Colonial and Cape are both well represented, and the postwar houses use plain gable roofs too. Copy the roof slope, the depth of the overhang, the height of the window heads and the exposure of the siding, and the addition reads as part of the house. Roof slope is the one detail that cannot be corrected later, so it gets fixed on the first sketch.",
+    "Just 10% of Norwell's homes were built in the 2000s and 6% in the 2010s. Nearly every addition here therefore meets a frame that is decades old, with floors that may be out of level, rough-sawn lumber and a foundation at a different depth. Ask how the new footing will sit next to the old one, how the floors will meet without a step, and where the new roof ties in so water cannot collect at the joint. The permit office is described on our [Norwell page](/service-areas/norwell)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing an addition in winter",
+  "text": "The nearest addition we filmed during framing is in Lynnfield, about 29 miles northwest. The videos show new upper walls clad in ZIP sheathing over the existing first floor, and the rafters and roof deck going on in cold weather. They do not cover the foundation, the finished rooms or anything about Norwell's zoning."
+ },
+ "faqs": [
+  {
+   "q": "Could I add an apartment for a parent above the garage?",
+   "a": "The 2025 state rule lets one accessory unit be built by right in a single-family zone, within the size cap. A building permit is still needed, and a septic system may need Board of Health sign-off."
+  },
+  {
+   "q": "Does a second story cost less than a ground-floor wing?",
+   "a": "Sometimes, because there is no new foundation. The trade-off is that the existing walls and footings must be checked, and often strengthened, to carry the extra floor, and a stair takes space below."
+  },
+  {
+   "q": "What drawings will the town want?",
+   "a": "Expect a plot plan for setbacks and construction drawings for the building permit. The estimate should say who prepares each one."
+  }
+ ],
+ "sources": "Home value, building types, year built: Census ACS 2020-24. Styles: MHC MACRIS via MassGIS. Zoning: Norwell Building Dept. pages. Septic: 310 CMR 15.000.",
+ "derived": {}
+}

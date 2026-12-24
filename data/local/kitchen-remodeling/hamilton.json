@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hamilton",
+ "meta": "Kitchen remodeling in Hamilton, MA, where the typical house dates from 1958: wiring and venting behind old kitchens, permit order, and what to ask.",
+ "answer": "Waterfront Construction takes on kitchen remodels in Hamilton, where the Census midpoint for the year a house was built is 1958. A kitchen in a house that age has often been redone at least once, so the real scope is often decided by what turns up behind the cabinets. Layout, trades and finishes in general are walked through on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What a midcentury kitchen hides",
+   "paragraphs": [
+    "Census data put 54% of Hamilton's homes before 1960. In a kitchen from that period, expect plaster on wood lath or early drywall over it, a single general-purpose circuit feeding several outlets, and sometimes cloth-insulated wiring that has been extended rather than replaced. Galvanized steel water lines rust from the inside and lose pressure; cast iron drains crack along the bottom where nobody can see.",
+    "A kitchen redone in the 1980s or 1990s adds its own layer: a dropped soffit hiding ductwork or nothing at all, a second subfloor over the original, and vinyl flooring that may sit on an older tile or mastic worth testing for asbestos before it is ground up. None of this means the project goes wrong, but an honest price carries an allowance for it and says what triggers it.",
+    "The wiring is the part that usually grows. A modern kitchen needs dedicated circuits for the refrigerator, dishwasher, disposal and microwave, two small-appliance circuits on the counters, and GFCI protection near the sink. If the main panel is full or still uses fuses, that becomes a line of its own."
+   ]
+  },
+  {
+   "heading": "Layout and the permit order",
+   "paragraphs": [
+    "Swapping cabinet boxes, countertops and surfaces where they already stand requires no building permit. Removing the partition to the dining room, or making a doorway wider, is different, and in an older house that wall often carries joists from above. Ask in writing whether a beam goes in and who calculates its size.",
+    "Moving the sink or the range changes trades. Plumbing and gas work need permits pulled by Massachusetts-licensed plumbers and gas fitters, and added circuits are an electrician's permit. Natural gas serves 29% of Hamilton homes, so a gas range is an easy move on some streets and means propane or an electric induction range on others. In Hamilton, trade permits are tied to the building permit, which has to be approved first; the [Hamilton page](/service-areas/hamilton) explains the filing."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask where the range hood will vent and how far the duct runs to an outside wall. Ask whether the floor will be leveled before cabinets go in, and how the new floor meets the rooms next to it. Ask how the house will stay usable while the kitchen is out, and where a temporary sink can go."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The kitchen we have documented is in Mansfield, roughly 44 miles southwest. Shaker doors painted white surround an island topped in dark veined stone that drops to the floor at the end, lit by three glass pendants over a gray tiled backsplash. Only the completed room was photographed, so the pictures say nothing about what was behind its walls."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to redo my kitchen in Hamilton?",
+   "a": "No, as long as the cabinets and counters stay where they were. Removing walls needs a building permit, and moved plumbing, gas or new circuits need permits from licensed trades."
+  },
+  {
+   "q": "Can I keep my old floor under the new cabinets?",
+   "a": "Sometimes, but stacked layers raise the floor and can trap a dishwasher. Measure the heights first and test old tile or adhesive before it is cut."
+  },
+  {
+   "q": "Is an induction range practical without gas?",
+   "a": "Yes, if the panel can take a dedicated high-amperage circuit. Check the panel capacity early."
+  }
+ ],
+ "sources": "Median year and decades from ACS 2020-24 (B25035, B25034), fuel from B25040; MA plumbing, gas and electrical permit rules; Hamilton town pages, search copy 2026-12-24."
+}

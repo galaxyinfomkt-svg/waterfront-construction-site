@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "wenham",
+ "meta": "Kitchen remodeling in Wenham, MA: what pre-1960 walls hide, which trade files which permit, and cooking on propane or utility gas. Free estimate.",
+ "answer": "Kitchens in Wenham often sit in houses built before 1960, close to half the town by the Census count, and Waterfront Construction rebuilds them with that age in mind. In a room that old, opening the first wall says more about the budget than any cabinet catalog. Our design-to-inspection sequence is explained on the [kitchen service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind a pre-1960 kitchen wall",
+   "paragraphs": [
+    "According to the Census, 49% of Wenham's homes date from before 1960. A kitchen in a house that age has usually been redone once or twice already, often over what was there instead of in place of it, so expect layers: a new floor on top of an old one, drywall laid over plaster, a soffit that hides a duct or a drain line.",
+    "Three things are worth asking about before demolition. Wiring first: older houses can still carry ungrounded two-wire circuits or a few runs of knob-and-tube, and a modern kitchen needs several dedicated circuits for the counters, the dishwasher, the disposal and the microwave, which usually means a new feed from the panel and sometimes a larger panel. Plumbing next: galvanized steel supply pipe narrows inside with rust and cast-iron drains crack along the bottom, and both are cheaper to replace while the wall is open than after the backsplash is set. Last, the floor: a sagging floor under the old sink often traces back to a slow leak that softened a joist.",
+    "The estimate should carry an allowance for what the walls reveal, stated as a figure with a rule for how it is spent, instead of leaving the extras to a change order written in a hurry."
+   ]
+  },
+  {
+   "heading": "Gas, propane and the permits",
+   "paragraphs": [
+    "Not every house on a Wenham street has a gas main in front of it. The Census counts 156 homes heating with bottled gas, so a kitchen that wants a gas range may be cooking on a propane tank. That changes the range order, because burners and orifices are set for one fuel or the other, and it changes the line run from the tank or meter to the kitchen.",
+    "New cabinets, countertops and surfaces alone require no building permit. Taking out a wall, opening a doorway or moving structure needs one. Moving the sink calls for a plumbing permit and moving or adding a gas line a gas permit, each pulled by a Massachusetts-licensed tradesperson, and new circuits need an electrician's permit. Wenham schedules plumbing, gas and wiring inspections with separate inspectors, so plan the rough-in inspections before the walls close. How the town handles applications is on our [Wenham page](/service-areas/wenham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The kitchen in our photos is in Mansfield, about 43 miles southwest of Wenham, with white shaker-style boxes, a waterfall island in a dark veined stone, three glass pendant lights and gray backsplash tile. You see the completed room only; nothing in the set shows what lay behind the old walls."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit needed if the layout stays the same?",
+   "a": "Yes, and that skips the building permit. It still pays to check the outlets and the water shutoffs under the sink while the old cabinets are out."
+  },
+  {
+   "q": "Should an old kitchen get new wiring even if nothing is moving?",
+   "a": "If the counters run off one or two shared circuits, adding dedicated circuits now is cheaper than doing it after the new backsplash goes up."
+  },
+  {
+   "q": "Do I need a hood vented outside?",
+   "a": "For a gas range a ducted hood is the sound choice, and the duct route through an older house should be planned before the cabinets are ordered."
+  }
+ ],
+ "sources": "ACS 2020-24, Wenham (B25034, B25040); permits: Massachusetts building, plumbing, gas and electrical codes; Wenham Building Department page (search copy).",
+ "derived": {}
+}

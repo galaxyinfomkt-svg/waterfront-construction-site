@@ -1,0 +1,44 @@
+{
+ "service": "home-remodeling",
+ "town": "bedford-nh",
+ "meta": "Home remodeling in Bedford, NH: removing walls in newer houses, finishing basements around an oil tank, egress for new bedrooms, and the 2021 codes.",
+ "answer": "Fuel oil heats 4,125 homes in Bedford, NH, and in a house that wants a finished basement, the boiler, the tank and the chimney decide where the new rooms can go. A layout remodel here also means proving which walls carry load before any come down. The full process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Basements that share space with an oil tank",
+   "paragraphs": [
+    "Where the tank sits in the basement, a finished room has to keep clear access to it and to its fill and vent pipes, leave combustion air for the burner, and respect the clearances listed in the boiler's installation manual. An old steel tank near the end of its life is worth replacing or relocating before walls go up, because pulling it out afterward means tearing out new finishes. Have the heating contractor inspect the tank, the burner and the flue at the start of planning.",
+    "Any bedroom added below grade needs an emergency escape opening under IRC R310: an egress window with a properly sized well and ladder, or a door to the outside. Foundation walls stay cold and can be damp, so rigid foam against the concrete, rather than fiberglass batts pressed onto bare block, keeps condensation from forming behind the drywall."
+   ]
+  },
+  {
+   "heading": "Opening up the floor plan",
+   "paragraphs": [
+    "Houses from the decades that built most of Bedford tend to divide kitchen, dining and living rooms with partitions, and some of those walls hold up the floor or roof above. Before one is removed, someone should trace what bears on it from attic to basement: joists that end or splice over it, a post or wall directly beneath. A bearing wall can still come out, but it needs a beam sized by an engineer or from span tables, with posts carried down to footings. If the floor is built with I-joists, the manufacturer's rules limit where holes and point loads may go.",
+    "Wiring, ductwork and plumbing usually run through the walls being moved. A sound estimate allows for rerouting them and says in writing how anything unexpected behind the drywall will be priced."
+   ]
+  },
+  {
+   "heading": "Codes and permits",
+   "paragraphs": [
+    "Bedford's building pages say New Hampshire works under the 2021 ICC codes, the 2023 NEC and the 2018 energy code with amendments. Layout and structural changes need a building permit, and new wiring, plumbing or gas each need a trade permit pulled by an electrician, plumber or gas fitter licensed by the state. Smoke and carbon monoxide alarms in the remodeled area are normally brought up to the current rules. Office details are on our [Bedford page](/service-areas/bedford-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live at home during the remodel?",
+   "a": "Often, with the work area sealed behind dust barriers and a plan for which kitchen and bathroom stay usable each day."
+  },
+  {
+   "q": "Is it a good time to switch away from oil?",
+   "a": "Open walls make it easier to run lines for a heat pump or gas. Whether gas reaches your street is a question for the utility."
+  },
+  {
+   "q": "Does a finished basement need a dehumidifier?",
+   "a": "In most cases it helps. Set it to drain to a pump or floor drain, and fix grading and gutters outside first so less water reaches the walls."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040); Bedford building pages, search-engine copy 2026-12-24."
+}

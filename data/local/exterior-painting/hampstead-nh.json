@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "hampstead-nh",
+ "meta": "Exterior painting in Hampstead, NH: prep for 46 inches of yearly precipitation, the federal lead rule on pre-1978 homes, and trim repair before paint.",
+ "answer": "Paint on a Hampstead, NH house fails first where water sits, at sills, trim joints and the bottom course of clapboard, so a repaint is mostly a preparation job. Waterfront Construction itemizes scraping, repairs, primer and finish coats; the full exterior scope is on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Water is what lifts paint",
+   "paragraphs": [
+    "NOAA puts the town's average precipitation at 46 inches a year, rain and melted snow together. Water that gets behind a paint film through an open joint pushes it off from the back, which is why peeling starts at corner boards, window sills and the drip edge of each clapboard. Sound prep means scraping to a tight edge, feathering the transitions with sandpaper, replacing soft trim instead of filling it, priming bare wood promptly, and caulking only the joints designed to be sealed. The laps between clapboards stay open so the wall can dry.",
+    "Ask the estimate to list each trim piece to be replaced by location, and to say whether the primer over the old coating is oil-based or acrylic and why. Check gutters and downspouts on the same walk-around: a clogged gutter spilling onto fascia and trim will undo a new coat in its first season, so cleaning or rehanging them belongs on the list ahead of paint."
+   ]
+  },
+  {
+   "heading": "Older houses and the lead rule",
+   "paragraphs": [
+    "Census figures show 34% of Hampstead homes built before 1980 and 6% before 1940. Coatings from before 1978 can hold lead, and for those homes the federal EPA Renovation, Repair and Painting rule governs paid work once more than 20 square feet of exterior paint is disturbed. Covered work means plastic sheeting on the ground below, no open-flame burning, no power sanding without a shroud and HEPA vacuum, and a cleaning check at the end.",
+    "When the build date or the paint history is uncertain, a lead test before work starts settles which method the estimate should price."
+   ]
+  },
+  {
+   "heading": "Color, season and the town",
+   "paragraphs": [
+    "The Hampstead pages we read mention no historic district review of paint color, so the choice usually rests with the owner, unless a condominium association sets the palette. Exterior coatings need dry wood and a surface temperature above the label minimum, which in practice confines the work to the warmer months. For any town question about the property, the office is listed on our [Hampstead page](/service-areas/hampstead-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should cedar shingles be stained or painted?",
+   "a": "Stain soaks in and weathers away without peeling; paint gives solid color but needs more prep each cycle. Shingles already painted generally stay painted."
+  },
+  {
+   "q": "Is there a way to know whether old paint contains lead?",
+   "a": "Send chips to a lab or use a kit the EPA recognizes. Untested paint on a house older than 1978 gets treated as lead paint."
+  },
+  {
+   "q": "What about repainting vinyl?",
+   "a": "Use a vinyl-safe paint in a shade within the coating maker's light-reflectance limits, since a deep color can heat the panels until they buckle."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals; Census year-built table B25034; federal lead-safe painting rule.",
+ "derived": {}
+}

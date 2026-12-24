@@ -1,0 +1,40 @@
+{
+ "service": "home-remodeling",
+ "town": "norwell",
+ "meta": "Home remodeling in Norwell, MA: moving walls in split-levels and colonials, basement rooms and egress, and work in Norwell's few multi-unit buildings.",
+ "answer": "Waterfront Construction takes on layout remodels in Norwell: opening a kitchen to the living room, turning two small bedrooms into one, finishing the lower level, or rearranging a whole floor. Nearly every house in town is single-family, yet each of those jobs begins with the same question about structure. The broader scope of a remodel is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls that hold the house up",
+   "paragraphs": [
+    "A great deal of Norwell's housing went up between the 1950s and the 1970s, in colonials, ranches, raised ranches and split-levels. Each has a predictable bearing line. In a colonial, the central wall usually carries the second-floor joists; in a ranch, a wall near the middle often carries the ceiling and sometimes the roof; in a split-level, the half-floor changes make beams and posts appear in unexpected places. Taking such a wall out means replacing it with a beam sized for the load, posts that carry it down, and solid footings below.",
+    "Plan the beam before the demolition. A flush beam hidden in the ceiling looks clean but needs the joists hung from it; a dropped beam is simpler and cheaper but shows. Either way, layout and wall changes need a building permit, and moved plumbing, gas or wiring needs permits from Massachusetts-licensed trades."
+   ]
+  },
+  {
+   "heading": "Basements and the few multi-unit buildings",
+   "paragraphs": [
+    "Lower levels are where many ranches and colonials find room. Water decides the plan there: look for tide lines on the block, efflorescence and damp corners after rain, and keep insulation from holding moisture against the concrete. Any basement room used for sleeping must have an emergency escape opening that satisfies IRC R310, and in a poured foundation that normally means saw-cutting the wall for a larger window and digging a well outside it.",
+    "Against 3,489 detached houses, the Census finds only 47 Norwell homes in two-family buildings, 36 in buildings of three or four units and 128 in buildings of five or more, plus 31 mobile homes. In a two-family or a small condominium, a layout change can touch a shared wall, a fire separation or common plumbing, and the owners or the association need to agree before the permit is filed.",
+    "The building office for Norwell appears on our [Norwell page](/service-areas/norwell). The written estimate should break out demolition, the structural work, each trade and the finish work, so changes later are easy to price."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which walls in a split-level can usually come out?",
+   "a": "It depends on where the half-levels meet and what bears on them. The joist direction and the posts in the basement tell the story; have it confirmed before cutting."
+  },
+  {
+   "q": "Will the town want an engineer's letter for a new beam?",
+   "a": "For a bearing wall, the building official may ask for one. It sizes the beam and the posts and goes in with the permit."
+  },
+  {
+   "q": "Can a basement room count as a bedroom?",
+   "a": "Only with a code-compliant escape opening, enough headroom and smoke alarms. The window cut is usually the largest part of that work."
+  }
+ ],
+ "sources": "Building types: Census ACS 2020-24 (B25024). Escape openings: IRC R310 in 780 CMR.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "bedford-nh",
+ "meta": "Window replacement in Bedford, NH: oil heats 50% of homes and propane 18%, insert or full-frame installs, and the EPA lead rule on pre-1978 sash.",
+ "answer": "Bedford, NH heats half its homes with fuel oil and another 18% with propane, so in most houses here a leaking sash shows up directly on the heating bill. So the foam, tape and shims at each frame deserve as much attention as the glazing. Product types are covered on our [window replacement page](/services/window-replacement); this page covers what the town changes.",
+ "sections": [
+  {
+   "heading": "Heat that arrives by truck",
+   "paragraphs": [
+    "The Census counts 8,176 occupied homes in Bedford. Fuel oil heats 4,125 of them and bottled gas 1,483, a combined 5,608 houses running on a fuel delivered to a tank at a price that moves with the season. Gas from the street main reaches 1,685 homes, and 656 rely on electric heat.",
+    "When each unit of heat is that costly, two numbers on the NFRC label matter more than the brochure: the U-factor, which measures heat lost through the whole unit, and air leakage, which measures what slips past the sash and frame. Ask for both on every quote, opening by opening, and compare them before comparing totals. Low-e coatings tuned for heating climates and argon fill come standard on most current units; triple glazing is worth a separate price for the north and west walls that take the winter wind."
+   ]
+  },
+  {
+   "heading": "Keeping the old frame, or pulling it",
+   "paragraphs": [
+    "An insert sets a new unit inside the existing frame and leaves the interior casing and exterior trim alone. It is quick and clean, gives up a band of glass around the edge, and only works when the old frame is square, solid and dry. Tearing out the whole unit down to the studs costs more labor and trim, and in return the opening can get a sloped pan under the sill, fresh flashing tape lapped with the wrap, and foam where the old jambs left voids.",
+    "Original units from the 1980s and 1990s may be wood with vinyl jamb liners or early all-vinyl frames. Before choosing a method, press a pick into the bottom sash rail and the sill, look for stains on the wall below each window, and pull one interior casing to see the rough opening. Soft wood or water marks there point to full-frame work."
+   ]
+  },
+  {
+   "heading": "Pre-1978 sash and the EPA",
+   "paragraphs": [
+    "For the smaller group of Bedford homes finished before 1978, the EPA's renovation rule on lead paint covers every window removed, however small the job, because the sash, stops and trim are painted surfaces broken loose in the process. The rule calls for a firm certified by the EPA and a trained renovator on site, plastic containment inside and out, no open-flame paint removal, and a cleaning check before the room is used again; ask each bidder for both certificates. The town pages we read did not say whether a like-for-like swap needs a building permit, so ask first; phone numbers are on our [Bedford page](/service-areas/bedford-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our gallery",
+  "text": "The Lynnfield, MA job, about 37 miles southeast, includes dark-framed units, among them three with round tops, in both the new wing and the upper story of the existing house after it was rewrapped. Every one is a complete unit in a newly wrapped opening; we have published no insert installation."
+ },
+ "faqs": [
+  {
+   "q": "Which windows should be replaced first?",
+   "a": "Those that leak air or water, then the ones on the walls facing winter wind. A smoke pencil held at the sash on a cold, windy day shows the leaks clearly."
+  },
+  {
+   "q": "Do the grilles have to match the old pattern?",
+   "a": "That is your choice unless an association or district rule says otherwise. Matching grilles keep the facade consistent; leaving them off gives more clear glass."
+  },
+  {
+   "q": "Will the interior casing be disturbed?",
+   "a": "An insert leaves it in place. A full-frame job either removes and reinstalls the casing or replaces it, and the bid should say which."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024, house heating fuel (B25040); EPA Renovation, Repair and Painting rule.",
+ "derived": {
+  "5608": "4125+1483"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "hanover",
+ "meta": "Replacement windows in Hanover, MA: insert or full-frame, glass chosen for oil and gas heat, and lead-safe rules on pre-1978 sashes.",
+ "answer": "Waterfront Construction handles window replacement in Hanover, Massachusetts. Roughly half of the town's homes predate 1980, and more than a third still heat with oil, so the questions here are what shape the old frames are in and how much heat the new glass keeps in. Frame materials, glass packages and install styles are compared on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Insert unit or full-frame replacement",
+   "paragraphs": [
+    "A pocket or insert window is set within the existing jamb after the sashes, parting stops and counterweights are pulled. Casings indoors and trim outdoors are left as they are, a sensible shortcut when the old jamb is plumb, sound and free of rot. A full-frame replacement removes everything to the rough opening, which lets the installer look at the framing, apply flashing tape and a sloped sill pan, and fill the hollow weight cavities beside an old double-hung with insulation.",
+    "Which one fits depends on what the frame shows when it is probed. A soft sill under a screwdriver, daylight around the blind stop or water stains on the inside stool all point to full-frame. On the older Hanover houses, some original frames are out of square enough that an insert would need wide shims and heavy caulk to look finished; the estimate should say which openings get which method, one by one."
+   ]
+  },
+  {
+   "heading": "Glass for a town that burns oil",
+   "paragraphs": [
+    "The Census counts 1,818 Hanover homes whose main heat is fuel oil, 36% of occupied households, beside 2,523 on utility gas (50%) and 482 on electricity (10%). In an oil-heated house the boiler burns fuel stored in a tank in the basement, so each window that leaks heat drains that tank a little faster through the winter.",
+    "That is the case for a low-emissivity coat and argon gas on the north and west walls, which take the coldest wind, and for reading the U-factor on each unit's NFRC sticker instead of trusting catalog language. Glass on the south side can use a coating that lets in more low winter sun. For an owner planning to move from oil to a heat pump, tighter windows let a smaller system carry the house.",
+    "The federal 25C credit stopped covering windows installed after December 31, 2025, so leave it out of any price comparison."
+   ]
+  },
+  {
+   "heading": "Lead rules and the permit",
+   "paragraphs": [
+    "In a home built before 1978, each window replacement counts as lead-regulated work under Massachusetts rules, regardless of size, since removing painted sashes and stops breaks old paint. The estimate should describe plastic sheeting inside and out, cleanup and disposal. Replacement windows also require a building permit; how Hanover takes applications is covered on the [Hanover town page](/service-areas/hanover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have photographed",
+  "text": "The window photos we can show are from Lynnfield, about 32 miles north: black units, including three topped with arches, set into a freshly wrapped second story and a framed addition. They show new openings flashed into fresh wrap, not inserts in old frames."
+ },
+ "faqs": [
+  {
+   "q": "Is it fine to replace windows in stages?",
+   "a": "Yes. Record the product line, color and grille pattern from the first order so later units match, and repeat the lead-safe setup in each room as you go."
+  },
+  {
+   "q": "Do triple-pane windows make sense here?",
+   "a": "On an oil-heated house with large north-facing openings they can. Compare U-factors on the labels, and check that the frame depth suits a heavier sash."
+  },
+  {
+   "q": "Will new windows stop condensation?",
+   "a": "Warmer glass reduces it. Heavy fog on new units usually points to indoor humidity, so check bath fans and the dryer vent too."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; IRS notice on 25C."
+}

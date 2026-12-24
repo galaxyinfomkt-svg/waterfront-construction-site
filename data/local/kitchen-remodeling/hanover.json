@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hanover",
+ "meta": "Kitchen remodeling in Hanover, MA: 1970s and 1980s houses, gas ranges, what sits behind the walls, and which trades pull which permits.",
+ "answer": "Waterfront Construction remodels kitchens in Hanover, Massachusetts, a town whose median house dates from 1978 and where the 1980s and 1990s added more than a quarter of the homes. Kitchens in those houses usually still run on the original pipes and circuits even when the cabinets have been swapped once. Layout options and cabinet construction are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens in houses from the 1970s through the 1990s",
+   "paragraphs": [
+    "Census counts place 16% of Hanover's homes in the 1980s and 11% in the 1990s, on top of a median build year of 1978. Kitchens from that span tend to share a layout: a closed room off the family room, an L or U of base cabinets, a window over the sink and a peninsula where a wall was not worth moving.",
+    "If the plan opens that wall to the next room, learn what it carries before anyone sketches an island. On a two-story colonial, the partition between kitchen and family room often supports second-floor joists; taking it out calls for a sized beam, posts bearing on footings below, and framing details in the permit set. When it holds nothing but a soffit and upper cabinets, the work is far lighter. Looking at the joists from the basement and the attic normally settles it."
+   ]
+  },
+  {
+   "heading": "Opening up a kitchen from around 1978",
+   "paragraphs": [
+    "With the boxes pulled off the wall, a kitchen of this vintage tends to reveal copper supply tubing, plastic drain and vent pipe, batt insulation on the outside walls, and too few circuits for a modern appliance load. Current electrical code asks for at least two 20-amp countertop circuits, ground-fault protection at each counter outlet, and dedicated lines for the dishwasher and microwave. An electrician should also open the panel to see whether there is room for them, since an undersized service is a common surprise at this stage.",
+    "Utility gas heats half of Hanover's occupied homes, and a gas range often comes with it. Relocating that range, or running a line to an island cooktop, belongs to a Massachusetts-licensed gas fitter on a gas permit; shifting the sink is a plumber's permit. Duct the hood straight to the outdoors, and if it moves a lot of air, ask whether the house needs makeup air so the furnace and water heater still draft correctly."
+   ]
+  },
+  {
+   "heading": "Permits and the order of work",
+   "paragraphs": [
+    "New cabinets, counters, flooring and paint need no building permit; moving walls or structure does, and the plumbing, gas and electrical trades each file their own. A sensible sequence is demolition, any framing, rough plumbing and wiring, inspection, insulation and drywall, then cabinets, templating for counters, and finish trades. How permits are submitted in town is on the [Hanover page](/service-areas/hanover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos",
+  "text": "The kitchen we have documented sits in Mansfield, roughly 22 miles west of Hanover. It has white shaker cabinetry, a dark veined waterfall island under three glass pendants, and gray tile on the backsplash. Those pictures record the completed room only, with no views of the framing or rough-in."
+ },
+ "faqs": [
+  {
+   "q": "Is refacing the old cabinets an option?",
+   "a": "On solid plywood boxes that are still square, new doors, drawer fronts and veneer can work. Particleboard bases swollen by a sink leak are better replaced."
+  },
+  {
+   "q": "Should I switch from a gas range to induction?",
+   "a": "That depends on cooking habits and panel capacity. Induction needs its own heavy range circuit, and capping the gas line is a job for a licensed gas fitter."
+  },
+  {
+   "q": "How do we cook while the kitchen is torn out?",
+   "a": "Set up a small temporary station in a dining room or garage: refrigerator, microwave and a utility sink if one can be connected. Decide where it goes before demolition."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); 780 CMR; MA plumbing, gas and electrical permit rules."
+}

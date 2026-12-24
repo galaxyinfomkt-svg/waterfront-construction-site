@@ -1,0 +1,41 @@
+{
+ "service": "home-remodeling",
+ "town": "wenham",
+ "meta": "Remodeling in Wenham, MA: finding bearing lines before walls move, dry basements with egress, and work inside condo buildings. Free estimate.",
+ "answer": "Waterfront Construction reworks floor plans in Wenham homes: walls taken out or shifted, small rooms joined, lower levels turned into living space. Single-family houses make up most of the town, yet 131 homes are in buildings with five units or more, where an association has a say too. Our full sequence for this kind of project sits on the [remodeling service page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which walls can move",
+   "paragraphs": [
+    "Find out what a wall holds up before anyone swings a hammer at it. In a center-hall colonial or a cape the bearing line often runs down the middle of the house, under the ridge or under a second-floor wall, while a ranch may carry its ceiling joists on a central wall and on the outside walls only. Whoever prices the job should look in the basement and the attic: joists that lap or butt over a wall, a girder or a row of lally columns below, and one wall stacked over another are the signs.",
+    "Removing a bearing wall calls for a replacement beam sized to the span and the weight above it, columns that take that weight to the foundation, and pads poured under those columns where there are none. Hiding the beam flush in the ceiling plane costs more than letting it hang below, since every joist then needs a hanger, so the quote should state which version it covers.",
+    "Opening a wall in an older house also reaches the wiring, ducts and pipes running through it. A switch loop, a heat run or a vent stack in the way is normal; the question is whether the scope names who moves it and under which permit."
+   ]
+  },
+  {
+   "heading": "Basements and buildings with neighbors",
+   "paragraphs": [
+    "A finished lower level begins with a dry one. Look for stains and white mineral bloom on the block, and ask how often the sump pump cycles; fix the water before any stud goes up. Rigid foam glued to the foundation keeps moisture off the framing, where fiberglass batts pressed to concrete would trap it. A basement room used for sleeping also needs a way out in a fire, through an egress window and well or a door to the yard, as IRC R310 requires.",
+    "The Census counts 78% of Wenham homes as single-family, 6% in two- to four-unit buildings, and 131 homes in buildings of five or more units. Inside a condominium or apartment building, moving a wall in one unit can reach shared framing, common drain stacks and the fire-rated walls between units. Check the condo documents, get the board's written consent, and plan around its quiet hours and work rules in addition to the town permit.",
+    "Wenham issues a building permit for any wall or structural change, and each trade, plumbing, gas or electrical, files its own permit through a licensed tradesperson. The town office and its online filing are described on our [Wenham page](/service-areas/wenham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I open my kitchen to the living room in a Wenham colonial?",
+   "a": "Often, but in many colonials that wall carries the second floor. A beam and posts can replace it; an inspection of the framing above and below decides the size."
+  },
+  {
+   "q": "Who sizes the beam?",
+   "a": "For a bearing wall, the permit reviewer will want a size backed by an engineer's calculation or by the span tables published for an engineered lumber beam."
+  },
+  {
+   "q": "Can a windowless basement room be a bedroom?",
+   "a": "No. Any sleeping room below grade needs a code-compliant escape route outside, through an egress window or an exterior door."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Wenham (B25024); IRC R310, Massachusetts residential code.",
+ "derived": {}
+}

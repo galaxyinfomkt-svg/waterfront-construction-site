@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "hanover",
+ "meta": "Home remodeling in Hanover, MA: bearing walls, finished basements with egress, and condo or apartment units in multi-unit buildings.",
+ "answer": "Hanover, Massachusetts homeowners and unit owners can hire Waterfront Construction for remodels that change how a floor is laid out, from removing a partition to turning a basement into living space. Hanover also has several hundred homes in condominium and apartment buildings, where a remodel answers to an association as well as the building code. The general sequence of a remodel is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units in multi-unit buildings",
+   "paragraphs": [
+    "Census tables put 552 Hanover homes in structures of five or more units, 176 in three- and four-unit buildings, and 45 in two-unit buildings, 773 in all. Rearranging rooms in one of those units begins with the association's approval: work touching shared walls, the floor-ceiling between units, plumbing risers or anything structural normally needs written consent, and boards commonly ask for the contractor's paperwork and a schedule up front.",
+    "These units also carry physical limits that a freestanding house lacks. A demising wall between neighbors is usually a fire-rated assembly, so a new box or pipe through it has to be firestopped back to its rating. Waste lines may serve the unit overhead. Replacing carpet with hard flooring above someone else's ceiling raises impact noise, which is why many condominium rules specify an acoustic underlayment."
+   ]
+  },
+  {
+   "heading": "Removing a partition in a detached house",
+   "paragraphs": [
+    "In a detached Hanover house, merging kitchen, dining room and living room into one space starts with finding out which partitions carry load. One that crosses the ceiling joists near the center of the house generally does. Taking it out calls for an engineered header or flush beam, sized by calculation, with posts under each bearing point that continue down to a proper footing below the basement slab, plus temporary walls holding the joists during the swap.",
+    "Mechanicals are the usual hidden cost. Hot-water baseboard loops, supply ducts and gas piping tend to pass through exactly the partition coming out, so the heating contractor and plumber should review the drawings before the number is final. Structural or wall changes require a building permit, and relocated plumbing, gas or wiring goes under separate permits filed by Massachusetts-licensed trades."
+   ]
+  },
+  {
+   "heading": "Turning a basement into living space",
+   "paragraphs": [
+    "Below grade, deal with water before any studs go up. White mineral deposits on the foundation, a damp patch under a square of plastic taped to the slab for a day or two, and downspouts dumping beside the wall all point to work outside first. Against the concrete, use rigid foam board instead of fiberglass, so moist air never reaches a cold surface.",
+    "Any basement room meant for sleeping needs an emergency escape and rescue opening (IRC R310), which typically means enlarging a window through the foundation and digging an exterior well. Filing permits in town is covered on the [Hanover page](/service-areas/hanover)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay home while the first floor is opened up?",
+   "a": "Many families do, provided one bathroom and some way to cook stay in service. Plastic dust barriers and a fan exhausting the work area outdoors help."
+  },
+  {
+   "q": "Will my condominium board care about new hardwood?",
+   "a": "Often yes, above another unit. The master deed and house rules usually say which underlayment is required; get the board's answer in writing first."
+  },
+  {
+   "q": "What tells me a partition carries weight?",
+   "a": "Joist direction seen from the basement and attic, and whether a wall or beam sits directly above it. If it is unclear, an engineer's visit costs less than a sagging floor."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; 780 CMR; MA plumbing, gas and electrical permit rules.",
+ "derived": {
+  "773": "552+176+45"
+ }
+}

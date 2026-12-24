@@ -1,0 +1,47 @@
+{
+ "service": "siding",
+ "town": "wenham",
+ "meta": "Re-siding a Wenham, MA house: post-war walls, cement shingles, wet-climate details and the permit filed through Accela. Free itemized estimate.",
+ "answer": "Waterfront Construction re-sides houses in Wenham, where a third of the housing stock went up in the 1940s and 1950s. On walls that age, the cladding you see is often the second or third layer, and what sits under it decides the price more than the new product does. Material choices side by side are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "What the Census says about the walls",
+   "paragraphs": [
+    "Census figures put 22% of Wenham's homes in the 1950s and another 10% in the 1940s, so 32% of the town was framed in those two decades. Add the 17% built before 1940 and roughly half the houses here are older than any vinyl siding on the market.",
+    "Post-war houses were usually sheathed in boards rather than plywood, with tar paper or nothing at all behind the original clapboards or cedar shingles. Later owners often covered that wood with aluminum, vinyl or cement-asbestos shingles instead of removing it. When the outer skin comes off, three things decide the next step: whether the boards are sound enough to hold nails, whether the old layer was asbestos-cement, which calls for a separate abatement step under state rules, and whether there is any rot at sills and window heads where water ran behind the old layers for decades.",
+    "Ask for the estimate to price tear-off down to the sheathing as its own line, with a stated allowance for replacing boards that fail, so a surprise on the north wall does not turn into an argument."
+   ]
+  },
+  {
+   "heading": "Forty-nine inches a year and how it gets out",
+   "paragraphs": [
+    "Climate averages for 1991-2020 (NOAA's ACIS service, PRISM grid) give the town center about 49 inches of precipitation a year, rain and melted snow together. That is a lot of water moving down a wall, and the detail that handles it sits behind the siding: a weather barrier lapped shingle-fashion, flashing tape at every window and door, and kick-out flashing where a roof edge dies into a wall.",
+    "Fiber cement and engineered wood both hold paint well here and both want a small gap, or a rainscreen mat, behind them so a wet board can dry from the back. Vinyl sheds water at the face but still depends on that barrier, because wind drives rain behind every lap. Whatever the material, ask where the bottom course stops above the soil and above any roof it meets; boards that sit in splash or snow pack are the first to swell.",
+    "If the house predates 1978 and the job disturbs more than 20 square feet of painted exterior, Massachusetts lead-safe rules set how the old layer is cut and bagged. Re-siding also takes a building permit, filed online in Wenham; where the department is and how it works is on our [Wenham page](/service-areas/wenham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding we can show",
+  "text": "Our siding photos come from Lynnfield, about 9 miles southwest: the second floor of the main house wrapped before white lap siding went on, next to a new two-story addition in ZIP System panels and black windows. It shows wrap and new cladding; it does not show a tear-off of old cement shingles."
+ },
+ "faqs": [
+  {
+   "q": "Can new siding go right over the old layer on a Wenham house?",
+   "a": "Sometimes, but over two layers it rarely makes sense, because nobody can see the sheathing or flash the windows properly. Removal also shows whether the old layer contains asbestos."
+  },
+  {
+   "q": "Which material holds up to wet New England winters?",
+   "a": "Fiber cement, engineered wood and vinyl all work when the barrier and flashing behind them are right. Fiber cement and wood need paint upkeep; vinyl does not, but it moves more with temperature."
+  },
+  {
+   "q": "Does the Historic District Commission care about siding?",
+   "a": "On a property inside the Main Street district, a visible change of material or profile needs its approval first. Outside the district, the building permit is the filing to plan for."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); NOAA RCC-ACIS normals; 454 CMR 22.00.",
+ "derived": {
+  "32": "22+10"
+ }
+}

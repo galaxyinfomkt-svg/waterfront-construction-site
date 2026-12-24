@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "hamilton",
+ "meta": "Hamilton, MA home improvement: what the Census and state inventory say about local houses, the Rear Bay Road permit office, and written estimates.",
+ "answer": "Hamilton sits about 45 miles northeast of our shop at 44 Bearfoot Road, Northborough, in Essex County. Waterfront Construction, an owner-run company founded in 2017, takes on exterior and interior work for Hamilton households, from cladding and replacement glass to decks, paint, kitchens, baths, added rooms and layout changes, and each price arrives on paper with its parts broken out, for free.",
+ "sections": [
+  {
+   "heading": "What the housing count says",
+   "paragraphs": [
+    "The Census counts 2,830 homes in Hamilton. Owners live in 85% of them, and 2,377 are detached houses, which leaves a small share of attached units, two-families and apartment buildings. For a contractor that mostly means one decision-maker per job and a yard on every side of the house, so access, staging and a dumpster spot tend to be simpler than on a shared lot.",
+    "Age is the bigger variable. The median year built is 1958, and the town's stock leans on two eras: about a fifth of the homes went up before 1940, and the 1950s alone account for roughly another quarter. Very little was built after 2000. A house from either era has had several owners and several rounds of repair, so what is behind a wall is a question the estimate should treat as open until it is answered.",
+    "The Census estimate of the middle home value in Hamilton is $720,000. That figure matters when deciding how far to go with a project: on a house in that range, a cheap repair that has to be redone in a few seasons usually costs more than doing the layer underneath properly the first time."
+   ]
+  },
+  {
+   "heading": "Building permits on Rear Bay Road",
+   "paragraphs": [
+    "Hamilton's Building Department has moved out of the main town offices. The town's pages place it in the Red Building at 299 Rear Bay Road, the one attached to the Council on Aging building, and they point to an online application: the applicant fills in the form, uploads drawings and documents when submitting, and hears back about the fee. We read those pages through a search-engine copy on December 24, 2026, because the town site refused direct requests that day.",
+    "One sequencing detail from those pages shapes any job with trades in it. Electrical, plumbing and gas permits hang off the building permit, and the building permit has to be approved before the trade applications go in. A kitchen or bath with moved fixtures therefore starts with the building file, then the trade filings follow."
+   ]
+  },
+  {
+   "heading": "Old houses and the district on the map",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 240 Hamilton buildings on its inventory, the oldest dated to 1670, and 151 of them date from the 1800s. Victorian Gothic is the style recorded most often. Hamilton also has a local historic district, the Hamilton Historic District, set up under the state's c.40C law with its own commission. The town's handbook for the district says demolition, a new addition or new construction inside it needs that commission's approval before work begins.",
+    "Two areas are on the National Register: the Hamilton Historic District and the Asbury Grove Historic District. A National Register listing on its own does not add a review step for a private owner, but the local district does, so the first thing to settle on an old house near the center is which of the two applies to it.",
+    "Each service page for Hamilton picks up one piece of this picture: heating fuel and glass on the windows page, the frost count on the decks page, the inventory styles on the exterior paint page, and so on."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our nearest job with photos",
+  "text": "We have no published case study in Hamilton. The nearest is in Lynnfield, about 11 miles southwest: a two-story addition and exterior remodel with ZIP System sheathing, black windows including three arched-top units, a front porch and white siding. It shows our work on a house of a different age and style, not a Hamilton house."
+ },
+ "faqs": [
+  {
+   "q": "How far do you come to reach Hamilton?",
+   "a": "Roughly 45 miles in a straight line from Northborough. Calls to (508) 816-2726 are answered Monday through Saturday, 7am to 6pm."
+  },
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "Wenham, about 2 miles away; Ipswich and Beverly at about 4; Danvers, Topsfield and Manchester-by-the-Sea at about 5; Salem and Peabody at about 7."
+  },
+  {
+   "q": "Can I look up your home improvement registration?",
+   "a": "Yes. Waterfront Construction, Inc. holds Massachusetts HIC registration #196540, active through 2028; the state's public registration search shows it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Hamilton Building Dept. and HHDC handbook pages, search copy read 2026-12-24."
+}

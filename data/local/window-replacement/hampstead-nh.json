@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "hampstead-nh",
+ "meta": "Window replacement in Hampstead, NH: glass where 84% of homes burn oil or propane, insert or full frame on 1980s units, and the lead rule on old sashes.",
+ "answer": "Most Hampstead, NH homes buy their heat by the delivery, so the glass chosen for a new window works against an expensive fuel bill. Waterfront Construction quotes every sash separately, and the difference between an insert and a tear-out is covered on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heating fuel, counted",
+   "paragraphs": [
+    "The Census counts 3,639 occupied homes in Hampstead. Fuel oil heats 1,873 of them, or 51%, and bottled gas 1,203, or 33%, so 84% depend on a truck. Electric resistance or heat pumps cover 7%, and natural gas from a main reaches just 4%. Delivered fuel is bought by the gallon at prices that swing with the market, which makes every draft around a sash a cost paid at delivered-fuel rates.",
+    "To compare quotes fairly, have every bidder copy the two ratings from the NFRC sticker, U-factor for heat loss and SHGC for sun gain, onto the quote. Then request one north wall opening priced twice, with argon double glazing and with three panes, so the cost of the step up is visible window by window."
+   ]
+  },
+  {
+   "heading": "Units from the 1980s and 1990s",
+   "paragraphs": [
+    "A window from those decades generally has a sealed double-pane glass unit in a vinyl or clad wood frame. The common failures are fog between the panes, once the edge seal lets moisture in, and balances or locks that no longer hold the sash. Where the frame and sill are sound, a replacement sized to sit inside the existing jambs leaves casing and drywall returns undisturbed. Where the sill is soft or the outside trim has rotted, full-frame replacement takes the whole unit out so the opening can be flashed again over a sloped sill pan.",
+    "Each line of the quote ought to name its method and the reason for it, and say how the gap around the new unit gets sealed: low-expansion foam, not fiberglass stuffed in by hand."
+   ]
+  },
+  {
+   "heading": "Lead rules, permits and the one-year deadline",
+   "paragraphs": [
+    "Hampstead has fewer houses from before 1978 than older towns, but on any of them federal lead-safe work practices apply to each hired window job, since EPA rules give window removal no small-area exemption. Find out what plastic goes down inside and out, how the removed units are bagged, and who wipes and verifies the sills afterward.",
+    "When windows are part of a building permit that also covers siding, roofing or doors, the town's zoning ordinance wants that exterior work finished within a year of issue. Whether a window swap alone needs a permit is for the town office to say; its details are on our [Hampstead page](/service-areas/hampstead-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work on record",
+  "text": "Our window photos come from Lynnfield, MA, 24 miles south of Hampstead. Black-framed units, including a trio with rounded tops, went into a freshly built addition, and the older upstairs walls of the house got new ones as well, everything set while the walls were still in wrap. These pictures do not cover an insert job, and none of the houses is in New Hampshire."
+ },
+ "faqs": [
+  {
+   "q": "Does a fogged pane mean the whole window must go?",
+   "a": "Not necessarily. A glass shop can sometimes swap only the sealed pane when the frame and hardware still work; price that against a whole new unit."
+  },
+  {
+   "q": "Vinyl or clad wood frames?",
+   "a": "Vinyl costs less and needs no paint; clad wood can be painted or stained inside and looks closer to original trim. Compare the label numbers, not the material."
+  },
+  {
+   "q": "Is winter a bad time to swap windows?",
+   "a": "Cold weather is workable when crews remove and set one unit before opening the next. Ask what covers the hole if a unit arrives damaged."
+  }
+ ],
+ "sources": "Census heating-fuel table B25040; EPA lead-safe renovation regulations; NFRC rating definitions; Hampstead zoning text.",
+ "derived": {
+  "84": "51+33"
+ }
+}

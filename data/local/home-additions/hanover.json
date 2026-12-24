@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "hanover",
+ "meta": "Home additions in Hanover, MA: zoning, septic or sewer, the ADU rule, Bylaw 6-26 on older buildings, and permits through OpenGov at Town Hall.",
+ "answer": "Waterfront Construction designs and frames additions in Hanover, Massachusetts: second stories, family rooms, primary suites and accessory apartments. Only about one Hanover home in eight was built after 2010, so an addition in town usually means joining new framing to an older house, and the zoning, wastewater and permit questions come before the floor plan. How additions are framed and tied in is covered on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Questions to settle before drawing",
+   "paragraphs": [
+    "The Census counts 8% of Hanover homes from the 2010s and 5% from 2020 on, a small slice next to everything built before. With a median home value of $755,400, adding space to a house already on its lot is often a better use of money than moving, but the lot sets the limits. Setback, height and coverage limits in Hanover's zoning decide where new space can sit, and a surveyor's certified plot plan shows how much of the lot is still available.",
+    "Wastewater is the second check. For a home on septic, an addition that creates another bedroom goes to the Board of Health for Title 5 review (310 CMR 15.000), and the system may need enlarging or replacing. On a street served by town sewer that review works differently. Confirm with the Board of Health which case applies to your lot before the design is final."
+   ]
+  },
+  {
+   "heading": "Accessory apartments and matching the house",
+   "paragraphs": [
+    "As of February 2, 2025, state law permits a single accessory dwelling unit by right in single-family zoning, capped at 900 square feet or half the floor area of the main house if that is less. A suite above the garage or behind a colonial can qualify when it meets the building code for a separate dwelling: its own way out, smoke and carbon monoxide alarms, and the fire separation the code calls for.",
+    "On any addition, the joint between old and new is where problems show up. Floor heights should line up inside, rooflines should meet without trapping snow in a valley, and siding, trim widths and window proportions should follow the original house. On a 1960s ranch the new roof pitch often has to match a low slope; on an older colonial the trim gets copied from what is already there."
+   ]
+  },
+  {
+   "heading": "Permits and the demolition bylaw",
+   "paragraphs": [
+    "An addition needs a building permit, filed with Hanover's Building and Inspectional Services through the town's OpenGov portal; the office is at Town Hall, 550 Hanover Street. If the plan removes an old ell, porch or attached barn from a building 75 or more years old, ask the Building Inspector whether General Bylaw 6-26 applies, because a demolition permit for an older building can first go to the Historical Commission. The bylaw and town contacts are summarized on the [Hanover page](/service-areas/hanover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from start to framing",
+  "text": "Our Needham case study, about 25 miles northwest of Hanover, follows a covered porch built across the front of a two-story colonial: excavation beside the house, a poured foundation, then post and roof framing against a wrapped wall. It shows the foundation and framing stages, not finished interior space."
+ },
+ "faqs": [
+  {
+   "q": "Is it cheaper to build up or out?",
+   "a": "It depends on the existing foundation and framing. Going up avoids new footings but can mean reinforcing first-floor walls and losing the roof for a time."
+  },
+  {
+   "q": "Can an addition be built in winter?",
+   "a": "Yes, with frost protection for the footings and quick closing-in of the framing. Concrete needs blankets or heat when it is cold."
+  },
+  {
+   "q": "Will the town want stamped drawings?",
+   "a": "For a second story or a large addition, expect to need them. A small one-story room may be drawn by the builder if the building department accepts it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 310 CMR 15.000; MA ADU law (2025); Hanover town pages read 2026-12-24; Hanover General Bylaw 6-26.",
+ "derived": {
+  "13": "8+5"
+ }
+}

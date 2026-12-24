@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "norwell",
+ "meta": "Kitchen remodeling in Norwell, MA: postwar kitchens, gas and propane lines, the Fire Department's propane storage permit, and what to check behind walls.",
+ "answer": "Waterfront Construction remodels kitchens in Norwell. A large share of the town's houses date from the 1950s and 1960s, and those kitchens were laid out for appliances and wiring loads that are long gone. The trades involved and how a remodel runs in general are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar kitchens, opened up",
+   "paragraphs": [
+    "In the Census count, 14% of Norwell homes were built in the 1950s and 18% in the 1960s, so about 32% of the town's houses come from those two decades. Their kitchens were usually closed rooms with a wall between the kitchen and the dining room. An owner who wants an open plan looks at that wall first, and it is also where the plan can go wrong: in a two-story colonial or a ranch with a center bearing wall, that wall often carries the floor or roof above. Before anything is drawn, the plan should show where the load goes once the wall is gone, usually a beam in the ceiling or under it and posts down to the foundation. Moving walls or structure needs a building permit; cabinets, counters and finishes do not.",
+    "Behind the walls of a house that age, expect a mix of updates. The wiring may still include ungrounded two-wire circuits, the drain under the sink may be old steel or cast iron, and the counter circuits are rarely enough for today's appliances. The estimate should list new circuits, a vented range hood ducted outdoors and any drain repair as separate lines."
+   ]
+  },
+  {
+   "heading": "Gas, propane and who signs off",
+   "paragraphs": [
+    "Norwell has 1,427 homes on utility gas, and others run on bottled gas. Moving a range or adding a gas line needs a permit pulled by a Massachusetts-licensed gas fitter, and moving a sink needs one from a licensed plumber; new circuits need a licensed electrician. According to the town's permitting page, a gas permit that involves propane tanks also needs a fuel storage permit from the Norwell Fire Department, so a switch from electric to a propane range adds a step.",
+    "The town's Building Department page lists building, plumbing and electrical permits; its address and what we know about how it works are on the [Norwell page](/service-areas/norwell). Ask for the estimate to name which trades will be on the job and who files each permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen",
+  "text": "The kitchen in our case studies is in Mansfield, roughly 24 miles to the west. Its photos were taken after completion: shaker doors painted white, an island topped in dark veined stone that runs down to the floor at one end, three glass pendants and gray backsplash tile. Nothing of the tear-out, rough wiring or plumbing is shown."
+ },
+ "faqs": [
+  {
+   "q": "Is it worth keeping my original cabinets?",
+   "a": "Only if the cases are solid, square and dry under the sink. Heavy stone tops reveal any weakness, so the cases are inspected before the counters are templated."
+  },
+  {
+   "q": "Does swapping cabinets and counters need a permit?",
+   "a": "Not a building permit, as long as no walls move. Plumbing, gas and electrical changes each bring their own permit."
+  },
+  {
+   "q": "Can a hood be ducted outside in an older house?",
+   "a": "In most cases, either through the exterior wall or up through the roof. Choose the route before ordering wall cabinets, since the duct needs a clear path."
+  }
+ ],
+ "sources": "Year built and heating fuel: ACS 2020-24 (B25034, B25040). Fuel storage permit: Norwell Permitting & Fees page (search-engine copy, 2026-12-24).",
+ "derived": {}
+}

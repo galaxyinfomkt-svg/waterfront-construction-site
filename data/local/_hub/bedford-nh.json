@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "bedford-nh",
+ "meta": "Bedford, NH homes in figures: 8,387 houses, a 1990 median build year, a $612,100 median value, and building permits at 55 Constitution Drive.",
+ "answer": "Bedford, NH lies about 44 miles north of our shop in Northborough, MA, with Manchester 5 miles to the northeast. Waterfront Construction handles exterior, deck and remodeling work in town, and this page collects the housing counts, weather averages and permit steps a bid for this town should reflect.",
+ "sections": [
+  {
+   "heading": "What the Census counts",
+   "paragraphs": [
+    "Census Bureau estimates for 2020-2024 count 8,387 homes in town and gives 1990 as the median year of construction. Building picked up in the 1970s, which account for 15% of the present stock, rose to 20% in the 1980s and peaked in the 1990s at 24%. The 2000s added another 16%, the 2010s 9% and the current decade 2% so far. Only 5% of houses predate 1940; the 1950s and the 1960s contribute 5% apiece, and the 1940s left almost nothing standing.",
+    "Read by a builder, those shares describe houses framed after plywood and OSB panels replaced board sheathing, with factory-made windows and first-generation cladding, decks and baths that are now reaching the end of their service. The pre-war farmhouses are a small group, but where one turns up it brings the questions any old house does: board sheathing, framing without fire blocking, and layers of paint that may contain lead."
+   ]
+  },
+  {
+   "heading": "Who lives in what",
+   "paragraphs": [
+    "Detached single-family houses make up 6,650 of the total, or 79%. Apartment and condominium buildings with five units or more hold 1,249 homes, attached townhouse units 389, and duplexes together with small three- and four-family buildings only 99; the survey counts no mobile homes. Exterior work on a condominium building normally needs the association's written consent, so its documents are worth reading before anything is ordered.",
+    "Owner households fill 83% of the occupied homes, tenants 17%. Owners put the median value at $612,100, and at that price a bid listing products, amounts and sequence tells you far more than one figure at the bottom of the page."
+   ]
+  },
+  {
+   "heading": "Weather at 303 feet",
+   "paragraphs": [
+    "At the town center, elevation about 303 feet, the 1991-2020 normals from NOAA's climate data service show around 142 frost nights a year, about 37 days when the air never climbs above freezing, and close to 45 inches of rain and melted snow. Our Bedford deck page works through the frost count, and the siding page through the rain."
+   ]
+  },
+  {
+   "heading": "Permits and the Historic District",
+   "paragraphs": [
+    "Bedford's Building Department belongs to the Fire Department and works from the second floor of the Safety Complex at 55 Constitution Drive. The office line is (603) 472-3838, and inspection calls go to a separate number, (603) 472-4567. According to the town's pages, an application can be filed in person, by email, by mail or online, the fee is paid when the permit is issued, and no work that needs a permit, excavation for a foundation included, may begin before issuance. Fire alarm and sprinkler permits are now handled apart from building permits. The town's server would not open for us on December 24, 2026, so these points come from the copies a search engine keeps of its pages; fees and the list of exempt work stayed unconfirmed.",
+    "Within the Historic District, the Historic District Commission must grant a certificate of approval before a building is built, altered, moved or demolished, while interior work is exempt. The commission was revising its ordinance in January 2026, so confirm the current list of reviewed work before planning a change to a facade. Work here answers to New Hampshire statutes, Bedford's ordinances and federal law; the Massachusetts code quoted elsewhere on this site does not reach across the border. The federal piece that matters on the oldest houses is the EPA lead renovation rule, which sets containment and cleanup for paid work that disturbs paint in a home from before 1978."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Closest documented work",
+  "text": "Nothing from Bedford is published yet. Our nearest job sits about 19 miles southeast, a Salem, NH pool deck on treated framing with a bordered gray surface, white railing posts, dark spindles, and steps leading both to the back door and down to the lawn. It is evidence of deck work alone; Massachusetts additions, kitchens and baths appear among [the projects](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "What other towns nearby are covered?",
+   "a": "Manchester is about 5 miles northeast and Merrimack 6 south. Litchfield is 7 miles away, Amherst 8, Londonderry 9, Derry and Hooksett 11 each, and Nashua 13."
+  },
+  {
+   "q": "Is this the same area as Bedford, MA?",
+   "a": "No. They are separate towns in separate states with different codes and offices. This page covers only the New Hampshire town in Hillsborough County; the Massachusetts town has [its own page](/service-areas/bedford)."
+  },
+  {
+   "q": "Can I dig footings before the permit is issued?",
+   "a": "No. The town treats excavation for a foundation as the start of work, so the permit has to be issued first."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024, B25003); NOAA RCC-ACIS normals 1991-2020; Bedford building and HDC pages, search-engine copy 2026-12-24.",
+ "derived": {
+  "99": "53+46"
+ }
+}

@@ -277,6 +277,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Hamilton Building Department, in the Red Building at 299 Rear Bay Road, attached to the Council on Aging building (the department moved there; 577 Bay Road is the DPW/Cemetery address). Building permits are applied for online through the town's permit application, with documents uploaded on submission and the fee settled afterward. Electrical, plumbing and gas permits are tied to the building permit, which must be approved before the trade applications are filed.",
+  "permitSource": "hamiltonma.gov building department and online permitting pages (hamiltonma.gov/government/building-department, hamiltonma.gov/?p=33359), read as search-engine copy on 2026-12-24 because the site answered HTTP 403 to direct reads",
+  "localRule": "The Hamilton Historic District is a local historic district under M.G.L. c.40C (Town bylaw Chapter XXXI, Historic District Commission). The Hamilton Historic District Handbook says demolition, a new addition or new construction inside the district must be approved by the Historic District Commission before work begins (hamiltonma.gov, HHDC handbook PDF, search-engine copy, 2026-12-24).",
+  "notConfirmed": "office phone and hours; current fee schedule (a 2017 schedule mentions triple fees for work without permit); whether the demolition delay bylaw drafted in 2018 was adopted and its terms; whether the commission reviews paint color; district boundaries by street; local wetlands bylaw"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -296,10 +303,12 @@
   "19",
   "21",
   "23",
+  "24",
   "26",
   "27",
   "29",
   "30",
+  "40",
   "44",
   "45",
   "47",
@@ -321,13 +330,19 @@
   "207",
   "240",
   "244",
+  "299",
+  "403",
+  "577",
   "758",
   "1414",
   "1670",
   "1958",
   "1991",
+  "2017",
+  "2018",
   "2020",
   "2024",
+  "2026",
   "2377",
   "2644",
   "2830",
@@ -336,6 +351,7 @@
   "25034",
   "25035",
   "25040",
+  "33359",
   "720000"
  ]
 }

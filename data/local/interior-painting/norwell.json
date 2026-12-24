@@ -1,0 +1,41 @@
+{
+ "service": "interior-painting",
+ "town": "norwell",
+ "meta": "Interior painting in Norwell, MA: plaster in pre-1940 houses, the lead rule room by room, painting an occupied home, and primer over old oil trim.",
+ "answer": "Walls, ceilings and trim inside Norwell homes are work Waterfront Construction takes on. Owners occupy 92% of the homes in town, so most interior painting here happens around a family that is still living in the house. How we approach interior painting in general is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old walls, oil trim and lead",
+   "paragraphs": [
+    "About 18% of Norwell's homes were built before 1940. Many of those still have lime plaster over wood lath, which cracks along the ceiling line and above doors as the frame shifts. Paint will not hold a loose crack together: the plaster is pinned back to the lath with plaster washers or injected adhesive, then the crack is bridged with mesh tape and a skim coat before primer. Ceilings in very old houses may still carry calcimine, a chalky coating latex cannot grip, so it is scrubbed off or locked down with a special sealer first.",
+    "Trim in older houses is often coated in oil paint, sometimes many layers deep. A bonding primer goes over it after a light sanding, or the new latex peels. On any house built before 1978, paid work disturbing over 6 square feet of painted surface in a single room brings in the state lead rule, so sanding a door, scraping a sill or removing old trim may trigger lead-safe practices. Ask how dust will be contained and cleaned in each room."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "In an occupied home, the order of rooms matters. Bedrooms go one at a time so nobody loses a place to sleep, and the kitchen is scheduled around meals. Furniture moves to the middle of the room and is covered, floors get drop cloths taped at the edges, and switch plates come off.",
+    "Sheen is worth deciding room by room. Flat finishes hide the waves in old plaster ceilings, an eggshell or satin wall wipes clean in a hallway or a child's room, and a harder semi-gloss on doors and casings stands up to hands and vacuum bumps. In winter, when the windows stay shut, a low-odor paint makes it easier to sleep in a room painted that afternoon.",
+    "Ask the estimate to list each room with its walls, ceiling and trim, the number of coats, and any plaster repair. That lets you phase the job: the most-used rooms first, the rest later. Only 8% of Norwell's homes are rented; between tenants, a landlord can have a whole unit painted at once instead of room by room.",
+    "Inside paint work is exempt from building permits. Town information is on our [Norwell page](/service-areas/norwell)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I have to move out while you paint?",
+   "a": "No. Rooms are done one at a time and cleaned before you use them again."
+  },
+  {
+   "q": "Can I paint over wallpaper?",
+   "a": "Sometimes, if it is tight to the wall. Loose paper shows its seams through paint, so removal is usually better."
+  },
+  {
+   "q": "Why does my ceiling paint peel in sheets?",
+   "a": "Often there is an old calcimine layer under it. That layer has to be removed or sealed before new paint will hold."
+  }
+ ],
+ "sources": "Year built and occupancy: ACS 2020-24 (B25034, B25003). Lead: 454 CMR 22.00.",
+ "derived": {}
+}

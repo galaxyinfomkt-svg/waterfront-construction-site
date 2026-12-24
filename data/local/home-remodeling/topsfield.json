@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "topsfield",
+ "meta": "Remodeling a Topsfield, MA home built around 1969: taking out center walls, basements shared with an oil tank, egress bedrooms and permit paths.",
+ "answer": "The middle Topsfield house was built in 1969, and reworking one usually means moving a partition, finishing the lower level or turning small rooms into one. In Topsfield those jobs meet the same three things over and over: a center bearing line, a basement with heating equipment in it, and the permits each trade pulls.",
+ "sections": [
+  {
+   "heading": "The wall down the middle",
+   "paragraphs": [
+    "Many houses framed around 1969 carry the second floor or the ceiling joists on a wall near the center of the plan, which is exactly the wall people want gone to join kitchen and living room. Taking it out shifts that weight onto a header, either flush in the ceiling or dropped below it, and onto posts that need solid bearing all the way down. In the basement, that can mean cutting the slab for new footings under each post.",
+    "Lay a tape on the joists in the basement and look at the attic: if joists lap or butt over the wall, it is carrying load. Long openings should be sized by an engineer and drawn for the building permit. Also check what the cavity holds. A plumbing vent, a supply duct or a run of baseboard heating pipe inside it can turn a clean opening into a reroute."
+   ]
+  },
+  {
+   "heading": "Lower levels with a boiler in the room",
+   "paragraphs": [
+    "Oil heats 44% of occupied homes in town, so a lot of Topsfield basements share space with a tank and a boiler. Finishing around them means fire-rated separation where required, working clearance at the burner, a fresh-air supply for combustion and a fill pipe and vent that stay reachable from outside. A remodel is a sensible time to decide whether an aging steel tank should be replaced or moved; ask who will do it and which permit applies.",
+    "Water is the other basement test. Look for efflorescence on the foundation, rust at the base of the lally columns and stains under the sill. Fix grading, gutters and any seepage before insulation and framing go in, and plan a dehumidifier.",
+    "A new bedroom below grade needs an emergency escape opening that meets IRC R310, which in a poured foundation usually means saw-cutting for an egress window with a well outside."
+   ]
+  },
+  {
+   "heading": "Condos, multi-family units and paperwork",
+   "paragraphs": [
+    "About 6% of homes in town sit in two- to four-unit buildings and 57 are in buildings with five or more units. Remodeling one of those brings in the fire separation between units, shared plumbing stacks and any association approvals, so get written consent before demolition.",
+    "Wall and layout changes need a building permit; plumbing, gas and electrical changes each need a permit from the trade doing them. Our general process is on the [home remodeling page](/services/home-remodeling), and the town's offices are on the [Topsfield page](/service-areas/topsfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a bearing wall be replaced by a beam hidden in the ceiling?",
+   "a": "Often, with a flush beam set between joists. It may need hangers on every joist and a deeper member than a dropped beam."
+  },
+  {
+   "q": "Is it worth moving the oil tank during a basement remodel?",
+   "a": "If the tank is old or blocks the layout, it is easier while the space is empty. Ask for that line priced separately."
+  },
+  {
+   "q": "Who signs off on a condo remodel?",
+   "a": "The building department for permits, and usually the association for anything touching common walls, floors or plumbing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25040, B25024); IRC R310.",
+ "derived": {}
+}

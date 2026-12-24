@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "georgetown",
+ "meta": "Kitchen remodels in Georgetown, MA: houses from the 1950s to 1970s, what their walls hold, gas lines, layout changes and which trades pull permits.",
+ "answer": "The typical Georgetown house dates from 1974, and 40% of the town's homes went up in the 1950s, 1960s and 1970s. A kitchen remodel in one of them means opening walls that were wired and plumbed to that era's standards. The full scope of the service is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a mid-century kitchen",
+   "paragraphs": [
+    "Census estimates give Georgetown 14% of its homes from the 1950s, 12% from the 1960s and 14% from the 1970s. Those kitchens were laid out for a range, a refrigerator and perhaps a dishwasher added later. Count on too few counter circuits for a modern appliance load, two-prong outlets in the earlier houses, and in some houses wired during the 1960s and 1970s, aluminum circuit conductors. Those need connectors rated for aluminum, or new copper runs, before any new device is landed on them.",
+    "The plumbing tells its age too. Galvanized steel supply lines narrow with scale over the decades, and drains may be cast iron or early plastic with joints that were never meant to be moved. Once the base cabinets are out, the floor under them often shows old leaks: darkened subfloor at the sink base and around the dishwasher. A good estimate lists an allowance for subfloor repair and states what it covers, so a soft patch does not stop the job."
+   ]
+  },
+  {
+   "heading": "Gas, layout and the trades involved",
+   "paragraphs": [
+    "More than half of Georgetown's occupied homes, 56%, heat with utility gas, so a gas main often runs within reach of the range wall. Extending or relocating that pipe for a new cooktop is the job of a Massachusetts-licensed gas fitter, filed under that trade's own permit, and the hood above should be rated for the burner output and ducted to the outside.",
+    "Layout drives most of the cost. Leaving the sink, range and refrigerator in place lets the budget go to cabinets, counters and lighting. Putting the sink in an island needs a new drain and a vent solution under the floor, and opening the partition to the dining room, a frequent request in houses of this period, may call for a beam carried on posts to footings in the cellar. The drawing should mark the bearing walls before anyone prices the opening."
+   ]
+  },
+  {
+   "heading": "Permits for the room",
+   "paragraphs": [
+    "Cabinets, counters and new finishes need no building permit. Taking out or moving a wall does. New circuits are pulled by a licensed electrician and a moved sink by a licensed plumber, each under their own permit, and the written estimate should name which trade files what. The page for the town, with its rules, is [Georgetown, MA](/service-areas/georgetown)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One remodeled kitchen on record",
+  "text": "The kitchen we have photographed is in Mansfield, MA, 49 miles south. It has white shaker doors, an island in a dark stone that runs down both ends, three glass pendants over it and gray tile on the backsplash. The pictures are of the completed room only; nothing behind the walls appears in them."
+ },
+ "faqs": [
+  {
+   "q": "Can the old cabinet boxes stay if only the counters change?",
+   "a": "Sometimes. Stone is heavy, so each base has to be sound, level and fastened to the wall before a fabricator templates the top."
+  },
+  {
+   "q": "What should I do about aluminum wiring found during demolition?",
+   "a": "Have a licensed electrician either pigtail it with connectors approved for aluminum or replace those circuits while the walls are open."
+  },
+  {
+   "q": "Where do we cook while the kitchen is torn out?",
+   "a": "Plan a temporary station in another room with a microwave, a hot plate and access to a sink, and ask the estimate for the order in which the work is done."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); permits under 780 CMR and state plumbing, gas and electrical rules.",
+ "derived": {
+  "40": "14+12+14"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "atkinson-nh",
+ "meta": "Decks in Atkinson, NH: permits for new decks and rebuilds, footings set below the frost that comes 143 nights a year, and our pool deck 4 miles away.",
+ "answer": "Atkinson, NH requires a building permit for a deck, and the town's list says that includes rebuilding an old one. The ground here freezes on about 143 nights in a typical year, so the footings decide whether a deck stays level. Waterfront Construction starts every deck estimate below grade; decking and railing options are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings for a long frost season",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals for the town center give 143 frost nights a year, ranging from 122 in a mild year to 160 in a hard one. Frozen soil holds water as ice lenses that push up on anything set within the frozen layer. A pier poured too shallow rises a little each winter and never quite settles back, which is how a stair stringer pulls away from its landing.",
+    "The drawing should state footing depth and pier diameter, and the inspector should see the holes open before concrete arrives. Dig into undisturbed soil; backfill along the foundation stays loose for years. Metal post bases keep end grain off the concrete, and a footing sized for the load beats a thin tube on a gravel bed."
+   ]
+  },
+  {
+   "heading": "Rebuild or re-deck",
+   "paragraphs": [
+    "Because the town lists rebuilds, tearing a deck down to its frame and putting it back counts as permit work. Before deciding how much to replace, push an awl into the joist ends at the house, check the ledger for rot behind any flashing, and look at each post where it meets the ground. A sound frame can take new boards and rails; a ledger that was nailed instead of bolted, or never flashed, should come off.",
+    "When the ledger is reattached, cut the siding back, bolt it through to the rim joist with the spacing on the plans, and lap flashing above it so rain sheds over the joint. If the existing frame has joists at a wide spacing, check the decking maker's span limit, since composite boards often need closer framing than the old wood did."
+   ]
+  },
+  {
+   "heading": "Siting the deck on the lot",
+   "paragraphs": [
+    "We have not confirmed Atkinson's wetland setbacks, so a property close to a stream, pond or wet area should be raised with the Land Use Administrator before the plan is drawn. State shoreland rules can also reach a lot that borders public water. A site sketch with property lines, the septic area and any wet ground answers most of the siting questions at once.",
+    "Filing in town is done on paper; the steps are on our [Atkinson page](/service-areas/atkinson-nh). Keep the deck and its stairs clear of the septic tank lid and the leach field, which should never carry piers or a concrete pad."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The closest deck we have documented",
+  "text": "Across the line in Salem, NH, roughly 4 miles southwest, we framed a pool deck in pressure-treated lumber, laid gray boards edged with a contrasting border, and finished it with white railings, black balusters and steps to the house and to the lawn. The pictures record the completed deck. Footing depth, inspections and any Atkinson site are outside what they show."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit required just to replace deck boards?",
+   "a": "The town lists decks, including rebuilds, as permit work. A board-for-board swap on a sound frame is a gray area, so describe the job to the Building Inspector and get an answer first."
+  },
+  {
+   "q": "Can a deck sit on concrete blocks?",
+   "a": "A freestanding platform low to the ground sometimes can, but blocks sitting on the surface move with frost. A deck attached to the house needs footings below the frozen layer."
+  },
+  {
+   "q": "How far from the septic system should the deck be?",
+   "a": "Far enough that no pier or pad lands on the tank, the distribution box or the leach field. Find them on the septic plan or have them located before drawing the deck."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; Atkinson building permit list, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

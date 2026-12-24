@@ -1,0 +1,45 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "haverhill",
+ "meta": "Bathroom remodeling in Haverhill, MA: rental units and stacked baths, drains over the unit below, outdoor venting, waterproofing small old baths.",
+ "answer": "With 37% of Haverhill homes rented and a large share of the housing in buildings of two or more units, a bathroom here often sits directly above someone else's ceiling. Waterfront Construction remodels bathrooms in the city from its Northborough office, and the scope of the work, from demolition to glass, is described on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Bathrooms stacked floor over floor",
+   "paragraphs": [
+    "In a two-family or a triple-decker, bathrooms are usually stacked one over the other, sharing a cast-iron or galvanized drain stack in a chase. Replacing a tub or toilet means cutting into that line, and the joint to the old stack is where leaks into the unit below start. Ask how the new pipe will be joined to the old one and whether the stack itself will be checked with a camera while the floor is open.",
+    "The floor under an old tub is the other common surprise. Decades of small leaks around a toilet flange or tub drain can rot the subfloor and the tops of joists. A remodel bid should allow for opening the floor and sistering joists where needed, priced per joist or per area, rather than leaving it to a change order.",
+    "If the building has tenants, plan the shutoffs. A water shutoff for a stack change affects every unit on that line, and tenants need notice, so the schedule should name the days the water will be off."
+   ]
+  },
+  {
+   "heading": "Water out, air out",
+   "paragraphs": [
+    "A shower that lasts starts with what is behind the tile. Cement board by itself lets water through; the walls and pan need a membrane, sheet or liquid-applied at the thickness the maker prints, wrapped into the drain flange and carried higher than the showerhead. A barrier-free shower floor has to pitch toward its drain in the framing itself, and in an old house that can mean lowering or furring joists.",
+    "Bath fans have to exhaust straight to the outdoors, not into an attic or an old flue, and each outlet in the room has to be GFCI-protected. The 1980s added 17% of the city's homes, and a fan from that era may still blow into an attic or soffit; check it while the ceiling is open.",
+    "Tile can be replaced where it is without a building permit. Relocating a toilet, shower or vanity drain is plumbing work under a licensed plumber's permit, and shifting a wall takes a building permit as well; the city's plumbing inspector is listed on our [Haverhill page](/service-areas/haverhill)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photos",
+  "text": "The pictures on that case-study page were taken at more than one job, and the towns are left off: walk-in showers lined in tile, a pair of corner neo-angle enclosures, a tub with one swinging glass panel, all with frameless glass. None of it is from Haverhill, and the waterproofing under the tile is not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Will a walk-in shower fit where my old tub is?",
+   "a": "The tub alcove is usually wide enough. The question is the drain: it has to move to the shower's location and keep its slope, which is easier when the floor is opened from above. A neo-angle unit can suit a corner instead."
+  },
+  {
+   "q": "Who pulls the permits on a bathroom remodel?",
+   "a": "The plumber pulls the plumbing permit, the electrician the wiring permit, and the general contractor the building permit when walls move."
+  },
+  {
+   "q": "Is lead a concern in an older bath?",
+   "a": "In a pre-1978 home, yes once more than 6 square feet of painted wall or trim in that room is disturbed; then lead-safe practices apply."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25024, B25034); 780 CMR; 248 CMR; 454 CMR 22.00.",
+ "derived": {}
+}

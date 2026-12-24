@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "atkinson-nh",
+ "meta": "Home remodeling in Atkinson, NH: bearing walls, basement bedrooms and egress, and the 9% of homes in two- to four-unit buildings with shared walls.",
+ "answer": "Changing the layout of a house in Atkinson, NH usually starts with a wall: which ones carry load, what runs inside them, and which trade permits the change brings. Single-family homes make up 69% of the stock and two- to four-unit buildings 9%, and the second group adds shared walls to the plan. Waterfront Construction sorts this out before demolition; the general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Reading a wall before it comes out",
+   "paragraphs": [
+    "A wall that runs perpendicular to the floor joists above, sits over a beam or a wall below, or carries a post in the basement is probably bearing load. Removing one means a beam sized for the span, posts carried down to a footing, and temporary shoring while the swap happens. Ask for the beam size and post locations on the drawing, and check where the load lands in the basement; an old slab is not a footing.",
+    "Walls also hide services. A kitchen or bath wall may carry a drain stack and vent that cannot simply move, a hallway wall may hold the return duct for a forced-air system, and almost any wall can have wiring in it. The town's published permit list centers on new construction, additions and exterior work, so ask the Building Inspector whether your interior change needs a building permit, and expect trade permits from New Hampshire licensed electricians, plumbers or gas fitters for whatever moves."
+   ]
+  },
+  {
+   "heading": "Basements turned into living space",
+   "paragraphs": [
+    "A finished basement is often the largest gain in a house built in the 1970s or 1980s. Start with water: check for efflorescence on the foundation, a damp line after heavy rain, and the grading and gutters outside. Insulate the foundation walls with rigid foam held tight to the concrete so warm indoor air cannot reach the cold surface and condense behind the framing.",
+    "A basement bedroom needs an emergency escape opening, under IRC R310 as New Hampshire applies it, with a clear opening large enough to climb through, a sill low enough to reach, and a window well with a ladder if it is deep. Heating appliances and the oil tank need clearances that the new rooms must respect, and the space around the burner has to keep its combustion air."
+   ]
+  },
+  {
+   "heading": "Two to four units under one roof",
+   "paragraphs": [
+    "In a two-family or small multi-unit building, the wall or floor between units usually has to keep a fire separation. Cutting into it for a duct, recessed light or plumbing chase means restoring the rating with the right drywall and sealant, and sound control often matters to the neighbor as much as the code does. If the units are condominiums, the association decides what counts as a common element.",
+    "Plan the work so the other unit keeps heat, water and power, and note any shared meter or line on the drawing. The filing steps in town are set out on our [Atkinson page](/service-areas/atkinson-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does removing a wall need a permit in Atkinson?",
+   "a": "The town's published list does not name interior wall changes, so ask the Building Inspector. A bearing wall needs a beam design, and moved wiring or plumbing needs a trade permit either way."
+  },
+  {
+   "q": "Can my basement have a legal bedroom?",
+   "a": "Yes, with an emergency escape opening that meets IRC R310, plus smoke and carbon monoxide alarms and a ceiling height that meets code."
+  },
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Look at the joists above and what sits below. A wall under the middle of the joists or above a beam often carries load; an engineer or the framing itself confirms it."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); Atkinson building and trade permit rules, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

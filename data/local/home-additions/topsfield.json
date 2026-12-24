@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "topsfield",
+ "meta": "Adding on to a Topsfield, MA house: the Board of Health's 2022 septic supplement, perc tests, setbacks, the ADU allowance and tying new rooms to old.",
+ "answer": "On a Topsfield lot, the first conversation about an addition is often with the Board of Health at 8 West Common Street, because the town layers its own septic regulations, voted in 2022, on top of Title 5. Count the bedrooms you want before sketching anything, then look at setbacks and at how the new wing meets the old frame.",
+ "sections": [
+  {
+   "heading": "Bedrooms decide the septic question",
+   "paragraphs": [
+    "Title 5 rates a leach field by the number of bedrooms it serves, not by square footage, so a den with a closet and a door can be read as a bedroom on the plans. Topsfield's Board of Health enforces that state code and its own supplemental rules adopted on March 16, 2022. If the existing design flow is too small for the new bedroom count, the project may grow to include a system upgrade.",
+    "Soil testing has its own sequence here. Perc and deep hole tests need a trench permit, and the Conservation Administrator reviews any jurisdictional areas before the Board will schedule them. On a wet lot that sign-off can set the calendar for the whole project. We could not confirm whether any part of town has public sewer, so the safe assumption on any Topsfield street is a septic system until the Board's records say otherwise.",
+    "Even a sunroom or mudroom with no sleeping space should be drawn on a plan that shows the tank, the distribution box and the field, so the foundation and the excavator stay clear of them."
+   ]
+  },
+  {
+   "heading": "Setbacks, ADUs and wetland edges",
+   "paragraphs": [
+    "Order a certified plot plan early. A rear addition that looks easy on a sketch can run into a side-yard line or a recorded easement once the surveyor marks the corners, and that is cheaper to learn before design than after.",
+    "State law since February 2, 2025 lets an owner build one accessory apartment by right in a single-family zone, capped at 900 square feet or half the floor area of the primary home, whichever is less. By right means no special permit, not no review: the building permit, the Board of Health and, near wet ground, the Conservation Commission still apply. Filing details for each office are on the [Topsfield page](/service-areas/topsfield)."
+   ]
+  },
+  {
+   "heading": "Joining new framing to an older house",
+   "paragraphs": [
+    "The town's houses span centuries, with 15% of today's homes built in the 1990s and 9% in the 2010s alongside far older ones. A 1990s colonial usually has level floors and stock windows that can be matched from a current catalog. An older house tends to have floors that dip, walls that lean and a roof that has sagged at the ridge, so the tie-in needs a plan for where the floor heights meet, how the roof planes intersect and where a step or ramp hides any difference.",
+    "Ask how the new foundation will be waterproofed and drained, what sheathing and wrap go on the frame, and whether the current boiler or furnace can heat the added rooms or a separate system is needed. The general steps of an addition are on our [home additions page](/services/home-additions)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Winter framing on a Lynnfield addition",
+  "text": "Eight miles southwest of Topsfield, our Lynnfield site videos follow an addition rising in green ZIP System panels over a gray-sided first floor, with roof rafters and red roof sheathing going on in the cold. The footage covers framing only; it does not show septic design, perc testing or zoning work."
+ },
+ "faqs": [
+  {
+   "q": "Does a home office count as a bedroom for septic?",
+   "a": "It can, if it has a closet and a door. The Board of Health reads the floor plan, so label rooms carefully and ask before finalizing it."
+  },
+  {
+   "q": "Can an accessory apartment go over the garage?",
+   "a": "Often, if it stays within the state size cap and setbacks. The garage structure has to be checked to carry the new floor."
+  },
+  {
+   "q": "What comes first, the architect or the Board of Health?",
+   "a": "Ask the Board about the existing system's design flow first. That number can change how big the addition can be."
+  }
+ ],
+ "sources": "Topsfield Board of Health pages (search-engine copy, 2026-12-24); 310 CMR 15.000; Census ACS 2020-24 (B25034); state ADU law.",
+ "derived": {}
+}

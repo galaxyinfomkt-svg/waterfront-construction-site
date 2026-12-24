@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "hampstead-nh",
+ "meta": "Hampstead, NH home projects: 3,976 homes with a 1988 median build year, 82% owner-occupied, and how a building permit is filed at 11 Main Street.",
+ "answer": "Hampstead, NH sits in Rockingham County, roughly 45 miles northeast of the Waterfront Construction office in Northborough, and we quote exterior, kitchen, bath, addition and remodeling work there. The record below is drawn from Census tables, NOAA climate normals and the town's permit pages; every trade page then uses only the figure that alters its own work.",
+ "sections": [
+  {
+   "heading": "A housing stock that came late",
+   "paragraphs": [
+    "The Census Bureau counts 3,976 homes in Hampstead, and half of them are older than 1988. Building arrived in waves after 1970: the 1980s supplied 21% of today's stock, the 2000s 19%, the 1990s 16% and the 1970s 12%. Everything older than 1970 adds up to 22%, of which 6% predates 1940. The 2010s contributed 8%, and the years since 2020 have added 2%.",
+    "For a builder, that profile sets expectations before the first wall is opened. The typical house here has platform framing, plywood or OSB sheathing and drywall, and it is reaching the age when its original windows, roofing, cabinets and bath fixtures come up for replacement. Plaster, balloon framing and old knob-and-tube wiring are questions mainly for the few houses put up before the war.",
+    "Detached houses make up the bulk, 2,620 of the total. The same count includes 322 attached units, 431 mobile homes and 374 homes inside apartment or condo buildings with at least five units, which means an association or a park owner can have a say in a project alongside the resident. Of occupied homes, 82% are lived in by their owners and 18% rented; the median value the Census reports is $521,100."
+   ]
+  },
+  {
+   "heading": "What the weather does at 322 feet",
+   "paragraphs": [
+    "The middle of town is about 322 feet above sea level, and the NOAA grid there, averaged over 1991 to 2020, shows 144 frost nights a year, within a range of 124 to 161, 33 days that stay below freezing from dawn to dusk, 6 nights reaching zero or lower, and 46 inches of rain and snowmelt. Those four figures land on different jobs: footings, door sills, siding choice and paint prep."
+   ]
+  },
+  {
+   "heading": "How a permit is filed here",
+   "paragraphs": [
+    "Building, Health & Code Enforcement issues permits from the Town Offices at 11 Main Street, Hampstead, NH 03841, phone 603-329-4100 ext. 4. Posted hours run 8 a.m. to 4 p.m. Monday through Thursday and 8 a.m. to noon on Friday. The application goes to that office in completed form with scaled, detailed plans of the work; anything on the outside of the house also needs a site plan showing the new construction, the buildings already there and how far each sits from the lot lines. The town warns that an incomplete application or plan set can hold up a permit considerably.",
+    "An owner who lives in a single-family house as a primary residence, with no other living unit on the property, may do the work personally, though the permit still has to be issued before anything starts. When the work is hired out, settle in writing who applies and whose name goes on the permit.",
+    "The town's own list of work that needs a permit names decks, sheds, gazebos, garages, carports, awnings and pools, and the zoning ordinance carries a Wetlands Conservation District that limits building near wet soils. The town website blocked our direct request, so these details come from a search engine's stored copy of its pages.",
+    "Being across the state line, Hampstead owes nothing to Massachusetts contractor registration or permit law. Projects are judged against the building code New Hampshire has adopted and against local ordinances, while federal EPA lead-safe practices apply whenever paid work disturbs paint in a house older than 1978."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The nearest job we have documented",
+  "text": "We have not yet published a job inside Hampstead. Six miles to the south, in Salem, NH, we framed decking that rings an above-ground swimming pool: pressure-treated lumber, a border of contrasting boards, white rails with black spindles, and steps leading both to the back door and down to the lawn. That record covers outdoor carpentry alone, and our interior and addition work is documented on Massachusetts jobs listed under [projects](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "What neighboring towns are on the list?",
+   "a": "Atkinson lies roughly 3 miles southeast, Sandown and Danville about 4, Plaistow 5, Salem 6, Chester and Derry 7, and Kingston 8."
+  },
+  {
+   "q": "Can a homeowner hold the permit?",
+   "a": "Yes, if the owner lives in a single-family home with no other unit and does the work, provided the permit issues before work begins. On a hired job, agree in writing who files."
+  },
+  {
+   "q": "What helps at a first estimate?",
+   "a": "A plot plan or survey, since exterior permits ask for distances to the lot lines, photos of trouble spots, and the year the house was built."
+  }
+ ],
+ "sources": "US Census ACS five-year 2020-2024; NOAA RCC-ACIS grid normals; Hampstead town permit and FAQ pages, read Dec. 24, 2026.",
+ "derived": {
+  "22": "6+6+5+5"
+ }
+}

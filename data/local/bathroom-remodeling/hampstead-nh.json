@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hampstead-nh",
+ "meta": "Bathroom remodeling in Hampstead, NH: waterproofing a shower in a house from 1988, fans vented outdoors, moved drains and NH plumbing permits.",
+ "answer": "A bathroom remodel in Hampstead, NH comes down to water: where it drains, where the steam goes and what stops it behind the tile. Waterfront Construction prices demolition, waterproofing and fixtures as separate items; the range of bath work is on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A bath from around 1988",
+   "paragraphs": [
+    "The median Hampstead home dates from 1988. A bathroom of that vintage tends to have a molded tub-and-wall unit or tile stuck to plain gypsum board, a vanity draining into the wall behind it, and an exhaust fan that may dump into the attic instead of outdoors. Tile on plain drywall in a shower is the classic failure: water wicks through the grout lines, the gypsum softens, and the tile loosens long before anything shows on the face.",
+    "For a new tiled shower, ask what goes behind the tile: cement board with a liquid or sheet membrane, or a foam board system, carried into a sloped mortar pan or a factory shower base set in thinset. The estimate should name the system and its maker instead of a single word like waterproofing."
+   ]
+  },
+  {
+   "heading": "Air and electricity",
+   "paragraphs": [
+    "The code New Hampshire adopts requires a bathroom exhaust fan to discharge outdoors, never into an attic or a soffit, and every receptacle in the room to have GFCI protection. Ask for the fan's airflow rating, the duct route to a roof or wall cap, whether the duct is insulated where it crosses a cold attic, and and what switch controls it, since a humidity sensor or countdown timer clears steam long after people leave."
+   ]
+  },
+  {
+   "heading": "Drains and the small bath",
+   "paragraphs": [
+    "If every fixture stays put, the remodel is surface work. Moving any of them moves a drain and its vent, which New Hampshire treats as plumbing work for a plumber holding a state license, under a permit, and on a second floor it can mean opening the ceiling below. In a small bath, a curbless shower or a wall-hung vanity frees floor space but needs the subfloor recessed or the drain relocated; ask how the floor framing allows it, and check which permits the new layout needs with the office listed on our [Hampstead page](/service-areas/hampstead-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bathroom photos come from several remodels in Massachusetts: tiled walk-in showers, two neo-angle glass showers and a tub-shower with a hinged glass panel, all with frameless glass. The town of each job is not published and none is in Hampstead; the photos show finished rooms, not the membrane behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Should the tub become a shower?",
+   "a": "A low-threshold shower is safer to enter and fits tight rooms; one bathtub somewhere in the home still matters to families with babies. Check the alcove size before choosing."
+  },
+  {
+   "q": "Is a heated floor worth adding?",
+   "a": "Electric radiant mats are thin, go under the tile and need their own circuit. They help most over a slab or an unheated space below."
+  },
+  {
+   "q": "Can the old tub be refinished instead?",
+   "a": "A sound cast iron or steel tub can be reglazed. A fiberglass tub that flexes or has cracked generally needs replacing."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25035); building code as adopted in New Hampshire (exhaust and GFCI).",
+ "derived": {}
+}

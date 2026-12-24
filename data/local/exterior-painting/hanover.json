@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "hanover",
+ "meta": "Exterior painting in Hanover, MA: Greek Revival and Federal trim, old oil coatings, lead-safe prep, and paint color near Hanover Center.",
+ "answer": "Waterfront Construction paints house exteriors and trim in Hanover, Massachusetts. The state inventory records Greek Revival as the town's most common historic style, followed by Federal, and those houses carry wide boards, pilasters and cornices that take far more prep time than the clapboard between them. Prep steps and coating choices in general are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Hanover trim, style by style",
+   "paragraphs": [
+    "Among the buildings in the Massachusetts Historical Commission's Hanover file, 88 carry a date before 1800 and 297 a date in the 1800s, so 385 are older than 1900. Greek Revival is recorded most (81 buildings), then Federal (52) and Colonial (31), with Italianate and Queen Anne behind them.",
+    "Each label points to particular surfaces. Greek Revival fronts have broad corner pilasters, a tall frieze below the roof edge and an entry framed by columns or a pediment. Federal work is lighter and finer, with fanlights and slender cornices. Italianate brackets and Queen Anne spindles multiply the edges and end grain that each need scraping, priming and caulk. Trim deserves its own line in the estimate, apart from the wall siding, because that is where the hours go."
+   ]
+  },
+  {
+   "heading": "Old coatings and lead-safe preparation",
+   "paragraphs": [
+    "A Hanover house from the 1800s may wear a hundred years or more of coatings, oil-based close to the wood and latex above. Latex laid over chalky oil lets go in sheets. Scrape and sand back to a feathered, tight edge, prime bare spots with an oil or bonding primer, then finish with two coats of exterior acrylic. Where a whole wall has failed to bare wood, stripping it once often costs less over time than patching it year after year.",
+    "Treat any house built before 1978 as carrying lead paint unless testing proves otherwise. When paid work disturbs over 20 square feet of outside paint, Massachusetts lead-safe rules call for ground sheeting, a ban on torch burning and on dry power sanding without dust capture, and a final cleaning check. Ask how chips will be bagged and where they are taken."
+   ]
+  },
+  {
+   "heading": "Color, permits and Hanover Center",
+   "paragraphs": [
+    "Under the Massachusetts building code, painting requires no permit. Hanover Center Historic District is on the National Register, and since the state inventory shows no local district in Hanover, a private owner's color choice goes before no review board. For a house near the Center that wants period colors, a trial patch on the north and the south walls shows how a color changes in different light before you buy gallons. The [Hanover town page](/service-areas/hanover) has more on the Center and on local rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "When is it too cold to paint outside in Hanover?",
+   "a": "Each can prints a minimum air and surface temperature, and the siding has to stay above it until the film cures. Late fall mornings with dew are the common trap."
+  },
+  {
+   "q": "Can rotted trim be saved?",
+   "a": "Shallow soft spots can be hardened with a wood consolidant and rebuilt with epoxy filler. Deep rot or long splits call for a new board milled to the same profile."
+  },
+  {
+   "q": "Do I need to scrape every square inch?",
+   "a": "No. Loose and failing paint comes off; tight, sound paint is scuffed and primed so the new coat bonds."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; Census ACS 2020-24 (B25034).",
+ "derived": {
+  "385": "88+297"
+ }
+}

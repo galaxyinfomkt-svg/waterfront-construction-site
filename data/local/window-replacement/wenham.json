@@ -1,0 +1,47 @@
+{
+ "service": "window-replacement",
+ "town": "wenham",
+ "meta": "Window replacement in Wenham, MA: insert or full-frame on older sash, glass for oil and propane heat, lead-safe removal and the permit. Free estimate.",
+ "answer": "Waterfront Construction replaces windows in Wenham, where heating oil is still the most common fuel and almost three in four homes predate 1980. Both facts point at the same two decisions: how much of the old frame stays, and which glass package earns its cost on an oil or propane bill. The full range of window types is on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heat that arrives by truck",
+   "paragraphs": [
+    "Of the 1,279 occupied homes the Census counts in Wenham, 505 heat with oil, or 39%, and 156 more burn bottled gas such as propane, another 12%. Utility gas reaches 36%, and electric heat 12%. Put the oil and propane households together and 661 homes, a little over half, pay for heat by the delivery.",
+    "On those houses a window's glass rating matters more than it would on a cheap fuel. Ask for the U-factor printed on each unit's NFRC label, not a brand name, and compare double-pane low-e with argon against triple-pane on the north and west walls only, where the wind hits. The difference between two quotes is often the glass, so the estimate should name it line by line.",
+    "Air leaks around the unit cost as much as the glass. Low-expansion foam or backer rod and sealant between the new frame and the rough opening, and a sill pan or flexible flashing under it, belong in the scope in writing."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame on an older sash",
+   "paragraphs": [
+    "An insert keeps the old frame and casing and sets a new unit inside it. It leaves interior trim and plaster alone, which is worth a lot on a house with original casings, but it shrinks the glass a little and only works if the old frame is square and solid. Rot in the sill, a frame racked out of square, or sash weights in hollow pockets beside the jambs are reasons to go full-frame, strip to the rough opening and flash it from scratch. If you keep the frame, ask that the weight pockets be filled with insulation before the insert goes in; empty pockets leak air around even a new window.",
+    "In a house built before 1978, Massachusetts lead-safe rules apply to every window replacement, no matter how small, because old sash and stops are painted and the work breaks that paint. Ask how the room will be sealed, how chips are collected and how the area is cleaned and checked afterward.",
+    "Replacement windows need a building permit in Massachusetts, and a house inside the Main Street historic district also needs the commission's approval for windows visible from the street. Filing details are on our [Wenham page](/service-areas/wenham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "In Lynnfield, about 9 miles southwest, we fitted black windows, three of them arched at the top, in a new two-story addition and across the main house's rewrapped second floor. The photos show new units in new and freshly wrapped walls; they do not show an insert set into an old frame."
+ },
+ "faqs": [
+  {
+   "q": "Do I need to replace every window in a Wenham house at once?",
+   "a": "No. Starting with the walls that face the weather and the rooms that feel coldest is a fair way to split the work, as long as each phase gets the same lead-safe setup."
+  },
+  {
+   "q": "Is the federal tax credit still available for new windows?",
+   "a": "The 25C credit for energy-efficient improvements ended for anything placed in service after December 31, 2025."
+  },
+  {
+   "q": "Will new windows match the old ones on a colonial?",
+   "a": "Muntin pattern, sash proportion and exterior color can usually be ordered to match. Write the pattern into the estimate so nothing is left to the order desk."
+  }
+ ],
+ "sources": "ACS 2020-24, Wenham (B25040, B25034); lead: 454 CMR 22.00; federal credit 25C.",
+ "derived": {
+  "661": "505+156"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "bedford-nh",
+ "meta": "Bathroom remodeling in Bedford, NH: a median house built in 1990, drains and venting, waterproofing under tile, and exhaust fans that vent outdoors.",
+ "answer": "The median Bedford, NH house was built in 1990, so a bathroom remodeled here has often had more than three decades of showers on its original framing, drains and fan. The job is decided behind the tile: the waterproofing, the slope to the drain and an exhaust path to the outdoors. Fixtures and layouts are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "What a bath from around 1990 can hide",
+   "paragraphs": [
+    "If the room still has its first one-piece fiberglass tub or shower and a sheet-vinyl floor, start the inspection there. Press on the subfloor around the toilet flange and in front of the tub for soft spots, look at the ceiling for stains or mold where a fan may exhaust into the attic, and try the shutoff valves under the sink and toilet, which may no longer close fully after this many years.",
+    "Supply lines of that period are commonly copper and drains PVC, and both can often stay where they are. Moving a fixture changes that: a relocated toilet or shower drain needs new pipe with correct slope and a vent, and in a second-floor bath that means opening the ceiling below. The estimate should say which fixtures stay put and which move."
+   ]
+  },
+  {
+   "heading": "Waterproofing and slope",
+   "paragraphs": [
+    "Cement board on its own is not waterproof. A tiled shower needs a continuous membrane, sheet or liquid-applied, on the walls and the pan, sealed into the drain and carried above the showerhead, with a pre-slope under the floor so water reaches the drain instead of soaking the mortar bed. A curbless shower needs the floor framing recessed or a linear drain planned before the subfloor goes down.",
+    "Niches and benches are fine, but each one is a place where the membrane turns corners, so ask how they will be sealed. A flood test of the pan before any tile is set is a fair thing to request."
+   ]
+  },
+  {
+   "heading": "Venting, circuits and trade permits",
+   "paragraphs": [
+    "Steam has to leave the house as well as the room. The exhaust fan should run through insulated duct to a wall or roof cap, never end in the attic, and be sized to the room with a timer or humidity sensor. New Hampshire works under the 2023 NEC, so every bathroom receptacle needs GFCI protection, and the circuit plan belongs on the electrician's permit. Relocating a drain, a toilet or the shower valve is work for a plumber licensed by the state, under a plumbing permit, and moving a wall needs a building permit. Filing steps are on our [Bedford page](/service-areas/bedford-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths in our gallery",
+  "text": "Our bathroom photos come from several remodels whose towns are not published: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower with a hinged glass panel, and frameless glass throughout. They show finished rooms; the membranes and slopes under the tile cannot be seen."
+ },
+ "faqs": [
+  {
+   "q": "Tub or walk-in shower?",
+   "a": "If it is the only tub in the house, consider keeping one somewhere for bathing small children. Otherwise a larger shower often uses the space better."
+  },
+  {
+   "q": "Can new tile go over the old tile?",
+   "a": "On a floor with sound, flat tile it sometimes can, though it raises the height and hides what lies underneath. In a shower, tear-out is the only way to install a proper membrane."
+  },
+  {
+   "q": "Is a heated floor worth adding?",
+   "a": "An electric mat under the tile takes the chill off cold mornings and needs its own GFCI-protected circuit. It does not replace the room's main heat."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25035); 2023 NEC as noted on the Bedford building pages."
+}

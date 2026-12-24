@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hamilton",
+ "meta": "Redoing a bath in Hamilton, MA: small older baths, drains and venting, waterproofing a shower, frozen pipes in outside walls, and rental units.",
+ "answer": "Hamilton bathrooms are a regular part of Waterfront Construction's interior work. Many bathrooms in an older housing stock are small rooms squeezed into a footprint set long ago, so the decisions that matter are where the drains can go, how the room vents and what keeps water inside the shower. Fixtures and finishes in general are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms and fixed drains",
+   "paragraphs": [
+    "In a bath of five by eight feet, a few inches decide everything. The toilet flange sits where the original builder put the stack, and moving it means opening the floor, cutting or rerouting joists and a plumbing permit that only a plumber licensed in Massachusetts can pull. Keeping the toilet in place and moving only the vanity is often the cheaper path, while a new shower drain somewhere else usually is not.",
+    "Older baths add details worth checking before demolition: a cast iron tub that weighs several hundred pounds and has to come out in pieces, a mortar bed under the floor tile that raises the finished height, and a drain line of galvanized pipe or cast iron that may be near the end of its life. The estimate should say whether those lines are replaced back to the stack or tied into where they stand."
+   ]
+  },
+  {
+   "heading": "Water, vapor and cold walls",
+   "paragraphs": [
+    "Grout lets water through, and so does most tile over time. What actually keeps the framing dry is an unbroken waterproofing layer, rolled on or set as a sheet, on top of cement backer or foam panels, with the seams and the corners sealed and the niche and the bench treated as their own small showers. The pan below has to slope to the drain before the tile goes down. Ask the installer which system is used and whether it gets a flood test before tiling.",
+    "Hamilton averages about 27 days a year that never get above freezing. A supply line run in an outside wall, common in older baths that were added later, can freeze on those days. Rerouting the lines to an interior wall, or insulating between the pipe and the cold side, prevents a ceiling leak in January.",
+    "Every bathroom needs an exhaust fan ducted directly outdoors, not into the attic, and GFCI protection on each receptacle. A fan sized for the room and run on a timer keeps the moisture out of the paint and the framing."
+   ]
+  },
+  {
+   "heading": "Renting out part of the house",
+   "paragraphs": [
+    "Renters occupy 15% of Hamilton homes. In a rental unit, the bath has to stay usable for the tenant or be finished on a schedule agreed in writing, and on a pre-1978 building the lead-safe rules apply to demolition of painted walls and trim beyond small areas. The [Hamilton page](/service-areas/hamilton) explains how the town handles permits."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have photographed",
+  "text": "These pictures are drawn from a handful of Massachusetts bathroom jobs, with the towns left off: walk-in showers finished in tile, a pair of corner neo-angle enclosures, one tub with a hinged glass panel, and frameless glass in each. They show finished showers, not a Hamilton house or what was behind its walls."
+ },
+ "faqs": [
+  {
+   "q": "Does retiling a bathroom need a permit in Hamilton?",
+   "a": "New tile on its own does not call for a building permit. Relocating the drain of a toilet, shower or sink means a plumber files for a plumbing permit, and shifting a wall means a building permit."
+  },
+  {
+   "q": "Can a tub be replaced by a walk-in shower in a small bath?",
+   "a": "Usually, since the drain is already near that wall. The pan, the curb or curbless entry and the waterproofing are what the price should spell out."
+  },
+  {
+   "q": "Why does my bathroom fan not clear the mirror?",
+   "a": "It may be undersized, ducted into the attic or blocked by a long flexible run. A short rigid duct to the outside often fixes it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); NOAA RCC-ACIS PRISM 1991-2020; 454 CMR 22.00; Hamilton town pages, search copy 2026-12-24."
+}
