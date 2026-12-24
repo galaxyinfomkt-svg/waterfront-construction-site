@@ -1,0 +1,51 @@
+{
+ "service": "home-remodeling",
+ "town": "north-andover",
+ "meta": "Home remodeling in North Andover, MA: opening walls in pre-1940 houses, condo units in larger buildings, basement bedrooms and permits.",
+ "answer": "In North Andover, Waterfront Construction handles remodels that move walls and change how a floor works: opened-up first floors, rebuilt stairs, finished basements and reworked condo units. Two local figures frame that work, the 14% of homes built before 1940 and the 3,033 homes in buildings of five or more units. Scope and process are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up an older floor plan",
+   "paragraphs": [
+    "Before 1940, many New England houses were balloon framed: studs run from the sill to the roof with no fire block at each floor. Opening a wall in one of those exposes a chimney of air from basement to attic. When the wall is open, fire blocking should go in at each floor line; ask that the estimate include it.",
+    "Whether a wall carries load is decided by looking above it, not at it. Joists that break over the wall, a bearing post in the basement below, or a beam pocket in the foundation all point to a bearing wall. Removing one needs a beam sized for the span and the load above, posts carried down to a footing, and a building permit. Ask who sizes the beam, an engineer or a lumber supplier's span table, and whether the plan shows the posts all the way to the footing.",
+    "Plaster and lath come down heavier and dustier than drywall. In a house built before 1978, demolition of painted surfaces falls under the state's lead-safe rules, and the containment plan should be written into the scope."
+   ]
+  },
+  {
+   "heading": "Condos and larger buildings",
+   "paragraphs": [
+    "Those 3,033 homes in larger buildings are a quarter of the town's housing. In a condominium, the unit owner usually controls the interior finishes, while structure, shared plumbing stacks, fire separations and anything that crosses into a common wall belong to the association. Read the master deed and bylaws, then get written approval before moving a kitchen or a bath that ties into a shared stack.",
+    "Work hours, elevator or stair protection, where debris goes and who can be in the building are usually set by the management company. Put those terms in the contract so the schedule matches the building's rules."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Putting a bedroom in the basement brings in the residential code's emergency escape requirement: an egress window or exterior door with enough clear opening, and a sill low enough, for a person to get out in a fire. Deal with water before framing: look for seepage and efflorescence on the foundation, and where the concrete stays damp, hold the new wall off it and build it so it can dry.",
+    "Changes to layout and walls require a building permit, and relocated plumbing, gas or electrical work each carries a separate permit filed by the licensed trade. The town's filing details are on our [North Andover page](/service-areas/north-andover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing we filmed",
+  "text": "We do not have a published interior layout remodel yet. The closest documented work is the framing of a home addition in Lynnfield, about 12 miles south, filmed in winter: new walls sheathed in green ZIP System panels above the existing first floor, with roof framing in progress. It shows how we frame, not a remodel of existing rooms."
+ },
+ "faqs": [
+  {
+   "q": "Can we stay in the house during a remodel?",
+   "a": "Often, if the work is limited to one floor or one area and dust walls go up. A kitchen or the only bathroom out of service is harder to live around."
+  },
+  {
+   "q": "Do I need a permit to finish my basement in North Andover?",
+   "a": "Yes, when it adds walls, rooms or a bedroom, and separately for new wiring or plumbing."
+  },
+  {
+   "q": "Which walls can come out in my house?",
+   "a": "A wall carrying joists or a post from above is structural; one running parallel to the joists with nothing bearing on it often is not. When it is unclear, have an engineer look before anything is cut."
+  }
+ ],
+ "sources": "Census ACS 2020-2024, B25034 and B25024; IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

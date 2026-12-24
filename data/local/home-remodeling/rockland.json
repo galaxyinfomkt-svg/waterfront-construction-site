@@ -1,0 +1,43 @@
+{
+ "service": "home-remodeling",
+ "town": "rockland",
+ "meta": "Home remodeling in Rockland, MA: opening walls in old frames, units in multi-family buildings, finished basements with legal egress, permits by trade.",
+ "answer": "Waterfront Construction plans and carries out remodels that change how a Rockland house is laid out, from a single floor to the whole building; the town is about 39 miles east of Northborough. Few homes here are new, and a large share sit in multi-unit buildings, so the work usually means rearranging an existing structure: opening walls, reworking one unit inside a larger building or turning a basement into living space. How that kind of project is scoped and sequenced is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a multi-unit building",
+   "paragraphs": [
+    "By the Census count, 661 Rockland homes are in complexes of five units or more, and another 1,468 are in buildings with two, three or four. A remodel in one of those is bounded by what the owner actually controls. Condominium owners generally hold the interior partitions of their unit, while structure, exterior walls, shared plumbing stacks and anything inside a fire separation belong to the association. Read the master deed, then get the manager's sign-off on the scope in writing before drawings are finished.",
+    "Where the owner lives on one floor of a two- or three-family, the question is different: can the work go on while the upstairs or downstairs tenant stays safe? Shared stairways and exits have to stay usable, water shutoffs may cut service to both floors, and dust and noise rules belong in the tenant notice. If the plan changes the number of units, the building moves into a different zoning and code conversation entirely.",
+    "Wall removal is where hidden structure shows up. In a balloon-framed house from before the war, studs may run from sill to rafter, and an interior wall that seems to divide two rooms can be holding up the floor overhead. A beam and posts sized for that load, carried down to a footing, are part of the job."
+   ]
+  },
+  {
+   "heading": "Basements, layout changes and permits by trade",
+   "paragraphs": [
+    "Turning a basement into living space starts with water: grading and gutters outside, a check for seepage and white mineral deposits on the foundation walls, and a plan for the sump if there is one. A bedroom below grade needs an escape opening big enough under IRC R310, which usually means cutting the foundation for an egress window with a window well. Ceiling height under ducts and beams decides whether the space can count as habitable at all.",
+    "Any layout or wall change needs a building permit. Plumbing and gas that are added or relocated go on a permit pulled by a Massachusetts-licensed plumber or gas fitter, and new wiring by a licensed electrician, each under their own filing. Remember that Rockland wants the issued permit printed and kept on site; the address of the Building Department is on our [Rockland page](/service-areas/rockland).",
+    "On a house built before 1978, cutting into painted plaster and trim counts as disturbing old paint, and above the state's thresholds the work follows lead-safe rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my condo?",
+   "a": "Only if it is inside your unit and not part of the structure or a fire separation, with the board's sign-off in writing and a building permit."
+  },
+  {
+   "q": "Is a permit needed to finish my basement?",
+   "a": "Yes, once it adds framing, circuits, plumbing or a sleeping room. That sleeping room also needs an escape window or door of code size."
+  },
+  {
+   "q": "How can I tell which walls carry weight?",
+   "a": "Check whether joists from the floor above land on it, look in the attic or basement for a beam lined up beneath it, and have the framing confirmed once the surface is opened."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; Rockland Building Department pages, search copy 2026-12-24; 454 CMR 22.00.",
+ "derived": {
+  "1468": "876+592"
+ }
+}

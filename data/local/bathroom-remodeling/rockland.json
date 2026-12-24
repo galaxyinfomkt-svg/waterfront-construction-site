@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "rockland",
+ "meta": "Bathroom remodeling in Rockland, MA: small baths in pre-1940 homes, old cast iron drains, waterproofing, venting and which trade pulls each permit.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Rockland, which lies about 39 miles east of Northborough. In a town where three homes in ten predate 1940, many baths were squeezed into houses designed without one, so the plan starts with the drain, the vent and the floor under the tub. The general steps of the work are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths added to old houses",
+   "paragraphs": [
+    "Rockland's pre-1940 share is 30% of its homes, and the oldest of them, the nineteenth-century frames, were built before indoor plumbing was standard. Their bathrooms are retrofits. The bath in such a house is often a converted bedroom corner or a space under the stair, sized to whatever fit, with a tub resting on joists that a plumber once cut deep to fit the waste line. Before tile is chosen, open the floor at the tub and toilet and look at those joists; sistering a cut joist is cheap while the room is gutted and expensive after.",
+    "Waste piping in houses of that age is commonly a cast iron stack fed by threaded galvanized branches. The iron itself may still be serviceable, yet cracked hubs and branches rusted thin turn up often enough that a camera run, or at least a hard look while the wall is open, belongs in the scope. If the toilet, shower or vanity drain moves, a Massachusetts-licensed plumber pulls the permit; Rockland routes plumbing filings through the licensed trade.",
+    "The 14% of homes from the 1950s bring their own pattern: a single small bath with a steel or cast iron tub, wall tile set in a thick mortar bed, and a window in the shower. That mortar bed is heavy and solid, but removing it takes time, and the window inside a wet wall needs either replacement with a sealed unit or careful flashing behind the new tile."
+   ]
+  },
+  {
+   "heading": "Keeping water out of the walls",
+   "paragraphs": [
+    "A tiled shower is only as good as what sits behind the tile. Ask what the waterproofing layer is, a sheet membrane set in thinset, a paint-on membrane, or a traditional pan liner under cement board, and how the curb, niche and valve penetrations are sealed. Filling the finished pan with water overnight, before any tile is set, is a fair thing to ask for.",
+    "Fan exhaust has to leave the building through its own duct to a wall or roof cap; dumping it into the attic rots the roof sheathing. Each outlet in a bathroom must have GFCI protection. In a small old bath, a fan with a humidity sensor helps because people rarely run a fan long enough on their own. Retiling with no layout change needs no building permit; town filing details are on our [Rockland page](/service-areas/rockland)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos",
+  "text": "A gallery on our site gathers photos from more than one Waterfront bathroom: walk-in showers finished in tile, a pair of neo-angle glass stalls, and a tub-shower closed by a single hinged glass panel. No town is published for those jobs, and what the camera caught is the finished room, not the membrane or the drain lines behind it."
+ },
+ "faqs": [
+  {
+   "q": "Will a walk-in shower fit where my old tub is?",
+   "a": "Usually, if the tub alcove is long enough and the drain can be moved. Moving it needs a plumbing permit and access to the joists below."
+  },
+  {
+   "q": "Should the old iron drain stack be replaced while the room is open?",
+   "a": "Replace what is cracked or badly corroded. Sound pipe can stay; a look with the wall open settles the question."
+  },
+  {
+   "q": "Is the window in my shower a problem?",
+   "a": "It can be. Water on the sill and frame eventually rots them, so plan for a sealed, wet-area window or for moving the shower wall."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Rockland Building Department pages (search copy, 2026-12-24); state plumbing and electrical codes.",
+ "derived": {}
+}

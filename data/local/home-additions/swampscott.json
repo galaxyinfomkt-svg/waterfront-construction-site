@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "swampscott",
+ "meta": "Home additions in Swampscott, MA: zoning setbacks, the demolition delay bylaw for houses 75 years or older, the ADU rule and matching an old house.",
+ "answer": "Adding floor area to a Swampscott house, say a second story over a one-story wing or an accessory apartment out back, is work Waterfront Construction takes on from plan to finish. In a town this built up and this old, the lot and the local review set the outline of the addition before anyone draws a room. Framing, close-in and finish work are covered on our [additions overview](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Lot, zoning and local review",
+   "paragraphs": [
+    "An addition needs a building permit and has to meet the zoning setbacks, height and lot coverage of its district. On a compact lot that often decides the shape: up instead of out, or a narrow rear wing. Before paying for design, get a plot plan that draws the current house and the planned footprint to scale, and check it against the town's Zoning By-Laws with the Building Department.",
+    "Swampscott's demolition delay bylaw applies to buildings 75 years old or older: the Building Inspector notifies the Historical Commission when demolition is requested, and the commission can delay a building it finds significant. An addition can involve taking down an old porch, an ell or a rear wall. Ask early whether that part counts as demolition here, because a delay found late stops the schedule. Inside a local historic district, the Historic District Commission also reviews what will be visible from the street.",
+    "Ask whether the house is on town sewer or a septic system. We could not confirm the split for the town; on septic, adding a bedroom brings in a Board of Health review under Title 5."
+   ]
+  },
+  {
+   "heading": "An apartment on the lot",
+   "paragraphs": [
+    "State law has let a single-family lot carry one accessory apartment without a special permit since February 2, 2025, capped at 900 square feet or at half the principal home's floor area if that is less. It may be attached, carved from a garage or built as its own cottage. Design rules and parking are still set locally, so confirm what the town requires before the plans are drawn. The [Swampscott page](/service-areas/swampscott) has the Building Department's contact details."
+   ]
+  },
+  {
+   "heading": "Making new floor area match the old",
+   "paragraphs": [
+    "The ACS puts the median home value in town at $771,100, and at that value the joint between a new wing and the old house is worth getting right, since a wing that looks tacked on shows from the street. The details to settle are the roof pitch and overhang, the siding exposure and corner treatment, window proportions and sill heights, and the foundation height so the new floor meets the old without a step.",
+    "Old floors seldom stay level, so ask how the new joists will be shimmed or set to meet the existing ones, and how the new rooms will be heated: tied into the boiler or furnace already there, or served by their own heat pump."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition during framing",
+  "text": "Shot during a Lynnfield winter, some 8 miles up the road to the northwest, these clips catch an upper floor going up in green ZIP panels above older gray siding, rafters set and red roof decking being laid. Framing is all they cover: there are no finished rooms, and no historic or zoning review appears."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a second story to my one-story house?",
+   "a": "It depends on two things: whether the footings and lower walls can take the extra weight, and whether the district's height limit leaves room. Have an engineer look at the foundation before design."
+  },
+  {
+   "q": "Does the ADU rule mean no permit is needed?",
+   "a": "No. By right means no special permit for the use, but the building permit, inspections and the town's dimensional rules still apply."
+  },
+  {
+   "q": "How do I know if my house is over 75 years old?",
+   "a": "The assessor's record lists the year built, and the state historic inventory may list the house too."
+  }
+ ],
+ "sources": "Swampscott Historical Commission pages, read 2026-12-24; Census ACS 2020-2024 (B25034); 310 CMR 15.000; MA ADU law.",
+ "derived": {}
+}

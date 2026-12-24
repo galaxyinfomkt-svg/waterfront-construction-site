@@ -1,0 +1,42 @@
+{
+ "service": "home-remodeling",
+ "town": "weymouth",
+ "meta": "Home remodeling in Weymouth, MA: opening walls, finishing basements with legal egress, and work inside two-families and 8,733 condo and apartment units.",
+ "answer": "Waterfront Construction reworks floor plans in Weymouth, a town where 8,733 homes sit in complexes holding at least five units and 1,812 more share a building with one to three other households. A layout change in one of those is planned around neighbors, shared structure and the association as much as around the rooms. The general scope of a remodel is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a shared building",
+   "paragraphs": [
+    "Census figures split that second group into 1,010 homes in duplexes and 802 in triple- and four-unit houses. In a duplex stacked one flat over the other, the wall you want to remove may carry the floor of the unit above, and the plumbing stack in your kitchen wall may serve both kitchens. Before the plan is fixed, trace what each wall carries and which pipes and wires pass through it, and if the other unit belongs to someone else, talk with them early about water shutoffs and noise.",
+    "In a condominium, the master deed decides what you own. Interior partitions are usually the owner's, while structural walls, the floor slab, the exterior and the main risers are common property, and changing them takes the association's written approval. An association may also set work hours, ask for the contractor's paperwork before the job starts, or require sound-rated underlayment under new hard flooring. Read the rules before asking for prices, because they can change the plan."
+   ]
+  },
+  {
+   "heading": "Walls, structure and basements in single houses",
+   "paragraphs": [
+    "Joining a kitchen, dining room and living room into one space usually means taking out a wall. Load-carrying walls can be removed, provided the weight finds a new path: a header or flush beam, columns carried to proper footings below, and a building permit that names the member size. Relocated pipes, gas lines and circuits each go through the matching licensed trade and its own permit.",
+    "A basement can add living space without an addition. Turning that space into rooms starts with keeping water out: grading and gutters outside, a vapor-tight floor, and insulation that does not trap water against the foundation. Putting a bedroom below grade brings in the code's rescue-opening requirement (IRC R310): typically an enlarged window cut through the foundation and an areaway dug outside it. Because it means sawing concrete or block, it deserves its own line and price on the estimate.",
+    "Building permits in Weymouth come from the building office at Town Hall; how it takes applications is on our [Weymouth page](/service-areas/weymouth)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take down a wall in my condo?",
+   "a": "If it is a non-structural partition inside your unit, often yes, with a building permit. Check the master deed and get the association's written approval first."
+  },
+  {
+   "q": "Can the family stay home while the work goes on?",
+   "a": "Often, when the job runs in stages that keep one bathroom and some way to cook available throughout. Plastic dust barriers, a fixed daily start and stop time, and a written sequence make it livable."
+  },
+  {
+   "q": "Do you have photos of a whole-house remodel?",
+   "a": "Not among our published case studies yet. Ask for photos of similar work before signing."
+  }
+ ],
+ "derived": {
+  "1812": "1010+802"
+ },
+ "sources": "Census ACS 2020-2024 (B25024); IRC R310; MA building, plumbing, gas and electrical permit rules."
+}

@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "raynham",
+ "meta": "Window replacement in Raynham, MA: insert or full-frame, glass chosen for oil, gas or propane heat, and the lead rule on pre-1978 houses. Free estimate.",
+ "answer": "In Raynham, from 1970s ranches to colonials of the 2000s, Waterfront Construction takes out old windows and sets new ones. Two choices carry the job: how much of the old opening is removed, and what glass fits the fuel the house burns. Frame materials and styles are explained on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What the heating fuel says about glass",
+   "paragraphs": [
+    "Oil is still Raynham's leading heating fuel. The Census survey has it warming 2,437 of the town's 5,990 occupied homes, or 41%, while utility gas heats 33%, propane 12% and electricity 10%. Where heat comes by truck, every gallon a better window keeps in is a gallon not delivered, so the glass package deserves as much thought as the frame.",
+    "For this heating climate, look for a low-emissivity coat meant to hold warmth in, argon between the panes and warm-edge spacers, which keep the bottom of the glass above the dew point on cold mornings and stop the condensation that rots wood stools. On the south face, a coating that admits more of the sun's heat can pay back in winter; on a west wall over a deck, lower solar gain keeps summer afternoons bearable. Each unit's NFRC sticker lists its U-factor and solar heat gain coefficient; have both written on the estimate so competing bids line up number for number."
+   ]
+  },
+  {
+   "heading": "Pocket unit or full tear-out",
+   "paragraphs": [
+    "A pocket, or insert, window slips into the old frame and leaves casing and siding alone. That works when the frame is square, dry and sound. Tearing out to the studs costs more but exposes the rough opening, so the new unit can be flashed into the wall's weather barrier and the gap around it sealed with low-expansion foam instead of leaving an air leak behind the trim.",
+    "Raynham's Census figures put 42% of its homes before 1980. In houses of that age, a frame with sash-weight pockets, a soft sill or no flashing at all argues for the full tear-out, and the estimate should mark which openings get which method instead of one price for all."
+   ]
+  },
+  {
+   "heading": "Lead-safe work and the town permit",
+   "paragraphs": [
+    "Massachusetts treats every window swap in a pre-1978 home as renovation under its lead rules, since sash rubbing against stops grinds old paint to dust. Plan on plastic sheeting indoors and out, no dry scraping without collection and a specialized cleanup. Replacement windows also need a building permit; how Raynham handles that is on our [Raynham page](/service-areas/raynham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our case studies",
+  "text": "The Lynnfield project, about 41 miles north, has black units being set in freshly sheathed walls, a trio of them arch-topped, while the main house's upper story is wrapped and refitted. The pictures stop at installation; finished interior casing is not shown, and neither is any Raynham home."
+ },
+ "faqs": [
+  {
+   "q": "Can the windows be replaced in stages?",
+   "a": "Yes. A sensible order is the north and west walls first, or the rooms kept warmest. Staying with one product line later keeps sightlines and colors matching."
+  },
+  {
+   "q": "Will new windows cure a drafty room?",
+   "a": "Partly. If the cold comes from the gap around the frame or an empty wall cavity, the sash is only one piece; a full-frame job is the chance to seal and insulate that gap."
+  },
+  {
+   "q": "Does a same-size swap skip the permit?",
+   "a": "No. The state requires a building permit for replacement windows even when the opening keeps its size."
+  }
+ ],
+ "sources": "Census ACS 2020-24, heating fuel and year built (B25040, B25034); lead rules 454 CMR 22.00; state building code.",
+ "derived": {}
+}

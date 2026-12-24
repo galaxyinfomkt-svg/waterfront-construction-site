@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "raynham",
+ "meta": "Exterior painting in Raynham, MA: prep on old clapboard and trim, the lead threshold on pre-1978 houses, and no color review in town. Free estimate.",
+ "answer": "Waterfront Construction paints the exterior wood and trim of Raynham houses. On a repaint, the result rests on surface prep and on whether the house predates 1978; the color is the owner's call, since the town has no local historic district. Coatings and sheens are covered on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The town's older wood",
+   "paragraphs": [
+    "Only 8% of Raynham's homes were built before 1940, but those clapboard houses carry the most layers of paint. The state's historic inventory lists 39 buildings in town, 6 of them dated before 1800 and the oldest to 1700. Greek Revival is the style recorded most, with 8 entries, followed by Bungalow with 5 and Federal with 3. A Greek Revival front means wide flat corner boards, a deep frieze board under the eaves and pilasters beside the door, every surface wood with decades of oil and latex stacked on it. A Bungalow brings exposed rafter tails and deep porch eaves where paint stays shaded and damp.",
+    "Where old oil paint lies under newer latex, the latex can lose its grip and peel in sheets. The quick test is a crosshatch cut and a strip of tape: if the paint lifts with the tape, scraping alone will not hold, and the estimate should say which areas get taken to bare wood and primed with an oil-based or bonding primer before topcoats."
+   ]
+  },
+  {
+   "heading": "Lead, and no color board",
+   "paragraphs": [
+    "On a house built before 1978, scraping or sanding more than 20 square feet of exterior paint brings in the Massachusetts lead-safe rules: sheeting on the ground, no torching and no power sanding without a shroud and vacuum, and a careful cleanup when the work ends. Ask for the containment plan in writing.",
+    "No local historic district or National Register district is on record in Raynham, so no commission approves a color, and the state building code asks no permit for painting. Other town details are on our [Raynham page](/service-areas/raynham)."
+   ]
+  },
+  {
+   "heading": "Wet wood and timing",
+   "paragraphs": [
+    "With about 51 inches of precipitation in a normal year, wood often needs a dry spell before it takes primer. Ask that bare wood be checked with a moisture meter, and that the crew follow the label's minimum temperature for both air and surface, since a north wall in early morning runs colder than the forecast.",
+    "Gutters matter to paint as much as weather does. A clogged or leaking gutter soaks the fascia and the top courses of clapboard all season, and paint over that wood fails first; clear or repair them before the prep begins."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How many coats does a repaint need?",
+   "a": "Bare or stripped wood takes a primer and two finish coats. Sound, firmly adhered paint staying the same color may need only one finish coat after spot-priming."
+  },
+  {
+   "q": "Can the trim be painted without the body?",
+   "a": "Yes. Trim weathers faster than siding, and a trim-only job is a reasonable way to keep the wood protected between full repaints."
+  },
+  {
+   "q": "Should every joint be caulked?",
+   "a": "No. Vertical joints at corner boards and around windows and doors get caulk, but the bottom edge of each clapboard stays open so the wall can let moisture escape."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

@@ -1,0 +1,45 @@
+{
+ "service": "door-installation",
+ "town": "north-andover",
+ "meta": "Entry and patio doors in North Andover, MA: townhouse units, sills that freeze, threshold height, swing and the permit question for your door.",
+ "answer": "Front entries, storm doors and patio sliders are part of our work in North Andover, on detached houses and on the 1,374 attached units the Census counts in town. A door opening fails at the bottom first, so this page stays on the sill, the swing and the weather side. Styles and the full install sequence are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Where a door opening fails",
+   "paragraphs": [
+    "Inspect the floor of the opening before choosing the slab. Soft wood under the old threshold, a sill that pitches inward, or a joint sealed with caulk where flashing belonged will undo a new door quickly. Under the new unit goes a pan, preformed or built from flexible membrane turned up each jamb, pitched outward so a leak past the weatherstrip ends up outdoors, not in the rim joist.",
+    "NOAA averages put North Andover at 29 days a year that never climb above freezing. On days like that, snow banked at the door softens where sun reaches the step, then locks up again after dark; if the sill is level or back-pitched, that water works under the sill and into the subfloor. Ask how the new sill will be pitched and whether the old one is replaced or shimmed.",
+    "How high the threshold stands is a choice between two goods. Height stops rain driven sideways against an unprotected wall; a low profile spares anyone carrying bags or using a walker. Under a generous porch roof the low profile is reasonable; on an open elevation that takes storms head-on, go taller."
+   ]
+  },
+  {
+   "heading": "Townhouse units and shared walls",
+   "paragraphs": [
+    "For an attached unit, the door often belongs to the association as much as to the owner. Many master deeds treat exterior doors as common elements with a set style and color, so get the written approval before ordering; a custom slab or prehung unit is rarely returnable.",
+    "The swing matters more in tight entries. An in-swing door is the norm for main entries, but in a narrow foyer it can block a coat closet or stairs; check the clearance with the door open. Patio doors on decks and ground-floor slabs raise a different question: whether a sliding unit or a hinged one suits the space, and how its sill meets the deck boards outside.",
+    "Whether a straight door swap needs a building permit is a question for whoever serves as North Andover's building official; Massachusetts lists it as 'maybe'. Widening the opening or changing the header is structural work and does need one. The office to ask is listed on our [North Andover page](/service-areas/north-andover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A nearby exterior remodel",
+  "text": "About 12 miles south in Lynnfield, our case study follows a two-story addition and an exterior makeover that added a front porch. The photos cover the house as a whole; they do not document the door install in steps."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass, steel or wood for a front door?",
+   "a": "Fiberglass shrugs off dents and moisture and takes a wood-grain stain. Steel costs less and is stiff, though a dent stays and the lower edge can corrode if its paint is chipped. Solid wood suits an older facade but asks for refinishing more often where it faces the weather."
+  },
+  {
+   "q": "Can I keep my storm door?",
+   "a": "Only if it fits the new frame and closes without hitting the new handle set. Measure both before ordering."
+  },
+  {
+   "q": "Does a pre-1978 house change the door job?",
+   "a": "Only if the removal disturbs more than the state's lead thresholds of painted surface; past that point lead-safe work rules apply to the trim and casing."
+  }
+ ],
+ "sources": "Census ACS 2020-2024, B25024; NOAA RCC-ACIS, PRISM 1991-2020; MA building code permit table; 454 CMR 22.00.",
+ "derived": {}
+}

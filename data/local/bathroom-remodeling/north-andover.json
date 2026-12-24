@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "north-andover",
+ "meta": "Bathroom remodeling in North Andover, MA: small pre-1960 baths, old drains and stacks, waterproofing behind tile, venting outdoors and GFCI.",
+ "answer": "North Andover bathrooms are part of Waterfront Construction's remodeling work, and in this town a quarter of the homes, 25%, date from before 1960. Baths of that vintage are usually tight, drained through cast iron and tiled over a thick mortar bed, and each of those facts changes how the room is taken apart and rebuilt. Fixture and tile options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening an older bathroom",
+   "paragraphs": [
+    "In houses older than 1960, the original bath was often a single room of five by eight feet or so, with the tub against the outside wall. Tearing out tile set in a mortar bed is heavy work; the floor may be several inches thick and the joists under it notched or cut for the old drain. The estimate should include a look at the framing once the floor is open, and a line for sistering joists if they were cut.",
+    "Waste piping from those years is often cast iron, with galvanized steel on the smaller branches. Cast iron may serve for generations and then split along a seam or at a joint; galvanized pipe closes up from the inside as it corrodes. While the walls are open, replace what is failing, and if the tub or sink has been draining slowly, ask the plumber to run a camera down the main line.",
+    "Relocating the toilet, the shower or the vanity's drain means a plumbing permit, pulled by the licensed plumber, and shifting a wall means a building permit. New tile on the same layout requires neither."
+   ]
+  },
+  {
+   "heading": "Keeping water in the shower and steam out of the walls",
+   "paragraphs": [
+    "Tile and grout let moisture through; the wall behind them has to stop it. Backer board is a substrate, not a barrier, so a waterproofing layer, painted on or sheet-applied, should cover it, overlap the pan's liner and continue above the spray head. Before any tile is set, ask whether the pan will be plugged and filled with water overnight to prove it holds.",
+    "Bath exhaust must leave the building through a roof jack or a wall hood, never ending in the attic, where the moisture would condense on the roof sheathing. Pick a fan rated for the room's size and wire it to a timer switch so it keeps running after the shower is off. All outlets in the room need GFCI protection.",
+    "In a pre-1978 house, removing painted plaster or trim falls under the state's lead-safe rules. Town permit details are on our [North Andover page](/service-areas/north-andover)."
+   ]
+  },
+  {
+   "heading": "Making a small room work",
+   "paragraphs": [
+    "In a tight bath, a standard five-foot alcove tub often stays put, or gives way to a shower of the same footprint with a low curb or a curbless entry if the floor framing allows the recess. A wall-hung vanity and a pocket door free floor space. A niche between studs holds bottles without a caddy."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bath photos from our files",
+  "text": "Our bathroom case study gathers pictures from several finished rooms: walk-in showers tiled floor to ceiling, a pair of neo-angle enclosures and a tub with a single hinged glass screen, each with frameless glass. The page does not publish which towns those rooms are in, so it shows the kind of work, not a bath in North Andover."
+ },
+ "faqs": [
+  {
+   "q": "Is it worth saving an old cast-iron tub?",
+   "a": "If its enamel is sound or can be reglazed, often yes. The tub weighs several hundred pounds, so working around it in place can make more sense than hauling it out and back."
+  },
+  {
+   "q": "Which bathroom work needs a North Andover permit?",
+   "a": "Retiling with the fixtures in the same spots needs none. A drain that moves brings a plumbing permit, filed by the licensed plumber, and a wall that moves brings a building permit."
+  },
+  {
+   "q": "Should a small old bath keep its tub?",
+   "a": "In a house with one bathroom, a tub is useful for bathing children and for resale. Where there is a second bath, giving the space to a walk-in shower is a common choice."
+  }
+ ],
+ "sources": "Census ACS 2020-2024, B25034; North Andover FAQ (search copy, 2026-12-24); 454 CMR 22.00.",
+ "derived": {}
+}

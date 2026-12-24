@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "swampscott",
+ "meta": "Decks in Swampscott, MA: 96 frost nights a year, footings, the ledger on an older house, low coastal ground near wetlands, and the deck permit.",
+ "answer": "From a back deck on a detached Swampscott house to the stairs and landings of a two-family, Waterfront Construction can build new or rebuild. Two places decide whether a deck holds up here: below grade, where footings must sit out of reach of frost, and at the house wall, where a ledger can quietly rot the old rim joist. Board, rail and framing options are on our [decks overview](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost, freeze and what holds the deck up",
+   "paragraphs": [
+    "On NOAA's 1991-2020 averages, Swampscott logs about 96 frost nights a year (anywhere from 67 to 113, winter to winter), plus roughly 23 days whose high stays below freezing. Soil cycling between frozen and thawed that many times will jack up a shallow pier. A deck on blocks or short posts can rise unevenly in one winter and leave stair treads out of level.",
+    "Each footing belongs beneath the local frost depth, bearing on undisturbed soil, with each post on a metal base above the concrete so its end grain never sits in water. Ask the estimate how many footings, how deep, and how they will be checked before concrete is poured, since the inspector looks at the holes before they are filled.",
+    "Snow sliding off a roof onto a deck is a separate load. Under a valley or a steep pitch that dumps onto the boards, the joists, beams and posts below it should be sized for that pile, not the average."
+   ]
+  },
+  {
+   "heading": "The ledger on an old house",
+   "paragraphs": [
+    "An attached deck hangs one edge on a ledger bolted to the house. On an older house the rim behind the siding may be a different size than expected, partly rotted, or sitting over a stone foundation with no solid wood to bolt into. The siding should come off where the ledger goes, the rim should be checked, and the ledger should be through-bolted or fastened with structural screws, spaced off the wall or flashed with a membrane and metal cap so water cannot collect behind it.",
+    "If the rim is not sound, a freestanding deck on its own beam and posts next to the house avoids the problem. It still needs footings and, in most cases, a permit."
+   ]
+  },
+  {
+   "heading": "Low ground, wetlands and the permit",
+   "paragraphs": [
+    "The town center sits only 24 feet above sea level, and lots near marsh, a brook or the shore may be within 100 feet of a wetland resource area. There, the town's Conservation Commission can require its own filing under the Wetlands Protection Act ahead of the building permit, which adds a step and usually a site plan. A detached house is 53% of the housing here, so many decks are on single lots, but setbacks still apply. The [Swampscott page](/service-areas/swampscott) has the Building Department's address."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "One deck we built",
+  "text": "The deck we have photographed stands around a pool in Salem, NH, out of state and about 26 miles northwest: framed in pressure-treated lumber, surfaced in gray with a border board running the perimeter, railed in white over black balusters. It wraps an above-ground pool and is not hung from an old house on a ledger."
+ },
+ "faqs": [
+  {
+   "q": "What footing depth applies here?",
+   "a": "Whatever frost depth the Building Department enforces; get that figure from the office and put it on the drawing."
+  },
+  {
+   "q": "My lot is near the marsh. What comes first?",
+   "a": "Ask the Conservation Commission whether the work sits inside the 100-foot buffer. If so, its filing comes first."
+  },
+  {
+   "q": "Can I reuse the old posts and just replace the boards?",
+   "a": "Only after the posts, beams, ledger and footings are checked. New boards on a weak frame are wasted money."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; USGS elevation; Census ACS 2020-2024 (B25024); 310 CMR 10.02.",
+ "derived": {}
+}

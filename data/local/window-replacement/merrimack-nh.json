@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "merrimack-nh",
+ "meta": "Window replacement in Merrimack, NH: glass chosen for oil and propane heat, insert or full-frame on 1970s-1990s openings, and lead rules on older sash.",
+ "answer": "In Merrimack, NH, nearly half of occupied homes heat with fuel oil or bottled propane, so the glass in a replacement window ties straight to a delivery bill. Waterfront Construction measures and inspects the frame of every window before recommending an insert or a full-frame unit; the general comparison is on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heat that arrives by truck",
+   "paragraphs": [
+    "Of 10,844 occupied homes in the Census count, 3,260 burn fuel oil and 2,029 use bottled gas: 5,289 households, or 49%, buying heat by the delivery. Utility gas covers 36% and electricity 11%.",
+    "For those owners the glass package is the part of the window that pays back. A low-emissivity coating tuned for a cold climate, argon gas sealed in the space between glass layers and warm-edge spacers all lower the U-factor, the rate at which a unit loses heat, and the sticker on every window prints it. Compare U-factors across quotes instead of brand claims. Triple glazing lowers the number again but adds weight and cost; it earns its keep on the walls that face winter wind, and less so on a sheltered side."
+   ]
+  },
+  {
+   "heading": "Keeping the old frame, or pulling it",
+   "paragraphs": [
+    "An insert sets a new unit inside the existing frame. Interior casing and outside siding stay put, but some glass area is lost, and it only works when the old frame is square, solid and free of rot. A full-frame job removes everything back to the rough framing, which lets the installer inspect the studs and header, set a sloped sill pan, and tape the new flange into the wall's water barrier. Original wood windows from the 1970s and 1980s tend to rot at the bottom rail and sill while the jambs stay sound; vinyl units from the later 1980s and 1990s more often fail at the seal, which shows as fog between panes.",
+    "Ask the estimate to say, opening by opening, which method is used and why; how the gap between unit and frame is filled (minimal-expansion foam, or a foam rod with sealant over it, never fiberglass packed tight); and how the exterior trim is finished so water runs off the head and sill."
+   ]
+  },
+  {
+   "heading": "Older sash and the lead rule",
+   "paragraphs": [
+    "About 33% of Merrimack's homes were built before 1980. For the part of that group built before 1978, pulling a window disturbs painted wood, and federal EPA rules call for lead-safe practice: plastic containment, careful removal without power planing, and a defined cleanup and check before the room is used again. Ask to see the renovation firm's EPA lead-safe credentials if your house is in that range. Whether your windows need a permit is the town building division's call; its filing route is on our [Merrimack page](/service-areas/merrimack-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows on a Lynnfield exterior",
+  "text": "On a Lynnfield, MA job 32 miles southeast of Merrimack, the photos show black replacement windows set into the main house's re-wrapped second floor, plus new units in an addition, including three with arched heads. They record the installed windows and the wrap around them, not the glass specification or the state of the frames that came out."
+ },
+ "faqs": [
+  {
+   "q": "Why can air still leak around a brand-new window?",
+   "a": "Because the gap between the unit and the wall framing was left open or stuffed loosely. That gap has to be sealed and insulated as part of the job."
+  },
+  {
+   "q": "Are my storm windows worth keeping?",
+   "a": "Over a sound original wood window, a tight exterior storm can be a cheaper fix than replacement. Old aluminum storms with broken tracks add little."
+  },
+  {
+   "q": "Can I replace a few windows now and the rest later?",
+   "a": "Yes. Doing the worst openings first is reasonable. Write down the model and color of the first batch so later windows match."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040, B25034); EPA Renovation, Repair and Painting rule.",
+ "derived": {
+  "5289": "3260+2029",
+  "49": "30+19"
+ }
+}

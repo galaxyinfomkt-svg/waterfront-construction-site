@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "windham-nh",
+ "meta": "Window replacement in Windham, NH: glass chosen for homes on oil and propane heat, insert or full-frame on newer houses, and the federal lead rule.",
+ "answer": "In Windham, NH, 88% of homes are heated with oil or propane, delivered fuels bought by the gallon, which turns the glass choice into a fuel question for anyone replacing windows with Waterfront Construction. Insert and full-frame installs are compared in detail on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Oil, propane and the cost of a drafty unit",
+   "paragraphs": [
+    "Of 5,280 occupied homes, the Census counts 2,435 heated with fuel oil and 2,221 with bottled gas, which here means propane trucked to a tank. Utility gas reaches only 216 homes and electric heat 217. Oil alone is 46% of the town and propane 42%.",
+    "With fuel priced by the delivery and swinging with the season, a window that leaks heat costs more here than in a house on piped gas. That pushes the decision toward a lower U-factor on the north and west walls and toward careful air sealing between frame and rough opening. Every bid should list the NFRC label figures, U-factor and solar heat gain coefficient, unit by unit, so offers are compared on performance rather than series names.",
+    "South-facing glass is the exception. A higher solar gain coating there lets winter sun do some of the heating, and one glass package ordered for the whole house gives that away."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame on a newer house",
+   "paragraphs": [
+    "In houses from the 1990s on, the original windows are typically vinyl or clad units held by a nailing fin behind the siding. An insert slips into the old frame and leaves trim and cladding untouched, but it shrinks the glass area and relies on that frame staying square and dry. A full-frame replacement removes the unit to the rough opening, so the sill pan, the fin and the tape layers can be rebuilt; it disturbs the siding and casing around each opening.",
+    "Fog between panes means a failed seal and can be solved with either method. Water stains under the interior stool point instead to a missing sill pan, which only full-frame work corrects."
+   ]
+  },
+  {
+   "heading": "Lead in the older houses",
+   "paragraphs": [
+    "Federal EPA rules treat every window replacement in a pre-1978 home as lead-safe renovation, since cutting out a sash disturbs painted wood. Only a modest share of Windham houses falls in that group, so confirm the year built first; if it is older, the firm should hold EPA certification and seal off each work area. Whether the town wants a permit for a window swap is a question for the office listed on our [Windham page](/service-areas/windham-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our project photos",
+  "text": "Black window units, three with arched tops, went into the Lynnfield, MA addition and the rewrapped upper floor of the main house, about 22 miles southeast of Windham. The photos show the installed units and the wrap around them. They do not show a Windham house or any comparison of glass for oil or propane heat."
+ },
+ "faqs": [
+  {
+   "q": "Is triple-pane worth it in a house heated with oil?",
+   "a": "On the coldest walls it can be. Request double- and triple-pane prices on one estimate, each with its U-factor, and decide wall by wall."
+  },
+  {
+   "q": "Can I still claim a federal tax credit for new windows?",
+   "a": "No. The 25C credit ended for windows placed in service after December 31, 2025."
+  },
+  {
+   "q": "Can I replace only the fogged units this year?",
+   "a": "Yes. Each opening should carry its own line on the estimate, so the worst ones can go first and the rest later."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040); federal 25C credit; EPA lead-safe renovation rule.",
+ "derived": {"88": "46+42"}
+}

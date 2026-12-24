@@ -275,6 +275,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Rockland Building Department, Town Hall, 242 Union Street, Rockland, MA 02370. The town states that building permit applications can be submitted online and that the issued permit must be printed and kept on site for the length of the project. Plumbing and gas permits are filed by a licensed plumber or gas fitter; fire alarm and sprinkler work also needs a Rockland Fire Department permit.",
+  "permitSource": "https://www.rockland-ma.gov/159/Building , https://rockland-ma.gov/411/Building , https://www.rockland-ma.gov/DocumentCenter/View/5754/Pool-Packet---Updated-2025 (search-engine copies; rockland-ma.gov timed out on direct fetch 2026-12-24)",
+  "notConfirmed": "name of the online permit portal (Full Circle Technologies per one search summary, PermitEyes per a third-party site); office and inspection hours; phone extension; building commissioner name; demolition delay bylaw; local wetlands bylaw; zoning setbacks; sewer coverage; whether exterior door replacement needs a permit in Rockland"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -312,10 +318,13 @@
   "98",
   "117",
   "133",
+  "159",
   "161",
+  "242",
   "246",
   "308",
   "367",
+  "411",
   "592",
   "661",
   "709",
@@ -327,10 +336,14 @@
   "2008",
   "2020",
   "2024",
+  "2025",
+  "2026",
   "3887",
   "3991",
+  "5754",
   "6897",
   "7136",
+  "02370",
   "25003",
   "25024",
   "25034",

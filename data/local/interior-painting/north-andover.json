@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "north-andover",
+ "meta": "Interior painting in North Andover, MA: drywall in newer houses, plaster in older ones, the per-room lead trigger, owners and tenants.",
+ "answer": "Waterfront Construction handles interior repainting in North Andover for owners, who hold 70% of the town's homes, and for landlords, whose tenants occupy the other 30%. Just over half the housing, 51%, predates 1980, which splits the town's interiors into two prep problems: old plaster with layers of paint, and drywall from later builders. Our [interior painting page](/services/interior-painting) lists the products and the sequence.",
+ "sections": [
+  {
+   "heading": "Two kinds of walls in one town",
+   "paragraphs": [
+    "Houses finished after the late 1970s are almost all drywall. Their usual faults are easy to read with a work light held flat against the wall: fasteners that have popped along the ceiling joists, hairline splits at the corner bead above doors, and the original builder's flat paint, which marks every time a chair hits it. Reset the screws, tape the splits, and switch those halls and stairways to a washable eggshell.",
+    "Older rooms tend to be plaster over wood lath. Where the plaster has let go of its lath it moves when pressed; the repair is to pin it back with screws and plaster buttons, bridge the crack with mesh tape and skim it flat. Spackle pushed into a moving crack comes back by the next heating season.",
+    "Woodwork in those rooms may be under decades of enamel. Before a water-based finish goes on, find out whether the top coat is oil: rub a hidden spot with alcohol, and if the color does not come off on the rag, scuff-sand and prime it with an adhesion primer first."
+   ]
+  },
+  {
+   "heading": "The lead trigger is small indoors",
+   "paragraphs": [
+    "For homes built before 1978, Massachusetts sets the indoor threshold at 6 square feet of disturbed paint per room. Stripping a stair stringer or a set of window stools can pass it on its own. Above that line the job is lead-regulated: the room is sealed off with plastic, dust is controlled at the source, and the floor and sills are HEPA-vacuumed and wiped before anyone moves back in.",
+    "The estimate should list, room by room, which areas fall under those rules and how the final cleaning will be checked."
+   ]
+  },
+  {
+   "heading": "Working around tenants or between them",
+   "paragraphs": [
+    "In a rental, the empty weeks at turnover are the cleanest chance to paint, with no beds to cover and no one waiting for a room. When a unit is occupied, agree in writing with the owner and tenant on entry times, which rooms are done each day, and where belongings go.",
+    "A landlord with several units can standardize one wall color and one trim color so that small repairs at the next turnover blend in. Paint work of any kind needs no building permit; for local information see the [North Andover page](/service-areas/north-andover)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "My house dates from the 1980s. Do the lead rules apply?",
+   "a": "Not the Massachusetts lead-safe renovation rules, which reach homes built before 1978. Ordinary dust control still matters with people living in the house."
+  },
+  {
+   "q": "Why does the paint in my hallway mark so easily?",
+   "a": "Builder flat paint is soft and porous. A scrubbable eggshell or a washable matte over a coat of primer holds up better in traffic areas."
+  },
+  {
+   "q": "Can one unit of a two-family be painted while the other is lived in?",
+   "a": "Yes. The work stays inside the one unit; shared halls and stairways should be scheduled with both households."
+  }
+ ],
+ "sources": "Census ACS 2020-2024, B25003 and B25034; lead rules, 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

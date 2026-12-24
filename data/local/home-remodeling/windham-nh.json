@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "windham-nh",
+ "meta": "Home remodeling in Windham, NH: opening up newer floor plans, finishing basements with egress, the few older farmhouses and condo buildings.",
+ "answer": "Remodeling a Windham, NH house usually means changing how a fairly recent floor plan works: joining rooms, finishing a basement, reworking an upper floor. A small set of much older houses and multi-unit buildings brings different problems. Waterfront Construction lays out the general process on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a newer floor plan",
+   "paragraphs": [
+    "Colonials built from the 1980s on were laid out with a formal living room and a dining room set apart from the kitchen. Removing a wall between them is often simpler than in older framing, because the loads follow a predictable path, but a beam still has to be sized. A flush beam hidden in the ceiling plane costs more than a dropped one that shows.",
+    "Heating ducts, return air paths and plumbing vents are often run through exactly those partitions. Their new routes belong in the plan before demolition, along with how the floor will be patched where the wall stood."
+   ]
+  },
+  {
+   "heading": "Finishing a basement",
+   "paragraphs": [
+    "A dry poured basement can add living space without changing the footprint. A bedroom down there needs an emergency escape opening under IRC R310, a window or door with enough clear area and a sill low enough to climb out of, often with a window well dug outside.",
+    "Moisture is settled before framing: look for white mineral streaks on the concrete, a sump pump that runs often, or grading that sends water back toward the house. Rigid foam belongs against the foundation wall; fiberglass batts pressed on concrete trap damp air and grow mold.",
+    "Plan the mechanical corner as well. The furnace or boiler, the oil tank or propane line and the water heater need clear access for service, and a finished wall built too close to them gets torn out at the first repair."
+   ]
+  },
+  {
+   "heading": "Older houses and shared buildings",
+   "paragraphs": [
+    "Only 6% of Windham homes were built before 1940, and the 1940s and 1950s added 3% more. In that small group, timber or balloon framing, plaster on lath and wiring that may not survive a wall being opened are all possible. Paid work that disturbs paint in any home from before 1978 falls under the federal EPA lead-safe rule.",
+    "The Census counts 46 homes in two-unit buildings, 42 in buildings of three or four units and 28 in buildings of five or more. In a condominium, the association's documents decide which walls and pipes an owner may change. The town's permit route is on our [Windham page](/service-areas/windham-nh), and trades moving wires, pipes or gas each work under their own New Hampshire license."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Look in the basement for a beam or posts under it and in the attic for joists or trusses resting on it. A designer or engineer should confirm before demolition."
+  },
+  {
+   "q": "Can a basement be finished if it has taken on water before?",
+   "a": "Yes, once the cause is fixed and the space has stayed dry through a wet season. Finishing over an unsolved leak hides it."
+  },
+  {
+   "q": "Can we remodel one floor at a time?",
+   "a": "Yes. Phasing the work keeps a kitchen and a bathroom running, and each phase can carry its own permit."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024, B25034); IRC R310; EPA lead-safe renovation rule.",
+ "derived": {
+  "3": "1+2"
+ }
+}

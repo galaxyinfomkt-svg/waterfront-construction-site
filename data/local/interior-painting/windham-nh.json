@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "windham-nh",
+ "meta": "Interior painting in Windham, NH: drywall repairs in newer homes, lead-safe prep in houses built before 1978, and painting with the family at home.",
+ "answer": "Interior painting in Windham, NH is mostly drywall work in houses from the last few decades, with federal lead-safe prep for the older part of the town's housing. Waterfront Construction explains its general process on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Drywall in newer houses",
+   "paragraphs": [
+    "Nail pops, tape joints that telegraph through the paint, and hairline cracks running from the corners of doors and windows are typical in a house a few decades old, as lumber dries and the frame settles. Each one is repaired before color goes on. Pops are reset with a screw beside the nail and spotted, cracked tape is cut out and re-taped, and every patch is primed so it does not flash through the finish coat.",
+    "Sheen matters as much as color. Flat on ceilings hides flaws, eggshell or matte on walls wipes clean, and semi-gloss on trim and doors resists scuffs. Ask that the estimate name the product and sheen room by room, so a cheaper line cannot be substituted quietly.",
+    "Two-story foyers and stairwells, common in houses from the 1990s and 2000s, are the part of an interior job that needs planning. Reaching a high wall safely takes a plank set across the stairs on adjustable supports or a properly footed extension ladder, and the estimate should say which, since setup is real labor."
+   ]
+  },
+  {
+   "heading": "Lead-safe prep in the pre-1978 share",
+   "paragraphs": [
+    "About 28% of Windham homes were built before 1980, and federal lead rules cover every one built before 1978. In those rooms, paid prep that disturbs more than 6 square feet of painted surface per room falls under the EPA renovation rule: plastic sealed across the doorway, no dry sanding unless a HEPA vacuum is attached, and cleaning verified before the room reopens.",
+    "Original woodwork, window stools, stair parts and doors are where older paint layers are most likely to survive. If the house is that old, ask whether the firm is EPA lead-safe certified before the job is scheduled."
+   ]
+  },
+  {
+   "heading": "Painting a house you are living in",
+   "paragraphs": [
+    "With 94% of Windham homes occupied by their owners, the room order is planned around bedrooms and the kitchen. Furniture moves to the center and is covered rather than leaving the house, low-VOC paint keeps the odor down, and a room returns to use once the paint's recoat and cure times on the label allow.",
+    "Rented units follow an extra step. In a pre-1978 rental, the contractor has to hand tenants the EPA Renovate Right pamphlet before work begins. Local contacts for anything the town regulates are on our [Windham page](/service-areas/windham-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the ceilings be painted before the walls?",
+   "a": "Yes. Ceiling paint spatters, and cutting the wall color in against a finished ceiling gives the cleanest line."
+  },
+  {
+   "q": "Can latex go over old glossy trim?",
+   "a": "After a scuff-sand, cleaning and a bonding primer. Without that, the new coat peels off in strips."
+  },
+  {
+   "q": "How many coats does a color change need?",
+   "a": "Usually two finish coats, over a primer on any new patch. A strong color change may call for a tinted primer first."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25003); EPA lead-safe renovation rule and Renovate Right pamphlet.",
+ "derived": {}
+}

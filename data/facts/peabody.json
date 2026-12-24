@@ -294,6 +294,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Peabody Building Inspectors (Building Department), Peabody City Hall, 24 Lowell Street, Peabody, MA 01960; department phone 978-538-5786, City Hall main line 978-538-5900. The city page says building permit applications and other forms are accepted only through the city's online system (OpenGov online permitting, peabodyma.portal.opengov.com), with no walk-ins. Inspector office hours listed: Mon-Wed 8:30-10am and 3-4pm; Thu 8:30-10am and 5:30-7pm; Fri 8:30-10am and 12-12:30pm.",
+  "permitSource": "https://www.peabody-ma.gov/inspectors.html ; https://peabodyma.portal.opengov.com/categories/1083 (city page read directly 2026-12-24)",
+  "notConfirmed": "demolition delay ordinance text (Historical Commission minutes of 1.21.21 mention one, length and criteria not confirmed); permit fees; local wetlands ordinance; which exterior jobs need a local permit beyond the state table"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -303,6 +309,7 @@
   "5",
   "6",
   "7",
+  "8",
   "01",
   "03",
   "10",
@@ -340,9 +347,13 @@
   "238",
   "263",
   "334",
+  "538",
   "545",
   "732",
   "780",
+  "978",
+  "1.21",
+  "1083",
   "1120",
   "1135",
   "1644",
@@ -354,7 +365,10 @@
   "2055",
   "4370",
   "5377",
+  "5786",
+  "5900",
   "6526",
+  "01960",
   "11333",
   "11700",
   "22390",

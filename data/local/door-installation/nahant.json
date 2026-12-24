@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "nahant",
+ "meta": "Doors in Nahant, MA: decayed sills, which way a door swings, threshold height, entries shared in two-family houses, and the local permit question.",
+ "answer": "Waterfront Construction replaces front, side and sliding patio doors in Nahant, and on an older house the work is decided at the sill more than at the slab. Census tables count 151 Nahant homes in two-unit buildings and 62 attached single-family homes, where an entry may be shared or pressed up against a neighbor's wall. Door styles and materials are covered on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Start at the bottom of the opening",
+   "paragraphs": [
+    "Water runs down a door, collects on the sill and finds the end grain at each corner. On an original wood sill that has been painted over many times, a screwdriver pushed into the outer edge tells most of the story: if it sinks, the sill and probably the rim joist under it need repair before any prehung unit goes in.",
+    "A careful install puts a sloped pan or formed flashing membrane beneath the new threshold, turned up behind it and along both jambs, so whatever slips past the weatherstrip drains outward rather than into the floor framing. Ask for the pan by name on the estimate. Low-expansion foam and shims behind the jambs keep the frame straight; ordinary foam can bow it enough to make the door bind.",
+    "NOAA normals show about 23 days a year in Nahant when the air never gets above freezing. Meltwater that refreezes against a threshold lifts and cracks it, so a sill that sits a little above the outside landing, with the landing pitched away, holds up better than one installed flush."
+   ]
+  },
+  {
+   "heading": "Shared walls, shared entries",
+   "paragraphs": [
+    "In a two-family house, the front door often leads into a hall both units use, and a second door at the top of the stairs may be one unit's entry. Where a door separates a dwelling from a shared stair or hall, check with the building inspector about any fire rating or self-closing requirement before picking the slab.",
+    "On an attached home, the hinge side may fall a short distance from the party wall. An inswing door hinged toward that wall can lose usable width; changing the hand or the swing is possible but moves the trim, the lock side and sometimes a light switch, all to be agreed before ordering.",
+    "Threshold height also matters for anyone with a stroller, a walker or a wheelchair. Lower-profile sills exist, but they need more care with the pan and the slope of the landing to stay dry."
+   ]
+  },
+  {
+   "heading": "Permit and lead questions",
+   "paragraphs": [
+    "Massachusetts code leaves door replacement to the building official in each town, so ask Nahant's inspector before work starts; filing steps are described on our [Nahant page](/service-areas/nahant). In a pre-1978 house, lead-safe rules reach a door job only when the painted area disturbed exceeds the state's size thresholds, which pulling a jamb and casing can do."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors and entries in our photos",
+  "text": "The Lynnfield exterior and addition project, about 10 miles northwest, includes a newly built front porch. The photos show that porch and the new exterior around it; they do not record a sill pan, a sliding door or an entry in a two-family house."
+ },
+ "faqs": [
+  {
+   "q": "Fiberglass or steel for a front door?",
+   "a": "Steel is lower in cost and stiff but can dent and rust where the skin is scratched. Fiberglass resists dents and takes stain or paint. Both need a sound sill under them."
+  },
+  {
+   "q": "Can the old storm door stay?",
+   "a": "Sometimes, if it fits the new frame. A full-glass storm over a dark door facing the sun can trap heat against it, so check the door maker's guidance."
+  },
+  {
+   "q": "Can I turn a window into a slider to the yard?",
+   "a": "Yes, though a wider opening needs a new header and the wall below cut out, which is structural work under its own permit."
+  }
+ ],
+ "sources": "Census ACS (B25024); NOAA RCC-ACIS normals 1991-2020; 780 CMR; 454 CMR 22.00.",
+ "derived": {}
+}

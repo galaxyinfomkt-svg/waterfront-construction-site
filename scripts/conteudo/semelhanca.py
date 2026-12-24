@@ -262,9 +262,12 @@ def main():
              "sameService": show("same service, other town, " + label, svc, 4)}
         if r["all"]: worst = max(worst, r["all"]["max"])
         uniq = []
-        for k in ([] if focus else keys):
-            others = set().union(*[sh[o] for o in keys if o != k]) if len(keys) > 1 else set()
-            uniq.append((1 - len(sh[k] & others) / max(1, len(sh[k])), k))
+        if not focus:
+            # same result as "union of all other pages", without building that union for every page
+            from collections import Counter
+            cnt = Counter(g for k in keys for g in sh[k])
+            for k in keys:
+                uniq.append((1 - sum(1 for g in sh[k] if cnt[g] > 1) / max(1, len(sh[k])), k))
         uniq.sort()
         if not uniq: uniq = [(0.0, "(skipped with --focus)")]
         print("   share of each page found on NO other authored page: min %s (%s), mean %s" % (pct(uniq[0][0]), uniq[0][1], pct(sum(u for u, _ in uniq) / len(uniq))))

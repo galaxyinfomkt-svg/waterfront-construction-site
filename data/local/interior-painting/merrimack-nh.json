@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "merrimack-nh",
+ "meta": "Interior painting in Merrimack, NH: soot from wood heat in 282 homes, prep for walls, ceilings and old oil trim, and the lead rule room by room.",
+ "answer": "Interior painting in Merrimack, NH is mostly prep: filling, sanding, cleaning and priming so walls, ceilings and trim take an even coat. Waterfront Construction lists that prep room by room; how a painting job runs is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Wood smoke and stained ceilings",
+   "paragraphs": [
+    "In the Census count, 282 Merrimack households, about 3%, heat mainly with wood. Stoves and fireplaces leave a film of soot and creosote on ceilings and walls, heaviest above the stove and along cold outside walls where air circulates. Paint will not grip that film, and water-based paint rolled over smoke stains lets them bleed back through within days.",
+    "The fix is washing with a degreasing cleaner, rinsing, then a stain-blocking primer before the topcoats; shellac-based primer handles the heaviest staining. The same steps apply to a kitchen ceiling with years of cooking grease and to any room where someone smoked indoors."
+   ]
+  },
+  {
+   "heading": "Walls, ceilings and trim",
+   "paragraphs": [
+    "On drywall, look for nail pops, cracked tape at inside corners and dents. Fill and sand them, then spot-prime the patches so they do not show as dull spots in the finish. Ceilings usually get a flat finish that hides imperfections, walls an eggshell or satin that wipes clean, and trim and doors a semi-gloss or enamel.",
+    "Trim painted with oil decades ago needs sanding and a bonding primer before latex goes on, or the new coat will peel off in sheets. A quick test tells you which you have: rub a spot with a cotton swab dampened in rubbing alcohol, and latex softens while oil does not. Ask the estimate to list what is painted in each room, the number of coats, who moves the furniture and how floors are covered."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "About 33% of Merrimack homes predate 1980. In a house built before 1978, scraping or sanding more than about 6 square feet of paint in a room brings in the federal EPA renovation rule: plastic sheeting, no dry sanding without a vacuum shroud, and a cleaning check before the room is reopened. If young children or a pregnant family member live there, ask for a lead test first.",
+    "Staying at home while painters work is usually manageable when they go room by room and close each one off until it is dry. Town details are on our [Merrimack page](/service-areas/merrimack-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do previously painted walls need primer?",
+   "a": "Not if the old paint is sound, clean and close in sheen and color. Patches, stains and a big color change call for primer."
+  },
+  {
+   "q": "Can the ceiling be the same color as the walls?",
+   "a": "Yes, and it can make a room look taller. Keep a flat sheen on the ceiling even when the color matches."
+  },
+  {
+   "q": "Will the paint smell linger?",
+   "a": "Low-VOC acrylics have little odor. Keep windows cracked and a fan running while the paint dries."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040, B25034); EPA Renovation, Repair and Painting rule."
+}

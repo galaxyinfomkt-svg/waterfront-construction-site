@@ -274,6 +274,14 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Abington Building Department, Town Hall, 500 Gliniewicz Way, Abington, MA 02351; phone (781) 982-2105. Town Hall hours: Monday-Thursday 8:30am-4:30pm, Friday 8:30am-12:30pm. The department issues building, electrical, gas and plumbing permits and enforces the state building code and the Abington By-Laws. Applications are filed through the town Online Permitting portal on OpenGov (abingtonma.portal.opengov.com), which also has a public record search. The Building Commissioner is also the Zoning Enforcement Officer.",
+  "permitSource": "https://abingtonma.gov/page/building (page source read by direct download on 2026-12-24: department text, Online Permitting button linking to https://abingtonma.portal.opengov.com/, staff table, Town Hall address and hours in footer)",
+  "otherRule": "Abington has its own Wetlands Protection bylaw (it replaced an earlier 2003 chapter), administered by the Conservation Commission at Town Hall alongside the state Wetlands Protection Act; a notice of intent filed under the state act can be accepted as the application under the bylaw, the bylaw fee is separate from the state fee, and the Commission may hold one combined hearing.",
+  "otherSource": "https://ecode360.com/8900107 ; https://ecode360.com/8900109 ; https://www.abingtonma.gov/page/conservation/ (search-engine copies; ecode360 refused the direct download on 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "exact adoption date and chapter number of the current wetlands bylaw; bylaw buffer distances; fees; demolition delay bylaw; zoning setbacks; whether every street has town sewer; whether exterior door replacement needs a permit in Abington"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -285,6 +293,7 @@
   "8",
   "9",
   "11",
+  "12",
   "13",
   "14",
   "15",
@@ -292,6 +301,7 @@
   "19",
   "21",
   "23",
+  "24",
   "27",
   "29",
   "30",
@@ -314,25 +324,35 @@
   "156",
   "202",
   "359",
+  "360",
   "362",
   "493",
+  "500",
+  "781",
+  "982",
   "988",
   "1170",
   "1735",
   "1970",
   "1991",
+  "2003",
   "2020",
   "2024",
+  "2026",
+  "2105",
   "2214",
   "2923",
   "4095",
   "6388",
   "6479",
+  "02351",
   "25003",
   "25024",
   "25034",
   "25035",
   "25040",
-  "539600"
+  "539600",
+  "8900107",
+  "8900109"
  ]
 }

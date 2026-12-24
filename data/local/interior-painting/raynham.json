@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "raynham",
+ "meta": "Interior painting in Raynham, MA: wall, ceiling and trim prep, the lead rule counted room by room in older homes, and painting around a household.",
+ "answer": "Inside Raynham homes, Waterfront Construction paints walls, ceilings, doors and trim. Preparation shapes the finish more than the can does, and where a house dates from before 1978, how much old paint each room loses decides which state rules apply. Paint types and sheens are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Prep that shows",
+   "paragraphs": [
+    "Setting popped drywall nails, sanding patches flush, spot-priming spackle so it does not flash through the topcoat and caulking the seam where casing meets wall: in a drywall house these steps take most of the hours, and skipping them is why a fresh coat can look tired within a season. Ask the estimate to describe each room's prep in plain words.",
+    "A ceiling lit by a large window shows every roller lap, so it is rolled in one direction and kept wet edge to wet edge. Casings get a light sanding between coats. Old glossy enamel, common on doors and window trim, needs a scuff and an adhesion primer before latex covers it, or the new paint will peel at the first knock."
+   ]
+  },
+  {
+   "heading": "Lead, counted per room",
+   "paragraphs": [
+    "By the Census survey, 42% of Raynham's housing predates 1980, and lead paint was sold for houses until 1978. In a pre-1978 home, paid work that disturbs over 6 square feet of painted surface in a single room comes under the Massachusetts lead-safe rules: sheeting on the floor and across doorways, no dry sanding without dust collection, and a specialized cleanup at the end.",
+    "A room repainted after light scuffing may stay under that line; sills, doors and casings stripped for refinishing pass it quickly. The estimate should state, room by room, which side of the line each one is on, so nobody is surprised by plastic on the stairs."
+   ]
+  },
+  {
+   "heading": "Living around the work",
+   "paragraphs": [
+    "With people at home, rooms are taken in order: furniture drawn to the center and covered, one or two rooms open at a time, bedrooms done early in the day so they can air out before night. Low-odor paint helps where children, older relatives or pets stay in the house. The state code asks no permit for painting; other town details are on our [Raynham page](/service-areas/raynham).",
+    "Switch plates and outlet covers come off rather than being painted around, and hardware is bagged and labeled by door so it goes back where it came from."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do ceilings and walls take the same paint?",
+   "a": "Flat ceiling paint hides flaws. Walls in halls, kitchens and children's rooms hold up better in eggshell or satin, which can be wiped clean."
+  },
+  {
+   "q": "What about rooms with wallpaper?",
+   "a": "Strip it rather than paint over it, since paint can lift the seams. If the wall face tears during removal, a skim coat restores a smooth surface."
+  },
+  {
+   "q": "Does the trim have to be white everywhere?",
+   "a": "No. Some owners run one trim color through the halls and change it inside a room, but doors and casings that meet in a hallway read as one surface and look right in one color."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built (B25034); lead rules 454 CMR 22.00; state building code.",
+ "derived": {}
+}

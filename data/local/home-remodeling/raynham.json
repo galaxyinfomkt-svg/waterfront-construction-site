@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "raynham",
+ "meta": "Home remodeling in Raynham, MA: removing walls and adding beams, finished basements with egress, and work in two- to four-family buildings. Free estimate.",
+ "answer": "Remodels that change how a Raynham house is laid out are part of Waterfront Construction's work: walls removed or moved, a basement finished into living space, a floor plan reworked inside a two-family. The phases of the work are set out on the [home remodeling page](/services/home-remodeling); this page covers what Raynham houses bring to it.",
+ "sections": [
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Raynham's median house was built in 1986, a period when many plans kept kitchen, dining room and family room apart. Opening those rooms up starts in the attic and the basement, not at the wall. Ceiling joists that lap or splice over the wall, or a girder and lally columns directly below it, mean it carries load.",
+    "Removing a bearing wall takes a beam sized for the span and the load above, posts that carry that load down to footings in the basement, and a building permit. Ask whether the beam will hang below the ceiling or sit flush with it; a flush beam means cutting the joists and rehanging them in metal hangers, which costs more but leaves a flat ceiling. Heating also changes: ducts, returns or baseboard loops that ran in the old wall have to be rerouted, and that belongs in the plan, not a change order."
+   ]
+  },
+  {
+   "heading": "A basement turned into rooms",
+   "paragraphs": [
+    "Deal with water before any studs go up. White mineral bloom on the block walls, a damp stripe along the slab or a sump pump that kicks on after every rain all need a fix first. Rigid foam glued and fastened straight to the concrete, rather than fiberglass, keeps moisture from condensing behind the drywall.",
+    "A basement bedroom needs an emergency escape opening under the residential code: an egress window with a well and a ladder, or a door to grade. If the boiler, furnace or an oil tank sits where the new room is planned, moving it is part of the scope."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "The Census counts 267 Raynham homes in buildings of two to four units: 126 in two-unit buildings and 141 in three- and four-unit ones. Remodeling one unit there means keeping the fire separation between units intact, with each trade's permit pulled by a Massachusetts-licensed plumber, gas fitter or electrician, and the neighbors next door keeping heat, water and a clear way out the whole time. Town permit contacts are on our [Raynham page](/service-areas/raynham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is moving out necessary?",
+   "a": "Rarely, when the job is sequenced so a bathroom and a place to make meals stay usable. Plastic barriers with zip entries and a fan blowing the work area's air outdoors keep dust out of occupied rooms."
+  },
+  {
+   "q": "Does an open plan change the heating?",
+   "a": "It can. Removing walls changes how heat and return air move through the floor, so ask whether supply registers, returns or radiators move along with the wall."
+  },
+  {
+   "q": "Who does the plumbing, gas and electrical work?",
+   "a": "Licensed Massachusetts trades, each under its own permit. The estimate should name the trades involved and what each one's share covers."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built and units in structure (B25035, B25024); IRC R310; state building code.",
+ "derived": {
+  "267": "126+141"
+ }
+}

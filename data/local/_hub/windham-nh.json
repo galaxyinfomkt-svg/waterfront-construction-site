@@ -1,0 +1,53 @@
+{
+ "service": "_hub",
+ "town": "windham-nh",
+ "meta": "Windham, NH home projects: a housing stock with a 1996 median, frost at the town center, the permit portal and two zoning districts tied to water.",
+ "answer": "Waterfront Construction works in Windham, NH, a Rockingham County town about 37 miles northeast of our Northborough office, on exterior, interior and structural projects from new siding and decks to kitchens, bathrooms and additions. Windham answers to New Hampshire law and to its own ordinance, so what follows is the local record a job here is planned against.",
+ "sections": [
+  {
+   "heading": "A housing stock built mostly since 1980",
+   "paragraphs": [
+    "Windham has 5,589 homes by the Census Bureau's count, with a median construction year of 1996. The 2000s built 28% of them, more than any other decade, and the 2010s followed with 15%. The 1980s and 1990s each account for 14%. Houses older than 1940 are just 6% of the total, and the two decades after that left only 3%. Here a farmhouse on an old road is the exception.",
+    "Owner occupancy runs at 94%, leaving 6% as rentals, and 90% of the buildings are detached single-family houses. A typical job, then, involves a single household and a freestanding house on a private lot. Because that house dates from around 1996, what wears out first tends to be its original equipment: factory windows, vinyl cladding, builder-grade cabinets and molded tubs, rather than plaster walls or knob-and-tube circuits.",
+    "Median value, also from the Census, is $723,300. With that much at stake, vague paperwork is where money disappears. A bid worth comparing names each product line, counts every item, and sets out what happens to the price if rot or hidden damage appears after demolition, so offers can be laid against one another line by line."
+   ]
+  },
+  {
+   "heading": "What the climate record shows",
+   "paragraphs": [
+    "Elevation at the center of town is roughly 200 feet. Thirty years of NOAA normals, 1991 to 2020, give that spot about 144 frost nights annually, close to 46 inches of rain and melted snow, and 32 days when the thermometer stays under freezing from morning to night. Pier depth, sill slope and drainage behind cladding all follow from those figures, and every trade page linked from here uses only the one that bears on its work."
+   ]
+  },
+  {
+   "heading": "Permits and the two water districts",
+   "paragraphs": [
+    "Windham's Building Safety Division sits within Community Development at 3 N Lowell Road, next door to Town Hall; hours are 8 a.m. to 4 p.m., Monday to Friday, and the number is (603) 432-3806. Applications are meant to go through the town's online permitting portal, which staff open after confirming the applicant's email, and inspections are booked there or by phone. Our reading of those pages came from a cached copy, since the town website would not accept a direct request. The office has warned residents about fraudulent emails with invented permit invoices; fees should be paid to the town alone.",
+    "Ordinary house projects can run into two zoning sections. Section 601 sets up the Wetland and Watershed Protection District: any digging, filling, draining, stump pulling or regrading there requires a Planning Board Special Permit, and building inside it is barred except as that permit allows, though cutting trees is fine. Section 616 overlays the land draining to Cobbetts Pond and Canobie Lake, and one of its limits forbids new impervious driveways within 75 feet of a wetland or surface water. Look up the parcel on both maps before designing anything that disturbs soil.",
+    "Lead, permit and registration rules cited on our Massachusetts pages stop at the border. Windham projects follow the town's permits and New Hampshire's building codes, while federal EPA lead-safe practices still bind paid work that disturbs paint on homes built before 1978."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our nearest documented work",
+  "text": "We have no Windham job published yet. Five miles east, in Salem, NH, we framed a deck around an above-ground pool in pressure-treated lumber, with gray decking edged by a border board and white railings carrying black balusters. That record covers a deck and nothing else; kitchens, baths, additions and exterior work appear on Massachusetts jobs, each filed under its own town in our [project list](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "Which neighboring towns are in your service area?",
+   "a": "Pelham and Salem lie about 5 miles off, Derry and Londonderry about 6, Hudson 7, and Hampstead, Atkinson and Methuen, MA about 8."
+  },
+  {
+   "q": "How can I tell whether my lot is in the Wetland and Watershed Protection District?",
+   "a": "The town's zoning map and a wetland delineation settle it. Ask Community Development before planning work that digs, fills or removes stumps."
+  },
+  {
+   "q": "Who schedules inspections?",
+   "a": "The permit holder, through the portal or with a call to Community Development. Confirm the inspection days when the permit comes through."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 housing tables; NOAA climate normals 1991-2020; Windham town pages on building inspections, community development and zoning, cached copy, Dec. 24, 2026.",
+ "derived": {
+  "3": "1+2"
+ }
+}

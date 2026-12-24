@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "abington",
+ "meta": "Home remodeling in Abington, MA: opening walls in 1970-era houses, condo and apartment units, finished basements and the escape opening rule.",
+ "answer": "Waterfront Construction remodels existing houses and units in Abington, changing layouts, opening walls and finishing basements. The median Abington home was built in 1970, and almost one in five sits in a building of five or more units, so the job often starts with structure and shared walls. The general approach is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "The Census counts 1,170 Abington homes in buildings with five or more units, about 18% of the town's housing. Remodeling one of those is a different job from working on a detached house, even when the room is the same size.",
+    "Start with the condominium paperwork. Associations commonly require written approval before a wall, plumbing or floor change, set the hours for noisy work, and restrict where a dumpster or materials can sit. The walls and floors between units are often fire-rated assemblies, and a new opening, recessed light or pipe through one has to keep that rating.",
+    "Shared drain stacks and vents usually serve several units, so relocating a sink or a toilet is limited by where those lines run. Tile or wood over a neighbor's ceiling may need a sound-control underlayment under association rules. Have those limits checked before anything is drawn."
+   ]
+  },
+  {
+   "heading": "Opening walls in a 1970-era house",
+   "paragraphs": [
+    "Ranches, raised ranches and split-levels from that period often have one bearing wall running down the middle, carrying the ceiling joists. Taking it out to join kitchen and living room means a beam sized by calculation, posts carried down to a footing, and sometimes a flush beam hidden in the ceiling instead of a dropped one. The drawings should show which.",
+    "Those walls also carry what is hard to see: heating ducts or pipes, a plumbing vent, the wiring for half the house. A short exploratory opening before pricing is the cheapest way to find out.",
+    "In Massachusetts, changes to layout and walls need a building permit, and new or relocated plumbing, gas and electrical work is permitted by the licensed trade doing it. Abington's Building Department handles all of them; its address and portal are on [the Abington page](/service-areas/abington)."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A finished basement is only as good as how dry it stays. Before framing, look for water stains, efflorescence on the foundation, and where the downspouts discharge. Ask whether the walls will be insulated with rigid foam against the concrete rather than fiberglass, which holds moisture there.",
+    "Any basement bedroom needs an emergency escape opening under IRC R310: a window or door big enough, with a sill low enough, for a person to get out. In a poured or block foundation that usually means saw-cutting the wall and setting a well outside. If an office might become a bedroom later, plan the opening now, while the walls are open."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove the wall between my kitchen and living room?",
+   "a": "Usually, even if it is bearing, with a sized beam and posts to a footing. It needs a building permit and a structural design."
+  },
+  {
+   "q": "Does my condo association need to approve a remodel?",
+   "a": "Read the association's rules first. Most require sign-off for structural, plumbing or flooring changes."
+  },
+  {
+   "q": "Can a basement room count as a bedroom?",
+   "a": "Only with an emergency escape opening that meets the code, plus the usual ceiling height and smoke alarm rules."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25035); IRC R310 as adopted in 780 CMR; Abington Building Department page, read 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "windham-nh",
+ "meta": "Exterior painting in Windham, NH: trim and prep on newer houses, painting vinyl safely, lead rules on older homes, and working around cold nights.",
+ "answer": "Exterior painting in Windham, NH is largely trim, door and prep work on houses from recent decades, with a smaller group of older homes where federal lead rules set how the scraping is done. Waterfront Construction describes paint systems in general on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What gets painted on a newer house",
+   "paragraphs": [
+    "Vinyl cladding needs no paint, but the trim, entry doors, garage doors and any wood or fiber cement siding do. Houses from the 1990s and 2000s often carry finger-jointed or primed pine trim, and it fails first where end grain meets a flat surface: window sills, the foot of corner boards and the top of the water table. Scraping alone does not fix those spots. Soft wood is cut out and replaced with a matching profile, and the end grain sealed before primer goes on.",
+    "Vinyl itself can be painted when the coating is labeled vinyl-safe and the color is no darker than the original. Darker shades absorb enough sun to warp the panels, which is why the paint makers publish color limits for it."
+   ]
+  },
+  {
+   "heading": "Older houses and lead",
+   "paragraphs": [
+    "Pre-1978 homes are a small group in Windham, but a real one: the 1960s built 8% of today's houses and the 1970s 11%, with another 9% older still. On those houses the EPA renovation rule applies once paid prep disturbs more than 20 square feet of painted exterior. In practice that means plastic sheeting on the ground, no open-flame burning and no power sanding without a HEPA shroud, and cleanup checked before the crew leaves.",
+    "Ask whether the firm doing the work holds EPA lead-safe certification and who will collect and bag the paint chips. Layers of old paint on clapboards and window trim are where lead is most likely to remain."
+   ]
+  },
+  {
+   "heading": "Cold nights and the painting season",
+   "paragraphs": [
+    "NOAA's normals for the town center count about 6 nights a year at or below zero, and many more just under freezing. What matters to the paint is the temperature of the surface during the cure, not the afternoon high. Each can lists a minimum application temperature, and evening dew on a cold day can wash surfactants out of a coat put on too late. Autumn work should start once the morning surface is dry and stop early enough for the film to set before dusk.",
+    "Painting is not structural work. If the house belongs to an association, ask about approved colors before ordering; anything the town regulates is summarized on our [Windham page](/service-areas/windham-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint my vinyl siding a darker color?",
+   "a": "Only within the color range the vinyl-safe paint lists. Going darker than that risks warped panels on sunny walls."
+  },
+  {
+   "q": "How do I know whether my trim has lead paint?",
+   "a": "If the house was built before 1978, treat it as possible. A certified inspector or an EPA-recognized test kit settles it before prep begins."
+  },
+  {
+   "q": "Is spraying or brushing better for trim?",
+   "a": "Spraying lays an even coat on large walls but needs masking. Brushing works paint into end grain and checks, where trim fails first."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); NOAA RCC-ACIS normals 1991-2020; EPA lead-safe renovation rule.",
+ "derived": {"9": "6+1+2"}
+}

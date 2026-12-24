@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "peabody",
+ "meta": "Window replacement in Peabody, MA: glass picked for gas, oil or electric heat, insert or full-frame units, and the lead rule on pre-1978 homes.",
+ "answer": "In Peabody the heating bill behind a window varies more than in most places: about half the occupied homes burn gas, a quarter burn oil and a fifth heat with electricity from the city's own light plant. Waterfront Construction swaps out old units throughout the city; frame materials and glazing packages are compared on our [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Three fuels, three ways to price a drafty sash",
+   "paragraphs": [
+    "Of Peabody's 22,390 occupied homes, the Census counts 11,333 heated mainly by utility gas, 5,377 by oil and 4,370 by electricity, which works out to 51%, 24% and 20%. A window does the same thing in each house, it leaks heat, but what that leak costs depends on what is burning in the basement.",
+    "In an oil-heated house every gallon is bought and delivered, so a tighter opening shows up directly in fewer deliveries over a winter. In a home on electric resistance heat, baseboard or wall units, each watt lost through glass is billed at full price by the Peabody Municipal Light Plant, which makes a lower U-factor worth more there than in a house on gas. Homes that have moved to heat pumps care about the same number for a different reason: a heat pump sized for a tight house struggles when an old single-pane window is pulling cold air across the room.",
+    "Ask for the U-factor and solar heat gain on the quote for each unit, not only the brand line. Low-e coatings and gas fill are standard choices; whether triple glazing pays back depends on the fuel and the room, and the estimate can price both so the difference is visible."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame, decided at the opening",
+   "paragraphs": [
+    "An insert unit fits inside the old jambs and sill, leaving casing and plaster untouched, and works well when that old frame is still sound and true. A full-frame replacement strips the opening to the rough framing, which is the only way to see and fix rot in the sill, to insulate the hollow weight pockets of a double-hung that once ran on sash cords, and to flash the new unit properly into the wall. Push a screwdriver into the bottom of the sill and the lower corners of the frame during the estimate visit; soft wood there decides the question for you.",
+    "On a house that keeps its old casing, a full-frame unit has to be ordered to fit the rough opening, not the sash, so the measurements should be taken with the interior trim off at one window if there is doubt."
+   ]
+  },
+  {
+   "heading": "The lead rule covers every window",
+   "paragraphs": [
+    "In Peabody, 64% of homes were built before 1980. The Census groups cannot split out the last two years before that cutoff, so a house in that group should be treated as pre-1978 until its date is confirmed. For those, Massachusetts brings every window replacement under its lead-safe work rules, whatever the size of the job. Expect plastic sheeting inside and out, misting rather than dry scraping, and a cleaning check at the end, and ask that the proposal describe those steps. Replacement windows also need a building permit in the state; how Peabody takes applications is on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we set in Lynnfield",
+  "text": "Our Lynnfield project, about 6 miles west, shows black windows going into a new addition and into the re-wrapped second floor of the main house, three of them with arched tops. The photos show the units installed and trimmed; the glass specification and the old windows that came out are not documented."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to replace windows in Peabody?",
+   "a": "Yes. Replacement windows are permitted work under Massachusetts code, and the application should be filed before the units are ordered so the inspection fits the schedule."
+  },
+  {
+   "q": "Can I keep my old trim and still get a full-frame window?",
+   "a": "Often the interior casing can be removed carefully and put back, but painted trim on a pre-1978 house brings the lead-safe steps with it. Ask which pieces will be reused and which replaced."
+  },
+  {
+   "q": "Can new windows still earn the federal energy credit?",
+   "a": "Not any more. The 25C credit stopped covering improvements put in service after December 31, 2025."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040, B25034); MassGIS utility layers; 454 CMR 22.00.",
+ "derived": {}
+}

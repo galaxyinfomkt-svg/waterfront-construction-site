@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "north-andover",
+ "meta": "Kitchen remodeling in North Andover, MA: layouts in 1960s to 1980s houses, the plumbing, gas and electrical permits, and what sits behind the walls.",
+ "answer": "In North Andover, Waterfront Construction takes kitchens apart and rebuilds them. Here the 1980s added 19% of today's homes and the 1960s and 1970s another 26% between them. Rooms laid out in that era were planned around fewer appliances and a closed-off cook, and the circuits and pipes inside their walls were sized to match. Cabinet lines, counter surfaces and layout types are compared on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Settle the floor plan first",
+   "paragraphs": [
+    "Start with where things go, not with door styles. The sink, range and refrigerator should sit within a few steps of each other without a walkway running through the middle. An island needs clearance on every side for doors and drawers to open with someone standing there; measure the room with the appliance doors drawn on the floor plan.",
+    "Moving the sink to an island or the range to an outside wall is where cost climbs. A sink move means new drain and vent lines that need slope and a path to the main stack; a range move means a new gas line or a new dedicated high-amperage circuit and, for a vented hood, a duct to the outside. Keeping the wet wall where it is usually leaves more budget for cabinets and counters.",
+    "Cabinets, counters and finishes on their own need no building permit. Taking out or moving a wall does, and North Andover's FAQ notes that plumbing and gas permits are applied for by the licensed plumber or gas fitter. New circuits need a licensed electrician's permit."
+   ]
+  },
+  {
+   "heading": "What houses from those decades hide",
+   "paragraphs": [
+    "The Census table shows 12% of North Andover's homes from the 1960s, 14% from the 1970s and 19% from the 1980s. Kitchens of that age were wired before countertop appliances multiplied, and they often share circuits that current code would split, with separate lines now expected for the dishwasher, disposal and microwave. Have the electrician open the panel and count spare capacity while the plan can still change; a panel upgrade is a line item of its own.",
+    "Some houses wired in the mid-1960s to early 1970s used aluminum branch wiring. If the panel or outlets show it, the electrician should say how the new work will connect to it safely.",
+    "Behind the sink wall, expect aging galvanized or early copper water pipe and, at times, a drain vent too small for a modern sink and dishwasher together. With the base cabinets gone and the wall open, swapping that piping costs far less than it ever will again. In a house built before 1978, demolishing painted plaster or trim falls under the state's lead-safe rules, so the demo plan should name the method.",
+    "Where to file and how the town handles permits is on our [North Andover page](/service-areas/north-andover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The kitchen in our case studies",
+  "text": "The one kitchen in our case studies is a Mansfield job, roughly 46 miles south. Its pictures were taken at the end: shaker doors painted white, an island topped in dark stone whose veining runs down a waterfall side, a row of three glass pendant lights over it and gray tile behind the counters. Nothing in them documents the rough plumbing or electrical stage."
+ },
+ "faqs": [
+  {
+   "q": "Which permits does a North Andover kitchen remodel need?",
+   "a": "Swapping cabinets, counters and flooring alone needs none. A wall moved or removed brings a building permit, and the plumber, gas fitter and electrician each file for their own part."
+  },
+  {
+   "q": "Is aluminum wiring a reason not to remodel?",
+   "a": "No. It means the electrician has to plan how new copper circuits and devices connect to it, using connectors rated for the purpose, or replace the branch runs in the kitchen while the walls are open."
+  },
+  {
+   "q": "What lines should an itemized kitchen estimate show?",
+   "a": "Tear-out, framing, cabinet boxes and installation, counters with their templating, each trade's rough and finish work, patching and paint, floor, and a stated allowance for hidden repairs."
+  }
+ ],
+ "sources": "Census ACS 2020-2024, B25034; North Andover FAQ (search copy, 2026-12-24); 454 CMR 22.00.",
+ "derived": {
+  "26": "12+14"
+ }
+}

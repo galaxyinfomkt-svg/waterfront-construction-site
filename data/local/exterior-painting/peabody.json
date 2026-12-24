@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "peabody",
+ "meta": "Exterior painting in Peabody, MA: Greek Revival and Italianate trim on 334 inventoried buildings, lead-safe prep, and no local color review. Free estimate.",
+ "answer": "Peabody's recorded old houses lean heavily toward Greek Revival and Italianate, two styles whose wide boards, cornices and brackets take most of the prep time on a repaint. Waterfront Construction repaints clapboard, shingle and trim on Peabody houses old and new, and the prep and coating sequence is described on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the state inventory records",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory lists 334 Peabody buildings. Twenty-one carry a date before 1800, the earliest 1644; 238 date from the 1800s and 65 from the first half of the twentieth century. By style, Greek Revival leads with 67 entries, then Italianate with 50, Colonial Revival with 27, Federal with 23 and Second Empire with 15.",
+    "Those styles tell a painter where the hours go. A Greek Revival house has broad flat corner pilasters, a deep frieze board under the eaves and often a pedimented front gable; those wide boards cup and check, and each crack has to be filled or the board replaced before primer. Italianate and Second Empire houses carry scrolled brackets, heavy cornices and window hoods, where water sits on top of every horizontal surface and the paint fails from above. Federal houses tend to have thin, delicate trim that will not survive aggressive scraping. Ask the estimate to list the trim elements by name rather than folding them into the square footage of siding."
+   ]
+  },
+  {
+   "heading": "Prep comes before color",
+   "paragraphs": [
+    "On wood that has been painted for a century, the coating is only as sound as the oldest layer under it. Scrape until nothing lifts, feather the edges of what stays, and prime any exposed wood before the crew leaves that day. Oil-based layers under latex should be tested for adhesion before a whole wall is coated, since a new latex topcoat over chalking or failing oil will lift with it.",
+    "Any building from before 1978 is assumed to have lead paint somewhere outside. Past 20 square feet of disturbed paint on the outside, state lead-safe practices apply: drop sheets on the ground, power sanding only with dust capture, and a cleanup at the end of each day. The proposal should state the containment and the cleanup, and on a tight lot it is reasonable to ask how chips will be stopped at the property line."
+   ]
+  },
+  {
+   "heading": "No local district to approve the color",
+   "paragraphs": [
+    "Peabody Civic Center and the Washington Street Historic District are on the National Register, but the state inventory shows no local historic district under M.G.L. c.40C. Without one there is no commission reviewing paint colors, and the choice stays with the owner, or with the condominium association where there is one. Painting needs no building permit under the state code. More about the city's houses and permit office is on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need approval to change my house color in Peabody?",
+   "a": "No local commission reviews it; the city has no c.40C district on the state inventory. Check condominium documents if the building has an association."
+  },
+  {
+   "q": "Can you paint over the old paint without scraping?",
+   "a": "Only where the existing coat is tight and clean. Painting over loose or chalking layers locks the failure in, and the new coat comes off with it."
+  },
+  {
+   "q": "Should rotten trim be replaced before painting?",
+   "a": "Yes. Paint will not hold on soft wood. The estimate should separate carpentry from painting so you can see what each costs."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (inventory, styles, districts); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

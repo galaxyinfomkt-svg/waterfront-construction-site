@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "abington",
+ "meta": "Home additions in Abington, MA: zoning setbacks through the building commissioner, sewer or septic, the 2025 ADU rule, and matching the old house.",
+ "answer": "Waterfront Construction builds additions in Abington, whether that means one room off the back, a full second floor or a small apartment for a parent. Three things get settled before anyone draws: what the zoning on the lot permits, how the house disposes of wastewater, and how the new framing will line up with the old. Our [home additions page](/services/home-additions) walks through the stages.",
+ "sections": [
+  {
+   "heading": "Zoning first, at one desk",
+   "paragraphs": [
+    "Any added floor area in Massachusetts is permit work and must fit the local zoning: distance to each lot line, height, and how much of the lot buildings may cover. Abington's building commissioner doubles as zoning enforcement officer, so one office at Town Hall answers both the zoning and the construction questions. How to file is on [the Abington page](/service-areas/abington).",
+    "Spend money on a surveyed plot plan before architectural drawings. It shows where the house actually stands relative to the boundaries and any easement, and a design that crowds a line will need a zoning board hearing ahead of the building application, which changes the whole timeline.",
+    "A 2025 change in state law, in force since February 2 that year, lets an owner in a single-family zone add one accessory dwelling unit without a special permit, capped at 900 square feet or half the size of the main home if that is less. We have not confirmed how Abington's own by-law handles it, so ask Town Hall before sketching an in-law unit."
+   ]
+  },
+  {
+   "heading": "Sewer or septic",
+   "paragraphs": [
+    "Which Abington streets have municipal sewer is something we did not confirm. Where the house relies on a septic system, a new bedroom sends the plans to the Board of Health under Title 5, which looks at whether the tank and leach field can take the added design flow. A den, a mudroom or a larger kitchen adds no bedroom and generally stays outside that review, so how rooms are labeled on the drawings is not a small detail."
+   ]
+  },
+  {
+   "heading": "Making the new part look like it belongs",
+   "paragraphs": [
+    "Against a Census median home value of $539,600 in Abington, an addition that reads as an afterthought costs more than its own price. The tells are predictable: a roof slope that differs from the main house, lap siding with a wider exposure, window tops at another line, and a foundation wall that steps up or down where the two parts meet.",
+    "The town's houses also span very different eras. About 13% were built in the 2000s and 7% in the 2010s, and those usually have engineered floor framing and standard ceiling heights that make tying in simpler. An older house may have rafters and floors that are out of level by an inch or more, and the transition between the old and new floors has to be planned instead of hidden under a threshold.",
+    "Find out what goes on the new walls before the siding, and how the vertical joint against the existing house gets flashed and tied into its wrap. That seam is the first place water finds."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition under construction",
+  "text": "We filmed one addition in Lynnfield, roughly 30 miles north, during a winter framing stage. The videos show green ZIP System panels on the new upper walls above the older gray first floor, rafters going up and red roof decking. They cover structure only; no finished interior appears."
+ },
+ "faqs": [
+  {
+   "q": "Is an in-law apartment allowed on my lot?",
+   "a": "The 2025 state rule allows one by right in single-family zones, within its size limit. Ask the Building Department how Abington applies it locally."
+  },
+  {
+   "q": "Will going up a story need zoning review?",
+   "a": "The height limit still applies, and the existing foundation and walls have to be checked for the added load."
+  },
+  {
+   "q": "My house has a septic system. What changes?",
+   "a": "A new bedroom brings a Title 5 review by the Board of Health. Rooms that are not bedrooms usually do not."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 310 CMR 15.000; state ADU law, effective 2025; Abington Building Department page, read 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,45 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "swampscott",
+ "meta": "Bathroom remodeling in Swampscott, MA: stacked baths in two- to four-family buildings, rented units, drains, a fan vented outdoors and waterproofing.",
+ "answer": "Swampscott bathrooms, in single houses and in the town's two- to four-family buildings where baths are often stacked floor over floor, are part of what Waterfront Construction rebuilds. What fails in a wet room is hidden: the drain, the membrane behind the tile, the duct that should carry steam outdoors. Fixture and tile choices are laid out in our [bath remodel overview](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "One bath above another",
+   "paragraphs": [
+    "About 23% of Swampscott's homes are in buildings of two to four units, and 24% of occupied homes are rented. In a two- or three-family the bathrooms are usually stacked, sharing a cast-iron or galvanized stack that runs from the basement to the roof. Opening the floor of the upper bath can mean working over a tenant's ceiling, and replacing a section of the stack affects every unit tied into it.",
+    "Before demolition, agree on how the unit below is protected, how long its water will be shut off and whether its ceiling may need to be opened to reach a leaking trap. If the building is a rental, the tenants need notice and a working toilet somewhere in the building each night. Put that sequence in the estimate.",
+    "Relocating any drain (toilet, shower, vanity) is plumbing-permit work for a plumber holding a Massachusetts license. Stacked units add a limit: a toilet move is constrained by where the joists run and whether the new drain can reach the stack with the right slope."
+   ]
+  },
+  {
+   "heading": "Small old baths: water, steam and power",
+   "paragraphs": [
+    "Older baths in this housing stock are often small, with a tub against an outside wall and a window in the shower. That window is a common source of rot: water runs down the glass, into the sill and the wall. If it stays, ask for a vinyl or fiberglass unit, a sill sloped into the tub and the wall around it waterproofed, or think about closing the opening.",
+    "Tile and grout shed water but let it through over time, so the shower walls and pan need an unbroken waterproof layer behind them, sheet or paint-on over cement board, tied into the drain body and lapped over the tub flange.",
+    "Duct the fan straight to the outside; dumped into an attic or soffit, that damp air frosts the underside of the roof deck in winter. Outlets in the room all need ground-fault protection. New tile on its own is permit-free, while shifting a wall calls for a building permit; office details are on the [Swampscott page](/service-areas/swampscott)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths we have photographed",
+  "text": "These photos gather several of our Massachusetts baths, with the towns left off: walk-in showers in tile, a pair of neo-angle glass enclosures, and a tub-shower with a hinged glass panel. We cannot say any is in Swampscott, and they do not show a stacked bath in a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Could the tub become a walk-in shower?",
+   "a": "In many baths, yes. The drain usually shifts and the floor must pitch toward it, so look at the joists under the tub before settling on a curbless entry."
+  },
+  {
+   "q": "Will the tenant downstairs be affected?",
+   "a": "Possibly, during drain work and when water is shut off. Plan those days with them in advance."
+  },
+  {
+   "q": "Do I need a permit to replace a vanity?",
+   "a": "A swap in place, with drain and supply lines left where they are, needs none; relocating the drain does."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003, B25024); MA plumbing and electrical codes.",
+ "derived": {}
+}

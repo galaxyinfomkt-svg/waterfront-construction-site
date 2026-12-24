@@ -1,0 +1,48 @@
+{
+ "service": "decks",
+ "town": "merrimack-nh",
+ "meta": "Decks in Merrimack, NH: footings below frost for 142 frost nights a year, ledger or freestanding frames, and filing the permit online through OpenGov.",
+ "answer": "A deck in Merrimack, NH starts below ground, where frost on about 142 nights a year can lift any footing set too shallow. Waterfront Construction plans the piers, the ledger and the stairs before choosing boards; framing options and decking materials are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "NOAA averages for 1991 to 2020 at the town center give roughly 142 nights below freezing in a typical year, anywhere from 124 to 159, with about 6 nights at or below zero. In damp soil, ice lenses form during those cold spells and push upward on anything set inside the frozen layer. A pier that stops short of it rises a little in some winters and not in others, so over time the frame goes out of level, the stair separates from its landing and rail posts work loose.",
+    "Depth is the answer: concrete piers or precast footings bearing on undisturbed soil below the frost depth the town requires, with each post held off the concrete by a galvanized base so end grain stays dry. Helical piles are an alternative where the ground is rocky or a machine cannot reach the yard. Ask the building division for its required depth rather than copying one from a neighbor's job."
+   ]
+  },
+  {
+   "heading": "Fastening to the house, or not",
+   "paragraphs": [
+    "A ledger bolted to the house is the usual way to carry the inner edge of a deck, and the joint where decks most often fail. It needs a solid rim joist, through-bolts or structural screws in the pattern the code lists, and flashing that laps under the siding and over the board so water cannot sit behind it. On a cantilevered floor or a wall with brick or stone veneer, a second beam on its own posts is simpler. Merrimack's 129 mobile homes are another case, since their perimeter is not built to carry a deck; a freestanding frame is the usual choice there.",
+    "Under snow, a deck is a flat roof. The joist size and spacing on the plan should be checked against the snow load the town uses as well as foot traffic, and a hot tub needs its own engineered beams and footings."
+   ]
+  },
+  {
+   "heading": "Filing and inspection",
+   "paragraphs": [
+    "Merrimack takes plans and permit applications online through its OpenGov portal and wants the permit issued before building starts. A deck application generally needs a plot plan with distances to the property lines and a framing drawing showing footing size, joist span and the ledger detail. Ask which stages the inspector wants to see; open footing holes before the pour are a common one. Office details are on our [Merrimack page](/service-areas/merrimack-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our deck in Salem, NH",
+  "text": "Our closest documented deck is 16 miles east in Salem, NH: a pressure-treated frame wrapped around an above-ground pool, gray decking edged with a picture-frame border, white rails and black balusters, and stairs from the house and from the yard. The photos show the finished surface and railings; the footings beneath it cannot be seen."
+ },
+ "faqs": [
+  {
+   "q": "Pressure-treated or composite boards?",
+   "a": "Treated pine costs less but needs cleaning and sealing. Composite costs more up front and needs no stain. In both cases the frame underneath is normally treated lumber."
+  },
+  {
+   "q": "How close to my property line can a deck go?",
+   "a": "Setbacks come from Merrimack's zoning ordinance. Check it, or ask the building division, before the plan is drawn."
+  },
+  {
+   "q": "Can the footings of my old deck be reused?",
+   "a": "Only if their depth, size and position can be confirmed for the new frame. If they cannot be verified, plan on new ones."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals 1991-2020; US Census ACS 2020-2024 (B25024); Merrimack building division pages, search-engine copy 2026-12-24."
+}

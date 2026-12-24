@@ -1,0 +1,45 @@
+{
+ "service": "decks",
+ "town": "peabody",
+ "meta": "Decks in Peabody, MA: a 50 psf snow load, 110 frost nights a year, footings, the ledger, wetland review and small city lots. Free written estimate.",
+ "answer": "A deck in Peabody has to carry the 50 pounds per square foot of ground snow the state code assigns the city and stand on footings that frost cannot lift. Waterfront Construction builds attached and freestanding decks here; board, railing and framing options are covered on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Snow above, frost below",
+   "paragraphs": [
+    "The 50 psf figure in the code is a design load on the ground. A deck under a roof edge can collect more than that when snow slides off the roof and piles along the house, so the framing plan should treat the strip nearest the wall as the heavy end. Joist size and spacing, beam spans and post sizes all come from that load, and a rebuild is the moment to check them rather than copying the old frame board for board.",
+    "Underneath, the ground freezes and thaws over and over. NOAA's 1991-2020 normals put Peabody at about 110 frost nights a year, with single years ranging from 81 to 127. Every one of those cycles tries to lift a shallow footing. Each footing has to bottom out beneath the frost depth set by the building official, bearing on native soil that was never dug, and the inspector sees the hole before it is poured. Ask the contractor how the holes are dug, who calls for the inspection and what happens if the digging hits ledge or fill.",
+    "At the house wall, the ledger board should be through-bolted or fixed with structural screws into the band joist, after the siding is cut away, with flashing lapped above it. A ledger nailed through siding into whatever is behind it is a reason to rebuild, not resurface. If the band joist cannot be reached or is in poor shape, a freestanding deck on its own beam and posts is the alternative, and it should be priced as one."
+   ]
+  },
+  {
+   "heading": "City lots, wet ground and the permit",
+   "paragraphs": [
+    "On a smaller city lot, a deck that reaches toward a side or rear line can run into zoning setbacks. Have the property line located before the layout is final; a survey stake costs less than cutting back a finished deck. On a two-family or a condominium, the stair landing and the area under the deck may be shared or limited common area, and the association or co-owner has to sign off.",
+    "A yard that lies inside 100 feet of a wetland, pond or stream bank may need a Conservation Commission filing ahead of construction, and that filing can easily outlast the carpentry. If the back of the yard is soggy or borders water, raise it at the first meeting.",
+    "An attached deck needs a building permit in Massachusetts. In Peabody the application goes through the city's OpenGov online portal; the Building Inspectors do not take walk-ins. Office details are on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built and photographed",
+  "text": "The deck we wrapped around an above-ground pool in Salem, New Hampshire, about 23 miles northwest and unrelated to the Salem next door, is photographed from bare treated joists to finished gray boards edged with a border course, white rails over black balusters, and two flights of steps, one off the house and one up from the lawn. It documents framing and finish; that job was permitted under New Hampshire's code, not Peabody's."
+ },
+ "faqs": [
+  {
+   "q": "Does a freestanding deck need a permit in Peabody?",
+   "a": "Ask the Building Inspectors whether a detached deck of your size and height needs one. Any deck fastened to the house does under state code."
+  },
+  {
+   "q": "Can new boards go on my old frame?",
+   "a": "Only after the ledger, the footings and the joists have been checked. Rot along the ledger or posts sitting on a slab at grade means the frame should be rebuilt first."
+  },
+  {
+   "q": "Composite or pressure-treated decking?",
+   "a": "Treated pine is the lower first cost and wants washing and a fresh sealer on a regular cycle; capped composite asks more at purchase and mostly a hose afterward. Ask for each priced on one estimate."
+  }
+ ],
+ "sources": "780 CMR, Table 301.2(2); NOAA RCC-ACIS, PRISM 1991-2020; 310 CMR 10.02; city Building Inspectors page, 2026-12-24.",
+ "derived": {}
+}

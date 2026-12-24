@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "windham-nh",
+ "meta": "Bathroom remodeling in Windham, NH: removing molded tub units from newer homes, waterproofing a tiled shower, venting the fan and moving drains.",
+ "answer": "Because most Windham, NH houses went up after 1990, a bathroom remodel here usually starts by removing the fiberglass or acrylic tub unit the builder set and replacing it with a waterproofed shower built to outlast it. Waterfront Construction explains the wider scope on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a molded unit",
+   "paragraphs": [
+    "Census decade counts place 58% of Windham's homes in 1990 or later, 15% of them from the 2010s. Baths of those years were commonly built around a one-piece or sectional tub-shower set straight against the studs. Removing one generally means cutting it into pieces and opening the drywall around it, which exposes the drain, the valve and the framing all at once.",
+    "That is when problems buried since construction get corrected: a valve without pressure-balance protection against scalding, a trap that drains slowly, or a wall with no blocking where grab bars might go someday. Adding blocking now costs little and saves opening the tile later."
+   ]
+  },
+  {
+   "heading": "Waterproofing a tiled shower",
+   "paragraphs": [
+    "Tile and grout shed water but do not stop it. Behind them a tiled shower needs a continuous membrane, either a sheet product lapped over cement board or a liquid rolled on to the thickness its maker specifies, tied into a pre-sloped floor and a drain designed to clamp or bond to it. Ask which system is proposed and whether the pan will be flood-tested before tile is set.",
+    "A curbless walk-in shower needs the floor slope to start below the bathroom floor. On joists, that can mean recessing or reframing part of the subfloor, which should be decided at the estimate, not after demolition."
+   ]
+  },
+  {
+   "heading": "Fans, drains and permits",
+   "paragraphs": [
+    "The exhaust fan has to discharge outdoors through a roof or wall cap, never into the attic, and where the duct crosses unheated space it should be insulated so condensation does not drip back into the ceiling. Bathroom receptacles need GFCI protection. Moving a toilet or shower drain brings in a New Hampshire licensed plumber and a plumbing permit, while retiling in place leaves the plumbing alone. Which permits the town wants is a question for the office on our [Windham page](/service-areas/windham-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our gallery",
+  "text": "Our bathroom gallery collects several Waterfront Construction remodels without naming their towns: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass in each. None of the photos is from Windham, and they show finished surfaces, not the membrane underneath."
+ },
+ "faqs": [
+  {
+   "q": "Can shower tile go straight onto drywall?",
+   "a": "No. A wet wall needs cement board or foam board with a waterproof membrane; paper-faced drywall breaks down behind grout."
+  },
+  {
+   "q": "Can a tub be swapped for a walk-in shower in the same spot?",
+   "a": "Often, since the drain is already in that corner. The plumber checks the drain line and the floor slope before the layout is fixed."
+  },
+  {
+   "q": "Is a humidity switch on the fan worth it?",
+   "a": "It runs the fan until moisture clears after a shower, which a plain wall switch rarely does. The duct still has to end outdoors."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034).",
+ "derived": {"58": "14+28+15+1"}
+}

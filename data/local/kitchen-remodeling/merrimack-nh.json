@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "merrimack-nh",
+ "meta": "Kitchen remodeling in Merrimack, NH: gas ranges where 36% of homes have utility gas, wiring in a 1985-era kitchen, layout changes and the order of trades.",
+ "answer": "A kitchen remodel in Merrimack, NH often means opening walls in a house about four decades old, built when kitchens were smaller and wired for fewer appliances. Waterfront Construction plans layout, trades and permits together; what a full kitchen job includes is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas lines and range hoods",
+   "paragraphs": [
+    "In the Census count, 3,939 Merrimack households, 36%, heat with utility gas, so on many streets a gas service already reaches the house and a range or cooktop can be fed from it. Moving that range, putting a gas cooktop in an island, or converting from electric means a new or extended gas line. Ask who will run it, what New Hampshire license that person holds, and who pulls the permit for it.",
+    "Burning gas indoors adds moisture and combustion byproducts to the room, so a ducted hood that vents outdoors is worth the effort of the duct run; a recirculating hood only filters grease. A large hood can pull enough air that the house needs a makeup air supply, so ask whether the model you like crosses that line."
+   ]
+  },
+  {
+   "heading": "Behind the cabinets of a 1985 kitchen",
+   "paragraphs": [
+    "Merrimack's median house was built in 1985. Kitchens of that period usually have fewer circuits than a current one draws on: a couple of countertop circuits, one for the range, and often a dishwasher and disposal sharing a line. A new plan with an induction range, a microwave drawer and a row of countertop appliances needs dedicated circuits, ground-fault and arc-fault protection where the code calls for it, and sometimes a larger panel. Have the electrician check panel capacity before the cabinet order is placed.",
+    "Moving a sink means new drain and vent routing. Over an unfinished basement the run is usually simple; over a slab or a finished ceiling it costs more. Opening the wall between kitchen and dining room is a frequent request. If that wall carries the floor or roof above, it needs a beam sized for the load and a building permit."
+   ]
+  },
+  {
+   "heading": "Sequence and the estimate",
+   "paragraphs": [
+    "A sensible order of work runs: design and field measurements, permits, demolition, rough plumbing, gas and electrical with their inspections, insulation and drywall, flooring, cabinets, a template for the counters, countertop installation, then backsplash, fixtures and final inspections. The estimate should break those stages out, list the allowances for cabinets, counters and fixtures separately, and say who orders what. Permit filing in town is described on our [Merrimack page](/service-areas/merrimack-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "The kitchen in our gallery is in Mansfield, MA, 59 miles south of Merrimack: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room only, not the wiring, plumbing or wall changes behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cabinets and change only the counters?",
+   "a": "Yes, if the boxes are sound and level. Stone tops are heavy, so the base cabinets must be well fastened and not sagging."
+  },
+  {
+   "q": "Do I have to move out during a kitchen remodel?",
+   "a": "Usually not. Set up a temporary kitchen in another room with the refrigerator, a microwave and access to a sink."
+  },
+  {
+   "q": "Gas or induction?",
+   "a": "Start with the service the house already has. Induction heats fast on an electrical circuit and needs no gas line or combustion venting."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040, B25035)."
+}

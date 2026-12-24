@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "raynham",
+ "meta": "Home additions in Raynham, MA: zoning and setbacks, Board of Health review for a new bedroom, the accessory dwelling rule and matching the house.",
+ "answer": "Waterfront Construction designs and builds additions on Raynham houses, from one room off the back to a second story or an accessory apartment. Three questions come ahead of any drawing: what zoning permits on the lot, what the septic system or sewer can carry, and whether wetland jurisdiction reaches the footprint. Foundations and framing are covered on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Setbacks before sketches",
+   "paragraphs": [
+    "Raynham's Building Commissioner enforces the zoning bylaw, so setbacks, lot coverage and height get checked at the desk that also issues the building permit. He decides as well whether a plan needs a special permit or variance from the appeals board, or site plan review from the Planning Board. Bring a certified plot plan to the first meeting. A footprint that crowds a side lot line by a few feet can turn a routine application into a public hearing with abutter notices, so draw it to the setbacks from the start."
+   ]
+  },
+  {
+   "heading": "Septic, sewer and wet ground",
+   "paragraphs": [
+    "On a private system, the plan goes to the Board of Health, and in Raynham the Board of Selectmen fills that role. Title 5 sizes septic capacity by bedroom count, so a project that adds one needs the Board's review and may need a larger system; a home office with a closet and a door can be counted as a bedroom. Houses tied into municipal sewer need a separate connection permit instead.",
+    "If the lot backs onto a wetland or a stream, the Conservation Commission reviews the footprint as well, and its review can run alongside the others. Excavation for a new foundation is exactly the kind of work it watches."
+   ]
+  },
+  {
+   "heading": "The accessory unit, and matching the old house",
+   "paragraphs": [
+    "Since February 2, 2025, state law has allowed one accessory dwelling unit by right on a single-family lot, capped at 900 square feet or half the principal home's floor area, whichever is smaller. Septic capacity and the building code still govern it.",
+    "The Census puts Raynham's median home value at $524,400, and an addition is a large share of that, so the drawings should show how the new rooflines, siding exposure, window head heights and trim line up with the existing house. Those details are what keep a new wing from reading as tacked on. Permit contacts for the town are on our [Raynham page](/service-areas/raynham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "A porch addition, start to frame",
+  "text": "In Needham, about 25 miles north, we recorded a covered front porch being added along a two-story colonial: digging beside the house, a new concrete foundation, then posts and rafters set against a Tyvek-wrapped wall. It is a porch rather than a heated room, and it says nothing about Raynham's septic rules or zoning."
+ },
+ "faqs": [
+  {
+   "q": "Should we add a second story or extend the footprint?",
+   "a": "Going up leaves the yard and leach field alone but needs the existing walls and foundation checked for the added load. Going out keeps more of the house usable while the shell goes up."
+  },
+  {
+   "q": "Can a garage become an accessory unit?",
+   "a": "It can, if the conversion stays within the size cap, meets the building code for a dwelling and follows any parking or design rules the town adopts within state limits."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "The permit needs construction drawings, and some framing or foundation work needs an engineer. The estimate should say whether design is included or handled by a separate designer."
+  }
+ ],
+ "sources": "Town of Raynham Permitting Guide (2015), read 2026-12-24; Title 5, 310 CMR 15.000; MA accessory dwelling law; Census ACS 2020-24 (B25077).",
+ "derived": {}
+}

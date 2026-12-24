@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "raynham",
+ "meta": "Bathroom remodeling in Raynham, MA: drains, a fan that vents outdoors, waterproofing behind tile and work in rented units. Free written estimate.",
+ "answer": "Raynham bathrooms, in owner-occupied houses and in rented units, are remodeled by Waterfront Construction from the subfloor up. The tile is what people notice; what keeps a bath sound is where the drains run, the waterproof layer under the tile and a fan whose duct really ends outdoors. Fixtures and tile choices sit on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the tile",
+   "paragraphs": [
+    "A tiled shower needs one unbroken waterproof skin: a sheet membrane or a brushed-on one over cement board, or a foam board system, run down into the pan and sealed at the drain. Plain drywall or greenboard behind shower tile wicks water into the studs. On the floor, an uncoupling mat over a stiff subfloor keeps grout from cracking as the joists flex. Ask for a flood test of the pan, with the water left standing overnight, before any tile goes on, and for the membrane to be named on the estimate.",
+    "The exhaust fan has to discharge through the roof or a wall cap, never into the attic, with insulated or smooth duct so condensation does not run back into the ceiling. Wiring it to a timer keeps it pulling moisture for a while after the water is off. Receptacles in the room are on GFCI protection, which the code requires for every one of them."
+   ]
+  },
+  {
+   "heading": "Moving fixtures",
+   "paragraphs": [
+    "Retiling where everything already sits is finish work, with no building permit. Relocating the toilet, the shower drain or the vanity means a Massachusetts plumber, licensed and pulling his own permit, and the floor joists decide how far a drain can travel: a toilet flange shifted across the joists can mean cutting and reinforcing framing. Pushing a wall out to gain a few inches takes a building permit as well."
+   ]
+  },
+  {
+   "heading": "Rented units",
+   "paragraphs": [
+    "About 22% of Raynham's occupied homes are rented, according to the Census survey. A bathroom remodel in a rental runs around the tenant: water shut-offs announced in advance, a working toilet every night where the unit has only one bath, and dust kept inside the room with plastic and a zipper door. In a pre-1978 building, tearing out painted walls and trim beyond the small state thresholds is done lead-safe, and a landlord should keep the paperwork. Who to call at Town Hall is listed on our [Raynham page](/service-areas/raynham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have photographed",
+  "text": "Several Massachusetts bath projects of ours, with their towns left unpublished, supply the photos: walk-in showers in tile, two corner showers behind neo-angle glass, and a tub with a single hinged glass panel, every one frameless. Only finished work appears; the membranes under the tile are out of sight, and Raynham is not among the locations."
+ },
+ "faqs": [
+  {
+   "q": "Should the only tub in the house go?",
+   "a": "Think about bathing small children, and about the next buyer, before removing it. A curbless shower in its place needs the floor framing recessed so the tile can slope to the drain."
+  },
+  {
+   "q": "Can a small hall bath get a bigger shower?",
+   "a": "Often, by combining the tub space with an adjoining linen closet. The drain location and the window position set the limits."
+  },
+  {
+   "q": "How big a fan does the room need?",
+   "a": "Size it to the room's volume and to the length of the duct run. An undersized fan on a long duct leaves the mirror fogged and the ceiling paint blistering."
+  }
+ ],
+ "sources": "Census ACS 2020-24, tenure table (B25003); Massachusetts plumbing code; lead rules, 454 CMR 22.00.",
+ "derived": {}
+}

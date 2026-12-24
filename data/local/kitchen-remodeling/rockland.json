@@ -1,0 +1,47 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "rockland",
+ "meta": "Kitchen remodeling in Rockland, MA: what 1950s to 1990s houses hide behind the cabinets, which changes need permits and which trades file them.",
+ "answer": "Waterfront Construction remodels kitchens in Rockland, around 39 miles east of our Northborough office. More than half of the town's homes went up between the 1950s and the 1990s, and the decade a kitchen was built tells you a lot about the wiring, plumbing and framing you will meet once the old cabinets come off. Our [kitchen remodeling page](/services/kitchen-remodeling) explains layouts, cabinets and counters in general.",
+ "sections": [
+  {
+   "heading": "Five decades of postwar kitchens",
+   "paragraphs": [
+    "The Census decade table for Rockland reads 14% of homes from the 1950s, 10% each from the 1960s and 1970s, 12% from the 1980s and 11% from the 1990s. Together that is 57% of the town built in a fifty-year stretch, with each decade leaving a different kitchen behind.",
+    "A 1950s kitchen is usually small and closed, often on a plaster or early drywall wall, with two-wire circuits that may have been added to over time and galvanized supply lines that narrow with rust. The 1960s and 1970s brought more cabinets and an appliance or two, but the counter circuits were rarely sized for a modern microwave, dishwasher and disposal running together. By the 1980s and 1990s the wiring is grounded and the plumbing is copper or early plastic, and the main question becomes what an earlier update left in place.",
+    "On any of these, the estimate should say what happens when a wall is opened: who decides whether old wiring is replaced, how that cost is priced, and whether the electrician has looked at the panel's spare capacity before the induction range or the new circuits are promised."
+   ]
+  },
+  {
+   "heading": "Which changes need a permit",
+   "paragraphs": [
+    "Replacing cabinets, counters, flooring and finishes is not permitted work under the Massachusetts building code. Taking out or moving a wall is, and a wall between a kitchen and a dining room in a ranch or cape often carries ceiling joists, so it needs a header or beam sized for that load before it can open.",
+    "Relocating the sink or the gas range requires a permit, filed by a plumber or gas fitter holding a Massachusetts license, and added circuits are permitted by a licensed electrician. Rockland files plumbing and gas through the licensed trade, not the homeowner, as described on our [Rockland page](/service-areas/rockland).",
+    "In a house built before 1978, demolition of painted walls, trim or cabinets counts as disturbing old paint, and above the state's room threshold the lead-safe rules set how it is contained."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen nearby",
+  "text": "The kitchen we have documented is in Mansfield, about 17 miles southwest of Rockland: painted white shaker doors, an island topped in dark stone with bold veining that wraps down one end to the floor, three clear glass pendants and gray tile on the wall. Only the completed room is pictured; there are no photos of open walls or rough plumbing and wiring."
+ },
+ "faqs": [
+  {
+   "q": "Can the wall between my kitchen and dining room come out?",
+   "a": "Often, with a beam sized for what the wall carries. Find out whether it is load-bearing before planning around an open layout, and expect a building permit."
+  },
+  {
+   "q": "Do I need new electrical service for a kitchen remodel?",
+   "a": "Not always. The electrician should check the panel's capacity against the new appliances and circuits before the design is final."
+  },
+  {
+   "q": "Does keeping the old layout save money?",
+   "a": "Leaving the sink, range and refrigerator where they are avoids most plumbing and gas permits and usually shrinks both the scope and the number of trades involved."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 780 CMR; 454 CMR 22.00.",
+ "derived": {
+  "57": "14+10+10+12+11"
+ }
+}

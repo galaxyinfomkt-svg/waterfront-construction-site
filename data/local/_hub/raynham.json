@@ -1,0 +1,59 @@
+{
+ "service": "_hub",
+ "town": "raynham",
+ "meta": "Home improvement in Raynham, MA: what Census and state records show about local houses, permits at Town Hall on South Main Street, and nearby work.",
+ "answer": "Waterfront Construction works on houses in Raynham, a Bristol County town 39 miles southeast of our base at 44 Bearfoot Road in Northborough. The ten services run from the outside of a house (cladding, windows, entry doors, decks, paint) to the inside (kitchens, baths, additions, layout changes, interior walls), and no Raynham project of ours has been published yet.",
+ "sections": [
+  {
+   "heading": "A town built mostly after 1970",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 survey counts 6,229 homes in Raynham, and the median one went up in 1986. Read by decade, the stock rises in two pushes: 16% from the 1970s and 19% from the 1990s, the largest single share, with the 2000s and 2010s adding 12% and 13%. Only 8% of homes predate 1940. For planning, that means a large part of town has reached the age when original windows, first-generation siding, pressure-treated decks and builder-grade kitchens come due within a few years of each other, and it pays to sequence them so exterior work is not torn open twice.",
+    "Owners occupy 78% of the homes, and 68% are single-family houses, 4,227 detached buildings in all. The rest of the mix is unusual for a town of this size: 1,249 homes sit in buildings of five or more units and 447 are mobile homes, against only 267 in two- to four-unit buildings. In a condominium or a manufactured-home community, the association's documents or the park's rules can govern exterior changes, so read them before anyone prices the job.",
+    "The median value the survey reports is $524,400. Against that figure, an addition or a gutted kitchen is a large investment, and a written scope that separates repairs from improvements lets the owner see what each dollar buys."
+   ]
+  },
+  {
+   "heading": "An older layer with no district",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 39 Raynham buildings, the oldest dated to 1700. The state records no local historic district and no National Register district in town. Outside a district created under M.G.L. c.40C, no commission reviews exterior materials or color, so an old farmhouse goes through the same permit path as a 2010s colonial."
+   ]
+  },
+  {
+   "heading": "Permits at Town Hall, and the water question",
+   "paragraphs": [
+    "The town's Permitting Guide, posted on its website, places the Building Department in Town Hall at 558 South Main Street, Raynham, MA 02767, phone (508) 824-2708. It names the Building Commissioner as the first call for any project: he enforces the zoning bylaw and the state building code, issues building, demolition and occupancy permits, and says whether a plan also needs site plan review from the Planning Board or relief from the Zoning Board of Appeals. When an application comes in, the department lists which other boards must sign it before the building permit is issued. A notice on the department's page says applications can now be filed online. The guide dates from 2015, so confirm the current steps with the office before a start date is set.",
+    "Water shapes many permits here. The Conservation Commission applies both the state Wetlands Protection Act and Raynham's own wetland bylaw, and its reach includes land within 100 feet of a vegetated wetland and within 200 feet of a perennial stream. The guide tells applicants to speak with the Commission whatever the size of the job, because a regulated edge is not always visible from the yard. Septic permits come from the Board of Health, a role the Board of Selectmen fills in Raynham."
+   ]
+  },
+  {
+   "heading": "What each service page covers",
+   "paragraphs": [
+    "Every Raynham page starts from the local fact that changes that trade. [Siding](/services/siding/raynham) looks at walls from the building boom and the yearly rainfall; [window replacement](/services/window-replacement/raynham) matches glass to oil, gas and propane heat; [decks](/services/decks/raynham) deals with frost nights and the Conservation Commission's reach. [Door installation](/services/door-installation/raynham) covers sills, cold days and condominium approval, and [exterior painting](/services/exterior-painting/raynham) the inventoried Greek Revival and Bungalow wood.",
+    "Inside the house, [kitchen remodeling](/services/kitchen-remodeling/raynham) sorts trades and permits, [bathroom remodeling](/services/bathroom-remodeling/raynham) treats drains, venting and rented units, [home additions](/services/home-additions/raynham) takes zoning and septic first, [home remodeling](/services/home-remodeling/raynham) handles walls, basements and small multi-family buildings, and [interior painting](/services/interior-painting/raynham) counts the lead rule room by room."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The nearest documented job",
+  "text": "Our closest published case study is a kitchen in Mansfield, about 10 miles northwest of Raynham. Its photos show the room after the work: white shaker cabinets, a dark veined island whose top folds down one end, three glass pendants above it and a gray tile backsplash. They do not show the walls opened, the trades at work or any Raynham house. See the [project record](/projects/kitchen-remodel-mansfield-ma)."
+ },
+ "faqs": [
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "[Taunton](/service-areas/taunton) is about 3 miles south. [Bridgewater](/service-areas/bridgewater), [Easton](/service-areas/easton) and [Norton](/service-areas/norton) are each about 6 miles off, Brockton and [Mansfield](/service-areas/mansfield) about 10, Attleboro 11 and Foxborough 12."
+  },
+  {
+   "q": "What helps at the first site visit?",
+   "a": "A copy of the plot plan or mortgage survey, where the septic tank and leach field sit if the house is not on sewer, and any condominium or park rules that apply. Those answer most of the permit questions before the estimate is written."
+  },
+  {
+   "q": "How do I reach the office, and is the company registered?",
+   "a": "Call (508) 816-2726, Monday to Saturday, 7am to 6pm. Waterfront Construction, Inc. holds Massachusetts Home Improvement Contractor registration #196540, which anyone can look up on the state's contractor search."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Town of Raynham Permitting Guide (2015), read 2026-12-24.",
+ "derived": {
+  "267": "126+141"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "abington",
+ "meta": "Interior painting in Abington, MA: rented and occupied homes, the lead threshold for each room in pre-1978 houses, and prep for plaster and drywall.",
+ "answer": "Inside Abington homes, Waterfront Construction handles the brushwork on plaster, drywall, ceilings and woodwork, in rented apartments as well as houses where the family keeps living while the crew moves through. With 63% of the town's housing older than 1980, what is already on those surfaces decides how much prep comes first. Products and the step-by-step are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals and lived-in rooms",
+   "paragraphs": [
+    "Renters occupy 27% of Abington's homes. Painting a rented unit means two parties: the owner, who signs and picks the colors, and the tenant, who has to clear furniture from the walls, keep pets out and be reachable for access. Put the room order and the daily hours in writing, so the unit is never left with every room open at once.",
+    "An owner-occupied house follows the same logic on a smaller scale. Taking a single room or a pair of rooms per stage, with the furniture pushed together under drop cloths, leaves the rest of the house in use. Ask what protection goes on floors and stair treads, which spaces will be off-limits on which days, and what the household should clear before the first morning."
+   ]
+  },
+  {
+   "heading": "The lead line, room by room",
+   "paragraphs": [
+    "Massachusetts lead-safe rules for paid work in pre-1978 homes are triggered inside by disturbing more than 6 square feet of painted surface in one room. Scraping a few window stools and a door casing can pass that number fast. Old trim, sashes and stair parts are where lead layers are most likely, more than flat walls repainted many times.",
+    "Past that threshold, plastic sheeting goes up, dust is caught where it is made, and the space is verified clean before anyone moves back in. The proposal should name the rooms that get this treatment and how that was decided, by testing or by treating older woodwork as if it carries lead."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and the coats that matter",
+   "paragraphs": [
+    "Plaster in older houses cracks along the lath and at the corners of doors and windows. A crack that has been taped and painted over before will usually come back unless it is opened up, glued back and refinished with mesh. Loose plaster that moves when pressed needs reattaching with plaster washers before any paint goes on.",
+    "Drywall from later decades brings its own issues: nail pops, seams that show under raking light, and glossy kitchen walls that need a deglosser or bonding primer. Water stains and smoke residue bleed through latex, so they get a stain-blocking primer first.",
+    "The usual order is overhead surfaces, then walls, then woodwork, and the sheen changes with the surface: dead flat overhead, a low luster such as eggshell on walls, and a harder semi-gloss on casings and doors that get handled. No building permit applies to painting; town contacts are listed on [the Abington page](/service-areas/abington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the family keep living in the house?",
+   "a": "Yes, with the work staged a room or two at a time. In an older house, any room under lead-safe setup stays sealed until its cleanup passes."
+  },
+  {
+   "q": "Who chooses colors in a rental?",
+   "a": "The owner who signs the contract. Tenants should get notice of the schedule and what to move."
+  },
+  {
+   "q": "My plaster is cracked. Does it need tearing out?",
+   "a": "Rarely. Loose plaster can usually be fastened back to the lath and the cracks rebuilt, which saves the trim around it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

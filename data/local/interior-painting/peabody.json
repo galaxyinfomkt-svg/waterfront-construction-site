@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "peabody",
+ "meta": "Interior painting in Peabody, MA: plaster in pre-1940 homes, the 6 sq ft lead threshold per room, rentals between tenants and lived-in houses.",
+ "answer": "More than a fifth of Peabody's homes were built before 1940, and their plaster walls and layered trim need more preparation than drywall in a newer house. Indoor repaints by Waterfront Construction cover rooms, stairwells, ceilings and woodwork anywhere in the city, and the order of work from patch to finish coat is set out on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, trim and old ceilings",
+   "paragraphs": [
+    "The Census places 22% of Peabody homes before 1940. Walls from that era are usually plaster on wood lath, and plaster tells you its condition if you look: hairline cracks are cosmetic, but a crack with one side raised, or a ceiling that gives when pressed, means the plaster has let go of the lath. Those spots need plaster washers or re-securing before any paint, or the patch will crack again within a season.",
+    "Ceilings in old houses were sometimes finished with calcimine, a chalky finish that modern paint cannot grip. Rub a damp cloth on the ceiling; if it comes away white, the calcimine needs washing away or locking down under a primer sold for that purpose. Woodwork of that age was finished in oil-based enamel. Roll water-based paint straight onto that gloss and it lifts in sheets; scuff-sand it and lay down an adhesion primer before the topcoat.",
+    "Ask the estimate to separate plaster repair from painting. Repair time varies more than anything else on an old-house job, and seeing it on its own line makes two bids easier to compare."
+   ]
+  },
+  {
+   "heading": "Lead paint, room by room",
+   "paragraphs": [
+    "The trigger in a pre-1978 home is small: once a job disturbs over 6 square feet of old paint inside any one room, the state's lead-safe work practices take over for that room. Sanding window stools, scraping a door casing and patching around a radiator can pass that in one room without anyone noticing. Past that point the doorway gets sealed in plastic, scraping is done wet, and the job is not over until a cleaning verification passes. The proposal should say which rooms are expected to cross the line and how each will be handled."
+   ]
+  },
+  {
+   "heading": "Lived-in homes and rentals",
+   "paragraphs": [
+    "With about 34% of Peabody's households renting, a good share of interior painting happens either between tenants or around them. Between tenants, the whole unit is open and the work can move fast, but the lead rules apply just the same, and a family moving in with a young child makes the cleanup check matter even more. When the family stays put, the crew should work through the house a room or a pair of rooms per stage, shifting and wrapping furniture as it goes, and the order should keep a bedroom and the kitchen usable each night.",
+    "Fresh paint needs time and air to cure. In winter, with windows shut, ask about low-odor coatings and how the rooms will be ventilated. The city's housing figures are on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to paint inside my Peabody home?",
+   "a": "No permit is involved; the state building code leaves painting out. The lead-safe practices described above are a separate obligation and still hold."
+  },
+  {
+   "q": "Can new paint go straight over old plaster cracks?",
+   "a": "Not if the cracks keep moving. Plaster that has come loose gets fastened back to the lath, then the crack is taped and skimmed, or it will show again through the new coat."
+  },
+  {
+   "q": "Why is my new paint peeling off the trim?",
+   "a": "A frequent cause is water-based paint applied over old oil enamel with no sanding and no adhesion primer. Scrape what is loose, sand, prime, then repaint."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "34": "100-66"
+ }
+}

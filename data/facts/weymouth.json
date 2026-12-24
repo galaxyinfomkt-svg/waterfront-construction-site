@@ -296,6 +296,14 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Town of Weymouth Department of Municipal Licenses and Inspections (Building), Town Hall, 75 Middle Street, 1st floor, East Weymouth, MA 02189, phone (781) 340-5004. The town says structural permit applications (new buildings, renovations, demolition) are brought to the Building Inspector during office hours; its FAQ lists walk-in hours of 7:30 to 9:00 am and 2:30 to 3:30 pm, Monday through Friday, and inspectors leave at 9:00 am for the day's inspections. Inspections are booked with the inspector by calling the office in the morning window. Work near wetlands is referred to the Conservation office on the third floor of Town Hall.",
+  "permitSource": "https://www.weymouth.ma.us/node/2071 ; https://www.weymouth.ma.us/node/3141 ; https://www.weymouth.ma.us/planning-community-development/faq/does-a-board-or-commission-need-to-review-my-project-what-permits ; search-engine copy read 2026-12-24; weymouth.ma.us refused a direct connection (ECONNREFUSED)",
+  "historicDistrictRule": "Weymouth Demolition Delay Ordinance: the Historical Commission compiles a list of historically significant buildings, which are automatically covered; before such a building is demolished the Commission holds a public hearing on whether the loss would harm the town's historical or architectural heritage, and can impose a delay while alternatives are studied. No local historic district under M.G.L. c.40C appears in the MHC inventory.",
+  "historicSource": "https://www.weymouth.ma.us/node/79323 ; https://ecode360.com/30090017 ; search-engine copy read 2026-12-24",
+  "notConfirmed": "whether any permit can be filed online (one third-party guide says in person only); length of the demolition delay; current walk-in hours (sources differ); whether exterior door replacement needs a permit; local wetlands ordinance beyond the state act; fees"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -306,6 +314,7 @@
   "7",
   "8",
   "9",
+  "00",
   "01",
   "03",
   "07",
@@ -323,6 +332,7 @@
   "30",
   "35",
   "37",
+  "40",
   "41",
   "43",
   "46",
@@ -332,6 +342,7 @@
   "67",
   "69",
   "71",
+  "75",
   "77",
   "79",
   "85",
@@ -342,10 +353,13 @@
   "132",
   "138",
   "180",
+  "340",
+  "360",
   "391",
   "670",
   "672",
   "780",
+  "781",
   "802",
   "1010",
   "1190",
@@ -357,9 +371,13 @@
   "2020",
   "2024",
   "2026",
+  "2071",
+  "3141",
+  "5004",
   "6197",
   "6874",
   "8733",
+  "02189",
   "11730",
   "14835",
   "25003",
@@ -370,6 +388,8 @@
   "25759",
   "26733",
   "301.2",
-  "552100"
+  "79323",
+  "552100",
+  "30090017"
  ]
 }

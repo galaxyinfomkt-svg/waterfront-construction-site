@@ -1,0 +1,53 @@
+{
+ "service": "_hub",
+ "town": "merrimack-nh",
+ "meta": "Merrimack, NH housing in figures: 11,145 homes, a 1985 median build year, 142 frost nights, and building permits filed online through OpenGov.",
+ "answer": "Merrimack, NH sits about 38 miles north of our Northborough shop, and Waterfront Construction takes siding, window, door, deck, painting and remodeling work there. Most of its houses date from the 1970s through the 1990s, and building permits go through a division of the town's Fire and Rescue Department. The figures and filing steps below are the ones that shape an estimate here.",
+ "sections": [
+  {
+   "heading": "A town built mostly in one generation",
+   "paragraphs": [
+    "The Census Bureau's American Community Survey for 2020-2024 counts 11,145 homes in Merrimack, with a median construction year of 1985. The 1980s alone produced 35% of the housing standing today, more than any other decade. The 1970s added 17% and the 1990s 16%, so those three decades hold 68% of the town. Earlier building is thin: 4% predates 1940, the 1940s and 1950s add 2% each, and the 1960s 9%. After the turn of the century the pace fell to 8% for the 2000s, 5% for the 2010s and 2% so far in the 2020s.",
+    "For a contractor, that profile describes a house roughly four decades old. It has reached the age where original windows, exterior trim, roof-edge flashing and first-generation vinyl or hardboard cladding come due, yet its walls were usually sheathed in plywood or OSB panels rather than boards. The trouble on such a house is less often rotten old timber and more often moisture trapped behind products that were new to the market when it was framed. Each trade page explains what that means for its own job.",
+    "Detached single-family houses number 7,421. Attached townhouse-style units add 1,931, buildings of five or more apartments hold 1,425 homes, two-family and three-to-four-unit buildings hold 229 between them, and 129 households live in mobile homes. Owners occupy 89% of homes and report a median value of $458,600, a level at which a written scope listing materials, quantities and the order of work is a fair thing to expect from any bidder."
+   ]
+  },
+  {
+   "heading": "Weather at 156 feet",
+   "paragraphs": [
+    "The town center stands about 156 feet above sea level. NOAA's regional climate center, using 1991-2020 averages for that spot, puts frost on roughly 142 nights in a typical year and records about 46 inches of precipitation once snow is melted into water. Footings answer to the first figure; flashing, caulk and paint answer to the second. The deck and exterior painting pages for Merrimack take each one further."
+   ]
+  },
+  {
+   "heading": "Permits: the Fire and Rescue building division",
+   "paragraphs": [
+    "Building permits in Merrimack are handled by the Building Code Enforcement & Inspectional Services Division, which sits inside the Merrimack Fire and Rescue Department at 432 DW Highway. Plans and applications are submitted online through the town's OpenGov portal, and the town asks that each required permit be issued before construction starts. Inspections are requested by email, ahead of the visit, during weekday office hours. We took these details from a search-engine copy of the town's pages on December 24, 2026, because the site refused a direct connection; the office phone and the fee schedule stayed unconfirmed.",
+    "The pages we could read do not post a list of work exempt from permits, so for siding, window or door replacement, ask the division before assuming either way. New Hampshire law and Merrimack's own ordinances govern the work; the Massachusetts rules quoted on our home-state town pages have no force here. One federal rule does carry over: on paid work in houses built before 1978, the EPA's Renovation, Repair and Painting rule controls how painted surfaces are disturbed and cleaned up."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The closest job in our gallery",
+  "text": "We have not yet published a Merrimack job. The nearest one is roughly 16 miles east in Salem, NH, where a pressure-treated frame carries a deck around an above-ground pool, finished with gray boards inside a picture-frame border, white rails over black balusters, and one stair from the house plus another from the yard. It is evidence of deck work and nothing else. Siding, additions, kitchens and baths appear on Massachusetts jobs in [our projects](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "Litchfield is about 2 miles southeast. Bedford, Amherst and Londonderry are each about 6 miles away, Nashua and Hudson about 7 to the south, Derry 8 to the east and Manchester 9 to the north."
+  },
+  {
+   "q": "Where do I apply for a building permit in Merrimack?",
+   "a": "Online, through the OpenGov portal the building division points to. The division belongs to the Fire and Rescue Department on DW Highway."
+  },
+  {
+   "q": "Does the federal lead rule apply to a 1980s house?",
+   "a": "No. The EPA rule covers homes built before 1978. For an older house, a test kit or a lead inspection settles whether the paint contains lead."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024, B25003); NOAA RCC-ACIS normals 1991-2020; Merrimack building division pages, search-engine copy 2026-12-24.",
+ "derived": {
+  "68": "35+17+16",
+  "229": "79+150"
+ }
+}

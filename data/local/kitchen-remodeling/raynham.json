@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "raynham",
+ "meta": "Kitchen remodeling in Raynham, MA: layout, the trades and permits each scope brings, propane ranges and what to plan for behind cabinets. Free estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Raynham, from new cabinets and counters in the same footprint to a reworked layout with moved plumbing and gas. The scope decides which permits and licensed trades are involved. Cabinets, counters and the order of work are explained on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Three levels of scope",
+   "paragraphs": [
+    "Replacing cabinet boxes, counters and finishes where they already stand is the simplest kitchen and needs no building permit. Moving the sink, adding an island with a prep sink or relocating the range brings in a Massachusetts-licensed plumber or gas fitter, who files that permit. New circuits for an induction cooktop, a wall oven or under-cabinet lighting belong to a licensed electrician under his own permit.",
+    "Opening the wall between kitchen and dining room is structural work and goes through the building permit, with a header or beam sized for whatever sits above it. Settle the layout before ordering cabinets: the work triangle between sink, range and refrigerator, the swing of the dishwasher door against the island, and at least one stretch of counter beside the cooktop for setting down a hot pan."
+   ]
+  },
+  {
+   "heading": "Cooking on propane",
+   "paragraphs": [
+    "The Census survey finds 713 Raynham homes, 12% of those occupied, heated with bottled gas. Where a tank already serves the house, a gas range is possible without a utility main, but it must be set up for propane with the conversion parts its maker supplies, and the gas fitter has to size the line for every appliance the tank feeds. Moving the range across the room means a new run through the floor framing, easiest to plan while the floor is open.",
+    "A big range hood can draw enough air to need makeup air under the code. Ask how the hood will be ducted, where it exits the house and whether the duct runs straight or through elbows, which cut its pull."
+   ]
+  },
+  {
+   "heading": "What the walls may hide",
+   "paragraphs": [
+    "Before demolition day, ask what happens if the wall behind the sink shows old leaks, the drain is undersized or the outlets share a circuit with other rooms. The estimate should carry an allowance or unit price for each, so a discovery does not stall the job. If the assessor's record dates the house before 1978, painted walls and trim come out lead-safe. Permit filing in town is covered on our [Raynham page](/service-areas/raynham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen nearby",
+  "text": "Ten miles northwest, in Mansfield, is our photographed kitchen: white shaker cabinets around a dark veined island with a waterfall end, three glass pendants and gray tile behind the counters. The photos show the room complete; they do not document the demolition, rough plumbing or wiring."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep cooking during the work?",
+   "a": "Set up a temporary station before demolition: the refrigerator, a microwave and a utility sink in another room cover most meals."
+  },
+  {
+   "q": "When are stone counters measured?",
+   "a": "After the base cabinets are set, level and fastened. The fabricator templates from the installed boxes and cuts from that template."
+  },
+  {
+   "q": "Is an island always possible?",
+   "a": "It needs clear aisle space on every working side. In a narrow room, a peninsula off the end of a run often fits where an island crowds the walkway."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); 780 CMR; MA plumbing, gas and electrical licensing.",
+ "derived": {}
+}

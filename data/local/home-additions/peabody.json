@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "peabody",
+ "meta": "Home additions in Peabody, MA: setbacks on city lots, sewer or septic, the state's by-right accessory unit, drifting roof snow, matching the old house.",
+ "answer": "Roughly half of Peabody's housing is single-family, and it is on those lots that extra rooms or a separate in-law unit usually get built. Waterfront Construction takes on additions in the city, from one bump-out room to a full second floor, and the stages from sketch to framing are laid out on our [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning draws the outline first",
+   "paragraphs": [
+    "The Census puts 51% of Peabody's homes in the single-family category. Before anyone sketches a room, find the plot plan from the purchase or the assessor and draw the zoning limits onto it: how close the building may come to the street and each property line, how much of the lot may be covered, and how tall it may rise. Whatever space remains inside those lines is the real design area. A plan that needs a variance goes before the zoning board, and that hearing can push the start well back, so staying inside the limits is usually the quicker path.",
+    "State law changed the picture for small second homes. From February 2, 2025, a single-family zone must permit one accessory dwelling unit without a special permit, capped at 900 square feet, or at half the main house's floor area when that figure is lower. An apartment over the garage or a cottage behind the house is now allowed as of right, though it still goes through a building permit, still has to respect setbacks, and may face reasonable site conditions from the city. Ask Peabody's planning staff how they read the rule before drawings are final."
+   ]
+  },
+  {
+   "heading": "Where the wastewater goes, and what lands on the roof",
+   "paragraphs": [
+    "Confirm at the start whether the property drains to city sewer or to its own septic system. A sewered house adding a bathroom needs a licensed plumber's permit and a connection to the existing building drain. A house on septic that gains a bedroom triggers a Title 5 review by the health board, since the leach field was sized by bedroom count, and an undersized system can end the plan or add a system upgrade to it.",
+    "Peabody's code figure for snow on a flat roof is 30 pounds per square foot. A shallow-pitched addition roof butting into a taller house wall catches drift as wind scours the upper roof, so the framing at that junction should be designed for the extra depth of snow, above the base number. The joint itself, where new roof meets old siding, needs step flashing woven with each shingle course and a cricket or valley that turns water away from the wall."
+   ]
+  },
+  {
+   "heading": "Fitting it to the house that is already there",
+   "paragraphs": [
+    "Additions that look original copy the main house's roof slope, eave line, window shape and siding exposure. Older houses settle, and their floors drift out of level; the new floor should still meet the old one without a lip at the doorway, which is something to decide on paper before the first joist is set. Bring photos of every side of the house to the first visit. Permit filing in the city is covered on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing footage from Lynnfield",
+  "text": "About 6 miles west of Peabody, our Lynnfield winter videos follow an addition while it was framed: green ZIP panels on the new upper walls over the existing gray siding below, rafters going up and red roof decking being laid. What they show is the shell under construction; the permit file and the finished rooms are not in the footage."
+ },
+ "faqs": [
+  {
+   "q": "Is a building permit required for an addition in Peabody?",
+   "a": "Always. The addition also has to fit the city's setbacks, and plumbing, gas and electrical work each get their own permit from the trade doing it."
+  },
+  {
+   "q": "Can I put a small apartment behind my house?",
+   "a": "In a single-family zone, state law now lets you add one accessory unit of up to 900 square feet without a special permit. The building permit and setbacks still apply."
+  },
+  {
+   "q": "Going up or going out: which is simpler?",
+   "a": "Building up keeps the yard and sidesteps setback limits, but the walls and footings below must carry another floor. Have an engineer check that before paying for design."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); 780 CMR, Table 301.2(2); 310 CMR 15.000; MA accessory dwelling unit law.",
+ "derived": {}
+}

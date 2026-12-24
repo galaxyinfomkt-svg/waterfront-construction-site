@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "rockland",
+ "meta": "Interior painting in Rockland, MA: lead-safe prep room by room in pre-1978 homes, plaster repair, and painting rentals and occupied homes. Free estimate.",
+ "answer": "Waterfront Construction handles interior repainting in Rockland homes, about 39 miles east of Northborough. Nearly half the town's housing predates 1960 and almost a quarter is rented, so interior work here often means old plaster, lead-safe prep in each room and painting around people who still live in the house. What an interior job covers is set out on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals and occupied rooms",
+   "paragraphs": [
+    "Renters occupy 24% of Rockland's occupied homes, according to the Census. For a landlord, repainting a unit usually happens between leases, and the gap is short; the scope should say which units, which rooms and what condition the walls must reach, so turnover work is priced the same each time. Sheen matters more in a rental than people expect: a low-luster wall finish and a harder, shinier trim enamel wash without leaving polished spots.",
+    "When the rooms are lived in, the plan has to push furniture away from the walls and cover it, work through a limited number of rooms at once, and keep a bathroom and the kitchen usable. Ask how many rooms will be open at once and how long each room stays out of use."
+   ]
+  },
+  {
+   "heading": "Lead paint, counted room by room",
+   "paragraphs": [
+    "Some 48% of Rockland homes were built before 1960, and their trim, doors and window parts have usually been repainted many times over the original coats. For any home older than 1978, the state lead-safe rules start once paid work disturbs more than 6 square feet of paint inside a single room. Six square feet is small: scraping a window stool, a run of baseboard and a door edge can pass it.",
+    "On the job that means plastic laid down and taped across doorways, misting and hand tools in place of power sanding, a HEPA vacuum, and a wipe test or visual check before anyone moves back in. Children and pregnant residents should stay out of the work area until that cleanup is done. Ask the painter to show which rooms will be treated under the lead rules and why."
+   ]
+  },
+  {
+   "heading": "Plaster, ceilings and the order of work",
+   "paragraphs": [
+    "Plaster walls in older houses crack along lath lines and around door heads, and loose plaster keys show as bulges. Those need to be screwed back with small perforated discs, or skimmed over fiberglass mesh, before paint goes on; caulk alone lets the cracks return. Ceilings come first, then walls, then trim and doors, with a primer on any repair so the patch keeps the same sheen as the wall around it.",
+    "The state building code asks for no permit to paint indoors. For permits on other work in the same house, the town office is listed on our [Rockland page](/service-areas/rockland)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live at home during the job?",
+   "a": "Yes, if the work moves through the house in stages and each finished room is cleaned before you use it again, which matters most in a pre-1978 house."
+  },
+  {
+   "q": "What finish holds up in a rental unit?",
+   "a": "A low-luster finish on walls and a harder enamel on trim and doors. Both wipe clean between tenants without shiny patches."
+  },
+  {
+   "q": "Do cracked plaster walls need replacing?",
+   "a": "Rarely. Loose areas can be reattached and skimmed; replacing plaster with drywall is a bigger job that also disturbs more old paint."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00.",
+ "derived": {}
+}

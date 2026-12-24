@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "rockland",
+ "meta": "Exterior painting in Rockland, MA: Greek Revival and Victorian trim, lead-safe prep on pre-1978 wood, no color review, a short season. Free estimate.",
+ "answer": "Waterfront Construction scrapes, primes and repaints house exteriors in Rockland, a 39-mile drive east of our Northborough office. The town's older houses are mostly nineteenth-century wood frames with layered paint, so the work is mainly preparation under lead-safe rules, followed by two coats in the right weather. A full exterior job is broken down step by step on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Rockland's older houses, by style",
+   "paragraphs": [
+    "The state's inventory of historic buildings, kept by the Massachusetts Historical Commission, holds 308 Rockland entries. It dates 246 of them to the nineteenth century and 20 to the eighteenth; the earliest year recorded is 1745. Greek Revival is the style named most often, 91 times, ahead of Queen Anne at 33, Italianate at 29 and Federal at 24.",
+    "Each of those styles paints differently. On a Greek Revival front the big flat pieces, pilaster corner trim, the broad board below the cornice and the triangle of the gable, show every patch of failing paint to anyone passing. Queen Anne and Italianate houses add carved brackets, lathe-turned porch columns, spindlework and bands of fancy-cut shingles, which multiply the edges to scrape and the hours to brush. An estimate that prices the body by the square foot and the trim by the piece or the hour tells you where the money goes.",
+    "Lower Union Street and the Holy Family church complex are on the National Register, yet no local district exists in Rockland under the state historic districts act, so color choice is yours. Matching the period palette is a preference, not an approval."
+   ]
+  },
+  {
+   "heading": "Old paint, lead and preparation",
+   "paragraphs": [
+    "By the Census, 68% of Rockland's homes were built before 1980, nearly all of them before the 1978 lead paint cutoff. On those, a paid job that scrapes, sands or strips over 20 square feet of outside paint brings in the state lead-safe work rules. Expect ground covering, containment on windy days, misting instead of dry sanding, and a cleanup check at the end; ask the painter to describe each.",
+    "Good prep matters more than the brand of topcoat. Loose paint comes off to a sound edge, bare wood gets an oil or bonding primer, open joints are caulked, and soft sills or rotted trim are replaced before painting rather than filled over. Where many layers are lifting across a whole wall, the honest conversation is about stripping that wall instead of chasing failures every few years."
+   ]
+  },
+  {
+   "heading": "A season shaped by the cold",
+   "paragraphs": [
+    "Rockland averages 117 nights at or below freezing. Most exterior paints want the air and the surface above a minimum temperature during application and for hours afterward, so late fall work has to finish early in the day before dew sets in. Repainting is outside the state building code's permit list; town details for any other work are on our [Rockland page](/service-areas/rockland)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint my Union Street house any color?",
+   "a": "Yes. The Lower Union Street listing is a National Register district, and no Rockland commission reviews paint colors on private homes."
+  },
+  {
+   "q": "My house dates from the nineteenth century. Should I test for lead?",
+   "a": "A test by a lead inspector tells you where it is, but on a house that old the safe plan is to treat every painted surface as leaded. The state work rules apply either way."
+  },
+  {
+   "q": "Is one coat enough over an existing color?",
+   "a": "Rarely on weathered siding and trim. Primer on bare spots and two finish coats give a film thick enough to last."
+  }
+ ],
+ "sources": "Historic inventory: MHC MACRIS (MassGIS). Census ACS 2020-24 (B25034); NOAA 1991-2020 normals; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "swampscott",
+ "meta": "Exterior painting in Swampscott, MA: prep on Colonial Revival and Craftsman trim, the 20 sq ft lead threshold, and color questions in a historic district.",
+ "answer": "Exterior wood and trim on Swampscott houses, a good number of them on the state's historic inventory, is the surface Waterfront Construction paints. On houses like these the job is mostly preparation: judging which old coating is still sound, taking off what is not, and following the rule that governs that removal. Coatings and our process are in the [exterior paint overview](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the inventory says about the trim",
+   "paragraphs": [
+    "In the state historic inventory for Swampscott, 462 buildings are recorded as Colonial Revival, 100 as Bungalows and 86 as Craftsman. Another 446 are dated to the 1800s. Each style puts the paint on different wood. Colonial Revival houses carry wide corner boards, cornices with dentils, fluted pilasters at the door and many-light sash. Bungalows and Craftsman houses have exposed rafter tails, deep brackets and tapered porch columns, a lot of end grain that faces the weather.",
+    "That detail takes most of the hours. Ask the estimate to separate body, trim, sash and porch, and to say how each is prepared: wash, scrape, spot-prime bare wood, fill or replace rotted pieces, caulk only the joints meant to be closed. A price that is mostly body square footage on a house with this much trim is missing the work.",
+    "The inventory also files 45 buildings as altered beyond recognition, meaning later changes have hidden the original style. On those houses the paint is often limited to trim, doors and window casing."
+   ]
+  },
+  {
+   "heading": "Old paint, lead and moisture",
+   "paragraphs": [
+    "For a pre-1978 house, paid prep that disturbs over 20 square feet of exterior paint is lead-safe work under 454 CMR 22.00. On a full repaint of an older house that threshold is reached on the first day of scraping. The rules shape the prep: ground cover and containment, wet scraping, HEPA-filtered sanders instead of open sanding, and no burning or power washing that blasts chips into the yard.",
+    "Peeling that keeps coming back usually has a moisture cause. With roughly 48 inches of rain and melted snow each year, look at what is behind the failing area: a missing drip cap, a bathroom with no vent, a gutter spilling on a corner board. Paint applied over that cause fails again."
+   ]
+  },
+  {
+   "heading": "Color inside a historic district",
+   "paragraphs": [
+    "The state building code asks no permit for paint. A local historic district is different: exterior changes seen from the street go to its commission, and whether color is part of that review varies from one commission to the next. We could not confirm from the town's pages whether Swampscott's Historic District Commission reviews color in the Olmsted districts, so ask the commission before choosing. The districts are listed on the [Swampscott page](/service-areas/swampscott)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the house be painted without stripping it to bare wood?",
+   "a": "Usually only loose and failing paint is removed, with the edges feathered and bare wood primed. Full stripping is for areas where the paint has failed down to the wood across the surface."
+  },
+  {
+   "q": "What weather does exterior paint need?",
+   "a": "Dry wood, and air and siding temperatures that hold above the label minimum until the coat cures. The product sheet gives the numbers."
+  },
+  {
+   "q": "Is lead testing needed before an estimate?",
+   "a": "On a pre-1978 house it is fair to assume lead is present unless a test shows otherwise, and the estimate should price the work that way."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; M.G.L. c.40C; NOAA RCC-ACIS 1991-2020.",
+ "derived": {}
+}

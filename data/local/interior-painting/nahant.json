@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "nahant",
+ "meta": "Interior painting in Nahant, MA: plaster repair, the 6 sq ft lead threshold per room, and painting rented units or occupied homes. Free written estimate.",
+ "answer": "Waterfront Construction handles interior repainting in Nahant: plaster walls, ceilings, doors and trim. Since 21% of occupied homes are rented and most of the housing went up before the 1978 lead paint ban, two questions shape each job: who will be living in the rooms during the work, and how much old paint the prep will disturb. Coatings and finish choices are discussed on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old plaster, old paint",
+   "paragraphs": [
+    "Plaster over wood lath, typical of houses from before the 1950s, splits in lines that follow the lath and opens at door corners as the frame shifts. Fine cracks take a skim of compound. Wider ones, or plaster that rings hollow when tapped, need the loose section screwed back to the lath with washers or cut out and filled. Paint over loose plaster only hides it until the next heating season.",
+    "Trim in an older house may carry many coats, the lowest often oil-based. New latex over glossy oil peels unless the surface is cleaned, scuffed and primed with a bonding primer. Doors and windows that stick from paint buildup can be eased at the stops at the same time.",
+    "Ceilings deserve their own line: an old leak stain bleeds through ordinary paint unless it is sealed with a shellac or oil primer first, and a sagging ceiling should be fastened or overlaid before any finish goes on."
+   ]
+  },
+  {
+   "heading": "Lead in a room",
+   "paragraphs": [
+    "Massachusetts applies its lead-safe rules to paid work in a pre-1978 home once more than 6 square feet of paint in any one room will be disturbed. Scraping a window stool, sanding a door edge or opening cracked plaster crosses that line fast. Plan for the room sealed in plastic, floors covered, HEPA collection on any tool that makes dust, and cleaning plus a verification check before anyone moves back in, above all where children live."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "Of the 1,589 occupied homes in the Census count, about one in five is rented. Painting while a tenant lives there means written notice, a room schedule, furniture moved and covered, and a plan for pets and children. Working between tenants avoids most of that, but turnover dates are fixed, so the sequence has to be confirmed in writing.",
+    "In an owner-occupied home, room-by-room sequencing lets the household keep using the house. Low-odor, low-VOC paint helps in bedrooms that will be slept in the same night. Painting needs no building permit; other town details are on our [Nahant page](/service-areas/nahant)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen works on walls?",
+   "a": "Eggshell or satin wipes clean more easily than flat and still hides small flaws. Semi-gloss is the usual pick for trim and doors."
+  },
+  {
+   "q": "Can wallpaper be painted over?",
+   "a": "It can, but seams and loose spots show through and the paper may lift. Removing it and skim-coating the wall gives a better result."
+  },
+  {
+   "q": "Do landlords need to do anything special?",
+   "a": "In a pre-1978 rental, a landlord has lead obligations under state law beyond the work practices. Ask the state lead program what applies to your unit."
+  }
+ ],
+ "sources": "Census ACS (B25003, B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

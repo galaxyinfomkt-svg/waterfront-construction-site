@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "merrimack-nh",
+ "meta": "Home remodeling in Merrimack, NH: taking out walls safely, finishing basements with escape openings, and work inside condo and apartment units.",
+ "answer": "A layout remodel in Merrimack, NH usually involves a wall that comes down, a basement that becomes living space, or a unit inside a larger building. Waterfront Construction separates structure from finish before pricing; the remodeling process is explained on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Removing a wall",
+   "paragraphs": [
+    "Every wall slated for demolition should be traced first. A partition that runs across the floor joists above, sits under a ridge, or has a doubled top plate with posts at its ends is probably load-bearing. Removing it calls for a beam, posts that carry its weight to solid bearing below, and a building permit. Ducts, plumbing vents and wiring inside the wall need new routes, and a flush beam hidden in the ceiling costs more than one that drops below it.",
+    "The quote should name who calculates the beam, describe the temporary shoring that holds up the floor while the wall is gone, and who patches the ceiling and floor where the wall stood. A strip of flooring that does not match is a common surprise when nobody planned for it."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A basement turned into living space has three problems to solve: water, headroom and a way out. Check for seepage, white mineral deposits on the concrete and the history of the sump before anything else, and line the concrete with rigid foam board, since fiberglass held against a cold, damp wall grows mold. Measure the clear height under ducts and beams. Any sleeping room below grade must have an emergency escape and rescue opening, a window or door big enough for a person to climb out, with a well outside if it sits below grade, as the residential code requires (IRC R310).",
+    "In houses from the late 1970s through the 1990s, open the ceiling with an eye out for gray polybutylene supply pipe, which was used for a period and has a record of failing at its fittings. A finished ceiling is the cheapest moment to replace it."
+   ]
+  },
+  {
+   "heading": "Units inside larger buildings",
+   "paragraphs": [
+    "In Merrimack, 1,425 homes sit in apartment or condo buildings with at least five units, and 229 more are in two- to four-family buildings. Remodeling inside one means the structure, the fire separation between units and often the plumbing risers are shared. Changes to party walls, sprinkler heads or fire-rated ceilings need the association's approval as well as the town's permit. Associations also set work hours, hallway protection and where a dumpster may sit; get those terms in writing before the schedule is fixed. Permit filing in town is covered on our [Merrimack page](/service-areas/merrimack-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remodel one room at a time?",
+   "a": "Yes. Order the work so anything inside the walls, such as new wiring or pipe, is done before finished rooms are closed up."
+  },
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at the joists from the basement or attic and what sits above the wall. When in doubt, have an engineer or an experienced framer confirm it before demolition."
+  },
+  {
+   "q": "Is a permit required to turn a Merrimack basement into rooms?",
+   "a": "Generally yes once rooms, wiring or plumbing are added. Ask the town's building division before framing starts."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024); International Residential Code R310.",
+ "derived": {
+  "229": "79+150"
+ }
+}

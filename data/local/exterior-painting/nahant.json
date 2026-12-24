@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "nahant",
+ "meta": "Exterior painting in Nahant, MA: prep for 1800s woodwork, lead-safe scraping past 20 sq ft, and what National Register listing does and does not require.",
+ "answer": "Waterfront Construction prices exterior repainting in Nahant, where the state historic inventory dates 122 recorded buildings to the 1800s and the oldest to 1775. On wood that old, the coating is only as good as the prep under it, and in a pre-1978 house that prep falls under lead-safe rules once it passes a set size. Paint systems and the steps of a repaint are described on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the inventory says about the trim",
+   "paragraphs": [
+    "Of the 193 buildings the Massachusetts Historical Commission has inventoried in town, 1 is dated before 1800, 122 to the nineteenth century and 68 to the first half of the twentieth century. The styles recorded most often are Colonial Revival with 42 entries, Craftsman with 26, Greek Revival with 16 and Queen Anne with 14.",
+    "Each style asks something different of a painter. Greek Revival houses carry wide flat corner boards, a deep frieze and pilasters where peeling starts at the joints. Queen Anne work has turned porch posts, brackets and spindles with dozens of edges to scrape and prime by hand. Colonial Revival tends toward simpler clapboard but long runs of crown and dentil molding at the eaves. Craftsman houses often mix shingle with exposed rafter tails, which take weather on their cut ends. The estimate should count these details, since an hour on a bracket is not an hour on a flat wall."
+   ]
+  },
+  {
+   "heading": "Prep comes first",
+   "paragraphs": [
+    "Paint fails on old wood for a few repeating reasons: moisture behind it, too many layers built up until they crack, and new coats laid over chalk, mildew or bare grain without a primer. A sound job washes the surface, scrapes to a firm edge, feathers the edges, spot-primes bare wood with a product suited to it, then caulks only the joints that should be sealed, leaving laps on clapboard open so the wall can dry.",
+    "Soft sills, rotted trim ends and split clapboards are repaired or replaced before priming. Ask how each repair will be priced, by the piece or by the hour, so the number does not drift.",
+    "Once outside prep on a pre-1978 house will disturb over 20 square feet of old paint, the Massachusetts lead-safe rules take over. That brings sheeting on the ground, a contained work zone, wet scraping or shrouded sanders tied to a HEPA vacuum, a ban on torches and heat guns run hot, and a cleanup inspection before the crew leaves each day."
+   ]
+  },
+  {
+   "heading": "Color and historic listing",
+   "paragraphs": [
+    "On file for Nahant are three National Register districts, Greenlawn Cemetery, the Nahant Beach Boulevard and the Nahant Civic Historic District, while the state record lists no local district created under M.G.L. c.40C. A National Register listing does not, by itself, put private paint colors under review, and Massachusetts asks for no building permit to paint. More on the town's records is on our [Nahant page](/service-areas/nahant)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over old oil-based paint?",
+   "a": "Yes, after cleaning, sanding the gloss and priming with a primer made to bond to oil coatings. Latex straight over glossy oil tends to peel."
+  },
+  {
+   "q": "How do I know if my paint contains lead?",
+   "a": "Any house built before 1978 should be treated as if it does unless a test shows otherwise. A certified inspector or a test kit approved for the purpose can check specific surfaces."
+  },
+  {
+   "q": "Should the whole house be done at once?",
+   "a": "Not always. Doing the south and west walls first, where sun wears paint fastest, is a reasonable way to split the work across two seasons."
+  }
+ ],
+ "sources": "MACRIS (MassGIS); 454 CMR 22.00; 780 CMR; M.G.L. c.40C.",
+ "derived": {}
+}

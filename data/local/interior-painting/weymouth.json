@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "weymouth",
+ "meta": "Interior painting in Weymouth, MA: plaster and drywall prep, the 6 sq ft lead line per room in older homes, and painting rented or lived-in units.",
+ "answer": "Waterfront Construction handles interior repainting in Weymouth: rooms, ceilings, stairways, doors and woodwork. A third of the town's homes are rented, so many interior jobs happen around a tenant's schedule or between leases, and in houses before 1978 a small amount of scraping per room is enough to bring in the state lead rule. What an interior job includes in general is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rented and lived-in homes",
+   "paragraphs": [
+    "The Census Bureau finds owners living in 67% of Weymouth's occupied homes, which leaves 33% rented, from apartments in large complexes to the second floor of a two-family. Repainting an apartment while it sits vacant is the easy version: empty rooms, no furniture, a fixed turnover date. Painting while someone lives there means working room by room, agreeing on access times in writing, and deciding ahead who moves furniture and who covers it.",
+    "For a landlord, the useful quote lists each unit or room as its own line, says how many coats go on which surfaces, and names the paint and sheen for walls, ceilings and trim separately. That makes the next turnover easier to price and lets touch-ups match. Washable finishes on walls in halls, kitchens and children's rooms save repainting later."
+   ]
+  },
+  {
+   "heading": "The lead threshold inside",
+   "paragraphs": [
+    "Indoors the Massachusetts lead-safe rule starts at a lower amount than outside. For homes from before 1978, the rule covers any paid job that disturbs over 6 square feet of old paint within a single room, and scraping a window stool, one door and some chipped baseboard gets there sooner than it sounds. Covered work means the room is sealed with plastic, dry sanding is controlled, debris is bagged and the room is cleaned and checked before anyone moves back in.",
+    "So a quote for an older unit should say whether lead-safe practices are included, room by room, and how the work will be sequenced so the occupants always have a clean space. Painting over sound old paint without disturbing it is a different job from stripping it, and the estimate should be clear which is planned."
+   ]
+  },
+  {
+   "heading": "Surfaces in older Weymouth homes",
+   "paragraphs": [
+    "Plaster walls in older houses take paint well but show every crack. Hairline cracks get taped or filled and primed; plaster that has pulled away from the lath needs to be reattached with plaster washers before it is skimmed, or it will crack again. Woodwork finished long ago in an oil or alkyd enamel has to be degreased, scuff-sanded under lead-safe precautions where they apply, and coated with an adhesion primer, otherwise a water-based topcoat may lift away in strips. Wallpaper should come off rather than be painted over, since its seams show through.",
+    "The building office issues nothing for interior repainting. The town's other offices are listed on our [Weymouth page](/service-areas/weymouth)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if old trim was painted in oil?",
+   "a": "Rub a spot with a cotton ball and rubbing alcohol. If paint comes off on the cotton, it is latex; if it does not, treat it as oil-based and prime first."
+  },
+  {
+   "q": "Can a tenant stay in the unit while it is painted?",
+   "a": "Yes, if the work goes room by room and a schedule is agreed. In a pre-1978 unit where lead-safe work is needed, the occupants stay out of the room being worked on until it is cleaned."
+  },
+  {
+   "q": "Do ceilings need a different paint?",
+   "a": "A flat ceiling paint hides seams and roller marks better than wall paint. On stained ceilings, a stain-blocking primer goes on first."
+  }
+ ],
+ "derived": {
+  "33": "100-67"
+ },
+ "sources": "Census ACS 2020-2024 (B25003); 454 CMR 22.00; 780 CMR."
+}

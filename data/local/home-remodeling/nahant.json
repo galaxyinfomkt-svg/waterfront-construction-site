@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "nahant",
+ "meta": "Whole-house and layout remodeling in Nahant, MA: bearing walls in older frames, basements, and work inside three- and four-unit and larger buildings.",
+ "answer": "Waterfront Construction takes on layout changes and whole-house remodels in Nahant, where 88% of homes were built before 1980 and a real share of the housing is in larger buildings: the Census counts 127 homes in three- and four-unit buildings and 194 in buildings of five or more. Changing walls in either kind of house starts with knowing what the walls carry. The general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which walls can move",
+   "paragraphs": [
+    "Opening a wall between rooms is the most common layout request, and the first question is whether it bears load. In an older house the answer is not always where a modern framer would expect: a center hall wall may carry the second floor, a closet partition may support a ceiling joist splice, and a past remodel may have removed a post without adding a beam. Looking from the basement and the attic, along the line of the wall, usually shows what is landing on it.",
+    "A bearing wall can come out once an engineer or the drawings size a beam, the posts at each end run down to solid bearing, and temporary shoring holds the floor above while the change is made. Any of that is permitted work in Massachusetts, as is moving plumbing, gas or wiring, each by the licensed trade involved. The plan set should show the beam, the posts and where the load goes in the basement."
+   ]
+  },
+  {
+   "heading": "Basements in older houses",
+   "paragraphs": [
+    "Three quarters of the housing here predates 1960, and basements from that period often have fieldstone or block walls, low headroom and some seasonal dampness. Before finishing one, manage the water: grading and gutters outside, then a drainage plan and vapor control inside. Framing against a damp stone wall without that is the classic way to grow mold.",
+    "A new bedroom in a basement needs an emergency escape and rescue opening under IRC R310, which usually means cutting a larger window into the foundation and adding a window well. Ceiling height, a second exit route and smoke and carbon monoxide alarms also come into the review."
+   ]
+  },
+  {
+   "heading": "Remodeling inside a multi-unit building",
+   "paragraphs": [
+    "In a three- or four-family house, or a unit in a larger building, walls between units and the floor-ceiling assemblies are often fire separations that cannot be opened casually. A condominium may also need board approval and proof of the contractor's paperwork before work begins. Ask early who must sign off, and plan quiet hours, elevator or stair protection and debris removal with the building. How the town handles permits is on our [Nahant page](/service-areas/nahant)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can an open floor plan work in an old house?",
+   "a": "Often, with a beam and posts in the right place. Some of the original character goes with the wall, so consider a wide cased opening as a middle ground."
+  },
+  {
+   "q": "Do I need lead-safe work for a remodel?",
+   "a": "In a pre-1978 home, partial demolition of painted surfaces falls under the Massachusetts lead-safe rules, so the scope should describe containment and cleanup."
+  },
+  {
+   "q": "Can the work be done in phases?",
+   "a": "Yes. Doing structure, wiring and plumbing in one phase and finishes later keeps walls from being opened twice."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024, B25034); 780 CMR; IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

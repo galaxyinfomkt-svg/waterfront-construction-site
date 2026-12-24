@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "abington",
+ "meta": "Bathroom remodeling in Abington, MA: small baths in pre-1960 houses, old drain lines, waterproofing behind tile, venting and the plumbing permit.",
+ "answer": "Waterfront Construction remodels bathrooms in Abington, where 41% of homes were built before 1960 and many original baths are small rooms with old drain lines. Most of what makes a bath last happens before the tile goes up. Our [bathroom remodeling page](/services/bathroom-remodeling) covers fixtures, finishes and the full sequence.",
+ "sections": [
+  {
+   "heading": "Small rooms in older houses",
+   "paragraphs": [
+    "Census decade tables place 5% of Abington's homes in the 1940s and 15% in the 1950s, on top of the town's oldest houses from before the war. A bath from those years was often fitted into whatever space was left, with a tub across the end wall, a window over it and a single radiator.",
+    "That window in the shower is a recurring problem. Water running down a wood sash rots it from the bottom, so the choice is between a vinyl unit rated for wet areas set with its sill pitched to drain, a smaller window placed higher, or closing the opening and adding a fan.",
+    "Under the floor, a house that old may still drain into a cast-iron stack through galvanized branches, with a lead closet bend below the toilet. Ask for those lines to be inspected while the subfloor is exposed, with a price for replacing corroded sections, because tile laid over a failing drain has to come up again to fix it.",
+    "Floor framing deserves the same look. Joists notched decades ago for a drain, or softened by a leaking wax ring, should be sistered before a heavy tile floor or a cast-iron tub goes back on them."
+   ]
+  },
+  {
+   "heading": "Waterproofing behind the tile",
+   "paragraphs": [
+    "Cement board alone does not keep water out of the wall; it only survives getting wet. The scope should name the waterproofing: a sheet or liquid membrane over the board, lapped into the shower pan and the valve and niche openings, with a flood test of the pan before tile.",
+    "A walk-in shower without a curb needs the floor framing dropped or the pan built up so the floor can slope to the drain without a step at the door. In a house with sawn joists that may mean structural work, and it should be decided before tile is chosen."
+   ]
+  },
+  {
+   "heading": "Fan, outlets and permits",
+   "paragraphs": [
+    "State code wants the bath fan ducted all the way outside, never dumped into the attic, and ground-fault protection on each outlet in the room. New tile on its own is not building-permit work. Relocating the toilet, shower or sink drain is, through a plumbing permit that a licensed plumber files, and shifting a wall takes a building permit. Abington's Building Department at Town Hall issues both; see [the Abington page](/service-areas/abington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "The bathroom photos on our site come from more than one project: tiled showers you walk into, two corner showers with neo-angle glass, a tub-shower closed by a single hinged glass panel, all with frameless glass. No town is given for them, and none is known to be in Abington."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub become a walk-in shower?",
+   "a": "In most small baths, yes, because the drain stays close to where it is. The membrane and the floor slope decide whether it lasts."
+  },
+  {
+   "q": "Should the cast-iron tub stay?",
+   "a": "If its enamel is sound, it can. It weighs a great deal, so taking it out usually means breaking it into pieces in the room."
+  },
+  {
+   "q": "Is a permit needed to retile a bathroom in Abington?",
+   "a": "No building permit for retiling alone. Moving drains or walls changes that."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 780 CMR; 248 CMR (plumbing); 527 CMR 12.00 (electrical); Abington Building Department page, read 2026-12-24.",
+ "derived": {}
+}

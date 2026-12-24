@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "peabody",
+ "meta": "Home remodeling in Peabody, MA: layout changes in condos and two- to four-family buildings, bearing walls, basements and egress, and the permits involved.",
+ "answer": "Peabody counts 6,526 homes inside apartment and condominium buildings with five units or more, plus 14% of its housing stock in houses holding two, three or four households, so moving walls here often means working inside a structure the owner shares with others. Waterfront Construction reworks floor plans in houses and units across the city; the way such a project is planned and staged is on our [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling a unit in a larger building",
+   "paragraphs": [
+    "The condominium's recorded documents say where your unit ends and the common elements begin. Partitions inside the unit tend to be the owner's to change; exterior walls, floor slabs, structural columns and the shared plumbing and vent stacks usually are not. Read them first, then put a request to the board and get its consent on paper for anything that touches structure, common pipes or fire separations before drawings are finished.",
+    "Walls between units and between a unit and a corridor are often fire-rated assemblies. Cutting a new outlet box or a recessed light into one is not the same as cutting into an ordinary partition, and the repair has to restore the rating. Sound matters too: a hard floor going in over a unit below may need an underlayment the association specifies.",
+    "Working hours, elevator use, debris removal and where a dumpster can sit are association decisions in most buildings. Ask for them in writing so the schedule is built around them from the start."
+   ]
+  },
+  {
+   "heading": "Two- to four-family houses",
+   "paragraphs": [
+    "In a multi-family house the floor plan of one unit sits on top of another. Removing a wall upstairs can mean finding a bearing line that runs down through the unit below to a beam in the basement. Before a wall comes out, someone should trace the load from the roof to the foundation, and if a new beam or post is needed, the support under it has to land on a footing, not on a basement slab.",
+    "Plumbing and heat are often shared or run through the other unit. Opening a ceiling below to reach a drain, or shutting a boiler that serves two floors, takes the other household's agreement and a set time."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Turning a basement into finished rooms adds space without touching the lot lines. A sleeping room down there must have a rescue opening, sized and set low enough for an adult to get out through it, which on a shallow foundation usually means a window well dug outside. Moisture has to be dealt with first: check for water at the foundation after a heavy rain before any framing goes up.",
+    "Wall and structural changes go under a building permit, and the plumber, gas fitter and electrician each file their own for any new or rerouted lines. How Peabody takes permit applications is on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take down a wall in my Peabody condo?",
+   "a": "Possibly, when it sits entirely within the unit and carries neither load nor a fire rating. Board consent and a city building permit both come before demolition."
+  },
+  {
+   "q": "What tells me a wall carries weight?",
+   "a": "Check what sits on it: ceiling joists ending or splicing over it, a wall directly above, or a beam below. When in doubt, have it confirmed before demolition."
+  },
+  {
+   "q": "Is a bedroom in the basement allowed?",
+   "a": "It is, given a code-sized escape window or door, enough headroom and dry walls and floor. It is reviewed under the building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); IRC R310; MA permit rules for plumbing, gas and wiring.",
+ "derived": {}
+}

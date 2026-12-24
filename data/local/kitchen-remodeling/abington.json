@@ -1,0 +1,46 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "abington",
+ "meta": "Kitchen remodeling in Abington, MA: what 1950s, 1970s and 1980s houses hide behind the cabinets, which trades file permits, and planning the layout.",
+ "answer": "Waterfront Construction remodels kitchens in Abington, a town whose houses came in distinct building waves, each leaving different wiring, pipes and walls behind the cabinets. Knowing which wave a house belongs to tells you what to budget for before the first box is ordered. Our [kitchen remodeling page](/services/kitchen-remodeling) covers the process from design to final inspection.",
+ "sections": [
+  {
+   "heading": "Three building eras, three kinds of walls",
+   "paragraphs": [
+    "Census decade tables show 15% of Abington's homes built in the 1950s, 8% in the 1960s, 14% in the 1970s and 9% in the 1980s. Those groups open up differently once the old cabinets are off the wall.",
+    "A 1950s kitchen may have plaster on gypsum lath or early drywall, galvanized steel supply pipe that has narrowed inside, and two-wire circuits with no ground feeding the counter. Expect the electrical work to run past the kitchen, because a modern kitchen needs several dedicated circuits and the old panel may have no room for them.",
+    "Houses framed in the late 1960s and 1970s sometimes carry aluminum branch circuits, which need approved connectors or rewiring before new devices are added, and soffits above the cabinets that may hide ductwork or a vent pipe. The 1980s houses usually open up cleaner: drywall, copper or early plastic supply, grounded outlets. Their surprises run smaller, such as a hood that only recirculated or a floor laid over two older ones.",
+    "Whatever the era, ask for the estimate to say how hidden conditions are handled: a stated allowance, or a unit price for things like a rotted subfloor section or a replaced drain line, so the change order has a number agreed in advance."
+   ]
+  },
+  {
+   "heading": "Layout and the permits it sets off",
+   "paragraphs": [
+    "Swapping cabinets, tops and finishes is not building-permit work in Massachusetts. Removing or relocating a wall is. Shifting the sink or a gas appliance needs the plumber or gas fitter, licensed in the state, to pull their own permit, and an electrician files for added circuits. Abington issues every one of those through its Building Department and online portal, described on [the Abington page](/service-areas/abington).",
+    "That is why the plan should be fixed before the price. A sink that stays on its wall keeps its drain and vent; a cooktop moved into an island needs new gas or wiring under the floor and a route for the hood duct to the outside. Leave room around an island for the dishwasher door to open with someone standing at it.",
+    "In a pre-1978 house, opening more than 6 square feet of painted wall or trim in the room puts demolition under the state lead-safe rules, so containment belongs in the scope."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The kitchen we documented is in Mansfield, roughly 15 miles west of Abington. Its photos show the room complete: shaker cabinets in white, an island topped in dark veined stone that drops to the floor at the end, three glass pendants and gray backsplash tile. Nothing behind the walls was photographed."
+ },
+ "faqs": [
+  {
+   "q": "Can we live at home during the remodel?",
+   "a": "Usually. A spare room with the refrigerator, a microwave and access to a sink, plus sealed dust barriers at the doorway, keeps the house usable."
+  },
+  {
+   "q": "Does replacing cabinets need a permit?",
+   "a": "No building permit for cabinets, tops or finishes alone. Walls, plumbing, gas or wiring changes do need one."
+  },
+  {
+   "q": "Is my old panel big enough for a new kitchen?",
+   "a": "In a 1950s or 1960s house it often is not. The electrician checks capacity and open breaker slots before the plan is locked."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR; Abington Building Department page, read 2026-12-24.",
+ "derived": {}
+}

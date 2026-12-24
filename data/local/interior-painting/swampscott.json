@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "swampscott",
+ "meta": "Interior painting in Swampscott, MA: plaster walls and old trim, the 6 sq ft per room lead threshold in pre-1978 homes, and painting while you live there.",
+ "answer": "Inside Swampscott homes, three in four of them older than 1980, Waterfront Construction paints walls, ceilings and woodwork. Inside an older house the paint itself is the easy part; the prep on plaster and layered trim, and the lead rule for each room, decide how the work is done. Paints and our sequence are described in the [interior paint overview](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, picture rails and many coats of paint",
+   "paragraphs": [
+    "The state historic inventory dates 910 of the town's recorded buildings to the first half of the twentieth century. Rooms from that period usually have plaster on wood or metal lath, wide door and window casings, picture rails and built-in cabinets, and trim that has been repainted many times, sometimes in oil over older oil.",
+    "Old plaster splits along lath lines and at corners, and it can let go of the lath where it bulges. Hairline cracks need taping and a skim of joint compound; a bulging ceiling needs plaster washers or a new layer before paint, or it will keep cracking. The estimate should state the patching it covers and the rate for bigger repairs.",
+    "Latex over old oil-based trim will peel unless the surface is cleaned, sanded with dust control and primed with a bonding primer. A quick test with rubbing alcohol on a hidden spot tells which you have. Doors and windows painted shut should be freed and the edges kept thin so they close."
+   ]
+  },
+  {
+   "heading": "Lead, room by room",
+   "paragraphs": [
+    "Roughly 75% of the town's homes date from before 1980, so in many interiors the oldest layers of paint went on before 1978, the year lead paint was banned for homes. Where a home predates 1978, hired work that breaks up over 6 square feet of paint in a single room, or pulls out painted pieces, is lead-safe work under 454 CMR 22.00. Sanding a set of window stools and a door in one room can reach that.",
+    "Under those rules the room is closed off with plastic, floors are covered, dry sanding and heat guns over the allowed temperature are not used, and every surface gets HEPA vacuuming and a wet wipe before anyone moves back in. Children and pregnant household members should be out of the work area. If an apartment is rented, the tenants need the same protection and notice. No building permit is needed for interior paint; for the town's offices, see the [Swampscott page](/service-areas/swampscott)."
+   ]
+  },
+  {
+   "heading": "Living in the house while it is painted",
+   "paragraphs": [
+    "Interior painting can usually go on with the family still at home. Plan the order of rooms so a bedroom and the kitchen stay usable each night, decide where furniture goes, and agree on which rooms are worked on each day. Low-odor, low-VOC paint makes that easier but still needs ventilation while it dries. Ask for the color, sheen and product on each surface to be listed, so touch-ups later match."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the ceilings be painted without moving all the furniture out?",
+   "a": "Yes. Furniture is moved to the center of the room and covered, but fragile items and anything on the walls should come out first."
+  },
+  {
+   "q": "Do old plaster walls need a primer?",
+   "a": "New patches do, and glossy or stained areas do. Sound, clean painted plaster may only need two finish coats."
+  },
+  {
+   "q": "Does the lead rule apply if I paint my own house?",
+   "a": "The 454 CMR 22.00 work-practice rules cover paid work. Homeowners doing their own painting should still follow lead-safe practices."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); MACRIS via MassGIS; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "peabody",
+ "meta": "Peabody, MA home improvement: Census and state inventory facts on its 23,081 homes, the City Hall online permit portal, and free written estimates.",
+ "answer": "Peabody lies 39 miles east of our shop at 44 Bearfoot Road in Northborough, with Salem's center only about 2 miles beyond it. Waterfront Construction, run by owner Ernando Nunes since 2017, prices cladding, windows, entry and patio doors, decks, paint, kitchens, baths, additions and layout changes across the city, and each estimate is written down, broken out task by task, and costs nothing.",
+ "sections": [
+  {
+   "heading": "Single houses, two-families and apartment blocks",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 survey counts 23,081 homes in Peabody, and 66% of the occupied ones are lived in by their owners. The building mix is what sets the city apart from the smaller places around it: 11,700 detached houses, but also 6,526 units in buildings of five or more, 2,055 in two-family buildings and 545 mobile homes. The survey's middle home value is $596,200.",
+    "That spread changes the first question on any job here, which is who gets a say. A detached house answers to its owner and to zoning. A condominium unit can answer to an association too, and an association's rules on windows, doors, railings and exterior color may be tighter than anything the city requires, so its written approval belongs in the file before a contract is signed. A two-family brings a tenant into the schedule: heat, water and the shared stair have to keep working for the other unit while one side is torn up.",
+    "Each service page for Peabody takes one of these facts, or one from the climate and history records, and explains what it changes in that particular job. Read the one that matches your project before the estimate visit, and bring the questions it raises."
+   ]
+  },
+  {
+   "heading": "Low ground near salt water, and an old core",
+   "paragraphs": [
+    "The middle of the city sits about 26 feet above sea level and roughly 3 miles from the coast. Exposure is the reason the siding, window and door pages spend time on fastening, flashing and the weather side of the house.",
+    "Peabody Civic Center and the Washington Street Historic District are both listed on the National Register of Historic Places. The state inventory shows no local historic district created under M.G.L. c.40C, which is the kind with a commission that must sign off on exterior changes before work begins. A National Register listing by itself does not put private repainting or new windows under review, though it does tell you the house may have older trim, plaster and framing worth handling with care.",
+    "Electricity here comes from the Peabody Municipal Light Plant, the city's own utility, and gas from National Grid. When a kitchen, an addition or a heat pump calls for a larger electrical service, the meter and the service drop are coordinated with the light plant, so the electrician should open that conversation early instead of waiting for the walls to close."
+   ]
+  },
+  {
+   "heading": "Permits go through the city's online portal",
+   "paragraphs": [
+    "Building permits in Peabody are handled by the Building Inspectors at City Hall, 24 Lowell Street. The city's page says applications and other forms are accepted only through its OpenGov online permitting system, with no walk-ins, and lists the department's line as 978-538-5786. Whoever files for you should be able to give you the application number and, once it issues, a permit card to post where the inspector can find it.",
+    "Under the state building code, new siding, replacement windows, a deck attached to the house and any addition each need a building permit, while painting does not; plumbing, gas and wiring are permitted separately by the licensed trades doing that work. We have not confirmed Peabody's fees, its demolition review or any local requirement beyond the state table, so ask the department before you settle on a start date."
+   ]
+  },
+  {
+   "heading": "Nearby places we also serve",
+   "paragraphs": [
+    "Salem is about 2 miles east, Beverly about 3 to the northeast and Danvers about 3 north. Swampscott, Marblehead and Lynn are each about 4 miles away, and Wenham and Saugus about 6. Our closest photographed work is in Lynnfield, roughly 6 miles west, and is described below."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our nearest documented job",
+  "text": "In Lynnfield, about 6 miles west, we photographed an addition rising two floors in ZIP sheathing beside an older house whose upper story was re-wrapped and fitted with black windows, three of them with arched heads, then finished with a front porch and white siding. It shows exterior work on a house in this corner of Essex County. It is not a Peabody house, and the interior rooms are not in the set."
+ },
+ "faqs": [
+  {
+   "q": "Where is a building permit filed in Peabody?",
+   "a": "Online. The Building Inspectors at City Hall take applications only through the city's OpenGov permit portal and do not accept walk-ins. Questions go to 978-538-5786."
+  },
+  {
+   "q": "How far is your office from Peabody?",
+   "a": "About 39 miles west, at 44 Bearfoot Road in Northborough. The phone is (508) 816-2726, answered Monday to Saturday between 7am and 6pm."
+  },
+  {
+   "q": "Can I look up your contractor registration?",
+   "a": "Yes. The state's contractor lookup lists #196540 for Waterfront Construction, Inc., valid until June 8, 2028. That registration is what Massachusetts requires for home improvement work on owner-occupied homes of one to four units."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003, B25024, B25035); MACRIS via MassGIS; MassGIS utility layers; city Building Inspectors page, read 2026-12-24.",
+ "derived": {}
+}

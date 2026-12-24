@@ -1,0 +1,46 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "weymouth",
+ "meta": "Kitchen remodeling in Weymouth, MA: what prewar and postwar walls hide, who files each permit, and how to scope the room before pricing it.",
+ "answer": "Waterfront Construction rebuilds kitchens in Weymouth. There, 22% of homes date from before 1940, 8% in the 1940s and 16% in the 1950s. In a house that age, opening the walls is the part of a kitchen job most likely to change the plan. Cabinet layouts, counters and the order of work are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What the age of the house puts behind the plaster",
+   "paragraphs": [
+    "Those three Census groups add up to 46% of the town's housing. A kitchen in a pre-1940 house may sit inside balloon framing, where the studs run from the sill to the roof with no fire block between floors, and the walls are plaster on wood lath. Ungrounded cloth-insulated wiring, sometimes the old porcelain-insulator kind, may still be energized in those cavities, and the water lines may be galvanized steel that has narrowed inside. A wartime or 1950s kitchen is more likely to have early grounded wiring on too few circuits and a cast iron waste pipe that may be original to the house.",
+    "That calls for caution, not cancellation: open up one wall, or look from the basement, before the final price is set. A good estimate separates the known work from the allowances for what might be found, and names who decides what happens when a wall comes open: a sagging header over the old pantry door, a drain line pitched the wrong way, a section of wiring that cannot be extended."
+   ]
+  },
+  {
+   "heading": "Layout, trades and permits",
+   "paragraphs": [
+    "Replacing cabinets, counters and flooring in the same places is finish work and needs no building permit. Removing the partition that separates cooking from eating space changes the category: it needs a building permit, and if the wall carries the floor above, a beam sized for that load. Moving the sink or the dishwasher means a plumbing permit, filed by a Massachusetts-licensed plumber; running gas to a new range location is a job for a licensed fitter, and added countertop circuits go through an electrician holding a state license.",
+    "Older kitchens were often laid out around a chimney, a radiator or a back stair. Each one fixes a wall in place unless the remodel takes it on, and each changes the cost. Measure the room with those items marked, decide which of them stay, and the cabinet plan follows.",
+    "In Weymouth the building permit comes from the building office at Town Hall; how it takes applications is on our [Weymouth page](/service-areas/weymouth)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Mansfield, 19 miles southwest, is where our photographed kitchen sits: white cabinet doors in a shaker profile, an island topped in dark stone with veining that runs down its side to the floor, a trio of glass pendant lights and gray tile behind the counters. The pictures are of the completed space. They do not show the walls behind it or an older house like the ones described above."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my old radiator and still get a new kitchen layout?",
+   "a": "Yes, if the cabinets are planned around it. Moving it is plumbing work on the heating system, so price that option separately."
+  },
+  {
+   "q": "Which permits does each trade file?",
+   "a": "The general contractor files the building permit when walls or structure change. The plumber, gas fitter and electrician each pull their own trade permits."
+  },
+  {
+   "q": "Is plaster worth saving in a kitchen?",
+   "a": "Sound plaster on walls that stay can be kept and patched. Walls that are being opened for new wiring and plumbing are usually closed with drywall."
+  }
+ ],
+ "derived": {
+  "46": "22+8+16"
+ },
+ "sources": "Census ACS 2020-2024 (B25034); MA plumbing, gas and electrical permit rules; 780 CMR."
+}

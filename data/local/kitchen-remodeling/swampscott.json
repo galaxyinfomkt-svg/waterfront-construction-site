@@ -1,0 +1,45 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "swampscott",
+ "meta": "Kitchen remodeling in Swampscott, MA: what a 1955-median house hides behind the walls, gas lines, which trades pull which permits, and layout choices.",
+ "answer": "Waterfront Construction remodels kitchens in Swampscott, where the typical home was built around 1955 and three in four went up before 1980. A kitchen here is planned around what the walls and floor of an older house are likely to hold once they are opened. Cabinet, counter and layout options in general are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The age of the room you are opening",
+   "paragraphs": [
+    "Census estimates put 41% of Swampscott homes before 1940, 55% before 1960 and 75% before 1980. The median year built is 1955. Each era leaves something different behind the plaster. A house from before 1940 may still carry knob-and-tube wiring in the ceiling, galvanized or cast-iron drain pipe, and floor joists notched decades ago for plumbing. Kitchens from the 1950s through the 1970s often have a single small circuit feeding the counters, vinyl or asbestos-containing floor tile and a sheet-goods underlayment over plank subfloor.",
+    "Nobody can price those items exactly with the plaster still up. The estimate should say what it assumes, and carry separate allowances for the known unknowns: rewiring a circuit, replacing a length of drain, leveling a floor that has settled toward a bearing wall. Ask how a surprise will be priced before it is found.",
+    "Floor tile and mastic in a kitchen of that age can contain asbestos. A sample tested before demolition decides whether a licensed abatement contractor has to remove it first."
+   ]
+  },
+  {
+   "heading": "Layout, gas and the permits",
+   "paragraphs": [
+    "Piped gas heats 61% of the town's occupied homes, so many kitchens have a gas line nearby for a range. Moving the range, adding a gas cooktop on an island or converting to induction each changes the trades involved. A gas fitter with a state license files for the gas piping, a licensed plumber files when the sink moves, and an electrician files for any new circuit, such as one for induction, a dishwasher or under-cabinet lights.",
+    "Swapping cabinets, tops and finishes on the same footprint is permit-free; removing or shifting a wall is not, and in older houses the kitchen-dining partition frequently holds up the floor overhead. Put the beam, its size for the span and the posts that carry it to the foundation on paper before demolition.",
+    "Duct the range hood outside; how many cubic feet it moves affects whether makeup air is needed in a tight house. Ask where the duct will run before the cabinets are ordered. The [Swampscott page](/service-areas/swampscott) has the town's Building Department."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "Our kitchen case study is in Mansfield, roughly 34 miles southwest: shaker doors in white, an island topped in a dark veined stone that drops to the floor at the ends, a row of three glass pendants and gray backsplash tile. It is the completed room; demolition, open walls and the rough wiring and plumbing are not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Will I have a working kitchen during the job?",
+   "a": "Not for most of it. Set up a stand-in kitchen elsewhere in the house: refrigerator, microwave and a place to wash dishes."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not for most kitchens. If a bearing wall comes out, a structural engineer or a stamped beam calculation may be asked for at permit time."
+  },
+  {
+   "q": "Can the old plaster walls stay?",
+   "a": "Where the plaster is sound and no wiring or plumbing has to move in that wall, yes. A wall that gets new outlets or pipes is normally opened."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25035, B25040); MA plumbing, gas and electrical licensing.",
+ "derived": {}
+}

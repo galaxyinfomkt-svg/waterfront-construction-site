@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "windham-nh",
+ "meta": "Kitchen remodeling in Windham, NH: original kitchens in 1980s and 1990s houses, propane ranges, and the trades and permits a new layout brings.",
+ "answer": "Kitchens in Windham, NH houses from the 1980s and 1990s are now at the age when cabinets, counters and the layout itself stop working for the people living with them. Waterfront Construction explains what a full kitchen job includes on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens of the 1980s and 1990s",
+   "paragraphs": [
+    "Those two decades each built 14% of Windham's homes. Kitchens from that period were often closed off from the family room, with an island too small to sit at, a soffit above the wall cabinets, and particleboard boxes whose floors swell under the sink after a slow drip. Opening the wall to the family room is what turns a cabinet swap into structural work.",
+    "Find out what that wall carries before anyone draws. Joists landing on it from above, a post beneath it in the basement or a beam pocket in the framing point to a bearing wall, which needs a sized beam and a building permit. Ductwork, a plumbing vent and circuits often run through the same cavity, and each needs a new route in the plan."
+   ]
+  },
+  {
+   "heading": "Propane and the range",
+   "paragraphs": [
+    "The Census counts 2,221 Windham homes heated with bottled gas, so a gas range here usually runs from a propane tank outside rather than a utility main. Moving or adding a gas appliance means extending that line under a New Hampshire gas fitter's license and its own permit. A range hood should be matched to the burner output and ducted outdoors, not recirculated into the room.",
+    "In a house heated with oil, the range is more likely electric. Switching to induction may need a dedicated circuit and a check of the panel's capacity, both worth pricing at the estimate instead of discovering at rough-in."
+   ]
+  },
+  {
+   "heading": "Trades, order of work and permits",
+   "paragraphs": [
+    "A kitchen that keeps its footprint is mostly cabinet, counter and finish work. Once the sink, the range or a wall moves, a plumber, an electrician and sometimes a gas fitter join, each working under a New Hampshire license. Rough plumbing and wiring are inspected before walls close. Stone and quartz counters are templated only after the base cabinets are fixed and level, while laminate can be ordered from measurements earlier.",
+    "Ask the town which permits your scope requires; the office and filing route are on our [Windham page](/service-areas/windham-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in our records",
+  "text": "Our kitchen photos come from Mansfield, MA, 53 miles south of Windham: white shaker cabinets, a dark veined island with a waterfall end, three glass pendants and a gray tile backsplash. They show the finished room only, not the wall, gas or wiring work behind it, and the house is not in New Hampshire."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my layout and change only the cabinets and counters?",
+   "a": "Yes. With the sink and range staying put, the work is mostly carpentry and finishes, and the trades list gets much shorter."
+  },
+  {
+   "q": "Do we have to move out during a kitchen remodel?",
+   "a": "Not necessarily. A temporary sink and a microwave set up in another room keep a household fed while the kitchen is apart."
+  },
+  {
+   "q": "Should new flooring go in before or after the cabinets?",
+   "a": "Either works. Flooring under the full room makes later layout changes easier, while setting cabinets first saves material."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25040).",
+ "derived": {}
+}

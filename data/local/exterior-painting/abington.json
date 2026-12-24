@@ -1,0 +1,48 @@
+{
+ "service": "exterior-painting",
+ "town": "abington",
+ "meta": "Exterior painting in Abington, MA: Federal and Greek Revival clapboard, lead-safe prep on pre-1978 houses, and why no district reviews your colors.",
+ "answer": "Waterfront Construction paints house exteriors in Abington, where the state's historic inventory leans toward Federal and Greek Revival buildings and 21% of homes predate 1940. On wood that old, a paint job is mostly preparation. The general process is laid out on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the historic inventory shows",
+   "paragraphs": [
+    "The Massachusetts Historical Commission lists 202 Abington buildings. The styles recorded most often are Federal (36), Greek Revival (29), Queen Anne (19), Colonial Revival (11) and Italianate (8). Another 14 are noted as altered beyond recognition, where later changes have covered what the builder put up.",
+    "Federal and Greek Revival houses carry flat corner boards, broad frieze boards and long runs of plain clapboard, so the paint sits on a great deal of horizontal wood that holds water at every lap. Queen Anne houses add shingle bands, brackets and turned porch posts, which take far more hand work for each wall than their size suggests."
+   ]
+  },
+  {
+   "heading": "Preparation decides how long it lasts",
+   "paragraphs": [
+    "On old clapboard, paint tends to fail first along the lower edge of each board and wherever end grain is exposed, at corner boards, window sills and the joints between lengths. A scope worth signing lists each step: wash, scrape to a firm edge, sand the edges smooth, spot-prime bare wood, caulk where boards meet trim but leave the laps open, and two finish coats.",
+    "Primer choice matters when there is history under the surface. Several decades of oil-based layers under a later latex coat is a common reason for paint peeling in sheets, and the estimate should say how the contractor tested what is already on the house and which primer will bridge it.",
+    "Ask which pieces get replaced instead of painted. A rotted sill, a split corner board or a soft section of fascia painted over will fail again within a season or two, and each replacement should appear as its own item with the species or material named.",
+    "Peeling can also start from inside. A bathroom or kitchen with no working exhaust pushes moist air into the wall in winter, and paint on that side of the house blisters even with good prep. Fixing the vent belongs in the conversation before the ladders go up."
+   ]
+  },
+  {
+   "heading": "Lead and the historic question",
+   "paragraphs": [
+    "Any house built before 1978 may carry lead in its older coats. Once paid work disturbs more than 20 square feet of exterior paint, Massachusetts lead-safe rules govern how it is scraped, contained and cleaned up, and that should be spelled out in the proposal.",
+    "Island Grove Park is a National Register district, but the state inventory shows no local historic district in Abington, so no commission reviews paint colors. Painting itself needs no building permit under the state code. Town office details are on [the Abington page](/service-areas/abington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need approval for my paint color in Abington?",
+   "a": "Not from a historic district commission; the state lists no local district in town. An association may set colors for condominiums."
+  },
+  {
+   "q": "Can latex go straight over old oil paint?",
+   "a": "Not reliably. The old surface is usually cleaned, scuffed and primed with a bonding primer first."
+  },
+  {
+   "q": "Is my house covered by the lead rules?",
+   "a": "If it was built before 1978 and the work disturbs more than 20 square feet of exterior paint, yes."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

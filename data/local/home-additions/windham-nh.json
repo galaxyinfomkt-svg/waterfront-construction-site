@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "windham-nh",
+ "meta": "Home additions in Windham, NH: matching a newer colonial, septic and well questions, zoning districts, and a detailed estimate on a $723,300 median home.",
+ "answer": "An addition in Windham, NH puts new floor area onto a house the Census values at a median of $723,300, so it has to match the original closely and clear the town's zoning before framing begins. Waterfront Construction explains what an addition involves on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Matching a newer house",
+   "paragraphs": [
+    "On a house from the 1990s or 2000s, matching comes down to lines: roof pitch, overhang depth, window head height and the exposure of the existing siding. Houses of that age frequently have trusses or engineered joists, so tying a new roof into them starts by identifying that framing. A truss cannot be cut to make room without an engineered repair.",
+    "Inside, the new floor should meet the old one at the same height. Ask whether the addition's floor framing will be sized to align with the existing subfloor, or whether a step is planned, and where the heating for the new rooms will come from."
+   ]
+  },
+  {
+   "heading": "Zoning, septic and the lot",
+   "paragraphs": [
+    "Before design, check setbacks and lot coverage under the Windham Zoning Ordinance, and whether the footprint, the excavation or the construction access touches a wetland or watershed district. Those districts are summarized on our [Windham page](/service-areas/windham-nh), and a plot plan that marks them saves a redesign.",
+    "Where a house runs on a private septic system, New Hampshire sizes the system by bedroom count, so adding a bedroom can require approval from the state Department of Environmental Services and sometimes a larger leach field. A private well keeps its own separation distance from the septic system, and a new footprint must respect both."
+   ]
+  },
+  {
+   "heading": "Value and the written estimate",
+   "paragraphs": [
+    "On a house at that value, an addition that looks tacked on can lower what the whole property is worth. A written estimate should break out foundation, framing, roofing, windows, siding, interior finish and each trade, so a change in one part shows its own effect on the total.",
+    "Ask as well how the existing roof and wall will be opened, weathered in and sealed while the family keeps living in the house, since the connection between old and new is where leaks start."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition during framing",
+  "text": "A winter video series from Lynnfield, MA, about 22 miles southeast, follows an addition while it was being framed: new walls in green ZIP System sheathing rising above the gray first floor, with roof framing and red roof sheathing in progress. It shows how new framing joins an existing house. It does not show Windham zoning, a septic review or the finished interior."
+ },
+ "faqs": [
+  {
+   "q": "Is it better to build up or out?",
+   "a": "Going up keeps the footprint and septic setbacks as they are but requires a structural check of the walls and foundation below. Going out needs room inside the setbacks."
+  },
+  {
+   "q": "Can my current heating system serve the addition?",
+   "a": "Sometimes. A heat-load calculation answers it; if the system falls short, a separate source such as a ductless heat pump is an option."
+  },
+  {
+   "q": "Will the addition need an engineer?",
+   "a": "Beams, foundation changes and roof tie-ins often call for engineered drawings. The building official decides what the permit set must include."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (median home value); Windham Zoning Ordinance, search-engine copy read 2026-12-24.",
+ "derived": {}
+}

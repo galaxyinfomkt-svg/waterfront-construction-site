@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "swampscott",
+ "meta": "Home remodeling in Swampscott, MA: opening walls, beams and posts, basement rooms with an escape opening, and work inside multi-unit buildings.",
+ "answer": "Waterfront Construction takes on layout changes in Swampscott homes: removing or moving walls, finishing a basement, reworking rooms on one floor of a multi-unit building. The job is about structure and sequence, because changing a plan means finding out what the house is resting on. What a remodel covers in general is on the [remodeling overview](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a building with neighbors",
+   "paragraphs": [
+    "Swampscott has 1,227 homes in buildings of five or more units and 423 in three- and four-unit buildings, per the ACS 2020-2024. A remodel in a condominium or a unit of a larger building is limited by what belongs to the association: bearing walls, the floor and ceiling structure, shared plumbing stacks and the fire separation between units. Before design, read the master deed and bylaws, and ask the association what it needs to approve and when crews may work.",
+    "In a three- or four-family that one owner holds, the owner decides, but the units share more than a roof. Wiring for one apartment can be fed through another, a common stair is the way out for the floors above, and walls between units may be rated for fire. Removing or opening one of those walls changes what the building is required to have, and the plans should show it.",
+    "Noise, dust and water shut-offs reach the other households. A written schedule of the loud days and the shut-off windows, shared with the neighbors, heads off a lot of friction."
+   ]
+  },
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Opening a kitchen to a living room usually means removing a wall that carries the floor or roof above. That load moves to a beam, the beam bears on posts, and the posts need a path down through the floor to a footing or the foundation. In an older house the path is often missing: a post lands on a single floor joist, or the basement has no footing under the new point load. Plan the whole load path from the beam to the ground.",
+    "A layout change that moves walls needs a building permit; new or relocated plumbing, gas and wiring are permitted by the licensed trades. Ask the estimate to list which trade pulls which permit, and when the framing, rough plumbing and rough electrical inspections happen."
+   ]
+  },
+  {
+   "heading": "Finishing a basement",
+   "paragraphs": [
+    "Before framing a basement, look at water. Efflorescence on the walls, a damp floor in spring or a sump that runs often say the space needs drainage, a vapor-open wall assembly or both before drywall. Low ceilings under ducts and beams decide whether a room is usable.",
+    "A basement room used as a bedroom must have an emergency escape and rescue opening under IRC R310: a window or door large enough and low enough to climb out, with a well outside if it is below grade. On a foundation of old stone or block, cutting that opening is structural work. The town's Building Department is listed on the [Swampscott page](/service-areas/swampscott)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my condo?",
+   "a": "Only after the association approves it and the wall is confirmed not to be structural or a fire separation. Ask the association for its approval process first."
+  },
+  {
+   "q": "Do I need an engineer to take out a bearing wall?",
+   "a": "Often the beam needs to be sized by an engineer or by the beam maker's calculation, and the Building Department may ask for it with the permit."
+  },
+  {
+   "q": "Can a basement room count as a bedroom?",
+   "a": "Only with a code-compliant escape opening, and, on a septic system, the added bedroom also needs Board of Health review."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); IRC R310; 310 CMR 15.000.",
+ "derived": {}
+}

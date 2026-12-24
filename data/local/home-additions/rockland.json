@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "rockland",
+ "meta": "Home additions in Rockland, MA: 3,887 detached houses, setbacks, sewer or septic, the 900 sq ft ADU rule and joining new framing to old. Free estimate.",
+ "answer": "Waterfront Construction plans and frames additions in Rockland, 39 miles east of our Northborough office. Only about half the town's homes are single-family houses, and an addition is realistic mainly on those 3,887 detached lots, where zoning setbacks, the sewer or septic question and the state's accessory dwelling rule decide what can go up. The stages of the work are described on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Which Rockland lots can take more floor area",
+   "paragraphs": [
+    "Single-family houses are 54% of Rockland's housing, and 3,887 of them stand detached on their own lots. That group is where an addition is realistic. Townhouse and condominium owners would need the association's consent and usually a change to the master deed, and an addition to a two- or three-unit building raises zoning questions about density that a single house does not.",
+    "On a detached lot, the first check is the zoning bylaw: front, side and rear setbacks, lot coverage and building height for the district the house sits in. A rear addition on a narrow lot near the old center may run out of side yard long before it runs out of rear yard. A plot plan showing the existing house and the proposed footprint answers that before any design time is spent.",
+    "The Census puts Rockland's median home value at $472,900. That number helps frame how much floor area a house can carry before it costs more than the neighborhood supports, which is a conversation worth having with an appraiser or agent, not only a builder."
+   ]
+  },
+  {
+   "heading": "Sewer or septic, and the ADU rule",
+   "paragraphs": [
+    "Find out early whether waste leaves the lot through a town sewer connection or goes to a private septic system in the yard. On septic, a bedroom added to the house sends the plan to the Board of Health for Title 5 review, which can require showing that the existing system handles the higher bedroom count, or upgrading it first. We did not confirm which Rockland streets are sewered, so ask the town or check your tax bill for a sewer charge.",
+    "Since February 2, 2025, Massachusetts permits one accessory dwelling per lot in single-family zones without a special permit, as long as it stays within 900 square feet or half the size of the main house, if that figure is lower. That removes the hearing, not the building permit or the code, and a second unit with its own kitchen and bath also needs plumbing and electrical filings by licensed trades. Rockland's filing details are on our [Rockland page](/service-areas/rockland)."
+   ]
+  },
+  {
+   "heading": "Joining new framing to the old house",
+   "paragraphs": [
+    "The hardest line on any addition is the seam with the existing structure. Floor heights rarely match exactly in a house that has settled for decades, rooflines need a plan for how they tie in and where snow and water will collect, and an old foundation and a new one move differently over the first winters. The estimate should explain how the step between floors, the roof valley and the foundation joint are detailed, and how siding and trim will be matched across the seam."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "A porch added from the foundation up",
+  "text": "Our Needham project, about 19 miles northwest of Rockland, put a roofed porch along the full front of a colonial with two stories. The photo set runs from the trench dug beside the house through the poured foundation to the post and roof framing set against a wrapped wall. It is a porch, so it does not show interior finishes or an added bedroom."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a separate apartment for a parent?",
+   "a": "In a single-family zone, one accessory unit within the state size limit is allowed by right since 2025. It still needs a building permit and must meet the code."
+  },
+  {
+   "q": "Should I add up or out?",
+   "a": "Up keeps the yard and the setbacks intact but needs a foundation and framing that can carry a second floor. Out is simpler structurally but uses lot area. An engineer's look settles it."
+  },
+  {
+   "q": "Does a bigger house mean a bigger septic system?",
+   "a": "Only when the bedroom count goes up. In that case Title 5 review by the Board of Health has to clear before the building permit moves forward."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25077); Title 5 (310 CMR 15.000); state ADU law, 2025.",
+ "derived": {}
+}

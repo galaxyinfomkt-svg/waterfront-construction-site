@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "rockland",
+ "meta": "Entry and patio doors in Rockland, MA: townhouse and condo entries, sills that face the weather, threshold height and the permit question. Free estimate.",
+ "answer": "Waterfront Construction replaces entry, storm and patio doors in Rockland, which sits 39 miles from our Northborough shop. With 753 attached homes in town and many side entrances on multi-unit buildings, a good share of the doors here open onto shared walls, common walks or a condominium's rules. Styles, glass and hardware are compared on the [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Townhouses, condos and side entries",
+   "paragraphs": [
+    "Rockland has 753 attached single-family homes in the Census tables: townhouses and condominium units that share at least one wall with a neighbor. On those, the front door is often less a private choice than a building decision. Before ordering, read the association's rules or ask its manager whether door style, color, glass and storm doors are controlled, and get the approval in writing.",
+    "An attached unit also limits how the old frame comes out. The jamb on the party-wall side may be tight against the neighbor's framing or a fire-rated assembly, which leaves little room to shim or adjust. Ordering a door already hung in its frame, sized from measurements taken after the old casing is off, avoids the guesswork.",
+    "Side doors on two- and three-unit buildings raise a different issue: they are frequently the second means of exit for an upstairs apartment. Keep the swing, the landing and the width at least what they were, and schedule the swap so tenants are never without a way out at night."
+   ]
+  },
+  {
+   "heading": "The sill and the weather side",
+   "paragraphs": [
+    "Rockland gets about 51 inches of precipitation a year, and a door sill takes most of what runs off the wall above it. The sill pan under the new threshold, sloped to the outside with turned-up back and end dams, is the part that keeps that water out of the floor framing. Ask whether a formed pan or a flexible flashing pan is included; without one, a leak at the corner of the sill can rot the rim joist long before it shows indoors.",
+    "Threshold height is the other trade-off. A low or adjustable sill makes life easier for strollers and anyone on a walker, but on an entry facing north or east into winter weather it needs a tight bottom seal and an overhang or storm door to stay dry. On a door that faces the street without any roof over it, that protection is worth pricing on the same estimate.",
+    "A patio slider needs the same pan, plus a level, solid subfloor across its full width, since a sagging sill is what makes those doors drag."
+   ]
+  },
+  {
+   "heading": "Does the swap need a permit",
+   "paragraphs": [
+    "Massachusetts leaves that to the local building official for an exterior door replacement, and Rockland's answer was not confirmed when we checked. Ask the Building Department before work begins; its address is on our [Rockland page](/service-areas/rockland). In a pre-1978 house, painted trim removed around the opening can bring the lead-safe rules into play once the disturbed area passes the state threshold."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A door in our case studies",
+  "text": "Our Lynnfield case study, roughly 29 miles north of Rockland, covers new doors as part of a larger exterior job that also took in an addition, windows, a front porch and white siding. The house is detached and single-family, so it shows nothing about a shared-wall townhouse entry or an association approval."
+ },
+ "faqs": [
+  {
+   "q": "Can I pick any front door for my condo?",
+   "a": "Only within the association's rules. Many master deeds and bylaws control exterior doors, so get the board's written approval before the door is ordered."
+  },
+  {
+   "q": "Should the storm door be replaced at the same time?",
+   "a": "It makes sense if the old one is fastened to trim that is coming off anyway. A new storm door is easier to fit to a new, square frame."
+  },
+  {
+   "q": "What does a sill pan do?",
+   "a": "It catches water that gets past the threshold and drains it outside, so it never reaches the subfloor or the framing below."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS normals; state building code permit table; 454 CMR 22.00.",
+ "derived": {}
+}

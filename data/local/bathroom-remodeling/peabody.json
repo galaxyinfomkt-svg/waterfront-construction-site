@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "peabody",
+ "meta": "Bathroom remodeling in Peabody, MA: small pre-1960 baths, cast-iron drains, venting outdoors, waterproofing, and baths stacked in multi-unit buildings.",
+ "answer": "Four in ten Peabody homes predate 1960, and the bathrooms in them were laid out tight, with drains, vents and tile set by methods few crews use today. Waterfront Construction remodels baths across the city; showers, glass and fixture choices are described on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms from before 1960",
+   "paragraphs": [
+    "The Census places 40% of Peabody's homes before 1960. A bath from that period is often one room serving the whole house, with a tub along the short wall, a toilet beside it and a pedestal or small vanity, all fitted into a space that leaves little room to move a fixture.",
+    "Tile in those baths was frequently set in a thick mortar bed over wire lath, on walls and floor alike. It is heavy, it is solid, and it has to come out in pieces, which adds dust and hauling that a quote should count. Under the floor, the drains are likely cast iron, with a lead bend under the toilet in some houses. When the floor is open, replacing that bend and checking the cast-iron stack for cracks at the joints is cheap compared with doing it after new tile is down.",
+    "Moving the toilet or the shower drain needs a plumbing permit from a licensed plumber, and the joists under an old bath were sometimes notched to fit pipes. Ask that the subfloor be inspected once the old floor is up, before the new layout is locked."
+   ]
+  },
+  {
+   "heading": "Water stays in, air goes out",
+   "paragraphs": [
+    "A modern shower depends on a waterproof layer behind the tile, either a sheet membrane set in thinset or a liquid-applied coating over cement board, carried up the walls and lapped into the drain. Green drywall or bare backer board behind tile is not waterproofing. The proposal should name the system and say how the niche, the bench and the valve opening are sealed, since those are where leaks begin.",
+    "Code wants the fan's duct to end outdoors, never in the attic or a soffit bay, and GFCI protection on each outlet in the room. Old baths sometimes have no fan at all, or one dumping air into the attic, and that shows up as mildew on the ceiling paint and wet insulation above."
+   ]
+  },
+  {
+   "heading": "Rented units and stacked baths",
+   "paragraphs": [
+    "With 66% of occupied homes owner-occupied, about 34% of Peabody's households rent. In a two-family or an apartment-style building, one unit's bath often sits directly above another's, and a leak or a mistake in the drain connection lands in the neighbor's ceiling. Shutting water to a shared riser has to be scheduled with everyone it serves, and a tenant below may need notice before the work starts. For condominiums, the association's rules on plumbing changes and working hours come into it as well. More about the city's housing is on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have finished",
+  "text": "Our bath photos come from several jobs: walk-in showers tiled floor to ceiling, a pair of corner showers with angled glass fronts, a tub whose shower side is closed by one hinged pane, all with glass that has no metal frame. These jobs were in Massachusetts but the towns are not published, and none is shown here as a Peabody bath; the waterproofing under the tile is not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Does a bathroom remodel in Peabody need a permit?",
+   "a": "Retiling alone does not. Moving a drain needs a plumbing permit, new wiring an electrical one, and moving a wall a building permit."
+  },
+  {
+   "q": "Can a tub be replaced with a walk-in shower in a small old bath?",
+   "a": "Usually, if the drain can be reached and the floor framing allows the slope. The joists under the tub often decide where the new drain can go."
+  },
+  {
+   "q": "Why does my bathroom ceiling grow mildew?",
+   "a": "Most often the fan is undersized, not run long enough, or not vented outside at all. A remodel is the time to duct it straight through the roof or wall."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25003); MA plumbing code and electrical code (GFCI).",
+ "derived": {
+  "34": "100-66"
+ }
+}

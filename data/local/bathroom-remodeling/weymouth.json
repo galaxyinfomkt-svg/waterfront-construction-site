@@ -1,0 +1,46 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "weymouth",
+ "meta": "Bathroom remodeling in Weymouth, MA: small postwar baths, mortar-bed tile, drains under old floors, fan venting and GFCI, and the permits involved.",
+ "answer": "Waterfront Construction remodels bathrooms in Weymouth, where 41% of homes went up in the 1950s, 1960s and 1970s. Bathrooms from those decades tend to be small, with a tub across the back wall and tile set in a thick bed of mortar, and that shapes what a remodel can change. Shower, tub and tile options in general are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The postwar bath, taken apart",
+   "paragraphs": [
+    "Census tables put 16% of the town's homes date from the 1950s, 12% from the 1960s and 13% from the 1970s. A bath from the earlier part of that span often has tile on walls and floor laid in mortar over wire mesh, an inch or more thick. It is solid, but heavy to remove, and the framing under it may have been cut down to make room for that bed, so the joists need a look once it is out. A cast iron tub may be trapped by the walls, which means breaking it up to get it out.",
+    "Under the floor are the drains. Older baths have cast iron or galvanized lines with lead joints, and the toilet flange may sit on a bend that cannot move far. Moving the toilet or the shower drain is plumbing permit work for a licensed plumber, and in a small room it decides the layout more than the tile does. Before choosing a curbless shower, find out whether the joists can be lowered or the floor dropped enough to slope it to the drain."
+   ]
+  },
+  {
+   "heading": "Waterproofing and air",
+   "paragraphs": [
+    "A shower that will last needs a waterproof layer behind the tile: a sheet membrane or a liquid-applied one over cement board or foam board, sealed at every seam, niche and valve. Tile and grout alone are not waterproof. Ask the estimate to name the system and to show that the pan was flood-tested before tile goes down.",
+    "A bath of this age may vent its fan into the attic, or have no fan at all, only a window. The current rule is that the exhaust fan is ducted all the way outside, and every receptacle in the room has ground-fault protection. In a small room the fan should be sized for the space and run long enough after a shower to clear the steam, or the new paint and grout will mildew.",
+    "New tile on the same walls is outside the building permit; relocating a wall is not. The building office is on our [Weymouth page](/service-areas/weymouth)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished baths we can show",
+  "text": "Our bath gallery gathers completed projects without town names: walk-in showers finished in tile, a pair of neo-angle enclosures, a tub-shower closed by one swinging glass panel, all with frameless glass. No photo there is labeled as Weymouth."
+ },
+ "faqs": [
+  {
+   "q": "Can the old pink or green tile stay?",
+   "a": "If it is sound and you like it, yes. Replacing the fixtures and keeping a mortar-bed wall saves the heaviest part of the demolition."
+  },
+  {
+   "q": "Is it worth replacing a cast iron tub?",
+   "a": "If the enamel is worn, refinishing is one option; if the layout changes, it has to go. Getting it out of a small room usually means breaking it."
+  },
+  {
+   "q": "Do I need a permit to replace a vanity in the same spot?",
+   "a": "Not a building permit. The water and drain connections are a licensed plumber's job, and moving the drain needs a plumbing permit."
+  }
+ ],
+ "derived": {
+  "41": "16+12+13"
+ },
+ "sources": "Census ACS 2020-2024 (B25034); MA plumbing and electrical rules (GFCI, exhaust to outdoors)."
+}

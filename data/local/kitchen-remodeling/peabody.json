@@ -1,0 +1,47 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "peabody",
+ "meta": "Kitchen remodeling in Peabody, MA: what 1950s and 1960s houses hide behind the cabinets, which trades and permits a layout change needs. Free estimate.",
+ "answer": "The typical Peabody home was built in 1966, and 31% of the city's houses date from the 1950s or 1960s, so a kitchen remodel here often opens walls framed in that postwar era. Waterfront Construction plans and builds kitchens in the city; how a remodel is scoped and sequenced is on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a postwar kitchen",
+   "paragraphs": [
+    "Census figures put 13% of Peabody homes in the 1950s and 18% in the 1960s, and the median year built lands in 1966. Kitchens from those years were small and closed, sized for a stove, a sink under the window and a run of base cabinets, and their walls can hold several surprises at once.",
+    "Wiring is the first. A house of that age may still have ungrounded two-wire circuits, or a single kitchen circuit shared with the dining room, and a modern kitchen needs dedicated circuits for the range, the dishwasher, the disposal, the microwave and the countertop outlets. Plumbing is the second: galvanized steel supply lines and cast-iron drains were common then, and once the wall is open it is usually cheaper to replace them than to tie new work into pipe that is already narrowing inside. The third is the wall itself, plaster on wire lath or early drywall, sometimes with an old exhaust duct that ended in the attic instead of outside.",
+    "None of that can be priced from the doorway. The estimate should carry an allowance or a stated assumption for each of these items, so a discovery behind the wall becomes a known change instead of an argument."
+   ]
+  },
+  {
+   "heading": "Which trades, which permits",
+   "paragraphs": [
+    "New cabinets, counters, flooring and paint need no building permit in Massachusetts. Taking out or moving a wall does, and in a house from the 1950s or 1960s the wall between kitchen and dining room is often carrying ceiling joists, so someone has to confirm what it holds before it goes. Moving the sink requires a plumbing permit from a licensed plumber, a gas range line needs a licensed gas fitter, and new circuits need a licensed electrician who pulls the electrical permit.",
+    "Peabody's electricity comes from the municipal light plant. If the new kitchen pushes the panel past its capacity, a service upgrade involves the light plant's schedule as well as the electrician's, so ask early whether the existing service is enough.",
+    "Order matters. Demolition and any structural change come first, then rough plumbing, gas and wiring with their inspections, then insulation and wallboard, and only then cabinets and counters. A proposal that lists these stages, and who is responsible for each inspection, is easier to compare with another bid. City details are on our [Peabody page](/service-areas/peabody)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we photographed",
+  "text": "Our kitchen remodel in Mansfield, about 37 miles southwest of Peabody, is photographed complete: painted white shaker doors, an island in dark veined stone that drops to the floor at its end, a row of three glass pendants, gray tile behind the counters. Only the finished room is pictured; the wiring, plumbing and walls behind it are not documented, and that house was not a 1960s home in this city."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to redo my kitchen in Peabody?",
+   "a": "Not for cabinets, counters and finishes alone. Moving walls, plumbing, gas lines or adding circuits each brings a permit, pulled by the trade doing that work."
+  },
+  {
+   "q": "Can the wall between my kitchen and dining room come out?",
+   "a": "Often, with a beam sized for what the wall carries. Find out first whether ceiling joists or a second floor rest on it."
+  },
+  {
+   "q": "Should old pipes be replaced during a kitchen remodel?",
+   "a": "If the walls are open and the supply lines are galvanized steel, replacing them then costs far less than opening the new kitchen later."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25035); MassGIS utility layers; MA plumbing, gas and electrical permit rules.",
+ "derived": {
+  "31": "13+18"
+ }
+}

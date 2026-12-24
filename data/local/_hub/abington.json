@@ -1,0 +1,59 @@
+{
+ "service": "_hub",
+ "town": "abington",
+ "meta": "Abington, MA home projects: what public records say about the town's houses, permits filed online through Town Hall, and the local wetlands by-law.",
+ "answer": "Abington is a Plymouth County town about 39 miles east of our Northborough office, and Waterfront Construction takes on all ten of its home services there, from re-siding and new windows to kitchens, baths and additions. Below is what public records show about Abington's houses, where permits are filed, and the local rule that adds a step near wet ground.",
+ "sections": [
+  {
+   "heading": "A town that built in bursts",
+   "paragraphs": [
+    "The American Community Survey for 2020 to 2024 counts 6,479 homes in Abington, and the median one went up in 1970. That middle year hides an uneven history. About a fifth of the present stock, 21%, was already standing before 1940. A postwar wave followed in the 1950s, construction slowed through the 1960s, picked up again in the 1970s, and returned in the 2000s, when 13% of today's homes were built.",
+    "For a single street, that spread means a nineteenth-century farmhouse and a colonial framed with engineered joists can sit a few doors apart, and a scope written for one does not fit the other. A useful first visit writes down the build year, how the house is framed, and which systems earlier owners have already replaced, because those three facts decide most of what an estimate has to allow for.",
+    "Owners live in 73% of Abington's occupied homes and renters in 27%. Detached houses account for 4,095 homes, and another 1,170 are in buildings of five or more units, so condominium and apartment work is a real share of what gets built and repaired here. In a rented unit, the landlord signs, the tenant is home during the work, and both need the same schedule in writing.",
+    "The Census median home value for the town is $539,600. With that much tied up in the house, a written scope that separates structure, openings and finishes into their own lines is the simplest way to put two bids next to each other and see where they differ."
+   ]
+  },
+  {
+   "heading": "Permits at 500 Gliniewicz Way",
+   "paragraphs": [
+    "Abington's Building Department works out of Town Hall at 500 Gliniewicz Way. It issues building, electrical, gas and plumbing permits and enforces both the state building code and the town's own by-laws. Applications are made through the town's online permitting portal on OpenGov, linked from the department's page, and the same portal offers a public record search.",
+    "That search is worth a few minutes before any estimate. A finished basement, a porch enclosure or a deck that never had a permit changes what a new application can cover, and it is better to learn that at the kitchen table than at the first inspection.",
+    "Town Hall hours are listed as Monday to Thursday, 8:30am to 4:30pm, and Friday, 8:30am to 12:30pm; the department's number is (781) 982-2105. The building commissioner also serves as the town's zoning enforcement officer, so a setback question for a deck or an addition starts at the same desk. Wiring, plumbing and gas work is filed by the licensed tradesperson who performs it."
+   ]
+  },
+  {
+   "heading": "Wet ground and the Conservation Commission",
+   "paragraphs": [
+    "Abington has a wetlands protection by-law of its own, on top of the state Wetlands Protection Act, and the Conservation Commission at Town Hall administers both. A notice of intent filed under the state act can serve as the local application, the town charges its own fee, and the Commission may hold one combined hearing for the two.",
+    "The code website refused our request, so the by-law was read through a search engine's copy of its pages. The buffer distances it sets were not confirmed, so ask the Commission before planning work near a brook, pond or swamp."
+   ]
+  },
+  {
+   "heading": "Older buildings on the state list",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory holds 202 Abington buildings. The oldest dated entry is from 1735, and 156 date to the 1800s. Island Grove Park is listed as a National Register district. The state layer shows no local historic district in town, so no district commission sits between an owner and a new color or new siding. The exterior painting page for Abington goes through what that inventory means for the paint itself."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our nearest documented work",
+  "text": "No case study from Abington is on our site yet. The closest documented job is a kitchen remodel in Mansfield, about 15 miles west, photographed after completion: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows finished work in another town and says nothing about Abington's houses or its permit process."
+ },
+ "faqs": [
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "Rockland is about 2 miles northeast and Brockton about 4 miles west. Holbrook and Avon are near 5 miles away, Randolph about 6, and Hanover, Braintree and Weymouth between 7 and 8."
+  },
+  {
+   "q": "How can I see what was permitted on my house before?",
+   "a": "Use the public record search on Abington's OpenGov portal, reached from the Building Department page, or ask the department at Town Hall."
+  },
+  {
+   "q": "Do you hold a state registration?",
+   "a": "Yes. Massachusetts Home Improvement Contractor registration #196540, held by owner Ernando Nunes and active through 2028. It is required for work on owner-occupied homes of one to four units and can be checked on the state's lookup."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Abington Building Department page, read 2026-12-24; Abington wetlands by-law, ecode360 search-engine copy.",
+ "derived": {}
+}
