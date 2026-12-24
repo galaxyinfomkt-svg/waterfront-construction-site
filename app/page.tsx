@@ -13,7 +13,6 @@ import { PHOTO_CAPTIONS, servicesCountWord } from "@/lib/services";
 import { homeFaqs } from "@/lib/faq";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
 import { projects, type Project } from "@/lib/projects";
-import { displayAddress } from "@/lib/address";
 import { posts } from "@/lib/posts";
 import { pageMeta } from "@/lib/seo";
 import { pageGraph, webPageNode, imageNode, BUSINESS_ID, OWNER_PAGE } from "@/lib/schema";
@@ -178,24 +177,10 @@ export default function Home() {
               {`${site.owner} founded ${site.name} in Northborough, Massachusetts, in ${site.founded}, and has ${site.experience}+ years of hands-on construction experience. The company has completed ${site.projectsCompleted}+ projects, in ${site.townsWithProjects}+ towns, from kitchens and bathrooms to additions, decks and exteriors.`}
             </p>
             {/* .facts (globals.css): label over value, centered, one hairline row per pair. */}
+            {/* Fase 2 (24/12/2026): the full facts list lives on /about; the home keeps the seals (registration, insurance). */}
             <dl className="mt-8 facts">
-              <div><dt className="eyebrow">Business</dt><dd>{site.name}</dd></div>
-              <div>
-                <dt className="eyebrow">Owner</dt>
-                <dd><Link href={OWNER_PAGE} className="link">{site.owner}</Link>, {site.experience}+ years of hands-on construction experience</dd>
-              </div>
-              <div><dt className="eyebrow">Founded</dt><dd>{site.founded}, Northborough, MA</dd></div>
               {credentials && (<div><dt className="eyebrow">Registration</dt><dd>{credentials}</dd></div>)}
               <div><dt className="eyebrow">Insurance</dt><dd>Insured; certificate of insurance on request</dd></div>
-              <div><dt className="eyebrow">Track record</dt><dd>{site.projectsCompleted}+ projects completed, in {site.townsWithProjects}+ towns</dd></div>
-              <div>
-                <dt className="eyebrow">Service area</dt>
-                <dd>{AREA_SENTENCE} (<Link href="/service-areas" className="link">full list</Link>)</dd>
-              </div>
-              <div><dt className="eyebrow">Address</dt><dd>{displayAddress}</dd></div>
-              <div><dt className="eyebrow">Phone · Hours</dt><dd><a href={site.phoneHref} className="link tel">{site.phone}</a> · {site.hours}</dd></div>
-              <div><dt className="eyebrow">Estimates</dt><dd>Free and itemized</dd></div>
-              <div><dt className="eyebrow">Financing</dt><dd>Not offered</dd></div>
             </dl>
             <div className="mt-8 flex flex-col sm:flex-row items-center sm:justify-center gap-3 sm:gap-x-6">
               <Link href={OWNER_PAGE} className="btn btn-secondary w-full sm:w-auto">Meet {site.owner}</Link>

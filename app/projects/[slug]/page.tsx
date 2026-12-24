@@ -373,7 +373,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       )}
 
       {/* MID-PAGE ESTIMATE FORM — after the photo stages (or the overview), on the surface opposite its neighbours */}
-      <FormBand tone={tone("form")} heading={`Want a ${p.category.toLowerCase()} like this one?`} />
+      <FormBand tone={tone("form")} heading={`Want something like the ${p.shortTitle}?`} />
 
       {/* VIDEOS — each with a written description (the clips have no sound) */}
       {restVideos.length > 0 && (

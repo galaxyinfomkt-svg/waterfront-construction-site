@@ -3,13 +3,12 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PhoneIcon, ArrowLabel } from "@/components/chrome-icons";
-import StatsRow from "@/components/StatsRow";
 import EstimateForm from "@/components/EstimateForm";
 import FormBand from "@/components/FormBand";
 import CtaRow from "@/components/CtaRow";
 import { EstimateLink } from "@/components/chrome-client";
 import Typeset from "@/components/Typeset";
-import { site, services, stats, serviceArea } from "@/lib/site";
+import { site, services, serviceArea } from "@/lib/site";
 import { servicesCountWord } from "@/lib/services";
 import { projects } from "@/lib/projects";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
@@ -106,7 +105,7 @@ export default function AboutPage() {
               </figure>
             )}
             <p className="mt-6 text-lead text-ink/80 max-w-[34em] mx-auto">
-              {`${site.owner} founded ${site.name} in Northborough in ${site.founded} and leads it today. He has ${site.experience}+ years of hands-on construction experience.`}
+              {`Since ${site.founded}, when he set up shop in Northborough, ${site.owner} has led the company day to day; his time on job sites adds up to ${site.experience}+ years.`}
             </p>
             <p className="mt-4 text-muted max-w-[38em] mx-auto">
               {`The company has completed ${site.projectsCompleted}+ projects in ${site.townsWithProjects}+ towns, across ${servicesCountWord} services: ${services.map((s) => s.short.toLowerCase()).join(", ")}. Every project starts with a free, itemized estimate.`}
@@ -162,7 +161,7 @@ export default function AboutPage() {
       </section>
 
       {/* NUMBERS — exact labels (15+ is the owner's experience; the company dates from 2017) */}
-      <StatsRow label="Company numbers" className="pb-0" items={stats.map((s) => ({ value: s.value, label: s.value === `${site.experience}+` ? `${s.label} (owner ${site.owner})` : s.label }))} />
+
 
       {/* VALUES */}
       <section className="section" aria-labelledby="values-h">
