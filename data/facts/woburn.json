@@ -296,6 +296,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "City of Woburn Inspectional Services, headed by the Building Commissioner. The city applications page says applications are fully digital and processed through its CitizenServe online permitting portal; printable forms and documents are also posted there.",
+  "permitSource": "https://www.woburnma.gov/government/inspectional-services/applications-documents/ (read from the search-engine copy on 2026-12-24; office address and phone not confirmed, not named)",
+  "localRuleNote": "Local historic districts per MHC: Baldwin Homestead and Expanded Baldwin Homestead. Demolition delay and local wetlands rules not checked; none named."
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -315,6 +321,7 @@
   "18",
   "19",
   "21",
+  "24",
   "27",
   "29",
   "30",

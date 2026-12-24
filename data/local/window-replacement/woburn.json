@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "woburn",
+ "meta": "Window replacement in Woburn, MA: insert or full-frame, glass chosen for gas, oil or electric heat, and lead-safe work on the city's pre-1980 homes.",
+ "answer": "Replacing windows in Woburn starts with two choices: whether to set an insert into the old frame or remove the whole unit, and which glass package suits the way the house is heated. On most of the city's homes there is a third issue, because any window replacement on a pre-1978 house falls under Massachusetts lead-safe rules. Frame materials and brands are discussed on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Pocket insert versus a new frame",
+   "paragraphs": [
+    "An insert (pocket) window slides into the existing frame after the sashes, stops and weights come out. It leaves interior trim and exterior casing in place, which keeps the job neat, but it shrinks the glass area and depends on the old frame being square and sound. Full-frame work strips the opening back to the studs and header, so the installer can see the framing, fix rot at the sill, flash the opening properly and air-seal the gap between frame and studs.",
+    "Ask the estimator to open one sill or check it with a probe before recommending inserts. If the sill crumbles, inserts only cover the problem. Also ask how the empty weight pockets in older double-hung frames will be insulated, since they are open channels to the outside."
+   ]
+  },
+  {
+   "heading": "Glass for the way Woburn heats",
+   "paragraphs": [
+    "Of 16,432 occupied homes, the Census counts 51% heated by utility gas, 29% by fuel oil and 17% by electricity. Oil and electric resistance heat cost more per unit of warmth than gas in most years, so in those homes the window's U-factor pays back faster and is worth comparing line by line. Double glazing with a low-e coat and argon fill is the usual starting spec; triple glazing adds weight and cost, and it makes the most sense on north walls and in rooms that are hard to heat.",
+    "Read the label on each unit: U-factor for heat loss, solar heat gain coefficient for sun through south and west glass, and air leakage. A salesperson still quoting the 25C federal tax credit is out of date: it stopped applying to windows installed after December 31, 2025."
+   ]
+  },
+  {
+   "heading": "Lead rules on most of the housing",
+   "paragraphs": [
+    "Census data put 63% of Woburn's homes before 1980. For any of them from before 1978, Massachusetts lead-safe rules (454 CMR 22.00) govern each window swapped, with no size floor. That means containment plastic, wet methods, HEPA cleanup and a renovator trained under the state program. Ask to see each of those written into the scope.",
+    "Replacement windows need a building permit in Massachusetts. In Woburn the application goes through the city's online portal. Egress size matters in bedrooms: a replacement cannot make a required escape opening smaller. Read more about local housing on our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our Lynnfield project",
+  "text": "Our Lynnfield photos, about 7 miles northeast, picture black units framed into a new addition, including three with arched heads, plus fresh windows across the wrapped upper story of the original house. New openings and replacements appear together on one exterior project. They do not show an insert installation or a Woburn home."
+ },
+ "faqs": [
+  {
+   "q": "Are insert windows a good choice in Woburn?",
+   "a": "They can be when frames are square and sills are solid. Where rot or out-of-square frames show up, full-frame replacement is the safer route."
+  },
+  {
+   "q": "Does lead law apply to one window?",
+   "a": "For a pre-1978 home, yes. Even a single window counts as covered work under the state rules."
+  },
+  {
+   "q": "Will Woburn require a permit for new windows?",
+   "a": "Yes. Replacement windows need a building permit in Massachusetts, filed with the city's Inspectional Services."
+  }
+ ],
+ "sources": "Heating fuel: ACS 2020-2024 (B25040). Housing age: ACS 2020-2024 (B25034). Lead: 454 CMR 22.00. Federal credit: IRS 25C. Permit filing: woburnma.gov Inspectional Services.",
+ "derived": {}
+}

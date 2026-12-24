@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "woburn",
+ "meta": "Home additions in Woburn, MA: zoning setbacks, the 2025 ADU rule, a 30 psf flat roof snow load, and matching a new wing to the old house.",
+ "answer": "Adding floor area in Woburn starts on paper: what zoning allows on your lot, whether the new space could be an accessory dwelling unit, and what the structure must carry. Then comes the craft of tying new framing to an older house so it looks and performs as one building. Waterfront Construction itemizes design, foundation, framing and finish on a written estimate; the general [home additions page](/services/home-additions) explains each phase.",
+ "sections": [
+  {
+   "heading": "Zoning and the ADU rule",
+   "paragraphs": [
+    "Any addition requires a building permit and has to satisfy Woburn zoning: setbacks from the lot lines, height and lot coverage. Ask early for a plot plan that marks the existing house and the proposed footprint, because setbacks often decide the shape before any design work begins.",
+    "Starting February 2, 2025, a Massachusetts homeowner in a single-family zone may add one accessory dwelling unit without a special permit, as long as it stays within 900 square feet, or within half of the primary dwelling if that is smaller. Detached single-family homes number 7,932 in Woburn, 47% of the housing, so many lots qualify. An ADU still needs its own entry, egress, heating and fire separation, and the city can set site rules. If you plan for an aging parent or a renter, say so at the start."
+   ]
+  },
+  {
+   "heading": "Loads the new structure must carry",
+   "paragraphs": [
+    "For Woburn the state code lists 50 psf of ground snow and 30 psf on a flat roof. Where the new roof joins the existing one, drifting snow piles up in the valley and adds load, so rafter or truss sizes on the drawing should account for it. The foundation for the addition needs footings below frost depth, and the drawings should show how the new floor ties into the existing rim.",
+    "Woburn adopted the Stretch Energy Code on January 1, 2012. New conditioned space must meet those insulation and air-sealing requirements, which affects wall thickness and window choices."
+   ]
+  },
+  {
+   "heading": "Matching the old house",
+   "paragraphs": [
+    "An addition looks right when its roof pitch, eave depth, siding exposure and window proportions follow the original. Ask the designer how floor heights will align and how the transition between old and new floors will be made. Where the old foundation settled, a small step or a sloped threshold may be needed.",
+    "If your lot uses a septic system rather than city sewer, each added bedroom goes to the Board of Health for a Title 5 check. For more about the city, read our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition in our photo set",
+  "text": "Filmed in winter about 7 miles northeast in Lynnfield, our clips catch an addition mid-frame: green ZIP System walls standing over the gray siding of the original ground floor while rafters and red roof sheathing go on. They document tying new framing into an older house. They do not show Woburn zoning, an ADU, or the finished addition."
+ },
+ "faqs": [
+  {
+   "q": "Can I build an in-law unit on my Woburn lot?",
+   "a": "In a single-family zone, yes: one ADU of 900 square feet at most no longer needs a special permit since 2025, subject to site rules."
+  },
+  {
+   "q": "What decides the size of an addition?",
+   "a": "Lot-line setbacks, the height cap and coverage limits in local zoning, plus the structure needed to carry snow and floor loads."
+  },
+  {
+   "q": "Does an addition need the stretch energy code in Woburn?",
+   "a": "Yes. Woburn adopted the Stretch Energy Code in 2012, and new conditioned space must meet it."
+  }
+ ],
+ "sources": "Snow loads: 780 CMR 10th ed., Table 301.2(2). Energy code: Mass. DOER adoption list. Housing types: ACS 2020-2024 (B25024). ADU: MA law effective February 2, 2025. Title 5: 310 CMR 15.000.",
+ "derived": {}
+}

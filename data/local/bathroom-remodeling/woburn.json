@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "woburn",
+ "meta": "Bathroom remodeling in Woburn, MA: drains, venting and waterproofing in small older baths and in two- to four-family buildings.",
+ "answer": "Remodeling a bathroom in Woburn is about the parts you will never see again: drain lines, the exhaust fan's path outdoors and the waterproofing behind tile. Many baths in the city are small rooms in older houses or stacked units in multi-family buildings, which changes how each of those is done. Waterfront Construction itemizes them on a free written estimate; our [bathroom remodeling page](/services/bathroom-remodeling) covers fixture choices.",
+ "sections": [
+  {
+   "heading": "Small baths in older houses",
+   "paragraphs": [
+    "About 19% of Woburn's homes predate 1940 and another 19% date from the 1950s. Bathrooms from those years are often five by seven feet or so, with a tub on one wall, tile set in a mortar bed and plaster walls. Old mortar beds are heavy and sometimes hide rotted joists under the tub. When the floor comes up, check joist ends, the condition of the subfloor near the toilet flange, and any old notching for pipes.",
+    "In a small room, a curbless or low-curb shower needs a sloped floor and a recessed subfloor; ask whether joists can be lowered or whether the threshold will rise. A pocket door or an outswing door can free floor area."
+   ]
+  },
+  {
+   "heading": "Drains, venting and stacked units",
+   "paragraphs": [
+    "Woburn has many buildings with two to four homes: 19% of housing units sit in them. In those, bathrooms often stack, sharing a drain stack and sometimes a vent. Moving a toilet or shower drain needs a plumbing permit from a Massachusetts-licensed plumber, and in a shared building the work may affect the unit below. Ask how the ceiling below will be opened and closed and who notifies the other owner or tenant.",
+    "The exhaust fan must vent directly outdoors, not into the attic or a soffit cavity. Size it to the room and run the duct with as few bends as possible. Every bathroom receptacle needs GFCI protection."
+   ]
+  },
+  {
+   "heading": "Waterproofing behind the tile",
+   "paragraphs": [
+    "Tile and grout are not waterproof. Behind a shower, the backer board needs a continuous membrane, either sheet or liquid-applied, lapped into the shower pan or drain flange, with seams and screw holes sealed. Niches and benches need the same treatment. A flood test of the pan before tile goes down is worth asking for.",
+    "Retiling needs no building permit in Massachusetts; moving walls does. On houses built before 1978, removing more than 6 square feet of painted plaster in the room triggers lead-safe work. More about Woburn's homes is on our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers from our photo set",
+  "text": "Our bathroom photo set shows tiled walk-in showers, two neo-angle glass enclosures and a tub-shower with a hinged glass panel, all with frameless glass. The towns of those jobs are not published, so they show finish work only and not a Woburn bathroom or its plumbing."
+ },
+ "faqs": [
+  {
+   "q": "Can I turn a tub into a walk-in shower in Woburn?",
+   "a": "Usually. The drain may move, which needs a plumbing permit, and the floor must be sloped and waterproofed."
+  },
+  {
+   "q": "Where should the bathroom fan vent?",
+   "a": "Directly outdoors through a wall or roof cap. Venting into the attic is not allowed."
+  },
+  {
+   "q": "Does a two-family building change the remodel?",
+   "a": "Often. Shared drain stacks and the ceiling of the unit below have to be planned with the other household."
+  }
+ ],
+ "sources": "Housing age and building types: ACS 2020-2024 (B25034, B25024). Bath rules: 780 CMR, 248 CMR (plumbing), MA electrical code. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

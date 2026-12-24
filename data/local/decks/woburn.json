@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "woburn",
+ "meta": "Decks in Woburn, MA: footings below frost for 124 freezing nights a year, a 50 psf ground snow load, ledger flashing and the wetland review rule.",
+ "answer": "A deck in Woburn is a small structure that has to stand through about 124 frost nights a year and carry a ground snow load the state code sets at 50 psf for the city. The footings, the ledger connection to the house and any wetland review come before boards and railings. Waterfront Construction lists each of those on a written estimate; decking and railing materials are weighed on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "Climate normals from NOAA for 1991-2020 show about 124 freezing nights each year at Woburn's center, anywhere from 101 to 143 depending on the winter. Repeated freeze and thaw is what heaves shallow footings. Each post should sit on a concrete footing deeper than the frost line the building department requires, with a base wide enough for the load the post carries. Precast pier blocks resting on grass do not qualify as footings.",
+    "Ask how many footings the plan uses, how deep and how wide they are, and how the post connects to the concrete. A metal post base that holds the wood above the concrete lets it dry out and resists uplift."
+   ]
+  },
+  {
+   "heading": "Snow load and the ledger",
+   "paragraphs": [
+    "Table 301.2(2) of the state code lists a 50 psf ground snow load for Woburn. A deck must be framed for snow plus people, so joist size, span and spacing should be shown on the permit drawing, not chosen on site. Picture-frame borders, hot tubs and planters add weight that needs its own framing.",
+    "Where the deck attaches to the house, the ledger is bolted through the rim joist, not nailed to siding or trim. Flashing goes over the ledger and up behind the cladding so water runs past instead of into the house frame. When a ledger tears loose, the whole deck can drop. If the house rim can't take the load, a freestanding deck on its own beam line is the alternative."
+   ]
+  },
+  {
+   "heading": "Wet ground, lot shape and permits",
+   "paragraphs": [
+    "An attached deck needs a building permit in Massachusetts. Work closer than 100 feet to a wetland, brook or pond edge can require a Conservation Commission filing under 310 CMR 10.02, and the commission acts first, ahead of the building inspector. Ask the city's Inspectional Services, which takes applications through its online portal, whether your lot is mapped near a resource area.",
+    "On a narrow lot or a two-family with a shared yard, setbacks and who owns the land under the stairs matter as much as the framing. For more on Woburn's housing, read our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck from our photo set",
+  "text": "The Salem, NH job, roughly 21 miles north, wraps an above-ground pool: treated lumber framing, gray boards edged with a picture-frame border, white rails over black balusters, and steps both from the house and from the lawn. Being across the state line, it says nothing about Woburn permits or wetland filings."
+ },
+ "faqs": [
+  {
+   "q": "How deep should deck footings go in Woburn?",
+   "a": "Below the frost depth set by the local building official. The permit drawing should show footing depth and width."
+  },
+  {
+   "q": "Does a deck near wet ground need extra approval?",
+   "a": "Possibly. Inside the 100-foot buffer around a wetland, the commission can ask for a filing before any building permit."
+  },
+  {
+   "q": "Can a deck be built without attaching it to the house?",
+   "a": "Yes. A freestanding deck carries its own beam at the house side and avoids loading the rim joist."
+  }
+ ],
+ "sources": "Frost nights: NOAA RCC-ACIS, PRISM 1991-2020. Snow load: 780 CMR 10th ed., Table 301.2(2). Wetlands: 310 CMR 10.02. Permit filing: woburnma.gov Inspectional Services.",
+ "derived": {}
+}

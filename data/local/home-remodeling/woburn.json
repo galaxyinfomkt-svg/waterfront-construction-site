@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "woburn",
+ "meta": "Home remodeling in Woburn, MA: moving walls, finishing basements and reworking units in the city's 2,212 two-family and 4,254 larger-building homes.",
+ "answer": "A layout remodel in Woburn changes how an existing house works: walls come out, a basement becomes living space, or a unit in a two-family gets reorganized. Each of those has a structural side, a permit side and, in shared buildings, a neighbor side. Waterfront Construction prices the structure, the trades and the finish work separately; our [home remodeling page](/services/home-remodeling) covers the general process.",
+ "sections": [
+  {
+   "heading": "A city with many shared buildings",
+   "paragraphs": [
+    "The Census counts 2,212 Woburn homes in two-family buildings, 1,077 in buildings of three or four units, and 4,254 in buildings of five or more. That is a large share of the city where a remodel touches more than one household. In a two- or three-family house, ask about shared walls and fire separation between units, a common stair that has to stay usable during work, and utilities that may run through the other unit.",
+    "In condominium buildings, the association's rules often control which walls, floors and plumbing an owner may change, and approval usually comes before the city permit. Get that in writing before design."
+   ]
+  },
+  {
+   "heading": "Opening walls and carrying loads",
+   "paragraphs": [
+    "Removing or moving a wall needs a building permit in Massachusetts. Before calling a wall non-bearing, someone should trace what sits above it: joists landing on it, a point load from a beam, or a wall stacked on the floor above. If it carries load, the replacement is a beam sized for the span, posts with solid bearing down to the foundation and, where needed, a new footing in the basement slab.",
+    "Plumbing, gas and wiring changes need permits from Massachusetts-licensed trades. Woburn's Inspectional Services takes building applications through its online portal, and the trades file their own permits."
+   ]
+  },
+  {
+   "heading": "Basements and multi-step projects",
+   "paragraphs": [
+    "Finishing a basement starts with water: grading and gutters outside, a check for dampness through the slab and walls, and an insulation detail that lets the foundation dry. A new bedroom in a basement needs an emergency escape opening under IRC R310, which often means cutting a larger window opening into the foundation and adding a window well.",
+    "For a remodel spread over several rooms, ask for a phase plan that says which spaces stay usable, where the dust barriers go and how the kitchen or bath will be replaced temporarily. More background is on our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Structural work in our photos",
+  "text": "Our front porch addition in Needham, about 14 miles south, shows excavation along a colonial, a new concrete foundation and porch framing tied to the house wall. It shows how new structure meets an old house. It is not an interior layout change and not a Woburn home."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to take down a wall in Woburn?",
+   "a": "Yes. Removing or moving a wall needs a building permit in Massachusetts, filed through the city's online portal."
+  },
+  {
+   "q": "Can a basement bedroom be legal?",
+   "a": "Yes, if it has an emergency escape opening under IRC R310 and meets the code for ceiling height, heat and smoke alarms."
+  },
+  {
+   "q": "What changes in a two-family remodel?",
+   "a": "Fire separation, shared stairs and utilities that serve both units all need to be planned with the other household."
+  }
+ ],
+ "sources": "Building types: ACS 2020-2024 (B25024). Escape openings: IRC R310. Permits: 780 CMR and MA trade licensing. Permit filing: woburnma.gov Inspectional Services.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "woburn",
+ "meta": "Interior painting in Woburn, MA: prep on plaster and drywall, lead limits per room in pre-1978 homes, and painting around tenants in rentals.",
+ "answer": "Interior painting in Woburn comes down to surface prep, lead rules on older walls and trim, and planning around the people living in the home. In a city where 44% of occupied homes are rented, that last part often means scheduling work with a tenant in place. Waterfront Construction lists prep, primer and finish coats per room on a free estimate; products and sheens are covered on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, drywall and trim",
+   "paragraphs": [
+    "About 41% of Woburn's housing dates from before 1960, so many interiors still have plaster on lath or early gypsum lath. Plaster cracks along the lath lines and at door corners. Those cracks should be opened, taped with mesh and filled before painting; a coat of paint over a moving crack shows it again within a season. Drywall in newer homes is easier, but nail pops and seams need setting compound and sanding.",
+    "Ask what sheen goes where. Flat finishes hide wall flaws and suit ceilings; eggshell or satin wash better in halls and kitchens; semi-gloss is standard on trim and doors. Old oil-based trim needs a bonding primer before water-based paint, or it peels."
+   ]
+  },
+  {
+   "heading": "Lead limits room by room",
+   "paragraphs": [
+    "The state's lead-safe renovation rules (454 CMR 22.00) reach any paid job in a pre-1978 home that disturbs over 6 square feet of old paint inside a single room. Scraping a window sash and its sill, or sanding one door and its casing, can pass that threshold quickly. Lead-safe work means plastic sheeting, no dry sanding or heat guns at high temperature, HEPA vacuuming and a cleaning check before people move back in.",
+    "Children under six and pregnant residents face the highest risk from lead dust. In rentals, Massachusetts lead law also places duties on the owner. Ask the painter to describe the containment for each room in writing."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "Painting with people at home goes more smoothly one or two rooms at a time, with furniture moved to the center and covered, outlets and switch plates removed, and doors kept closed during sanding. In rental units, tenants should get notice of the dates, and the owner and painter should agree on access. Low-odor, low-VOC paint helps when bedrooms must be used the same night.",
+    "No building permit is required for painting indoors. For more on Woburn's housing, read our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does lead law apply to painting one room in Woburn?",
+   "a": "For a pre-1978 house, yes, once the prep on that room disturbs over 6 square feet of old paint."
+  },
+  {
+   "q": "Can plaster walls be painted without repairs?",
+   "a": "They can, but cracks return. Opening, taping and filling cracks first gives a lasting finish."
+  },
+  {
+   "q": "How does painting work in a rented unit?",
+   "a": "The owner and painter agree on dates and access, and tenants get notice. Lead rules also apply in older rentals."
+  }
+ ],
+ "sources": "Housing age and tenure: ACS 2020-2024 (B25034, B25003). Lead: 454 CMR 22.00. Permit: 780 CMR.",
+ "derived": {
+  "44": "100-56"
+ }
+}

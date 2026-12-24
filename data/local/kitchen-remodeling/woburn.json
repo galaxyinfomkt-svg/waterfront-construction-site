@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "woburn",
+ "meta": "Kitchen remodeling in Woburn, MA: layout, plumbing, gas and electrical permits, and what a 1950s or 1960s house hides behind its kitchen walls.",
+ "answer": "A Woburn kitchen remodel is planned around three things: the layout you want, which trades and permits that layout triggers, and what the age of the house means once the walls open. Waterfront Construction writes the cabinets, the trade work and the wall and floor repairs as separate lines on a written estimate. Planning steps that apply anywhere are laid out on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar kitchens are the common starting point",
+   "paragraphs": [
+    "Census figures put Woburn's typical home at 1968, and the 1950s alone account for 19% of the housing, with another 11% from the 1960s. Kitchens from those decades tend to be closed galleys or L-shapes with one window over the sink, one or two small circuits feeding the counters, and cast-iron or galvanized drains under the floor.",
+    "Opening that kitchen to a dining room usually means taking out a partition that could be holding up a floor or the roof. An estimator should check the joist direction in the basement and the attic before calling a wall non-bearing. If it carries load, the plan needs a sized beam and posts down to footings, and the price should show it."
+   ]
+  },
+  {
+   "heading": "Which work needs which permit",
+   "paragraphs": [
+    "In Massachusetts, cabinets, counters, flooring and paint need no building permit. Moving a wall or altering structure does. Moving the sink or dishwasher drain needs a plumbing permit from a Massachusetts-licensed plumber, and relocating a gas range needs a gas permit from a gas fitter holding a state license; just over half of Woburn's homes, 51%, are heated with utility gas, which often means a gas main already runs through the basement. Added circuits for an island, a microwave drawer or an induction range need an electrical permit filed by the electrician doing the work.",
+    "Woburn's Inspectional Services takes these applications online. Ask who pulls each permit and whether the inspection visits are built into the timeline in writing."
+   ]
+  },
+  {
+   "heading": "What to ask before demolition",
+   "paragraphs": [
+    "In pre-1978 houses, cutting out painted plaster or trim beyond 6 square feet per room brings in the state lead-safe rules (454 CMR 22.00). Older flooring layers and some ceiling textures may contain asbestos and should be tested before they are torn out.",
+    "Ask how range hood exhaust will leave the house, since a recirculating hood does little for moisture. Ask whether the subfloor will be checked for old leaks under the sink. Agree on how changes will be priced once walls are open. For more about Woburn's housing, read our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen from our photos",
+  "text": "About 31 miles south, our Mansfield kitchen photos capture the completed room: shaker cabinets in white, an island in dark veined stone that drops to the floor at the end, a row of glass pendants, three of them, and gray backsplash tile. Nothing behind the walls is pictured, and the house is not in Woburn."
+ },
+ "faqs": [
+  {
+   "q": "Does a kitchen remodel in Woburn need a building permit?",
+   "a": "Only when walls or framing are altered. Plumbing, gas and new circuits need their own permits from licensed trades."
+  },
+  {
+   "q": "Can I remove the wall between my kitchen and dining room?",
+   "a": "Often, once someone confirms what the wall carries. If it bears load, plan for an engineered beam with posts down to proper footings."
+  },
+  {
+   "q": "Is lead a concern in a kitchen remodel?",
+   "a": "For homes from before 1978, yes, as soon as demolition disturbs over 6 square feet of old paint per room."
+  }
+ ],
+ "sources": "Housing age: ACS 2020-2024 (B25034, B25035). Heating fuel: ACS 2020-2024 (B25040). Lead: 454 CMR 22.00. Permits: 780 CMR and MA trade licensing rules.",
+ "derived": {}
+}

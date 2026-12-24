@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "woburn",
+ "meta": "Exterior painting in Woburn, MA: prep for 841 inventoried historic buildings, lead rules on pre-1978 wood and review in the Baldwin Homestead districts.",
+ "answer": "Exterior painting in Woburn depends on preparation more than paint: what the old coating is, how much of it has to come off, and whether the house sits in one of the city's two local historic districts. Waterfront Construction itemizes scraping, repairs, primer and finish coats separately. Coating choices are covered on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "A city of Victorian and Revival wood",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 841 buildings and sites in Woburn, 492 of them dated to the 1800s and the oldest recorded in 1642. The styles most often noted are Colonial Revival, Italianate (93 entries), Queen Anne (90) and Greek Revival (68). Those houses carry brackets, cornices, turned porch posts and layered trim, and each detail is a place where paint traps water and fails.",
+    "On ornate trim, ask how much scraping and hand sanding the price includes, how loose joints will be reglued or replaced, and whether rotted pieces will be copied in wood or a composite. Paint over bare, weathered wood without primer peels within a few seasons; an oil-based or bonding primer on bare areas is standard."
+   ]
+  },
+  {
+   "heading": "Lead on older siding and trim",
+   "paragraphs": [
+    "Houses built before 1978 can carry lead paint in their older layers. When paid work disturbs more than 20 square feet of painted exterior surface on such a house, Massachusetts lead-safe rules (454 CMR 22.00) apply: ground sheeting, misting, no open-flame burning or uncontained power sanding, and daily cleanup. Ask the painter to show the state renovator training and to describe the containment in the written scope.",
+    "Pressure washing at high pressure drives water into clapboard joints and can spread lead chips across the yard. A low-pressure wash with a cleaner, followed by hand prep, is gentler on old wood."
+   ]
+  },
+  {
+   "heading": "Historic districts and permits",
+   "paragraphs": [
+    "Woburn has two local historic districts recorded by the MHC, the Baldwin Homestead Historic District and its expanded district. Under M.G.L. c.40C, changes visible from a public way in a local district need the commission's approval first; some commissions review paint color, many do not. If your house is in one of them, ask the city before choosing colors. The Middlesex Canal is listed on the National Register, which by itself does not add a review for private paint.",
+    "Painting needs no building permit under the state building code. For background on Woburn's housing, see our [Woburn page](/service-areas/woburn)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need permission to repaint in a Woburn historic district?",
+   "a": "Only if the local district commission reviews color. Ask the city before ordering paint if your house is in the Baldwin Homestead districts."
+  },
+  {
+   "q": "When does lead law apply to exterior painting?",
+   "a": "On houses built before 1978, when the work disturbs more than 20 square feet of painted surface outside."
+  },
+  {
+   "q": "Is a permit needed to paint a house in Woburn?",
+   "a": "No. Painting needs no building permit under the Massachusetts building code."
+  }
+ ],
+ "sources": "Historic inventory and districts: Massachusetts Historical Commission (MACRIS) via MassGIS. Lead: 454 CMR 22.00. Historic districts: M.G.L. c.40C. Permit: 780 CMR.",
+ "derived": {}
+}
