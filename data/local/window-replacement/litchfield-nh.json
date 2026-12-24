@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "litchfield-nh",
+ "meta": "Window replacement in Litchfield, NH: in-kind swaps need no town permit, and with 42% of homes on oil and 38% on propane, better glass pays back sooner.",
+ "answer": "Swapping a window for one of the same size in Litchfield, NH is on the town's permit-free list, though enlarging an opening or cutting a new one is a question for the Building Department first. Waterfront Construction measures and lists every sash before pricing; frame types and glazing are compared on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heat that comes by truck",
+   "paragraphs": [
+    "The Census tallies 3,023 occupied homes in Litchfield. Fuel oil heats 1,272 of them and bottled gas, usually propane, heats 1,149: 42% and 38%, so roughly 80% of households buy their heat from a delivery truck. Piped utility gas reaches only 6%, and 7% heat with electricity.",
+    "That mix matters for glazing. Every BTU leaking through a pane was paid for at a delivered-fuel price, which tends to shorten the payback on a better insulating unit compared with a house on natural gas. Low-e double glazing with argon is the common baseline. Triple glazing earns a look in cold bedrooms on the north and east faces. Rooms that bake in July, such as one facing west above a sunny patio, may want a coating that blocks more solar gain, while a sunny room that is chilly in January may want the opposite. Ask for the rated U-factor and SHGC printed beside each opening on the order, so you can see which glass went where."
+   ]
+  },
+  {
+   "heading": "Keeping the old frame or pulling it",
+   "paragraphs": [
+    "A pocket or insert unit slides into the frame that is already there, leaving casings and interior trim untouched. It is only as good as that frame: if the jamb is out of square, soft at the sill or wet behind the trim, the new unit inherits the problem. Removing the whole frame exposes the framing around it, so a soft sill plate can be cut out, gaps can be filled with low-expansion foam, and new flashing tape can be lapped into the housewrap.",
+    "Original sash on 1970s and 1980s houses here were typically wood or a first-generation vinyl, and some frames may have been taking on water for decades. Taking the casing off the worst window in the house before deciding is cheap insight. The order sheet should name each window by room, with its measured size, style, and how it opens, and the estimate should say in writing what is done and charged if the sill turns out to be rotten."
+   ]
+  },
+  {
+   "heading": "Paint dust and the town's list",
+   "paragraphs": [
+    "On any house built before 1978, taking out old sash and stops disturbs paint that may contain lead, and the EPA renovation rule then sets how the work area is sealed and cleaned. If the plan grows an opening, adds a header or creates a new window, check with the town before the units are ordered; the filing route is on our [Litchfield, NH page](/service-areas/litchfield-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window installs we have documented",
+  "text": "Our Lynnfield, MA case study, about 30 miles southeast, includes black windows set in a new two-story wing, three of them arch-topped, along with replacement units on the original house's upper floor after it was wrapped. What it records is new units in freshly wrapped walls. Insert replacements and Litchfield homes are not part of it."
+ },
+ "faqs": [
+  {
+   "q": "Is a bay or bow window an in-kind replacement?",
+   "a": "Usually not, because it changes the opening and often the framing below it. Check with the Building Department before ordering one."
+  },
+  {
+   "q": "Should I replace all the windows at once?",
+   "a": "Not necessarily. Start with the ones that leak or have rot; a room-by-room schedule lets you phase the work and still match styles later."
+  },
+  {
+   "q": "Does a propane-heated house need triple glazing?",
+   "a": "Nothing requires it. Because the fuel is delivered, better glass tends to pay back sooner, so price both options and compare the rated U-factors."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040); Litchfield 'What Requires a Building Permit', search-engine copy 2026-12-24.",
+ "derived": {
+  "2421": "1272+1149",
+  "80": "42+38"
+ }
+}

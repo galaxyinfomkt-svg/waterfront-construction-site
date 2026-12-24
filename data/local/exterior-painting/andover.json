@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "andover",
+ "meta": "Exterior painting in Andover, MA: prep on Greek Revival and Federal trim, lead-safe work on pre-1978 houses, color review in the historic districts.",
+ "answer": "Most of the work in repainting an Andover house happens before a can is opened: scraping, carpentry repairs and priming on wood that may carry a century of earlier coats. We repaint siding and trim on Andover homes, and coatings, sheens and the order of a job are explained in our [house painting overview](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Older wood, older paint",
+   "paragraphs": [
+    "Half of Andover's homes were built in 1973 or earlier, the Census median, and 60% predate 1980. On any house from before 1978, treat the bottom coats as lead paint until a test says otherwise. When paid work disturbs over 20 square feet of old paint outside, state lead-safe practices govern the job: how surfaces are scraped, how ground sheeting catches the chips and how the site is cleaned at the end of each day. The painter should put that containment plan in writing, with how windows and doors will be covered.",
+    "Preparation is where bids differ most. Flaking paint comes off with scrapers and the edges get sanded smooth, exposed wood takes an oil-based or bonding primer while it is still clean, gaps at joints get caulk, and failed window glazing is redone before the finish coats. Soft sills, fascia boards and corners call for carpentry, not paint; a quoted hourly or per-board rate for that repair work keeps surprises from turning into disputes."
+   ]
+  },
+  {
+   "heading": "Trim on the houses the state has recorded",
+   "paragraphs": [
+    "After Colonial Revival, Greek Revival (128 records) and Federal (111) are the styles the state's inventory lists most for Andover. Their trim is the hard part of the job: wide corner boards, pilasters, cornice returns, fluted door surrounds and dentil moldings, all with end grain that soaks up water. Those details take more prep time than the flat walls and deserve their own line on the estimate, not a share of a single whole-house figure.",
+    "The season is short. On average 29 days a year in town never climb above freezing, and paint makers print a minimum air and surface temperature that has to hold for hours after application. Plan late-fall work around that, starting with the north side so it has time to dry."
+   ]
+  },
+  {
+   "heading": "District rules and permits",
+   "paragraphs": [
+    "Repainting is not permitted work under the Massachusetts building code. Inside Andover's two local historic districts, Ballardvale and Central Street, a district commission has a say over exterior changes the street can see; whether a new color counts as one varies from district to district, so call before choosing a palette. Contacts and the other town rules are on our [Andover page](/service-areas/andover)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is there a way to confirm lead in my paint?",
+   "a": "A licensed lead inspector or risk assessor can test the layers. Without that test, every Massachusetts house built before 1978 is handled as if lead is present."
+  },
+  {
+   "q": "Is pressure washing enough prep?",
+   "a": "No. Washing takes off dirt and chalk, not loose paint, and on old wood high pressure drives water into the grain and the joints. Scraping and priming still follow."
+  },
+  {
+   "q": "Do I need the commission's approval for the same color?",
+   "a": "Commissions differ on whether repainting in the existing color counts as a change. A short call to the commission before the work starts settles it for your house."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035); MACRIS inventory through MassGIS; NOAA normals 1991-2020; 454 CMR 22.00; M.G.L. c.40C; 780 CMR.",
+ "derived": {}
+}

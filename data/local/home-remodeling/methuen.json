@@ -1,0 +1,43 @@
+{
+ "service": "home-remodeling",
+ "town": "methuen",
+ "meta": "Whole-house remodeling in Methuen, MA: opening walls, beams, basement bedrooms with egress, and units in apartment and condo buildings. Free estimate.",
+ "answer": "Methuen counts 3,170 homes in buildings with five or more units, so a remodel in the city is as likely to mean one condo inside a bigger structure as a whole single-family house. Waterfront Construction, about 36 miles southwest in Northborough, reworks layouts in both settings: moved walls, new beams, finished basements and reorganized floors. The overall process and scope are set out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "One unit in a five-plus building",
+   "paragraphs": [
+    "In a condominium of that size, what an owner controls may stop at the inside face of the wallboard. Structure, plumbing stacks, rated separations and anything touching a shared wall, floor or ceiling usually belong to the association. Read the governing documents and rules first, then plan on handing drawings and a schedule to the board or the property manager. Many associations also set rules on freight elevator bookings, contractor parking, debris containers and quiet hours.",
+    "Fire separation is the biggest constraint. Relocating a wall that forms part of a fire-rated assembly between units, or opening the ceiling under an upstairs neighbor, must leave that rating intact. Noise is next: a hard floor laid over someone else's bedroom may need an approved sound mat."
+   ]
+  },
+  {
+   "heading": "Moving walls and finishing basements in a house",
+   "paragraphs": [
+    "In a single-family house the typical change is taking out or shifting interior walls. Any layout change needs a building permit. A bearing wall comes out only after a beam sized for its span is in, with its posts landing on real footings, not on a thin basement slab. Each new or relocated pipe, gas line or circuit needs its own permit from a Massachusetts-licensed plumber, gas fitter or electrician.",
+    "A finished basement adds living space without enlarging the house. If a room down there will be a bedroom, it needs an emergency escape opening, a window or door meeting the code's size and sill-height limits, frequently with an excavated well outside it. Deal with water before framing: white mineral bloom on the concrete, damp slab in spring or a sump pump that cycles often all call for grading, gutter or drainage work first.",
+    "Older houses bring old materials. Paint from before 1978 may contain lead, and plaster, pipe wrap or old floor tile may contain asbestos. Test ahead of demolition and write the results into the scope. How city permits work is summarized on our [Methuen service-area page](/service-areas/methuen)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The nearest related job",
+  "text": "No interior remodel of ours is published as a case study. The structural job we can point to is a covered porch built across the front of a two-story colonial in Needham, some 31 miles south: digging, a fresh concrete foundation and the porch framing. It does not show walls moved inside a house."
+ },
+ "faqs": [
+  {
+   "q": "Do I need the condo board's approval to remodel my unit?",
+   "a": "Usually, for anything beyond paint and finishes. Read your association's documents and get approval in writing before ordering materials."
+  },
+  {
+   "q": "Can a basement in Methuen become a legal bedroom?",
+   "a": "Yes, if it has an emergency escape opening that meets the code, enough ceiling height, and dry conditions. The building permit confirms it."
+  },
+  {
+   "q": "How can I tell if a wall is bearing?",
+   "a": "Check the joist direction above it and whether a beam, post or wall lines up under it below. Have a contractor or engineer confirm before it is removed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR; IRC R310; MA plumbing, gas and electrical permit rules."
+}

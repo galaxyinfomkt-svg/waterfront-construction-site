@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "litchfield-nh",
+ "meta": "Interior painting in Litchfield, NH: 13% of homes are rented, 72 heat with wood, and walls in pre-1978 rooms need lead-safe prep.",
+ "answer": "Interior painting in Litchfield, NH needs no building permit, but the rooms still deserve a plan: furniture, prep, ventilation and, in older houses, lead. Waterfront Construction writes interior estimates room by room; the general process is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals and occupied homes",
+   "paragraphs": [
+    "The Census counts 13% of Litchfield's occupied homes as rented. A landlord repainting between tenants has a short window and an empty unit; an owner painting an occupied house needs rooms done in an order that keeps beds and the kitchen usable. Ask how furniture will be moved and covered, which rooms will be closed each day, and how long the paint needs before it can be touched or cleaned.",
+    "Low-VOC paints reduce odor for people living in the house. Ventilation still matters, especially in bedrooms painted the same day they are used. In a rental turnover, the estimate should separate patching of nail holes, anchors and dents left by the last tenant from the painting itself, since that repair work varies far more from unit to unit than the paint does."
+   ]
+  },
+  {
+   "heading": "Wood heat, smoke and stains",
+   "paragraphs": [
+    "The Census lists 72 homes in town heated mainly with wood. A wood stove leaves fine soot on ceilings and walls, especially above the stove and in rooms with poor air movement. Painting over it without cleaning gives a dull, uneven finish and can bleed through. Wash with a degreasing cleaner, prime with a stain-blocking primer, then finish.",
+    "The same applies to kitchens over a gas or propane range and to water stains on ceilings. A stain-blocking primer is the step that keeps the mark from coming back. Ceilings in houses from the 1970s and 1980s are often textured; scraping or wetting old texture can release whatever it was made with, so have a sample tested before anyone sands or skims it."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "For any room in a house built before 1978, sanding or scraping old paint can release lead dust. The federal EPA renovation rule sets how a contractor contains the room, cleans up and checks the result when enough painted surface is disturbed. Ask for the containment plan before work starts. Litchfield's permit list and filing steps are summarized on our [Litchfield, NH page](/service-areas/litchfield-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Finished walls in a Mansfield, MA kitchen",
+  "text": "Our nearest finished-interior case study is a kitchen remodel in Mansfield, MA, about 58 miles south, with white shaker cabinets, a dark island, glass pendants and a gray tile backsplash. It is not a painting job. It shows a finished room, not wall prep or repainting in Litchfield."
+ },
+ "faqs": [
+  {
+   "q": "Can I paint over wallpaper?",
+   "a": "It is possible with an oil-based primer, but seams and bubbles often show. Removing the paper first gives a better result."
+  },
+  {
+   "q": "Flat, eggshell or satin?",
+   "a": "Flat hides flaws on ceilings, eggshell suits most walls, and satin or semi-gloss works for trim and bathrooms."
+  },
+  {
+   "q": "Does a landlord need lead testing before painting?",
+   "a": "If the building predates 1978 and painted surfaces will be disturbed, the federal rule applies to the contractor doing the work."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25003, B25040); EPA RRP rule; Litchfield permit list, search-engine copy 2026-12-24.",
+ "derived": {}
+}

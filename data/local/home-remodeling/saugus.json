@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "saugus",
+ "meta": "Home remodeling in Saugus, MA: opening walls in pre-1960 houses, finishing basements with egress, 1970s and 1980s layouts, and condo units.",
+ "answer": "Saugus homeowners who want rooms opened up, a basement turned into living space, or a condo unit rearranged run into the same first question: what the framing is carrying. 47% of homes in town predate 1960, and Waterfront Construction plans layout changes around that age. The scope of whole-house work in general is on our [remodeling overview](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Before 1960: walls that carry more than you think",
+   "paragraphs": [
+    "Older houses were framed by eye and by habit more than by calculation. A partition wall in the middle of a pre-1960 house may hold up ceiling joists that were spliced over it, a chimney may have been framed around with doubled headers, and a plaster wall adds weight and stiffness that disappears once it comes down. Removing a wall starts in the basement, where a girder or a post line below usually marks a bearing wall above.",
+    "The estimate should name the beam that replaces a bearing wall, its size and who sized it, the posts that carry it, and what it lands on. Layout and wall changes need a building permit. Relocated pipes, gas lines and circuits belong to the licensed trades, who pull separate permits, and in a house built before 1978 the demolition of painted surfaces brings in the lead-safe rules."
+   ]
+  },
+  {
+   "heading": "1970s and 1980s houses and their basements",
+   "paragraphs": [
+    "The Census places 11% of Saugus homes in the 1970s and 14% in the 1980s. Houses from those years are more likely to have roof trusses that span from outside wall to outside wall, which can leave the interior partitions free of roof load, and many sit over full basements that invite a family room or an extra bedroom. Confirm the truss layout in the attic before assuming any wall is free to go.",
+    "A finished basement starts with water: check for efflorescence on the foundation, a working sump if there is one, and gutters that discharge away from the house. Rigid foam goes directly on the concrete; batts pushed against a cold foundation wall trap damp and grow mold. Any bedroom down there needs an emergency escape opening sized and set low enough to meet code, and in many cases that means saw-cutting the foundation and digging a window well outside it."
+   ]
+  },
+  {
+   "heading": "Remodeling inside a larger building",
+   "paragraphs": [
+    "The Census finds 2,050 Saugus homes inside buildings with five units or more, and reworking a unit there is a different job: shared walls and floors limit what can move, and in a condominium the association's rules come first. Party walls usually carry fire separation that cannot be cut into, plumbing stacks are shared, and work hours and elevator or stair use may be set by the board.",
+    "Get the association's written approval before a permit is filed, and ask which walls belong to the unit and which belong to the building. Town permit details are on our [Saugus page](/service-areas/saugus)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which walls can come out without a beam?",
+   "a": "Only ones carrying nothing but themselves. Check the attic and basement: joists that stop or lap over the wall, or a girder running beneath it, mean it carries load, and an engineer or seasoned framer should confirm before demolition."
+  },
+  {
+   "q": "Can a basement room count as a bedroom?",
+   "a": "Only with a code-compliant emergency escape opening, adequate ceiling height and a smoke alarm. On septic, an added bedroom also goes to the health board."
+  },
+  {
+   "q": "Can I remodel my condo without the association?",
+   "a": "Cosmetic work inside the unit often needs only notice. Anything touching shared walls, floors, plumbing stacks or structure needs the association's approval."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built and units in structure; IRC R310; state permit and lead rules.",
+ "derived": {}
+}

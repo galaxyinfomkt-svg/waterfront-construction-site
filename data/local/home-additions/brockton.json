@@ -1,0 +1,46 @@
+{
+ "service": "home-additions",
+ "town": "brockton",
+ "meta": "Home additions in Brockton, MA: setbacks on city lots, accessory dwelling units, matching an older house, and filing at City Hall on School Street.",
+ "answer": "Waterfront Construction builds additions in Brockton, where new space nearly always has to fit an older house on a lot that is already laid out: the Census credits just 3% of the city's homes to the 2010s. How an addition is designed and framed is covered on the [home additions](/services/home-additions) service page.",
+ "sections": [
+  {
+   "heading": "Room on a city lot",
+   "paragraphs": [
+    "Brockton has 17,901 detached houses. For most of them, zoning draws the first boundary on an addition: how close it may come to the side and back lines, how much of the lot buildings may cover, and how tall it may rise. Order a survey or certified plot plan that shows the house as built and the footprint you have in mind before anyone starts drawing.",
+    "Going up instead of out keeps the yard, but then the first-floor walls and the old foundation carry a whole new story, and an engineer should confirm they can. Spreading out needs fresh footings below frost and a roof tie-in, and it spends yard that may already be scarce.",
+    "The Census median home value is $437,500. Before committing to new rooms, compare the finished house with what similar homes nearby sell for, so the project adds space in step with its street."
+   ]
+  },
+  {
+   "heading": "Accessory units and matching the old house",
+   "paragraphs": [
+    "State law changed on February 2, 2025: a single-family lot may now hold one accessory dwelling unit without a special permit, no bigger than 900 square feet or half the size of the main house, if that is less. In Brockton that might be an apartment above a detached garage or a first-floor suite for a parent. A building permit is still required, and the city's dimensional rules still apply.",
+    "Where a house drains to a septic system rather than the city sewer, a new bedroom brings a Title 5 review by the Board of Health. Ask which one serves your street before plans are drawn.",
+    "Matching an older house takes planning. Roof pitch, eave depth, window style and siding profile should follow the original, and fresh lumber shrinks as it dries while century-old framing has finished moving, so the seam where they meet needs care at floors and ceilings.",
+    "Applications go to the City of Brockton Building Department at City Hall, 45 School Street, through its electronic submission system, and the plumber, gas fitter and electrician file their own permits. More about the city is on our [Brockton page](/service-areas/brockton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Additions in our photos",
+  "text": "The closest addition we have on record is a covered porch built across the front of a colonial in Needham, roughly 18 miles northwest. The photos run from digging beside the house and pouring a new foundation to framing the posts and roof over a wrapped wall. They show that build sequence, not a Brockton lot or permit."
+ },
+ "faqs": [
+  {
+   "q": "Could my Brockton backyard hold an ADU?",
+   "a": "If the lot is zoned single-family, state law now permits one, capped at 900 square feet or half the house when that is smaller. It still needs a permit and must respect setbacks."
+  },
+  {
+   "q": "Is building up cheaper than building out?",
+   "a": "Not always. Going up skips a new foundation but may require reinforcing the old one and the walls; going out needs footings and more roof."
+  },
+  {
+   "q": "Will I need stamped drawings?",
+   "a": "For structural work, often yes. Ask the Building Department what it wants on file before paying for plans."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); ADU rule, Feb. 2025 state law; Title 5, 310 CMR 15.000; City of Brockton Building Department (search-engine copy), checked 2026-12-24.",
+ "derived": {}
+}

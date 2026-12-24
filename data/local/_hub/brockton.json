@@ -1,0 +1,53 @@
+{
+ "service": "_hub",
+ "town": "brockton",
+ "meta": "Home improvement in Brockton, MA, 36 miles southeast of our Northborough office: city permits at 45 School Street, housing age and historic districts.",
+ "answer": "Brockton is a Plymouth County city about 36 miles southeast of our office at 44 Bearfoot Road in Northborough, and Waterfront Construction takes the same ten kinds of home projects here, from siding and windows to kitchens, baths and additions. This page gathers what public records say about the city's houses and who issues the permits. Every estimate is written, itemized and free.",
+ "sections": [
+  {
+   "heading": "Brockton's houses on paper",
+   "paragraphs": [
+    "The American Community Survey counts 37,730 homes in Brockton. The typical one was built in 1960, so the median house in the city is now more than six decades old, and a good share of the stock is far older than that.",
+    "Ownership is close to an even split. Owners live in 57% of occupied homes and renters in 43%. That second figure shapes how a project is run: in a rented unit the landlord signs the contract, the tenant is the one at home while the crew works, and both have to agree on access, parking and noise before the first day.",
+    "The Census median home value here is $437,500. Against that number, it pays to scope a project around what the house actually needs first, roof and walls and openings, before finishes.",
+    "An estimate on a house of this age should assume the details older construction brings: plaster on wood lath, framing lumber cut to full dimensions, and wiring and plumbing patched by several owners over the years. Each service page linked from this one explains what that changes for its own trade."
+   ]
+  },
+  {
+   "heading": "Three centuries of buildings on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory holds 563 Brockton buildings. Thirteen carry dates before 1800, 253 date to the nineteenth century and 207 to the first half of the 1900s. The oldest dated entry is from 1703.",
+    "Six areas of the city are listed as National Register districts, among them North Downtown, Centre and Montello Streets, Blanchard Plat and the Brockton VA Hospital grounds. A National Register listing by itself does not put a private owner's repairs under review.",
+    "The South Street Historic District is the exception to watch. The state layer records it as a local historic district as well, and under Massachusetts law a local district commission must approve exterior changes visible from a public way before they start. We could not find that commission's own rules on a city page, so for a South Street address, call the city first and ask what the commission looks at."
+   ]
+  },
+  {
+   "heading": "Permits come from City Hall",
+   "paragraphs": [
+    "Brockton is a city, so building permits are issued by the City of Brockton Building Department at City Hall, 45 School Street. Applications are filed through the department's electronic submission website, and the city's announcement of its e-permitting launch names Citizenserve as the system, with the Building Department the first city office to use it.",
+    "The city website refused our automated request, so these details were read from a search engine's copy of the official pages. Confirm the current filing steps on the department's own page before you apply. Plumbing, gas and electrical work is permitted separately and filed by the licensed tradesperson who does it."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our closest documented work",
+  "text": "No Brockton job appears on our site yet. The nearest case study with photos is a kitchen remodel in Mansfield, about 11 miles west: white shaker cabinets, a dark veined island with a waterfall edge and three glass pendants. It shows a finished kitchen only, and says nothing about Brockton's houses or permits."
+ },
+ "faqs": [
+  {
+   "q": "Which towns around Brockton do you also cover?",
+   "a": "Avon lies about 3 miles north and Abington about 4 miles east. Holbrook, Stoughton, Randolph, Rockland, Bridgewater and Easton all sit within roughly 7 miles of the city center."
+  },
+  {
+   "q": "How far is Brockton from your office?",
+   "a": "About 36 miles in a straight line, heading southeast from Northborough to the middle of the city."
+  },
+  {
+   "q": "Is my house in a historic district?",
+   "a": "Look up the address on the state's MACRIS map or ask the city. Of the districts listed here, only the South Street local district adds a review step before exterior work."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003); MHC MACRIS via MassGIS; City of Brockton Building Department pages (search-engine copy), checked 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "lynn",
+ "meta": "Interior painting in Lynn, MA: rented units, old plaster, lead rules per room in pre-1978 homes, and painting with people still living there.",
+ "answer": "More than half of Lynn's occupied homes, 52%, are rented, so interior painting here is often turnover work between tenants or a fresh coat while a household stays in place. Waterfront Construction prices walls, ceilings, trim and repairs room by room. Prep and paint systems are covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a unit between tenants",
+   "paragraphs": [
+    "With 48% of homes owner-occupied, the rest are apartments, many of them in the city's two- and three-family buildings. Turnover painting has a fixed window: the old tenant leaves, the new one is due, and the walls, ceilings and trim need to be finished in between. That changes the way the job is planned. Patching, priming stains and caulking trim gaps should be done in a single sequence, room by room, so paint can follow without a second visit.",
+    "Rentals also take more wear. Scuffed halls, grease on the wall behind the range and smoke or water marks overhead all bleed through a finish coat unless a stain-blocking primer goes on first. Ask whether the price includes primer on ceilings or walls only, and whether a washable finish is planned for halls and kitchens."
+   ]
+  },
+  {
+   "heading": "Lead in the room, counted by square feet",
+   "paragraphs": [
+    "For a pre-1978 home, the state lead-safe rules switch on in any room where the work disturbs over 6 square feet of old paint. Sanding a banister, scraping a window stool or opening a cracked plaster wall gets there quickly. That calls for plastic over floors and doorways, sanding only with a vacuum attached, and a HEPA vacuum plus wet wiping before anyone moves back in.",
+    "Most housing in Lynn predates that year. The estimate should name which rooms involve disturbing old paint and how each will be closed off while the work is under way."
+   ]
+  },
+  {
+   "heading": "Old plaster and occupied rooms",
+   "paragraphs": [
+    "Old plaster over wood lath, which many older Lynn houses still have, splits along the strips and sags once the keys behind it snap. Tape over a loose patch fails; the plaster should be screwed back with washers or cut out and filled before any paint goes on. When someone lives in the unit, furniture is moved and covered one room at a time, and each room goes back into use at the end of the day. No building permit is needed for paint. More about the city is on our [Lynn page](/service-areas/lynn).",
+    "Stairwells in a multi-family building are their own line. A common stair that climbs three floors needs a plank or a ladder setup over the treads, and the hall stays in use by every unit, so the work is usually done in sections that leave a clear path up and down."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat or eggshell for walls?",
+   "a": "Flat hides flaws on old plaster but marks easily. Eggshell or matte washable paints are a compromise for rentals, and semi-gloss holds up on trim and doors."
+  },
+  {
+   "q": "Do the radiators get painted?",
+   "a": "Only if they are in the scope. They need a heat-resistant paint and should be cool when painted, so the job is easier outside the heating season."
+  },
+  {
+   "q": "Can old wallpaper be painted over?",
+   "a": "It can, if the paper is still stuck firmly to the wall, but seams often show through. Removing it is cleaner, and it may reveal plaster repairs that should be done first."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003); 454 CMR 22.00.",
+ "derived": {
+  "52": "100-48"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "lawrence",
+ "meta": "Home improvement in Lawrence, MA: 31,845 homes, mostly in multi-unit buildings, four local historic districts, permits at City Hall, 200 Common Street.",
+ "answer": "Lawrence lies about 36 miles northeast of our office at 44 Bearfoot Road in Northborough, a mill city where most people live in two-, three- and four-family houses. Waterfront Construction, run by its owner Ernando Nunes since 2017, takes on ten kinds of work here, from cladding, windows and entry doors to decks, painting, kitchens, baths, additions and layout changes, and writes every estimate out line by line at no charge.",
+ "sections": [
+  {
+   "heading": "What the housing count says about planning a job",
+   "paragraphs": [
+    "The American Community Survey puts the city at 31,845 homes. Only 19% of them are single-family houses; 44% sit in buildings of two to four units, the wood-framed triple-deckers and two-families that fill block after block. The middle year of construction is 1950, and 44% of the stock was already standing before 1940.",
+    "In practice that means a project here seldom touches one household. A rear wall is shared by the apartments stacked behind it, the front stair may be the only way in for the tenants upstairs, and the lot often leaves little room for a ladder, let alone a dumpster. Before a price makes sense, the scope should say which units are affected, on which days, and where materials will sit when the driveway belongs to everyone.",
+    "Age matters as much as layout. A house that old has had decades to collect changes, and they may include rewired rooms next to original ones, plumbing patched in more than one kind of pipe, and siding layered over siding. A careful estimate leaves room for what opening a wall can show and says how a surprise will be priced before anyone finds one. The Census median home value is $415,200."
+   ]
+  },
+  {
+   "heading": "Building permits at City Hall",
+   "paragraphs": [
+    "Permits are issued by the Inspectional Services Department, on the 2nd floor of City Hall at 200 Common Street, Room 209, phone 978-620-3130, open weekdays from 8:30am to 4:30pm. The department routes permit applications, licenses and complaint reports through Citizenserve, the online application and payment system the city launched. We read these details on a search-engine copy because the city's server refused a direct connection, so confirm the filing route with the office before the first application.",
+    "Which jobs need a permit is set by state code, and each Lawrence service page explains the case that applies to it. Plumbing, gas and wiring are permitted separately, by the licensed tradesperson who does them."
+   ]
+  },
+  {
+   "heading": "Four local historic districts",
+   "paragraphs": [
+    "Lawrence has four local historic districts: Jackson Terrace, Mechanics Block, North Common and Prospect Hill. Under the city's historic district ordinance, Chapter 15.36, adopted under state law, exterior architectural work inside one of them needs a certificate from the district commission before it starts, whether that is a certificate of appropriateness, of non-applicability or of hardship. The Prospect Hill application form asks owners to contact the commission before beginning work. If your address falls inside a district, that certificate comes first and the building permit second.",
+    "State inventory records list 733 Lawrence buildings, the oldest dated 1687. Separate National Register listings, such as the Downtown Lawrence and North Canal districts, honor a building without by themselves adding a review step for a homeowner."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The closest work we have photographed",
+  "text": "We have no published case study inside Lawrence yet. The nearest is a deck around an above-ground pool in Salem, NH, about 6 miles north, with a pressure-treated frame, gray boards inside a picture-frame border and white rails. It shows deck work on a single-family lot; it says nothing about a triple-decker. Our two-story addition in Lynnfield, 13 miles southeast, is the nearest record of exterior and framing work."
+ },
+ "faqs": [
+  {
+   "q": "How far away is your office?",
+   "a": "About 36 miles southwest of Lawrence, measured center to center. You can reach us at (508) 816-2726 from 7am to 6pm, Monday through Saturday, or send the details through the form."
+  },
+  {
+   "q": "Which places around Lawrence do you also serve?",
+   "a": "North Andover and Methuen, each about 2 miles off, Andover at about 4, Salem, NH and Haverhill at about 6, Tewksbury and Pelham, NH at about 8, and Boxford at about 9."
+  },
+  {
+   "q": "Will a three-family need a registered contractor?",
+   "a": "If the owner lives in a building of 1 to 4 units, Massachusetts requires a registered home improvement contractor. Ours is #196540, and it belongs on the contract."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024, B25035, B25034); MACRIS via MassGIS; Lawrence ISD and historic district documents, search-engine copy, read 2026-12-24.",
+ "derived": {}
+}

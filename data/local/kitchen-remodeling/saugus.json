@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "saugus",
+ "meta": "Kitchen remodeling in Saugus, MA: layout changes in 1950s and 1960s houses, wiring and gas behind old walls, and which trades pull permits.",
+ "answer": "A lot of Saugus housing dates from the 1950s and 1960s, when the kitchen was a small closed room off the dining room. Opening one up means sorting out walls, wiring and gas lines before cabinets are even chosen, and that is the order Waterfront Construction plans a kitchen remodel in. Cabinet, counter and layout options are covered in our [kitchen overview](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The kitchen a postwar house was built with",
+   "paragraphs": [
+    "The Census dates 12% of Saugus homes to the 1950s and 14% to the 1960s. A kitchen of that age was typically planned as a separate room with one window over the sink and a doorway to the dining room. The wall between kitchen and dining room is the one people want gone, and the first question is whether it carries ceiling or roof load. In a one-story house it often supports ceiling joists; in a two-story house it may carry the floor above.",
+    "Taking out a bearing wall means a beam sized by calculation, posts down to a footing or a girder, and a building permit. Ask the estimator to look in the basement and the attic before quoting, since the framing above and below tells you more than the wall itself."
+   ]
+  },
+  {
+   "heading": "What sits behind the plaster",
+   "paragraphs": [
+    "Wiring in a house from those decades may be ungrounded two-wire cable, and kitchen circuits were few. A modern kitchen needs dedicated circuits for the refrigerator, dishwasher, disposal and microwave, two or more small-appliance circuits at the counter, and GFCI protection. That work goes to an electrician who pulls the permit. Before the walls close, ask whether the panel has room for the new circuits or needs replacing first.",
+    "Drains in older homes can be cast iron or galvanized steel, and galvanized supply lines narrow from the inside over time. Moving the sink to an island means a new drain and vent route, which a licensed plumber permits. Gas in town is supplied by National Grid; moving a range or adding a gas line is work for a licensed gas fitter, and if the meter needs an upgrade, the utility schedules that on its own timeline.",
+    "On a house built before 1978, opening plaster or removing painted trim may bring Massachusetts lead-safe rules into the demolition. That should be settled at the estimate."
+   ]
+  },
+  {
+   "heading": "Permits in a kitchen job",
+   "paragraphs": [
+    "Swapping cabinets, countertops and finishes in place goes ahead without a building permit; moving a wall, enlarging a window or touching structure does not. The electrician, the plumber and the gas fitter each file their own permits for their part of the work. Where the building office is and how it accepts applications is on our [Saugus page](/service-areas/saugus)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One kitchen, start to finish",
+  "text": "The kitchen in our project photos is in Mansfield, roughly 32 miles south: shaker-style cabinets in white, an island in dark veined stone that drops to the floor at the end, and glass pendants above it. The pictures show the completed room; nothing of the framing, wiring or plumbing behind it is documented."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my kitchen where it is and just open the wall?",
+   "a": "Often, yes. Keeping the sink and range in place saves plumbing and gas work; the wall itself is the main structural question."
+  },
+  {
+   "q": "Do I need a permit for new cabinets?",
+   "a": "Not for cabinets, counters or flooring alone. Electrical work for new circuits needs its own permit from the electrician."
+  },
+  {
+   "q": "Will I need a new electrical panel?",
+   "a": "Only if the existing panel has no room or capacity for the added kitchen circuits. An electrician can check that before demolition."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built; MassGIS utility layers; state trade permit and lead rules.",
+ "derived": {}
+}

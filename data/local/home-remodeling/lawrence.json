@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "lawrence",
+ "meta": "Home remodeling in Lawrence, MA: opening walls in old houses, bearing walls, basement bedrooms and layout changes inside multi-unit buildings.",
+ "answer": "Reworking the floor plan of a Lawrence home is the job here: walls moved or removed, rooms combined, basements finished, apartments reworked. In a city where most homes share a building with other households, a remodel inside one unit is rarely contained by its own walls. How Waterfront Construction approaches a remodel in general is on the [home remodeling](/services/home-remodeling) page.",
+ "sections": [
+  {
+   "heading": "One unit among many",
+   "paragraphs": [
+    "Census counts put 9,210 Lawrence homes inside apartment blocks of five units and up, on top of the city's many two- and three-families, and 59 in mobile homes. In any multi-unit building, the walls between apartments and the floors between them are fire separations. Cutting into them to run new ductwork, wiring or plumbing has to be restored to the same rating, and the building official will look for it at inspection.",
+    "Common systems complicate the plan too. A shared boiler, a shared water main or a common electrical panel room means the remodel affects people who never signed the contract. Ask for a written plan for shutoffs, and if the building is a condominium, read the bylaws: many require association approval for work that touches common walls, plumbing or structure."
+   ]
+  },
+  {
+   "heading": "Which walls can move",
+   "paragraphs": [
+    "Removing a partition calls for a building permit, and before that, a clear answer on whether it holds anything up. In older houses the answer is not always obvious: a center wall may hold the floor joists above, a partition may sit under a post from the attic, and earlier owners may have removed a support without replacing it. Ahead of demolition, someone should trace things from the basement up, find where the load lands, and size a beam and posts that carry it to the foundation.",
+    "Relocating plumbing, gas or wiring along with the wall brings permits from licensed trades, so a layout change that looks simple on paper can add three separate permits."
+   ]
+  },
+  {
+   "heading": "Basements and bedrooms",
+   "paragraphs": [
+    "Finishing the cellar adds room, yet any space down there meant for sleeping needs an escape opening per IRC R310, typically a large egress window with a well dug outside it. In an old fieldstone or brick foundation, cutting that opening is structural work and it needs a plan. Check for water before finishing anything: stains on the walls, efflorescence or a damp smell mean drainage comes first. Where to file permits in this city is on our [Lawrence page](/service-areas/lawrence)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I combine two apartments into one?",
+   "a": "Sometimes, but it changes the building's legal unit count, so zoning and the building office both need to approve it first."
+  },
+  {
+   "q": "Is my wall holding up the floor above?",
+   "a": "Joists landing on it from above, or a beam or post under it in the cellar, are the usual signs. When it is unclear, pay for an engineer's visit."
+  },
+  {
+   "q": "Is a permit needed for a finished cellar?",
+   "a": "Yes, for framing, electrical and any plumbing. A bedroom also needs an egress opening."
+  }
+ ],
+ "sources": "Census structure table B25024; IRC R310; MA permit rules.",
+ "derived": {}
+}

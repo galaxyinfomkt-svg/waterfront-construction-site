@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "andover",
+ "meta": "Bathroom remodeling in Andover, MA: small baths in pre-1940 houses, waterproofing behind tile, fans vented outside, and when a plumbing permit applies.",
+ "answer": "In an Andover bathroom the parts that decide whether the remodel lasts are the ones nobody sees afterward: the slope of the drain, the waterproof layer under the tile and where the fan sends its air. Waterfront Construction takes on Andover bath projects large and small, and the general sequence, from choosing fixtures to setting tile, sits on our [bath remodel page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths in old houses",
+   "paragraphs": [
+    "Nearly a quarter of Andover's homes, 23% by the Census count, were built before 1940. In the oldest of them, indoor plumbing came after the house, so the bath may be squeezed into the corner of a former bedroom or under the slope of a roof, with an iron soaking tub, an old soil stack of lead or iron, and joists that someone notched to pass pipes through. Before choosing tile, have the floor framing checked; notched or sagging joists get sistered or blocked before a mortar-bed floor or a stone top adds weight to them.",
+    "In a tight room, gains come a few inches at a time. A pocket door frees the arc a hinged door sweeps, a vanity mounted on the wall leaves floor showing underneath, and a shower with no curb works only where the joists can be recessed enough to give the drain its fall. Draw each of those before demolition, because every fixture location follows from them."
+   ]
+  },
+  {
+   "heading": "Water stays in the shower",
+   "paragraphs": [
+    "Grout soaks up water and tile lets it through at every joint. What keeps the framing dry is an unbroken membrane behind the tile, either a sheet or a brushed-on coating, over cement backer or foam panels, sealed to the drain flange and carried up the walls higher than the head. Under it, the floor needs a pre-slope toward the drain. Ask which system the bid assumes and whether the pan will be filled with water and left to prove itself before any tile is set.",
+    "Massachusetts wants the fan ducted to open air outside the house, with an attic or soffit cavity not acceptable as the end point, and each receptacle in the room on ground-fault (GFCI) protection. Pick a fan rated for the room's volume and wire it to a humidity sensor or a countdown switch so it keeps pulling moisture after the water is off."
+   ]
+  },
+  {
+   "heading": "Owners and landlords",
+   "paragraphs": [
+    "Owners occupy 80% of Andover's homes and renters 20%. In a rental, the work has to be scheduled around the tenant, who needs a working toilet and a place to wash through the job. Retiling in place is not permitted work. Relocating a toilet flange, a shower drain or a sink drain is, and that plumbing permit belongs to the licensed plumber; shifting a partition adds a building permit. Town offices and local rules are on our [Andover page](/service-areas/andover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Tiled showers from several remodels",
+  "text": "Photos in our bathroom case study come from a handful of different remodels: tiled showers with no tub, two neo-angle enclosures fitted into corners, and one tub-shower closed by a hinged pane, with no metal frames around any of the glass. No town is attached to them, so they stand as examples of finish work rather than as Andover jobs."
+ },
+ "faqs": [
+  {
+   "q": "Could we take out the tub and put in a tiled shower?",
+   "a": "In most rooms, yes. The drain gets relocated and the floor may be reframed to pitch toward it, which makes it plumbing-permit work."
+  },
+  {
+   "q": "My old bathroom has plaster walls. Can tile go on them?",
+   "a": "Outside the shower, sound plaster can take tile. Inside the wet area, the plaster should come out and be replaced with a backer board and membrane."
+  },
+  {
+   "q": "Will a new vanity fit the old drain?",
+   "a": "When the drain height and its position in the wall suit the new piece, yes. A floating vanity, or one of a different width, can force the drain to move."
+  }
+ ],
+ "sources": "US Census ACS 5-year 2020-2024 (tables B25034, B25003); 248 CMR plumbing code; 527 CMR 12.00; 780 CMR.",
+ "derived": {}
+}

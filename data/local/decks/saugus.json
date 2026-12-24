@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "saugus",
+ "meta": "Deck building in Saugus, MA: a 40 psf snow load, footings for about 99 frost nights a year, ledger flashing and wetland review. Free written estimate.",
+ "answer": "Saugus has 7,476 detached houses, and a deck behind one of them is the kind Waterfront Construction designs and builds here. The frame is drawn for the snow load and the frost the town actually gets, and the paperwork starts with whether the deck attaches to the house and how close it is to wet ground. Board, railing and stair options are on the [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Sizing the frame for snow",
+   "paragraphs": [
+    "The state code's snow figure for Saugus is 40 psf on the ground. Under a roof edge, a deck can carry more than that once the roof sheds, and wind packs drifts against the rails and the house. Read the joists, beams and posts off span tables at that load, and make sure the permit drawing lists each size.",
+    "Replacing the surface boards on an old frame looks like a saving, but if the joists were sized for a lighter load, or were notched over a beam instead of hung, the new decking sits on the same weak point. A frame worth keeping has dry joist tops, sound post bases and a ledger that can be inspected."
+   ]
+  },
+  {
+   "heading": "Footings and frost",
+   "paragraphs": [
+    "NOAA's grid puts about 99 nights of frost on the town center in a typical year, ranging from 72 to 116 over 1991-2020. Each freeze is another chance for wet ground to jack up a footing that sits too shallow. Pour the piers deeper than the frost line the local inspector sets, onto soil nobody has dug before, and have the holes looked at before the concrete truck arrives.",
+    "Precast blocks on the surface are fine for a freestanding platform low to the ground, but they move with the frost, so they do not belong under a deck attached to the house. Ask what diameter the footings will be, how deep, and whether the post base keeps the wood off the concrete."
+   ]
+  },
+  {
+   "heading": "The ledger and wet lots",
+   "paragraphs": [
+    "At the house wall, the siding comes off along the ledger line, the ledger is through-bolted or structurally screwed to the band joist, and a flashing cap runs over it and up under the siding above. A ledger nailed over siding traps water against the rim, and the rot that follows is what lets a deck pull away from a house. Massachusetts requires a permit for any deck fastened to a house.",
+    "Work inside the 100-foot buffer around a wetland, stream or pond may have to go before the local Conservation Commission first, under the state wetlands regulations. Start that conversation before ordering lumber. The town contacts are on our [Saugus page](/service-areas/saugus)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our deck photos",
+  "text": "Salem, NH, about 24 miles northwest, is where our fullest deck photo series was shot: a pool deck on a treated-lumber frame, gray boards edged with a contrasting border, white posts and rails with black spindles, and steps at both ends. Being out of state and built around a pool, it shows nothing of a house-wall ledger."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit required for my Saugus deck?",
+   "a": "If it attaches to the house, yes. A low platform standing on its own may be handled differently, so check with the building office first."
+  },
+  {
+   "q": "Composite boards or treated wood on top?",
+   "a": "Composite asks for less maintenance and more money at the start; treated boards need washing and sealing every few years. Underneath, the structure is treated lumber in both cases."
+  },
+  {
+   "q": "What joist spacing should the frame use?",
+   "a": "Whatever the board maker's chart allows for the span. Many composites want tighter spacing than wood decking does, so pick the board before the frame is drawn."
+  }
+ ],
+ "sources": "780 CMR 10th ed., Table 301.2(2); NOAA 1991-2020 normals; 310 CMR 10.02; Census ACS 2020-24.",
+ "derived": {}
+}

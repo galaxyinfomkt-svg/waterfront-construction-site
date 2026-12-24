@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "amherst-nh",
+ "meta": "Bathroom remodeling in Amherst, NH: 30% of homes date from the 1980s and 1990s, plus shower waterproofing, outdoor fan venting, drains and permits.",
+ "answer": "Waterfront Construction remodels bathrooms in Amherst, NH. Close to a third of the town's houses went up in the 1980s and 1990s, and a bathroom original to one of them has now passed thirty years of daily water. The full scope of a bath remodel is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Bathrooms from the 1980s and 1990s",
+   "paragraphs": [
+    "Census figures place 19% of Amherst homes in the 1980s and 11% in the 1990s, 30% together. Common materials of that period were one-piece fiberglass tub surrounds, ceramic tile set on ordinary drywall or early cement board, and exhaust fans that emptied into the attic.",
+    "Tile on drywall around a shower is the one to watch. Crumbling grout, loose tiles near the tub ledge or a hollow sound when the wall is tapped mean water has reached the gypsum, and that wall comes out to the studs. Pull the fan grille and look at the duct too: if it ends in the attic insulation, the roof sheathing above it is worth checking for mold."
+   ]
+  },
+  {
+   "heading": "Waterproofing and air",
+   "paragraphs": [
+    "Tile and grout shed water but do not stop it. A new tiled shower needs a continuous waterproof layer behind the tile, either a liquid-applied membrane or a sheet system over cement board or foam panels, tied into a sloped mortar bed with a liner or a preformed pan. Ask which system the bid uses and whether it is flood-tested before tile goes on.",
+    "The exhaust fan has to vent outdoors through a roof or wall cap, sized for the room and wired to keep running after the shower ends, on a timer or humidity switch. Every receptacle in the room needs GFCI protection."
+   ]
+  },
+  {
+   "heading": "Drains and permits",
+   "paragraphs": [
+    "Leaving the toilet, tub and vanity in place keeps the plumbing small. Moving a drain means cutting into floor joists and adding a vent, work done under a plumbing permit, and new circuits need an electrical one. In Amherst both inspections are requested through the Office of Community Development, listed on our [Amherst page](/service-areas/amherst-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom gallery",
+  "text": "We keep a single bathroom gallery, gathered from Massachusetts remodels that are not tagged by town. In it are tiled showers you walk straight into, a pair of neo-angle enclosures and a tub fitted with one hinged glass panel, every one framed without metal. Each picture is a finished room; what sits under the tile is not pictured."
+ },
+ "faqs": [
+  {
+   "q": "Tub or walk-in shower?",
+   "a": "A shower with a low or no curb is easier to use for the long run. Keeping one tub somewhere in the house matters to families with small children."
+  },
+  {
+   "q": "Can new tile go over old tile?",
+   "a": "It adds thickness and hides what is behind the old tile. Over a wall that has already taken water, it only buries the problem."
+  },
+  {
+   "q": "Will a stronger fan be loud?",
+   "a": "Fans are rated in sones, and a lower number is quieter. A quiet fan on a timer gets used; a loud one gets switched off early."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034).",
+ "derived": {
+  "30": "19+11"
+ }
+}

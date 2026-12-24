@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "saugus",
+ "meta": "Home additions in Saugus, MA: setbacks, sewer or septic, the 900 sq ft ADU rule, stretch energy code since 2016, and tying new framing to an old house.",
+ "answer": "An addition in Saugus, whether a rear family room, a second floor or an in-law apartment, is sized by three things before any drawing: the setbacks left on the lot, sewer or septic, and the stretch energy code the walls must meet. Waterfront Construction plans and builds that new floor area. How we approach additions in general is explained in our [additions overview](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning, sewer and the ADU rule",
+   "paragraphs": [
+    "No addition goes up without a building permit, and the plan has to sit within the zoning envelope: front, side and rear setbacks, the height cap and the share of the lot that buildings may cover. Pull the plot plan and confirm the zoning district first, then sketch. A deep family room that looks easy on paper can lose half its length to the rear setback on a shallow lot.",
+    "On town sewer, an extra bedroom is mostly a zoning and building matter. On a private septic system it is a health question too: the state's Title 5 code ties a system's design flow to the number of bedrooms, so the local health board reviews the plan and may require an upgrade. Find out which one the house has before a bedroom shows up on any drawing.",
+    "Since early February 2025, state law allows a lone accessory dwelling on single-family land by right, limited to 900 sq ft or half the main house's floor area, whichever is smaller. An in-law suite above a garage or off the back no longer needs a zoning board hearing, but it does need its permit and has to respect the setbacks and the town's own ADU bylaw."
+   ]
+  },
+  {
+   "heading": "Built to the stretch code",
+   "paragraphs": [
+    "Saugus has followed the Massachusetts stretch energy code since 2016. For an addition that means more insulation in the walls and roof than the base code asks for, careful air sealing, and in many cases a blower-door test at the end. Plan the wall thickness, the window performance and the heating for the new space from the first drawing; changing them after framing costs time and money.",
+    "Heating the new rooms is its own decision. Extending the existing system works if the boiler or furnace has spare capacity and ductwork or piping can reach. A separate ductless heat pump is often simpler for a single room over a garage."
+   ]
+  },
+  {
+   "heading": "Joining new to old",
+   "paragraphs": [
+    "The state code sets the flat-roof snow load in town at 30 pounds per square foot, and a new roof that meets the old one in a valley collects drifted snow, so rafters, valley framing and the flashing there should be drawn with that in mind. Floor heights rarely line up between an old house and new framing; decide early whether to match them, step down or ramp. Siding, trim widths and window proportions on the addition should follow the house, not the catalog. Permit and town contacts are on our [Saugus page](/service-areas/saugus)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition going up",
+  "text": "Our framing clips were filmed in winter in Lynnfield, about 5 miles north of Saugus. They show new upper walls in green ZIP System sheathing rising over a gray-sided first story, with rafters and red roof panels going on. That is the shell stage; no finished room appears."
+ },
+ "faqs": [
+  {
+   "q": "Will my one-story house hold a second floor?",
+   "a": "Only if the foundation and the first-floor walls can carry it, which an engineer checks, and only if the zoning height limit leaves room."
+  },
+  {
+   "q": "Is an in-law apartment allowed without going to the zoning board?",
+   "a": "Under the 2025 state rule, one accessory unit within the size cap is allowed by right on a single-family lot. A building permit is still required."
+  },
+  {
+   "q": "My house is on septic. Can I still add a bedroom?",
+   "a": "Yes, after the health board reviews it under Title 5. The system may need to be enlarged to match the new bedroom count."
+  }
+ ],
+ "sources": "Mass. DOER stretch code list; 780 CMR Table 301.2(2); Title 5; state ADU law, 2025.",
+ "derived": {}
+}

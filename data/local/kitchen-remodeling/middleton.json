@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "middleton",
+ "meta": "Kitchen remodeling in Middleton, MA: what pre-1980 walls hide, gas, oil or propane houses and the range, and which trade pulls which permit.",
+ "answer": "By 1980, 41% of the homes standing in Middleton today were already built, and in those Middleton kitchens taking out the old cabinets often exposes wiring, supply lines and framing that the new room has to fix first. The general remodeling process is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What comes out with the old cabinets",
+   "paragraphs": [
+    "Census estimates place 41% of Middleton's homes before 1980, including 7% from the 1960s and 10% from the 1970s, with 14% older than 1940. Kitchens of those ages share a short list of surprises: two-wire circuits with no ground, counters fed by one circuit instead of the two small-appliance circuits current code expects, galvanized or thin copper supply pipes, and soffits boxing in a duct, a vent stack or a beam. In the pre-1940 houses, plaster on wood lath and walls out of plumb change how cabinets are scribed and leveled.",
+    "Nobody can see these before demolition, so a fair written estimate carries them as separate allowance items, each with its own line, rather than burying them in a single number. Ask how the estimate handles what is found once the walls are open, and who decides on the fix."
+   ]
+  },
+  {
+   "heading": "Fuel, cooking and who files which permit",
+   "paragraphs": [
+    "Utility gas heats 1,093 Middleton homes, or 34% of the occupied total; nearly all the rest heat with oil, propane or electricity. That makes it worth checking whether a gas line actually reaches your house before choosing a gas range, and whether a propane tank or an induction cooktop on a new circuit is the simpler route.",
+    "Massachusetts splits the paperwork by trade. Replacing cabinets, counters and finishes needs no building permit, while removing or moving a wall does. Moving the sink takes a permit from a licensed plumber, a new or extended gas line one from a licensed gas fitter, and new circuits for an induction range or island outlets one from a licensed electrician. Middleton takes building, plumbing and electrical permits online; the office is listed on the [Middleton page](/service-areas/middleton)."
+   ]
+  },
+  {
+   "heading": "Decisions to make before the drawing",
+   "paragraphs": [
+    "Settle the appliances first. A wider range, a counter-depth refrigerator or a second oven changes every cabinet next to it, and the fuel choice decides the gas or electric run. The hood should exhaust outdoors through a wall or roof cap; a recirculating hood leaves cooking moisture in the house. If an island is planned, decide early whether it holds a sink or a cooktop, because that means a drain, a vent or a duct through the floor."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in Mansfield",
+  "text": "Our kitchen case study is in Mansfield, about 40 miles south of Middleton: white shaker cabinets, an island topped in dark veined stone with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room and do not show what was found inside the walls during demolition."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the layout and only change cabinets and counters?",
+   "a": "Yes, and it keeps the project out of the building permit. Leaving the sink and gas where they are avoids the plumbing and gas permits, though new outlets or circuits still need a licensed electrician."
+  },
+  {
+   "q": "Does a new range hood need a permit?",
+   "a": "A new circuit for it needs an electrician's permit. If a duct is cut through an outside wall or the roof, ask the Building Department whether it wants a permit for that opening."
+  },
+  {
+   "q": "What should be decided first?",
+   "a": "The appliances. Their sizes and fuel set cabinet widths, the gas or electric run and the hood, so choose them before the plan is drawn."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); state plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

@@ -1,0 +1,53 @@
+{
+ "service": "_hub",
+ "town": "amherst-nh",
+ "meta": "Amherst, NH home projects: Census housing by decade, frost at 344 feet, the Town Hall permit office at 2 Main Street and Historic District review.",
+ "answer": "Waterfront Construction takes on siding, windows, doors, decks, painting, kitchens, baths, additions and remodels in Amherst, NH, about 37 miles north of our Northborough shop. Amherst answers to New Hampshire law and its own zoning ordinance, so the Massachusetts rules quoted on our home-state pages do not carry over here. What follows are the town facts that change how a job is scoped and permitted.",
+ "sections": [
+  {
+   "heading": "Amherst housing by the numbers",
+   "paragraphs": [
+    "Census figures list 4,584 homes in town, and 3,930 of them are detached houses. Single-family buildings make up 86% of the stock, attached units such as townhouses and condominium homes add 316, and owners occupy 92% of the homes that are lived in. For nearly every project that means one household deciding on one lot, with an association in the picture only for those attached units.",
+    "Construction here came in a burst. The 1970s alone account for 25% of today's houses, the 1980s another 19% and the 1960s 15%. Older stock is thin: 11% predates 1940, and the 1940s and 1950s together add only 5%. After the boom the pace eased, with 11% from the 1990s, 10% from the 2000s and 5% from the 2010s. Taken together, 55% of Amherst houses were already standing in 1980, and a contractor opening walls here will mostly meet framing, wiring and windows from that twenty-year stretch.",
+    "The Census median value is $537,600. With that much tied up in a house, the bids worth comparing are the ones that name materials and quantities and say how hidden damage will be priced if it turns up."
+   ]
+  },
+  {
+   "heading": "Weather at 344 feet",
+   "paragraphs": [
+    "The town center sits at about 344 feet. NOAA's 1991-2020 normals put roughly 149 nights a year at or below freezing there, from 130 in a mild year to 162 in a hard one, and about 47 inches of precipitation. Freeze and thaw that often work on every outside joint: footings, door sills, caulk lines, paint film. Rather than repeat the full set everywhere, the pages for decks, siding, doors and painting each take up the figure that bears on that trade."
+   ]
+  },
+  {
+   "heading": "Permits, inspections and the Historic District",
+   "paragraphs": [
+    "Building permits come from the Office of Community Development in Town Hall, 2 Main Street, phone (603) 673-6041. Amherst's website turned away our direct requests, so what follows comes from a search cache of the town's pages. They describe two ways to apply: the Online Permit Request Center or the paper Building Permit Application revised in October 2025. Review does not begin until the fee is paid in full, and building, electrical and plumbing inspections are requested from the same office at extension 206. The town's list of work that generally needs a permit includes new construction, additions, remodels, demolition, sheds and decks. For siding, windows or a door swap outside the district, ask the office before ordering material.",
+    "Inside the Historic District, Section 4.15 of the Zoning Ordinance puts the commission ahead of the building office: altering, building, repairing, moving or demolishing a structure there first needs the Historic District Commission's Certificate of Approval, and only then is a building permit issued. The commission, created by Town Meeting in March 1970, works from regulations last amended on September 18, 2025, with separate articles on replacement and storm windows, siding, and porches, stoops and decks, plus design guidelines dated January 2025. State law (RSA 676:9) gives it 45 days from a complete filing to decide unless the owner agrees to more time.",
+    "The ordinance also has a Wetland and Watershed Conservation District at Section 4.11. We have not confirmed its buffer distances, so on any lot near a brook, pond or wet ground, ask planning staff before a footprint is drawn. On lead paint, Amherst homes fall under the federal EPA renovation rule rather than the Massachusetts program."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Nearest documented job",
+  "text": "Nothing from Amherst itself is in our case studies so far. The one in New Hampshire is about 21 miles east in Salem: a treated-lumber deck that wraps an above-ground pool. For kitchens, baths, additions and exterior remodels, the documented jobs are all in Massachusetts, listed by town on the [projects page](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "What other towns nearby are on your list?",
+   "a": "Merrimack is about 6 miles east, Litchfield 7, Bedford and Hollis 8, Nashua 10 and Hudson 11. Londonderry and Manchester are each about 12 miles away."
+  },
+  {
+   "q": "How do I know if my house is in the Historic District?",
+   "a": "Check the address against the town's district map, or ask the commission at a conceptual consultation, which its application form lists with no fee."
+  },
+  {
+   "q": "Can I apply for a building permit online?",
+   "a": "Yes. The town offers an Online Permit Request Center next to the paper application, and plan review waits until the fee is paid."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25003, B25024); NOAA normals 1991-2020 via RCC-ACIS; Amherst building, community development and HDC pages plus the 2025 Zoning Ordinance, from a search cache, 2026-12-24.",
+ "derived": {
+  "5": "1+4"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "andover",
+ "meta": "Home additions in Andover, MA: older houses at an $855,600 median, the certified plot plan, wetland buffers, septic and the ADU rule.",
+ "answer": "An addition in Andover is settled on the lot before it is drawn: setbacks, the wetland buffer, and whether waste goes to a town sewer or a septic tank in the yard. Waterfront Construction builds additions in Andover, and the full build sequence, footings to trim, is described on our [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Adding space to a house that already exists",
+   "paragraphs": [
+    "Andover has built few houses in recent decades. By the Census count, homes from the 2000s are 7% of the stock, the 2010s add 8%, and everything since 2020 comes to 1%. Put that next to a $855,600 median value for owner-occupied homes, and the house receiving an addition is nearly always decades old.",
+    "The new part has to read as the same house: roof pitch, eave line, clapboard reveal, the size and spacing of windows, and the height of the finished floor. On an older colonial the addition's floor can end up a step off from the old one unless the framing is planned around it. Its foundation is joined to the old one without digging out under the existing footings, and it bears below frost like any other.",
+    "Up or out is the first decision. Building over a garage or adding a floor spares the yard, but the walls and footings below then carry weight they were not designed for, so an engineer usually checks them. A ground-level wing is easier on the structure and spends lot area instead, which brings setbacks and wetlands into play."
+   ]
+  },
+  {
+   "heading": "Plot plan, setbacks and wetlands",
+   "paragraphs": [
+    "An addition is permitted work and must stay inside Andover's zoning setbacks. For it, the Building Division's checklist calls for a certified plot plan, drawn by a surveyor, that shows the house, the new footprint and the distance to each lot line. Applications are filed online or at the counter at 36 Bartlet Street. If the footprint you want reaches into a setback, relief from the town's appeals board has to come before the building permit.",
+    "Near a pond, a brook or a wetland, the town's own wetlands bylaw adds a filing with the Conservation Commission, and Andover generally keeps the inner 50 feet of the buffer free of new building. Locate any resource area before paying for architectural drawings."
+   ]
+  },
+  {
+   "heading": "Septic, sewer and accessory units",
+   "paragraphs": [
+    "Title 5 sizes a septic system by bedroom count, so a house on its own system that gains a bedroom goes to the health board for review, and the tank or leach field may need an upgrade. A separate state change, in force from February 2, 2025, lets a house in a single-family zone add one accessory apartment by right if it is no larger than 900 sq ft or half the main home's floor area, whichever is less; Andover still writes its own parking and dimensional limits. The [Andover page](/service-areas/andover) collects the town's offices and rules."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing an addition through a Lynnfield winter",
+  "text": "About 9 miles southeast of Andover, in Lynnfield, our winter videos catch an addition mid-frame: upper walls skinned in green ZIP panels over the original gray siding below, rafters set and red roof decking partly down. They show structure in progress, not the survey, zoning or septic steps that came before."
+ },
+ "faqs": [
+  {
+   "q": "Do I need an architect for an addition?",
+   "a": "The town needs drawings: floor plans, elevations, framing details and, where new loads land on the old house, an engineer's design. A designer or architect usually prepares them."
+  },
+  {
+   "q": "My house has a septic tank. Can the addition include a bedroom?",
+   "a": "Only once the system is shown to handle the higher bedroom count, or is upgraded to. Ask the health department what records it holds for your system."
+  },
+  {
+   "q": "Could the addition be a separate apartment for a parent?",
+   "a": "Yes, within the state's size cap and as the lot's only accessory unit, with no special permit needed. The building permit and the town's dimensional rules still apply."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 310 CMR 15.000; M.G.L. c.40A as amended 2024; Andover Building Permit Checklist and wetlands bylaw (search copy, 2026-12-24).",
+ "derived": {}
+}

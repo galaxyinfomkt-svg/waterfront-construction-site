@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "andover",
+ "meta": "Deck building in Andover, MA: footings for 127 frost nights a year, the ledger at the house, and the town wetlands bylaw's 25 and 50 foot zones.",
+ "answer": "A deck in Andover is decided as much by the soil and the nearest wetland as by the boards on top. Waterfront Construction plans and builds Andover decks, and the general guide to joists, beams, surface boards and guards is our [decks overview](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "Climate normals from NOAA give Andover about 127 frost nights in an average year, with a spread from 106 to 149 depending on the winter, and around 3 nights a year when the thermometer reaches zero or lower. Soil that freezes and thaws that many times will jack up any post resting on a patio block or a shallow pier. Each footing must reach the frost depth the code sets and rest on native, undisturbed ground, and the inspector looks into the holes before any concrete is poured.",
+    "Ask how each post meets its footing. Wood cast straight into concrete holds water at the base and rots there; a galvanized standoff base bolted on top keeps the end grain dry and lets a post be swapped later without breaking concrete. Anything within a few inches of the dirt should be lumber rated for ground contact.",
+    "At the house, the ledger board carries roughly half the deck. It belongs bolted or structurally screwed into the band joist of the house, never nailed and never fastened through siding, with flashing lapped over the top and tucked behind the weather barrier so rain cannot collect behind it. When a wall cannot take a ledger, an extra beam on its own posts just off the foundation lets the deck stand by itself."
+   ]
+  },
+  {
+   "heading": "Andover's own wetlands bylaw",
+   "paragraphs": [
+    "Massachusetts already gives conservation commissions a say over work up to 100 feet from wetland resources. Andover adds a local Wetlands Protection Bylaw on top of that, under which the whole 100-foot buffer counts as a resource area; generally the inner 25 feet are a No-Disturb Area and the inner 50 feet a No-Build Area. A yard that slopes toward a brook, a pond or a wet meadow can therefore limit the footprint and placement of a deck before any framing question arises.",
+    "If any water or marshy ground lies near the yard, go to the Conservation Commission before the building permit. Wetland filings have to show those inner zones on the plan, so a site plan drawn early saves a redesign."
+   ]
+  },
+  {
+   "heading": "Permits",
+   "paragraphs": [
+    "Any deck fastened to the house is permitted work in Massachusetts, and in Andover it is among the jobs where the town's checklist asks for a certified plot plan with the deck drawn against the lot lines. The permit counter and other town offices are listed on our [Andover page](/service-areas/andover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck and stairs on video",
+  "text": "Among our deck case studies is a short clip, 52 seconds long, circling a finished deck: treated-wood rails and balusters, white lattice closing in the space underneath, gray boards and treads, and stair risers painted white, beside a house in gray siding. Its town is not published, so it is not presented as Andover work, and the footings are not visible."
+ },
+ "faqs": [
+  {
+   "q": "Does a low deck near the ground need footings too?",
+   "a": "Yes, when it is attached to the house. Even a freestanding platform does better on proper footings, since frost heave racks a deck set on blocks."
+  },
+  {
+   "q": "Which surface boards hold up better, composite or treated lumber?",
+   "a": "Composite resists splinters and skips the staining, but it heats up in full sun and costs more. Treated boards cost less and need washing and sealing. Underneath either one, the frame is treated wood."
+  },
+  {
+   "q": "My deck boards are worn out. Can only the surface be replaced?",
+   "a": "Only over sound framing. Check the ledger fasteners and the bottoms of the posts first, because new boards on a failing structure are money spent twice."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS / PRISM normals 1991-2020; 310 CMR 10.02; Andover wetlands bylaw fact sheet and applicant guide; town permit checklist (search copy, 2026-12-24).",
+ "derived": {}
+}

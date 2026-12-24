@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "amherst-nh",
+ "meta": "Home remodeling in Amherst, NH: opening walls in 1960s and 1970s houses, finishing a basement with egress, and condo and multi-unit buildings.",
+ "answer": "Waterfront Construction takes on whole-house and layout remodels in Amherst, NH. Four in ten homes here date from the 1960s and 1970s, so taking out a wall usually means working with that era's framing, wiring and basements. The remodeling process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a wall in a 1960s or 1970s house",
+   "paragraphs": [
+    "Census decade counts put 15% of Amherst homes in the 1960s and 25% in the 1970s. Before any wall in one of them comes down, find out whether it carries joists from above. In a two-story house the center wall usually does, and removing it calls for a beam sized by an engineer, with posts carried down to proper footings in the basement.",
+    "Heating pipes, ducts and plumbing vents run through interior walls more often than people expect, and each one has to be rerouted by its own trade. The estimate should price the beam, the posts, the rerouting and the patching of floor and ceiling where the wall stood.",
+    "Look at the electrical panel early as well. A house from that period may still run on a 100-amp service with few spare spaces, and a remodel that adds an island, a bath or a basement suite should start with a load calculation. Some homes of the era also have aluminum branch wiring, which needs approved connectors wherever it meets a new device."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "A finished basement adds living space without a new foundation. A bedroom down there needs an emergency escape opening, an egress window or door sized to code, with a window well that drains. Before framing, look for water: white mineral deposits on the block, a damp slab in spring, a sump that runs often. Rigid foam glued to the foundation wall, rather than fiberglass against the concrete, and a treated bottom plate keep the new walls dry."
+   ]
+  },
+  {
+   "heading": "Condos and multi-unit buildings",
+   "paragraphs": [
+    "Not every Amherst home stands alone. The Census counts 157 units in buildings of five or more, 95 in buildings of three or four units and 51 mobile homes. In a condominium the association documents say which walls, pipes and windows belong to the owner, and moving plumbing or opening a wall shared with a neighbor needs the association's consent and often a fire-rated assembly. A manufactured home is built to the federal HUD standard, so structural changes start with its data plate. The town lists remodels as permit work; contacts are on our [Amherst page](/service-areas/amherst-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take out a wall myself before work starts?",
+   "a": "Not a bearing one. Even a partition may hide wiring or ductwork that needs a trade to reroute first."
+  },
+  {
+   "q": "Does finishing a basement need a permit?",
+   "a": "Plan on one: the town lists remodels among permit work, and new wiring needs its own electrical permit."
+  },
+  {
+   "q": "How do you learn what is inside a wall?",
+   "a": "Small inspection holes, a look from the basement and attic along the wall line, and any original plans the town may have on file."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25024); IRC R310; Amherst Building & Code Enforcement page, search-engine copy read 2026-12-24.",
+ "derived": {
+  "40": "15+25"
+ }
+}

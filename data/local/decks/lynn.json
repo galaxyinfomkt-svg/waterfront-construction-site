@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "lynn",
+ "meta": "Decks in Lynn, MA: footings for 96 frost nights a year, the code's 40 psf ground snow figure, ledgers on old houses and tight city yards. Free estimate.",
+ "answer": "A Lynn deck has to ride out about 96 frost nights a year and hold the code's ground snow figure of 40 psf, often on a narrow lot behind an older house. Waterfront Construction itemizes footings, ledger, framing, decking, rails and stairs in the estimate. Materials and layouts are compared on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and the footing",
+   "paragraphs": [
+    "NOAA's 1991 to 2020 normals at the city center average 96 frost nights a year, with single years between 68 and 113. Each freeze and thaw works on wet soil, and a post set on a shallow block or a precast pier sitting on the surface will rise and drop with it. Over a few winters the deck racks, the ledger joint opens and stair stringers pull away from the landing.",
+    "The cure is a footing whose base sits below the frost line set by the building code, on undisturbed soil, sized for the load that post carries. On a city lot, digging those holes can turn up old foundations, buried debris or ledge, so ask how the estimate handles a hole that cannot reach depth, and whether helical piles are an option where a backhoe cannot fit through the side yard. Nights at or below zero are rare here, about one a year, but frost depth depends on how long the cold lasts, not on one bad night."
+   ]
+  },
+  {
+   "heading": "Snow load and the ledger on an old wall",
+   "paragraphs": [
+    "The building code sets Lynn's ground snow at 40 psf, and the frame is designed to carry that plus the people, grill and furniture using it. Joist depth, spacing, beam spans and post count all follow, so two decks with the same footprint can need different framing depending on where the beam sits. Ask to see the framing plan filed with the permit.",
+    "The ledger is where most deck failures start. On a house built long before modern codes, the band joist behind the siding may be undersized, rotted or missing, and a ledger lagged into sheathing alone will not hold. The siding has to come off at the ledger line, the band joist must be checked, and the ledger bolted through with flashing lapped over the top so water cannot sit behind it. Where the wall cannot take a ledger, a freestanding deck on its own beam and posts avoids the problem.",
+    "In a two- or three-family, an upper-floor deck or porch has stairs that serve as a way out, and the building official may look at stair width, guards and the landing."
+   ]
+  },
+  {
+   "heading": "Permits and wet ground",
+   "paragraphs": [
+    "An attached deck needs a building permit, filed with the office listed on our [Lynn page](/service-areas/lynn). If the yard is within 100 feet of a wetland, a pond edge or a stream, the Conservation Commission may need to review the work before it starts, so check the lot before the design is final."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Decks in our case studies",
+  "text": "The documented deck nearest in type is across the line in Salem, New Hampshire, roughly 26 miles northwest of Lynn. A treated frame wraps an above-ground pool; gray boards get a border course around the edge, the guards are white with black spindles, and one stair comes down from the house while another climbs from the yard. It covers framing and finish; a ledger on an old wall and a city lot are not part of it."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated decking?",
+   "a": "Treated wood costs less up front and needs staining. Composite costs more and needs washing rather than finishing. Either one sits on a treated frame, and the frame is what the footings and ledger support."
+  },
+  {
+   "q": "Can an old porch be rebuilt as a deck?",
+   "a": "Often, but the old piers rarely meet current depth. Expect new footings and a new ledger or beam even if the footprint stays the same."
+  },
+  {
+   "q": "How close to the property line can a deck go?",
+   "a": "That is set by Lynn zoning, not the building code. Check setbacks before the design is drawn, since small city lots leave little room."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; 780 CMR Table 301.2(2); 310 CMR 10.02.",
+ "derived": {}
+}

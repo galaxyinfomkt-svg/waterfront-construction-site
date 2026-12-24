@@ -1,0 +1,47 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "brockton",
+ "meta": "Kitchen remodeling in Brockton, MA: postwar houses from the 1940s to the 1970s, what hides behind their walls, and which trades pull permits.",
+ "answer": "Half of Brockton's homes were built between the 1940s and the 1970s, and Waterfront Construction remodels kitchens in houses from every one of those decades. Each era leaves its own surprises behind the cabinets; the general sequence of a remodel is on the [kitchen remodeling](/services/kitchen-remodeling) service page.",
+ "sections": [
+  {
+   "heading": "Kitchens of the postwar decades",
+   "paragraphs": [
+    "By the Census, 6% of the city's homes date from the 1940s, 12% from the 1950s, 18% from the 1960s and 14% from the 1970s. Kitchens of that period were drawn tight and walled off from the dining room, with the sink set below a window on an exterior wall, a circuit or two serving everything, and a chimney or soil stack parked exactly where a new layout wants to go.",
+    "Strip a wall in a house from the Eisenhower or Kennedy years and the estimate should leave a cushion for what appears: ungrounded wiring, galvanized supply pipe choked with rust, cast-iron drains, and now and then asbestos in old floor tile, black mastic or pipe insulation. Suspect material gets tested before anyone cuts or scrapes it.",
+    "Look under your feet as well. Old linoleum, sheet vinyl and plywood underlayment can build up until the new floor traps the dishwasher, so ask whether everything comes up to the subfloor and whether the joists below a heavy stone island need extra blocking."
+   ]
+  },
+  {
+   "heading": "Layout changes and who signs off",
+   "paragraphs": [
+    "Replacing cabinets, counters and flooring in the same positions involves no building permit. Removing a wall or widening the doorway to the dining room does, and if that wall is bearing it needs a header or beam sized by load.",
+    "Relocating the sink or running gas to a new range location means a permit taken out by a licensed plumber or gas fitter, and added circuits for an island, a microwave drawer or an induction cooktop go through a licensed electrician. The fuel already in the house tilts the choice: with gas piped to the basement, a gas range is a short run, while a home heated by oil may lean toward induction and the dedicated heavy circuit it requires.",
+    "In a home built before 1978, demolishing painted walls or old cabinets brings Massachusetts lead-safe rules into the work. City contacts for every permit are on our [Brockton page](/service-areas/brockton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we can show",
+  "text": "Our kitchen photos come from a remodel in Mansfield, roughly 11 miles west of Brockton. The room has white shaker doors, an island in dark veined stone that drops to the floor at its end, a row of three glass pendants and gray backsplash tile. You can see the completed space; the pictures tell you nothing about the house's age or its walls."
+ },
+ "faqs": [
+  {
+   "q": "Can my kitchen open up to the dining room?",
+   "a": "Often, once someone confirms whether that wall holds up the floor or roof above. If it does, a beam and posts take the load down to the foundation, and a permit is required."
+  },
+  {
+   "q": "Is a permit needed just to swap cabinets?",
+   "a": "No, not for new boxes, tops and finishes in the old spots. Each plumbing, gas or electrical change carries its own trade permit."
+  },
+  {
+   "q": "Can we cook at home during the remodel?",
+   "a": "Not in the kitchen itself, but a temporary station with the old refrigerator and a microwave set up in another room works for many families."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; MA plumbing, gas and electrical permit rules.",
+ "derived": {
+  "50": "6+12+18+14"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "litchfield-nh",
+ "meta": "Kitchen remodeling in Litchfield, NH: the median home dates from 1987, and a moved propane range, sink or circuit needs a trade with a state license.",
+ "answer": "In Litchfield, NH a kitchen that keeps its layout is mostly a cabinet, counter and finish job, while moving a sink, a range or a wall brings in licensed trades and the Building Department. Waterfront Construction scopes kitchens room by room; the general process is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What a 1987 kitchen gives you to work with",
+   "paragraphs": [
+    "The median Litchfield home was built in 1987. Kitchens from that period frequently have a boxed bulkhead over the wall cabinets, a peninsula cutting off the dining area, one shared circuit for the counter outlets, and a recirculating hood. That bulkhead may hide a duct or a drain line, so open a small inspection hole before ordering cabinets that run to the ceiling.",
+    "Counter wiring is the second thing to check. Modern code wants dedicated small-appliance circuits and ground-fault protection along the counter, and adding a dishwasher, microwave drawer or induction range means checking whether the panel has room. The estimate should list the electrical work separately."
+   ]
+  },
+  {
+   "heading": "Propane, fuel lines and venting",
+   "paragraphs": [
+    "Where a propane tank already serves the house, the range or cooktop may run on it too. Moving that appliance means moving its supply line, which in New Hampshire is work for a gas fitter holding a state license, just as a relocated sink drain is work for a licensed plumber and new circuits belong to a licensed electrician. Ask whose licenses cover each line on the estimate.",
+    "A range hood ducted outdoors is worth the effort with a gas cooktop. Choose a duct route that is short, with as few bends as possible, and a damper at the exterior wall or roof. A larger hood in a tight house may need makeup air; ask about it before buying."
+   ]
+  },
+  {
+   "heading": "Permits and order of work",
+   "paragraphs": [
+    "Replacing cabinets and counters on the same footprint is normally finish work. Taking out a wall, adding a window or changing the structure is not. Litchfield also lists new heating appliances and water heaters as permit items, which matters if the remodel moves either one. A sensible order is demolition, rough plumbing and electrical, inspections, insulation and drywall, flooring, cabinets, templating and counters, then the backsplash. The filing steps are on our [Litchfield, NH page](/service-areas/litchfield-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in Mansfield, MA",
+  "text": "For kitchens, our documented job is about 58 miles south in Mansfield, MA, where white shaker-style doors surround an island topped in dark veined stone that drops to the floor at the end, lit by three glass pendants over a gray tiled wall. Only the completed room is photographed; neither the rough-in nor any Litchfield house appears."
+ },
+ "faqs": [
+  {
+   "q": "Will new cabinets mean moving my propane line?",
+   "a": "Not when the range keeps its spot. The fitter may still disconnect and reconnect it around the cabinet install."
+  },
+  {
+   "q": "Do I need an island or a peninsula?",
+   "a": "That depends on clearance. An island needs room to walk around it on all sides; a peninsula fits a narrower kitchen."
+  },
+  {
+   "q": "What should be decided before demolition?",
+   "a": "Cabinets, appliances with their exact sizes, sink and faucet. Those drive the rough plumbing and electrical."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25035, B25040); Litchfield permit list, search-engine copy 2026-12-24.",
+ "derived": {}
+}

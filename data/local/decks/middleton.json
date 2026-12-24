@@ -1,0 +1,44 @@
+{
+ "service": "decks",
+ "town": "middleton",
+ "meta": "Deck building in Middleton, MA: 122 frost nights a year, footings below frost depth, ledger flashing, wetland filings and the watershed district.",
+ "answer": "Middleton sees 122 nights of frost in an average year, and a deck in Middleton either rests on footings deep enough to ignore that or slowly heaves out of level. Yards near brooks and wetlands add a conservation filing to the plan. Framing, boards and railings in general are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and the footings",
+   "paragraphs": [
+    "NOAA's 1991 to 2020 normals count 122 frost nights in a typical Middleton year, with a range of 97 to 138, plus about 3 nights at or below zero. Soil that freezes and thaws that often grips and lifts anything shallow. Footings should go below the frost depth the building official sets, on undisturbed soil, with each post standing on the concrete in a standoff base rather than buried in it, where it would rot. Precast blocks set on the surface can carry a low freestanding platform but should not hold up a deck fastened to the house.",
+    "The ledger is the second weak point. It needs to be bolted or lagged through the house rim joist, never through siding alone, with flashing tape on the rim and a cap flashing that throws water clear of the wall. Decks built in the 1980s and 1990s were sometimes nailed to the band with no flashing at all. When one of those is replaced, the rim behind it should be probed for rot before a new ledger goes on, and the estimate should say what happens if it is soft."
+   ]
+  },
+  {
+   "heading": "Wetlands, stormwater and the watershed district",
+   "paragraphs": [
+    "Middleton's Conservation Department explains that removing, filling or altering wetlands needs a permit under the state Wetlands Protection Act, obtained by filing a Notice of Intent. State rules can also bring work within 100 feet of a wetland under the commission's review, and footing holes, regrading and stairs down to a lower yard all count as work.",
+    "The town also has a stormwater bylaw with its own permitting, and a Watershed Protection District that protects the proposed Emerson Brook Reservoir. If your lot is near water or inside that district, talk to the Conservation Department before the deck is drawn, because its review can come ahead of the building permit and can change where the stairs land.",
+    "Any attached deck needs a building permit; Middleton's office and online filing are described on the [Middleton page](/service-areas/middleton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our pool deck in Salem, NH",
+  "text": "The deck case study we have published is about 16 miles northwest, across the state line in Salem, NH: a pressure-treated frame around an above-ground pool, gray decking edged with a picture-frame border, white railings with black balusters, and stairs both from the house and from the yard. New Hampshire permitted it, so it shows the build, not the Middleton process."
+ },
+ "faqs": [
+  {
+   "q": "Composite boards or pressure-treated?",
+   "a": "Composite costs more at the start and never needs stain; pressure-treated pine costs less and wants a sealer or stain on a regular cycle. The frame underneath is pressure-treated in both cases, so joist spacing and hardware deserve the same attention."
+  },
+  {
+   "q": "Can the old footings be reused?",
+   "a": "Only if someone can show they reach below frost depth and are big enough for the new load. Footings of unknown depth under an old deck are safer to replace than to rely on."
+  },
+  {
+   "q": "My yard backs onto a stream. Who do I call first?",
+   "a": "The Conservation Department. Bring a sketch with the deck's distance to the water or wetland edge; it will tell you whether a filing is needed before the building permit."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM, 1991-2020; 310 CMR 10.02; Middleton Conservation and stormwater pages, ecode360 (search copy, 2026-12-24).",
+ "derived": {}
+}

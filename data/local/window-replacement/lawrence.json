@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "lawrence",
+ "meta": "Replacement windows in Lawrence, MA: insert or full-frame on old double-hungs, glass for gas and electric heat, the lead rule and the permit.",
+ "answer": "New windows from Waterfront Construction go into Lawrence houses where many openings are tall wood double-hungs with sash weights in the walls, and a triple-decker can hold several dozen of them. The decision on each one is whether the old frame is sound enough to keep. For window types and the steps of an install, open the [window replacement](/services/window-replacement) page.",
+ "sections": [
+  {
+   "heading": "Keep the frame or take it out",
+   "paragraphs": [
+    "An insert window slides into the existing jamb after the old sashes, parting beads and stops come out. Inside casings and outside trim stay untouched, which matters on a house with original woodwork, but it gives up some glass area and it only works when the sill is solid and the frame is close to square. Push a screwdriver into the sill; if it sinks in, the opening needs a full-frame replacement.",
+    "A full-frame job strips the opening to its studs and header, and in an old house that reveals the empty boxes beside the jamb where cast-iron weights once rode on rope. Each is a chimney for cold air. Ask for them to be packed with insulation and for that line to show on the estimate, because an insert left in front of an empty pocket still leaks cold air around the frame."
+   ]
+  },
+  {
+   "heading": "Glass chosen for how the house is heated",
+   "paragraphs": [
+    "Of 31,142 occupied homes in Lawrence, the survey counts 21,769, or 70%, warmed by piped gas and 6,929, or 22%, by electricity; oil heats 5% and bottled gas 3%. For a gas-heated unit, a standard low-e double pane is a sound match for the climate. Where heat comes from electric baseboard, each unit of heat escaping through the glass costs more to replace, so the window's U-factor on the label deserves a closer look than the frame color does.",
+    "On a multi-family building the tenants pay the heating bill in many cases and the owner pays for the windows, so the two often weigh glass options differently. Read the energy label on the actual unit quoted, not the brochure. Windows put in after December 31, 2025 no longer earn the federal 25C tax credit."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Any window swap in a pre-1978 home counts as lead-safe work under state rules, whatever its size, because the friction surfaces of old sashes are where paint dust forms. Containment and cleanup belong in writing. Massachusetts also wants a building permit for the job; the city's filing route is on our [Lawrence page](/service-areas/lawrence)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work in photos",
+  "text": "Our window record is a Lynnfield job 13 miles southeast. Black-framed units, including three with rounded heads, went into fresh framing on an addition and into the re-wrapped upper story of the house beside it. Those openings were reframed on a single-family home, so the photos do not show an insert set into an old weight-pocket jamb."
+ },
+ "faqs": [
+  {
+   "q": "Can I replace windows in one apartment and not the others?",
+   "a": "Yes, as long as the outside look stays consistent. In a historic district or a condo building, check who has to approve the change first."
+  },
+  {
+   "q": "Do the old sash weights have to come out?",
+   "a": "A full tear-out removes them and leaves pockets to insulate. An insert leaves them hanging inside the wall."
+  },
+  {
+   "q": "Is triple pane worth it here?",
+   "a": "Sooner on electric heat than on gas. Set the label numbers of the two quoted units side by side with the price gap."
+  }
+ ],
+ "sources": "Census heating fuel table B25040; MA lead rules; MA permit table; IRS on 25C.",
+ "derived": {}
+}

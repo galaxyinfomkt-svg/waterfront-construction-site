@@ -1,0 +1,53 @@
+{
+ "service": "_hub",
+ "town": "lynn",
+ "meta": "Lynn, MA home improvement: Census and state records on the city's two- and three-family housing, where permits are filed, and free written estimates.",
+ "answer": "Lynn is a city of 37,960 homes in Essex County, about 37 miles east of our shop at 44 Bearfoot Road in Northborough. Waterfront Construction, owner-led by Ernando Nunes since 2017, quotes siding, windows, doors, decks, painting, kitchens, baths, additions and layout changes here, with a written estimate that is free and itemized line by line.",
+ "sections": [
+  {
+   "heading": "Who lives in Lynn's houses",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 survey finds 36,414 occupied homes in the city, and only 48% of them are lived in by their owners. The other 52% are rented. That single split changes how almost every job here is planned. A rented unit has a tenant who needs notice, access and a working kitchen or bath at night; an owner-occupied two-family has an owner who is also a landlord, deciding for two households at once.",
+    "Ownership shapes the money side too. The survey puts the median home value at $510,100, a figure that covers everything from a single cottage near the Common to a large triple-decker. When an owner is weighing a project against rent and resale, the estimate is the tool to argue with, so it should name every line: removal, disposal, framing repairs found along the way, trim, permits and cleanup, each priced on its own.",
+    "Home improvement contractors working on owner-occupied buildings of one to four units must hold a state registration under M.G.L. c.142A. Ours is #196540, active through June 8, 2028, and anyone can look it up in the state's public search before signing."
+   ]
+  },
+  {
+   "heading": "An old city near the water",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory records 1,237 buildings and places in Lynn, the oldest dated 1666. Seven listings are on the National Register, among them the Lynn Common, Diamond and Munroe Street historic districts, Central Square, Lynn Woods and the Nahant Beach Boulevard. None of them is a local historic district under M.G.L. c.40C, so the inventory alone does not put a commission between an owner and an exterior change.",
+    "The city center sits about 36 feet above sea level, and roughly 2 miles from the coastline. Each of our Lynn service pages takes one piece of the public record (building types, house age, heating fuel, frost and snow, the historic inventory) and works out what that piece changes in a particular job, instead of repeating this overview."
+   ]
+  },
+  {
+   "heading": "Filing permits with Lynn ISD",
+   "paragraphs": [
+    "Building permits in Lynn come from the Inspectional Services Department at City Hall, 3 City Hall Square, Lynn, MA 01901, phone (781) 598-4000. According to the city's ISD pages, applications and fees are submitted through the department's online portal, and the office at City Hall keeps two public computers with staff to help anyone filing in person. The city also notes an extra administrative fee on paper applications. We read these pages through a search-engine copy because the city site refused a direct connection, and the two pages disagree on the room number, so call before going in.",
+    "Under the state code, re-siding, replacement windows, an attached deck and any addition need a building permit; exterior or interior paint does not. Plumbing, gas and electrical work go under their own permits, pulled by the licensed trade doing that part. The permit card should be posted on site where the inspector can find it."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our nearest documented job",
+  "text": "This project is in Lynnfield, the separate town about 7 miles northwest of Lynn, not in Lynn itself. The photos follow a two-story addition sheathed in ZIP System panels, new black windows (three with arched tops) in the addition and the main house, a front porch and white siding. We have no published job inside Lynn yet, and the set does not show a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Do you work in the towns next to Lynn?",
+   "a": "Yes. Swampscott is about 2 miles away, Saugus and Nahant about 3, Peabody about 4, Salem, Revere and Marblehead about 5, and Melrose about 6."
+  },
+  {
+   "q": "Can you quote a building where I own one unit and rent the others?",
+   "a": "Yes. Tell us at the first call which units are rented, so the estimate can show how each apartment will be reached and in what order the work moves through the building."
+  },
+  {
+   "q": "How do I reach you?",
+   "a": "Call (508) 816-2726, Monday through Saturday, 7am to 6pm. The estimate is written, itemized and free."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003, B25024, B25034); MACRIS via MassGIS; USGS; Lynn ISD pages, read 2026-12-24.",
+ "derived": {
+  "52": "100-48"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "middleton",
+ "meta": "Home remodeling in Middleton, MA: taking out bearing walls, beams and posts, basement bedrooms with egress, and work in 289 condo and apartment units.",
+ "answer": "Changing the layout of a Middleton house, whether by opening the kitchen to the family room or finishing the basement, starts with which walls carry load and which permits the change brings in. In the town's two-families and condominium buildings, shared walls and the association add their own questions. Our [home remodeling page](/services/home-remodeling) covers the general process.",
+ "sections": [
+  {
+   "heading": "Opening up a floor plan",
+   "paragraphs": [
+    "In a center-hall colonial or a split-level, the wall between the kitchen and the dining room often holds up the floor or the ceiling joists above. Removing it means a new beam, its size set by an engineer or read from the span tables in the code, with posts that bring the load all the way to the foundation on a footing that can take it. Recessing the beam flush with the ceiling looks cleaner but takes more temporary shoring and a hanger at every joist, compared with a beam that drops below it. Ducts, plumbing vents and wiring inside the wall have to be rerouted, and that rerouting is where layout changes tend to grow.",
+    "To tell whether a wall bears load, look at what sits above and below it: joists that break or lap over it, another wall stacked directly on top, or a girder in the basement underneath. Any change to walls or structure needs a building permit in Massachusetts, and the plumber, gas fitter and electrician each file for their part."
+   ]
+  },
+  {
+   "heading": "Finishing a basement",
+   "paragraphs": [
+    "A basement bedroom must have an emergency escape opening under IRC R310: an egress window with a well, or a door straight out to grade. Original basement windows rarely meet the size and sill-height limits, so the opening usually gets cut larger in the foundation. Before any framing, look for moisture: white salts on the concrete, a damp slab, a sump pump that runs often. Rigid foam glued against the foundation keeps the wall warm and dry where fiberglass batts pressed on concrete would trap condensation. Keep the clearances the boiler, furnace and any oil tank need, and leave the shutoffs reachable."
+   ]
+  },
+  {
+   "heading": "Two-families and condominium buildings",
+   "paragraphs": [
+    "The Census counts 114 Middleton homes in two-unit buildings, 91 in buildings of three or four units and 289 in buildings of five or more. In a condominium, walls, structure and plumbing stacks may be common property, so the association's written approval comes before a permit application. In a two-family, a wall moved on one floor can touch the unit above or below through shared stacks, the fire separation between units and a shared heating system. Permit contacts for the town are on the [Middleton page](/service-areas/middleton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Structural work in our Needham project",
+  "text": "Our nearest documented job with structural work is in Needham, about 24 miles southwest of Middleton, where a covered porch was built across the front of a two-story colonial: digging along the house, a freshly poured concrete foundation, then posts and roof framing. Because it adds outdoor space instead of rearranging rooms, it does not show a bearing wall coming out or a beam being set."
+ },
+ "faqs": [
+  {
+   "q": "Who decides the size of a new beam?",
+   "a": "An engineer, or the span tables in the building code for simple cases. The building inspector reviews the sizing with the permit, so it should be settled before demolition."
+  },
+  {
+   "q": "Can a basement bedroom use the existing window?",
+   "a": "Only if that window meets the size and sill-height rules for an emergency escape opening. Most original basement windows fall short, and a larger opening with a well is cut in."
+  },
+  {
+   "q": "Does my condo association need to approve interior changes?",
+   "a": "For anything touching structure, plumbing stacks, common walls or the exterior, it often does. Check the condominium documents and rules, then ask for approval in writing."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; 780 CMR.",
+ "derived": {}
+}

@@ -1,0 +1,42 @@
+{
+ "service": "interior-painting",
+ "town": "brockton",
+ "meta": "Interior painting in Brockton, MA: plaster walls, oil trim, lead-safe prep in pre-1978 rooms and painting around tenants in rented units.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Brockton homes, where 81% of the housing was built before 1980. In rooms that age, how the surfaces are prepared matters more than the can of paint; finishes and products are covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old surfaces and the lead rule",
+   "paragraphs": [
+    "Plaster walls, layers of oil-based enamel on trim and cracks patched many times over are what older rooms bring. Before latex goes over old oil trim, the trim needs scuff-sanding or a deglosser and a bonding primer, or the new coat can peel off in sheets. Cracks in plaster should be opened, taped with mesh and filled, rather than caulked and painted.",
+    "Ceilings in older homes can sag where the plaster keys behind the lath have broken. Painting will not hold a loose ceiling up, so ask the painter to press-test suspect areas and to quote plaster washers or a skim coat where needed.",
+    "Woodwork tells you its age. Stained and varnished trim in an early twentieth-century house may be worth keeping clear; painting it is permanent, and stripping it later is slow work. Trim already painted many times can show alligatored or crazed layers that need scraping back before another coat will lie flat.",
+    "Massachusetts lead rules reach into a pre-1978 home when paid work disturbs more than 6 square feet of painted surface in one room. Scraping a set of window stools, doors and baseboards can pass that quickly. Expect plastic on the floor, sealed doorways, wet scraping instead of dry sanding and a cleaning check before the room reopens. Painting needs no building permit."
+   ]
+  },
+  {
+   "heading": "Painting with tenants at home",
+   "paragraphs": [
+    "The Census counts 43% of Brockton's occupied homes as rented. Painting a lived-in apartment means moving furniture off the walls, covering what stays, and agreeing on hours when the tenant can be out or in another room. A unit between tenants is simpler: empty rooms are faster to prep and easier to keep clean.",
+    "For rentals, ask for a washable finish and a record of the colors and sheens used, so touch-ups at the next turnover match. Eggshell or satin wipes clean better than flat in hallways and bedrooms, and semi-gloss stands up on trim, doors and in kitchens and baths.",
+    "Owners with several units can have rooms priced one by one on the same estimate, and the city's housing facts are on our [Brockton page](/service-areas/brockton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we have to leave while rooms are painted?",
+   "a": "No, but stay out of any room where lead-safe work is under way until the cleanup check is done."
+  },
+  {
+   "q": "Can paint go over old wallpaper?",
+   "a": "It can, but the paper may bubble or lift at the seams later. Stripping it and priming the wall gives a more reliable result."
+  },
+  {
+   "q": "How many coats does a color change take?",
+   "a": "A primer and two finish coats for a strong change; refreshing the same color often needs one or two."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

@@ -1,0 +1,42 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "methuen",
+ "meta": "Kitchen remodeling in Methuen, MA: the 1968 typical house, what sits behind postwar walls, gas ranges, permits by trade and a finished kitchen in photos.",
+ "answer": "The median year built for a Methuen home is 1968, which means the typical kitchen in the city was laid out before dishwashers, microwaves and deep refrigerators were standard. Waterfront Construction, run from Northborough about 36 miles away, rebuilds rooms like that, and the planning starts with what the old walls and circuits can take. Cabinet lines, counters and layout ideas are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens built between the war and the oil crisis",
+   "paragraphs": [
+    "Census figures place 11% of Methuen houses in the 1950s, 11% in the 1960s and 12% in the 1970s. Kitchens from those years were closed rooms with a single doorway or two, a row of upper cabinets under a boxed soffit, and one or two outlets over the counter. Taking down the wall to the dining room is often the first idea, but that wall may hold up ceiling joists or a second floor. Check the joist direction in the basement and attic, or have an engineer look, before the cabinet order depends on it.",
+    "Pulling the old cabinets is when the house shows its age. Watch for ungrounded two-wire cable, a range sharing a circuit with a bedroom, and gray galvanized drain pipe that has scaled up inside. A soffit can carry a heating duct or a plumbing vent that cannot simply be removed, so open one end before promising cabinets to the ceiling. Current code wants at least two dedicated small-appliance circuits for the counters, and the written bid should state how many it includes."
+   ]
+  },
+  {
+   "heading": "Fuel, venting and who files what",
+   "paragraphs": [
+    "With 62% of occupied Methuen homes heated by natural gas, a gas service is already in many basements, so switching an electric range to gas may need only a branch line. That line is work for a Massachusetts-licensed gas fitter under that trade's own permit. A sink that moves is a plumber's permit, and fresh circuits are an electrician's. Swapping cabinets and counters in the same footprint, without touching walls, needs no building permit; taking out or relocating a wall does.",
+    "Plan the range hood together with the range. Ducting it straight out through the nearest outside wall beats a recirculating unit, and a high-capacity hood may draw enough air that a makeup air damper becomes part of the job. The city desk that issues these permits is on the [Methuen city page](/service-areas/methuen)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our finished kitchen case study",
+  "text": "The one kitchen we have documented is in Mansfield, some 48 miles south. Its photos show white shaker doors, an island with a dark veined top that drops to the floor at the end, a row of three glass pendant lights and gray backsplash tile. They show the finished room only, not the rough wiring or plumbing."
+ },
+ "faqs": [
+  {
+   "q": "Is the wall between my kitchen and dining room in Methuen load-bearing?",
+   "a": "Find out before demolition. If it carries joists, a beam sized for the opening and posts carried to the foundation replace it, and the work needs a building permit."
+  },
+  {
+   "q": "Will my electrical panel handle a remodeled kitchen?",
+   "a": "Not always. A panel with no open slots or too little capacity for the new appliance circuits may need replacing; have the electrician load-check it during design."
+  },
+  {
+   "q": "Should I test for lead or asbestos before tearing out a 1960s kitchen?",
+   "a": "Yes. Paint from before 1978 may hold lead, and vinyl floor tiles or their black adhesive may hold asbestos, so test first."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25040); 780 CMR; MA plumbing, gas and electrical permit rules."
+}

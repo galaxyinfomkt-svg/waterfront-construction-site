@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "saugus",
+ "meta": "Bath remodels in Saugus, MA: rebuilding cramped pre-1980 baths from the joists up, shower waterproofing, outdoor fan venting and work in rented units.",
+ "answer": "In Saugus, 72% of homes were standing before 1980, and the bath in those houses is often a single cramped room the whole family shares. Waterfront Construction remodels those rooms starting with what nobody sees afterward: joists, subfloor, drain, membrane and fan. Fixture and finish choices are laid out in our [guide to bath remodels](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Start at the floor",
+   "paragraphs": [
+    "A bath of that era typically lines up a tub, toilet and sink along the walls of a narrow room, with the tub across the far end. Swapping that tub for a shower you step into is a frequent goal, and it is simplest when the drain only has to shift a few inches. The floor decides how much work sits behind that wish. Once old tile and its mortar bed are broken out, earlier plumbers' notches in the joists tend to appear, and the plywood around the toilet flange can be spongy from a slow seep.",
+    "Ask for the estimate to carry joist sistering and subfloor replacement around the toilet and tub as their own priced lines, so the decision can be made with the floor open. Tile laid over a floor that bounces cracks at the grout first and then straight through the tile."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout soaks up water, and so does the back of most tile. What protects the studs is a continuous membrane on cement board or foam board, sheet or brushed on, running over the curb and tied into the drain flange, or a pan built to the same standard and flood-tested before tile. Moisture-resistant green board was never meant to be a shower backer; where it turns up behind old tile, it comes out rather than getting covered again.",
+    "The fan must discharge outside the building through a roof or wall cap; a duct that dead-ends above the ceiling just moves the mold upstairs. Size it to the room, keep the duct short and straight, and put it on a timer or humidity switch. Each outlet in the room needs ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Permits, tenants and older paint",
+   "paragraphs": [
+    "New tile and fixtures set where the old ones were go ahead without a building permit. Relocating the toilet, the shower drain or the vanity drain is plumbing work, filed by the plumber who holds the Massachusetts license, and taking out a wall goes to the building office. In a pre-1978 house, tearing out painted plaster or trim can pull the job under the state's lead-safe rules.",
+    "Roughly 28% of homes in town are rented. When the only bath in one unit of a two-family is gutted, settle beforehand how the tenant will manage without a working toilet and shower, and whether a temporary toilet gets reset at the end of each workday. Local permit information is on the [Saugus town page](/service-areas/saugus)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished baths you can look at",
+  "text": "Our bath gallery mixes photos from several jobs with no town attached: tiled showers, corner units with angled glass, and frameless glass doors. They show finish work only, and none carries Saugus as its town."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub become a shower without a step?",
+   "a": "Sometimes. A curbless entry means recessing the floor or the pan, which turns into framing work, so it should be priced separately from a standard low curb."
+  },
+  {
+   "q": "Is venting the fan into the attic acceptable?",
+   "a": "No. Moist air dumped there condenses on roof sheathing and soaks insulation, and the code calls for the duct to end outdoors."
+  },
+  {
+   "q": "Do I need a permit to retile?",
+   "a": "Retiling alone needs none. The moment a drain moves, the plumber files for one."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built and tenure; state lead regulation (454 CMR 22.00).",
+ "derived": {
+  "28": "100-72"
+ }
+}

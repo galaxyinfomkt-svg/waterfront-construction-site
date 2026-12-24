@@ -1,0 +1,41 @@
+{
+ "service": "exterior-painting",
+ "town": "brockton",
+ "meta": "Exterior painting in Brockton, MA: Italianate, Queen Anne and Colonial Revival trim, lead-safe prep on old wood, South Street district review.",
+ "answer": "Waterfront Construction paints exterior wood siding and trim in Brockton, a city where almost a third of the housing predates 1940. On houses that old, prep work and the lead rules decide the job more than the color does; our approach to paint systems is on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old wood, many layers, a lot of trim",
+   "paragraphs": [
+    "The Census dates 32% of Brockton's homes to before 1940. On the state inventory, the most recorded styles here are Colonial Revival with 72 buildings, Italianate with 47, Queen Anne with 33, Classical Revival with 28 and Craftsman with 25.",
+    "Houses in those styles carry brackets, cornice moldings, turned porch posts, spindles and stacked window caps, and that trim takes far more scraping and brushing than plain clapboard. The estimate should break out body, trim and porches separately and say how loose paint comes off, which bare wood gets primed and whether rotted pieces are replaced in wood or in a cellular PVC substitute.",
+    "Paint fails first where water lingers: window sills, the bottom edges of clapboards, porch floors, rail caps and the ends of fascia boards. Ask the painter to point to those spots at the walk-through and to price the carpentry on its own line, since fresh paint over wet wood starts peeling again soon after.",
+    "Color placement on those styles follows the trim. An Italianate house usually reads well with the brackets and window hoods picked out in one trim color; a Queen Anne may carry three or four, which multiplies the cutting-in along every board edge. Agree on the number of colors before the price is set, since each added color is another pass over the same trim."
+   ]
+  },
+  {
+   "heading": "Lead rules and the South Street district",
+   "paragraphs": [
+    "Layers on a house built before 1940 are likely to include lead paint. Under Massachusetts rules, paid work that disturbs more than 20 square feet of painted exterior on a home from before 1978 has to follow lead-safe practices: sheeting on the ground, no open-flame burning, power sanding only with dust collection, and a cleanup check at the end. Those steps add time and cost, and they belong in the written price, not as a surprise later.",
+    "In the South Street Historic District, recorded by the state as a local district, visible exterior changes may need the district commission's approval first. We could not confirm whether that commission reviews paint color in Brockton, so ask the city before settling on a palette. Painting itself needs no building permit; city contacts are on our [Brockton page](/service-areas/brockton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can old clapboards be painted instead of replaced?",
+   "a": "Usually, if the wood is sound. Soft spots get cut out and patched; widespread rot or splitting is the point where new siding becomes the better spend."
+  },
+  {
+   "q": "When is the season for outside painting here?",
+   "a": "Late spring into early fall, when nights stay above the paint maker's minimum temperature and the siding has dried after rain."
+  },
+  {
+   "q": "Do we need to leave while lead paint is scraped outside?",
+   "a": "Not in general. Keep windows near the work closed, and keep children and pets away from the contained area until cleanup is done."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MHC MACRIS via MassGIS; 454 CMR 22.00; M.G.L. c.40C.",
+ "derived": {}
+}

@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "middleton",
+ "meta": "Interior painting in Middleton, MA: drywall and plaster prep, the 6-square-foot lead threshold in each room, painting around a family, rental turnovers.",
+ "answer": "Interior painting in Middleton nearly always happens in a home with people living in it: owners occupy 93% of occupied homes and renters 7%. That sets how the work is staged room by room, and in Middleton houses built before 1978 the lead rule is counted one room at a time. The general process is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Preparing drywall and plaster",
+   "paragraphs": [
+    "Walls in the town's newer houses are drywall, and their usual faults are nail pops, tape seams that show through the paint, cracks at the corners of door and window openings where the framing has settled, and glossy kitchen or bath paint that new paint will not grip without a deglosser or a bonding primer. Water stains and knots in trim bleed through latex unless they get a stain-blocking primer first.",
+    "Older houses have plaster on wood or metal lath. Hairline cracks fill and sand easily. A crack that moves when pressed means the plaster has let go of its lath, and it should be reattached with plaster washers and screws before it is skimmed, or it will open again. Ceilings get a flat sheen to hide the waves in the plaster, while trim and doors get a harder enamel that stands up to cleaning."
+   ]
+  },
+  {
+   "heading": "Lead, counted per room",
+   "paragraphs": [
+    "Where a house dates from before 1978, the state's lead-safe regulations apply once paid work disturbs over 6 square feet of old paint inside any one room. Scraping one window stool and a door casing can pass that number. Working lead-safe means sheeting the floor and sealing the doorway, misting before scraping, never dry sanding or burning, vacuuming with a HEPA unit, and a wet wipe-down that is verified before the family uses the room again. A test kit or a paint chip sent to a lab tells you what you are dealing with before the estimate is final."
+   ]
+  },
+  {
+   "heading": "Painting around the household",
+   "paragraphs": [
+    "In an occupied house the work moves one or two rooms at a time. Furniture goes to the center under drop cloths, switch plates come off, and low-odor paint and open windows keep the house livable. Agree beforehand on which rooms stay usable each day and where tools are stored overnight.",
+    "For a landlord, the empty stretch between leases is the natural moment to repaint, with a durable eggshell on walls and semi-gloss on trim so the following move-out needs only touch-ups. In a rental built before 1978, the unit's lead status should be known before anyone scrapes. Permit and office details for Middleton are on the [Middleton page](/service-areas/middleton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat, eggshell or semi-gloss?",
+   "a": "Flat on ceilings, eggshell or matte on walls in living spaces, satin in kitchens, baths and halls, and semi-gloss on trim and doors, where scrubbing is frequent."
+  },
+  {
+   "q": "Can new paint go over wallpaper?",
+   "a": "It can, but seams and loose edges show through and the paper may bubble. Removing the paper and sealing the wall with a primer gives a better surface."
+  },
+  {
+   "q": "How many coats does a room need?",
+   "a": "Plan on primer plus a pair of finish coats when the color shifts a lot or the wall has patches; one coat can be enough on a sound wall going back to the same color."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00.",
+ "derived": {}
+}

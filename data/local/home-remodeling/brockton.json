@@ -1,0 +1,42 @@
+{
+ "service": "home-remodeling",
+ "town": "brockton",
+ "meta": "Home remodeling in Brockton, MA: opening up pre-1940 houses, balloon framing, basements, two- and three-family buildings and apartment units.",
+ "answer": "Waterfront Construction reworks the layout of existing homes in Brockton, from a house built before the 1940s to a unit inside a larger building. The city counts 8,054 homes in buildings of five or more units, so some remodels begin with an association's rules rather than a floor plan. The full scope is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Houses older than the war",
+   "paragraphs": [
+    "About 32% of Brockton's housing dates from before 1940. Houses that age often have plaster on lath, small rooms off a center hall, and balloon framing, where wall studs run unbroken from the sill to the roof.",
+    "In balloon framing, the open stud bays act like flues if a fire starts, so any wall opened during a remodel should get fire blocking at each floor line before it is closed again. Finding which walls carry load comes before any plan, and in an older house that is not always obvious, since later owners may have moved partitions or cut joists for pipes.",
+    "Knob-and-tube wiring and galvanized water lines are far easier to replace while walls stand open than later through finished plaster. Ask for them priced as options on the estimate, so the decision is made before drywall rather than after."
+   ]
+  },
+  {
+   "heading": "Multi-unit buildings and basements",
+   "paragraphs": [
+    "In a two- or three-family, work in one unit cannot cut off the other unit's exits, heat or water, and openings in a shared basement ceiling or stairwell may need their fire separation rebuilt. In a condominium, the master deed spells out who controls walls, pipes and floors; get the board's written approval before demolition starts.",
+    "Basements add living space without a new foundation, as long as they stay dry. A basement bedroom needs an emergency escape window or door big enough to climb out through, under IRC R310, and a ceiling height the code accepts.",
+    "Larger buildings have their own limits. In a unit inside a building of five or more apartments, the risers, the floor structure and the shared walls usually belong to the association, so a new bathroom location or a moved kitchen may simply not be allowed. Ask for the building's alteration rules, approved hours and any required sound underlayment before choosing a layout.",
+    "Wall and layout changes need a building permit from the city, and plumbing, gas and wiring need permits from licensed trades. In a home from before 1978, opening painted plaster brings in lead-safe rules. Filing details are on our [Brockton page](/service-areas/brockton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the wall between my living and dining rooms come out?",
+   "a": "If it is not bearing, the work is mostly patching floor and ceiling. If it is, a beam and posts carry the load to the foundation, under a permit."
+  },
+  {
+   "q": "Can a basement that takes water in spring be finished?",
+   "a": "Fix the water first: grading, gutters and downspouts, a perimeter drain or a sump. Finished walls over a wet slab trap moisture."
+  },
+  {
+   "q": "Can a two-family be turned into one house?",
+   "a": "Possibly, but it changes the legal use of the building. Check zoning and the building code with the city before paying for design."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

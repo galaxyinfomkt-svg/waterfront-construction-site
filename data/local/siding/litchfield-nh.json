@@ -1,0 +1,51 @@
+{
+ "service": "siding",
+ "town": "litchfield-nh",
+ "meta": "Siding in Litchfield, NH: no town permit, 43% of houses from the 1970s and 1980s, and about 47 inches of precipitation a year testing the seams.",
+ "answer": "In Litchfield, NH re-siding is on the town's list of work that needs no building permit, so the quality of the job rests on what the crew does at the wall, not on an inspection. Waterfront Construction writes each siding estimate around the house in front of it; material choices are compared on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "What a 1970s or 1980s wall usually hides",
+   "paragraphs": [
+    "Census counts show 23% of Litchfield's houses built in the 1970s and 20% in the 1980s. Many of those were first clad in wood clapboard, cedar shingle, hardboard lap or an early vinyl, often over fiberboard or plank sheathing with felt paper or nothing at all behind it. Hardboard from that period swells at the bottom edges once its paint fails; early vinyl goes brittle and cracks in cold weather when something hits it.",
+    "Nobody can judge the sheathing until the old cladding is stripped. Soft spots under windows, at the corners of a roof that dumps water against a wall, and along the bottom course near grade are the common places for rot. The estimate should say how damaged sheathing will be found, how it will be measured and how it will be priced, so the number does not change without a written line behind it."
+   ]
+  },
+  {
+   "heading": "Water is the design load",
+   "paragraphs": [
+    "Precipitation at the town centre averages about 47 inches a year in NOAA's normals, snow counted as melted water. Siding sheds most of that, but some always gets behind it, so the layer underneath matters more than the face. A housewrap or other water-resistive barrier lapped shingle-fashion, head flashing over every window and door, kickout flashing where a roof edge meets a sidewall, and a gap between the bottom course and the soil keep the wall drying out instead of soaking in.",
+    "Fiber cement, engineered wood and vinyl each handle this differently. Fiber cement needs painted or factory-finished cut ends and clearance above roofs and decks. Vinyl has to hang loose on its nails so it can move with temperature. Engineered wood wants its edges sealed where it is cut. Ask which details the installation instructions require for the product you pick and whether the estimate includes them."
+   ]
+  },
+  {
+   "heading": "No permit, so ask for the paperwork yourself",
+   "paragraphs": [
+    "Because the town does not inspect a re-side, nobody official checks the flashing or the barrier. Ask for photos of the wall after the old siding comes off and again before the new cladding goes on. If the house predates 1978, removing painted siding falls under the EPA lead renovation rules, which set the dust containment and cleanup. Permit filing for the work that does need it is covered on our [Litchfield, NH page](/service-areas/litchfield-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding on a documented job",
+  "text": "Our Lynnfield, MA project, roughly 30 miles southeast, finished a two-story wing and the original house in white lap siding after both were wrapped and given black windows. The record covers the wrap and the completed cladding, not a Litchfield home and not new siding over an older wall."
+ },
+ "faqs": [
+  {
+   "q": "Is it acceptable to install over existing siding?",
+   "a": "It is done, but it buries any rot and leaves the windows recessed. Stripping down to the sheathing shows what you are covering."
+  },
+  {
+   "q": "Does the town inspect siding work?",
+   "a": "Litchfield lists siding among the jobs that need no building permit, so there is no town inspection. Photos of each stage are your record."
+  },
+  {
+   "q": "Which side of the house fails first?",
+   "a": "The side that takes the most wind-driven rain and the least sun usually shows trouble first. Look at the bottom courses and below windows on that side."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); NOAA normals 1991-2020; Litchfield 'What Requires a Building Permit' page, search-engine copy 2026-12-24.",
+ "derived": {
+  "43": "23+20"
+ }
+}

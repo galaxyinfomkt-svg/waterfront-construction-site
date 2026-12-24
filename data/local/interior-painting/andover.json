@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "andover",
+ "meta": "Interior painting in Andover, MA: plaster and trim in pre-1980 homes, the lead threshold for each room, and painting rentals and condominium units.",
+ "answer": "Interior painting in an Andover home is mainly surface preparation: plaster cracks, glossy old trim and, in older rooms, paint that may contain lead. We repaint rooms, stairwells and trim throughout Andover; products, sheens and the steps of room prep are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Cracked plaster and glossy trim",
+   "paragraphs": [
+    "Some 60% of Andover's housing predates 1980, so many interiors are either plaster on wood lath or early drywall carrying layer after layer of paint. Plaster tends to crack along the lath lines and off the corners of door and window openings. Hairline cracks are bridged with fiberglass tape and skimmed flat. When a section flexes under your hand, the keys behind it have let go, and it has to be screwed back with plaster buttons, or removed and patched, before anyone opens a can.",
+    "Trim in older rooms often wears oil-based enamel, and latex laid straight over it peels. It needs degreasing, a light sanding to cut the shine and a coat of bonding primer first. To find out what is on your trim, rub a hidden spot with a rag dampened in denatured alcohol: color on the rag means latex, a clean rag means oil.",
+    "Ceilings show every flaw once low light from a window crosses them. Ask whether the ceiling line on the estimate covers crack repair, and whether an old leak mark will get a shellac or similar stain-sealing primer so the brown ring stays hidden under the new finish."
+   ]
+  },
+  {
+   "heading": "The lead limit inside a single room",
+   "paragraphs": [
+    "In a house built before 1978, Massachusetts lead-safe practices apply indoors as soon as paid work disturbs over 6 square feet of old paint within any one room. Prepping one window and one door in an old bedroom can add up to that before lunch. Ask how the room will be sealed off, how dust is collected, and how the cleanup is verified, and keep children and pregnant family members out until it has been."
+   ]
+  },
+  {
+   "heading": "Occupied homes, rentals and condominiums",
+   "paragraphs": [
+    "Renters occupy 20% of Andover's homes, and 2,715 homes sit in buildings of five or more units. A unit standing empty between leases is simple; a unit with a tenant living in it needs written notice, a schedule that moves through the unit one space at a time and furniture shifted and covered at the end of every shift. In a condominium, check with the association on elevator padding, contractor parking and allowed working hours before you book dates. The work requires no building permit; the town's other rules are on our [Andover page](/service-areas/andover)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it all right to paint on top of wallpaper?",
+   "a": "Only over paper that is stuck down tight with sealed seams, and even then it may bubble later. Stripping it and repairing the surface underneath holds up better."
+  },
+  {
+   "q": "What sheen should I use?",
+   "a": "Flat or matte for ceilings and walls that show flaws, eggshell or satin for walls that are washed often, and semi-gloss for trim, doors and baths."
+  },
+  {
+   "q": "Do I need to move out while the inside is painted?",
+   "a": "For ordinary rooms, no. Empty the rooms being worked on a few at a time, and keep children and pregnant family members away from any lead-safe work area in a pre-1978 room."
+  }
+ ],
+ "sources": "US Census ACS 5-year 2020-2024 (tables B25034, B25003, B25024); 454 CMR 22.00 lead rules; 780 CMR.",
+ "derived": {}
+}

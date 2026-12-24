@@ -1,0 +1,45 @@
+{
+ "service": "window-replacement",
+ "town": "brockton",
+ "meta": "Window replacement in Brockton, MA: gas, oil and electric heat, old sash frames, insert or full-frame units and the lead rule on every window.",
+ "answer": "Waterfront Construction replaces windows in Brockton, where houses heat mostly with gas but close to a quarter still burn oil. The fuel in the basement and the condition of the old frame decide which glass and which install method make sense; insert and full-frame units are explained on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What the heating fuel says about the glass",
+   "paragraphs": [
+    "Of 36,042 occupied Brockton homes, the Census lists 19,260 heated with utility gas (53%), 8,339 with fuel oil (23%) and 7,015 with electricity (19%). Bottled gas covers another 3%.",
+    "Oil and electric resistance heat tend to cost more for each unit of warmth delivered, so in those homes a tighter window pays back sooner. For them, ask for the glass package in writing: a low-e coating, argon or krypton fill, warm-edge spacers, and the U-factor shown on the label of each unit. On a gas-heated house the same upgrade still makes rooms more comfortable, though the savings arrive more slowly.",
+    "There is no federal tax credit to count on anymore. The 25C credit ended for windows placed in service after the end of 2025, so the comparison comes down to the price and the heating bill."
+   ]
+  },
+  {
+   "heading": "Old frames: insert or full-frame",
+   "paragraphs": [
+    "Some 81% of the city's homes were built before 1980, and older houses often still have wood sash hung on ropes and pulleys. An insert unit slides into that old frame and keeps the interior trim, but the empty weight pockets beside it must be filled with insulation, or they stay a cold column of air next to the new glass.",
+    "Where the sill is soft or the frame has racked out of square, a full-frame replacement down to the rough opening is the honest repair. It costs more, and in return the installer can see the framing, fix rot and flash the opening before the new unit goes in.",
+    "Massachusetts lead rules are strictest about windows: in a home built before 1978, replacing a window is covered work however little paint it disturbs. Expect plastic sheeting inside and out, careful cleanup and a final check. Replacement windows need a building permit; the [Brockton page](/service-areas/brockton) explains where to file."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work you can look at",
+  "text": "Our documented window work is part of the Lynnfield exterior remodel, 32 miles north: black units including three arched tops, plus new windows on the original second floor. It mixes new openings with replacements and is not a Brockton house."
+ },
+ "faqs": [
+  {
+   "q": "Should I replace only the windows on one side of the house?",
+   "a": "It can make sense on the walls facing the weather or in rooms you heat most. Pricing a full set and a partial set on one estimate lets you compare."
+  },
+  {
+   "q": "The windows are in a rented unit. Who decides?",
+   "a": "The owner chooses and signs. Tenants need notice of the day and access to each room, plus the lead-safe setup on a pre-1978 building."
+  },
+  {
+   "q": "Can I keep my wood trim?",
+   "a": "With insert windows, usually yes. With full-frame units the inside casing comes off and either goes back on or gets replaced."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; IRS 25C guidance.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "middleton",
+ "meta": "Bathroom remodeling in Middleton, MA: small baths in pre-1960 houses, drains and joists, a shower membrane, fans vented outdoors, and plumbing permits.",
+ "answer": "In Middleton, 24% of homes predate 1960, and the bathrooms in those houses are typically one small room for the whole family with the tub, toilet and sink lined up on a wall. A Middleton bath remodel there is mostly about fitting more into the same footprint and keeping water where it belongs. The general process is on our [bath remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small baths from the 1940s and 1950s",
+   "paragraphs": [
+    "Census estimates place 24% of Middleton homes ahead of 1960, among them 4% from the 1940s and 6% from the 1950s. Baths of that period were laid out around a heavy enameled tub, a pedestal or bracket sink and drains in iron or galvanized steel. Once the floor is opened, look for joists notched deep for the toilet drain, rot under the tub where the caulk let go years ago, and board subfloors that need a new plywood layer before tile can go down.",
+    "Room can often be found inside the existing walls. The tub can give way to a stall with a low curb or a curbless pan, a niche can be recessed between studs, a toilet hung from an in-wall carrier saves floor depth, and a drawer vanity stores more than a pedestal. Every one of those shifts a drain or changes the framing, so the estimate should price them one by one."
+   ]
+  },
+  {
+   "heading": "Membranes, fans and outlets",
+   "paragraphs": [
+    "The waterproof layer sits behind the tile, not on it. A shower needs a continuous membrane, either sheet or liquid-applied, over cement or foam board from the pan up the walls, with corners, seams and niche edges sealed; moisture-resistant drywall behind tile is not that layer. Grout and tile shed most of the water but not all of it.",
+    "The fan's duct must end at a wall or roof cap outside the house. It is worth checking in the town's newer houses as well, since builder fans from the 1980s and 1990s were sometimes left blowing into the attic, where the moisture rots sheathing. Each outlet in the room must have GFCI protection."
+   ]
+  },
+  {
+   "heading": "Permits in Middleton",
+   "paragraphs": [
+    "Replacing tile on its own calls for no building permit. Relocating the toilet, the shower drain or the vanity drain does, as a plumbing permit taken out by a plumber licensed in Massachusetts, and shifting a partition calls for a building permit. Middleton's online filing and the office address are on the [Middleton page](/service-areas/middleton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers from our bath projects",
+  "text": "Our bath gallery collects pictures from several remodels around Massachusetts: tiled step-in stalls, a pair of neo-angle enclosures, a tub with a single swinging glass panel, and frameless glass in each. The gallery does not publish where each bath is, so we do not present any of it as a Middleton project."
+ },
+ "faqs": [
+  {
+   "q": "Can a small bath trade its tub for a shower?",
+   "a": "Usually, inside the tub's footprint. The drain often moves, which brings in a plumbing permit, and a low-curb or curbless pan means checking the joists first."
+  },
+  {
+   "q": "Should I keep the original tub?",
+   "a": "When its finish has no chips or rust, keeping it or having it reglazed is reasonable. Those old tubs weigh a great deal, so getting one out of an upstairs bath needs a plan and several people."
+  },
+  {
+   "q": "How can I tell whether my fan vents outside?",
+   "a": "Follow the duct in the attic or look for a cap on the wall or roof. A duct that stops in the insulation should be run to a proper cap."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); state plumbing permit rules; NEC 210.8.",
+ "derived": {}
+}

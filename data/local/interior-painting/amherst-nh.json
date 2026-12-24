@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "amherst-nh",
+ "meta": "Interior painting in Amherst, NH: EPA lead rules room by room in older homes, painting around a family living there, and prep for walls and trim.",
+ "answer": "Waterfront Construction paints interiors in Amherst, NH, nearly always in homes where the family stays put while the work goes on. Owners live in 92% of the town's occupied homes, and 55% of its houses were built before 1980, so the plan has to cover both daily life and lead-safe prep. Our process is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "With 55% of homes predating 1980 and a median build year of 1978, many Amherst interiors may still carry lead paint under later coats, most often on friction and impact surfaces such as window sashes, door jambs and baseboards. Under the federal EPA renovation rule, paid work in a pre-1978 home that disturbs more than 6 square feet of painted surface in a room is covered: the room is sealed off, surfaces are wet-scraped, dust is collected with a HEPA vacuum, and a cleaning check is passed before the family goes back in. A test kit or an inspector's XRF reading settles the question before anyone sands."
+   ]
+  },
+  {
+   "heading": "Painting around daily life",
+   "paragraphs": [
+    "With owners in 92% of occupied homes and renters in 8%, an interior job here usually means working around people, pets and furniture. Ask for a room sequence that leaves bedrooms usable at night, furniture moved to the center and covered rather than stacked in the next room on the list, and low-odor, low-VOC paint if anyone in the house has asthma.",
+    "In a rented unit, tenants need notice of the schedule, and in a pre-1978 building the EPA lead pamphlet has to be handed over before work begins."
+   ]
+  },
+  {
+   "heading": "Prep and coats",
+   "paragraphs": [
+    "Setting popped nails, dulling glossy trim, caulking the gap between trim and wall and spot-priming every patch take more of the job than rolling paint does. Ceilings go first, then walls, then trim and doors. Ask how many coats are included on each surface and which sheen goes where: flat on ceilings, eggshell or satin on walls, semi-gloss on trim and in baths.",
+    "Ceiling stains from an old leak need a stain-blocking primer, or they bleed through two coats of latex. Glossy kitchen and bath walls get a deglosser or a light sanding, and any mildew is washed off before priming. Freshly painted doors are left ajar to dry, so plan where pets will stay in the meantime. Town contacts are on our [Amherst page](/service-areas/amherst-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It can be done after the seams are sealed, but water-based paint can soften old paste and make the paper bubble. Stripping it is the cleaner path."
+  },
+  {
+   "q": "Do we need to leave the house?",
+   "a": "No, except for a room under lead containment, which stays closed until it passes the cleaning check."
+  },
+  {
+   "q": "My trim has old oil paint. Is that a problem?",
+   "a": "Latex will not bond to it without sanding and a bonding primer. A cotton swab with rubbing alcohol tells you which paint you have: latex softens, oil does not."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25003, B25034, B25035); EPA Renovation, Repair and Painting rule."
+}

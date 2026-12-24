@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "winthrop",
+ "meta": "Home remodeling in Winthrop, MA: 2,343 homes in buildings of five or more units, 71% built before 1960, bearing walls, old framing and basements.",
+ "answer": "In Winthrop, MA, a large part of the town lives in condominium and apartment buildings or in houses built before 1960. Waterfront Construction takes on wall moves and full interior reworks there, which means dealing with a board, a shared structure or framing methods from another era before the first wall comes down. Our [remodeling overview](/services/home-remodeling) explains the general sequence.",
+ "sections": [
+  {
+   "heading": "Units in big buildings",
+   "paragraphs": [
+    "The Census finds 2,343 Winthrop homes in structures with five or more units, close to the number of detached houses in town. In a condominium the owner controls the inside finishes but not the structure, the plumbing risers or the exterior walls. Read the master deed and the rules first, then ask management how renovations are approved, which hours work may run, and how halls and stairs must be protected.",
+    "A wall inside a unit may hide a vent or drain stack serving the floors above and below. Moving it is a building-wide question. Anything that touches structure needs a building permit, and boards often ask for their own engineer's review as well."
+   ]
+  },
+  {
+   "heading": "Framing from before 1960",
+   "paragraphs": [
+    "Of all homes in town, 71% were built before 1960. Many older houses are balloon-framed, with studs running unbroken from sill to roof and open cavities that let air and fire move between floors. When those walls are open, fire blocking should go in at each floor line; it is a cheap step that is impossible once the drywall is up.",
+    "In older houses, bearing walls do not always line up from floor to floor, and earlier owners sometimes removed one without a proper beam. Ask that bearing walls be identified before demolition, that any new beam be sized for the load it carries, and that posts run down to a footing rather than ending on the subfloor."
+   ]
+  },
+  {
+   "heading": "Basements, then paperwork",
+   "paragraphs": [
+    "A bedroom in a finished basement has to have a way out in an emergency: a window or door sized and placed to IRC R310. Deal with water first; look for stains, efflorescence and outside grading that slopes toward the house before any studs go up. Changing the layout takes a building permit, and plumbing, gas or wiring that is added or relocated takes a permit from the licensed trade doing it. The town office is on our [Winthrop page](/service-areas/winthrop)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "About our case studies",
+  "text": "We have no published case study of walls moved inside a house. The nearest related one, the two-story addition in Lynnfield about 12 miles north of Winthrop, shows new framing joined to an existing house, not partitions removed within it."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen open to the living room?",
+   "a": "If the wall between them is not bearing, yes, after checking it for pipes, ducts and wiring. If it is bearing, a beam and posts take the load down to the foundation."
+  },
+  {
+   "q": "Does a condo board need to approve interior work?",
+   "a": "Condominium documents often require it when work touches plumbing, structure or flooring that affects sound below. Ask the board before the design is final."
+  },
+  {
+   "q": "Can the basement become a legal bedroom?",
+   "a": "Only with a code-compliant escape opening, enough ceiling height and working smoke and carbon monoxide alarms. The building department checks all three with the permit."
+  }
+ ],
+ "sources": "Census 5-year survey 2020-24, units in structure; IRC R310; state trade permit rules."
+}

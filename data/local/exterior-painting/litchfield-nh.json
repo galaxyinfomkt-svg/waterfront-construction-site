@@ -1,0 +1,49 @@
+{
+ "service": "exterior-painting",
+ "town": "litchfield-nh",
+ "meta": "Exterior painting in Litchfield, NH: no permit needed, about 36% of homes predate 1980, and older trim needs lead-safe prep before any scraping.",
+ "answer": "Litchfield, NH puts exterior painting on its list of work that needs no building permit, so the result depends on prep and on the weather window, not on an inspection. Waterfront Construction writes painting estimates that spell out the prep; coating choices are covered on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Which houses carry old paint",
+   "paragraphs": [
+    "The Census puts about 36% of Litchfield's homes before 1980, and 10% before 1960. Any house built before 1978 may have lead in its older coats, usually on trim, windowsills, porch rails and doors rather than on siding that has been replaced since. A test kit or a lab chip sample settles the question.",
+    "Where lead is present or assumed, the federal EPA renovation rule decides how scraping and sanding are done: plastic on the ground, no open-flame burning, no dry power sanding without a shroud and vacuum, and a cleaning check at the end. Ask for the containment plan in writing. For a house from 1978 or later, normal prep applies."
+   ]
+  },
+  {
+   "heading": "Prep is the job",
+   "paragraphs": [
+    "Paint fails where water gets in. The usual sequence is washing, scraping loose paint, sanding the edges, replacing or epoxy-filling rotted wood, priming bare wood within days of exposure, caulking joints that move, and then two finish coats. Skipping primer on bare spots or caulking over a gap that keeps moving leads to peeling in a year or two.",
+    "On a 1970s house, look closely at fascia and rake boards, window casing bottoms and the lowest courses of clapboard. On a newer house with vinyl siding, painting may only mean trim, doors and a garage door, and the estimate should say so line by line."
+   ]
+  },
+  {
+   "heading": "The calendar",
+   "paragraphs": [
+    "Most exterior paints need air and surface temperatures above a set minimum while they cure, and dew on a cold evening can spoil a coat applied in the afternoon. Read the label for the product chosen and ask how the schedule handles a cold snap. The town's other permit rules, for work beyond paint, are summarized on our [Litchfield, NH page](/service-areas/litchfield-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A documented exterior, not a paint job",
+  "text": "Our nearest exterior case study is in Lynnfield, MA, about 30 miles southeast: a two-story addition with white siding, black windows and a front porch. It is not a painting project. It shows trim and cladding details, but no prep, primer or repainting of an existing house."
+ },
+ "faqs": [
+  {
+   "q": "Can I power-wash old paint off?",
+   "a": "Washing is fine for cleaning. Using pressure to strip paint that may contain lead spreads chips, so test first."
+  },
+  {
+   "q": "How do I know if my trim has lead?",
+   "a": "An EPA-recognized test kit or a lab paint chip test will tell you. Houses built in 1978 or later are outside the federal rule."
+  },
+  {
+   "q": "Should I paint vinyl siding?",
+   "a": "It can be done with a paint made for vinyl in a color no darker than the original, since dark colors can warp it."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); EPA RRP rule; Litchfield permit list, search-engine copy 2026-12-24.",
+ "derived": {}
+}

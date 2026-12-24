@@ -1,0 +1,43 @@
+{
+ "service": "home-additions",
+ "town": "methuen",
+ "meta": "Home additions in Methuen, MA: setbacks on detached lots, the state ADU rule, matching an older house, district review, and our Lynnfield framing job.",
+ "answer": "Of Methuen's 19,191 homes, 11,331 are detached houses, so a request for more room in the city usually means building onto a house that stands on its own parcel. Waterfront Construction, based in Northborough about 36 miles southwest, plans and builds that kind of expansion, and our nearest documented addition is in Lynnfield, about 15 miles away. Foundations, framing and how an addition is sequenced are covered on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Setbacks, coverage and the in-law unit rule",
+   "paragraphs": [
+    "Start with the parcel, not the floor plan. Every addition needs a building permit, and the zoning for your lot fixes how close a wall may come to each property line and how much of the lot buildings may cover. A surveyed plot plan with the proposed footprint drawn on it settles most of those questions early, and it shows whether the space belongs off the side, off the back or stacked as a second floor over rooms that already exist.",
+    "State law changed on February 2, 2025: in a single-family zone, one accessory dwelling unit is now allowed by right, capped at 900 square feet or half the size of the main house if that is smaller. An attached unit for an aging parent or a grown child fits that rule. Building code, permits and the city's own reasonable limits on things like parking and design still apply, so ask the city early what it requires.",
+    "Where the house drains to a septic system instead of the sewer, a new bedroom also has to clear the Board of Health under the state's Title 5 rules first."
+   ]
+  },
+  {
+   "heading": "Tying new rooms to an older house",
+   "paragraphs": [
+    "Just 9% of Methuen homes were built in the 2000s and 5% in the 2010s. The rest are older, and an older house rarely has level floors, standard ceiling heights or a siding profile still on the shelf. Settle early whether the new floor will step down, ramp, or be framed up to meet the old one. Copying the existing roof pitch, eave depth, corner boards and window casings is what keeps the new part from looking bolted on.",
+    "In the city's two local historic districts, the Historic District Commission reviews additions, so its approval comes before the building permit. District names and the permit desk are on our [Methuen city page](/service-areas/methuen)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing photographed in winter",
+  "text": "Our winter site videos from Lynnfield, roughly 15 miles southeast of Methuen, follow an addition through framing. Green sheathing panels close in the new walls above a first floor clad in gray siding, and the roof is going on over red roof sheathing. They show the frame going up, not the finished interior."
+ },
+ "faqs": [
+  {
+   "q": "Should I build up or out on my Methuen lot?",
+   "a": "Going up keeps the yard and sidesteps setbacks, but the walls and footings below must be able to carry another floor. Building out needs open lot area and a new foundation."
+  },
+  {
+   "q": "Can I add an apartment for a parent?",
+   "a": "In a single-family zone the state allows one accessory dwelling unit by right within its size cap; permits and local design limits still apply."
+  },
+  {
+   "q": "Does septic review apply if I am on city sewer?",
+   "a": "No. Title 5 review covers homes on septic. On sewer, zoning and the building permit are the main steps."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); M.G.L. c.40A ADU rule (2025); 310 CMR 15.000; City of Methuen Historic District Commission documents, search-engine copy read 2026-12-24."
+}

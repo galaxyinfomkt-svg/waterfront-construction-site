@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "methuen",
+ "meta": "Interior painting in Methuen, MA: rental turnovers, lead rules room by room in pre-1978 homes, plaster repair, and painting around people who live there.",
+ "answer": "About 28% of occupied Methuen homes are rented, which makes a lot of interior painting here either a turnover between leases or work done around people still living in the rooms. Waterfront Construction, about 36 miles southwest in Northborough, repaints walls, ceilings, doors and trim inside homes and apartments in the city. Paint types and prep steps are described on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rental units and lived-in rooms",
+   "paragraphs": [
+    "For an owner who rents, a turnover runs against the next tenant's move-in date. Agree in writing on the rooms, the surfaces and the sheen, and on whether filling nail holes, patching and caulking trim are included. Flat on ceilings, eggshell or satin on walls and semi-gloss on doors and casings holds up to wear and can be touched up between leases.",
+    "With someone living there, sequence is everything: a room or two at a time, furniture pulled to the middle and covered, and a clear route kept to the kitchen and bathroom. Ask how floors will be protected and what hours the painters will keep. Low-odor paint with little VOC makes it possible to sleep in a room that was painted the same day."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "With 64% of the city's homes built ahead of 1980, many interiors still hide lead beneath newer coats, most often on window parts, doors, casings and stair rails. In a house from before 1978, disturbing over 6 square feet of paint in any single room makes the job lead-safe work under Massachusetts rules: sealing the room off, no dry sanding without dust extraction, and a careful cleanup.",
+    "Where children under six live in a rental, the state's lead law gives the owner obligations that go past the painting itself, so landlords should look into those on their own. Painting needs no building permit; for general city contacts see the [Methuen page](/service-areas/methuen)."
+   ]
+  },
+  {
+   "heading": "Plaster walls and old trim",
+   "paragraphs": [
+    "Older homes in the city may have plaster on wood or metal lath instead of drywall. Cracks run from the corners of doors and windows, and loose sections can be drawn back tight to the lath with plaster washers before patching. Ask whether cracks will be bridged with mesh tape or just filled, since filled cracks usually reopen. Trim under many coats may need its edges stripped before it will take a crisp finish."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you repaint my Methuen rental between tenants?",
+   "a": "Yes. Share the move-out and move-in dates, the rooms and any repairs, and the estimate can be planned around those dates."
+  },
+  {
+   "q": "What decides whether a room is over the lead threshold?",
+   "a": "The paint area disturbed, not the area painted. Scraping over 6 square feet in one room of a pre-1978 home brings in the lead-safe rules."
+  },
+  {
+   "q": "Does the room have to be emptied?",
+   "a": "No. Take down small items and wall art; large furniture can be pushed to the center and covered."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00; 780 CMR."
+}

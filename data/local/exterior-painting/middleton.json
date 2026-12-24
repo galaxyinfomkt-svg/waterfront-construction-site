@@ -1,0 +1,49 @@
+{
+ "service": "exterior-painting",
+ "town": "middleton",
+ "meta": "Exterior painting in Middleton, MA: wood buildings recorded back to 1684, prep on old clapboards, the lead threshold, and no district color review.",
+ "answer": "House painting in Middleton runs from 1990s colonials where only trim and doors take paint to wooden buildings on the state inventory dated as early as 1684, where preparation is nearly the whole job. On any Middleton house a coat of paint lasts only as long as the surface under it was made sound. Products and the full process are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The oldest clapboards in town",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 30 Middleton buildings on its inventory. Twenty-one are dated before 1800 and nine to the 1800s, and the earliest is recorded at 1684. Colonial is the style named most, on 13 entries, followed by Federal on 4 and Greek Revival on 3, with one First Period house and one Georgian.",
+    "Clapboards on buildings of that age can be old-growth wood under a long stack of paint films, and the bottom of the stack very likely holds lead. Old paint on such wood fails by cracking across the grain and then lifting in sheets once moisture gets behind it. The sequence that holds up starts with washing, then scraping back to a tight edge, feathering the transitions by hand or with a sander that has dust collection, and priming bare wood with a primer made for weathered surfaces. Open joints get a paintable sealant, and only after that do two finish coats go on. Torch burning, heat guns run hot enough to vaporize paint and dry sanding without collection have no place on lead-painted siding."
+   ]
+  },
+  {
+   "heading": "Lead rules and who chooses the color",
+   "paragraphs": [
+    "On a home built before 1978, paid exterior work that disturbs more than 20 square feet of painted surface comes under the state lead-safe rules in 454 CMR 22.00. In practice that means plastic on the ground under the work, controlled wet scraping, no open burning and a cleanup check at the end, and a full repaint passes that threshold easily.",
+    "Color is the owner's call in Middleton. State records list no local historic district in town, so no commission reviews paint. The town's demolition delay bylaw deals with tearing buildings down and has nothing to do with a repaint. Painting needs no building permit under the state code; contacts for work that does are on the [Middleton page](/service-areas/middleton)."
+   ]
+  },
+  {
+   "heading": "Newer houses: trim, doors and rails",
+   "paragraphs": [
+    "On houses from the 1980s onward with vinyl cladding, the painting is usually limited to wood trim, entry doors, porch rails, garage doors and the occasional shingled gable. Finger-jointed pine trim from that period tends to rot at the joints and at the bottom of casings and corner boards. Rotten pieces should be cut out and replaced with cellular PVC or primed solid stock before anything is painted, or the new finish will peel from the same spots within a few seasons."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "What our nearest exterior job does not show",
+  "text": "Our nearest documented exterior project is in Lynnfield, about 4 miles southwest, where an addition and the original house were given white siding, new windows and a porch. That was new cladding, not a repaint of old wood, so it does not document paint preparation or lead-safe scraping."
+ },
+ "faqs": [
+  {
+   "q": "Should an old house be stripped to bare wood?",
+   "a": "Only where the paint is failing. Stripping a lead-painted house completely is slow and has to be done lead-safe; scraping to sound paint and priming the bare spots works where the old film still holds."
+  },
+  {
+   "q": "How late in the fall can a house be painted?",
+   "a": "Read the product label for its minimum air and surface temperature, and remember the surface must stay above it overnight while the coat cures. Fall nights with frost rule out many dates."
+  },
+  {
+   "q": "Does Middleton review exterior colors?",
+   "a": "Not through a commission, since state records show no local historic district in Middleton. A condominium association may still set colors for its buildings."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; Middleton demolition delay bylaw (search copy, 2026-12-24).",
+ "derived": {}
+}

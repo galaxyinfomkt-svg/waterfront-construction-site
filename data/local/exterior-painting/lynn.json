@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "lynn",
+ "meta": "Exterior painting in Lynn, MA: Colonial Revival, Queen Anne and Second Empire trim, lead-safe prep on old wood, and 48 inches of rain a year.",
+ "answer": "Lynn's recorded houses run heavily to Colonial Revival, Queen Anne, Italianate and Second Empire, styles with brackets, turned porch posts and layered trim that take far more prep than a flat wall. Waterfront Construction quotes the scraping, repairs, primer and coats for each part of the house separately. Prep and coating methods are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Styles that set the prep",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory for Lynn lists Colonial Revival most often, with 205 records, then Queen Anne with 113, Italianate with 91, Craftsman with 66, Greek Revival with 57 and Second Empire with 55. Of the dated entries, 664 are from the 1800s and 401 from the first half of the twentieth century.",
+    "Each style hides its own trouble for a painter. Italianate houses carry deep cornices on paired brackets, and the tops of those brackets hold water where the paint fails first. Queen Anne facades mix clapboard, shingle panels and spindlework, so a single wall can need three different prep methods. A Second Empire mansard puts dormer trim and window hoods up on a steep slope that needs roof staging. A Colonial Revival is plainer, yet its long runs of corner boards and porch columns often show rot at the base where they meet the deck.",
+    "The estimate should treat body, trim, sash, porch floors and decorative pieces as separate items, with a note on which damaged trim will be repaired and which will be replaced. Pieces that are cut new should be primed on all six sides before they go up."
+   ]
+  },
+  {
+   "heading": "Old paint, lead and the 20 square foot line",
+   "paragraphs": [
+    "On a house built before 1978, disturbing more than 20 square feet of painted exterior surface in total, which a full scrape always does, puts the job under the state lead-safe rules. That means plastic sheeting on the ground, no open-flame burning or dry power sanding without collection, and daily cleanup of chips. Ask how far the ground sheeting will reach and how windows and doors will be closed off while scraping is under way, since a two-family has two households breathing near the work."
+   ]
+  },
+  {
+   "heading": "Rain, district listings and color",
+   "paragraphs": [
+    "NOAA puts Lynn's yearly precipitation at about 48 inches. Paint goes on dry wood only, so a scraped wall that sits through a wet week needs to dry out again before primer, and the schedule should allow for it. The seven National Register listings in the city, including the Lynn Common and Diamond districts, do not by themselves review paint color; the inventory shows no local historic district under M.G.L. c.40C. Painting needs no building permit. More on the city's housing is on our [Lynn page](/service-areas/lynn)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the porch floor be painted with the house?",
+   "a": "It needs a floor enamel rather than siding paint, and it wears faster, so price it as its own line and plan to recoat it more often than the walls."
+  },
+  {
+   "q": "Can the paint go over the old coats without stripping?",
+   "a": "Over sound, well-bonded paint, yes, after scraping and sanding the loose areas. Where the paint is peeling down to bare wood in sheets, it has lost its bond and needs to come off."
+  },
+  {
+   "q": "Do the gutters and downspouts get painted too?",
+   "a": "Only if they are in the scope. Ask, because aluminum gutters need a different primer than wood trim."
+  }
+ ],
+ "sources": "MACRIS via MassGIS (styles, dates, districts); NOAA RCC-ACIS, PRISM 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

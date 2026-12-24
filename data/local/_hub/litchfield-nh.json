@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "litchfield-nh",
+ "meta": "Litchfield, NH homes in numbers: 3,070 houses, a 1987 median build year, 146 frost nights, and the online MyGov route to a town building permit.",
+ "answer": "Litchfield, NH is about 37 miles north of our Northborough shop, with Merrimack roughly 2 miles to the northwest and Nashua 5 miles south, and Waterfront Construction works on house exteriors and interiors in town. Below is what federal surveys and the town's own permit pages record about Litchfield. The trade pages linked from here each use the one local figure that alters their job.",
+ "sections": [
+  {
+   "heading": "Houses counted by decade",
+   "paragraphs": [
+    "Litchfield has 3,070 homes in the American Community Survey for 2020-2024, and half of them were built before 1987 and half after. Construction arrived in steady blocks: the 1970s account for 23% of what stands now, the 1980s for 20%, the 1990s for 14% and the 2000s for another 20%. Since 2010 the pace slowed to 9% for that decade and 2% so far in the 2020s. Prewar houses make up just 5%, the 1950s add 5%, the 1960s 3%, and the 1940s barely register.",
+    "So about 77% of the housing went up in a forty-year run starting with the 1970s. Those decades did not build alike. A raised ranch from the mid-1970s tends to have 2x4 walls with thin batts, aluminum or early vinyl trim and windows that were often single panes behind aluminum storms. A colonial from the 2000s usually has housewrap, deeper insulation and a vinyl window package whose seals may now be fogging. Pricing one from the other is guesswork, which is why an estimate here should follow a look at that particular attic, basement and outside wall.",
+    "Detached single-family houses number 2,582. Townhouse-style attached homes add 216, small buildings of two to four apartments hold 71 homes, complexes with five units or more hold 124, and 77 households live in mobile homes. Owners put the median value of their houses at $485,000; at that level it is fair to expect a written scope listing materials, quantities and sequence, rather than one total."
+   ]
+  },
+  {
+   "heading": "Elevation and weather",
+   "paragraphs": [
+    "Town centre elevation is about 126 feet. Climate normals from NOAA's regional center, averaged over 1991-2020, give it roughly 146 freezing nights in a typical year, with a span from 130 to 161, plus about 47 inches of total precipitation once snow is melted down. Freezing ground is what sizes a footing, and water is what tests flashing, caulk and coatings. Each trade page takes the figure it needs."
+   ]
+  },
+  {
+   "heading": "How the town handles permits",
+   "paragraphs": [
+    "Building permits are issued by the Litchfield Building Department, listed on the town's forms at 2 Liberty Way, Suite 1, Litchfield, NH 03052. Filing happens online in MyGov. An applicant opens a collaborator page with contact information and an email address that works, and MyGov requires login credentials from everyone on the file. After approval, the town issues an invoice for whatever fee applies; it can be settled by card through the portal, at Town Hall, or with a check by mail.",
+    "Litchfield also posts a plain list. On the permit side: decks, porches, sheds over 100 square feet, garages and other accessory buildings, new heating appliances and water heaters. On the no-permit side: roofing, siding, in-kind window replacement, interior flooring, fences, driveway repair and painting. The town's website would not open for us, so these details come from a search-engine cache viewed on December 24, 2026, and the office phone and hours stayed unconfirmed. Call Town Hall before you count on any of it.",
+    "Rules here come from New Hampshire law and Litchfield's ordinances; Massachusetts regulations that appear on our pages for towns south of the border play no part. The exception is federal: on houses from before 1978, the EPA's renovation rule for lead paint governs how painted surfaces are disturbed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our nearest published project",
+  "text": "Nothing in Litchfield is in our project gallery yet. The nearest entry sits about 15 miles east, in Salem, NH, where a deck wraps a pool that stands above the yard: treated lumber underneath, gray decking edged by a contrasting border, white rails with dark balusters, and steps leading both to the back door and down to the lawn. That job proves deck work only. Kitchens, baths, additions and siding appear on Massachusetts projects in [our projects](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "What other towns near Litchfield are in your area?",
+   "a": "Merrimack lies about 2 miles northwest, Nashua 5 south. Londonderry and Hudson are both about 6 miles off, Amherst and Bedford about 7, Derry 8 and Hollis 9."
+  },
+  {
+   "q": "Can I file a Litchfield permit on paper?",
+   "a": "The town points applicants to MyGov. Payment can be made online, at Town Hall or by check; for any other way of filing, ask the Building Department."
+  },
+  {
+   "q": "Do I need a permit to replace my roof or siding in Litchfield?",
+   "a": "Not according to the town's list, which places roofing and siding among permit-free work. If rot turns out to reach the framing, call the Building Department before repairing it."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024); NOAA RCC-ACIS normals 1991-2020; Litchfield Building Department pages, search-engine cache 2026-12-24.",
+ "derived": {
+  "71": "38+33",
+  "77": "23+20+14+20"
+ }
+}

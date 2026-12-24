@@ -1,0 +1,45 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "brockton",
+ "meta": "Bathroom remodeling in Brockton, MA: tight baths in pre-1960 houses, old drains, exhaust venting, waterproofing and plumbing permits. Free estimate.",
+ "answer": "Half of Brockton's homes went up before 1960, so the bath on the table is often a cramped, older room with original pipes in the walls. Waterfront Construction rebuilds those rooms here; finished showers and glass from other jobs appear on the [bathroom remodeling](/services/bathroom-remodeling) service page.",
+ "sections": [
+  {
+   "heading": "Small rooms, old pipes",
+   "paragraphs": [
+    "The Census puts 50% of Brockton's housing before 1960. Baths of that era commonly measure about five feet by eight, with a tub wedged across the back wall, a window over that tub and a cast-iron stack hidden behind the toilet.",
+    "Every one of those details steers the design. A window that ends up in a shower wall gets a vinyl replacement sitting in a sealed surround, or it is moved or framed in. Converting the tub to a stall means a new drain with the trap and pitch a shower calls for, since the tub's old outlet rarely lines up. Cast iron that is cracked or scaled shut gets cut back to solid pipe and joined to PVC with a shielded coupling.",
+    "Square footage is what these rooms lack. Before taking space from a closet or hallway, look at a pocket door, a wall-hung vanity, a niche recessed between studs or a toilet with a compact tank. Any of them buys a few inches with every wall left where it is."
+   ]
+  },
+  {
+   "heading": "Membranes, fans and paperwork",
+   "paragraphs": [
+    "Tile and grout shed water but do not stop it. Under them, the shower needs a continuous membrane, either a sheet product set in thinset or a liquid coat rolled over cement board, lapped onto the pan and run higher than the shower head. The estimate should name the product, and the pan should hold water for a day-long leak test before any tile is set.",
+    "Steam needs a way out of the house. Duct the fan through a wall or roof cap to open air, not into the attic, where it ends up as frost on the roof boards in a Brockton winter. Every outlet in the room needs GFCI protection. Pulling down painted plaster in a pre-1978 house adds Massachusetts lead-safe steps to demolition.",
+    "Fresh tile on the same layout needs no permit from the city. Relocating a toilet, shower or vanity drain does, and only a licensed plumber can file that one; shifting a wall takes a building permit as well. Where Brockton's permits are filed is covered on our [city page](/service-areas/brockton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "The bathroom gallery collects several of our jobs whose towns were left off: walk-in showers finished in tile, a pair of neo-angle glass enclosures and one tub with a hinged glass panel. It does not identify any house in Brockton."
+ },
+ "faqs": [
+  {
+   "q": "Will a stall shower fit where my tub is now?",
+   "a": "In most old baths, yes, as long as the joists leave room to move and pitch the drain. A curbless entry means lowering the subfloor between joists, a larger project."
+  },
+  {
+   "q": "Should I keep the original cast-iron tub?",
+   "a": "If the enamel is sound, reglazing keeps it in service. Removing one is heavy labor, and it is often broken up with a sledge to get it out of the room."
+  },
+  {
+   "q": "Does new tile alone need a permit?",
+   "a": "No. Paperwork starts when drains or walls move or wiring is added."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing permit rules; 454 CMR 22.00.",
+ "derived": {}
+}

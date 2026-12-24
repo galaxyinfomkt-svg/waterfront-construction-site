@@ -1,0 +1,53 @@
+{
+ "service": "window-replacement",
+ "town": "middleton",
+ "meta": "Window replacement in Middleton, MA: oil heats 45% of homes and propane 11%, so glass ratings matter; insert or full-frame, the lead rule and permit.",
+ "answer": "Oil heats 45% of occupied homes in Middleton and bottled propane another 11%, so a draft around a window sash is paid for one truck delivery at a time. That makes the label ratings and the air sealing of new Middleton windows worth more attention than the brochure. Window types in general are on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Delivered fuel and the glass that suits it",
+   "paragraphs": [
+    "The Census counts 1,424 of Middleton's 3,172 occupied homes on fuel oil and 356 on propane, against 1,093 on utility gas and 259 on electricity. Oil and propane together cover 1,780 households, or 56% of the town.",
+    "On a house heated by a delivered fuel, compare windows by the numbers on their NFRC labels: the U-factor, where lower means less heat lost, and the solar heat gain coefficient. A low U-factor earns its keep on north and east walls. On big south-facing glass, a somewhat higher solar gain lets winter sun do some heating. Argon gas and a warm-edge spacer come with many double-pane units; triple glazing is worth a separate price for the coldest bedrooms rather than the whole house by default.",
+    "Glass is only part of the loss. Air leaking around the frame, through a gap stuffed with fiberglass or left empty, can matter as much as the pane. The install line on the estimate should say how that gap is sealed, with low-expansion foam or backer rod and sealant, and how the interior trim goes back."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame on Middleton houses",
+   "paragraphs": [
+    "A large part of the town was built from the 1980s on, and the original windows in those houses are often vinyl or clad-wood double-hungs whose sealed glass has fogged or whose balances no longer hold the sash up. An insert unit slides into the old frame and leaves siding and interior casing alone. It works when that frame is square, dry and solid, and it gives up a strip of glass on each side, so compare daylight sizes on the quote.",
+    "A full-frame replacement strips the opening to the rough framing. That allows flashing tape, a sloped sill pan and a fresh look at the header, and it is the better choice where a sill is soft, the jamb is water-stained, or the siding is coming off anyway. On older houses with weight-and-pulley sashes, full-frame work also lets the empty weight pockets be insulated."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "For a house built before 1978, every window replacement falls under the state lead-safe rule regardless of size, since old sashes, stops and stools often carry lead paint. A Massachusetts building permit is required as well; Middleton's filing route is on the [Middleton page](/service-areas/middleton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Black windows four miles away",
+  "text": "The photographed window work closest to Middleton sits in Lynnfield, about 4 miles southwest. A new two-story wing received black units, including a trio with rounded heads, and the original second floor was rewrapped and refitted. Because the walls were open, the pictures show units going into fresh sheathing; an insert set into an old frame is not among them."
+ },
+ "faqs": [
+  {
+   "q": "Does triple glazing pay off where the furnace burns oil?",
+   "a": "In some rooms. Price it for the north side and the bedrooms that run cold, compare the U-factor gain against the extra cost, and decide room by room instead of for every opening."
+  },
+  {
+   "q": "Can I do a few windows now and the rest later?",
+   "a": "Yes. Starting with the worst openings is reasonable. Order the same frame color and grille pattern so the front of the house still matches when the rest are done."
+  },
+  {
+   "q": "One pane has fogged. Is the whole window finished?",
+   "a": "Its seal has failed, but on a sound frame the sealed glass unit alone can sometimes be swapped. A rotted sash or a drafty frame points toward a new window instead."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); 454 CMR 22.00.",
+ "derived": {
+  "1780": "1424+356",
+  "56": "45+11"
+ }
+}

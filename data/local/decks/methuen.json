@@ -1,0 +1,43 @@
+{
+ "service": "decks",
+ "town": "methuen",
+ "meta": "Building a deck in Methuen, MA: 132 frost nights a year, footings below the frost line, ledger flashing, wetland review and a pool deck 4 miles away.",
+ "answer": "A deck in Methuen has to survive roughly 132 frost nights a year, and our nearest photographed deck is only about 4 miles north of the city line, built around a pool in Salem, NH. Waterfront Construction plans and frames decks from its Northborough base, and in this city the work turns on footing depth, the ledger connection and any wet ground close by. Lumber, composite and railing choices are laid side by side on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Freezing ground and deck footings",
+   "paragraphs": [
+    "Thirty-year NOAA normals for the city center show about 132 nights a year at or under freezing, with individual years ranging from 112 to 153, plus about 4 nights a year at zero or below. Ground that cycles between frozen and soft that many times lifts whatever sits near the surface. A deck on precast blocks or short posts rises over the winter and drops unevenly in spring, twisting the framing and prying the ledger off the wall.",
+    "Depth solves it. Every footing should bear on undisturbed soil below the frost depth the code sets, as a poured pier or a spread footing, with each post standing on a metal base above grade so its end grain does not wick water. The bid should give footing depth and diameter, and the inspector will want to see the holes before the concrete truck arrives."
+   ]
+  },
+  {
+   "heading": "The ledger, the lot and the water nearby",
+   "paragraphs": [
+    "Where the deck attaches, the house's rim joist carries half the load. The siding comes off along the ledger, flashing laps over the ledger and up behind the wrap, and the board is through-bolted or held with rated structural screws, not nails. If the rim is undersized or the foundation is fieldstone or brick, a freestanding frame on its own row of posts next to the house is often the simpler path.",
+    "Massachusetts requires a building permit for an attached deck. Work inside 100 feet of a brook, pond or wetland may have to go before the Conservation Commission, and that review can hold up the building permit, so check a wetlands map or call the city early. The city's permit desk is listed on our [Methuen service-area page](/service-areas/methuen)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A pool deck just over the state line",
+  "text": "About 4 miles north of Methuen, in Salem, NH, we framed a deck around an above-ground pool in pressure-treated lumber. Gray boards are bordered on the edges, white rails carry black balusters, and one stair comes down from the house while another climbs from the lawn. The pictures show the completed deck, not the footings."
+ },
+ "faqs": [
+  {
+   "q": "Can the old footings stay when my deck is rebuilt?",
+   "a": "Only if they reach below frost, are large enough for the new loads and sit where the new posts land. Shallow old footings often explain a heaving deck, so they get checked first."
+  },
+  {
+   "q": "What extra does a deck around a pool need?",
+   "a": "Pool barrier rules usually apply, so the deck and its gates must stop a child getting from the yard to the water. Ask the building office what it requires."
+  },
+  {
+   "q": "Is composite decking a good choice in this climate?",
+   "a": "It handles freeze-thaw without splitting, but the frame under it is still wood and still needs proper footings and flashing."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid at the city center, 1991-2020; 780 CMR; 310 CMR 10.02.",
+ "derived": {}
+}

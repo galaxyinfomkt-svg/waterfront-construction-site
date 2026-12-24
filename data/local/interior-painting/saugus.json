@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "saugus",
+ "meta": "Interior painting in Saugus, MA: anchoring and patching old plaster, calcimine ceilings, lead-safe prep room by room, and painting occupied homes.",
+ "answer": "Saugus has a large stock of houses old enough to have been plastered rather than drywalled, with decades of paint built up on the woodwork, and that history sets the work order: anchor, patch, test, then paint. Waterfront Construction handles walls, ceilings and trim in those houses and in newer ones. Sheens, products and a full job outline are in our [interior painting overview](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster rooms",
+   "paragraphs": [
+    "Close to three in ten Saugus homes, 29%, date from before 1940, and houses of that age were plastered over wood or metal lath, much of which is still in place. Plaster takes paint well, but it cracks along ceiling lines and at the corners of doors and windows as the house moves, and sections can let go of the lath where the keys have broken. Press on a ceiling crack: if the plaster flexes, it has to be pinned back with plaster buttons or injected adhesive before any patch, or the crack returns in a season.",
+    "Wide cracks are opened, taped with mesh and filled with setting compound, then skimmed. Old calcimine paint on ceilings, a chalky coating that rubs off on a damp finger, has to be washed off or sealed with a primer made for it; latex over calcimine peels in sheets. Trim with many layers of oil-based paint needs a bonding primer before a waterborne finish."
+   ]
+  },
+  {
+   "heading": "Lead, measured per room",
+   "paragraphs": [
+    "For a pre-1978 house, the state counts disturbed paint one room at a time. Once paid prep in a single room scrapes, sands or cuts into more than 6 square feet of old paint, Massachusetts lead-safe work practices apply. Stripping one door, scraping a few window stools or chasing plaster cracks across a wall gets there faster than people expect. At that point the room is closed off in plastic, dust is kept down with misting and HEPA vacuums, and the cleanup is checked before the family moves back in.",
+    "A useful estimate goes through the house and marks which rooms will cross that line and how each will be contained. Whether the old paint actually holds lead is answered by a test kit or an inspector's report, and that can be done before anyone signs."
+   ]
+  },
+  {
+   "heading": "Painting while people live there",
+   "paragraphs": [
+    "Owners occupy 72% of Saugus homes, and the remaining 28% are rentals, so the house is almost always lived in during the work. That means going one room at a time: furniture pulled to the middle and draped, floors covered, and the room handed back each evening where the prep allows. In a rental, landlord and tenant should agree on paper which rooms are closed and on which days.",
+    "Waterborne low-odor paint lets the household stay put. The state building code requires no permit for painting. Town details are on our [Saugus page](/service-areas/saugus)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should old plaster be replaced with drywall?",
+   "a": "Rarely for painting alone. Plaster that is anchored and patched holds paint well and is denser and quieter than drywall."
+  },
+  {
+   "q": "Do we have to move out while the rooms are painted?",
+   "a": "Usually not. A room that needs lead-safe containment stays sealed until its cleanup passes; the rest of the house stays in use."
+  },
+  {
+   "q": "Why does paint peel off my ceiling?",
+   "a": "Often because it was painted over calcimine or over a dusty, unprimed surface. The fix is to remove or seal the old coating first."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built and tenure; Massachusetts lead regulation.",
+ "derived": {
+  "28": "100-72"
+ }
+}

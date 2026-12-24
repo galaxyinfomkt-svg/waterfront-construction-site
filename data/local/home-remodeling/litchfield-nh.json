@@ -1,0 +1,51 @@
+{
+ "service": "home-remodeling",
+ "town": "litchfield-nh",
+ "meta": "Home remodeling in Litchfield, NH: opening up post-1970 floor plans, egress for basement bedrooms, and the condo and mobile-home limits on what can move.",
+ "answer": "In Litchfield, NH a remodel usually reworks a house framed after 1970: joining a kitchen to a living room, rearranging a split-level entry, or turning a basement into living space. Waterfront Construction plans that kind of change around the structure and the inspections it brings; the broader scope is described on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Reading a partition before removing it",
+   "paragraphs": [
+    "Ceiling joists in a ranch or raised ranch commonly land on the long hallway partition in the middle of the house, which makes that partition structural even though nothing visible rests on it. In a colonial, the first-floor wall under a second-floor bath may hold up joists and a tub full of water. Taking such a partition out calls for a header or beam sized by load, posts that carry it down to footings or to a girder in the basement, and a building permit. Pipes, a heating run or a return duct inside the cavity have to be rerouted, and that plan belongs in the estimate.",
+    "Request that the proposal name the beam, who calculated it and the path its load takes to the foundation. A dropped beam below the ceiling is the simpler build. A flush beam disappears into the ceiling plane but means cutting each joist and hanging it on the new member, with temporary walls holding the floor above until the hangers are nailed off."
+   ]
+  },
+  {
+   "heading": "Lower levels and the escape opening",
+   "paragraphs": [
+    "A sleeping room below grade must have an emergency escape and rescue opening under IRC R310, meaning a window or exterior door with enough clear area to crawl through, a sill at a reachable height and, for a window, a well wide enough to climb out of. Enlarging a foundation opening is structural cutting, not a trim job. Check the basement through a spring thaw before finishing it; a wall that weeps needs drainage first, and the insulation chosen should not mind some damp.",
+    "Because Litchfield lists new heating appliances and water heaters among permit items, relocating a boiler, furnace or tank to open up the basement is filed with the Building Department."
+   ]
+  },
+  {
+   "heading": "Shared walls and manufactured homes",
+   "paragraphs": [
+    "The Census places 124 Litchfield homes in complexes of five or more units, 71 in two- to four-unit buildings and 77 in mobile homes. Condominium documents usually reserve structure, common plumbing risers and the exterior to the association, so its written consent precedes the town permit. In a manufactured home, the chassis and the maker's installation rules restrict which walls and openings may change. See our [Litchfield, NH page](/service-areas/litchfield-nh) for how filing works."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Foundation and framing in Needham, MA",
+  "text": "About 41 miles south, in Needham, MA, we dug along a two-story colonial, poured a new concrete foundation and framed posts and a roof for a full-width covered porch. That is an addition rather than an interior remodel. It shows foundation and framing, but no partition removal and no house in Litchfield."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell whether a partition carries load?",
+   "a": "Check which way the joists run above it and what sits over it. Have a builder or engineer confirm before anything is demolished."
+  },
+  {
+   "q": "Will a standard basement window do for a bedroom?",
+   "a": "Only when its clear opening and sill height meet the egress rule, which typical older basement windows fall short of."
+  },
+  {
+   "q": "Do I need my condo association's consent?",
+   "a": "Usually, for anything that touches structure, shared plumbing or exterior walls. Read the governing documents before planning."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024); IRC R310; Litchfield permit pages, search-engine copy 2026-12-24.",
+ "derived": {
+  "71": "38+33"
+ }
+}

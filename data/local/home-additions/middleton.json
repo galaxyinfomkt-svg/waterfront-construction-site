@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "middleton",
+ "meta": "Home additions in Middleton, MA: 2,468 detached houses, setbacks, septic review for a new bedroom, the state ADU rule and the local demolition delay.",
+ "answer": "Middleton has 2,468 detached single-family houses, and adding floor area to one of them in Middleton starts with the lot: setbacks, septic or sewer, and on older buildings the town's demolition delay, all before any framing is drawn. The general sequence of an addition is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The lot comes first",
+   "paragraphs": [
+    "Zoning decides how near an addition may sit to each property line and what portion of the parcel buildings may cover, and Middleton's building office checks the plans against those limits. A certified plot plan with the present footprint and the proposed one drawn to scale settles most of that before an architect spends time on elevations.",
+    "Where wastewater goes to a septic tank, putting in one more bedroom triggers a Board of Health review under Title 5, and the leach field may have to be inspected or redesigned before construction is approved. Our fact sheet has no count of Middleton homes on septic versus town sewer, so confirm what serves your address before settling the number of bedrooms.",
+    "State law changed on February 2, 2025: in a single-family zone, one accessory apartment is now permitted by right, capped at 900 square feet or at half the floor area of the principal dwelling, whichever is less. A suite above a garage or a wing for a parent can qualify, and it still answers to setbacks, wastewater capacity and the building code."
+   ]
+  },
+  {
+   "heading": "Matching the old house, and when demolition counts",
+   "paragraphs": [
+    "Joining a 1990s colonial is mostly a matter of matching siding profile, window style and roof pitch. An older house asks more: hand-framed walls of odd thickness, a narrow clapboard reveal, roof pitches that are not standard, and floors that have settled out of level, so the new floor has to meet the old one without a ramp.",
+    "Middleton's demolition delay bylaw, adopted in 2002, lets the town hold a demolition permit for six months on a significant building, a category that takes in buildings on the state inventory. An addition that removes an ell, a shed wing or a large part of an older house should be checked against it before design goes further. We could not read the bylaw's full definitions, so the Building Department, listed on the [Middleton page](/service-areas/middleton), is the place to ask."
+   ]
+  },
+  {
+   "heading": "Building the new part",
+   "paragraphs": [
+    "The estimate should spell out the foundation and how it ties into the old one, with footing drains and dampproofing; the wall sheathing and its air barrier; how the new roof joins the old without a valley that traps snow; and how the space will be heated, by extending the existing boiler or furnace or by a separate heat pump. With the Census median home value in town at $742,700, finish level and resale questions deserve a conversation before drawings are final."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition framed in winter in Lynnfield",
+  "text": "Lynnfield, roughly 4 miles southwest of Middleton, is where we recorded an addition on video during a winter framing stage. Green ZIP System sheathing climbs above an older first story clad in gray, the rafters are up and red roof decking is going down. Those clips cover the shell only; finished rooms and permit paperwork are not in them."
+ },
+ "faqs": [
+  {
+   "q": "Could an in-law unit go up without a special permit?",
+   "a": "In a single-family zone, yes for one unit within the state size cap. A building permit is still required, and the unit has to fit inside the setbacks and the septic or sewer capacity of the lot."
+  },
+  {
+   "q": "Should I add a second story or extend at ground level?",
+   "a": "A second story saves yard space and needs no new foundation, though the walls and footings below must prove they can take the extra weight. Extending outward is the simpler structure if the lot has room inside its setbacks."
+  },
+  {
+   "q": "Will the demolition delay apply to my addition?",
+   "a": "Only if the work demolishes a building, or a substantial part of one, that the bylaw covers. Bring the plans to the Building Department and ask before design is final."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, home value); 310 CMR 15.000; state ADU law; Middleton demolition delay bylaw (search copy, 2026-12-24).",
+ "derived": {}
+}

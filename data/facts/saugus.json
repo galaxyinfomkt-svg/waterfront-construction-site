@@ -293,6 +293,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Saugus Inspectional Services Department (building permits), Saugus Town Hall, 298 Central Street, Saugus, MA 01906. The town's Forms and Fees page posts an Application for Standard Permit and a list of fees, and states that payments are by check only, made payable to the Town of Saugus.",
+  "permitSource": "https://www.saugus-ma.gov/node/27 ; https://www.saugus-ma.gov/node/93 ; https://www.saugus.net/Government/ByLaws/InspServ.pdf (older guide marked obsolete, used only for the Town Hall address), search-engine copy read 2026-12-24; the town site returned 403 to a direct connection",
+  "checked": "2026-12-24",
+  "notConfirmed": "phone number (sources conflict); office hours; whether any permit can be filed online; permit fees; Conservation Commission and wetland bylaw details; demolition delay bylaw; sewer or septic share of homes"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -313,6 +319,7 @@
   "22",
   "24",
   "25",
+  "27",
   "28",
   "29",
   "30",
@@ -328,13 +335,16 @@
   "72",
   "85",
   "88",
+  "93",
   "99",
   "116",
   "119",
   "132",
   "134",
   "231",
+  "298",
   "317",
+  "403",
   "436",
   "510",
   "780",
@@ -351,6 +361,7 @@
   "2427",
   "6001",
   "7476",
+  "01906",
   "10958",
   "11402",
   "25003",

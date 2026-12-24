@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "saugus",
+ "meta": "Home improvement in Saugus, MA: permits at Town Hall on Central Street, what the Census says about local houses, and a free written estimate.",
+ "answer": "Waterfront Construction takes on exterior and interior projects in Saugus, an Essex County town roughly 34 miles east of our Northborough base. Siding, windows, doors, decks, painting, kitchens, baths, additions and layout changes are all priced on one free, itemized, written estimate.",
+ "sections": [
+  {
+   "heading": "What the housing numbers say",
+   "paragraphs": [
+    "Saugus has 11,402 homes in the Census count, and the middle one was built in 1962. That single year hides a split between an older core of houses from before the Second World War, with plaster walls, balloon framing and window weights, and a much larger postwar town that went up in waves through the 1950s, 1960s and 1980s. Construction slowed sharply after 1990, so very little of the housing here is new.",
+    "Two thirds of the homes, 66%, are single-family houses; the rest are spread across two-families, small apartment buildings, larger complexes and 48 mobile homes. Owners live in 72% of the homes, and the Census puts the median home value at $603,400, a figure that frames how much an addition or a large remodel makes sense to spend on a given house.",
+    "Because so much of the stock predates 1978, Massachusetts lead-safe rules shape a lot of the work in town. Each service page explains where that rule changes the particular job and where it does not."
+   ]
+  },
+  {
+   "heading": "Where the town sits",
+   "paragraphs": [
+    "The town center is about 21 feet above sea level and roughly 5 miles from the coast, with Lynn on its east side and Melrose on its west. Exposure, rain and freeze-thaw matter more to the exterior trades than anything else, and the deck, siding and door pages give the design loads and NOAA counts that apply to each job.",
+    "Electric service in Saugus is National Grid, and the gas utility is National Grid too. That matters for kitchens and additions when a gas line is extended or a new meter is needed, since the utility schedules its own work."
+   ]
+  },
+  {
+   "heading": "Permits and local review",
+   "paragraphs": [
+    "Building permits in Saugus come from the Inspectional Services Department at Town Hall, 298 Central Street. The town posts an Application for Standard Permit and a fee list on its Forms and Fees page and asks that fees be paid by check made out to the Town of Saugus. We read those pages through a search-engine copy because the town site refused a direct connection, so call ahead for hours and the current form.",
+    "The Massachusetts Historical Commission lists 317 Saugus buildings on its inventory, the oldest dated 1630. The town has no local historic district, so exterior color and material choices do not go to a district commission. Two National Register districts are recorded here, the Breakheart Reservation Parkways and the Lynn Fells Parkway; a National Register listing by itself does not add a review step for a private homeowner's renovation.",
+    "Saugus adopted the state's stretch energy code on January 1, 2016. Additions and large renovations are drawn and inspected to it, which is easier to plan for at the first sketch than after framing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "The closest job with photos",
+  "text": "There is no Saugus project on our site yet. The nearest one with a photo set is in Lynnfield, about 5 miles north: a two-story addition plus new windows, siding and a front porch on the main house. It shows exterior work only, not an interior remodel. All 7 documented jobs are on the projects page with the town where each was done."
+ },
+ "faqs": [
+  {
+   "q": "How far is Saugus from your office?",
+   "a": "About 34 miles in a straight line, with Saugus lying east of our office at 44 Bearfoot Road in Northborough."
+  },
+  {
+   "q": "Which towns around Saugus do you also cover?",
+   "a": "Melrose and Lynn are about 3 miles away, Revere, Malden, Wakefield and Everett about 4, and Stoneham and Swampscott about 5."
+  },
+  {
+   "q": "Is Waterfront Construction registered for home improvement work?",
+   "a": "Yes. Our Massachusetts Home Improvement Contractor registration is #196540, active through June 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25034, B25035); MHC MACRIS via MassGIS; 780 CMR Table 301.2(2); NOAA RCC-ACIS 1991-2020; Mass. DOER; Saugus Inspectional Services and Forms and Fees pages, search copy read 2026-12-24.",
+ "derived": {}
+}

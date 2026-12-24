@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "lynn",
+ "meta": "Bathroom remodeling in Lynn, MA: baths stacked floor over floor in multi-family buildings, old cast-iron drains, venting and waterproofing. Free estimate.",
+ "answer": "In Lynn's two- and three-family buildings, the bathrooms are usually stacked one above the other on a shared drain, so a remodel on one floor touches the unit below. Waterfront Construction lists the drain work, venting, waterproofing, tile and fixtures as separate items in the estimate. What a full bathroom job includes is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "One stack, several households",
+   "paragraphs": [
+    "A third of the city's homes are in buildings of two to four units, and in those the bathrooms tend to line up over a single cast-iron stack running from the basement to the roof. Open the floor of a second-floor bath and the ceiling of the first-floor kitchen or bath is right underneath. That shapes the plan in three ways.",
+    "First, the drain. Old cast iron corrodes from the inside and cracks along the bottom; a section that looks sound may be thin. Ask whether the branch drains will be replaced back to the stack, and whether the stack itself will be inspected with a camera before tile goes over it. Second, the water shutoff. Older buildings often have one main valve for every unit, so cutting water for a plumber means a dry building, and the schedule should warn the other households. Third, the ceiling below. A leak test of the new shower pan before tile goes on protects the neighbor's ceiling, and the estimate should show that step."
+   ]
+  },
+  {
+   "heading": "Small rooms built before 1940",
+   "paragraphs": [
+    "With 46% of the housing built before 1940, many Lynn baths were fitted into a space smaller than today's standard, sometimes under a sloped roof or behind the kitchen. A clawfoot tub on a plank floor, a window inside the tub area and a radiator where the vanity should go are all common starting points. Moving the toilet even a few inches can mean cutting a joist for the new flange, and a notched joist under a tiled floor is how cracked tile starts. Ask the installer to say how the floor framing will be checked and stiffened before the tile backer goes down.",
+    "A window inside a shower needs a vinyl or fiberglass unit and a sill sloped to drain, or it should be closed in. Waterproofing behind the tile, whether a sheet membrane or a liquid-applied one, belongs on the whole shower wall and the curb, not only the floor."
+   ]
+  },
+  {
+   "heading": "Venting and the code points",
+   "paragraphs": [
+    "An exhaust fan must discharge directly outdoors, not into the attic or a chase, and in a building with a flat roof the duct run may have to cross the ceiling to an outside wall. Every receptacle in the room needs GFCI protection. Retiling alone needs no building permit, while a moved fixture needs a licensed plumber's permit and a moved wall needs a building permit, filed in Lynn as described on our [Lynn page](/service-areas/lynn)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms from our case studies",
+  "text": "This set gathers photos from several of our bathroom remodels in Massachusetts, with the towns not published: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel and frameless glass throughout. It shows finished rooms; it does not show the drain or venting work, and none of the photos is confirmed as a Lynn job."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be swapped for a walk-in shower?",
+   "a": "Usually, though the drain location and size change, and a curbless shower needs the floor lowered or built up. On an upper floor, that work affects the ceiling below."
+  },
+  {
+   "q": "Should the tenant downstairs be told about the work?",
+   "a": "Yes. The water may go off for the building and there is noise through the ceiling. Agree on the days before work starts."
+  },
+  {
+   "q": "Is it worth replacing the old radiator?",
+   "a": "If it blocks the layout, a smaller panel radiator or a toe-kick heater can free the wall. Moving a hot-water or steam line is a plumbing job in its own right."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024, B25034); state plumbing and electrical permit rules.",
+ "derived": {}
+}

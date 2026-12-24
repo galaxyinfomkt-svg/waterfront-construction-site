@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "andover",
+ "meta": "Kitchen remodeling in Andover, MA: opening up 1950s and 1960s kitchens, gas lines on a town mostly heated by gas, and which trade pulls which permit.",
+ "answer": "Remodeling a kitchen in Andover is mostly a question of what the room is allowed to become: which wall can move, where the gas and drain lines can go, and which permits each trade files. We take on Andover kitchens from a cabinet swap to a room gutted to the studs; how such a project is sequenced is set out in our [kitchen renovation overview](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar kitchens and the wall everyone wants gone",
+   "paragraphs": [
+    "By the Census count, 11% of Andover's houses date from the 1950s and 10% from the 1960s. Builders then treated the kitchen as a work room, closed off behind a doorway to the dining room and a partition toward the living space. An open plan starts with that partition, and the first thing to settle is whether it carries load. On a one-story ranch it often holds up the ceiling joists; on a two-story colonial it can be holding up the second floor.",
+    "Load-carrying partitions can still go, provided a beam takes over their job, either recessed flush with the ceiling or hung below it, sitting on posts that continue down to footings. Structural work like that is permitted, and it often comes with an engineer's sizing letter. Ask whoever quotes the job to cut a small inspection opening or look from the basement before putting a number on it.",
+    "Wiring from that era was often ungrounded two-conductor cable, supply pipe was galvanized steel or thin early copper, and drains were iron; some of it may still be inside the walls. The written scope should say which of those gets replaced while the room is open to the studs and which is left alone."
+   ]
+  },
+  {
+   "heading": "Fuel, drains and circuits",
+   "paragraphs": [
+    "Utility gas heats most homes in town, so a gas range is usually a short pipe run away. Extending or rerouting gas pipe is a job for a gas fitter holding a Massachusetts license, and the gas permit is in that fitter's name. Sinks follow the same logic: moving one into an island needs a new drain and vent path, and the plumber files for it.",
+    "Induction goes the other way. It needs its own heavy-duty circuit and room in the electrical panel, and the electrician who wires it files for that permit. With either fuel, ducting the hood to the outside beats a recirculating filter; ask where the duct will leave the house and how the hole will be flashed and sealed."
+   ]
+  },
+  {
+   "heading": "Where no permit is involved",
+   "paragraphs": [
+    "Swapping cabinets, tops, floors and finishes while keeping the footprint falls outside the building permit. Andover's checklist also leaves interior remodels off the list of jobs that need a certified plot plan. Town offices are on our [Andover page](/service-areas/andover)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Kitchen photos from Mansfield",
+  "text": "The kitchen we have photographed through completion is in Mansfield, about 43 miles south: painted white shaker doors, an island clad in dark veined stone that runs down to the floor at its ends, a row of three glass pendants, and gray tile behind the counters. The photos stop at the finished surfaces and leave out the framing, gas and plumbing changes behind them."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep living at home while the kitchen is torn out?",
+   "a": "It is workable with a temporary setup: a microwave, a hot plate and a laundry sink in another room, plus plastic barriers and a covered path to the work area."
+  },
+  {
+   "q": "Is a bigger island always better?",
+   "a": "No. The aisles around it need room to open the dishwasher and oven and to walk behind someone at the counter, so a smaller island often suits a postwar kitchen."
+  },
+  {
+   "q": "Should I order cabinets before the walls are opened?",
+   "a": "If the layout depends on a wall or soffit moving, measure after demolition. Boxes built to the old dimensions are an expensive error to correct."
+  }
+ ],
+ "sources": "US Census ACS 5-year 2020-2024, tables B25034 and B25040; 248 CMR (plumbing, gas); 527 CMR 12.00 (electrical); 780 CMR; town permit checklist.",
+ "derived": {}
+}

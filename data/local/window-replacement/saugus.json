@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "saugus",
+ "meta": "Replacement windows in Saugus, MA: insert or full-frame on pre-1940 houses, glass picked for gas, oil or electric heat, lead-safe work and the permit.",
+ "answer": "Saugus windows range from rope-and-weight sash in prewar houses to the aluminum and early vinyl units of postwar homes, and replacing them comes down to two calls: keep the old frame or strip to the studs, and which glass pays back on the fuel the house burns. Waterfront Construction prices both on one written estimate. Window types and the install sequence are on our [windows overview](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Keep the frame or take it out",
+   "paragraphs": [
+    "Prewar houses, 29% of the Saugus total, hung their double-hungs on cords and cast-iron weights that ride in hollow channels at each side of the jamb. A pocket or insert unit fits inside the old jamb and leaves the inside casing untouched, so the original trim survives and the job is lighter. The weight channels, though, stay hidden behind it, and if nobody packs them with insulation or a low-pressure foam, they keep moving cold air into the wall.",
+    "Tearing out to the studs makes sense when the sill has rotted, the jamb has racked, or the siding is being replaced in the same project. Both sets of trim get rebuilt, which raises the price, but the header and framing are exposed for a look and the opening can be wrapped and flashed from scratch.",
+    "Ask the estimator to open one sill before pricing the whole house. A screwdriver test on the sill and the bottom of the blind stop tells you which method each opening needs."
+   ]
+  },
+  {
+   "heading": "Glass and the heating bill",
+   "paragraphs": [
+    "The Census heating table splits the 10,958 occupied Saugus homes into 6,001 on piped gas, 2,427 on oil and 2,114 on electric heat: 55%, 22% and 19%. Better glass earns its cost faster where each lost BTU is expensive. On oil or baseboard electric, a lower U-factor and a warm-edge spacer repay sooner than on gas, so those owners should see a triple-glazed or upgraded low-e option quoted beside the standard unit.",
+    "Line up the NFRC stickers from each bid and read three numbers: U-factor, solar heat gain coefficient, air infiltration. Units that look identical on display can differ widely there. The federal 25C credit no longer covers windows put in service after 2025, so leave it out of the payback math."
+   ]
+  },
+  {
+   "heading": "Lead-safe work and the permit",
+   "paragraphs": [
+    "Massachusetts treats every window swap in a pre-1978 house as lead work, however small, since pulling painted sash and stops always disturbs paint. Expect plastic sheeting, HEPA cleanup and a renovator trained in the rule. The state also requires a building permit for replacement windows; the Saugus filing details are on our [town page](/service-areas/saugus)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in a finished job",
+  "text": "Lynnfield, about 5 miles north, holds our closest photographed window work: black units, three of them with arched heads, in a new addition, and fresh windows across the original second floor. The pictures are exterior views; they do not show weight-channel removal or interior casing."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my original wood trim inside?",
+   "a": "With an insert window, yes. The interior casing stays, and only the stops and sashes come out."
+  },
+  {
+   "q": "On a gas-heated house, does triple glazing pay?",
+   "a": "It can, just more slowly than with oil or electric heat. Have both quoted together and compare the U-factor on each label."
+  },
+  {
+   "q": "Do I need lead precautions for just two or three windows?",
+   "a": "In a house built before 1978, yes. The state rule applies to every window replacement, whatever the count."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built and heating fuel; state lead regulation; IRS 25C.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "litchfield-nh",
+ "meta": "Bathroom remodeling in Litchfield, NH: 87% of homes are owner-occupied, about 7 nights a year drop to zero, and drains on outside walls need care.",
+ "answer": "Most bathroom work in Litchfield, NH is done in a house its owner lives in, since 87% of the town's homes are owner-occupied, so the plan has to keep one toilet working while the other room is torn out. Waterfront Construction scopes the wet room from the drain up; tile and fixture options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Living in the house during the work",
+   "paragraphs": [
+    "With 87% owner-occupied and 13% rented, the usual Litchfield bath job happens around a family. A house with one full bath needs a plan for where people shower while the room is open; a house with two can stage the work. Ask how dust will be kept out of hallways and bedrooms and whether the water will be off for any stretch.",
+    "Baths built in the decades after 1980 commonly came with a one-piece fiberglass surround, a small vanity and an exhaust duct that simply ends in the attic. The duct is the part to correct during any remodel, since warm wet air released under a cold roof deck condenses there and feeds mold. Run it to a roof or sidewall termination with a damper, and wrap it in insulation across the attic."
+   ]
+  },
+  {
+   "heading": "Cold walls and drains",
+   "paragraphs": [
+    "NOAA's normals for the town centre count about 7 nights a year at or below zero. Supply lines in an outside wall or over an unheated garage are the ones that freeze. If the new layout puts a shower valve or a vanity on an exterior wall, the pipes should sit on the warm side of the insulation, and a shut-off for that bathroom is worth adding.",
+    "Relocating a toilet flange or shower trap means notching joists or trenching a slab. New Hampshire has that work done by a plumber holding a state license, and moving partitions may involve the Building Department. A zero-threshold shower depends on lowering the subfloor or reframing it, which has to be settled before demolition starts."
+   ]
+  },
+  {
+   "heading": "Waterproofing and power",
+   "paragraphs": [
+    "Grout and tile let water through. The shower walls and pan need a continuous membrane, pitched toward the drain and water-tested for a day before any tile is set. All receptacles in a bathroom require ground-fault protection. If the remodel moves the water heater, Litchfield lists that as a permit item; filing is explained on our [Litchfield, NH page](/service-areas/litchfield-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom case study",
+  "text": "Our bathroom gallery gathers pictures of Massachusetts remodels: tiled showers you step straight into, a pair of neo-angle enclosures, a tub combination behind a swinging glass panel, all with frameless glass. Which towns they came from is not published; Litchfield is not among them."
+ },
+ "faqs": [
+  {
+   "q": "Could my tub become a step-in shower?",
+   "a": "In most cases, provided the trap can move to the new spot and the floor framing allows the pitch toward it."
+  },
+  {
+   "q": "Do I need a new exhaust fan?",
+   "a": "If the old one vents into the attic or is too weak to clear the mirror, yes. The duct should run outside."
+  },
+  {
+   "q": "What is a flood test?",
+   "a": "The drain is plugged and the pan filled with water, then checked for leaks before tiling begins."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25003); NOAA normals 1991-2020; Litchfield permit list, search-engine copy 2026-12-24.",
+ "derived": {}
+}

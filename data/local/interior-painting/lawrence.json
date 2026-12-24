@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "lawrence",
+ "meta": "Interior painting in Lawrence, MA: plaster walls, old trim, the lead rule room by room and painting apartments with tenants at home or between leases.",
+ "answer": "Inside Lawrence homes, Waterfront Construction paints rooms, from a single room to a whole apartment between tenants. In a house this old, the walls are often plaster with decades of coats on the trim, so preparation and lead control take more planning than choosing a color. Products and steps in general are on the [interior painting](/services/interior-painting) page.",
+ "sections": [
+  {
+   "heading": "The lead line inside each room",
+   "paragraphs": [
+    "Of all Lawrence homes, 77% went up before 1980, per the survey. The Census groups by decade, so that is not the same line as the 1978 cutoff in state law, but it puts the likelihood high that some layer under the newer coats on the woodwork contains lead. For a pre-1978 home, the state's lead-safe rules kick in once work disturbs over 6 square feet of paint inside a single room, and that threshold is easy to pass on a doorway and a pair of windows alone.",
+    "What it changes: plastic sheeting on floors and doorways, misting before scraping, no dry sanding without a vacuum attachment, and a cleanup with a HEPA vacuum and wet wipe at the end of each day. If the work stays under the threshold, ordinary care still makes sense, especially with children in the home."
+   ]
+  },
+  {
+   "heading": "Plaster and trim",
+   "paragraphs": [
+    "Plaster on lath splits along the strips behind it and wherever framing has sagged. Hairline cracks fill easily, but a crack that opens and closes with the seasons needs mesh tape or a skim coat or it will be back in a year. Bulging plaster that has come loose from the lath should be reattached with plaster washers before it is painted. Wall surfaces in an older house are rarely flat, so a flat or matte sheen hides more than an eggshell does.",
+    "Woodwork carrying layers of oil-based enamel sheds latex unless it is degreased, sanded dull and given an adhesion primer. Ask whether the estimate includes that step, because skipping it is why new paint peels off old door casings in sheets."
+   ]
+  },
+  {
+   "heading": "Apartments and occupied homes",
+   "paragraphs": [
+    "Most Lawrence homes are rented, so a lot of interior painting happens between leases, when the unit is empty and the work can move fast. Painting while a tenant lives there takes another kind of plan: which rooms on which days, furniture moved and covered, and a low-odor paint so the space can be used the same night. No building permit is needed for interior painting. Other questions about working in this city are answered on our [Lawrence page](/service-areas/lawrence)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should I test for lead before painting?",
+   "a": "If the home predates 1978 and the work will disturb old paint, testing tells you whether the lead-safe rules apply or you can treat the job as ordinary prep."
+  },
+  {
+   "q": "Can ceilings be painted with tenants at home?",
+   "a": "Yes. Beds and sofas go to the middle of the room under plastic, and the space is normally livable again that night."
+  },
+  {
+   "q": "Which sheen suits plaster walls?",
+   "a": "Flat or matte hides unevenness; eggshell is easier to wash. Kitchens and baths usually get satin or semi-gloss."
+  }
+ ],
+ "sources": "Census year-built table B25034; MA lead rules; MA building code.",
+ "derived": {}
+}

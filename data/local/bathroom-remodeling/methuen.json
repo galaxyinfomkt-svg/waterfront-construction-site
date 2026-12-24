@@ -1,0 +1,42 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "methuen",
+ "meta": "Bath remodels in Methuen, MA: cramped pre-1960 rooms, rusted cast-iron drain lines, a shower membrane that holds water, and venting the fan outside.",
+ "answer": "In Methuen, 42% of homes were standing before 1960, and a bathroom from those decades is usually a tight room with heavy old materials and little air movement. Waterfront Construction, working out of Northborough some 36 miles to the southwest, takes those rooms down to the studs and puts them back with modern drains and waterproofing. Fixture, tile and glass options are explained on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Tearing out a mid-century bath",
+   "paragraphs": [
+    "Baths of that era were often framed around a five-foot recessed tub, with ceramic tile set into a thick mortar bed on metal lath. That makes demolition slow and heavy, and it often reveals what years of splashing did to the subfloor near the tub apron and the toilet flange. Before signing, settle how any joist sistering or subfloor replacement will be charged, item by item, so the open floor does not stall the job.",
+    "Look under the room while it is open. Horizontal cast-iron runs tend to crack or rot along their bottom, and old galvanized branch lines choke with scale until the sink drains slowly. Swapping that piping back to the main stack is far easier with the floor up than later through a finished ceiling. Relocating the toilet, the shower or the vanity drain means a plumbing permit, which in Massachusetts only a licensed plumber can pull; shifting a wall adds a building permit to the list."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout lets water through, and so does most tile over time. What protects the studs is the waterproof layer under the tile, a sheet or a brushed-on product applied over cement backer or foam panels, wrapped into every niche and bench and tied into a sloped shower floor. Ask the bidder to name the system and whether the pan is filled and left to stand overnight to prove it holds before any tile is set.",
+    "Opening a window is not enough ventilation under the code. The fan must be ducted all the way outside through a wall or the roof, never ending in the attic, and each outlet in the room has to be GFCI protected. A humidity-sensing switch helps in a small room where steam lingers. The [Methuen service-area page](/service-areas/methuen) lists the city office that issues the permits."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos we can show",
+  "text": "We publish one bathroom gallery, drawn from several Massachusetts jobs without their towns. It includes tiled shower stalls, angled corner enclosures, a bathtub fitted with a swinging glass panel and glass without metal frames. Nothing in it is labeled as Methuen work."
+ },
+ "faqs": [
+  {
+   "q": "Will a walk-in shower fit where my old tub is?",
+   "a": "In most small baths it fits inside the tub's footprint. A flush, step-free entry can mean recessing the floor framing or shifting the drain, which adds plumbing and carpentry."
+  },
+  {
+   "q": "Why does it matter where the bath fan exhausts?",
+   "a": "A fan dumping into the attic soaks the roof sheathing and insulation with moisture, which leads to mold. The duct belongs outside."
+  },
+  {
+   "q": "Is a plumbing permit needed to change a toilet on the same flange?",
+   "a": "Like-for-like swaps are a question for the plumber and the city. Moving any drain to a new spot always needs a permit pulled by a licensed plumber."
+  }
+ ],
+ "sources": "Census ACS 2020-24, table B25034; Massachusetts plumbing and electrical rules; 780 CMR."
+}

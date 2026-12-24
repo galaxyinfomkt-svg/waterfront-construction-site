@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "andover",
+ "meta": "Home remodeling in Andover, MA: reworking 1970s and 1980s floor plans, basements turned into living space, and remodels in multi-unit buildings.",
+ "answer": "A remodel in Andover changes how an existing house is laid out: which walls stay, where the stairs land, what the basement becomes. Waterfront Construction takes on whole-house and multi-room remodels in Andover; how such a project is planned and phased is covered in our [whole-house remodeling overview](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Floor plans from the 1970s and 1980s",
+   "paragraphs": [
+    "The Census places 14% of Andover's homes in the 1970s and another 14% in the 1980s, so 28% of the town's housing went up in those twenty years. Garrison colonials, raised ranches and split-levels from that period share a pattern: a separate formal living room, a closed kitchen, small bedrooms and a family room on a lower level with low ceilings.",
+    "Houses of that period are framed with dimensional lumber on a regular layout, which makes walls easier to move than in an older timber-framed house. The bearing lines are usually predictable: the center wall or beam that the floor joists rest on, and any wall stacked under it upstairs. Removing or shortening one of them needs a beam, posts that carry to the foundation, and a building permit, often with an engineer's calculation attached.",
+    "Plan mechanical routes with the layout. Ductwork, a plumbing stack or a gas line inside a wall you want gone can cost more to relocate than the wall itself costs to remove, so have the estimate list each one."
+   ]
+  },
+  {
+   "heading": "Basements and lower levels",
+   "paragraphs": [
+    "A finished basement is only as dry as the foundation around it. Look for water stains and white mineral bloom on the concrete, and fix grading and downspouts outside, before a single stud goes up; against the foundation walls, use insulation that shrugs off damp, such as foam board, rather than fiberglass batts touching concrete. If anyone will sleep down there, the code requires an escape window with a minimum clear opening and a maximum sill height, which in a typical basement means saw-cutting the foundation for a larger window and digging a well outside it.",
+    "Plumbers, gas fitters and electricians each file for their own part of the work; the building permit covers framing, the escape opening and any structural change."
+   ]
+  },
+  {
+   "heading": "Remodels in shared buildings",
+   "paragraphs": [
+    "Andover has 301 homes in two-family buildings, 605 in three- and four-family buildings and 2,715 in complexes of five or more units. In a condominium, interior work that touches plumbing risers, structure, or the floor between units usually needs the association's approval before work starts, and sound-rated underlayment may be required under new hard flooring. In a two-family house, the fire-rated separation between units has to stay intact through any remodel. The [Andover page](/service-areas/andover) lists the town's permit office and other rules."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it realistic to live at home through a large remodel?",
+   "a": "Sometimes, when the job is split into phases that leave part of the house usable. Kitchen and only-bathroom phases are the hardest to live through."
+  },
+  {
+   "q": "Who sizes the beam when a wall comes out?",
+   "a": "For a load-carrying wall, usually a structural engineer. Beam and posts are sized to the load above, and that design goes in with the permit application."
+  },
+  {
+   "q": "Can a split-level be opened up?",
+   "a": "Often, by removing the wall between the kitchen and the living room or reworking the half-flight of stairs, but the stairs and bearing line limit how far it can go."
+  }
+ ],
+ "sources": "US Census ACS 5-year 2020-2024 (tables B25034, B25024); IRC R310 egress; 780 CMR; 248 CMR; 527 CMR 12.00.",
+ "derived": {
+  "28": "14+14"
+ }
+}

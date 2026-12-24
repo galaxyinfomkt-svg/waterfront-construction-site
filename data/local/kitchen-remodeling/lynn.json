@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "lynn",
+ "meta": "Kitchen remodeling in Lynn, MA: what a house from around 1946 hides behind the walls, gas ranges, and which trades pull which permits. Free estimate.",
+ "answer": "The typical Lynn home dates from about 1946, so a kitchen opened up here tends to reveal plaster on wood lath, wiring from several eras and a gas line that has been extended more than once. Waterfront Construction writes the cabinets, counters, trades, permits and repairs found behind the walls as separate lines. The full scope of a kitchen job is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The decade decides what is behind the cabinets",
+   "paragraphs": [
+    "By the Census count, 46% of Lynn homes predate 1940, 8% were built in the 1940s, 10% in the 1950s, 8% in the 1960s and 7% in the 1970s. Each layer comes with its own surprises once the old cabinets come off.",
+    "Before the war, kitchens were often small rooms with a chimney or flue chase in a corner, plaster walls and floors laid in several layers over the original boards. Leveling those floors for new cabinets is common work, and a wall that looks like a partition may be carrying the floor above. Kitchens from the 1940s and 1950s often have steel cabinets or built-ins, two-prong outlets and sometimes knob-and-tube wiring still live in the walls. In the 1960s and 1970s, drywall and grounded wiring arrive, but a single circuit may feed the whole counter, which falls short of what a new kitchen with a microwave, dishwasher and disposal draws.",
+    "Ask the estimate to say what happens if old wiring or a hidden beam turns up, and how such a change will be priced. A written allowance for that is better than a blank."
+   ]
+  },
+  {
+   "heading": "Gas, venting and the trades",
+   "paragraphs": [
+    "Utility gas heats 57% of homes in the city, and where gas reaches the basement it usually reaches the range too. Moving a gas range, adding a line for a new cooktop or capping an old one is work for a licensed gas fitter under a permit, and the same goes for a moved sink, which a licensed plumber files for. New counter circuits are an electrician's permit. A hood that actually vents outside, rather than recirculating, needs a duct path to an exterior wall, which in a center-unit kitchen of a two-family may run a long way.",
+    "Cabinets, counters and finishes alone need no building permit. Taking out a wall, or cutting into one that carries load, does. The Lynn office for building permits is listed on our [Lynn page](/service-areas/lynn)."
+   ]
+  },
+  {
+   "heading": "Living around the work",
+   "paragraphs": [
+    "A kitchen is the room a household uses most, and a tenant in a rented unit still has to cook somewhere. Plan where meals happen while the room is torn out, whether a temporary sink can stay connected, and in what order the trades arrive so the room is not left open longer than it has to be. On a pre-1978 house, disturbing more than 6 square feet of painted surface in the room brings in lead-safe practice."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen from our case studies",
+  "text": "Our photographed kitchen is in Mansfield, about 33 miles southwest of Lynn. It has white shaker doors, an island in dark veined stone that drops to the floor at the ends, a row of three glass pendants and gray backsplash tile. Only the finished room appears; the demolition, wiring and gas work behind it are not shown."
+ },
+ "faqs": [
+  {
+   "q": "Can a load-bearing wall come out to open the kitchen?",
+   "a": "Usually, with a beam sized for the load and posts carried down to the foundation. It needs a building permit and often an engineer's sizing, so ask whether that cost is in the quote."
+  },
+  {
+   "q": "Is it worth switching from gas to an electric induction range?",
+   "a": "It can be, but induction needs its own dedicated circuit, so check the panel first. A licensed gas fitter then caps the old supply."
+  },
+  {
+   "q": "Do I need new flooring under new cabinets?",
+   "a": "Floors are usually done first, under the cabinets, so a later change does not leave gaps. In an old house, leveling the subfloor is often part of that line."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25035, B25040); 454 CMR 22.00.",
+ "derived": {}
+}

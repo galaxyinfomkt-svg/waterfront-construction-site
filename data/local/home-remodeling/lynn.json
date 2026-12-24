@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "lynn",
+ "meta": "Home remodeling in Lynn, MA: reworking layouts in pre-1960 houses and multi-unit buildings, structural walls, basements and the permits each needs.",
+ "answer": "About 63% of Lynn's homes were built before 1960, and 10,728 more units sit in buildings of five or more apartments, so a layout change here usually means working with old framing or inside a larger building with shared systems. Waterfront Construction scopes the walls, structure, trades and finishes as separate estimate lines. How a whole-house remodel is planned is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a pre-1960 floor plan",
+   "paragraphs": [
+    "Houses and two-families from before 1960 were built as separate rooms: a front parlor, a dining room, a kitchen at the back, each with its own doorway. Owners who want those rooms joined are asking to move walls that were often part of the structure. A center wall running front to back in a two-family usually carries the floor joists of the unit above, and taking it out calls for a beam, posts and a load path down to footings in the basement.",
+    "Old framing adds its own twists. Joists may be full-dimension lumber, bigger than today's, or they may have been notched over the years for pipes and ducts. Floors that sag toward the center wall are a sign the wall is already carrying more than it was built for. Ask the estimate to say who sizes the beam, whether an engineer's letter is included, and what happens to the ceiling and floor where the wall comes out.",
+    "By 1980, 78% of the city's housing stock was already standing, so on most jobs here, lead-safe practice applies to any wall or trim that is cut, and ceilings may hide old insulation that needs checking before it is disturbed."
+   ]
+  },
+  {
+   "heading": "Remodeling inside a larger building",
+   "paragraphs": [
+    "For the 10,728 Lynn homes in buildings of five units or more, a remodel happens inside rules set by somebody else. A condominium board or management company typically approves the scope, sets working hours and decides how materials come up through the halls. Plumbing and heat often run through risers shared with the units above and below, so moving a kitchen or bath may be limited to where those risers already are.",
+    "Fire separation between units, sound control in the floor and access to shared shutoffs all come into the planning. Ask the association for its renovation rules in writing before any drawing is made, and have the estimate reflect them."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Turning a basement into living space is a common way to gain room without touching zoning. A bedroom there needs an emergency escape opening under IRC R310, sized so a person can climb out, and the space needs a plan for moisture before finishes go in. Moving walls or structure needs a building permit; new or moved plumbing, gas and wiring each need a licensed trade's permit. The Lynn office that takes building permits is listed on our [Lynn page](/service-areas/lynn)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a two-family be converted to a single-family?",
+   "a": "Physically, yes, by removing the second kitchen and joining the floors. Zoning and the building department decide whether the change of use needs approval, so check before design."
+  },
+  {
+   "q": "Is it better to remodel in phases or all at once?",
+   "a": "Doing the structure, plumbing and wiring in one phase avoids opening the same walls twice. Finishes can follow later if the budget is split."
+  },
+  {
+   "q": "What should be in a remodeling estimate?",
+   "a": "Each area of work with its own price: demolition, framing, trades, insulation, drywall, finishes and permits. A single total hides where the money goes."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024, B25034); IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}
