@@ -512,7 +512,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       {/* CTA — the page's one navy band, last (after More projects) */}
       <section className="section bg-navy text-white on-dark">
         <div className="container-x">
-          <h2 className="mx-auto text-h2 text-white max-w-[18em]">{`Planning a ${p.category.toLowerCase()} of your own?`}</h2>
+          <h2 className="mx-auto text-h2 text-white max-w-[18em]">Ready to talk it through?</h2>
           <div className="mt-8 flex flex-col sm:flex-row sm:justify-center gap-3">
             <EstimateLink className="btn btn-primary w-full sm:w-auto">Get a free estimate</EstimateLink>
             <a href={site.phoneHref} className="btn btn-on-dark w-full sm:w-auto"><PhoneIcon className="w-4 h-4" /> <span className="tel">{site.phone}</span></a>

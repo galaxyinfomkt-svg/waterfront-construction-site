@@ -26,7 +26,7 @@ import { PAGE_HERO } from "@/lib/hero-photos";
 // languages, crew, warranty, deposit and payment policies — are omitted until supplied, never placeholders.
 
 const H1 = "About Waterfront Construction Inc";
-const LEAD = `${site.name} is an owner-led general contractor based in Northborough, Massachusetts. ${site.owner} founded the company in ${site.founded} and has ${site.experience}+ years of hands-on construction experience. We have completed ${site.projectsCompleted}+ projects in ${site.townsWithProjects}+ towns: kitchens and bathrooms, additions, decks, siding, windows and doors, and painting, across ${serviceArea.short}.`;
+const LEAD = `${site.name} is a general contractor run by its owner out of Northborough, Massachusetts. ${site.owner} opened it in ${site.founded}, bringing ${site.experience}+ years of work on job sites. Track record so far: ${site.projectsCompleted}+ projects across ${site.townsWithProjects}+ towns, covering kitchens and bathrooms, additions, decks, siding, windows and doors, and painting, across ${serviceArea.short}.`;
 
 export const metadata = pageMeta({
   title: "About Us: Owner-Led General Contractor Since 2017",
@@ -108,7 +108,7 @@ export default function AboutPage() {
               {`Since ${site.founded}, when he set up shop in Northborough, ${site.owner} has led the company day to day; his time on job sites adds up to ${site.experience}+ years.`}
             </p>
             <p className="mt-4 text-muted max-w-[38em] mx-auto">
-              {`The company has completed ${site.projectsCompleted}+ projects in ${site.townsWithProjects}+ towns, across ${servicesCountWord} services: ${services.map((s) => s.short.toLowerCase()).join(", ")}. Every project starts with a free, itemized estimate.`}
+              {`The work spans ${servicesCountWord} services, listed below, and each one begins with a written estimate that breaks out every line, at no charge.`}
             </p>
             {credentials && <p className="mt-4 font-medium text-ink">{credentials}</p>}
             <div className="mt-8 flex flex-col items-center sm:flex-row sm:justify-center gap-3 sm:gap-x-6">
