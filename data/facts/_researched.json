@@ -837,5 +837,53 @@
   "demolitionSource": "https://watertown-ma.gov/historical-commission (50-year threshold) read 2026-12-23; 24-month maximum from the search-engine copy of ecode360 Ord. 2023-O-54 and Watertown News coverage",
   "checked": "2026-12-23",
   "notConfirmed": "whether partial demolition (porch, ell) triggers the delay; whether the HDC reviews paint colour; whether exterior door replacement needs a permit in Watertown; local wetland rules beyond the state rule; exact district boundaries from the map PDF"
+ },
+ "foxborough": {
+  "permitOffice": "Foxborough Inspections Department (Building Department), Town Hall, 40 South Street, Foxborough, MA 02035, phone 508-543-1206. All permit applications are filed through the town online Permit Portal, in use since May 1, 2023; applicants register before applying. Inspections are requested by phone or through the portal, and rough plumbing and electrical inspections must pass before building inspections are requested. The Building Commissioner also answers zoning bylaw interpretation questions.",
+  "permitSource": "https://www.foxboroughma.gov/departments/inspections ; https://foxboroughma.gov/departments/inspections/inspection_requests ; https://foxborough.hosted.civiclive.com/boards_committees/zoning_board_of_appeals . Town site returned 403 to automated fetch on 2026-12-23; read through the search-engine copy.",
+  "demolitionDelay": "The town has a demolition bylaw for significant buildings under which the Foxborough Historical Commission advises the Building Commissioner on demolition permits; local news reports the Commission imposing six-month delays (old fire station, Amos Morse house, 85 South Street).",
+  "demolitionSource": "https://ecode360.com/26807859 ; https://patch.com/massachusetts/foxborough/kraft-demolition-historic-foxborough-home-facing-delay (search-engine copies, 2026-12-23)",
+  "notConfirmed": "Exact bylaw chapter, age threshold and current delay length from the bylaw text; office hours; portal vendor name; Baker Street Local Historic District commission procedure; wetlands bylaw; fees.",
+  "checked": "2026-12-23"
+ },
+ "sturbridge": {
+  "checked": "2026-12-23",
+  "permitOffice": "Sturbridge Building Department and Zoning Enforcement Office, Center Office Building, 301 Main Street, 2nd floor, Sturbridge, MA 01566 (Town Hall is at 308 Main Street). The Building Inspector also serves as Zoning Enforcement Officer and can deny a building permit for noncompliance with the state building code or the zoning bylaw. The town posts paper application forms, including a Building Short Form for non-structural work and separate plumbing and mechanical applications, and runs an online permitting system where applicants can track review and read staff comments.",
+  "permitSource": "https://www.sturbridge.gov/inspectional-services ; https://www.sturbridge.gov/node/121821 ; https://www.sturbridge.gov/sites/g/files/vyhlif12111/f/pages/sturbridge_job_description_2019-_building_inspector-zeo_2017.pdf (town site refused automated reading (403) on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Sturbridge Common Historic District is a National Register listing; the MHC data list no local historic district (M.G.L. c.40C) in Sturbridge, so the listing alone brings no local design review.",
+  "notConfirmed": "Office hours, phone extension, the inspector name, whether building permits (not only planning filings) go through the online system, fee schedule, demolition delay bylaw, local wetland bylaw beyond the state rule, which streets have town sewer."
+ },
+ "west-brookfield": {
+  "permitOffice": "West Brookfield Building Inspector (Building/Zoning Department). The town site lists the town address as 2 East Main Street, West Brookfield, MA 01585. The building inspector asks to be called before any application; building permit applications are paper and accepted only in the office during posted hours (April through December every Tuesday 4 to 6 pm; January through March the 1st and 3rd Tuesday 4 to 6 pm), and mail-in and drop-off applications are no longer accepted. Separate forms exist for one- and two-family homes and for buildings of more than two families. Electrical, gas and plumbing permits do not go to the Building/Zoning Department; they have their own inspector page and forms.",
+  "permitSource": "https://wbrookfield.com/zoning-enforcement-officer and https://www.wbrookfield.com/gasplumbing-inspector-and-electrical-inspector/ read 2026-12-23",
+  "localRules": "The same Building/Zoning page posts the 2022 Zoning Bylaws, a Groundwater Protection District Map, a bylaw on the location of accessory buildings approved at Annual Town Meeting, and an application to determine grandfathered lot status. The West Brookfield Conservation Commission is listed at 2 East Main St (2018 MEPA notice for a restoration project in West Brookfield and Brookfield). The town site has a Lake Wickaboag page linking to the lake rules.",
+  "localRulesSource": "https://wbrookfield.com/zoning-enforcement-officer ; https://wbrookfield.com/lake-wickaboag ; MEPA notice 2018 (eeaonline.eea.state.ma.us), read 2026-12-23",
+  "historicDistrictRule": "MHC data list the West Brookfield Center Historic District and the Wickaboag Valley Historic District as National Register districts and no local historic district (M.G.L. c.40C), so a National Register listing alone brings no local design review.",
+  "checked": "2026-12-23",
+  "notConfirmed": "Inspector office room, demolition delay bylaw, what the Groundwater Protection District restricts for residential work, which streets have public sewer, whether an exterior door replacement needs a permit in West Brookfield."
+ },
+ "templeton": {
+  "permitOffice": "Templeton Development Services Office, Town Hall, Room 3, 160 Patriots Road, East Templeton, MA (mail: P.O. Box 620, E. Templeton, MA 01438), phone 978-894-2770. One office supports Building & Zoning, Planning, Health, and Conservation & Agriculture, and helps residents and contractors through the building permit process, including electrical, plumbing and building inspections. Permit fee schedules approved by the Select Board took effect January 1, 2023.",
+  "permitSource": "https://www.templetonma.gov/node/1992 (Development Services page; search engine copy, the site returned 403 on 2026-12-23)",
+  "otherRule": "Highway permits (driveway, trench, road cut) go to the DPW Highway Department, 381 Baldwinville Road, not Town Hall. Fences over 7 ft on residential property need a building permit.",
+  "otherSource": "https://www.templetonma.gov/node/2261 and https://www.templetonma.gov/node/1992 (search engine copies, 2026-12-23)",
+  "checked": "2026-12-23",
+  "notConfirmed": "whether permits can be filed online (no portal found); fee amounts; local wetlands bylaw text and buffer distances; demolition delay bylaw; zoning setbacks; which streets have town sewer"
+ },
+ "burlington": {
+  "checked": "2026-12-24",
+  "permitOffice": "Burlington Building Department, Town Hall Annex, 25 Center Street, Burlington, MA 01803, phone 781-270-1615. The department handles review, inspection and permitting of new construction and alterations; its town page links to an online form for submitting all permits.",
+  "permitSource": "https://www.burlington.org/606/Building ; https://www.burlington.org/DocumentCenter/View/1676/Construction-Control-Requirements-DOCX (town site refused automated fetch on 2026-12-24; read from the search-engine copy)",
+  "localRuleNote": "No historic district, demolition delay or local wetlands bylaw text confirmed; none named."
+ },
+ "sharon": {
+  "permitOffice": "Sharon Building Division, 217R South Main Street, Sharon, MA 02067, phone (781) 784-1525 ext. 2310. Hours listed: Monday-Friday by appointment only. The town site links a permit portal (vendor not confirmed); street opening and trench permits are a separate filing with the Engineering/GIS Division.",
+  "permitSource": "https://www.townofsharon.net/print/2961 (Building Division) and https://www.townofsharon.net/print/2967 (Engineering/GIS), search-engine copy read 2026-12-24; the town site refused a direct connection",
+  "historicDistrictRule": "Sharon has a Historic District Commission under M.G.L. c.40C (town bylaw) covering three historic districts, one of them the Cobb's Tavern property at 41 Bay Road. The commission must decide on an application for a certificate of appropriateness within 50 days of filing unless the applicant agrees in writing to more time.",
+  "historicSource": "https://ecode360.com/29564006 and https://ecode360.com/29564015 (Sharon bylaws), search-engine copy read 2026-12-24",
+  "demolitionDelay": "A town bylaw empowers the Sharon Historical Commission to advise the Building Inspector on permits to demolish significant buildings.",
+  "demolitionSource": "Sharon bylaws on ecode360, search-engine copy read 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "permit portal vendor and URL; demolition delay length and age threshold; whether the HDC reviews paint colour; whether exterior door replacement needs a permit in Sharon; local wetland bylaw beyond the state rule; exact district boundaries"
  }
 }

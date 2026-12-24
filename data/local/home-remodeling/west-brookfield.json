@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "west-brookfield",
+ "meta": "Home remodeling in West Brookfield, MA: opening walls in pre-1980 houses, bearing walls, basements, apartment buildings, and the permits each step needs.",
+ "answer": "Waterfront Construction takes on whole-house and floor-plan remodels in West Brookfield, where about 65% of the homes were built before 1980. Changing the layout of a house that age means finding out what each wall carries and what runs inside it before a single one comes down. How a remodel is scoped and sequenced is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which walls can move",
+   "paragraphs": [
+    "Joining a kitchen and living room by taking out the wall between them starts with a structural question. A wall that runs under the ridge, or that has joists lapping or butting over it, is usually carrying the floor or roof above. Removing it means a beam sized by calculation, posts that carry the load down to a footing in the basement, and temporary shoring while the work is done. The estimate should say whether a beam is assumed and whether it drops below the ceiling or sits flush in the joist bay.",
+    "In a house from before 1980, the wall itself may hold surprises: knob-and-tube or ungrounded wiring, a heating pipe, a plumbing vent climbing to the roof. Vents in particular cannot simply be cut; they have to be rerouted to an approved path.",
+    "Houses from the 1980s, about 12% of the town, were often framed with engineered roof trusses. A truss roof often lets interior walls move freely, but someone should confirm that before the plan depends on it."
+   ]
+  },
+  {
+   "heading": "Basements and new bedrooms",
+   "paragraphs": [
+    "Finishing a basement is a way to add space without touching the lot. In older foundations of fieldstone or block, water management comes first: grading outside, a perimeter drain or sump if the floor gets wet, and a vapor-tolerant wall assembly instead of fiberglass against the stone.",
+    "A bedroom below grade needs an emergency escape opening under the residential code, a window or door big enough to climb out of and reachable without a ladder. Cutting that opening into a concrete or stone wall is a job of its own and should appear as a separate line."
+   ]
+  },
+  {
+   "heading": "Apartment buildings and mobile homes",
+   "paragraphs": [
+    "The Census also counts 90 West Brookfield homes in buildings of five or more units and 9 mobile homes. Renovating inside a multi-unit building adds fire separation between units and shared systems to the plan, and the town uses a separate commercial permit form for buildings larger than a two-family. A manufactured home falls under different construction rules again, so confirm with the inspector what applies before changing its layout.",
+    "Wall and structural changes need a building permit; new or moved plumbing, gas and wiring need permits from Massachusetts-licensed trades, each filed on its own forms. Where and when to file is on our [West Brookfield page](/service-areas/west-brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our closest documented remodel",
+  "text": "No interior layout change is among our published case studies yet. The nearest is the Lynnfield two-story addition and exterior remodel, about 60 miles east, which shows new framing, windows and siding, not walls removed inside an existing house."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at what sits on it from the basement and the attic. If joists rest on it or a post lands under it, treat it as bearing until an engineer or builder says otherwise."
+  },
+  {
+   "q": "Can I live in the house during a remodel?",
+   "a": "Often, if the work is phased and dust walls are put up. Loss of water, heat or a working bathroom should be scheduled in the estimate so you can plan around it."
+  },
+  {
+   "q": "Does a basement rec room need a permit?",
+   "a": "Finishing walls and adding wiring needs permits. A bedroom also needs the escape opening."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25024); IRC R310; West Brookfield Building/Zoning page, read 2026-12-23."
+}

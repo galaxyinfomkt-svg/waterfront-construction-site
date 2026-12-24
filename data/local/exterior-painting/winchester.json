@@ -1,0 +1,52 @@
+{
+ "service": "exterior-painting",
+ "town": "winchester",
+ "meta": "Exterior house painting in Winchester, MA: trim-heavy Colonial Revival and Queen Anne houses, scraping and priming, pre-1978 lead rules, color review.",
+ "answer": "Exterior paint in Winchester mostly goes on old wood: clapboard, shingle and the dense trim of houses recorded on the state's historic inventory. Paint lasts as long as the prep under it, and on those houses the prep runs into lead. Paint systems and our sequence are laid out on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Four styles, four kinds of trim",
+   "paragraphs": [
+    "The state's historic inventory lists 1,642 buildings in Winchester. Leading styles are Colonial Revival at 488 entries, Queen Anne at 193, Craftsman at 147 and Italianate at 86. Each sets its own painting problem: dentil courses and deep cornice returns on the Revival houses, turned spindles and patterned shingles on a Queen Anne, exposed rafter tails and knee braces on a Craftsman, paired brackets under Italianate eaves.",
+    "That detail is where painting quotes go vague. Pin down whether brackets, balusters, sash and storm frames are included, how many finish coats each surface gets, and whether trim is brushed or sprayed then back-brushed."
+   ]
+  },
+  {
+   "heading": "Order of work on a trim-heavy house",
+   "paragraphs": [
+    "A sensible sequence runs top down and side by side: wash, let the wood dry for a day or more, scrape and sand, prime bare spots, caulk, then finish coats on the body before the trim. Storm sash and shutters come off and are painted flat on horses, which is faster and neater than working them in place.",
+    "One common mistake on clapboard is caulking the bottom lap of every board. That seam lets moisture escape from the wall; sealed shut, it traps vapor and the paint blisters from behind. Caulk belongs at vertical joints, around trim and at corner boards, not along each lap."
+   ]
+  },
+  {
+   "heading": "Scraping, priming and lead",
+   "paragraphs": [
+    "Prep is most of the hours. Loose and alligatored paint comes off, bare wood is primed the same day before dew can raise the grain, and open joints get a paintable sealant. A coat over chalk or flaking layers fails within a couple of seasons.",
+    "When a pre-1978 house has over 20 square feet of exterior paint disturbed, state lead-safe rules under 454 CMR 22.00 take over: ground sheeting, no torching or open dry power sanding, and a defined cleanup. Have the contractor spell out how the crew complies."
+   ]
+  },
+  {
+   "heading": "Listed districts and color",
+   "paragraphs": [
+    "Wedgemere and Winchester Center are two of seven National Register districts in town. Our state source shows no local c.40C historic district here, the kind of body that in some towns reviews paint colors. Confirm your address with the town before choosing a scheme. No building permit is needed to paint. Background on the town is on our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "When can exterior paint go on?",
+   "a": "Each paint lists a minimum air and surface temperature on its label. Cold mornings and heavy dew push starts later in shoulder seasons."
+  },
+  {
+   "q": "Can I paint only the weather side this year?",
+   "a": "Yes; the south and west faces often fail first. New paint may not match faded color on the other sides."
+  },
+  {
+   "q": "What about rotten trim found while scraping?",
+   "a": "Have the carpentry listed and priced on its own line, so it can be judged next to the painting."
+  }
+ ],
+ "sources": "Styles and inventory: MHC MACRIS through MassGIS. Lead: 454 CMR 22.00. Districts: M.G.L. c.40C.",
+ "derived": {}
+}

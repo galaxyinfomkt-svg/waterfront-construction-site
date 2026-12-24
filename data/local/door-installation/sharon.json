@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "sharon",
+ "meta": "Entry and patio doors in Sharon, MA: sill pans, threshold height, ice at the step, 50 inches of yearly rain and snow, and the permit question.",
+ "answer": "Waterfront Construction installs entry, storm and patio doors in Sharon, 27 miles southeast of our Northborough office. A door here has to shed about 50 inches of precipitation a year and close cleanly on mornings when the threshold is iced over, so the sill detail matters as much as the slab you pick. Door types and materials are compared on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Water at the bottom of the opening",
+   "paragraphs": [
+    "NOAA normals for Sharon's town centre show around 50 inches of rain and melted snow in an average year. Most of what ruins a door frame arrives at the sill: water runs down the face of the door, pools on a flat threshold and wicks into the subfloor and rim joist below. On an older house, a rotted door can hide soft floor framing directly beneath it.",
+    "A new door should sit on a sill pan, either a formed plastic pan or a membrane folded up the jambs with a back dam, sloped so anything that gets past the weatherstrip drains out the front. Ask how the pan is made and whether the threshold will be shimmed to full bearing; a threshold that flexes under foot opens the seal within a season.",
+    "An overhang changes the picture. A door with no roof over it, on the side that takes driving rain, is a poor place for a wood slab and a better place for fiberglass or steel with a storm door."
+   ]
+  },
+  {
+   "heading": "Freezing days and the step",
+   "paragraphs": [
+    "In a typical winter Sharon has about 25 days that never rise above freezing. Meltwater off the roof refreezes on the landing and at the bottom of the door, and an outswing storm door or a slider track packed with ice will not move. Keep the exterior step at least an inch or two below the threshold so slush is not pushed under the door, and check that the gutter above is not dumping onto the landing.",
+    "For a slider, ask about the track drainage and whether the unit has a raised sill rated for high water performance. For a French or hinged patio door, consider which way the leaves swing and where they land when snow is piled against the glass."
+   ]
+  },
+  {
+   "heading": "Permit and paint",
+   "paragraphs": [
+    "Whether a replacement entry door needs a building permit is decided by the local building official, so ask Sharon's Building Division before work starts; contact details are on our [Sharon service area page](/service-areas/sharon). In a house built before 1978, cutting out painted casings above the state's size limits brings in lead-safe practices."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our documented work",
+  "text": "Door work appears in our Lynnfield exterior remodel, about 29 miles north of Sharon, as part of a two-story addition with a new front porch. The photos show the larger project; they are not a close-up record of a single door replacement or its sill details."
+ },
+ "faqs": [
+  {
+   "q": "Can the old frame stay and only the slab be replaced?",
+   "a": "Only if the frame is square, solid and dry. A prehung unit with its own frame and sill is usually the cleaner fix when the bottom of the jambs is soft."
+  },
+  {
+   "q": "Fiberglass or steel for an exposed entry?",
+   "a": "Both resist moisture. Steel dents and can feel cold; fiberglass holds a stain or paint finish and handles weather well. Compare the frame and sill, not only the slab."
+  },
+  {
+   "q": "Do I need a storm door?",
+   "a": "On an unprotected wood door it adds a layer against rain. Over a dark door in full sun, a vented storm door helps keep heat from building up behind the glass."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS climate normals, 1991-2020 (precipitation, days below freezing); lead rules 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "foxborough",
+ "meta": "Foxborough, MA decks: why 127 freezing nights a year push piers deep, how a 35 psf snow load sizes joists, and when the wetland board steps in.",
+ "answer": "Waterfront Construction builds new decks and rebuilds tired ones in Foxborough. Long winters here punish anything set on shallow footings, so the piers, the beam and the attachment to the house come before any talk of boards and rails. Board and rail products get their own comparison on the [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "What a Foxborough winter does to footings",
+   "paragraphs": [
+    "Thirty-year NOAA averages give Foxborough roughly 127 freezing nights in a year, swinging between 107 and 145 from one winter to the next. About 26 days never climb above freezing, and a handful of nights reach zero or lower.",
+    "Frozen ground swells and jacks up anything shallow. Deck blocks sitting on the lawn, or piers that stop a foot or two down, climb a fraction every winter and drop back crooked in April; give it a few seasons and the bottom step gaps from the landing. Concrete has to reach past the depth where frost bites and rest on ground nobody has dug, and the post should stand in a galvanized saddle rather than on bare concrete. Holes get looked at by the town inspector before they are filled, so digging is timed to that visit."
+   ]
+  },
+  {
+   "heading": "Snow load and the ledger",
+   "paragraphs": [
+    "State code assigns Foxborough 35 psf of ground snow. Joist depth, spacing and how far each beam reaches are worked out from that number, and a deck sitting under an eave catches drifts and slides well past it in places. Get those three dimensions on paper with the bid.",
+    "Where a deck hangs off the house, the board bolted to the house carries a big share of the load and is where collapses tend to start. Lag or carriage bolts, or rated ledger screws, belong in the band joist; nails do not. Flashing over the top keeps rain out of the joint. An old ledger nailed straight through clapboards means stripping that strip of siding and probing the band joist before anything new is hung. Skipping the ledger is possible: a second beam on its own posts beside the foundation lets the deck stand by itself."
+   ]
+  },
+  {
+   "heading": "Brooks, setbacks and paperwork",
+   "paragraphs": [
+    "Building a deck tied to the house takes a permit. Dig a footing inside 100 feet of a marsh, brook or pond and the town's wetland board may want to see the plan first, which is worth knowing before the lumber yard is called.",
+    "Tight lots raise a second question: how close to the property line the deck may come. Zoning readings go through the Building Commissioner, whose office is listed on our [Foxborough page](/service-areas/foxborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The deck in our photo file",
+  "text": "The fullest set of deck photos we have is from Salem, NH, 50 miles north, built to surround an above-ground pool: treated framing, gray decking framed by a border board, white rail posts with black spindles, and steps from both house and lawn. Nothing below grade shows, so the piers are not documented."
+ },
+ "faqs": [
+  {
+   "q": "Who decides the pier depth?",
+   "a": "The building official sets the frost depth for the town, and the plan must reach it. Ask the bidder what depth and diameter they intend."
+  },
+  {
+   "q": "Do composite boards change the frame?",
+   "a": "Sometimes. Many composite lines call for tighter joist spacing than wood, especially on diagonal layouts, so the board choice should be made before the framing plan."
+  },
+  {
+   "q": "My deck bounces. Is that normal?",
+   "a": "No. Bounce points to undersized joists, long spans or missing blocking. It is worth having the framing checked before anyone quotes new boards."
+  }
+ ],
+ "sources": "Freeze counts: NOAA, PRISM grid 1991-2020. Snow: 780 CMR. Wetlands: 310 CMR 10.02.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "west-brookfield",
+ "meta": "Decks in West Brookfield, MA: about 146 freezing nights a year, piers set below the frost, the ledger, and lakeside lots and the Conservation Commission.",
+ "answer": "Waterfront Construction builds decks in West Brookfield, where the ground at the town center goes through about 146 nights at or below freezing over a normal winter and its shoulder seasons. What holds a deck level through that is the depth and bearing of its piers, so the plan starts underground. Board and railing materials are weighed on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost that comes and goes all winter",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals for the center of town give roughly 146 nights of frost in a typical year, within a range of about 125 to 164. The damage comes less from deep cold than from the repeated swing across the freezing point. Each thaw wets the soil, each freeze expands it, and a post sitting on a shallow block rises a little more every cycle until a stair stringer pulls away or a beam twists.",
+    "Each pier has to reach past the depth where the soil freezes and bear on ground nobody has dug, on a footing pad sized for what it carries. If a hole meets a boulder partway down, the honest answers are to move the pier, drill and pin, or redesign the beam span, never to pour on top of loose stone. Ask how the crew will handle a hole that will not reach depth, and plan around the inspector seeing each hole open before the concrete is poured.",
+    "At the top of the pier, a galvanized post base keeps the end grain of the post off the concrete, where it would otherwise sit in melt water every spring."
+   ]
+  },
+  {
+   "heading": "Fastening to the house",
+   "paragraphs": [
+    "When a deck is hung from the house, the ledger board takes a large share of the weight. It should be bolted clean through, or held with rated structural screws, into a sound rim joist, and capped with metal flashing tucked behind the wall wrap. On an older West Brookfield house, the band behind the siding can be a sill that has already taken decades of splash; opening the wall to look at it before anything is fastened costs far less than discovering decay under a finished deck.",
+    "Where the rim is not sound, or the foundation is fieldstone, a self-supporting frame, with an extra beam and piers a short distance off the foundation, avoids the question altogether."
+   ]
+  },
+  {
+   "heading": "Lake Wickaboag, brooks and the paperwork",
+   "paragraphs": [
+    "Building permits are required for attached decks. Where the yard runs down toward Lake Wickaboag, a brook or soggy ground, digging inside 100 feet of the resource area may have to go before the Conservation Commission first, under the state wetlands regulations. The town also posts a Groundwater Protection District map; check whether the lot falls inside it before the design is final. Where the permit office and the commission sit, and when they are open, is on our [West Brookfield page](/service-areas/west-brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our pool deck, photographed",
+  "text": "Our most complete deck record is from Salem, NH, roughly 61 miles northeast: a deck wrapped around an above-ground pool, framed in treated lumber, boarded in gray inside a contrasting border, railed in white with black balusters, with one stair from the house and one from the yard. You see the finished deck there, not the footings below it."
+ },
+ "faqs": [
+  {
+   "q": "Can I set my deck on deck blocks to skip digging?",
+   "a": "Not when it is attached to the house. A surface block rides up and down with the frost, and the inspector will expect piers poured below it."
+  },
+  {
+   "q": "My lot slopes to the lake. Can I still build?",
+   "a": "In many cases, though the wetland board may need to sign off before a shovel goes in. File with them early so the building permit is not left waiting."
+  },
+  {
+   "q": "Is a low deck at ground level simpler?",
+   "a": "It needs less railing, but a frame close to the soil stays damp. Use ground-contact rated lumber for joists and beams and leave room under it for air."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; 310 CMR 10.02; West Brookfield town site and 2018 MEPA notice, read 2026-12-23."
+}

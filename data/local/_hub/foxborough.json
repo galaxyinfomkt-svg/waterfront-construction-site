@@ -1,0 +1,58 @@
+{
+ "service": "_hub",
+ "town": "foxborough",
+ "meta": "Home improvement in Foxborough, MA: who issues permits at 40 South Street, what the town's housing looks like, and a free written estimate.",
+ "answer": "Waterfront Construction takes on exterior and interior projects in Foxborough, a Norfolk County town 27 miles southeast of our yard at 44 Bearfoot Road in Northborough. Ten services are offered here, from new siding and replacement windows to kitchens, baths and additions, and each estimate comes free, itemized and written down.",
+ "sections": [
+  {
+   "heading": "What Foxborough's houses are like",
+   "paragraphs": [
+    "The Census counts 7,394 homes in town. The middle one was built in 1976, so a good part of the stock is younger than the old village houses that show up on the historic inventory. Roughly three of every four homes, 74%, are occupied by the people who own them, and the median value the Census reports is $606,300.",
+    "Single-family houses make up 61% of the total. The remainder is a real mix: apartment and condominium buildings, two-family houses, small multi-unit buildings and mobile homes. Each kind brings its own questions, such as who signs off on exterior changes in a condo, or which unit a shared wall belongs to, so the right answer depends on the building in front of us.",
+    "Foxborough sits at about 288 feet above sea level and roughly 21 miles inland from the coast. That keeps it out of the salt spray zone yet well inside the belt of New England nor'easters, which is why wind ratings and flashing details carry weight on any outside job."
+   ]
+  },
+  {
+   "heading": "Old houses on the town list",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory holds 308 Foxborough buildings and places, the earliest dated to 1680. Two hundred of them date from the 1800s. Baker Street is a local historic district, so exterior work visible from the street there goes to its commission before any permit is pulled. The former Foxborough State Hospital grounds are listed on the National Register.",
+    "Separately, the town has a bylaw on demolishing significant buildings. The Foxborough Historical Commission advises the Building Commissioner on those permits, and local news has reported the Commission imposing six-month delays on older structures. If a project tears down part of an old house, for example to make room for an addition, raise that early."
+   ]
+  },
+  {
+   "heading": "Pulling permits in Foxborough",
+   "paragraphs": [
+    "Building permits come from the Inspections Department at Town Hall, 40 South Street, which the town lists at 508-543-1206. Every application goes through the town's online Permit Portal, used since May 1, 2023, and an account has to be registered before the first filing. Inspections can be booked by phone or on the portal.",
+    "The order of inspections matters on a renovation. The town asks that rough plumbing and electrical inspections pass before a building inspection is requested, so the trades schedule has to be set with that sequence in mind. The Building Commissioner is also the person who interprets the zoning bylaw, which settles setback questions on an addition or a deck near a lot line.",
+    "Under state law, a home improvement contractor working on an owner-occupied home of one to four units must be registered; our registration is HIC #196540. Ask any bidder for that number and check it."
+   ]
+  },
+  {
+   "heading": "Where else we work nearby",
+   "paragraphs": [
+    "Mansfield is 3 miles southeast, and the closest job we have documented with photos is a kitchen there. Wrentham, Walpole, Sharon, Norfolk, Plainville, Easton and North Attleborough are all within about 7 miles, and each has its own page on this site."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our nearest documented work",
+  "text": "No Foxborough project is published on our site yet. The nearest one with photos is a kitchen remodel in Mansfield, about 3 miles away: white shaker cabinets, a veined island with a waterfall edge and glass pendants. It shows a finished room, not the work behind the walls. All 7 documented jobs are listed with their real towns on the projects page."
+ },
+ "faqs": [
+  {
+   "q": "How far is Foxborough from your base?",
+   "a": "About 27 miles in a straight line from Northborough, heading southeast, so a site visit is planned around a full morning rather than squeezed between jobs."
+  },
+  {
+   "q": "Who reviews exterior changes on Baker Street?",
+   "a": "The local historic district commission, before the building permit. Bring photos of the house and the product you have in mind to that first meeting."
+  },
+  {
+   "q": "Can I file the permit myself?",
+   "a": "A homeowner can register on the town portal, but when a contractor does the work the contractor normally files, so the registration and the name on the permit match."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25035); MHC MACRIS via MassGIS; USGS elevation; Foxborough Inspections Dept. and demolition bylaw, read 2026-12-23.",
+ "derived": {}
+}

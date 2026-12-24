@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "sturbridge",
+ "meta": "Exterior painting in Sturbridge, MA: prep for its Greek Revival and Federal houses, 48 inches of yearly precipitation, and lead rules on older trim.",
+ "answer": "Sturbridge has a long roll of nineteenth-century houses, Greek Revival foremost among the recorded styles and Federal next, and its town center averages 48 inches of precipitation a year to test whatever coating goes on them. Waterfront Construction treats exterior painting in town as mostly preparation. Coatings and the work sequence are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old wood under many coats",
+   "paragraphs": [
+    "State historians have recorded 337 buildings in town; 40 of them are classed Greek Revival and 23 Federal, with Colonial Revival, Victorian Eclectic and Italianate examples further down the list. Houses in those styles carry wide corner boards, deep cornices, pilasters and clapboard painted many times over. Thick old paint cracks across the grain, lets water behind it and then lifts in sheets.",
+    "Preparation is most of the job. Loose paint comes off by hand scraping and careful sanding; bare wood gets a primer suited to it, often oil-based or shellac on old pine; open joints are filled and caulked; rotten sill ends and trim are cut out and replaced with matching profiles rather than built up with filler. Ask for carpentry repairs to be listed apart from painting so you can see exactly what is being fixed and what is being covered."
+   ]
+  },
+  {
+   "heading": "Wet seasons and timing",
+   "paragraphs": [
+    "That precipitation figure is the NOAA normal for the town center. Paint laid over damp wood blisters, so clapboard needs dry days before and after each coat. Most acrylic house paints print a minimum surface temperature on the can, and in autumn the morning dew and the early evening chill decide how many hours a crew can actually paint.",
+    "Watch the sides that stay wet longest: walls shaded by trees, north faces and anything close to the ground. Mildew there has to be washed and killed before priming, or it grows back through the new finish within a season or two."
+   ]
+  },
+  {
+   "heading": "Lead and color choice",
+   "paragraphs": [
+    "Assume lead in the paint on any house from before 1978. When paid work breaks up over 20 sq ft of painted exterior, the state's lead-safe work practices take over: ground covers, misting, no torches or dry power sanding, and a checked cleanup at the end.",
+    "The state building code asks for no permit to paint. Sturbridge Common is listed on the National Register, but the town has no chapter 40C district, so no commission reviews paint color; owners are free to match a period palette or not. Other town details are on our [Sturbridge page](/service-areas/sturbridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should an old house be stripped to bare wood?",
+   "a": "Only in the spots where paint has let go. Taking well-bonded layers down to the wood adds cost and lead exposure for little gain in how long the new paint lasts."
+  },
+  {
+   "q": "How many coats does the siding need?",
+   "a": "Over a full primer, a pair of finish coats is the common specification. Read the product's data sheet for the dry film thickness it expects and check that the estimate matches."
+  },
+  {
+   "q": "Can trim take a different sheen from the siding?",
+   "a": "Yes. Semi-gloss on trim and doors washes clean and sheds water, while siding usually goes satin or flat to hide small irregularities in old boards."
+  }
+ ],
+ "sources": "MHC inventory (MassGIS); NOAA PRISM normals 1991-2020; state lead rule; MA building code.",
+ "derived": {}
+}

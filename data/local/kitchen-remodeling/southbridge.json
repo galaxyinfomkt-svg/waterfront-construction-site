@@ -1,0 +1,47 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "southbridge",
+ "meta": "Kitchen remodeling in Southbridge, MA: layout, the trades and permits involved, and what pre-war and postwar kitchen walls can hold. Free written estimate.",
+ "answer": "A third of Southbridge homes were built before 1940 and another 22% in the two postwar decades, and in kitchens that old the surprises sit behind the plaster. Waterfront Construction remodels kitchens in town with that in mind. In houses that age, what is behind the plaster moves the budget as much as the cabinets do. For cabinet, counter and layout options, see [kitchen remodeling](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind an older kitchen wall",
+   "paragraphs": [
+    "The Census puts 33% of Southbridge homes before 1940, 9% to the 1940s and 13% to the 1950s. A kitchen in those houses may have been redone two or three times already, each round leaving something behind: ungrounded wiring, galvanized supply pipe, cast iron drains, a capped gas line or a soffit hiding a duct nobody uses.",
+    "In a building with stacked units, the kitchen often sits above or below another kitchen, with the drain and vent running through the neighbours' walls. Moving a sink in a unit like that touches more than one apartment, and it is worth knowing before a layout is drawn.",
+    "Ask the estimate to split what is known from what is an allowance. Rewiring, plaster repair and floor levelling are the usual unknowns; each should carry a stated allowance and a note on how it will be priced if more is found."
+   ]
+  },
+  {
+   "heading": "Layout, trades and permits",
+   "paragraphs": [
+    "Replacing cabinets and counters where they already stand is outside the building permit. Relocating the sink is plumbing work, a new range line is gas work, extra circuits are electrical work, and each licensed trade files its own permit; removing a wall takes a building permit and, if it is bearing, a beam engineered to carry it.",
+    "In a narrow kitchen, keeping the sink on its current wall saves drain work, and the range hood should duct to the outdoors rather than recirculate. Check the clearances between counter runs and in front of the dishwasher and oven doors before choosing deeper cabinets.",
+    "Pre-1978 kitchens bring one more line: if demolition breaks up over 6 square feet of paint in the room, the state's lead-safe rules govern how it is done. Town details are on our [Southbridge page](/service-areas/southbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The kitchen we can show is 42 miles east, in Mansfield. Its photos show shaker cabinets painted white, a dark veined waterfall island lit by glass pendants, and gray backsplash tile; they show the result and nothing of the demolition."
+ },
+ "faqs": [
+  {
+   "q": "Which parts of a kitchen job need permits?",
+   "a": "Cabinets and counters alone do not. Plumbing, gas and new wiring need permits from the licensed trades, and wall removal needs a building permit."
+  },
+  {
+   "q": "Can the sink move to an island?",
+   "a": "Often, but the drain needs slope and a vent, which in an older house may mean opening the floor. Ask for that cost separately."
+  },
+  {
+   "q": "What does an allowance on the estimate mean?",
+   "a": "A set amount for work that cannot be seen until walls open, such as wiring or plaster. The estimate should say how any overrun is priced."
+  }
+ ],
+ "sources": "ACS 2020-24, table B25034; Massachusetts permit rules for kitchens; lead rules, 454 CMR 22.00.",
+ "derived": {
+  "22": "9+13"
+ }
+}

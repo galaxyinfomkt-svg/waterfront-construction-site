@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "winchester",
+ "meta": "Bathroom remodels in Winchester, MA: tight prewar baths, cast-iron tubs, drains that move, fans that must exhaust outside, membranes under tile.",
+ "answer": "Bathrooms in older Winchester houses are where the surprises cluster: cramped layouts, cast-iron tubs, notched joists and fans that never reached outdoors. Waterfront Construction handles anything from a tub-to-shower conversion to a full gut. The scope and order of a remodel are set out on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms, heavy fixtures",
+   "paragraphs": [
+    "A bath from between the wars is often about five feet by seven, with a cast-iron tub wedged wall to wall. That tub weighs several hundred pounds and is often broken up in place to get it out. Many of those baths also have a window above the tub, which turns the window into a shower wall. Either the membrane wraps the whole window return and the sill slopes out, or the window is moved up or swapped for a vinyl or fiberglass unit with obscure glass.",
+    "Shifting a toilet or shower drain even a foot means opening the floor and checking joists that earlier plumbers may have notched deep. Any moved fixture needs a plumbing permit from a licensed plumber. Retiling in place does not need a building permit."
+   ]
+  },
+  {
+   "heading": "Fans and freezing days",
+   "paragraphs": [
+    "In an average year, NOAA records 27 days when Winchester's air stays below freezing all day. A fan duct that ends in the attic instead of outdoors pushes warm, wet air onto cold roof boards on exactly those days, and frost, then mold, follows. Code calls for the fan to exhaust outside. Ask where the duct runs, whether it is insulated through cold attic space, and what airflow the fan is rated for given the room size.",
+    "All bath receptacles need GFCI protection. In older houses the bath outlet often shares a circuit with a bedroom, which is cheap to correct while the walls are open."
+   ]
+  },
+  {
+   "heading": "Waterproofing under the tile",
+   "paragraphs": [
+    "Tile and grout let water through. A shower needs a sheet or liquid membrane sloped to the drain and lapped up the walls, and a curbless entry needs the floor framing dropped or the floor built up to get that slope. Ask which system is included and whether the pan will be flood-tested before tile goes down. More on the town is on our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers in our photos",
+  "text": "These photos come from several of our Massachusetts bathroom jobs whose towns are not listed: tiled walk-in showers, two neo-angle glass enclosures and a tub-shower with a hinged panel. They show finished showers; none is in Winchester."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub become a walk-in shower?",
+   "a": "Usually within the same footprint. The drain may have to shift or become a linear drain, and that takes a plumbing permit."
+  },
+  {
+   "q": "Is a window in the shower a problem?",
+   "a": "It can be. The sill has to shed water outward and the opening has to be fully sealed, or the window replaced."
+  },
+  {
+   "q": "Do I need a permit just to retile?",
+   "a": "Not a building permit. Moving drains or walls brings in permits."
+  }
+ ],
+ "sources": "Freezing days: NOAA 1991-2020. Venting and GFCI: 780 CMR. Plumbing: MA plumbing code.",
+ "derived": {}
+}

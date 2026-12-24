@@ -1,0 +1,53 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "winchester",
+ "meta": "Kitchen remodels in Winchester, MA: where the sink and range can move, gas, plumbing and electrical permits, and what postwar walls hide.",
+ "answer": "Winchester's typical house dates from 1954, so a kitchen remodel here usually opens walls built around that year or earlier. What a job needs in trades and permits depends on what moves: cabinets alone, the sink, the range, or a wall. Waterfront Construction lays out its full kitchen process on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Fix the plan before the finishes",
+   "paragraphs": [
+    "Sink, range and refrigerator still want a short triangle between them. Leaving the sink on its existing drain saves cutting joists for new pipe; moving it across the room may mean a new vent and a route through the ceiling below. Settle the plan, then shop cabinets.",
+    "A frequent request in older houses is to open the kitchen into the dining room. The first question is what sits on that wall. If joists bear on it, an engineered beam replaces it, temporary shoring holds the floor during the swap, and a building permit covers the work."
+   ]
+  },
+  {
+   "heading": "Gas, power and who pulls what",
+   "paragraphs": [
+    "Utility gas serves 4,822 homes in town, supplied by National Grid, so many cooks keep a gas range. A moved or extended gas line needs a permit pulled by a Massachusetts-licensed gas fitter. A relocated sink needs a licensed plumber's permit, and fresh circuits for an induction top, a dishwasher or island outlets need a licensed electrician's.",
+    "Ask for each trade on its own line, with a note saying who files each permit. Swapping cabinets, counters, floors and paint alone needs no building permit.",
+    "Venting deserves its own line too. A range hood should duct to the outdoors through a short, smooth run, not into a cabinet or attic. Large commercial-style hoods pull so much air that the code can require makeup air to replace it, and in a tightly sealed house a fan without it can draw combustion gases back down a water heater or furnace flue."
+   ]
+  },
+  {
+   "heading": "Inside postwar and prewar walls",
+   "paragraphs": [
+    "Houses from the 1940s and 1950s make up 20% of the town's housing. Kitchens of that age often hide two-wire circuits with no ground, black steel gas pipe and plaster on metal or wood lath. Prewar houses can add knob-and-tube wiring and a cast-iron stack. None of it shows on a walk-through, so a careful quote carries allowances for it.",
+    "Paint counts too: pulling out painted walls or cabinets in a pre-1978 home falls under state lead-safe rules. Background on the town is on our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One finished kitchen",
+  "text": "The kitchen in our case studies is in Mansfield, about 29 miles south, finished in white shaker boxes around a dark veined island with a waterfall end, under three glass pendants. It shows completed surfaces, not the wiring or pipe behind them."
+ },
+ "faqs": [
+  {
+   "q": "Can I reuse my cabinets with new counters?",
+   "a": "If the boxes are solid, square and level. Stone tops crack over a sagging base, so check first."
+  },
+  {
+   "q": "Is switching from gas to induction a big job?",
+   "a": "It needs a dedicated heavy circuit and room in the panel. Older panels often need work, so get the panel looked at."
+  },
+  {
+   "q": "Does replacing cabinets need a permit?",
+   "a": "No, not for cabinets, tops and finishes alone. Moving plumbing, gas, wiring or walls does."
+  }
+ ],
+ "sources": "ACS 2020-24, tables B25034, B25035 and B25040; MassGIS gas service layer; lead: 454 CMR 22.00.",
+ "derived": {
+  "20": "6+14"
+ }
+}

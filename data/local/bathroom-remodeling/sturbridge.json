@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "sturbridge",
+ "meta": "Bathroom remodeling in Sturbridge, MA: drains, an exhaust fan vented outdoors and shower waterproofing for baths in houses built before 1980.",
+ "answer": "Nearly half of Sturbridge homes, 47%, were built before 1980, and baths of that vintage were often cramped, with a tub across the end wall and a fan that, if there is one, may empty into the attic. Waterfront Construction plans bath remodels in town around three things that decide whether the room stays dry: the drain, the vent and the waterproofing layer. Shower and tile options are explained on the main [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Drain and vent come first",
+   "paragraphs": [
+    "Replacing tile where it already is calls for no building permit. Relocating the toilet, the shower drain or the vanity drain does call for one, a plumbing permit taken out by a licensed plumber. Before settling on a layout, find out where the stack runs and which way the joists go; a zero-threshold shower or a toilet in a new spot can mean notching or doubling joists, and that turns a finish job into a structural one.",
+    "The fan has to blow straight to the outside through its own roof or wall termination, never into an attic or a soffit. Ducted into attic space, it drips condensation back on the ceiling and grows mold on the roof boards. Size it to the room and wire it to a timer or a humidity control so it keeps going after the water is off.",
+    "Code wants GFCI protection on every outlet in the room, and older baths often have one outlet sharing a circuit with a bedroom. Ask how the electrician will feed the new layout."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Tile and grout let moisture through. What keeps the framing dry is an unbroken waterproof layer, sheet or paint-on, over cement or foam backer board, joined to a sloped base or a trench drain flange. Ask which product will be used and whether the base is filled with water and left overnight as a test before any tile is set.",
+    "In a bath from the postwar decades, the old tile may sit on a mortar bed or on drywall that has been soaking for years. Demolition reveals which, so the estimate should say how rotten subfloor will be priced if it appears."
+   ]
+  },
+  {
+   "heading": "Working with a narrow room",
+   "paragraphs": [
+    "In a tight bath, a tub can give way to a stall with a shallow curb, a sliding pocket door frees the space a swinging one eats, and a vanity hung off the wall opens up floor. A house from before 1978 brings in the lead-safe rules once demolition disturbs over 6 sq ft of painted wall in the room. More about the town and its permit office is on our [Sturbridge page](/service-areas/sturbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished baths on file",
+  "text": "The bath photos we can share were taken in several homes whose towns we have not published: walk-in stalls tiled floor to ceiling, a pair of corner units with neo-angle glass, and a tub with a single hinged glass panel, every enclosure without metal frames. Membranes, pans and drains under the tile are not visible in any of them."
+ },
+ "faqs": [
+  {
+   "q": "Should the tub stay or become a shower?",
+   "a": "Keep a tub if it is the only one in the house and someone bathes small children in it. Otherwise a roomier shower tends to see more daily use."
+  },
+  {
+   "q": "Is an old cast-iron tub worth keeping?",
+   "a": "Yes, if the enamel is sound. It can be reglazed, though the drain and overflow should be renewed while the wall is open."
+  },
+  {
+   "q": "How do I stop a fogged mirror and mildew?",
+   "a": "A fan sized for the room, ducted outside and switched by humidity, handles most of it; a heated floor helps the room dry out between showers."
+  }
+ ],
+ "sources": "Census ACS 2020-24, year built; state plumbing and wiring rules; lead rule 454 CMR 22.00.",
+ "derived": {}
+}

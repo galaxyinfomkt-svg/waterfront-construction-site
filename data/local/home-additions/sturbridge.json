@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "sturbridge",
+ "meta": "Home additions in Sturbridge, MA: setbacks read by the building inspector, septic review for new bedrooms, the ADU rule, and matching the old house.",
+ "answer": "Of all Sturbridge homes, 78% are single-family houses, and when one of them runs short of room, zoning is the first question an addition has to clear. Waterfront Construction scopes additions in town starting from the lot: setbacks, septic or sewer, and how the new part joins the old house. The general building sequence sits on our [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning and the inspector",
+   "paragraphs": [
+    "Any addition calls for a building permit, and it must sit inside the zoning bylaw's required distances from the lot lines. In Sturbridge the Building Inspector also acts as Zoning Enforcement Officer, at the Center Office Building on Main Street, so one desk reads both the construction drawings and the setback lines. A surveyed site sketch showing today's footprint, the proposed wing and its distance to every boundary shortens that review.",
+    "If the addition does not fit by right, a hearing before the zoning board comes ahead of any permit, on that board's own calendar. Learn that from the survey before spending on full drawings."
+   ]
+  },
+  {
+   "heading": "Septic, sewer and bedroom count",
+   "paragraphs": [
+    "Ask the town whether your street is on sewer; we have not confirmed which streets are. Where waste goes to a septic tank, Title 5 makes any extra bedroom a Board of Health matter, since the leach field was designed around a bedroom count. Get the design capacity from that board before a bedroom goes on paper, and locate the tank and field so the new foundation stays clear of both."
+   ]
+  },
+  {
+   "heading": "In-law units and fitting the old house",
+   "paragraphs": [
+    "State law changed in 2025: from February 2 of that year, a lot zoned for one family may hold a single accessory apartment as of right, capped at 900 sq ft or at half the floor area of the existing home if that figure is lower. An attached in-law apartment or a unit above a garage then goes straight to a building permit with no special-permit hearing, while setbacks and septic limits still hold.",
+    "Fitting in matters as much as floor area. Roof pitch, eave height, window proportions and siding exposure should carry on from the original. On a colonial or a cape, the new floor has to land at the height of the old one, which can mean a deeper foundation or a step at the doorway. Ask for elevation drawings showing both parts side by side, not the addition alone. Town contacts are listed on our [Sturbridge page](/service-areas/sturbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Additions in our photo record",
+  "text": "In Needham, about 45 miles east, we built a roofed entry porch along a two-story colonial's facade; the photo set runs from the trench dug beside the house and fresh foundation concrete up to posts and rafters framed against a wall in Tyvek. Our Lynnfield addition, about 60 miles northeast, shows a two-story frame in ZIP System sheathing. Neither is in Sturbridge, and neither shows the zoning paperwork."
+ },
+ "faqs": [
+  {
+   "q": "Should the new space go on top or off the side?",
+   "a": "A second story leaves the footprint and setbacks unchanged, but it puts new weight on walls and footings that have to be checked first. Building sideways needs fresh footings and room within the setbacks."
+  },
+  {
+   "q": "Will the existing furnace or boiler heat the new rooms?",
+   "a": "Possibly, if it has capacity to spare. A mini-split for the added rooms avoids stretching an older system."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "For a small one-story room, a builder's drawings may satisfy the permit. Larger or two-story work usually needs stamped structural drawings; ask the building office what it requires."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Sturbridge Inspectional Services, read 2026-12-23; Title 5 (310 CMR 15.000); MA accessory dwelling law.",
+ "derived": {}
+}

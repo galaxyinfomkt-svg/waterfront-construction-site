@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "west-brookfield",
+ "meta": "Interior painting in West Brookfield, MA: plaster walls in older houses, soot from wood stoves, the 6 sq ft lead line per room, and occupied rentals.",
+ "answer": "Waterfront Construction paints interiors in West Brookfield, where 41% of the homes were built before 1960. In houses that age the walls are often plaster, the trim carries old paint, and the prep decides how long the new coat lasts. Products, sheens and the room-by-room process are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, old trim and what the paint sits on",
+   "paragraphs": [
+    "Census figures put 41% of West Brookfield's housing before 1960, so many rooms here have plaster on wood or metal lath rather than drywall. Plaster takes paint well but cracks along the lath lines and at the corners of doors and windows as the house moves. Fine cracks can be taped and skimmed; a section that bulges or sounds hollow when pressed has lost its keys and should be reattached with plaster washers or cut out and patched before any primer goes on.",
+    "Trim in an older house may have a mix of oil and latex coats. Latex rolled straight over old oil enamel peels in sheets. A quick test with denatured alcohol on a hidden spot tells which is there; if it is oil, a bonding primer goes on first.",
+    "Ceilings with water stains, from an old roof or bathroom leak, need a stain-blocking primer or the brown ring will bleed back through two fresh coats."
+   ]
+  },
+  {
+   "heading": "Wood stoves and smoke on the ceilings",
+   "paragraphs": [
+    "The Census lists 58 West Brookfield households that heat mainly with wood. Wood smoke and creosote leave a greasy film on ceilings and upper walls that ordinary paint will not bond to. Those surfaces need washing with a degreasing cleaner and a shellac-based or stain-blocking primer before finish coats, and the estimate should list that as its own step for the rooms near the stove.",
+    "The same rooms take the most heat and drying air in winter, so painting them in the shoulder season, when the stove is cold, gives the coatings a fair chance to cure."
+   ]
+  },
+  {
+   "heading": "Lead, tenants and occupied homes",
+   "paragraphs": [
+    "In a home built before 1978, disturbing more than 6 square feet of painted surface in a room through paid work brings in the state's lead-safe rules. Sanding a window stool, a door casing and a baseboard in one bedroom can pass that line quickly. Ask how surfaces will be prepared, whether wet sanding and HEPA vacuums will be used, and how furniture and floors will be protected.",
+    "A rented unit needs a schedule the tenant can live with, rooms done in sequence and cleaned each evening. A painting job needs no building permit, and other local details are on our [West Brookfield page](/service-areas/west-brookfield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint over wallpaper?",
+   "a": "It can be done with an oil or shellac primer, but the seams and any loose edges will show and may lift. Removing the paper first gives a cleaner wall."
+  },
+  {
+   "q": "What sheen works in a kitchen or bath?",
+   "a": "Satin or semi-gloss on walls and trim cleans easier and resists moisture. Flat paint belongs on ceilings."
+  },
+  {
+   "q": "Do I need to move out while painting is done?",
+   "a": "Not for most interior painting. Rooms with lead prep may need to be closed off until the cleanup and dust check are done."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25040); 454 CMR 22.00."
+}

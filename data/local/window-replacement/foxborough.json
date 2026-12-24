@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "foxborough",
+ "meta": "Foxborough, MA window replacement: pick glass by heating fuel, judge whether old frames can stay, and handle lead paint in pre-1978 homes. Free estimate.",
+ "answer": "In Foxborough, Waterfront Construction takes out worn windows and fits new ones, one cold sash at a time or a full house in one go. Start with the furnace or boiler: the fuel that heats a home shapes which glass earns its cost. The two ways of fitting a new unit are set out on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Heating fuel and the choice of glass",
+   "paragraphs": [
+    "Of the 7,134 Foxborough homes with someone living in them, 4,003 run on utility gas, which is 56%. Fuel oil heats 1,490 (21%), electricity 1,043 (15%) and bottled propane 393 (6%). Gas here is delivered by Eversource and electricity by National Grid.",
+    "Oil, propane and baseboard electric usually make each lost BTU dearer than gas does, which means that in about four homes out of ten a lower U-factor earns more. On those houses, get a quote for argon-filled low-e double glazing beside one for triple glazing on the walls facing north and west, both on one page. Where gas is the fuel, careful foam and backer rod around a good double-glazed unit often matter as much as the glass.",
+    "Each bid ought to copy the NFRC sticker values for each opening, the U-factor and the SHGC. A quote that only gives a series name leaves you guessing."
+   ]
+  },
+  {
+   "heading": "What the old frames will allow",
+   "paragraphs": [
+    "A majority of Foxborough's homes, 55%, predate 1980. Their openings may still hold original wood sash or early aluminum, or a first-generation vinyl replacement whose glass seals have fogged.",
+    "A pocket unit slides into the old frame, so casings inside and cladding outside stay put. That only makes sense if the frame is plumb and the wood is hard. Probe the sill and the foot of each jamb with an awl; a soft spot means a pocket unit would be closing a lid on decay. Tearing out to the studs costs more in trim and siding patches, but it opens the way for a sloped pan under the unit and flashing lapped properly into the wall's weather barrier.",
+    "State lead rules apply to each window swapped in a pre-1978 home, with no size floor, since pulling painted stops and sash releases dust. Ask the bidder to spell out the plastic, the cleanup and where the waste goes."
+   ]
+  },
+  {
+   "heading": "Permit and timing",
+   "paragraphs": [
+    "A building permit is required for this work statewide, and how Foxborough takes filings is covered on our [town page](/service-areas/foxborough). Custom sizes get ordered after a final measure, so ask how many weeks the factory quotes, and keep install day to dry weather so no opening sits open to rain."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in a documented job",
+  "text": "Photos of our window work come from Lynnfield, 34 miles north: black frames, including three arch-headed units, on an addition and on a main house whose upper story was rewrapped. That is full-opening work, not pocket units in a lived-in older home."
+ },
+ "faqs": [
+  {
+   "q": "We heat with oil. Is triple glazing worth it in every room?",
+   "a": "Usually not everywhere. Put it first where rooms feel coldest and glass area is largest, and compare the two prices before deciding."
+  },
+  {
+   "q": "Is there still a federal tax break for this?",
+   "a": "No. Section 25C stopped applying to anything installed after the end of 2025."
+  },
+  {
+   "q": "Why pull the trim off one window during the visit?",
+   "a": "It shows how the old unit was flashed and whether the sill is sound, which settles the pocket-or-tear-out question better than a look from the driveway."
+  }
+ ],
+ "sources": "Heating fuel and year built: Census, 5-year ACS ending 2024. Utilities: MassGIS. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

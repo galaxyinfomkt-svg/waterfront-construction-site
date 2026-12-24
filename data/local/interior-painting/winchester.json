@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "winchester",
+ "meta": "Interior painting in Winchester, MA: cracked plaster and oil-coated trim, lead rules per room in pre-1978 homes, scheduling around tenants.",
+ "answer": "Inside Winchester homes, painting means working around people who live there, on walls that are often plaster over lath and trim layered in old oil paint. In rooms painted before 1978, a small threshold brings lead rules into play. Paint types and the order of work are covered on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster and many-layered trim",
+   "paragraphs": [
+    "Original plaster on wood lath is common in prewar houses. Cracks running along lath lines, plaster that has lost its keys and wallpaper buried under paint all telegraph through a fresh coat. Proper prep means opening each crack, embedding mesh tape in setting compound, and spot-priming before finish coats. Ask whether plaster repair is priced per room or by the hour, and how a loose ceiling section would be handled.",
+    "Doors, casings and baseboards in older houses can carry many coats, some of them oil. Latex over oil peels unless the surface is scuffed and primed with a bonding primer. The written quote should name the primer and the number of finish coats on each surface.",
+    "Radiators and their pipes, where a house has them, need a heat-tolerant coating and must be cold when painted. Picture rails, built-in china cabinets and stair balusters take far longer than flat wall, so check that the quote counts them rather than folding them into a room price."
+   ]
+  },
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "Of Winchester's homes, 78% predate 1980, and lead paint was sold for houses until 1978. When paid work disturbs more than 6 square feet of painted surface in a single room of a pre-1978 home, state lead-safe rules apply: plastic on floors, sealed doorways, no dry sanding, and a cleaning check before the room reopens. Ask whether the crew is trained and how the room will be verified clean, especially where children live."
+   ]
+  },
+  {
+   "heading": "Painting around the household",
+   "paragraphs": [
+    "Owner households occupy 82% of Winchester's homes, leaving about 18% rented. For a rental, the gap between tenants is the easy window. With tenants in place, the schedule should say which rooms close on which days and how furniture and belongings are moved and covered. A landlord should also check whether a child under six lives in the unit, because that changes the state's lead obligations well beyond painting.",
+    "In an owner's house, going floor by floor keeps bedrooms usable at night. Low-odor paints help, though fresh air still matters during and after. No building permit is needed for painting. More on the town is on our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Ceilings or walls first?",
+   "a": "Ceilings, then walls, then trim and doors, so drips and cut lines get cleaned up as work moves down the room."
+  },
+  {
+   "q": "Can I paint over old wallpaper?",
+   "a": "It is possible, but seams and bubbles tend to show. Stripping it gives a cleaner wall."
+  },
+  {
+   "q": "Which sheen goes where?",
+   "a": "A common combination is flat ceilings, matte or eggshell walls, and semi-gloss on trim and doors."
+  }
+ ],
+ "sources": "ACS 2020-24, tables B25003 and B25034; lead: 454 CMR 22.00.",
+ "derived": {
+  "18": "100-82"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "siding",
+ "town": "southbridge",
+ "meta": "Siding in Southbridge, MA for two- to four-unit buildings and older houses: staging on tight lots, what old walls hide, materials and the permit.",
+ "answer": "Waterfront Construction re-sides houses and small apartment buildings in Southbridge. With 39% of the town's homes in buildings of two to four units, a siding job here is often the whole skin of a multi-family building with several households behind it. Materials and the install sequence are compared on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Several households behind one wall",
+   "paragraphs": [
+    "Census tables place 1,163 Southbridge homes in two-family buildings and 1,825 in buildings of three or four units, 2,988 in all. That is more homes than the town's 2,899 detached houses hold.",
+    "On a building like that, the planning starts with people rather than panels. Agree in writing which porches and back stairs stay usable each day, where staging can stand on a narrow side yard, where the dumpster goes when parking is shared, and how tenants hear about the schedule. If the units are owned separately, each owner should sign off on one product, one profile and one colour so the walls do not end up mismatched.",
+    "Height adds cost that a single house does not carry. Pump jacks or a rented lift, extra trim around stacked porches, and the meters, dryer vents and cable entries that several households bring to each wall all deserve their own lines on the estimate, so two bids can be laid side by side."
+   ]
+  },
+  {
+   "heading": "What comes off, and what is under it",
+   "paragraphs": [
+    "Tear-off on an older building can expose more than one earlier layer, such as aluminum or vinyl over shingles over the first clapboards. Ask how the estimate treats a layer nobody expected and what happens to the price if one appears. Painted wood on a building from before 1978 brings Massachusetts lead-safe rules into play once more than 20 square feet of exterior paint is disturbed, which shapes how the old cladding is removed and cleaned up.",
+    "With the wall open, look for rotted board sheathing below windows and at corners, torn or missing building paper, and porch roofs tied into the wall without flashing. A sound wall gets a weather-resistive barrier with taped seams and flashed openings before any cladding. A wall that is wet needs the source of the water fixed first; new siding over a leak only hides it.",
+    "Vinyl keeps the first cost lowest. Fiber cement and engineered wood come closer to a painted clapboard look and take knocks better, but they need paint over time, which on a jointly owned building turns into a shared upkeep decision later. Massachusetts requires a building permit for any re-siding job; local notes are on our [Southbridge page](/service-areas/southbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding work in photos",
+  "text": "Our siding photos come from Lynnfield, about 60 miles northeast: a two-story addition and exterior remodel finished in white siding next to black windows, with the second floor wrapped before cladding. It is a single-family house, so it shows wrap and trim detail, not a multi-unit job."
+ },
+ "faqs": [
+  {
+   "q": "Can tenants stay in the building during re-siding?",
+   "a": "Yes. The work is outside, so what needs planning is access to entrances, parking around the dumpster and the hours of noise."
+  },
+  {
+   "q": "Should old siding be covered over or removed?",
+   "a": "Removal lets the sheathing and flashing be checked and repaired; covering hides whatever is wrong. If the old layer looks sound, ask for both prices."
+  },
+  {
+   "q": "Is a permit needed for new siding in Southbridge?",
+   "a": "Yes. Massachusetts requires a building permit for re-siding, filed with the town's building department before work begins."
+  }
+ ],
+ "sources": "ACS 2020-24, table B25024; Massachusetts permit table for re-siding; lead rules, 454 CMR 22.00.",
+ "derived": {
+  "2988": "1163+1825"
+ }
+}

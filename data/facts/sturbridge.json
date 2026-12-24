@@ -274,6 +274,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-23",
+  "permitOffice": "Sturbridge Building Department and Zoning Enforcement Office, Center Office Building, 301 Main Street, 2nd floor, Sturbridge, MA 01566 (Town Hall is at 308 Main Street). The Building Inspector also serves as Zoning Enforcement Officer and can deny a building permit for noncompliance with the state building code or the zoning bylaw. The town posts paper application forms, including a Building Short Form for non-structural work and separate plumbing and mechanical applications, and runs an online permitting system where applicants can track review and read staff comments.",
+  "permitSource": "https://www.sturbridge.gov/inspectional-services ; https://www.sturbridge.gov/node/121821 ; https://www.sturbridge.gov/sites/g/files/vyhlif12111/f/pages/sturbridge_job_description_2019-_building_inspector-zeo_2017.pdf (town site refused automated reading (403) on 2026-12-23; read through the search-engine copy)",
+  "historicDistrictRule": "Sturbridge Common Historic District is a National Register listing; the MHC data list no local historic district (M.G.L. c.40C) in Sturbridge, so the listing alone brings no local design review.",
+  "notConfirmed": "Office hours, phone extension, the inspector name, whether building permits (not only planning filings) go through the online system, fee schedule, demolition delay bylaw, local wetland bylaw beyond the state rule, which streets have town sewer."
+ },
  "_allowedNumbers": [
   "0",
   "2",
@@ -317,7 +324,10 @@
   "162",
   "175",
   "182",
+  "301",
+  "308",
   "337",
+  "403",
   "459",
   "515",
   "588",
@@ -325,17 +335,23 @@
   "1755",
   "1982",
   "1991",
+  "2017",
+  "2019",
   "2020",
   "2024",
+  "2026",
   "2404",
   "3457",
   "4072",
   "4405",
+  "01566",
+  "12111",
   "25003",
   "25024",
   "25034",
   "25035",
   "25040",
+  "121821",
   "425800"
  ]
 }

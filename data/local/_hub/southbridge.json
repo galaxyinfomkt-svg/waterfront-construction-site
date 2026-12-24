@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "southbridge",
+ "meta": "Home improvement in Southbridge, MA, 26 miles southwest of our Northborough office: old multi-family housing, mill-era districts, permits, free estimate.",
+ "answer": "Waterfront Construction takes siding, window, door, deck, painting, kitchen, bath, addition and remodeling work in Southbridge, about 26 miles southwest of our Northborough office. The town's housing is old and largely multi-family, and each service page linked below explains what that changes on the job. Every estimate we give is free, itemized and written.",
+ "sections": [
+  {
+   "heading": "What the housing record shows",
+   "paragraphs": [
+    "The Census counts 7,599 homes in Southbridge. The typical one dates from 1956, a third went up before 1940, and three of every four predate 1980. Only 38% are single-family houses, while 39% sit in buildings of two to four units and another 1,568 are in buildings of five or more. Renters occupy 57% of homes and owners 43%. Owners put the median value at $294,800.",
+    "That mix settles several questions before anyone talks about materials. Who signs the contract when a building has several owners or a landlord? Do tenants stay home while work goes on, and which doors, porches and parking spaces must stay open for them? And because so much of the housing is older than 1978, the state's lead-safe work rules will cover a large share of the painted surfaces any crew touches.",
+    "Older buildings also hide more. Plaster walls, past alterations, porches enclosed decades ago and shared drain stacks can all turn up once something is opened, so a careful estimate here lists allowances for what cannot be seen and explains how each one would be priced."
+   ]
+  },
+  {
+   "heading": "A mill town on the historic inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 362 Southbridge buildings on its inventory. Eleven are dated before 1800, the oldest to 1730, and 222 to the 1800s. The styles recorded most often are Greek Revival and Colonial Revival, followed by Victorian Eclectic, Italianate and Queen Anne.",
+    "Twelve National Register districts carry names that trace the town's industry, among them the American Optical Company district, Central Mills and the Twinehurst American Optical Company Neighborhood, alongside residential groups such as Glover Street, Maple Street, Windsor Court and Upper Chapin Street. The state's data shows no local historic district, the kind created by town vote with a commission that reviews exterior changes. For an inventoried building it still makes sense to ask the town whether any local review applies before ordering materials."
+   ]
+  },
+  {
+   "heading": "Weather, permits and where to start",
+   "paragraphs": [
+    "NOAA's 1991-2020 averages for the town centre, roughly 497 feet above sea level, show about 50 inches of precipitation a year and 32 days that never climb above freezing. Those figures shape how decks are founded, how door sills are flashed and when exterior paint can go on.",
+    "Re-siding, replacement windows, attached decks, additions and wall changes all need a building permit under Massachusetts rules, filed with the town's building department; plumbing, gas and electrical permits come from the licensed trades doing that work. Our state home improvement contractor registration is #196540.",
+    "Each kind of job has its own Southbridge page: [siding](/services/siding/southbridge), [windows](/services/window-replacement/southbridge), [doors](/services/door-installation/southbridge), [decks](/services/decks/southbridge), [exterior painting](/services/exterior-painting/southbridge), [kitchens](/services/kitchen-remodeling/southbridge), [bathrooms](/services/bathroom-remodeling/southbridge), [additions](/services/home-additions/southbridge), [remodeling](/services/home-remodeling/southbridge) and [interior painting](/services/interior-painting/southbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our nearest documented work",
+  "text": "No Southbridge project is published on our site yet. The closest documented one is a kitchen remodel in Mansfield, about 42 miles east, with white shaker cabinets, a dark veined waterfall island and glass pendants. It shows our finish work; it says nothing about Southbridge houses in particular."
+ },
+ "faqs": [
+  {
+   "q": "How far is Southbridge from your office?",
+   "a": "About 26 miles in a straight line, heading southwest from Northborough to the centre of Southbridge."
+  },
+  {
+   "q": "Which neighbouring towns do you also cover?",
+   "a": "Sturbridge, 3 miles northwest; Fiskdale and Charlton, each about 5; Dudley at 6; and Webster, Oxford, Brookfield and East Brookfield, between 8 and 11 miles away."
+  },
+  {
+   "q": "Can you work on a building where tenants live?",
+   "a": "Yes. Say at the estimate which units are occupied, so entry access, working hours and any lead-safe setup are written into the plan before the start date."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25034, B25035, B25077); MHC MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; USGS elevation.",
+ "derived": {
+  "43": "100-57"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "service": "exterior-painting",
+ "town": "southbridge",
+ "meta": "Exterior painting in Southbridge, MA: prep for Greek Revival and Victorian trim, lead-safe rules on pre-1978 paint, cold-weather limits. Free estimate.",
+ "answer": "Southbridge has 362 buildings on the state's historic inventory, most of them from the 1800s, and plenty of other houses in town carry clapboards and trim with generations of coats on them. When Waterfront Construction paints exterior wood, trim and porches here, the scraping and priming matter more than the topcoat. Coatings and steps are described under [exterior painting](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old trim, many layers",
+   "paragraphs": [
+    "Greek Revival is the style the Massachusetts Historical Commission records most in Southbridge, with 67 buildings, followed by Colonial Revival at 59 and Victorian Eclectic at 43; Italianate and Queen Anne come next. Their pilasters, cornice returns, scroll brackets and lathe-turned columns each hold layer on layer of old coatings and a seam where rain can creep in.",
+    "Most of the job is preparation. Scrape back to paint that holds firmly and feather the edges, cut out rotted sections and patch them with wood of the same profile, prime bare wood the same day it is exposed, and caulk only joints that are meant to be closed. The lap under each clapboard should stay open so the wall can drain."
+   ]
+  },
+  {
+   "heading": "Lead and the weather window",
+   "paragraphs": [
+    "Paint older than 1978 should be handled as lead-bearing until tested. Once a paid crew loosens over 20 square feet of it outside, the state's lead-safe regulations dictate how scraping and sanding are done, what covers the ground and how the cleanup is checked. The estimate should state whether the job crosses that line.",
+    "NOAA averages show 32 days a year in Southbridge that never get above freezing, and frost on many more nights in spring and fall. Every exterior coating lists a minimum air and surface temperature on its label; ask which product is planned and what its limits are, because a coat put on during a cold afternoon can fail to cure overnight."
+   ]
+  },
+  {
+   "heading": "Colour and the historic districts",
+   "paragraphs": [
+    "Southbridge has twelve National Register districts, among them Centre Village and the High and School Streets district, but the state's data lists no local historic district here. A commission review of colour can only happen inside a local district, so on these streets the colour stays the owner's decision. No building permit is involved in repainting; see the [Southbridge overview](/service-areas/southbridge) for the rest of the town picture."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does a colour change need approval in a Southbridge historic district?",
+   "a": "The state data shows only National Register districts here, not local ones, and Register listing alone does not bring a colour review."
+  },
+  {
+   "q": "Is there a way to find out about lead before scraping?",
+   "a": "Yes, a lead inspection. With no result in hand, coatings from before 1978 should be treated as containing it."
+  },
+  {
+   "q": "Is late fall too cold for exterior paint?",
+   "a": "It depends on the product. Check the minimum temperature on its label against the overnight forecast as well as the working hours."
+  }
+ ],
+ "sources": "Historical Commission inventory (MACRIS); NOAA climate normals; 454 CMR 22.00; 780 CMR."
+}

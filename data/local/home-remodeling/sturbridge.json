@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "sturbridge",
+ "meta": "Home remodeling in Sturbridge, MA: bearing walls, beams, basement rooms, and condo rules for the 515 homes in larger buildings, plus the permits.",
+ "answer": "Changing the layout of a Sturbridge home means knowing which walls carry weight, what lies beneath the floors and who has to sign off. The town also counts 515 homes in complexes of five units or more, where an interior remodel answers to a condominium association on top of the building code. Waterfront Construction scopes remodels in town wall by wall; the overall process is on the [remodeling service page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls and structure",
+   "paragraphs": [
+    "Before a wall comes out, find out what it holds up. A wall running across the floor joists above it, a wall under a post or a point load, or one with a doubled top plate and studs bunched at its ends is often bearing. Removing it calls for a beam sized to the span, posts carried down to solid bearing, and sometimes a new footing in the basement. Massachusetts treats moving or removing walls as permit work under the building code.",
+    "In houses framed with roof trusses that span the full width, a first-floor partition may carry less than it appears to. In older houses a center wall often supports the second floor. Ask the estimate to state what was checked, who sized the beam, and whether it will hang below the ceiling or sit flush within it."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Finishing a basement starts with water. Look for white mineral deposits on the foundation, a musty smell or a sump pump that cycles often, and fix grading and gutters before a single stud goes up. Rigid foam goes against the concrete, not fiberglass batts pressed to a damp wall.",
+    "Any basement room meant for sleeping must have a way out in a fire under the residential code (IRC R310), so plan on saw-cutting the concrete for an egress window with a well dug outside. Each new or relocated pipe, gas line and circuit gets its own permit, pulled by the licensed trade doing it."
+   ]
+  },
+  {
+   "heading": "Condos and larger buildings",
+   "paragraphs": [
+    "In a condominium, the master deed and bylaws decide what an owner may change: pipes shared with neighbors, hard flooring that carries sound downstairs, and any wall that is a common element. Read them and get written approval before the plan is final, and plan for rules on work hours, hallway protection and debris removal. The permit office and its filing route are on our [Sturbridge page](/service-areas/sturbridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we stay at home while the work goes on?",
+   "a": "Often, if the work is split into zones behind plastic dust barriers and a working bath and kitchen stay available. A whole-floor remodel goes more smoothly with the house empty."
+  },
+  {
+   "q": "Can the kitchen be opened to the living room?",
+   "a": "Almost always, with a beam. The real questions are how deep the beam can be, whether it can hide in the ceiling, and what pipes or ducts run through the wall today."
+  },
+  {
+   "q": "Does finishing a basement need a permit?",
+   "a": "Yes. Framing new rooms and adding wiring both need permits, and the plans should show the escape opening for any room meant for sleeping."
+  }
+ ],
+ "sources": "Census ACS 2020-24, units in structure; IRC R310; MA trade permit rules.",
+ "derived": {}
+}

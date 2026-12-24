@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "templeton",
+ "meta": "Home remodeling in Templeton, MA: opening walls in older houses, two- to four-family buildings, basement rooms and the permits a layout change brings.",
+ "answer": "A layout change in Templeton is often a change to an old frame, and sometimes to a building that holds more than one household. Opening walls, moving a stair or finishing a basement each starts with the structure. What a whole-house remodel covers is on our [home remodeling page](/services/home-remodeling), and the [Templeton page](/service-areas/templeton) says where the town handles permits.",
+ "sections": [
+  {
+   "heading": "Buildings with more than one home",
+   "paragraphs": [
+    "The Census counts 236 Templeton homes in two-family buildings and 105 in buildings of three or four units, about 10% of the town's housing, plus 177 homes in larger buildings. Remodeling inside one of those is different from a single-family job. Walls between units are often fire separations; a change near them has to keep that rating. Shared basements, stairs and utilities mean the other owner or tenant is affected by noise, shutoffs and access, so the schedule should be agreed with them.",
+    "A remodel is also the moment to confirm that each unit's circuits and pipes serve only that unit, since crossed runs can turn up in buildings altered over many years."
+   ]
+  },
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Houses built before open plans divided the floor into separate rooms. Before a wall comes down, someone has to trace what it carries: floor joists landing on it, a post above it, or a chimney beside it. A bearing wall can be removed, but its load has to go into a beam sized for the span and down through posts to footings in the basement. Ask whether the plan carries the load all the way to footings, since a beam alone solves only half of it.",
+    "Moved walls bring a building permit. Pipes, gas lines and wiring that move along with them are filed separately by the licensed plumber, gas fitter or electrician."
+   ]
+  },
+  {
+   "heading": "Basements and lower floors",
+   "paragraphs": [
+    "Turning an old cellar into living space is a water problem first: fieldstone or block that looks dry in August can weep in April. Regrade the soil away from the house, fix the gutters and settle on a drainage plan before any stud goes up. Against masonry, use rigid foam or another insulation that shrugs off damp; batts pressed to stone turn into a sponge.",
+    "Any sleeping room down there needs a way out to open air sized under the code, so a saw usually goes through the foundation wall for a larger window with a dug-out well outside it. Treat that as structure: it belongs on the drawings from day one, together with the finished headroom.",
+    "Census figures also list 79 mobile homes in Templeton. Remodeling inside one follows its own manufactured-housing rules, which should be checked before plans are drawn."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at the joists in the basement or attic: if they end or splice on top of the wall, it carries load. Have a builder or engineer confirm it before cutting."
+  },
+  {
+   "q": "Will we have to move out?",
+   "a": "Not always. Phasing the job so one bath and the kitchen keep working, with plastic dust barriers between zones, lets many families stay put."
+  },
+  {
+   "q": "Do I need permission from the other unit's owner?",
+   "a": "Where the building is a condo, its bylaws may call for association consent before structural or party-wall work, so read them before asking for quotes."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310.",
+ "derived": {}
+}

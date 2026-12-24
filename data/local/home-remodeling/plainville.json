@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "plainville",
+ "meta": "Remodeling a Plainville, MA home: removing walls, finishing a basement with an egress window, condo units in large buildings, and permits by trade.",
+ "answer": "Waterfront Construction takes on layout changes in Plainville homes: opening a wall between kitchen and living room, finishing a basement, reworking a condominium unit. Each starts with what the wall or floor is carrying. How a whole-house remodel is planned and sequenced is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Is the wall holding anything up?",
+   "paragraphs": [
+    "Before a wall comes down, someone has to find out which way the joists above it run and whether anything rests on it from the floors or roof. A wall under the ridge, or one that lines up with a beam or column in the basement, is usually bearing. Removing it means a new beam, sized by an engineer or from span tables, carried down to the foundation on posts that sit on proper footings, never on the basement slab alone.",
+    "A flush beam hidden in the ceiling looks cleaner but takes more work than a dropped beam below it; ask for both prices. Walls also carry things besides load: a plumbing vent, a heating duct or a circuit that feeds the next room. The estimate should say how each will be rerouted.",
+    "Plainville added 13% of its homes in the 1980s and 12% in the 1990s. Houses from those years commonly have engineered lumber or roof trusses, which handle point loads differently from sawn joists, another reason to have the framing checked before demolition."
+   ]
+  },
+  {
+   "heading": "Condos in larger buildings",
+   "paragraphs": [
+    "The Census counts 824 Plainville homes in buildings of five or more units, most of them apartments and condominiums. Inside one of those, the unit owner controls the interior finishes, but walls between units, the structure, plumbing stacks and fire separations usually belong to the association. Read the master deed and the rules before planning, and be ready for the board to ask for the contractor's registration, a work schedule and limits on noise hours and elevator or hallway use.",
+    "Floors in a stacked building often need sound-deadening underlayment, and some associations require it in writing. Moving a kitchen or bathroom away from the shared stack is rarely possible."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Turning a basement into a bedroom needs an emergency escape opening under IRC R310, usually an egress window with a well dug outside, or a door to grade. Moisture comes first: check for efflorescence, a damp smell and water marks before framing, and use rigid foam against the concrete rather than fiberglass. Wall changes need a building permit, and new plumbing, gas and wiring each need a permit from the matching licensed trade. Our [Plainville page](/service-areas/plainville) has the town's housing record."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Check the joist direction in the basement and attic, and whether a beam or column sits under the wall. When in doubt, an engineer's visit costs far less than a sagging ceiling."
+  },
+  {
+   "q": "Can I remodel my condo without the association?",
+   "a": "Finishes inside the unit usually yes, but anything touching structure, shared pipes or fire walls needs the association's written approval."
+  },
+  {
+   "q": "Does a finished basement need a permit?",
+   "a": "Yes when it adds walls, wiring or plumbing, and a bedroom down there must have a code-sized escape opening."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); IRC R310; 780 CMR."
+}

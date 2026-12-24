@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "brookline",
+ "meta": "Remodeling homes in Brookline, MA: 14,668 units in large buildings, condo alteration rules, walls in prewar houses, basements under 49 inches of rain.",
+ "answer": "Remodeling in Brookline often happens inside a condominium or a multi-unit building, where the board and the walls shared with neighbors set limits before the design does. Waterfront Construction takes on layout changes in Brookline homes. What a remodel involves is on the [home remodeling page](/services/home-remodeling); the [Brookline page](/service-areas/brookline) covers the town in general.",
+ "sections": [
+  {
+   "heading": "Working inside a multi-unit building",
+   "paragraphs": [
+    "The Census places 14,668 Brookline homes in buildings of five or more units, just over half the housing. A remodel in one of those units starts with the condominium documents. Most associations require an alteration application with drawings, the contractor's certificates and sometimes a deposit, and they limit work to set hours. Interior walls inside a unit are usually the owner's, while structural walls, floor slabs and risers belong to the association.",
+    "Older concrete or masonry buildings bring their own surprises: plaster on block that cannot take a screw anywhere, slabs with conduit buried in them, and fire separations between units that must stay intact. Cutting into a demising wall or floor without a plan for restoring its fire rating is a common and expensive mistake."
+   ]
+  },
+  {
+   "heading": "Opening up a prewar house",
+   "paragraphs": [
+    "In a two-family or single house, taking down a wall between the parlor and dining room is the change most often asked for. Before the design depends on it, find out whether the wall carries the floor above; in a balloon-framed house the load path is not always where it seems. A beam may need posts down to new footings in the basement.",
+    "Where a two-family is being combined into one home, or a single house is split, the job touches zoning, the fire separation between units and the building's egress stairs. Ask early which approvals that triggers."
+   ]
+  },
+  {
+   "heading": "Basements and water",
+   "paragraphs": [
+    "Brookline averages about 49 inches of precipitation a year, by NOAA normals. A basement that will become living space should go through a full season dry before finishing, with gutters, downspouts and grading fixed first. Foundation walls of fieldstone or early concrete need moisture control on the inside face, and wall framing should stand off the masonry.",
+    "A new basement bedroom must have an emergency escape opening under IRC R310, sized for a person to climb out, with a window well if it sits below grade. Layout and wall changes need a building permit; new or moved plumbing, gas and wiring need permits from licensed trades."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does the board have to approve new flooring?",
+   "a": "Often. Many buildings require a sound-control underlayment under hard flooring above another unit. Check the rules before choosing the floor."
+  },
+  {
+   "q": "Can I add a bathroom to a condo unit?",
+   "a": "Only if it can reach a stack and vent, and the board agrees. The location of the risers usually decides."
+  },
+  {
+   "q": "Who checks a wall before it comes down?",
+   "a": "An engineer or the building official, depending on the scope. Get that answer before the design is final."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS normals 1991-2020; IRC R310; 780 CMR.",
+ "derived": {}
+}

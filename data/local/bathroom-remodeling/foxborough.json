@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "foxborough",
+ "meta": "Bathroom remodeling in Foxborough, MA: small pre-1960 baths, drain and vent changes, waterproofing behind tile and a fan that vents outside.",
+ "answer": "Waterfront Construction remodels bathrooms in Foxborough, from a retiled tub alcove to a gutted room with a walk-in shower and new drains. A bath lives or dies by what is under the tile, so this page is about the water, the air and the floor. Fixture and finish options are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Older baths, tight rooms",
+   "paragraphs": [
+    "Close to a third of Foxborough's housing, 31%, was built before 1960. Baths of that vintage tend to be small, with an enameled iron tub, a wall-mounted basin and tile floated on a deep bed of mortar. The mud job is strong, yet it conceals the subfloor and joists beneath, and chipping it out is noisy, dusty and heavy to haul.",
+    "Floor framing under an old tub is worth a hard look once it is exposed. Joists cut deep to pass a drain, or rotten wood ringing the closet flange after a slow seep, need sistering or replacement before any new floor goes down. A bid should say whether that repair is included or priced separately."
+   ]
+  },
+  {
+   "heading": "Drains, vents and moving fixtures",
+   "paragraphs": [
+    "Keeping the toilet, tub and vanity where they are keeps the job mostly to finish trades. Relocating one means fresh drain piping and often a new vent tie-in, filed and installed by a plumber licensed in the state. Turning a tub alcove into a zero-threshold shower usually means lowering the floor between joists or building up the rest of the room, so the drain location and the floor structure decide whether it is possible at all.",
+    "In older houses, the drain stack itself may be cast iron with galvanized branches. If the walls are open anyway, ask the plumber to look at the condition of those pipes and price a replacement section as an option."
+   ]
+  },
+  {
+   "heading": "Waterproofing and air",
+   "paragraphs": [
+    "Tile and grout are not waterproof. Behind a shower they need a continuous membrane, either a sheet product or a liquid applied to manufacturer thickness, carried over the pan and lapped into the drain. Ask which system the bid uses and whether the installer flood-tests the pan before tile.",
+    "The exhaust fan has to discharge outdoors, not into the attic, and every receptacle in the room needs GFCI protection. Plan the fan's duct path early; in a two-story colonial it often runs through the attic to a roof or gable hood. Moving walls to enlarge the room needs a building permit, filed as shown on our [Foxborough page](/service-areas/foxborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Our bathroom record collects photos from several Massachusetts remodels, with the town of each not published: tiled walk-in showers, two neo-angle glass enclosures and a tub-shower with a hinged panel. None is documented as being in Foxborough."
+ },
+ "faqs": [
+  {
+   "q": "Should the old iron tub stay?",
+   "a": "If its enamel is intact, it can be refinished and the walls redone around it. Getting one out of an upstairs bath usually means smashing it with a sledge where it sits."
+  },
+  {
+   "q": "Will a frameless glass door fit a small bath?",
+   "a": "A fixed panel or a door that swings out clear of the toilet usually fits. Measure the swing against the vanity and toilet before ordering."
+  },
+  {
+   "q": "Is heated floor worth it?",
+   "a": "In a cold tile room it is a comfort upgrade. It needs its own circuit, so decide before the electrician roughs in."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing and electrical rules summarized on our service page.",
+ "derived": {}
+}

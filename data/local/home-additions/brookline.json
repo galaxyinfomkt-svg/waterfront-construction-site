@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "brookline",
+ "meta": "Home additions in Brookline, MA: tight setbacks, the specialized energy code since 2023, 30 psf roof snow, the ADU rule and matching a prewar house.",
+ "answer": "An addition in Brookline has to fit on a small lot, meet the specialized energy code the town adopted in 2023, and look as if it belongs to a house that is often close to a hundred years old. Waterfront Construction builds additions in Brookline from Northborough. The general sequence of an addition is on the [home additions page](/services/home-additions), and districts and paperwork are on the [Brookline page](/service-areas/brookline).",
+ "sections": [
+  {
+   "heading": "Zoning comes before design",
+   "paragraphs": [
+    "Brookline lots can be compact, and setbacks, height and floor-area limits often decide the size of an addition before anyone sketches a room. Start with a certified plot plan and a zoning review of the parcel; that shows whether the project can be built by right or needs relief, which adds a public hearing to the schedule.",
+    "Since February 2, 2025, Massachusetts lets one accessory dwelling unit of up to 900 square feet, or half the main house if that is smaller, be built by right in single-family zones. An ADU is still subject to the building code and to local site rules, so confirm how the town applies it to your lot. If the house is on town sewer, the Title 5 septic review for added bedrooms does not arise; confirm the connection before assuming so."
+   ]
+  },
+  {
+   "heading": "Energy code and structure",
+   "paragraphs": [
+    "Brookline adopted the stretch energy code in 2011 and moved to the specialized opt-in code effective July 1, 2023, according to the state Department of Energy Resources list. Ask the designer which compliance path under that code the plans follow for an addition, since the answer sets insulation levels, air sealing and any blower-door test. With 26% of homes already heated by electricity, a heat pump sized for the new rooms is often simpler than extending an old boiler loop.",
+    "Structurally, the code sets a flat-roof snow load of 30 psf here and a design wind of 120 mph. A low-slope roof on an addition tucked against a taller house also collects drifting snow, which the framing plan should account for. Hold-downs and sheathing nailing should be on the drawings, not left to the field."
+   ]
+  },
+  {
+   "heading": "Matching the old house",
+   "paragraphs": [
+    "A Colonial Revival or Queen Anne house sets the rules: eave depth, roof pitch, window proportions, siding exposure and the height of the water table board. An addition that copies those reads as part of the house; one that ignores them looks bolted on. In a local historic district, the commission will review those details before a building permit is issued.",
+    "Tie-in work is where cost hides. Opening the old wall can reveal balloon framing that needs fire blocking, and floors rarely line up with new joists. Ask how the floor transition will be handled."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Addition work close to Brookline",
+  "text": "About 7 miles southwest in Needham, a covered porch was added across the front of a two-story colonial. The photos follow the excavation beside the house, the new concrete foundation, the post and roof framing and the house wrap on the wall behind. It shows foundation and framing tied into an older house; it does not show a full conditioned addition, a zoning hearing or historic review."
+ },
+ "faqs": [
+  {
+   "q": "Can I build up instead of out?",
+   "a": "Often, where height limits allow. A second-story addition needs the existing walls and foundation checked for the new load first."
+  },
+  {
+   "q": "Does an addition change my property taxes?",
+   "a": "Usually the assessed value rises. The assessor's office can explain how it is calculated."
+  },
+  {
+   "q": "Can the family live in the house during the work?",
+   "a": "In many cases, yes, until the tie-in opens the old wall. Plan for dust and a period without that room."
+  }
+ ],
+ "sources": "Mass. DOER energy code adoption list; 780 CMR Table 301.2(2); Census ACS 2020-24 (B25040); 310 CMR 15.000; ADU law effective 2025.",
+ "derived": {}
+}

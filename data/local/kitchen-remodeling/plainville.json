@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "plainville",
+ "meta": "Kitchen remodeling in Plainville, MA: older wiring and plumbing in pre-1960 houses, gas or electric cooking, which trades need permits, and a nearby job.",
+ "answer": "Waterfront Construction remodels kitchens in Plainville, and our nearest documented kitchen is in Mansfield, about 6 miles east. A quarter of the town's houses were built before 1960, and in those the wiring and plumbing behind the cabinets usually set the scope more than the cabinet choice does. Layout options and the order of the work are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening the walls of an older kitchen",
+   "paragraphs": [
+    "Census figures date 25% of Plainville homes to before 1960: 13% before 1940, 2% from the 1940s and 10% from the 1950s. A kitchen in a house like that may have been redone before, sometimes right over the top of the first one, so a new floor may sit on two older ones and the soffits above the cabinets may hide ductwork, a plumbing vent or nothing at all.",
+    "Once the cabinets come out, look for ungrounded two-wire circuits, a single circuit feeding the whole counter, galvanized steel supply pipe and cast-iron drain lines. A modern kitchen expects at least two dedicated small-appliance circuits on the counters, GFCI protection near the sink and separate runs for the dishwasher, disposal and microwave. If the house still has older wiring, the electrical work can grow beyond the room, and a panel with no spare space may need replacing. The estimate should say what happens if the walls show either, with a per-circuit or per-fixture price written in."
+   ]
+  },
+  {
+   "heading": "Gas, electric and the hood",
+   "paragraphs": [
+    "Piped gas reaches 956 Plainville homes, 23% of those occupied. Where there is no gas line, the cooking choice is propane from a tank, electric coil or glass, or induction, which needs its own heavy-duty circuit and cookware that a magnet sticks to. Moving a gas range or adding a line is work for a gas fitter holding a Massachusetts license, with its own permit.",
+    "A range hood should vent outdoors through a smooth metal duct, not into the cabinet above or a soffit. Big hoods move enough air that a tight newer house may need a makeup air supply, and the layout of the exterior wall decides where the duct can exit."
+   ]
+  },
+  {
+   "heading": "Which permits a kitchen needs",
+   "paragraphs": [
+    "Swapping cabinets, counters and finishes in place needs no building permit in Massachusetts. Removing or moving a wall does, and new sink locations, gas lines and circuits each need a permit pulled by the matching licensed trade. A kitchen job on a pre-1978 house that cuts into painted walls also falls under the lead-safe rules. The [Plainville page](/service-areas/plainville) has more on the town's housing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen 6 miles away",
+  "text": "The Mansfield kitchen, about 6 miles east of Plainville, has white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash. The photos show the finished room; they do not show the walls opened up, the wiring or the plumbing."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my kitchen layout and just replace the cabinets?",
+   "a": "Yes, and that avoids most permits. It is still worth checking the circuits along the counters while the cabinets are off the wall."
+  },
+  {
+   "q": "Is induction possible without gas in the house?",
+   "a": "Yes. It runs on electricity alone and needs a dedicated circuit sized by the electrician for the cooktop."
+  },
+  {
+   "q": "What if the old floor is several layers deep?",
+   "a": "Removing them down to the subfloor keeps the new floor level with the rooms next to it and lets the dishwasher slide out under the counter."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 780 CMR; 454 CMR 22.00."
+}

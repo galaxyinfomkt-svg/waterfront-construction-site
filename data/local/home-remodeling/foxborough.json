@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "foxborough",
+ "meta": "Whole-house remodeling in Foxborough, MA: removing walls, finishing basements with legal egress, and work in two- to four-family buildings.",
+ "answer": "When a Foxborough owner wants the floor plan itself to change, with partitions removed, two small rooms turned into one or a cellar made livable, Waterfront Construction plans and carries out the work. Structure and the order of trades matter more on these jobs than the finishes do. Our overall method is described on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "Before any partition comes down, someone has to establish what it holds up. A wall running across the ceiling joists near the middle of the house is often bearing; one running parallel to them usually is not, but a second floor, a point load from a roof or an old repair can change that. Look in the attic and the basement, where the framing shows, and have an engineer size the beam when the wall is bearing.",
+    "Opening the wall then exposes whatever runs through it: a heating duct, a drain, the wire feeding the next room. Each needs a new route, and moving plumbing, gas or wiring brings in a licensed trade with its own permit. In Foxborough the rough plumbing and electrical inspections come before the building inspection, so the beam goes in, the trades rough, inspectors visit, and only then do the walls close."
+   ]
+  },
+  {
+   "heading": "Two-, three- and four-family buildings",
+   "paragraphs": [
+    "About 11% of local homes share a structure with one to three neighbors, 267 of them in two-family houses and 556 in buildings of three or four units. Remodeling one unit in a building like that is a different job from working on a single house.",
+    "Walls and floors between units often have fire-separation requirements, and a remodel that opens them has to restore the rating. Shared plumbing stacks and heating systems may serve more than one unit, so shutoffs need notice to the neighbors. Where the building is a condo, the master deed and bylaws define which walls and pipes are the owner's and which are shared, and the trustees may have to sign off before work begins. Ask for that review in writing before drawings are final."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A basement already has walls, a floor and a roof over it, which makes it the obvious place to look for more room. Start with water: look for efflorescence on the foundation, stains at the floor joint and a sump that runs in spring. Interior drainage, a vapor-tolerant wall assembly and a dehumidifier come before drywall.",
+    "Put a bedroom below grade and code requires a way out in a fire: an egress window and well, or an exterior door, meeting IRC R310. Most of the time that means sawing an opening in the concrete wall, which is structural work and is permitted as such. Filing information is on our [Foxborough page](/service-areas/foxborough)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing work on video",
+  "text": "Our closest record of structural framing is a set of winter site videos from Lynnfield, 34 miles north of Foxborough: new walls in green ZIP System sheathing over a gray-sided first floor, with the roof framing going on. It is an addition, not an interior remodel, but it shows how we document framing in progress."
+ },
+ "faqs": [
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often, if the work is phased and the kitchen or one bathroom stays usable. Ask for a dust-control plan and a phase schedule in writing."
+  },
+  {
+   "q": "Does a bearing wall always need a beam below the ceiling?",
+   "a": "No. A flush beam set into the ceiling plane is possible in many cases, but it takes more work and sometimes a larger section. The engineer decides."
+  },
+  {
+   "q": "Do I need an egress window for a basement office?",
+   "a": "A room used only as an office or playroom does not trigger the bedroom rule, but marketing it later as a bedroom without egress is a problem."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310 as adopted in 780 CMR; Foxborough Inspections Dept., read 2026-12-23.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "brookline",
+ "meta": "Door installation in Brookline, MA: rowhouse entries close to the sidewalk, rated corridor doors in condo buildings, thresholds through 25 icy days a year.",
+ "answer": "A new door in Brookline is often a street entry on an attached house, a rear door off a two-family porch, or a unit door opening onto a shared hall, and each one changes the sill, swing and paperwork. Waterfront Construction installs entry and patio doors in Brookline. Door styles and hardware are covered on the [door installation page](/services/door-installation); town background is on the [Brookline page](/service-areas/brookline).",
+ "sections": [
+  {
+   "heading": "Attached houses and shared walls",
+   "paragraphs": [
+    "The Census lists 1,505 Brookline homes as single-family attached: rowhouses and townhouses with a party wall on one or both sides. Their front doors usually sit a step or two above the sidewalk with little overhang, so rain runs straight down the face of the door and onto the sill. The opening is also boxed in by masonry or by a neighbor's framing, which leaves no room to widen it without structural work.",
+    "On these entries the rough opening rarely comes out square after a century of settling. Ask how the frame will be shimmed and anchored, and whether the new unit is a prehung door or a slab hung in the existing jamb. A prehung unit with a composite sill seals better; a slab keeps the old casing and is the usual route where the original trim is worth saving."
+   ]
+  },
+  {
+   "heading": "Sill, swing and the weather side",
+   "paragraphs": [
+    "On average about 25 days a year never climb above freezing in Brookline, according to NOAA normals. On those days meltwater freezes on a stoop and a door that swings out over it will jam on the ice. An entry door that swings in puts the weatherstrip and the sweep under constant pressure from the wind side. A sloped sill pan under the threshold, sealed back dams at the jambs, and a sill set slightly proud of the finished floor keep water out of the subfloor.",
+    "Threshold height matters inside too. Where an old oak floor has been sanded several times, a stock threshold may sit high enough to trip over; the estimate should say whether the sill will be lowered, ramped or matched with a custom saddle.",
+    "Patio and back-porch doors on two-families face a different problem: the porch deck often slopes toward the house. Check the porch pitch before ordering a sliding or hinged patio unit."
+   ]
+  },
+  {
+   "heading": "Hallway doors and the permit question",
+   "paragraphs": [
+    "In buildings with several units, the door between a unit and a common corridor is commonly a fire-rated assembly with a closer, and the replacement must carry the same rating and label. Ask the condominium board what the building requires before choosing a style.",
+    "Whether a straight exterior door swap needs a building permit is up to the local building official; the state table says only maybe, so ask the town before work starts. On a house painted before 1978, the lead-safe rule applies to door work only above the state's square-footage thresholds."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our photos",
+  "text": "The door work in our records is part of an exterior remodel in Lynnfield, about 15 miles north: a two-story addition and a new front porch, with the walls rewrapped around new openings. It shows doors framed into new and rewrapped walls; it does not show a rowhouse entry, a rated corridor door or a slab hung in an old jamb."
+ },
+ "faqs": [
+  {
+   "q": "Can a storm door go on a rowhouse entry?",
+   "a": "Yes, but on a south or west face a full-glass storm door can trap heat against the main door and its finish. A vented model avoids most of that."
+  },
+  {
+   "q": "Steel, fiberglass or wood?",
+   "a": "Fiberglass resists denting and moisture on an exposed stoop; wood suits a historic entry; steel is a budget choice that shows dents. Under a deep porch, wood holds up well."
+  },
+  {
+   "q": "Do I need a new lockset?",
+   "a": "Old mortise locks seldom fit a new prehung door. Decide on hardware before ordering so the bores are cut to match."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS normals 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

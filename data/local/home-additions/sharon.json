@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "sharon",
+ "meta": "Home additions in Sharon, MA: zoning setbacks, sewer or septic, the 900 sq ft ADU rule and the specialized energy code since 2025.",
+ "answer": "Adding rooms to a Sharon house is work Waterfront Construction takes on from Northborough, 27 miles away. Any extra square footage in this town has to clear zoning, the lot's sewer or septic question, a snow load set by the state code and an energy code stricter than the base version. The general sequence, from survey to a closed-in shell, is laid out under [home additions](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning, septic and an accessory unit",
+   "paragraphs": [
+    "Start with the plot plan. Distances to each property line, lot coverage and height limits come from Sharon's zoning bylaw, and an addition that crowds a line needs zoning relief, a variance or special permit, before a building permit can be issued. A certified plot plan showing the existing house and the proposed footprint answers most of the early questions.",
+    "If the house is on a septic system, any added bedroom brings a Board of Health review under Title 5, and the system has to be shown to handle the new count. A den with a closet can be read as a bedroom, so be clear about the room's use on the plans. On town sewer, a new connection or a larger line may need a street opening permit from the Engineering/GIS Division.",
+    "A state law in force from February 2, 2025 allows one accessory apartment per single-family lot without a special permit, capped at 900 square feet or half the main dwelling if that is less. A parent's suite above the garage qualifies, yet it still has to satisfy the building code, any septic review and the energy rules."
+   ]
+  },
+  {
+   "heading": "Insulation targets and roof loads",
+   "paragraphs": [
+    "Sharon took on the stretch code in July 2017 and then the specialized code on January 1, 2025. So a new wing in town gets designed for low air leakage, continuous insulation outside the framing or equal performance, and a heating and cooling plan that may not simply extend the old boiler. Put two questions to the designer: how the new rooms will be heated, and what the blower-door target is.",
+    "The roof must carry Sharon's 35 psf ground snow load, and where a new roof meets the old one, drifting snow adds more. Matching the old house means looking at its sill height, ceiling heights and roof pitch before framing starts, so floors line up and the rooflines read as one building."
+   ]
+  },
+  {
+   "heading": "Filing and the district question",
+   "paragraphs": [
+    "Every addition needs a building permit. Sharon's Building Division sees applicants by appointment, and in one of the town's local historic districts the Historic District Commission must issue its certificate first; details are on our [Sharon page](/service-areas/sharon)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition near Sharon",
+  "text": "About 11 miles north of Sharon, our Needham project added a covered porch across the front of a two-story colonial: excavation along the house, a new concrete foundation, and framing for posts and roof with house wrap behind. It shows foundation and framing stages for an open porch, not a heated room."
+ },
+ "faqs": [
+  {
+   "q": "Build out or build up?",
+   "a": "Going up keeps the yard and avoids new foundation work, but the existing walls and footings must carry the new floor. Going out is often simpler structurally and needs room within the setbacks."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For most additions a stamped structural drawing or engineer's letter is needed for beams and footings. A designer or architect can produce the full permit set."
+  },
+  {
+   "q": "Can my heating system serve the addition?",
+   "a": "Only if it has spare capacity and the run is reasonable. A ductless heat pump is a common separate option; the energy code calculation settles it."
+  }
+ ],
+ "sources": "DOER adoption list; 780 CMR, Table 301.2(2); Title 5, 310 CMR 15.000; Sharon Engineering/GIS page (search copy, 2026-12-24).",
+ "derived": {}
+}

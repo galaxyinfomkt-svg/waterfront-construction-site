@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "burlington",
+ "meta": "Remodeling in Burlington, MA: condo units in large buildings, bearing walls in single-family houses, basement bedrooms, and which permits each job needs.",
+ "answer": "A remodel in Burlington is about as likely to happen inside a condominium as in a detached house: 2,331 of the town's homes sit in buildings of five units or more. Waterfront Construction reworks layouts in both, from taking out walls to finishing basements, and the approvals differ sharply between them. The overall sequence of a remodel is explained in [our remodeling overview](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condo units and the shared building",
+   "paragraphs": [
+    "Census tables put 2,331 Burlington homes in buildings with five or more units, 256 in two-family buildings and 116 in buildings of three or four. In a condominium, the owner usually holds the space inside the finished wall surfaces, while studs, risers that serve neighbors, and the fire-rated assemblies between units are common property run by the trustees.",
+    "So before sketching a new kitchen wall or relocating a bath, read the master deed and the rules, then ask the manager in writing what the board needs to see: drawings, a schedule, a certificate of coverage from each trade, permitted working hours, elevator and parking arrangements. Some boards ask for plans even on work the town would wave through, and starting without their letter can stop a job midway."
+   ]
+  },
+  {
+   "heading": "Bearing walls in a single-family house",
+   "paragraphs": [
+    "Taking out a wall requires a building permit. When floor joists from the story above land on it, a beam replaces it, sized by an engineer or a designer, and the load travels down through posts to footings in the basement, never onto a thin slab.",
+    "New or relocated plumbing, gas piping and wiring each carry a separate permit pulled by the licensed trade doing the work. A proposal worth signing lists every trade and every permit on its own line, so it is plain who answers for each part when the inspector comes."
+   ]
+  },
+  {
+   "heading": "Turning a basement into rooms",
+   "paragraphs": [
+    "A finished basement depends on three things: dryness, headroom and a way out. Check the foundation walls for white mineral crust or tide lines after a wet spring before buying flooring, and measure clear height under ducts and the main beam, since that number decides whether a room is comfortable or merely legal.",
+    "A sleeping room below grade must have an emergency escape opening, in practice an egress window with a dug well and a ladder or steps outside. Moving the furnace, water heater or oil tank to make space adds trades and permits. Town office details are on the [Burlington page](/service-areas/burlington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need the association's approval to remodel my condo?",
+   "a": "For paint and flooring, often not; for anything that touches walls, risers or the floor between units, expect to need the board's written consent first."
+  },
+  {
+   "q": "Will a basement bathroom need a pump?",
+   "a": "When the fixtures sit lower than the sewer pipe leaving the house, an ejector pump lifts the waste up to it. The plumber confirms that depth before the layout is set."
+  },
+  {
+   "q": "What comes first in a whole-house remodel?",
+   "a": "Structure and systems: walls, beams, plumbing, wiring and heat. Finishes come last, once inspections let the walls be closed."
+  }
+ ],
+ "sources": "ACS 2020-2024, units-in-structure table B25024; IRC section R310."
+}

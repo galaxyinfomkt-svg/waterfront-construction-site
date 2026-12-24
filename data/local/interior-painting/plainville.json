@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "plainville",
+ "meta": "Interior painting in Plainville, MA: rental turnovers, rooms painted while people live in them, plaster and drywall prep, and the per-room lead threshold.",
+ "answer": "Inside Plainville homes, Waterfront Construction paints walls, ceilings and trim, including apartments between tenants and rooms that stay in use while the work goes on. Preparation and the house's age set the pace far more than the final coat. Paint types, sheen choices and the general process are on the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals and occupied rooms",
+   "paragraphs": [
+    "Tenants live in 30% of Plainville's homes according to the Census, so plenty of interior painting here runs on a landlord's calendar: in the gap between leases, or one room at a time while someone still lives there. For a turnover, settle the scope before the outgoing tenant leaves, listing which rooms, whether ceilings and closets count and where a patch ends and a skim coat begins, so the unit is ready for the next move-in.",
+    "In a lived-in home the crew moves one room at a time. Furniture is pushed to the middle and covered, floors get drop cloths taped at the edges, and each room should be back in use by the evening it is done. Paint labelled low-odor and low-VOC lets someone sleep in a bedroom that night. Ask how many rooms will be open at once and where brushes get washed, since the kitchen sink is the wrong place."
+   ]
+  },
+  {
+   "heading": "Old plaster, newer drywall and sheen",
+   "paragraphs": [
+    "Of the town's homes, 13% date from before 1940, an age when walls were finished with plaster over wood lath, some of which survives. Plaster cracks along the lath and at the corners of doorways; the repair is to open the crack, bed mesh tape in a setting-type compound and feather it wide, because latex caulk just cracks again. Plaster that flexes under a palm needs plaster washers or adhesive anchoring before anything else.",
+    "Drywall in newer houses has faults of its own: popped nails, taped seams that show as ridges in low side light, and corner bead dented by furniture. Flat or matte hides them on ceilings and in living rooms, while eggshell or satin wipes clean in hallways and children's rooms. Doors and trim normally take semi-gloss, and old oil-based trim enamel needs an adhesion primer before any latex goes over it."
+   ]
+  },
+  {
+   "heading": "Lead in older rooms",
+   "paragraphs": [
+    "In a pre-1978 house, paid work that disturbs over 6 square feet of painted surface in a single room triggers the Massachusetts lead-safe rules. Scraping window stools, sanding the edge of a door or pulling trim gets there faster than people expect. The rules govern how the room gets closed off, how dust is kept down and how the space is cleaned and verified afterward; a landlord also carries separate lead duties toward tenants. The [Plainville page](/service-areas/plainville) summarises the town's housing."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint a rental while the tenant is living there?",
+   "a": "Yes, room by room, with the schedule agreed with the tenant. In a house built before 1978 the lead rules still apply to the prep."
+  },
+  {
+   "q": "Why does the crack in my plaster keep coming back?",
+   "a": "Caulk or plain joint compound flexes and splits again. Mesh tape set in a hardening compound holds better."
+  },
+  {
+   "q": "Which sheen should I pick for a hallway?",
+   "a": "Eggshell or satin. They clean with a damp cloth and show fewer marks than flat paint."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00."
+}

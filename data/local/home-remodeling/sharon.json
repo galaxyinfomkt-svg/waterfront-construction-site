@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "sharon",
+ "meta": "Home remodeling in Sharon, MA: opening walls in detached houses, bearing walls and beams, basements, and work in condo and multi-unit buildings.",
+ "answer": "Waterfront Construction takes on whole-house and layout remodels in Sharon from our Northborough office, about 27 miles to the northwest. Most of the town's housing is detached single-family, which leaves room to move walls, but several hundred homes sit in condo and apartment buildings where an association has a say. The phases of a remodel are explained on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Detached houses and the walls inside them",
+   "paragraphs": [
+    "The Census puts 5,468 of Sharon's 6,612 homes in detached houses, which is 83% single-family. Opening a kitchen to a dining room or joining a row of small rooms into one living space is possible in that kind of house, and the first question is whether the wall carries load.",
+    "Look in the basement and the attic. A wall that sits over a girder or a line of posts below, or that has ceiling joists lapping over it above, is almost always bearing. Removing it means a beam, flush in the ceiling or dropped below it, sized by an engineer, with posts carried down to footings that can take the point load. A flush beam keeps the ceiling clean but means cutting the joists in and hanging them, which adds labor.",
+    "Inside the wall there may be a heating duct, a plumbing vent or a return line. Moving those costs more than the framing, so the estimate should say what is known to be in the wall and how surprises are priced."
+   ]
+  },
+  {
+   "heading": "Condos and multi-unit buildings",
+   "paragraphs": [
+    "Not every Sharon home is a free-standing house. The survey counts 622 units in buildings of five or more, 160 in three- and four-unit buildings, 168 in two-unit buildings and 194 attached homes. In a condominium, the association's master deed usually decides which walls, windows and pipes belong to the owner, and a remodel can need the board's written approval, proof of the contractor's coverage and set working hours before anyone starts.",
+    "Shared walls between units are often fire-rated assemblies. Cutting into one for an outlet or a pipe has to keep that rating, and sound insulation between units is worth adding while the wall is open."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Finishing a basement as living space needs a building permit, a moisture plan for the walls and floor, and, for a bedroom, an emergency escape opening that meets the code's size and sill height. Any new plumbing, gas or wiring is permitted separately by licensed trades. The town's office information is on our [Sharon page](/service-areas/sharon)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing we have filmed",
+  "text": "Our nearest structural record is the Lynnfield addition, about 29 miles north of Sharon, filmed in winter during framing: walls sheathed in green ZIP System panels above a gray-sided first floor, roof framing and sheathing in progress. It shows new framing, not an interior wall removal."
+ },
+ "faqs": [
+  {
+   "q": "Can I live at home during a whole-house remodel?",
+   "a": "It depends on the phasing. Keeping one bathroom and a sleeping area closed off from the work makes it possible; a full gut usually does not."
+  },
+  {
+   "q": "Who designs the beam?",
+   "a": "A structural engineer sizes beams and posts for the actual loads. The building permit set includes that design, and the inspector checks it at framing."
+  },
+  {
+   "q": "Does my condo association need to approve the work?",
+   "a": "Read the master deed and rules first. An association may require written approval and proof of coverage for anything beyond paint and finishes."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); emergency escape openings: IRC R310 as adopted in 780 CMR.",
+ "derived": {}
+}

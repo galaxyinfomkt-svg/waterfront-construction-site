@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "southbridge",
+ "meta": "Bathroom remodeling in Southbridge, MA: small pre-1960 baths, drains and venting, waterproofing behind tile, GFCI and plumbing permits. Free estimate.",
+ "answer": "Southbridge built 55% of its housing before 1960, so many of its bathrooms were laid out for another era. Waterfront Construction remodels them inside that footprint. They can be tight, with one small window, no fan and a heavy iron tub, so the work is fitting a modern wet room into the space it already has. Tile, glass and fixture choices are covered under [bathroom remodeling](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Fitting the old footprint",
+   "paragraphs": [
+    "Leaving the toilet over its existing flange and the tub drain where it is keeps the plumbing simple. Trading the tub for a shower stall suits a small room; a zero-threshold shower is harder, since old joists seldom leave depth to recess the floor for drainage slope.",
+    "Old floors and walls are seldom flat or plumb. Before tile, the floor may need sistered joists or a new subfloor to stay stiff, and the walls should be furred or reboarded so large tile does not show every wave in the plaster."
+   ]
+  },
+  {
+   "heading": "Water, air and power",
+   "paragraphs": [
+    "Tile is not waterproof on its own. Behind it, the shower needs a continuous membrane over cement board or foam board, a properly sloped pan and a sealed drain connection, filled and left standing as a test before tiling starts. Upstairs in a multi-unit building, a leak ends up in the ceiling below, so ask to see that test.",
+    "The fan's duct must end outside the house, never in the attic or inside a wall, and each outlet in the room has to be on a GFCI. Old baths without a fan often show peeling ceiling paint and mildew at the window; a correctly sized fan wired to shut itself off later deals with the cause."
+   ]
+  },
+  {
+   "heading": "Which permits apply",
+   "paragraphs": [
+    "New tile on its own is outside the building permit. Once the toilet, the shower or the basin drains somewhere new, a licensed plumber must pull a plumbing permit, and a wall that moves brings in the building inspector. On a pre-1978 house, tearing out over 6 square feet of old painted plaster puts the demolition under the lead-safe rules. What we know about the town is on the [Southbridge overview](/service-areas/southbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have finished",
+  "text": "A set of photos from several of our bath jobs, posted without town names, shows frameless glass throughout: tiled walk-ins, a pair of corner enclosures and one tub closed off by a single hinged glass screen. Nothing in them shows the membrane or pan underneath."
+ },
+ "faqs": [
+  {
+   "q": "Is a tub-to-shower swap realistic in an old bath?",
+   "a": "In most cases, provided the plumbing below is reachable and the joists are stiff. Ask for a standing-water test of the pan before tiling."
+  },
+  {
+   "q": "Does my bath need a fan if it has a window?",
+   "a": "A fan vented outdoors is the reliable way to clear moisture; a window that stays shut in winter does not do the job."
+  },
+  {
+   "q": "Which bathroom work in Southbridge takes a permit?",
+   "a": "Tile, none. A relocated drain takes the plumber's permit, and a relocated wall takes a building permit."
+  }
+ ],
+ "sources": "ACS 2020-24, table B25034; Massachusetts permit rules for baths; lead rules, 454 CMR 22.00."
+}

@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "brookline",
+ "meta": "Bathroom remodeling in Brookline, MA: 53% of homes rented, small prewar baths, mortar-bed floors, waterproofing over a neighbor's ceiling.",
+ "answer": "In Brookline a bathroom is frequently stacked over a neighbor's kitchen or bath, and owners occupy only 47% of the town's homes, so the waterproof layer and the work schedule count as much as the tile. Waterfront Construction takes on bath remodels across Brookline. Fixtures and finishes are on the [bathroom remodeling page](/services/bathroom-remodeling); the [Brookline page](/service-areas/brookline) has the town overview.",
+ "sections": [
+  {
+   "heading": "Rented floors and neighbors below",
+   "paragraphs": [
+    "Census figures show 47% of Brookline homes lived in by their owners and the other 53% rented. In a building with tenants, a bathroom remodel means giving notice, keeping water on for the other units, and agreeing in advance on the hours when the stack may be shut off. Where the bath is the only one in a rented unit, ask whether the work can be phased so a toilet stays usable each night.",
+    "A leak in an upper unit lands on someone else's plaster. That makes the waterproofing layer the most important line in the scope: a sheet or liquid membrane carried up the shower walls and across the floor, sealed around the drain, and flood-tested for a day before tile goes on. Ask how the test will be done and documented."
+   ]
+  },
+  {
+   "heading": "Small prewar rooms",
+   "paragraphs": [
+    "A bathroom from between the wars is commonly a tight room with a built-in tub, a pedestal sink and a small window. Its floor tile is often set in a thick mortar bed laid between the joists, sometimes with wire lath, and it weighs far more than modern tile. Breaking it out is slow, dusty work, and it reveals whether the joists were cut years ago to fit a drain. Joists notched at the top or bottom edge near midspan need sistering before a new floor goes down.",
+    "Swapping a tub for a walk-in shower in that footprint is common. A curbless shower needs the floor lowered or the joists reframed to get slope to the drain, which is easier in a single house than over another unit's ceiling."
+   ]
+  },
+  {
+   "heading": "Drains, venting and permits",
+   "paragraphs": [
+    "New tile and fixtures set where the old ones stood do not call for a building permit. Relocating the toilet flange, the shower drain or the vanity waste line does, and that permit is filed by a Massachusetts-licensed plumber; removing a partition is a building-code matter. Ducting for the fan must end at an exterior hood, never in an attic or a joist bay, and in a condominium the board may have to say where that hood can go. Outlets anywhere in the room are protected by a GFCI device."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom photos from our projects",
+  "text": "This project page pools pictures from several of our Massachusetts bath jobs whose towns are not published: walk-in showers finished in tile, a pair of neo-angle enclosures, a tub with a single swinging glass panel, and glass with no metal frames. It shows completed tile and glass, not a Brookline building, the breakout of a mortar-bed floor or a bath stacked over another unit."
+ },
+ "faqs": [
+  {
+   "q": "Can the old cast-iron tub stay?",
+   "a": "Yes, if the enamel is sound; it can be reglazed. Removing one usually means breaking it up in place, since it weighs several hundred pounds."
+  },
+  {
+   "q": "Do I need a window if there is a fan?",
+   "a": "An exhaust fan ducted outdoors meets the ventilation need. A window is welcome but does not replace the fan."
+  },
+  {
+   "q": "Who pays if water reaches the unit below?",
+   "a": "That depends on the condo documents and each owner's policy. Settle responsibility in writing with the board before the work starts."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); MA plumbing and electrical permit rules; 780 CMR.",
+ "derived": {
+  "53": "100-47"
+ }
+}

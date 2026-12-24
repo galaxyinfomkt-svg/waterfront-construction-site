@@ -289,6 +289,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Burlington Building Department, Town Hall Annex, 25 Center Street, Burlington, MA 01803, phone 781-270-1615. The department handles review, inspection and permitting of new construction and alterations; its town page links to an online form for submitting all permits.",
+  "permitSource": "https://www.burlington.org/606/Building ; https://www.burlington.org/DocumentCenter/View/1676/Construction-Control-Requirements-DOCX (town site refused automated fetch on 2026-12-24; read from the search-engine copy)",
+  "localRuleNote": "No historic district, demolition delay or local wetlands bylaw text confirmed; none named."
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -312,6 +318,8 @@
   "20",
   "21",
   "23",
+  "24",
+  "25",
   "26",
   "28",
   "30",
@@ -334,11 +342,16 @@
   "150",
   "217",
   "256",
+  "270",
   "307",
   "354",
+  "606",
   "780",
+  "781",
   "1174",
+  "1615",
   "1640",
+  "1676",
   "1972",
   "1991",
   "2019",
@@ -350,6 +363,7 @@
   "5199",
   "7314",
   "9974",
+  "01803",
   "10371",
   "25003",
   "25024",

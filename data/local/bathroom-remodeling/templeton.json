@@ -1,0 +1,45 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "templeton",
+ "meta": "Bathroom remodeling in Templeton, MA: cramped baths in pre-1960 houses, where the drain stack sets the layout, sealing a shower, and moving air outdoors.",
+ "answer": "Close to half of Templeton's houses were standing by 1960, and their baths tend to be tight rooms squeezed under an eave or borrowed from a bedroom, with fixtures lined up along one old stack. Redoing one means fitting today's shower, fan and wiring into framing that was never planned for them. Tile, glass and fixture options sit on our [bathroom remodeling page](/services/bathroom-remodeling); the [Templeton page](/service-areas/templeton) has the town's housing and permit details.",
+ "sections": [
+  {
+   "heading": "The stack decides the floor plan",
+   "paragraphs": [
+    "According to the Census, 44% of homes in town date from before 1960. In a bath of that vintage, everything usually drains into one vertical pipe, and the toilet sits close to it because a long horizontal run was hard to pitch. Over the decades, plumbers notched and drilled the joists to get pipes through. Those cuts only become visible once the old floor is lifted, so the price should carry a per-joist figure for sistering or reinforcement rather than a surprise later.",
+    "Shifting the toilet even a short distance can mean rerouting through a joist bay or tying into the stack at a new height; relocating the shower to the far wall can need its own vent. A licensed plumber files the permit for that work. Leaving the fixtures over their existing drains frees money for the parts of the room you see and use every day.",
+    "When the tub in a small older bath is to become a shower, a zero-threshold entry asks for the floor framing to be recessed so water runs downhill to the drain, which is hard to do over notched joists. A short step-over curb is often the workable answer."
+   ]
+  },
+  {
+   "heading": "Keeping water and steam where they belong",
+   "paragraphs": [
+    "Grout and tile shed most water but let some through. Behind them the shower needs an unbroken waterproof layer, a thin-set sheet or a brushed-on coating, that ties into the drain flange and runs well up each wall, wrapping any recessed shelf or seat. Ask what product is planned and whether the pan will be plugged and filled with water overnight to prove it before the first tile is set.",
+    "Moisture in the air is the other enemy. Bath ventilation must leave the house through a duct ending at a roof or wall cap; dumping it into the attic sends warm, wet air onto cold roof boards, where it frosts and drips in a Templeton winter. Size the fan to the room, and put it on a humidity control or timer so it keeps running after the shower stops.",
+    "Massachusetts requires ground-fault protection for all bath outlets. In an older house the bath often shares a circuit with a hallway or bedroom, so ask whether a dedicated line is in the price."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bath photo gallery",
+  "text": "The gallery gathers several of our bath projects without naming their towns. It includes tiled showers you step into, two corner units with angled glass, and a tub with a single hinged glass panel, all frameless. These are finished rooms; the drains and membranes under them are not shown."
+ },
+ "faqs": [
+  {
+   "q": "Is an old enameled tub worth saving?",
+   "a": "If the iron body is sound, it can be refinished and kept while the walls and fixtures around it change. Look at the drain and overflow while the wall is opened."
+  },
+  {
+   "q": "Which bath changes need paperwork?",
+   "a": "New tile on existing surfaces needs none. Moving drains brings a plumbing permit, and shifting walls brings a building permit."
+  },
+  {
+   "q": "How do I know the fan is big enough?",
+   "a": "Fans are rated in cubic feet per minute, chosen by the room's area and ceiling height. That rating should appear on the estimate."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MA plumbing and electrical codes.",
+ "derived": {}
+}

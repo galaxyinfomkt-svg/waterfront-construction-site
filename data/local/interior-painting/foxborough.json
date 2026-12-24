@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "foxborough",
+ "meta": "Foxborough, MA interior painting: fixing cracked plaster first, when lead rules start in a pre-1978 room, and painting while a family or tenant stays.",
+ "answer": "Inside Foxborough houses, condos and apartments, Waterfront Construction repaints rooms top to bottom: ceilings first, then walls, then the woodwork. Most of the hours go into repair and masking, and the sequence is planned so the household keeps a bedroom and a bathroom free while it happens. Sheens and product lines are explained on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Walls that need fixing before they get color",
+   "paragraphs": [
+    "Some 15% of Foxborough homes were standing by 1940. Rooms of that age often keep their original three-coat plaster, and its typical faults are hairline webs on ceilings, diagonal cracks off door corners and bulges where the keys behind it have snapped. A bulge that flexes under a palm needs screws and washers to pull it back tight, or a section cut out and patched, before skim coat and primer. Painting over it only makes the next crack harder to fix.",
+    "Postwar and newer houses bring drywall problems instead: fasteners pushing through, seams telegraphing under flat finish, and dents and anchor holes from years of furniture and shelves. Settle in the estimate which repairs are part of the base price, and whether closets, ceilings, baseboard and window casings are in. Old oil-based gloss on trim will shed latex unless it is degreased, sanded dull or given an adhesion primer."
+   ]
+  },
+  {
+   "heading": "When a room crosses the lead line",
+   "paragraphs": [
+    "For pre-1978 homes, Massachusetts draws the line at 6 sq ft of painted surface disturbed in one room by paid work. Planing a sticking door, scraping a sill or cutting into a wall to reach a pipe gets there faster than people expect. Past that point the room is closed off with plastic sheeting, dust is kept down with misting and HEPA vacuums, and a cleaning check comes before anyone moves back in.",
+    "Ask, room by room, whether the scope goes past that line and what the price includes if it does. A new coat rolled onto intact old paint leaves the lower layers alone; scraping and sanding are what release them."
+   ]
+  },
+  {
+   "heading": "Painting around the people who live there",
+   "paragraphs": [
+    "The Census puts owner-occupancy at 74% in town, so roughly 26% of homes are rented out. When the family stays home, work moves one or two rooms at a time, beds and dressers are pulled to the middle under drop cloths, and a low-odor paint goes on in any room someone sleeps in that night.",
+    "Turnover in a rental calls for a scrubbable finish that touches up cleanly. Keep a sheet listing brand, color code and sheen per room for the next turnover. Landlords of units built before 1978 carry their own lead duties as owners, including disclosure. Other local details are gathered on our [Foxborough page](/service-areas/foxborough)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen hides an uneven plaster wall?",
+   "a": "Flat or matte hides the most. Hallways and kitchens take scrubbing better in eggshell or satin, so a house often mixes them."
+  },
+  {
+   "q": "How much should we move out of the room?",
+   "a": "Take down pictures, lamps and breakables. Heavy pieces can stay, pushed to the center under covers."
+  },
+  {
+   "q": "Our ceiling has a brown water mark. Will paint cover it?",
+   "a": "Only after the leak is fixed and the mark is sealed with a shellac or oil-based stain blocker. Latex alone lets it come back."
+  }
+ ],
+ "sources": "Year built and tenure: Census, 5-year ACS ending 2024. Lead: 454 CMR 22.00.",
+ "derived": {
+  "26": "100-74"
+ }
+}

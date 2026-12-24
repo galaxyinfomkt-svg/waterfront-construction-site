@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "templeton",
+ "meta": "Interior painting in Templeton, MA: plaster repair, lead-safe prep room by room in older homes, woodstove soot, and painting rentals between tenants.",
+ "answer": "Inside a Templeton house the paint is often on plaster that has moved for a century, over trim with many coats on it, and in homes warmed by a woodstove, over a film of soot. Interior painting there is mostly repair and cleaning before color. Finishes and sheens are covered on our [interior painting page](/services/interior-painting); the [Templeton page](/service-areas/templeton) has town housing facts.",
+ "sections": [
+  {
+   "heading": "Plaster, trim and stove film",
+   "paragraphs": [
+    "Old plaster cracks along lath lines and pulls away from its keys. Fine cracks take mesh tape and a skim coat; a ceiling that sags or sounds hollow when pressed needs plaster washers or a new layer of drywall before any paint. Ask the estimate to name which rooms get crack repair and how, because that step decides whether the cracks come back after one winter.",
+    "In homes heated with wood, walls and ceilings near the stove carry a thin oily film. Paint will not bond to it. The surfaces should be washed with a degreaser and primed with a stain-blocking primer, or the color will turn yellow and peel. The same goes for kitchen ceilings over old ranges.",
+    "Painted trim from before 1978 often has oil-based layers under latex. Latex over glossy oil without a bonding primer will peel in sheets. Rubbing a hidden spot with an alcohol-soaked rag tells the two apart: latex softens, oil does not."
+   ]
+  },
+  {
+   "heading": "Lead rules, one room at a time",
+   "paragraphs": [
+    "Massachusetts lead rules start to govern paid work in a pre-1978 home once over 6 square feet of old paint is disturbed inside a single room. Scraping a set of windows and doors in a bedroom passes that quickly. Above the threshold, the room is sealed with plastic, dry sanding and heat guns are off the table, and the cleanup is verified before the family moves back in. Ask how the crew will stage the work so rooms you need stay open."
+   ]
+  },
+  {
+   "heading": "Rentals and turnovers",
+   "paragraphs": [
+    "Renters occupy 15% of Templeton's homes, by the Census count. Painting between tenants comes with its own timeline: the unit is empty for a short window, and the paint has to be dry and the lead rules met before keys change hands. Landlords should ask for a written scope by room, the products and sheens used in each, and leftover paint labeled for touch-ups. Scrubbable eggshell or satin finishes in halls and kitchens make the next turnover easier."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should ceilings be flat or matte?",
+   "a": "Flat ceiling paint hides waves and patches in old plaster better than any sheen. Use matte or eggshell on walls that get touched."
+  },
+  {
+   "q": "Do I need to move furniture out?",
+   "a": "Large pieces can stay in the middle of a room under plastic. In lead-safe rooms, small items should leave the room entirely."
+  },
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It can be done after sealing the seams and priming with an oil-based primer, but stripping is cleaner when the paper is loose."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00.",
+ "derived": {}
+}

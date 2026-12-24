@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "templeton",
+ "meta": "Kitchen remodeling in Templeton, MA: propane and electric ranges, what mid-century walls hide, layout changes and the trade permits each one brings.",
+ "answer": "Few Templeton homes have a natural gas line, so a kitchen plan there starts with the fuel: a propane range, an electric or induction cooktop, and the wiring each needs. Cabinet, counter and layout options are on our [kitchen remodeling page](/services/kitchen-remodeling); the [Templeton page](/service-areas/templeton) covers the town's housing and permit office.",
+ "sections": [
+  {
+   "heading": "Cooking without a gas main",
+   "paragraphs": [
+    "The Census counts only 165 Templeton homes heated by utility gas, against 334 on bottled gas. The fuel used for heat is not always the fuel used for cooking, but the figures show how thin the gas main is in town. Cooking with flame here usually means a propane tank outside, piping installed under a gas fitter's permit, and the supplier checking the tank and regulator.",
+    "Induction is the other route. It draws enough current to want its own heavy circuit, and older service panels often have no room for one. Ask the estimator to open the panel at the first visit, because a panel upgrade can change the budget more than the choice of cabinet."
+   ]
+  },
+  {
+   "heading": "What the walls hide by decade",
+   "paragraphs": [
+    "Kitchen walls often hold the leftovers of every earlier makeover. Houses put up in the two decades after 1940 make up about 15% of the town's stock by Census decade shares; open one of their kitchen walls and expect plaster on rock lath, ungrounded two-wire wiring, galvanized supply lines and an iron waste pipe. In houses from before 1940, add balloon framing with open stud cavities running from basement to attic, which spreads fire and air unless it is blocked.",
+    "That should not stop a remodel, but it is why the allowances in a quote deserve a slow read. A careful quote names what will be done if old wiring is found in an open wall, what fire blocking is included, and who handles patching where plaster meets new drywall.",
+    "Kitchens of that age were built as closed rooms. Removing the partition toward the dining room is a structural change: someone has to check whether it carries the floor or roof above, and a beam may be needed."
+   ]
+  },
+  {
+   "heading": "Which trades sign for what",
+   "paragraphs": [
+    "Swapping boxes, tops and surfaces where they stand is permit-free under the building code; shifting a wall is not. Relocated water and drain lines go under a plumber's permit, any gas piping under a gas fitter's, and added circuits under an electrician's, each a Massachusetts license holder. Ask which trade will file which one."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One of our kitchens",
+  "text": "Our Mansfield kitchen, some 56 miles southeast, pairs white flat-panel doors with a dark marbled island whose top turns down its end, under three clear-glass lights and a gray tiled wall. Only the completed room is pictured, not the services inside its walls."
+ },
+ "faqs": [
+  {
+   "q": "Can the range hood vent outside through an old wall?",
+   "a": "Usually yes. The duct should run as short and straight as possible to a wall or roof cap, and a strong hood may need make-up air in a tight house."
+  },
+  {
+   "q": "Is an island possible in a smaller kitchen?",
+   "a": "It needs clear aisle space on each working side. If the room is too narrow, a peninsula usually gives the counter and seating without blocking the path."
+  },
+  {
+   "q": "Do I have to move out during a kitchen remodel?",
+   "a": "Not usually. A temporary sink and microwave in another room keep the house livable; plan for dust control at the kitchen doorway."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040).",
+ "derived": {
+  "15": "6+9"
+ }
+}

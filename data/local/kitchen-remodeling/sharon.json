@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "sharon",
+ "meta": "Kitchen remodeling in Sharon, MA: layout, gas range lines in an Eversource gas town, which trades pull permits, and what old walls hide.",
+ "answer": "Waterfront Construction remodels kitchens in Sharon, 27 miles southeast of our Northborough base, and has a finished kitchen documented in Mansfield, about 7 miles south. In a Sharon kitchen the first questions are whether the layout stays, whether gas is on the street, and what decades of earlier renovations left behind the plaster. Scope options are described on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Keep the footprint or move things",
+   "paragraphs": [
+    "Swapping cabinets, counters, backsplash and flooring in the same positions needs no building permit, and it keeps the plumbing and gas where they are. The moment the sink moves to an island, a wall comes out or the range crosses the room, the job picks up a building permit plus separate plumbing, gas and electrical permits filed by licensed trades. Settle the layout before anything is ordered, because the drawings, the permit set and the cabinet order all depend on it.",
+    "A sink in an island needs a drain with a proper vent, often an air admittance valve where code allows or a loop vent. Ask which is planned and where it will be serviced."
+   ]
+  },
+  {
+   "heading": "Gas, venting and the electrical panel",
+   "paragraphs": [
+    "Eversource supplies natural gas in Sharon, and the Census counts 67% of the town's occupied homes heating with it, so a gas line is often already in the basement. A new range location means a new branch from a licensed gas fitter, with a shutoff behind the appliance and a pressure test before it is closed in.",
+    "A high-output gas range calls for a hood ducted outdoors, and a very large hood can trigger a makeup-air requirement. Sharon moved to the state's specialized energy code at the start of 2025, so ask how the hood and any wall opened to the exterior will be insulated and air-sealed. On the electrical side, new countertop circuits, a dedicated dishwasher and disposal circuit, and an induction range can overload an older service. Have the panel's spare capacity checked before the design is final."
+   ]
+  },
+  {
+   "heading": "Behind the walls",
+   "paragraphs": [
+    "An older kitchen may already have been redone once or twice. Opening the walls can reveal ungrounded wiring, abandoned gas pipe, galvanized water lines and floor joists notched for an old drain. A sensible estimate carries a stated allowance for what cannot be seen yet. For the town's housing profile and permit office, see our [Sharon page](/service-areas/sharon)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen in Mansfield",
+  "text": "About 7 miles south of Sharon, our Mansfield project shows the finished room: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendant lights and a gray tile backsplash. The photos show the result; they do not document the rough plumbing, gas or electrical stages."
+ },
+ "faqs": [
+  {
+   "q": "Can I stay in the house during a kitchen remodel?",
+   "a": "It can be done with a temporary sink and a microwave set up in another room. Plastic dust walls and one agreed path for workers make it workable for both sides."
+  },
+  {
+   "q": "Who orders the cabinets?",
+   "a": "Either can work. If the contractor orders them, damage on delivery and wrong sizes are the contractor's problem; if you order them, be sure the measurements come from the person installing them."
+  },
+  {
+   "q": "Quartz, granite or butcher block?",
+   "a": "Quartz needs no sealing, granite needs periodic sealing, and wood needs oiling and care around the sink. The fabricator templates after the base cabinets are set."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); MassGIS utility layers; Mass. DOER energy code adoption list.",
+ "derived": {}
+}

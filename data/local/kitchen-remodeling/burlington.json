@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "burlington",
+ "meta": "Burlington, MA kitchen remodels in homes from around 1972: undersized circuits, recirculating hoods, gas versus induction, and which trades need permits.",
+ "answer": "The median Burlington home was built in 1972, according to the Census. A kitchen of that vintage tends to hide too few circuits, a hood that never reached outside and water lines near the end of their life, and a careful proposal from Waterfront Construction accounts for them before the first cabinet is pulled. What a kitchen project covers in general is set out in [our kitchen overview](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a 1972 kitchen",
+   "paragraphs": [
+    "Houses wired around 1972 expected a toaster, a percolator and a refrigerator. The counters may share one or two circuits, some outlets may lack a ground, and the hood over the range often just pushed air through a grease screen and back into the room. With walls open, bring in dedicated appliance circuits, ground-fault outlets near water and a ducted hood that meets today's code.",
+    "Supply piping from that time may be sound copper or galvanized steel choked with scale, and the drain below the floor may still be cast iron. A clear proposal prices electrical and plumbing as separate items, with a written allowance for what demolition uncovers, so the total cannot creep without a signed change order."
+   ]
+  },
+  {
+   "heading": "Cooking fuel: gas, propane or induction",
+   "paragraphs": [
+    "Just over half of Burlington homes heat with natural gas delivered by National Grid, so a service pipe frequently runs through the basement already. Relocating or adding a gas range is a job for a gas fitter licensed by the state, under its own permit. Houses heated by oil may have no gas at the street; the alternatives are propane, which 3% of homes burn for heat, or an induction cooktop wired on a dedicated circuit.",
+    "Whatever fuel feeds the burners, a hood ducted outdoors through a wall or the roof pulls steam and cooking fumes out instead of moving them around, and that duct is far easier to run while the ceiling is open."
+   ]
+  },
+  {
+   "heading": "Settle the plan, then book the trades",
+   "paragraphs": [
+    "Swapping cabinets, tops and finishes requires no building permit. Opening the kitchen to the dining room does, and whether that partition holds up the floor above will move the budget more than any choice of stone. A relocated sink brings a plumbing permit; added circuits bring an electrical one.",
+    "A workable schedule runs: tear-out, rough plumbing and wiring, rough inspections, insulation in any open exterior wall, drywall, cabinets, templating and tops, backsplash, then fixtures and final inspections. Town permit contacts are on the [Burlington page](/service-areas/burlington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One finished kitchen",
+  "text": "The kitchen in our case studies is in Mansfield, roughly 33 miles south. Its photos show white shaker doors, a dark veined island whose top wraps down the end, a row of three glass pendants and gray backsplash tile. They record the completed room, not the wiring and piping discussed above."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if a kitchen wall is load-bearing?",
+   "a": "Look from the basement and the attic. If joists rest on it, or a beam or girder sits under it, treat it as structural until a designer or the building official rules otherwise."
+  },
+  {
+   "q": "Can a family stay home through a kitchen remodel?",
+   "a": "It is often workable with a temporary sink and counter in another room. Ask which days the water and power to that part of the house will be off."
+  },
+  {
+   "q": "Which kitchen jobs in Burlington need permits?",
+   "a": "Ones that change walls, structure, plumbing, gas or wiring. A straight cabinet and countertop replacement does not."
+  }
+ ],
+ "sources": "ACS 2020-2024, tables B25035 and B25040; MassGIS gas service layer."
+}

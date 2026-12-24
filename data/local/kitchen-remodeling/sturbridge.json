@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "sturbridge",
+ "meta": "Kitchen remodeling in Sturbridge, MA: what older walls hide, which trades and permits a new layout brings in, and how to read the estimate.",
+ "answer": "About a quarter of Sturbridge homes, 26%, were built before 1960, and a kitchen in one of them can hide aging wiring, rusted drain lines and walls that are far from square. Waterfront Construction plans kitchen work in town by opening what the new layout touches and pricing each trade it calls for. The overall process is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the walls of an older kitchen",
+   "paragraphs": [
+    "Twelve percent of the town's houses predate 1940, another 6% come from the 1940s and 9% from the 1950s. Kitchens of those years were small and closed in, often with a chimney chase or a bearing wall exactly where a modern island would go. Before cabinets are ordered, learn what the wall you want gone is doing. Joists landing on it, a plumbing stack inside it or ductwork running through it means a beam or a reroute, and either one moves the price.",
+    "The oldest houses may still have knob-and-tube or cloth-sheathed wiring, and a single circuit feeding counters that now need several. Drains of galvanized steel rust shut from the inside. Plaster on wood lath is heavier and dustier to remove than drywall, and it often covers walls that lean, which shows up the moment a straight run of cabinets goes in."
+   ]
+  },
+  {
+   "heading": "Which trades, which permits",
+   "paragraphs": [
+    "Massachusetts asks for no building permit when only cabinets, counters and finishes change. Removing a wall or altering structure does need one. A relocated sink or a new gas supply to a range is permit work for a licensed plumber or gas fitter, and added circuits are permit work for a licensed electrician. A quote for a layout change should name each trade involved and say whose permit is whose.",
+    "The Census heating count shows utility gas in very few Sturbridge homes, so a gas range here usually means a line from a bottled-gas tank; confirm what your house has before choosing. An induction cooktop avoids that line altogether, though it may need a heavier circuit from the panel."
+   ]
+  },
+  {
+   "heading": "What the estimate should spell out",
+   "paragraphs": [
+    "Ask for allowances written as figures you can compare: cabinets, counters, tile, fixtures and appliances. Ask what happens if demolition turns up rot or old wiring and how that change will be priced. In a pre-1978 house, opening walls can break up over 6 sq ft of painted plaster in the room, and then the state lead-safe rules apply. The town's permit office is described on our [Sturbridge page](/service-areas/sturbridge)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our Mansfield kitchen, about 44 miles east, ended up with white shaker cabinets, an island in dark veined stone that wraps down its ends, three glass pendants and gray backsplash tile. Those photos show the room complete; they do not show the walls opened up or the wiring and plumbing behind them."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep using the kitchen during the work?",
+   "a": "Partly. Set up a temporary sink, a hot plate and the toaster oven elsewhere in the house; once the old cabinets come out, cooking in the room stops until the counters are in."
+  },
+  {
+   "q": "Does keeping the layout save money?",
+   "a": "Leaving the sink, range and refrigerator where they are avoids most plumbing and gas permits and can keep the job to cabinets, counters and finishes."
+  },
+  {
+   "q": "Will an island fit in a small older kitchen?",
+   "a": "It needs clear aisles on every working side. If the room cannot give them, a peninsula off an existing wall is the usual alternative."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MA plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

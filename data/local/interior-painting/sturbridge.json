@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "sturbridge",
+ "meta": "Interior painting in Sturbridge, MA: wall and trim prep, lead rules room by room in older homes, wood-stove soot, and painting rentals and lived-in homes.",
+ "answer": "Interior painting in Sturbridge covers everything from early village houses to recent colonials, plus rental units, which make up 14% of the town's homes. Waterfront Construction treats the job as preparation followed by paint, with a separate plan for any room in a house older than 1978. Paint types and the usual order of work are set out on the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Preparation decides the finish",
+   "paragraphs": [
+    "Nail pops and cracks get filled, patches get sanded flat and then spot-primed so they do not show through the finish coat as dull spots. Shiny old enamel on trim has to be dulled with sandpaper and coated with an adhesion primer first, or water-based paint will peel straight off it. Ask whether caulking the gaps along trim is included and how many coats walls and ceilings will receive.",
+    "Plaster walls in older houses crack along the lath. Wide cracks need tape and joint compound rather than caulk, or they open again with the first heating season."
+   ]
+  },
+  {
+   "heading": "Lead, judged room by room",
+   "paragraphs": [
+    "For houses that predate 1978, Massachusetts applies its lead-safe rules to any paid job that breaks up over 6 sq ft of painted surface inside a single room. Sanding a stair rail, scraping window stools and stripping a door can each cross that line. Where the rules apply, the doorway gets plastic sheeting, dust gets misted and caught in a HEPA vacuum, and a cleaning check is passed before the family uses the room again."
+   ]
+  },
+  {
+   "heading": "Soot, tenants and lived-in rooms",
+   "paragraphs": [
+    "Wood is the main heating fuel in 76 Sturbridge homes, and a wood stove or open fireplace leaves a film on ceilings and upper walls. That film has to be washed off with a degreasing cleaner and sealed with a shellac or other stain-killing primer before color goes on, or it bleeds through.",
+    "Between tenants, the turnover date sets the schedule, and washable finishes in hallways and kitchens put off repainting at the next move-out. Where a family is living in the house, rooms are emptied or furniture is gathered mid-room under drop cloths. Ask how many rooms will be under way together and which ones stay usable each day. More about the town is on our [Sturbridge page](/service-areas/sturbridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Ceilings first or walls first?",
+   "a": "Ceilings first, then walls, with trim and doors last, so drips land on surfaces that have not been finished yet."
+  },
+  {
+   "q": "What sheen goes where?",
+   "a": "Flat on ceilings, a low-luster eggshell on most walls, and satin or semi-gloss in kitchens, baths and on trim, where surfaces get washed."
+  },
+  {
+   "q": "Do we have to move out while rooms are painted?",
+   "a": "Not for ordinary repainting with a low-VOC paint. For lead work in a pre-1978 room, keep children and pets out of that room until the cleanup check passes."
+  }
+ ],
+ "sources": "Census ACS 2020-24, tenure and heating fuel; state lead rule 454 CMR 22.00.",
+ "derived": {}
+}

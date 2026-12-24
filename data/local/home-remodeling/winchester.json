@@ -1,0 +1,53 @@
+{
+ "service": "home-remodeling",
+ "town": "winchester",
+ "meta": "Layout remodeling in Winchester, MA: bearing walls, finished basements with egress, mid-century framing and condo association rules.",
+ "answer": "Remodeling in Winchester usually means changing how a house is laid out: walls removed, a basement turned into living space, or a condo floor reworked. Each step has structure and permits behind it. Waterfront Construction describes the overall sequence on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "What a wall is holding up",
+   "paragraphs": [
+    "Before taking a wall out, trace what bears on it from roof to basement. In an older frame, a center partition may carry the floor above and land on a girder or a post below. A designer or engineer sizes the replacement beam, temporary shoring holds the load during the swap, and a building permit covers the work.",
+    "The 1960s and 1970s produced 19% of Winchester's homes. Houses of those decades may use trusses or long joists, and some interior walls that look ordinary carry a point load from a girder truss. If a proposal says 'remove wall' without naming a beam or explaining how the load was checked, it is not finished.",
+    "Bearing load is only half of it. Walls in houses of every age carry heating ducts, a plumbing vent from the bath upstairs or a gas line, and each of those has to be rerouted, often through a floor or a soffit. Ask the estimator to open a small inspection hole before pricing, so those runs are known rather than guessed."
+   ]
+  },
+  {
+   "heading": "Basements that become rooms",
+   "paragraphs": [
+    "Basement work starts with water. Look for staining, white efflorescence on the foundation and gutters that discharge against the house before any framing goes up. A basement bedroom needs an emergency escape opening under IRC R310, usually an egress window in a dug well, which means cutting the foundation wall.",
+    "Plumbing, gas and new wiring each need permits taken out by Massachusetts-licensed trades. A sump, a dehumidifier and insulation placed against the concrete, rather than fiberglass batts against a damp wall, are the details to ask about."
+   ]
+  },
+  {
+   "heading": "Condominium and multi-unit buildings",
+   "paragraphs": [
+    "Buildings of five or more units hold 1,203 Winchester homes. In a condominium, the master deed decides which walls, pipes and floors belong to the unit owner and which belong to the association. Get the association's renovation rules, work hours and any paperwork it requires from contractors before the price is final, because they shape both schedule and method.",
+    "Noise between units is a detail people forget. A new hard floor over a neighbor's ceiling may need an underlayment with an acoustic rating the association sets. Background on the town is on our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Structural work on record",
+  "text": "Our Needham porch addition, about 13 miles southwest, shows excavation, a new concrete foundation and framing tied into a two-story colonial. It documents structural tie-in work, not an interior layout change."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if a wall is load-bearing?",
+   "a": "Look at what is above and below it, then have a designer or engineer confirm before removal."
+  },
+  {
+   "q": "Can I finish a basement without permits?",
+   "a": "No. New framing, wiring and plumbing all need permits."
+  },
+  {
+   "q": "Does my condo board have to approve the work?",
+   "a": "In most associations, yes, for anything that touches walls, pipes or floors."
+  }
+ ],
+ "sources": "ACS 2020-24, tables B25024 and B25034; 780 CMR; IRC R310.",
+ "derived": {
+  "19": "12+7"
+ }
+}

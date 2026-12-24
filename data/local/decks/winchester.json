@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "winchester",
+ "meta": "Decks in Winchester, MA: framing for 40 psf ground snow, footings through 118 frost nights, ledger or freestanding, wetland review on low lots.",
+ "answer": "A Winchester deck carries snow for months, stands on footings the frost keeps testing, and on low ground near water may need a wetland review before any digging. Waterfront Construction frames new decks and replaces failed ones with those three things settled first. Board and railing options are compared on the [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Snow sitting on the boards",
+   "paragraphs": [
+    "Massachusetts code assigns Winchester a ground snow load of 40 pounds on each square foot. On a deck, that weight stays from the first storm to the March thaw, and it piles deeper wherever a roof valley dumps onto the boards. Joist depth, spacing and beam spans are sized to it, which is why copying an old frame stick for stick is a gamble.",
+    "NOAA normals give the town center about 118 nights a year with frost, anywhere from 96 to 136 depending on the winter. Every freeze tugs at a footing that is set too shallow. Piers go below frost depth on firm native soil, and the building inspector usually wants to see the holes open. Ask whether the plan uses poured concrete, precast bases or helical piles, and why that choice suits your yard."
+   ]
+  },
+  {
+   "heading": "Ledger or freestanding",
+   "paragraphs": [
+    "Most deck collapses start at the connection to the house. A sound ledger is through-bolted or fixed with rated structural screws to the house rim, with flashing lapped so water runs outward. Nails through siding are no connection at all. On an old house, open a section first and confirm the rim joist is solid and continuous.",
+    "When that rim is doubtful, a freestanding frame with its own beam and posts along the house side removes the problem at the price of two or three more footings."
+   ]
+  },
+  {
+   "heading": "Low lots and the conservation office",
+   "paragraphs": [
+    "The town center sits about 22 feet above sea level. If your lot backs onto a brook, a pond edge or a marshy corner, work within 100 feet of a wetland can need Conservation Commission review first under 310 CMR 10.02, so raise that question before ordering lumber. Attached decks also need a building permit. For town background, see our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck you can inspect",
+  "text": "The nearest deck with full photos is around an above-ground pool in Salem, NH, about 23 miles north: a treated frame, gray boards with a picture-frame border, white rails and black balusters. A separate video, posted without a town, walks around a deck with lattice skirting."
+ },
+ "faqs": [
+  {
+   "q": "Is composite worth the extra cost here?",
+   "a": "It costs more up front and wants only washing; treated lumber needs a sealer every few seasons. Ask for both priced on one sheet."
+  },
+  {
+   "q": "Can new boards go on my old joists?",
+   "a": "Only after the ledger connection and the footings check out. Rotten or undersized joists make resurfacing a waste."
+  },
+  {
+   "q": "Do I need permission for a deck near a stream?",
+   "a": "Possibly two: the building permit and, inside the 100-foot buffer, Conservation Commission review."
+  }
+ ],
+ "sources": "Snow load: 780 CMR Table 301.2(2). Frost nights: NOAA 1991-2020. Elevation: USGS. Wetlands: 310 CMR 10.02.",
+ "derived": {}
+}

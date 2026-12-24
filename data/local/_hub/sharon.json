@@ -1,0 +1,53 @@
+{
+ "service": "_hub",
+ "town": "sharon",
+ "meta": "Sharon, MA home improvement from Waterfront Construction: Census housing figures, the Building Division on South Main Street, historic districts.",
+ "answer": "Sharon is a Norfolk County town about 27 miles southeast of our office at 44 Bearfoot Road in Northborough, and Waterfront Construction takes on exterior and interior projects for houses there. The company has been owner-run by Ernando Nunes since 2017, and a Sharon quote comes as a written, itemized estimate at no cost.",
+ "sections": [
+  {
+   "heading": "Sharon's houses, counted",
+   "paragraphs": [
+    "The Census Bureau's five-year survey finds 6,612 homes in Sharon. Owners occupy 88% of them and 83% are single-family houses, so the typical job here is a family making a long-term decision about its own place, with no landlord or condo board between the idea and the contract.",
+    "The age profile has two humps. About 15% of the stock predates 1940, a thin 3% came in the 1940s, and then the 1950s added 21%, the largest single decade on record. Construction stayed busy through the 1980s and 1990s (15% and 14%), then slowed sharply: everything built since 2000 adds up to only about 8%. The median house dates from 1970, and the survey puts the median value at $737,100.",
+    "Read together, the figures describe three quite different buildings: an older village house with plaster and balloon framing, a postwar ranch or cape on a slab or shallow basement, and a 1980s or 1990s colonial with plywood sheathing and builder-grade windows now near the end of their life. The questions to ask about each are not the same, which is why each of our Sharon service pages takes up its own piece of the data."
+   ]
+  },
+  {
+   "heading": "Where Sharon permits are filed",
+   "paragraphs": [
+    "Building permits in Sharon go through the town's Building Division at 217R South Main Street, phone (781) 784-1525 ext. 2310. The town's page lists the office as open Monday through Friday by appointment only, so a walk-in visit to ask a question is not the way to go; call first. We read that page through a search-engine copy on December 24, 2026, because the town website refused a direct connection, so confirm the details with the office before you plan around them.",
+    "Opening a street or digging a trench in the public way is a different filing, handled by the town's Engineering/GIS Division. That can matter for an addition that needs a new sewer or water tie-in at the road. Electrical, plumbing and gas permits are pulled by the licensed trade doing that part of the work, and the contract should name who files each one."
+   ]
+  },
+  {
+   "heading": "Historic districts and older buildings",
+   "paragraphs": [
+    "Sharon has a Historic District Commission set up under the state's Historic Districts Act, chapter 40C. The town bylaw creates three districts, one of them the Cobb's Tavern property at 41 Bay Road. Inside a district, exterior changes seen from a public way need a certificate of appropriateness before work starts, and the bylaw gives the commission 50 days from filing to decide unless the owner agrees in writing to more time. Build that wait into the schedule.",
+    "Outside the districts there is still a check on demolition. A separate bylaw has the Sharon Historical Commission advise the Building Inspector before a permit is issued to tear down a significant building. We could not confirm the length of any delay or the age threshold, so ask the Building Division early if a project removes an old ell, barn or porch."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our closest documented job",
+  "text": "We have no published Sharon project yet. The nearest case study with photos is a kitchen in Mansfield, about 7 miles south: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows a finished kitchen, not exterior work, and says nothing about Sharon houses in particular."
+ },
+ "faqs": [
+  {
+   "q": "Which towns around Sharon do you also cover?",
+   "a": "Canton, about 3 miles northeast; Walpole and Stoughton, each about 4 miles away; Norwood and Foxborough at about 5; and Mansfield, Westwood and Avon, each about 7 miles from Sharon's centre."
+  },
+  {
+   "q": "Can I just drop by the Building Division with plans?",
+   "a": "The town lists the office as appointment-only on weekdays. Phone ext. 2310 to set a time, or let the contractor who will pull the permit handle the filing."
+  },
+  {
+   "q": "Is my house inside a historic district?",
+   "a": "The bylaw names three districts, including Cobb's Tavern at 41 Bay Road. The exact boundaries are on the town's district maps; the Building Division or the commission can tell you for a given address."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); Sharon Building Division and Engineering pages (search copy, 2026-12-24); Sharon bylaws on ecode360.",
+ "derived": {
+  "8": "5+2+1"
+ }
+}

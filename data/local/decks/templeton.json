@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "templeton",
+ "meta": "Deck building in Templeton, MA: footings for a long frost season, ledger flashing, wet ground and the Conservation Commission, and rural lot questions.",
+ "answer": "Frost is the first design condition for a deck in Templeton: the air drops to freezing on roughly 162 nights in a typical year, and a footing that sits too shallow gets lifted by the frozen ground. The parts of a deck and the board choices are laid out on our [deck page](/services/decks), and the [Templeton page](/service-areas/templeton) says where the permit is filed.",
+ "sections": [
+  {
+   "heading": "Footings for a long frost season",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals for the town count about 162 frost nights per winter season, with the usual spread running from 145 to 176. Long cold spells push frost down into wet soil. A pier resting on a precast block, or concrete that stops above the frozen layer, heaves a little each winter and settles back unevenly, and the deck shows it as a wavy rail and a ledger working loose from the rim.",
+    "Ask how deep the footings will go, what diameter they will be, and whether the holes will be inspected before concrete is poured. Where a lot has ledge or heavy stone, the plan should say what happens when a hole hits rock: a pinned footing, a moved post or a redesigned beam. Helical piles are another option where digging is difficult; they should be sized by the maker for the load.",
+    "Posts belong on top of the concrete in a metal base, never buried in it, so they can dry out between storms."
+   ]
+  },
+  {
+   "heading": "Where the deck meets the house",
+   "paragraphs": [
+    "The ledger board is the joint that deserves the closest look. It ought to be bolted clean through, or held with code-listed lag-style screws, into the band joist of the house, and capped with metal or membrane flashing that keeps water off the band. Where an old fieldstone or brick foundation offers no solid band at the right height, a self-supporting deck with a second beam next to the house avoids the problem. Ask which method the drawing shows and the reason for it.",
+    "Snow counts as well. Below an eave, the platform catches what slides off the roof on top of its own share, so framing sizes belong to the code tables for this town's load rather than to whatever the previous deck used."
+   ]
+  },
+  {
+   "heading": "Streams, bogs and paperwork",
+   "paragraphs": [
+    "Any deck fastened to the house is permitted work. When a brook, pond, bog or spring-wet hollow lies inside 100 feet of the digging, expect the town's wetland board to look at the plan, and raise it at the start, since that review can set the pace for everything after."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our pool deck in pictures",
+  "text": "Pictures from Salem, NH, roughly 47 miles east, trace a platform around an above-ground pool: treated lumber framing, gray boards edged by a border course, white railing with dark spindles, and steps both from the house and from the lawn. Framing and finish are there; footings in Templeton ground are not."
+ },
+ "faqs": [
+  {
+   "q": "Capped composite or treated pine?",
+   "a": "Capped composite costs more at purchase and wants only washing. Treated pine starts cheaper and wants a water-repellent coat every few years. Price them side by side."
+  },
+  {
+   "q": "Will my existing joists take fresh decking?",
+   "a": "Only when the house connection is bolted and flashed, a screwdriver will not sink into the joists, and every post stands on a true footing."
+  },
+  {
+   "q": "When is a guard rail required?",
+   "a": "It depends on how far the walking surface sits above the ground below. Have the requirement for your actual height written into the plan."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; 310 CMR 10.02; 780 CMR.",
+ "derived": {}
+}

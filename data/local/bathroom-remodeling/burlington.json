@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "burlington",
+ "meta": "Burlington, MA bathroom remodels: supply lines on outside walls through 28 sub-freezing days, relocated drains, venting the fan outdoors, shower membranes.",
+ "answer": "Burlington's town centre averages 28 days a year that never climb above freezing, and on those days a supply line tucked into an outside wall behind a tub is the pipe most at risk. That, along with drain routes, the fan duct and the membrane under the tile, is what decides whether a bath Waterfront Construction rebuilds will last. Fixtures and layouts in general are covered in [our bathroom overview](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Supply lines in a cold wall",
+   "paragraphs": [
+    "NOAA climate normals for 1991 to 2020 show 28 days in a typical Burlington year when the thermometer at the town centre stays at or below 32 from dawn to dusk. Water lines feeding a tub or lavatory through an outside wall spend those days in the coldest cavity in the house, and older walls often hold little insulation to protect them.",
+    "Gutting the room is the cheapest moment to deal with it. Lines can be rerouted through an interior partition, or the outer cavity can be insulated with the pipe kept toward the heated room. Ask the plan to say which route it takes, and where accessible shutoffs will be placed for each fixture."
+   ]
+  },
+  {
+   "heading": "Where waste and steam go",
+   "paragraphs": [
+    "Relocating a toilet flange, a shower trap or a sink drain means a plumbing permit, filed by a licensed plumber. Over a slab, or over a finished ceiling downstairs, the path a new drain can follow limits what layout is realistic, so settle that question before anyone shops for tile.",
+    "An exhaust fan must end at an outside hood, through a duct of its own. One that blows into attic insulation leaves warm moist air to condense and frost on the underside of the roof deck through January. Pick a fan rated for the room's volume, keep the run short and insulated, and confirm with the electrician that each outlet has ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Membranes and tight rooms",
+   "paragraphs": [
+    "Grout and ceramic shed water, yet both let moisture through over time. A shower needs a fully adhered membrane or a board-and-seam system under the tile, a pan pitched toward the drain, and sealed corners, niches and valve penetrations. Ask which product is used, how the pitch is built, and whether the pan is filled and left overnight as a leak check before tile is set.",
+    "Small baths can feel larger without moving walls: a pocket door in place of a swinging one, a wall-hung vanity that shows more floor, a curbless shower replacing an old tub. Local information sits on the [Burlington page](/service-areas/burlington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Baths from our portfolio",
+  "text": "Our bathroom photos gather several finished remodels from towns we have not published: walk-in showers in tile, a pair of neo-angle enclosures, and a tub with a single swinging glass panel. None was in Burlington, and the pictures show completed rooms, not the waterproofing behind them."
+ },
+ "faqs": [
+  {
+   "q": "Can tile be replaced without a permit?",
+   "a": "Yes. Swapping tile alone needs no building permit; once a drain moves, a plumbing permit is required."
+  },
+  {
+   "q": "Why does the mirror stay fogged with the fan on?",
+   "a": "The duct is often too long, kinked or dead-ends in the attic. A correctly rated fan on a short insulated run to an exterior cap clears steam much faster."
+  },
+  {
+   "q": "Should the tub stay?",
+   "a": "A walk-in shower is easier to use every day; some households want to keep one tub somewhere for bathing small children. It is a family choice, not a code question."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS normals from the PRISM grid; Massachusetts plumbing and electrical codes."
+}

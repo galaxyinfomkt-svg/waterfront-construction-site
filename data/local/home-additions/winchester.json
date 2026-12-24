@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "winchester",
+ "meta": "Home additions in Winchester, MA: setbacks on older lots, the specialized energy code since July 2025, snow drift at roof steps, accessory units.",
+ "answer": "Adding space in Winchester means passing zoning on a lot often drawn before today's rules, building to the state's strictest energy code, and joining new framing to a house that may be a hundred years old. Waterfront Construction plans and builds single-room bump-outs, second stories and accessory apartments. The path from drawing to framing is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The lot decides the shape",
+   "paragraphs": [
+    "Additions always need a building permit and have to meet local setbacks, height limits and lot coverage. Detached houses make up 5,875 of Winchester's 8,521 homes, and many stand on lots platted long before current zoning. A certified plot plan showing the house and lot lines is usually the first thing the town asks for, and it shows early whether the room can go out or only up.",
+    "Since February 2, 2025, state law lets one accessory dwelling unit of up to 900 square feet, or half the main house if smaller, go in by right in single-family zones. A garage conversion or rear wing can qualify, with entrances, parking and design left to the town's bylaw."
+   ]
+  },
+  {
+   "heading": "Built to the specialized code",
+   "paragraphs": [
+    "Winchester moved to the state's specialized energy code on July 1, 2025, after following the stretch code since 2011. New walls, roofs and windows on an addition are inspected against it, which drives insulation depth, air sealing and the blower-door testing before drywall. Ask the designer to show, on the drawings, how the plans comply.",
+    "The roof over new space is designed for a ground snow load of 40 pounds per square foot. Where the addition roof sits lower than the main roof, snow slides and drifts against the taller wall, and the framing has to carry that extra drift."
+   ]
+  },
+  {
+   "heading": "Where old meets new",
+   "paragraphs": [
+    "Floors in an old house seldom line up with a new level floor, and old rafters and joists are often smaller than current tables allow. A good proposal says how the tie-in will be framed, how the new foundation meets the old one, and whether siding and trim will match.",
+    "Heating the new rooms is a decision of its own. Extending an old boiler loop or duct run into a wing it was never sized for leaves the far room cold; a separate heat pump zone avoids that, at a different cost. Get both options priced on the same sheet. Town background is on our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition mid-frame",
+  "text": "Winter videos from Lynnfield, about 8 miles northeast, show new walls in green ZIP System sheathing rising over a gray-sided first floor, roof framing under way. A second case study shows the same house finished with arched windows and white siding."
+ },
+ "faqs": [
+  {
+   "q": "Can my house take a second story?",
+   "a": "Often, if the foundation and lower framing can carry it and zoning allows the height. An engineer checks the structure first."
+  },
+  {
+   "q": "Does an accessory apartment need its own door?",
+   "a": "That comes from the town's bylaw and the design; the state law sets the size cap."
+  },
+  {
+   "q": "Is there a permit for a small bump-out?",
+   "a": "Yes. Any addition needs a building permit and a zoning review."
+  }
+ ],
+ "sources": "ACS table B25024; DOER energy code adoption list; snow: 780 CMR Table 301.2(2); state ADU law, 2025.",
+ "derived": {}
+}

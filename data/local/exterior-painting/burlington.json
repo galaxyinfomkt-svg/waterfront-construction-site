@@ -1,0 +1,44 @@
+{
+ "service": "exterior-painting",
+ "town": "burlington",
+ "meta": "Burlington, MA exterior painting: Greek Revival clapboards under many coats, lead-safe scraping on pre-1978 houses, cold-season timing, no color hearing.",
+ "answer": "Burlington has few old houses, but the ones it has are very old: the state's survey lists 98 buildings and sites, the earliest dated 1640. On any home built before 1978, scraping enough paint to matter turns an exterior repaint into lead-safe work, so any proposal from Waterfront Construction or anyone else should account for it from the first visit. Prep steps and coatings in general are explained in [our exterior painting guide](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Clapboards carrying generations of paint",
+   "paragraphs": [
+    "MACRIS, the Historical Commission's database, records 21 Burlington entries dated before 1800 and 41 from the nineteenth century. The style noted most is Greek Revival, 21 times, then Colonial Revival, 13. Siding on houses like these is often old-growth pine or cedar under many layers, with broad corner boards, pilasters and cornice returns, and the bottom layers should be treated as leaded until a test shows they are not.",
+    "Once scraping, sanding or heat removal on the outside passes 20 square feet, state lead rules govern the work. A sound proposal spells out whether the paint gets tested, how ground sheeting catches chips, and which boards are taken to bare wood versus scraped back and spot-primed."
+   ]
+  },
+  {
+   "heading": "Timing and the parts that fail first",
+   "paragraphs": [
+    "Coatings let go first wherever moisture hangs on: the drip edge of each clapboard, the top of window caps, and end grain on trim. Good prep in those spots means removing loose paint to a firm edge, sanding that edge smooth, priming raw wood before the day ends, and sealing only joints that should be sealed while leaving clapboard laps open so the wall can dry.",
+    "Every can lists a lowest surface temperature and a recoat interval. Late in the year a north wall may stay wet with dew until close to noon, so scheduling counts as much as brand. Ask how cold or damp mornings are handled and the last week of the season the crew will still apply finish coats."
+   ]
+  },
+  {
+   "heading": "Color is your call here",
+   "paragraphs": [
+    "No local historic district or National Register district appears in the state record for Burlington, so no board reviews a new color. The decision rests with you, or with your condominium trustees if the home belongs to an association. The state building code requires no permit for painting. Town facts and contacts sit on the [Burlington page](/service-areas/burlington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is there lead in my trim paint?",
+   "a": "A test that reaches every layer, done by an inspector, answers it. On a house older than 1978, act as if the answer is yes until the result comes back."
+  },
+  {
+   "q": "Is repainting faded vinyl an option?",
+   "a": "It is, using a vinyl-safe formula and staying within the maker's lightness limit, since darker shades absorb sun and can buckle panels."
+  },
+  {
+   "q": "When is the better season for exterior paint?",
+   "a": "Late spring or early fall both work when the wood is dry and night temperatures hold above the label minimum during curing. Autumn jobs need to wrap up before evenings get too cold."
+  }
+ ],
+ "sources": "MHC inventory (MACRIS) through MassGIS; lead regulation 454 CMR; state building code 780 CMR; Chapter 40C."
+}

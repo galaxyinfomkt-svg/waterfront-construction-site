@@ -1,0 +1,44 @@
+{
+ "service": "home-remodeling",
+ "town": "southbridge",
+ "meta": "Home remodeling in Southbridge, MA: removing walls in older houses, reworking multi-unit layouts, finishing basements with escape openings. Free estimate.",
+ "answer": "Southbridge counts 1,568 homes inside large apartment blocks, five units or more, and thousands more in two- to four-family houses, so a layout change here often happens inside one unit of a bigger structure. Waterfront Construction takes out walls, reworks floor plans, converts units and finishes basements. The general scope sits under [home remodeling](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Walls that carry more than they look",
+   "paragraphs": [
+    "Before a wall comes out, find out what rests on it. In older houses, a partition that looks light can carry floor joists from above, and the load has to be picked up by a beam and posts that run down to footings, not to the basement slab. An engineer's beam size belongs on the drawing that goes with the building permit.",
+    "Older frames may also be balloon-framed, with studs running two stories and open bays between floors. Opening one of those walls is the moment to add the fire blocking that was never there."
+   ]
+  },
+  {
+   "heading": "Working inside a multi-unit building",
+   "paragraphs": [
+    "Changing a unit in a building of several households touches shared things: the walls and floors between units, the common stair, shared drain stacks and sometimes a shared heating plant. The building official decides what separation those walls and floors need after the change, so a plan to combine two units, split one, or move a kitchen should go to the town early.",
+    "Work in one unit also reaches the neighbours as noise and dust. Agree on working hours, how the common hall is protected and who tells the other occupants when water or power will be off."
+   ]
+  },
+  {
+   "heading": "Below grade, and the paperwork",
+   "paragraphs": [
+    "A finished basement starts with a dry one: deal with water at the foundation, grading and gutters before framing. Any new sleeping room below grade needs an escape window or door large enough to get out through, as the residential code requires. Changes to walls or layout go under a building permit; the plumber, gas fitter and electrician each file for their own part. Town details are on our [Southbridge page](/service-areas/southbridge)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it possible to open the first floor by taking a wall out?",
+   "a": "Yes, with a building permit, once someone has confirmed whether it bears load and sized a beam if it does."
+  },
+  {
+   "q": "Can a basement room count as a bedroom?",
+   "a": "Only with an escape opening sized to the code, plus the wiring and any plumbing permits."
+  },
+  {
+   "q": "Can two apartments be turned back into one house?",
+   "a": "It is possible, but zoning and the building official both have a say. Ask the town before drawing plans."
+  }
+ ],
+ "sources": "ACS 2020-24, table B25024; residential code R310; Massachusetts permit rules for remodeling."
+}

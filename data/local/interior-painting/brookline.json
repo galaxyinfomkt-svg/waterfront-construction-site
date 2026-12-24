@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "brookline",
+ "meta": "Interior painting in Brookline, MA: plaster walls, calcimine ceilings, the 6 sq ft lead threshold per room, and painting around tenants in rented units.",
+ "answer": "Inside Brookline homes, a paint job usually means prewar plaster, often in a unit someone rents, so surface repair and timing carry most of the work. Waterfront Construction takes interior painting jobs in Brookline. Products and the general process are on the [interior painting page](/services/interior-painting); the [Brookline page](/service-areas/brookline) gives the town overview.",
+ "sections": [
+  {
+   "heading": "Plaster and old ceilings",
+   "paragraphs": [
+    "Old plaster over wood lath splits in lines that follow the lath strips, and it opens at the upper corners of door and window openings as the frame shifts. A hairline split can be cut open into a shallow V, bridged with fiberglass tape and skimmed flat. A section that bulges or sounds hollow when tapped has lost its grip on the lath and needs plaster washers or a cut-out patch before any primer. Paint rolled over loose plaster hides the problem only until the next heating season.",
+    "Ceilings in older houses may carry calcimine, a powdery whiting-and-glue coating from before modern paints, and latex will not stick to it. Wipe a damp cloth across the ceiling: a white smear means the calcimine must be washed off or sealed under an oil-based or purpose-made sealer first. Skip that and the new coat lets go in sheets within months.",
+    "Doors, casings and baseboards in a prewar room have usually been coated with oil many times over. Acrylic laid on top of oil without the right primer scratches off under a fingernail, so ask which primer the estimate names for the woodwork."
+   ]
+  },
+  {
+   "heading": "Lead limits room by room",
+   "paragraphs": [
+    "In a home painted before 1978, the Massachusetts lead-safe rule takes over once the work disturbs more than 6 sq ft of old paint in any one room. Sanding a window stool, scraping a door edge or chiseling out cracked plaster crosses that line quickly. The estimate should list the rooms it covers and the containment for each: plastic on floors and doorways, HEPA vacuums, and a wipe test or cleaning check before the family moves back in."
+   ]
+  },
+  {
+   "heading": "Painting where people live",
+   "paragraphs": [
+    "With only 47% of Brookline homes occupied by their owners, interior painting often happens in rented units or between tenants. A turnover between leases is the easiest window, when rooms are empty and windows can stay open. In an occupied apartment, ask for a room-by-room plan so tenants keep a bedroom and a working kitchen every night, and pick low-odor products for spaces that cannot be ventilated well.",
+    "Painting does not require a building permit anywhere in Massachusetts. In a condominium, read the building rules on work hours and corridor protection before booking dates."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen goes where?",
+   "a": "Flat on ceilings, eggshell or matte on walls, and semi-gloss on trim and doors. Bathrooms and kitchens do better with a scrubbable finish."
+  },
+  {
+   "q": "Should walls be skim-coated before painting?",
+   "a": "Where plaster is cracked in many places, a skim coat gives an even surface. Spot patching is fine when the damage is limited."
+  },
+  {
+   "q": "How should furniture be handled?",
+   "a": "Small things leave the room; beds, sofas and bookcases get pushed to the center and wrapped. Agree on who moves what before day one."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

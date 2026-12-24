@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "plainville",
+ "meta": "Adding space to a Plainville, MA house: lot-line limits, septic capacity for an extra bedroom, the 2025 ADU law, and tying into 1990s-2010s framing.",
+ "answer": "Plainville homeowners who need more room call Waterfront Construction for bedroom wings, family rooms and accessory apartments. What a lot can hold is settled by three checks done ahead of design: distance to the lot lines, the capacity of the septic system if there is one, and the state law on accessory units. Foundations, framing and roof tie-ins are explained on the [additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Three checks before anyone draws",
+   "paragraphs": [
+    "New floor area always requires a building permit, and the footprint must respect the minimum distances Plainville's zoning sets from each property line. A surveyed site plan with the existing house drawn on it is the first document to get. On a narrow parcel, those required distances can cap the size of the wing before cost ever does.",
+    "Homes with a private septic system face a second test. Massachusetts rates a septic system by bedroom count under Title 5, so a room that could be used for sleeping goes to the local health board for review. An older system rated below the new bedroom total might need an upgrade, or the space gets designed as a den without a closet. Confirm with the town whether the property connects to municipal sewer; that one answer can move the budget more than any finish.",
+    "A state law in force from February 2, 2025 lets an owner add one accessory apartment on a single-family lot without a special permit. It may be no larger than 900 square feet, and no larger than half the main dwelling when that is the smaller figure. Single-family houses are 54% of Plainville's housing, so many properties qualify, though a septic lot still has to pass the bedroom review."
+   ]
+  },
+  {
+   "heading": "Tying into a younger house",
+   "paragraphs": [
+    "Building in Plainville never stopped for long: the Census dates 12% of homes to the 1990s, 12% to the 2000s and 9% to the 2010s. Houses from those decades typically carry I-joist floors and manufactured roof trusses, and their vinyl siding is often still available in a matching profile, so the outside of a new wing can blend in.",
+    "The hard part is structural. A truss is engineered as a whole piece and must not be cut to receive a new roof unless an engineer details the change, so the roof connection gets designed first. Footings under the wing go as deep as frost requires, and finished floor height should line up with the existing rooms so nobody steps down at the doorway. Check also whether the furnace or boiler has spare capacity; a separate ductless heat pump for the new rooms is a common answer, and it belongs on the estimate from day one.",
+    "Older houses run the other way: wide trim boards and clapboard exposures that no current product copies. The [Plainville page](/service-areas/plainville) breaks the town's houses down by age."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Documented: a porch built from the ground",
+  "text": "In Needham, roughly 20 miles north, we built a covered porch along the face of a two-story colonial. The photo set runs from digging beside the foundation, through pouring new concrete, to posts and roof framing against a wrapped wall. Since it is an open porch, it does not show insulation, heating or interior finish."
+ },
+ "faqs": [
+  {
+   "q": "Will the health board let me add a bedroom on septic?",
+   "a": "It depends on what the system is rated for. Having the system inspected and its design record pulled before you plan saves a redesign later."
+  },
+  {
+   "q": "What size limit applies to an in-law unit?",
+   "a": "The smaller of 900 square feet or half the floor area of the main house, on a lot zoned for single-family use."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "The permit needs construction drawings. A good estimate states who produces them and whether an engineer signs off on the roof or foundation."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); 310 CMR 15.000; 2025 state ADU law; 780 CMR."
+}

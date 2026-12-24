@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "southbridge",
+ "meta": "Interior painting in Southbridge, MA: lead-safe prep room by room in older homes, painting occupied apartments and units between tenants. Free estimate.",
+ "answer": "Renters live in 57% of Southbridge homes, and 76% of the housing stock went up before 1980. Inside painting here often means an older apartment with someone living in it, so lead-safe prep has to be settled before colour. Waterfront Construction paints rooms, ceilings and woodwork in town. Products and steps are listed under [interior painting](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "The lead line, room by room",
+   "paragraphs": [
+    "Where the building predates 1978, Massachusetts lead regulations kick in once paid prep loosens over 6 square feet of coating inside a single room. A scraped sill plus one door casing in a bedroom can pass that mark, so the estimate ought to flag each room that goes over.",
+    "Past that mark, the room is sheeted and its doorway sealed, scraping is done wet, a HEPA vacuum does the cleanup and a wipe test closes it out before the furniture returns. Under it, ordinary careful prep applies, and dust still goes into a vacuum rather than a broom."
+   ]
+  },
+  {
+   "heading": "Occupied units and turnovers",
+   "paragraphs": [
+    "With a tenant at home, the crew moves through the unit a room per stretch, leaves a clear route to the kitchen and bath, and resets the furniture before leaving each day. Low-odour paints that dry quickly make that easier; the tenant should get the dates on paper.",
+    "Between tenants, a vacant unit can be done all at once, which is the time to repair plaster, re-caulk trim and choose a durable finish that cleans well. Landlords with several units usually benefit from one written colour and sheen spec, so touch-ups match years later."
+   ]
+  },
+  {
+   "heading": "Plaster and old trim",
+   "paragraphs": [
+    "Cracked plaster should be opened, taped and skimmed; filler alone lets the crack come back. To learn what is on old woodwork, wipe an out-of-sight patch with a rag wet with denatured alcohol: latex goes soft and sticky, oil stays hard. Water-based paint laid over oil with no adhesion primer between them comes away in sheets. Interior paint jobs carry no building permit; the [Southbridge overview](/service-areas/southbridge) covers the rest."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can my apartment be painted while I live in it?",
+   "a": "Yes, room by room, with a written schedule and a clear path to the kitchen and bathroom each day."
+  },
+  {
+   "q": "Does a landlord need lead-safe work for a quick touch-up?",
+   "a": "Only if the work disturbs more than 6 square feet of paint in a room in a pre-1978 building. Above that, the full rules apply."
+  },
+  {
+   "q": "Why does new paint peel off old trim?",
+   "a": "Often water-based paint went straight over oil. The alcohol rub described above tells which is there before the first coat."
+  }
+ ],
+ "sources": "Census tables B25003, B25034; 454 CMR 22.00; 780 CMR."
+}

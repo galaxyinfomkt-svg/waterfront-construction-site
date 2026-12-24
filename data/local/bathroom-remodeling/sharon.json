@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "sharon",
+ "meta": "Bathroom remodeling in Sharon, MA: shower waterproofing, drains in old floors, fan ducts through cold attics and pipes on outside walls.",
+ "answer": "Sharon bathrooms are rebuilt by Waterfront Construction, based 27 miles away in Northborough. The parts of a bath that fail are mostly hidden: the membrane behind the tile, the slope of the drain, and the fan duct running through a cold attic. For fixtures, layouts and finishes, see [bathroom remodeling](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Waterproofing behind the tile",
+   "paragraphs": [
+    "Grout lets water through, and tile does little to stop it. What keeps a shower wall dry is the layer behind, whether sheet membrane with every seam overlapped and sealed or a roll-on coating applied to its rated thickness, carried into a drain designed to clamp or bond to it. Green board and plain cement board without a membrane were common in older remodels and are the usual reason a shower wall turns soft after a decade or so.",
+    "The shower floor needs real pitch to the drain, set in a mortar bed or a foam tray, with the threshold, raised or flush, settled at the framing stage. Going flush may mean lowering the joists or the subfloor under it, which has to be checked against what the floor is carrying. Ask the estimate to name the membrane system and to say whether it will be flood-tested before tile goes on."
+   ]
+  },
+  {
+   "heading": "Cold attics, outside walls and the fan",
+   "paragraphs": [
+    "Sharon's climate normals include about 3 nights a year at or below zero Fahrenheit. On those nights a supply pipe in an exterior wall, or a fan duct laid loose across an unheated attic, is where the trouble starts. Moist air from a shower condenses in a cold, uninsulated duct and runs back into the ceiling, and a water line tight to the sheathing can freeze and split.",
+    "State code sends fan exhaust all the way outside through its own cap, and dumping it in the attic or at the soffit does not count. Insulated smooth-wall duct, as short and straight as the framing allows, pitched to drain toward the cap, keeps condensation out of the ceiling. When a wall is open for a new vanity or shower valve, that is the moment to move supply lines to the warm side of the insulation. Every receptacle in the room needs GFCI protection."
+   ]
+  },
+  {
+   "heading": "Drains and permits",
+   "paragraphs": [
+    "Retiling and replacing a fixture in place needs no building permit. Moving a toilet, a shower or a vanity drain does need a plumbing permit, pulled by a Massachusetts-licensed plumber, and moving a wall adds a building permit. In an older house, check how far the old cast-iron stack can be tied into before it has to be replaced. Sharon's office details are on our [Sharon page](/service-areas/sharon)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photos",
+  "text": "The gallery gathers photos from more than one Massachusetts bath we did, including tile walk-ins, a pair of neo-angle enclosures and a tub with a hinged glass screen, all with frameless glass. Their towns are unpublished, so treat none of them as a Sharon room."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be swapped for a walk-in shower?",
+   "a": "Usually, if the drain can be moved to the new location and the floor can take the pitch. If buyers with young children matter at resale, leave a tub somewhere in the house."
+  },
+  {
+   "q": "How big a fan do I need?",
+   "a": "Fans are rated in cubic feet per minute; the right size depends on the room's volume and the length of the duct. A quiet fan on a humidity or timer switch gets used."
+  },
+  {
+   "q": "Is heated floor worth it?",
+   "a": "An electric mat under tile adds comfort on cold mornings and needs its own GFCI-protected circuit and a thermostat. Ask for it to be tested before and after tile is set."
+  }
+ ],
+ "sources": "Freeze data: NOAA normals for 1991-2020. Trade permit rules: state plumbing and electrical codes.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "winchester",
+ "meta": "Replacement windows in Winchester, MA: sash weights and old frames, insert versus full-frame, glass chosen by heating fuel, lead-safe work.",
+ "answer": "Nearly four in ten Winchester houses, 39%, went up before 1940, and their windows usually still sit in the original wooden frames with sash weights in hollow pockets. That frame, more than the new unit, decides how a replacement goes in, and the home's heating fuel decides how much the glass is worth. Window styles and the steps of an install are on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Judging the old frame first",
+   "paragraphs": [
+    "Pocket inserts fit inside the existing jamb once the sashes, parting beads, cords and weights are out. Interior casing and plaster stay untouched, and the cost is lower. The method only works if the jamb is square within a fraction of an inch and the sill is sound wood. A quick test before choosing: remove one stop, then probe the sill and the lower jamb with an awl.",
+    "Full-frame work strips the opening to studs. It is more invasive and more expensive, and it is the right answer when the sill is soft, the frame has racked, or the empty weight pockets are funneling cold air into the wall. With a full-frame install, insist that the quote names the sill pan and the flashing tape; those, more than the window, keep the rough opening dry."
+   ]
+  },
+  {
+   "heading": "Matching glass to the fuel bill",
+   "paragraphs": [
+    "Among Winchester's 8,340 occupied homes, utility gas heats 58%, fuel oil 24% and electricity 15%. Per unit of heat delivered, oil and resistance electric cost more than gas, so those households recover the price of a better U-factor sooner. Compare quotes on the NFRC sticker figures, U-factor and solar heat gain coefficient, rather than on brand.",
+    "Low-e coatings are tuned. A low-gain coating suits west-facing rooms that overheat in July; a higher-gain coating lets more February sun into north and east rooms. Ordering one coating for every opening simplifies the order, though not always the comfort."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Massachusetts treats every window replacement in a pre-1978 home as lead-safe work under 454 CMR 22.00, regardless of size: containment, specific cleanup and a trained crew. That belongs in writing on the scope.",
+    "A building permit is also required statewide for replacement windows. For background on the town, open our [Winchester page](/service-areas/winchester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work you can see",
+  "text": "Our Lynnfield project, about 8 miles northeast, shows black units set in a new addition, three with arched tops, and replacement windows on the main house's wrapped upper floor. Both new openings and replacements appear; no Winchester home is pictured."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my old sash weights?",
+   "a": "Inserts remove the sashes but can leave the pockets; insulating those pockets while the stops are off is worth asking for."
+  },
+  {
+   "q": "Does a heat pump change the window choice?",
+   "a": "It changes the payback, since electric heat is billed differently. The U-factor comparison still applies."
+  },
+  {
+   "q": "Can the 25C credit still be claimed?",
+   "a": "No. It stopped for windows placed in service after December 31, 2025."
+  }
+ ],
+ "sources": "ACS 2020-24, tables B25034 and B25040; lead: 454 CMR 22.00; permit: 780 CMR; federal 25C.",
+ "derived": {}
+}

@@ -1,0 +1,54 @@
+{
+ "service": "home-additions",
+ "town": "burlington",
+ "meta": "Home additions in Burlington, MA: setbacks on detached lots, roof snow where new meets old, the 2025 accessory dwelling rule, and matching the house.",
+ "answer": "Waterfront Construction builds additions in Burlington, where 7,314 of the town's 10,371 homes are detached houses standing on their own lots. Adding floor area brings zoning, sewer or septic, and the state's accessory unit rule into play before anyone draws a plan. The general sequence is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Setbacks decide the footprint",
+   "paragraphs": [
+    "Before sketching rooms, find out which zoning district the lot is in and how far a building must stay from the front, side and rear lines. A plot plan showing the house, the driveway and any shed answers most of it. On a narrow lot a rear addition often fits where a side one would not, and going up over an existing first floor uses no new ground at all.",
+    "A second story over a garage or a one-story wing depends on the foundation underneath. Footings under an old garage slab may never have been sized for living space above, so the walls are opened and the footings checked before that design goes further."
+   ]
+  },
+  {
+   "heading": "Snow where new roof meets old",
+   "paragraphs": [
+    "The code's flat-roof snow figure for Burlington is 30 pounds per square foot, worked out from a ground figure of 50. Where an addition's roof sits lower than the house beside it, wind and sliding snow pile drifts well past that figure against the taller wall. The drawings should show how lower roofs and valleys were sized for drift, not only for the basic load."
+   ]
+  },
+  {
+   "heading": "A unit for family, or one more bedroom",
+   "paragraphs": [
+    "Massachusetts has allowed, since February 2, 2025, one accessory dwelling of up to 900 square feet on a single-family lot without a special permit; if half the main house is smaller, that half is the cap. It still needs a building permit and still has to respect setbacks.",
+    "On a septic system, an added bedroom also goes before the Board of Health under Title 5, because a bigger house can mean a bigger system. Homes on town sewer skip that step. Which applies to your street is a question for the town; contacts are on the [Burlington page](/service-areas/burlington)."
+   ]
+  },
+  {
+   "heading": "Making it look planned",
+   "paragraphs": [
+    "Roof pitch, eave height, window head heights and siding reveal are what make an addition read as part of the house. Ask whether the new cladding will match the old profile, or whether the whole house will be re-clad at the same time."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition on video",
+  "text": "Our winter site videos from Lynnfield, about 8 miles east, follow an addition while it was framed: green ZIP System panels on the new walls above the gray-sided first floor, with the roof framing and red roof sheathing going on. They show the structure stage, not a finished interior."
+ },
+ "faqs": [
+  {
+   "q": "Do I need drawings for the permit?",
+   "a": "Yes, the building department reviews plans for an addition. A structural engineer joins when beams or a second story change how loads travel."
+  },
+  {
+   "q": "Does an accessory unit need a special permit?",
+   "a": "Not in a single-family zone since February 2025, within the size cap, though it still needs a building permit and must meet setbacks."
+  },
+  {
+   "q": "Can we stay in the house during an addition?",
+   "a": "Usually, until the day the new space is opened into the old. Ask when that tie-in happens and how the opening is closed off at night."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR 10th ed. Table 301.2(2); 310 CMR 15.000; MA ADU rule 2025."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "brookline",
+ "meta": "Remodeling a kitchen in Brookline, MA: prewar walls, stacked drains in two- and three-families, condo board rules, gas and electric trade permits.",
+ "answer": "Most Brookline kitchens being redone sit in prewar buildings, many of them stacked one above another in two-families or condominiums, so the plan has to respect shared drains, vents and walls. Waterfront Construction remodels kitchens in Brookline. Layout, cabinet and counter options are on the [kitchen remodeling page](/services/kitchen-remodeling); the [Brookline page](/service-areas/brookline) gives the town background.",
+ "sections": [
+  {
+   "heading": "Stacked kitchens and shared lines",
+   "paragraphs": [
+    "In a two- or three-family, the kitchens are usually stacked, and each sink ties into a drain and vent stack that serves the units above and below. Moving the sink across the room means a new horizontal run with enough slope to that stack, which in a prewar floor may mean notching joists that were never sized for it. Ask the designer to show where every new line will run before cabinets are chosen.",
+    "In a condominium building, the master deed and the board decide how much of that you may touch. A range hood ducted through an exterior wall, a new gas line or a change to the shared stack usually needs written approval, and some buildings forbid ducting through the facade at all. A recirculating hood is the fallback where an exterior vent is refused."
+   ]
+  },
+  {
+   "heading": "What a prewar wall hides",
+   "paragraphs": [
+    "Once the old cabinets come off, a Brookline kitchen wall can reveal plaster on wood lath, ungrounded two-wire circuits, galvanized supply pipe narrowed by decades of scale, and a cast-iron drain section with a crack along its bottom. None of that shows at the estimate visit. The written price should state how hidden conditions are handled: an allowance, a unit rate, or a stop for a change order.",
+    "Floors in older kitchens are often out of level by more than a stone countertop will forgive. Plan time to sister or shim joists before base cabinets go in, or the seams in a quartz or granite top will open."
+   ]
+  },
+  {
+   "heading": "Utilities, trades and permits",
+   "paragraphs": [
+    "Gas in Brookline comes from National Grid and electricity from Eversource. Switching from a gas range to induction often needs a new dedicated circuit, and an older service panel may not have room for it; ask the electrician to check the panel's capacity before the appliance is ordered.",
+    "Swapping cabinets, tops and surfaces without touching the structure needs no building permit in Massachusetts. Removing or shifting a wall does. Relocating the sink or running gas to a new spot is permitted through a licensed plumber or gas fitter, and any added circuit goes through a licensed electrician. With most of the town's homes built before 1978, cutting out painted plaster or trim also brings in the lead-safe rule once the state's per-room threshold is passed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in our records",
+  "text": "The kitchen in our project records is in Mansfield, about 21 miles south of Brookline: white shaker doors, an island in dark veined stone that drops to the floor at its ends, three glass pendant lights and gray backsplash tile. It shows a finished room and its trim detail; it does not show a stacked kitchen in a two-family, a condominium approval or what turned up behind the walls."
+ },
+ "faqs": [
+  {
+   "q": "Can a wall to the dining room come out?",
+   "a": "Often, but in a prewar house it may carry the floor above. An engineer or the building official should confirm before the design depends on it."
+  },
+  {
+   "q": "How long will we be without a kitchen?",
+   "a": "That depends on the scope and lead times for cabinets and counters. Ask for a written schedule with the order dates on it."
+  },
+  {
+   "q": "Can a dishwasher go where there was none?",
+   "a": "Usually, if it can reach the sink drain and a dedicated circuit. In a condo, check whether the board requires a leak pan or shutoff."
+  }
+ ],
+ "sources": "MassGIS utility layers; Census ACS 2020-24 (B25034, B25024); 454 CMR 22.00.",
+ "derived": {}
+}

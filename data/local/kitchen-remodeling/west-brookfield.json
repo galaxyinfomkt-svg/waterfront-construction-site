@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "west-brookfield",
+ "meta": "Kitchen remodeling in West Brookfield, MA: propane ranges, 1960s and 1970s kitchens, wiring behind old walls, and which trades pull which permits.",
+ "answer": "Waterfront Construction remodels kitchens in West Brookfield, where the median house dates from 1967 and only 17% of homes heat with piped utility gas. A new range here is as likely to run on a propane tank or electricity as on a gas main, and that choice shapes the layout. Cabinet, counter and planning details are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Cooking fuel without a gas main",
+   "paragraphs": [
+    "The Census counts 172 West Brookfield households heating with bottled gas and 287 on utility gas, out of 1,675 occupied homes. A house without a street main that wants a gas range runs it from a propane tank, and moving that range to an island means a new line run by a Massachusetts-licensed gas fitter under its own permit, plus a tank and regulator sized for the added appliance.",
+    "A remodel is also a sensible point to weigh going electric. Induction draws enough current to need a dedicated circuit, and an older panel with a modest service may be full once a heat pump or dryer is counted. Ask for a load calculation from the electrician before the cooktop is chosen, not after the cabinets are in.",
+    "Either way, the range hood should vent outdoors through a rigid duct sized to the hood, with makeup air considered if the fan is large."
+   ]
+  },
+  {
+   "heading": "What a 1960s or 1970s kitchen hides",
+   "paragraphs": [
+    "Houses built in the 1960s and 1970s make up 13% and 11% of the town's stock. Their kitchens were laid out for a smaller refrigerator, a single sink and few outlets. Behind the walls, expect two-wire circuits without a ground, a counter run shared with other rooms, and galvanized steel or early copper supply lines. Opening the walls is the chance to bring the counter circuits up to current code with GFCI protection and to replace old supply piping while it is exposed.",
+    "The oldest houses, from before 1940, add other questions: a floor that slopes toward the center, a chimney in the corner where the cabinets need to go, or a wall that turns out to carry the second floor. The estimate should flag which walls will be opened and how unexpected structure will be priced."
+   ]
+  },
+  {
+   "heading": "Permits, room by room",
+   "paragraphs": [
+    "Swapping cabinets, tops and floors, with every wall left standing, is not permitted work. Removing or moving a wall does, and goes to the West Brookfield Building Inspector. Plumbing, gas and electrical permits are filed by those trades on separate forms, not at the building office; the town's permit hours and how filing works are on our [West Brookfield page](/service-areas/west-brookfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in photos",
+  "text": "The kitchen in our case studies is in Mansfield, about 49 miles east. Its photos show white shaker-door cabinets, an island topped in dark veined stone that drops to the floor at the ends, three glass pendant lights and gray backsplash tile. What they cannot show is the wiring and piping inside the walls."
+ },
+ "faqs": [
+  {
+   "q": "Is a prep sink in the island possible?",
+   "a": "It depends on venting and slope. An island sink needs a vent solution, such as an air admittance valve where allowed or a loop vent, and a drain that can fall to the main line, which is harder over a slab."
+  },
+  {
+   "q": "Will induction force a panel upgrade?",
+   "a": "Not always. A load calculation shows whether the existing service can carry it; if not, the panel or service upgrade should be priced as its own line."
+  },
+  {
+   "q": "How do we eat while the kitchen is torn out?",
+   "a": "Plan on a stand-in kitchen: a counter, a small appliance or two and a nearby sink in another room. Talk through where it goes at the estimate."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040, B25034, B25035); MA state building, plumbing, gas and electrical rules."
+}

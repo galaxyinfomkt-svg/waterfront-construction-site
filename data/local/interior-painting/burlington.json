@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "burlington",
+ "meta": "Burlington, MA interior painting: the per-room lead limit in pre-1978 homes, scheduling around tenants and families, plaster and drywall repair first.",
+ "answer": "Roughly one Burlington home in four is rented, since owners live in 74% of them, and in houses or units built before 1978 the lead limit for indoor work applies to each room on its own. Waterfront Construction paints walls, ceilings and trim with that limit in mind. The finishes and steps involved in general are described in [our interior painting guide](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "A lead threshold for each room",
+   "paragraphs": [
+    "Inside a home built before 1978, paid work that disturbs more than 6 square feet of old paint in any one room brings in the state's lead-safe rules. Sanding a sticking door, scraping a window stool and cutting out a cracked plaster patch in the same bedroom can add up past that figure faster than people expect.",
+    "When a room crosses it, the doorway gets sealed with plastic, surfaces are misted and hand-scraped or wet-sanded instead of power-sanded, and the cleanup is checked with wipes before anyone moves back in. Ask the proposal to list by name which rooms will be handled that way and which will not."
+   ]
+  },
+  {
+   "heading": "Tenants, children and daily life",
+   "paragraphs": [
+    "In a rented unit the landlord signs the contract but the tenant lives with the work, so the calendar matters more than usual. Painting one room at a time, keeping a bathroom usable throughout, and giving the household written dates lets both sides plan around it.",
+    "In an owner-occupied house the same questions apply on a smaller scale: who moves and covers the furniture, which rooms are off limits each day, where the cat and the kids go during lead-safe work, and how soon doors and trim can be closed and handled again."
+   ]
+  },
+  {
+   "heading": "Surface repair comes before color",
+   "paragraphs": [
+    "Plaster in an older house develops hairline cracks that return unless they are widened slightly, bridged with mesh tape and filled. In drywall from later decades, popped screws and joints that show under a raking light are the typical fixes. Trim gets degreased and scuffed, and old alkyd enamel needs a bonding primer, or a latex topcoat will peel off in sheets.",
+    "Kitchens and baths take a moisture-rated finish, and stains on a bathroom ceiling are often the first sign a fan is not doing its job, which is worth fixing before repainting. Ceiling work goes first, then walls, then trim and doors, so drips land on surfaces not yet finished. Local details are on the [Burlington page](/service-areas/burlington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How can I tell oil trim paint from latex?",
+   "a": "Wipe an out-of-sight spot with a cotton ball soaked in rubbing alcohol. Latex softens and transfers to the cotton; alkyd stays put."
+  },
+  {
+   "q": "Is it possible to stay home while rooms are painted?",
+   "a": "Yes, working in sequence. Low-odor products help, and any room under lead-safe work stays closed until it passes cleanup."
+  },
+  {
+   "q": "Is a permit needed for indoor painting?",
+   "a": "No. Massachusetts building code exempts painting from permits."
+  }
+ ],
+ "derived": {"26": "100-74"},
+ "sources": "ACS 2020-2024, owner and renter table B25003; lead regulation 454 CMR."
+}

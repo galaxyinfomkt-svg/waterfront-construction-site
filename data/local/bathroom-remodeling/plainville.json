@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "plainville",
+ "meta": "Bathroom remodels in Plainville, MA: stacked baths in two- to four-family buildings, drains and venting, waterproofing a shower, and plumbing permits.",
+ "answer": "Waterfront Construction remodels bathrooms in Plainville, including baths in the town's two-, three- and four-unit buildings, where one bathroom often sits right over another. In a wet room the order of the hidden layers, drain, vent and waterproofing, decides how long the tile lasts. Fixtures, tile and shower glass in general are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "One bathroom above another",
+   "paragraphs": [
+    "Plainville has 590 homes in buildings with two to four units: 263 in two-families and 327 in three- and four-unit buildings, 13% of all housing. In a stacked building the bathrooms usually line up floor over floor and share a drain stack and a vent pipe, so the plumbing of one unit runs through the ceiling of the next.",
+    "That changes the job in a few concrete ways. Shutting off water may affect a neighbour's unit, so the shut-off plan and its times belong in writing. A leak test on the new shower pan, filling it and leaving it overnight before tile, protects the ceiling below as much as the room itself. And moving a toilet even a short distance means rerouting the drain in the floor framing, which can be blocked by a joist or the shared stack; check that before choosing a layout."
+   ]
+  },
+  {
+   "heading": "Water stays behind the tile",
+   "paragraphs": [
+    "Grout and tile are not waterproof. Behind them, a shower needs either a sheet membrane set in thinset, a liquid-applied membrane rolled to the thickness the maker specifies, or a traditional mortar bed over a pre-sloped liner. Green drywall is not a shower backer. Ask the estimate to name the system, carry it over the curb and up past the shower head, and seal every niche and valve opening.",
+    "The floor of a curbless or walk-in shower must slope to the drain without low spots. A linear drain along one wall makes that easier on a small floor and lets the main bathroom floor stay flat.",
+    "The exhaust fan has to vent straight outdoors through its own duct, not into the attic. A fan sized for the room and wired to a humidity sensor or timer clears steam that otherwise feeds mold on the ceiling. Every receptacle in the room needs GFCI protection."
+   ]
+  },
+  {
+   "heading": "Permits and small rooms",
+   "paragraphs": [
+    "Retiling in place needs no building permit. Moving a drain, a toilet or a shower valve needs a plumbing permit from a plumber licensed in Massachusetts, and a new wall needs a building permit. In a house built before 1978, opening painted plaster brings the lead-safe rules in, room by room. More on the town's housing is on the [Plainville page](/service-areas/plainville)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have documented",
+  "text": "Our bathroom photos come from several remodels in Massachusetts whose towns are not published: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower with a hinged glass panel and frameless glass throughout. None of them is in Plainville, and they show finished rooms, not the membrane or drains behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Will my downstairs neighbour lose water during the remodel?",
+   "a": "Sometimes, when the building shares a main shut-off. The plan should say when water is off and for how long each time."
+  },
+  {
+   "q": "Can I swap a tub for a walk-in shower?",
+   "a": "Often, if the drain can be moved and sloped correctly. In a stacked building the floor framing and shared stack decide how far."
+  },
+  {
+   "q": "Why does my bathroom ceiling peel?",
+   "a": "Usually a fan that is too small, vented into the attic, or not run long enough after a shower."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 248 CMR; 780 CMR; 454 CMR 22.00.",
+ "derived": {
+  "590": "263+327"
+ }
+}

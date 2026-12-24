@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "brookline",
+ "meta": "Exterior painting in Brookline, MA: 3,665 inventoried historic buildings, Queen Anne and Shingle Style trim, lead-safe prep, district color questions.",
+ "answer": "Painting a Brookline exterior usually means working on wood that was first coated a century ago or more, so scraping and lead-safe prep take most of the hours. Waterfront Construction paints exteriors in Brookline; the general process is on the [exterior painting page](/services/exterior-painting), and the local districts are listed on the [Brookline page](/service-areas/brookline).",
+ "sections": [
+  {
+   "heading": "A town full of recorded buildings",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory records 3,665 buildings and sites in Brookline. Of the ones with a date, 15 are older than 1800, 1,253 come from the 1800s and 2,061 from the first half of the 1900s; the oldest dated entry is from 1650. The styles recorded most often are Colonial Revival (1,090), Queen Anne (370), English Revival (259), Craftsman (243), Shingle Style (177) and Classical Revival (170).",
+    "Each style asks for a different paint plan. A Queen Anne house carries turned porch posts, spindles, brackets and patterned shingles in the gables, and a three- or four-color scheme means every piece is cut in by hand. Colonial Revival work is mostly long runs of clapboard with crisp white trim, where straight lines and consistent sheen matter. Shingle Style houses were often stained, not painted; putting film-forming paint on shingles that were stained can trap moisture and peel within a few seasons, so find out what the surface was meant to have."
+   ]
+  },
+  {
+   "heading": "Preparation on old coatings",
+   "paragraphs": [
+    "With 86% of the town's housing built before 1980, assume lead in the lower layers until a test says otherwise. Disturbing more than 20 square feet of painted exterior brings in the state lead-safe rule: ground sheeting, misting or HEPA-shrouded tools, no open-flame burning, and a daily cleanup. The estimate should say which method is planned for each surface.",
+    "Old paint stacks can be thick and brittle. Ask how loose paint will be removed, whether bare wood will be primed the same day, and how failing glazing on wood sash is handled. Cracked caulk at corner boards and window casings lets water in behind the new coat; it should come out and be replaced, not painted over. A slow-drying oil primer on weathered spots followed by two top coats of acrylic is a common sequence; the bid should name the primer and the number of coats."
+   ]
+  },
+  {
+   "heading": "Permits and district review",
+   "paragraphs": [
+    "Painting needs no building permit under the Massachusetts code. Inside the Pill Hill, Cottage Farm or another local district, find out whether that commission reviews paint color; some do and many do not. Repairs to trim or a porch that change its look from the street may still need the commission's approval even where color does not."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "When should a Brookline exterior be painted?",
+   "a": "Late spring through early fall, on dry days with steady temperatures above what the paint label lists. Cool nights in October slow curing on north walls."
+  },
+  {
+   "q": "Is stain or paint better on cedar shingles?",
+   "a": "Whatever the shingles already carry. Changing from stain to paint is a long-term commitment to repainting."
+  },
+  {
+   "q": "Can one side of the house be painted this year and the rest later?",
+   "a": "Yes. Keep the color formula, sheen and product name on file so the later sides match."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR; M.G.L. c.40C.",
+ "derived": {}
+}

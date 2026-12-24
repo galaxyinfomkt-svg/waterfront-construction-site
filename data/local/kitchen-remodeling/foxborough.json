@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "foxborough",
+ "meta": "Kitchen remodeling in Foxborough, MA: what 1950s-1970s houses hide behind the walls, which trades pull permits, and a nearby Mansfield kitchen.",
+ "answer": "Waterfront Construction plans and builds kitchen remodels in Foxborough, from new cabinets and counters to a reworked layout with moved plumbing and gas. The age of the house tells a lot about what the walls will hold once they are open. How we approach the room overall is on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The decades most Foxborough kitchens come from",
+   "paragraphs": [
+    "Census counts by decade show three busy building periods for today's homes: 15% date from the 1950s, 12% from the 1960s and another 12% from the 1970s. Kitchens in those houses were often closed rooms, sized for a smaller refrigerator and a single wall of cabinets, and many have been updated once since, sometimes over the original layers.",
+    "That history shapes the demolition. A 1950s house may still have galvanized supply pipe, cloth-insulated wiring or a two-wire circuit with no ground feeding the counters. A 1960s or 1970s kitchen might have a soffit packed with ductwork or plumbing vents, and floor layers stacked several deep over the subfloor. An honest estimate names these as possibilities with an allowance, and it says how the change will be priced if they appear."
+   ]
+  },
+  {
+   "heading": "Layout and the trades behind it",
+   "paragraphs": [
+    "Replacing boxes, tops, tile and faucets where the old ones stood counts as finish work and pulls no building permit. Opening a wall, moving a window or changing a beam is structural and needs one, so an island that replaces a partition starts with someone checking what that partition carries.",
+    "A sink in a new spot is plumbing work, filed and done by a plumber holding a state license. A range that changes place needs a licensed fitter and a gas permit; gas in town comes from Eversource, and a range moved to an island needs its line run under the floor. New counter circuits, a dedicated microwave or an induction cooktop mean an electrical permit. Foxborough asks for rough plumbing and electrical inspections to pass before the building inspection, so those trades go first in the schedule. Where to file in town is on our [Foxborough page](/service-areas/foxborough).",
+    "Before ordering cabinets, settle the appliance list with model numbers. A hood that has to vent outside, a panel-ready refrigerator or a wall oven tower each changes the cabinet drawings."
+   ]
+  },
+  {
+   "heading": "Questions to bring to the estimate",
+   "paragraphs": [
+    "Ask who orders the cabinets and who checks them on delivery, how the kitchen is sealed off from the rest of the house during demolition, and where a temporary sink and refrigerator can go while the room is out of service."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen 3 miles away",
+  "text": "Right next door in Mansfield, roughly 3 miles to the southeast, we photographed a finished kitchen: shaker doors painted white, an island topped in dark veined stone that drops to the floor at the end, a row of three glass pendants and gray tile behind the counters. Only the completed room is pictured; nothing behind the drywall is."
+ },
+ "faqs": [
+  {
+   "q": "Can the island have a sink?",
+   "a": "Usually, but the drain needs proper venting, often an air admittance valve where code allows or a vent run through the floor. That is a plumbing question to settle in the design."
+  },
+  {
+   "q": "Is a waterfall edge practical?",
+   "a": "It protects the island's end from scuffs and looks clean, but it uses more slab, so ask for the counter priced both ways."
+  },
+  {
+   "q": "Do I need a permit just for new cabinets?",
+   "a": "Not for cabinets and counters alone. Any moved plumbing, gas or wiring brings in the licensed trades and their permits."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS gas provider; Foxborough Inspections Dept., read 2026-12-23.",
+ "derived": {}
+}

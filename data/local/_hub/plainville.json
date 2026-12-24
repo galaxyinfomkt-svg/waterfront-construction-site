@@ -1,0 +1,49 @@
+{
+ "service": "_hub",
+ "town": "plainville",
+ "meta": "Plainville, MA home projects: what the Census and state records say about the town's houses, nearby jobs we documented, and a free written estimate.",
+ "answer": "Plainville sits in Norfolk County, roughly 27 miles southeast of our shop at 44 Bearfoot Road in Northborough. Waterfront Construction, run by its owner Ernando Nunes since 2017, takes siding, window, door, deck, paint, kitchen, bath, addition and remodeling work in town. Each estimate is free and lists the job line by line on paper.",
+ "sections": [
+  {
+   "heading": "A town built mostly after the war",
+   "paragraphs": [
+    "Census tables put Plainville at 4,470 homes, with 1978 as the typical year of construction. That year matters on a job site: it is also the cutoff Massachusetts uses for lead-safe work, so roughly half the housing stock sits on each side of the line, and the first question on any estimate is which side a given house falls on.",
+    "The building mix is unusually varied for a town this size. Only 54% of homes are single-family houses. There are 824 units in buildings of five or more, and 333 mobile homes. Owners occupy 70% of the homes and renters the other 30%, so many projects here have to fit around tenants, condominium boards or park rules as much as around the weather.",
+    "The Census places the median home value at $476,000. On a house in that range, a scope that can be compared item for item with a second bid protects the owner far more than a single total at the bottom of a page."
+   ]
+  },
+  {
+   "heading": "Old buildings on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 205 Plainville buildings on file, and the oldest dated entry goes back to 1710. Most of the recorded ones were built in the 1800s. State maps show neither a local historic district nor a National Register district in town, so no commission reviews siding, windows or colour before work starts. The care those old frames need is a builder's judgment call, and the exterior painting page goes into it.",
+    "The town centre is about 236 feet above sea level and the climate is inland New England: long freezing stretches, frost well into spring and about 50 inches of precipitation a year. The service pages below each take one piece of that record and show what it changes on that kind of job."
+   ]
+  },
+  {
+   "heading": "Permits in Plainville",
+   "paragraphs": [
+    "We could not confirm the current address, hours or filing method of Plainville's building office from the town's own website, which refused our connection when we checked in December 2026, so we do not print them here. Ask whoever prices the job to name the permits it needs and who pulls each one. Re-siding, replacement windows, attached decks, additions and wall changes all need a building permit under state rules, and new plumbing, gas or wiring goes through the trade that holds the matching state license."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Documented work closest to Plainville",
+  "text": "No case study inside Plainville is published yet. The nearest one is a kitchen in Mansfield, about 6 miles east: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room only, not the demolition or the work behind the walls. The rest of our documented jobs are on the projects page, each under its real town."
+ },
+ "faqs": [
+  {
+   "q": "Which towns around Plainville do you also serve?",
+   "a": "North Attleborough is about 2 miles south, Wrentham about 4 north and Attleboro about 5 southeast. Foxborough, Mansfield and Franklin are each around 6 miles away, and Norton and Norfolk around 8."
+  },
+  {
+   "q": "Can I check your state registration?",
+   "a": "Yes. Massachusetts lists Waterfront Construction, Inc. under Home Improvement Contractor registration #196540, active through June 8, 2028, and the state's online contractor search shows it."
+  },
+  {
+   "q": "How do I set up an estimate visit?",
+   "a": "Call (508) 816-2726, Monday to Saturday between 7am and 6pm, or send the form on this page with a few photos and a line about the project."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; NOAA RCC-ACIS 1991-2020; USGS elevation."
+}
