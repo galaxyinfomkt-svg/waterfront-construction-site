@@ -1,0 +1,46 @@
+{
+ "service": "home-additions",
+ "town": "amesbury",
+ "meta": "Home additions in Amesbury, MA: tying new framing into older houses, setbacks, septic or sewer, the accessory apartment law and demolition review.",
+ "answer": "Only 12% of Amesbury's homes were built in 2000 or later, so an addition here nearly always ties new framing into an older house. Waterfront Construction takes addition work in the city out of its Northborough office; this page covers what new floor area runs into locally, from zoning and septic to accessory apartments and matching the original, and the process is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Where new framing meets old",
+   "paragraphs": [
+    "Census estimates count 6% of Amesbury homes from the 2000s, 6% from the 2010s and essentially none since 2020. Older framing behaves differently from new: rough-sawn or full-dimension lumber, floors that have settled out of level, ceiling heights that match no stock size today. The addition has to meet the existing building at the floor line and the roof line, so measuring the old structure carefully matters as much as drawing the new part.",
+    "The plan should show how the roofs meet and where water goes at each valley, how the new foundation sits beside the old one without undermining it, and how the floor transition will be handled at the doorway. Siding, trim and window sizes should either match the original or contrast on purpose; a near miss looks worse than either."
+   ]
+  },
+  {
+   "heading": "Zoning, septic and accessory apartments",
+   "paragraphs": [
+    "A building permit is required for any addition, and the new footprint has to respect the setbacks, height limit and lot coverage of its zoning district. Where the house runs on a septic system, an extra bedroom goes to the local health board for a Title 5 review, and the system may need an upgrade. Where the lot connects to the municipal sewer, that review falls away, though new drains still need a licensed plumber's permit.",
+    "From February 2, 2025, state law has let a single-family property add one accessory apartment without a special permit, no bigger than 900 square feet, or half of the principal home's floor area when that figure is lower. The city can still apply reasonable site rules, so read the zoning ordinance before drawing.",
+    "If the project removes part of a building 75 or more years old, such as an ell or a porch, ask the building office early whether the city's demolition review applies; the office details are on our [Amesbury city page](/service-areas/amesbury)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition we filmed going up",
+  "text": "Our winter footage from Lynnfield, some 23 miles south, follows an addition through framing: green ZIP panels cover the new upper walls over a first floor clad in gray, while rafters rise and red roof decking is laid. It documents carpentry, not a Title 5 review or any Amesbury filing."
+ },
+ "faqs": [
+  {
+   "q": "Build up or build out?",
+   "a": "Going up keeps yard and foundation work small, but an engineer has to confirm the old foundation and walls can carry another story. Going out needs a new foundation and room inside the setbacks."
+  },
+  {
+   "q": "Can an accessory apartment go inside the existing house?",
+   "a": "Yes. A basement, attic or attached wing can hold one if it stays within the size cap and meets the building code for a separate dwelling."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not always. A designer can draw a simple addition for the permit, but new beams or loads on old framing need a structural engineer's stamp."
+  }
+ ],
+ "sources": "ACS 5-yr 2020-2024 (B25034); state building code; Title 5; 2025 ADU statute; city code (search copy).",
+ "derived": {
+  "12": "6+6"
+ }
+}

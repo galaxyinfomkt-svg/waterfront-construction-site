@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "danville-nh",
+ "meta": "Interior painting in Danville, NH: 97% of homes are owner-occupied and lived in during the work; prep, drywall repair and the lead rule in pre-1978 rooms.",
+ "answer": "Interior painting in Danville, NH almost always happens in a house someone is living in, since 97% of homes here are owner-occupied. Most interiors are drywall from the 1980s onward, so the work is patching, sanding and the right sheen, with the lead rule reserved for the few older rooms. Our process is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting around a household",
+   "paragraphs": [
+    "With 97% of occupied homes lived in by their owners and only 3% rented, the usual Danville job is a family staying put while rooms are done one or two at a time. Plan the order with that in mind: bedrooms first on a day they can be emptied, kitchen and living areas on a schedule that leaves a path through the house. Furniture moved to the center of the room and covered, floors protected with taped-down paper or drop cloths, and outlet covers and switch plates removed are part of a clean job.",
+    "Ventilation matters in an occupied house with closed windows in winter. Low-odor, low-VOC acrylics make painting in the cold months easier, but rooms still need air moving and time before they are slept in. Ask the estimate which rooms are done each day and how the household moves around them."
+   ]
+  },
+  {
+   "heading": "Drywall of the 1980s and 1990s",
+   "paragraphs": [
+    "Houses of that period were finished in drywall, and after thirty or forty years the common faults are nail pops along the studs, cracked tape at the corners of doors and windows, and seams that show under raking light. Each nail pop should be reset with a screw beside it and spotted, rather than buried under paint. Cracked corners need the tape cut out and re-bedded, or the crack returns in the next heating season.",
+    "Flat or matte finish hides wall flaws on ceilings and large walls; eggshell or satin cleans better in hallways and kids' rooms; semi-gloss on trim and doors. Primer is needed over patches, stains and any change from a dark to a light color, and stain-blocking primer over water marks from an old roof or bath leak."
+   ]
+  },
+  {
+   "heading": "Older rooms and the lead rule",
+   "paragraphs": [
+    "Only 7% of Danville's homes were built before 1940 and 15% before 1980, but in any house older than 1978 the federal EPA lead rule applies once paint disturbance in a single room passes 6 square feet. Scraping a window stool, sanding trim or cutting out cracked plaster can reach that quickly. Containment, no dry sanding by hand without misting, HEPA cleanup and a cleaning check are then part of the job, and a lead test beforehand settles the question.",
+    "Paint itself is finish work; if a repair grows into moving walls or wiring, ask the town what it needs filed. See the [Danville page](/service-areas/danville-nh) for what we could verify about the town."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay in the house while it is painted?",
+   "a": "Yes, in most cases. Schedule rooms so the household always has a bedroom and a path to the kitchen, and keep windows or fans moving air while paint cures."
+  },
+  {
+   "q": "Why do nail pops come back after painting?",
+   "a": "The nail was only covered, not reset. Drive a drywall screw next to it, sink the nail, and spot both with compound before priming."
+  },
+  {
+   "q": "Which rooms need a lead test?",
+   "a": "Any room in a house built before 1978 where paint will be scraped, sanded or cut. A test kit or a lab sample tells you before work starts."
+  }
+ ],
+ "sources": "U.S. Census ACS 2020-2024 (B25003, B25034); EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

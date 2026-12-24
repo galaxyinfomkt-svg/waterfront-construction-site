@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "sandown-nh",
+ "meta": "Home remodeling in Sandown, NH: bearing walls and beams, basement bedrooms with escape openings, 245 units in 3-4 family buildings, and the town permit.",
+ "answer": "Changing the layout of a Sandown, NH house, whether by opening a wall, finishing a basement or splitting a room, is remodeling under the town's permit page and needs a building permit. Waterfront Construction plans the structure and trades before demolition starts; the [home remodeling service page](/services/home-remodeling) lays out the process.",
+ "sections": [
+  {
+   "heading": "Opening a wall",
+   "paragraphs": [
+    "Most layout changes start with one question: does the wall carry load? In a colonial or a split-level, a wall running across the joists near their mid-span usually does, and removing it means a beam sized by calculation, posts carried down to footings, and temporary shoring while the wall comes out. An engineered beam of LVL or steel can often hide inside the ceiling depth; a dropped beam below the ceiling costs less. Ask for the beam size and the load path down to the foundation on the drawing.",
+    "Walls also carry wires, ducts and drain stacks. A small plumbing vent can be rerouted, but a main stack is a bigger job. Cut an inspection hole before the estimate is final."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A finished basement adds living space inside the existing footprint, provided it stays dry. Before framing, look for white mineral deposits on the walls, a musty smell or water marks after rain, and correct grading and gutters first. Rigid foam against the foundation wall holds up better than fiberglass pressed to concrete.",
+    "A basement bedroom needs an emergency escape and rescue opening under the residential code (IRC R310): a window or door large enough to climb out through, with a window well outside it, which in a full-depth basement often means cutting the foundation wall."
+   ]
+  },
+  {
+   "heading": "Two-family and small multi-unit buildings",
+   "paragraphs": [
+    "Sandown is mostly single-family, but the Census counts 245 units in buildings of three or four and 39 in two-family houses. Remodeling one unit in such a building has extra limits: the fire separation between units has to stay intact, shared walls hide shared plumbing and wiring, and in a condominium the association controls whatever lies outside the unit boundary its documents define. Get written approval before work that touches structure, the exterior or common systems.",
+    "Sandown's permit page names remodeling and demolition. File with the Building Inspector, whose office and evening hours are on our [Sandown page](/service-areas/sandown-nh); wiring, plumbing and gas go to New Hampshire licensed trades. In a pre-1978 house, tearing out painted surfaces falls under EPA lead-safe practice."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need an engineer?",
+   "a": "A non-structural change may need only a contractor's drawing; removing a bearing wall calls for a beam calculation. Ask the Building Inspector what the permit set must include."
+  },
+  {
+   "q": "Can a split-level be opened up?",
+   "a": "The wall between kitchen and living room on the upper level is often bearing, and a flush beam can open it. The stairs and level changes stay."
+  },
+  {
+   "q": "Should the whole house be done at once?",
+   "a": "One mobilization saves on demolition and trade visits, while phasing keeps the house livable. Put shared systems such as the electrical service in the first phase."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); IRC R310; Sandown permit page, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

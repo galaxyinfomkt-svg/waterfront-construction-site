@@ -1,0 +1,40 @@
+{
+ "service": "home-remodeling",
+ "town": "rockport",
+ "meta": "Whole-house remodeling in Rockport, MA: opening walls in old frames, multi-unit buildings, basements, and which permits each change needs.",
+ "answer": "Changing the floor plan of a Rockport house often means working in a building with more than one unit, or in a frame old enough that every wall has to be checked before it moves. Waterfront Construction writes the structural work, the trades and the finishes as separate parts of the quote. The general approach to a layout change is on [our remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Buildings with several households",
+   "paragraphs": [
+    "The Census counts 405 Rockport homes in buildings of three or four units and 386 in buildings of five or more, and 19% of all homes are in buildings of two to four units. A layout change in one unit of such a building touches shared things: a common stair, a party wall, a fire separation between floors, a plumbing stack serving the units above and below, and an electrical service that may feed more than one meter.",
+    "That changes the scope. Walls and floors between units have fire and sound requirements, and a new opening or a moved stair has to keep them. Ask the estimator to mark which walls are shared and which are not, and whether the work will affect the units next door, including water shutoffs and noise days. In a building with an owners' association, its written approval may be needed before the permit application.",
+    "Taking out or moving a wall needs a building permit, and new or relocated plumbing, gas and wiring each need a permit from the licensed trade."
+   ]
+  },
+  {
+   "heading": "Old frames and finished basements",
+   "paragraphs": [
+    "In an older single-family house the framing itself sets the rules. Interior walls that look like partitions may carry the floor above, joists may be undersized by modern tables, and post-and-beam frames put loads on points rather than along walls. Before a wall comes out, the house should be checked from the attic down to the foundation, and if a beam is needed, the quote should say whether an engineer will size it.",
+    "A finished basement is the other way to gain space. A new bedroom there needs an emergency escape opening under IRC R310, which usually means cutting the foundation for an egress window and a window well. Basement moisture should be solved before any wall is framed: ask how the walls and slab will be insulated and how water will be kept out.",
+    "Lead is part of any job that opens painted walls in a house built before 1978, and the state lead-safe rules apply once the disturbed area passes the threshold. Permit contacts are on our [Rockport page](/service-areas/rockport)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to take out a wall in Rockport?",
+   "a": "Yes, moving or removing walls needs a building permit, and plumbing, gas or electrical changes need permits from licensed trades."
+  },
+  {
+   "q": "Can I remodel one unit of a two- or three-family house?",
+   "a": "Yes, but shared walls, stairs and plumbing stacks limit what can move, and the other units may be affected during the work. Plan that with the owners or tenants."
+  },
+  {
+   "q": "Can my basement become a bedroom?",
+   "a": "Only with an emergency escape opening, such as an egress window, and with the moisture problem solved first."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25024; IRC R310; state permit rules; lead rule 454 CMR 22.00."
+}

@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "gloucester",
+ "meta": "Home additions in Gloucester, MA: few homes built since 2010, narrow lots, sewer or septic, a by-right backyard cottage and tying into prewar framing.",
+ "answer": "Waterfront Construction plans and builds additions in Gloucester, a city where only 6% of today's homes date from 2010 or later, so more room usually means adding on to a house already standing. Zoning, the sewer or septic question and the match to an old frame are settled before design. The stages of an addition are laid out on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Adding to a small lot",
+   "paragraphs": [
+    "The Census records 4% of the city's homes built in the 2010s and 2% since 2020. With so little new construction, extra floor area comes from building up or out. On a narrow lot in the older neighborhoods, side setbacks can leave almost no room to extend, which pushes the plan toward a second story, a dormer, or a rear addition. Start with a certified plot plan and the zoning table for the district: setbacks, lot coverage and height decide what is possible before an architect draws anything.",
+    "If the plan does not fit those limits, a variance or special permit from the city's zoning board is a separate process with its own hearing and timeline. Have the setback lines drawn on the very first sketch, so nobody designs a room the board would have to approve."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and an accessory unit",
+   "paragraphs": [
+    "Whether the house is on city sewer or a septic system changes what an addition can hold. On septic, adding a bedroom brings the Board of Health into the review under the state's Title 5 rules, and a system sized for fewer bedrooms may need an upgrade first. We have not confirmed which parts of the city are sewered, so check the address with the city before planning bedrooms.",
+    "State law changed on February 2, 2025: on a lot zoned for one family, a separate small apartment of no more than 900 square feet, capped lower at half the floor area of the primary home when that figure is less, no longer needs a special permit. The city counts 7,348 detached houses, each a candidate for that kind of backyard or attached unit for a parent or a tenant. Parking, utilities and a separate entry still have to work on the site."
+   ]
+  },
+  {
+   "heading": "Joining new framing to an old house",
+   "paragraphs": [
+    "A prewar house was framed with lumber that is larger than today's nominal sizes, and its floors have settled for decades. A new floor framed level will meet the old one with a step or a slope unless the transition is planned. Ask the builder to explain how floor heights will line up, how fresh concrete will be doweled to the existing wall, and how the roof lines will meet without a valley that traps snow. Siding, trim and window sizes on the addition should copy the old house so it reads as one building. Permit details for the city are on our [Gloucester page](/service-areas/gloucester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Additions we have documented",
+  "text": "Lynnfield, roughly 20 miles to the west, is where we filmed winter framing: green ZIP System panels going up on the second level over gray siding below, and red roof sheathing being laid. The completed two-story project there has its own case study. Septic and sewer work does not appear in either."
+ },
+ "faqs": [
+  {
+   "q": "What approvals does an addition in Gloucester need?",
+   "a": "A building permit, plus compliance with the lot's zoning limits; where the plan exceeds them, relief from the zoning board comes first."
+  },
+  {
+   "q": "Could a parent live in a small unit behind the house?",
+   "a": "Since 2025, state law lets a one-family lot carry one such unit without a special permit, within the 900-square-foot cap. Septic capacity and parking still have to work."
+  },
+  {
+   "q": "Is a second floor easier than building out?",
+   "a": "On a narrow lot it often is, since the footprint stays inside the setbacks. Whether the old foundation and first-floor walls can carry another story is for a structural engineer to answer before design."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25034, B25024; 310 CMR 15.000; Mass. ADU law, 2025.",
+ "derived": {"6": "4+2"}
+}

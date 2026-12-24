@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "manchester-nh",
+ "meta": "Manchester, NH house painting outside: 28% of homes predate 1940, old clapboard, lead-safe scraping, a short season and the color question.",
+ "answer": "Waterfront Construction handles exterior repainting on houses and multi-family buildings in Manchester, NH. More than a quarter of the city's homes are older than 1940, and on that wood the scraping and priming decide how long the paint lasts. For coating types and how a repaint runs step by step, see our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Pre-1940 wood and its paint history",
+   "paragraphs": [
+    "The Census dates 28% of Manchester's housing to before 1940. A house that age can carry many coats: early oil and lead paints at the bottom, later alkyds, and latex on top. When the layers lose grip on each other, the failure shows as alligator cracking or as wide sheets lifting off the clapboard, and new paint over that only holds as well as the weakest coat underneath.",
+    "The prep plan matters more than the brand of paint. Loose paint is scraped back to a sound edge, and the edges are feathered so they do not telegraph through. Bare wood that has weathered gray is sanded to fresh fiber, because paint does not bond well to the damaged surface layer. Knots and resin pockets get a stain-blocking primer. Split or rotted clapboard, sills and corner boards are replaced or consolidated with epoxy before priming, not filled with caulk. Caulk belongs in vertical joints at trim, never along the bottom edge of a clapboard, where it traps water that the lap is meant to let drain."
+   ]
+  },
+  {
+   "heading": "Scraping lead paint safely",
+   "paragraphs": [
+    "Federal lead rules reach any paid exterior job on a pre-1978 home once the disturbed paint passes 20 square feet, and a real scrape nearly always gets there. The work area is covered with plastic sheeting weighted at the edges, windows and doors nearby are closed, torching paint off is banned, any power sander needs a shroud tied to a HEPA vacuum, and debris is bagged daily. On a tight city lot, the neighbor's yard and driveway may sit within a few feet of the wall, so the containment plan should show how far the sheeting reaches and what happens on a windy day."
+   ]
+  },
+  {
+   "heading": "A short season and tall buildings",
+   "paragraphs": [
+    "Exterior coatings list a minimum temperature for both the wall and the air while they cure, and that takes a long stretch of the year off the calendar here; NOAA normals show about 37 days annually when the city never gets above freezing, and the shoulder months bring cold nights and morning dew. Late-season work should start after the dew dries and stop early enough for the film to set before evening.",
+    "On multi-family buildings with stacked porches, the ceilings, rails and balusters on each level add many hours to the job, and the estimate should list them separately from the walls. We found nothing on the city's pages saying Manchester reviews paint colors; check with the city before a dramatic change on an older building. The city's office is listed on our [Manchester page](/service-areas/manchester-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my house has lead paint?",
+   "a": "If it was built before 1978, assume so until a certified inspector or a lab sample says otherwise."
+  },
+  {
+   "q": "Is it better to strip the house to bare wood?",
+   "a": "Only where the paint has failed throughout. Full stripping takes much longer and disturbs far more lead; sound coats that still grip the wood make a good base."
+  },
+  {
+   "q": "Can vinyl siding be painted?",
+   "a": "It can, using a vinyl-safe formula. Stay within the light-reflectance limit the siding maker publishes, because a deep shade absorbs enough sun to buckle panels."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); NOAA RCC-ACIS normals 1991-2020; EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

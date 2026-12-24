@@ -1,0 +1,50 @@
+{
+ "service": "siding",
+ "town": "gloucester",
+ "meta": "Siding in Gloucester, MA: tall two- and three-family walls, staging, a rain-screen gap for a wet coast, lead-safe tear-off and the city permit.",
+ "answer": "In Gloucester a siding job is often a tall one: a third of the city's homes are in two- to four-unit buildings, a count that takes in the city's three-deckers. Waterfront Construction prices the tear-off, the wall repairs and the new cladding as separate lines, so you can see what each part costs. Materials and trim options are on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Three stories of wall",
+   "paragraphs": [
+    "The Census puts 2,439 homes in two-unit buildings and 2,534 in buildings of three or four units, 4,973 in all. On a two-family or a three-decker the wall surface is large, the top course is three floors up, and porches stacked on the front interrupt every run. The estimate should say how the high walls will be reached, pump jacks, pipe staging or a lift, because that choice drives labor more than the siding itself.",
+    "Shared ownership adds a step. In a condominium two-family, the exterior is often common property, so the association, not one owner, signs the contract. In a rental, tenants need notice before staging goes up past their windows, and access to the back stairs has to stay open while the crew works."
+   ]
+  },
+  {
+   "heading": "What a wet coastal wall needs behind the cladding",
+   "paragraphs": [
+    "NOAA's normals give the city about 49 inches of precipitation a year, and storms off the water drive much of it sideways into lap joints and window heads. Any cladding leaks a little. The job is to let that water out. Ask whether the new siding will sit on a drainage mat or furring strips over the house wrap, leaving a small gap so the back of the boards can dry, and how the window and door heads will be flashed before the first course goes on.",
+    "Fastener grade is the other coastal detail. Stainless or hot-dip galvanized nails hold up near salt air; electro-galvanized ones can bleed rust streaks down a painted board. Fiber cement and vinyl both handle the weather if they are installed to the maker's spacing; cedar shingles suit an older house but want a breathable wall behind them."
+   ]
+  },
+  {
+   "heading": "Before the old clapboard comes off",
+   "paragraphs": [
+    "Nearly half the city's housing was standing before 1940, so old painted clapboard on a building of that age should be treated as lead paint until a test says otherwise. Stripping it is paid work that disturbs far more than 20 square feet outside, which brings in the state's lead-safe rules: ground sheeting, containment and cleanup. Once the boards are off, the sheathing tells the rest of the story. Rotted boards at the sills and under old porch roofs are a real risk on a house that has weathered a century of nor'easters, and the estimate should carry a unit price for replacing them so the surprise has a number.",
+    "Re-siding needs a building permit, filed with the city. If the building is inside the Central Gloucester or Front Street Block local districts, a visible change of material goes to the commission first. Office details are on our [Gloucester page](/service-areas/gloucester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding in our photos",
+  "text": "Our siding photos are from Lynnfield, about 20 miles west: a second story wrapped and clad in white lap siding next to new black windows. They show new cladding going onto a wrapped wall, not a three-story tear-off or staging on a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit needed to re-side a house in Gloucester?",
+   "a": "Yes. Re-siding needs a building permit, and the city takes applications online through its permitting center."
+  },
+  {
+   "q": "Can one owner in a condo two-family re-side their half?",
+   "a": "Usually not alone. The exterior walls are normally common property, so the association's approval and often its contract are needed, and a half-done building rarely matches."
+  },
+  {
+   "q": "Vinyl or fiber cement for a three-decker?",
+   "a": "Both work. Fiber cement is heavier and takes paint; vinyl is lighter and needs no paint but buckles in summer heat if it is nailed tight instead of hung loose. Ask for both on one estimate to compare."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25024; NOAA ACIS/PRISM 1991-2020; 454 CMR 22.00; M.G.L. c.40C; gloucester-ma.gov.",
+ "derived": {"4973": "2439+2534"}
+}

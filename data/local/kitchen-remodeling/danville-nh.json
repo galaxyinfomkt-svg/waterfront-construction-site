@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "danville-nh",
+ "meta": "Kitchen remodeling in Danville, NH: propane heats 35% of homes, so a gas range often means a tank line; layout, trades and what 1990s walls hide.",
+ "answer": "A Danville, NH kitchen remodel often starts with a fuel question, because 630 homes in town heat with propane and a gas range there runs off the same tank. Layout, the trades involved and what a 1980s or 1990s wall conceals set the rest of the plan. The steps of a full remodel are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Cooking with propane",
+   "paragraphs": [
+    "The Census counts 630 Danville homes heated with bottled gas, 35% of occupied homes, against only 15 on utility gas. In a propane house, a new gas range or cooktop is fed from the tank outside, and the appliance has to be set up for liquid propane, usually with an orifice conversion kit that comes with it or is ordered for it. Running a range on the wrong orifices gives a yellow, sooty flame or a burner that will not stay lit.",
+    "Extending a gas line to a new range location is licensed work in New Hampshire, done by a gas fitter who pulls the permit and pressure-tests the line. In a home heated with oil or wood, choosing gas for cooking may mean a new tank and a new line from scratch, so price an induction cooktop alongside it; that needs a dedicated circuit instead."
+   ]
+  },
+  {
+   "heading": "What a 1980s or 1990s kitchen wall holds",
+   "paragraphs": [
+    "Most Danville kitchens are in houses from the last decades of the twentieth century, and many have never been gutted. Open a wall and look for gray polybutylene supply pipe, installed in that era and prone to failing at its fittings; if it is there, the remodel is the moment to replace it. Check the wiring too: kitchens of that age often have too few small-appliance circuits for a modern counter, and the countertop receptacles need GFCI protection.",
+    "Hot-water baseboard heat, common with an oil or propane boiler, often runs along the very wall where new base cabinets will go. Relocating the loop or switching to a toe-kick heater is plumbing work that belongs in the plan, not a surprise on demolition day. A sink moved to an outside wall needs its pipes kept in the warm side of the insulation, or they will freeze in the coldest week."
+   ]
+  },
+  {
+   "heading": "Layout first, then finishes",
+   "paragraphs": [
+    "Draw the work triangle and the clearances before choosing a door style. Leave enough aisle between counter and island for two people and an open dishwasher, keep landing space beside the range and the refrigerator, and plan the vent hood to exhaust outside, not back into the room. Moving a wall turns the job into structural work with a building permit; confirm the town's process before the design is final, and see what we could verify on the [Danville page](/service-areas/danville-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen from our portfolio",
+  "text": "Our documented kitchen is in Mansfield, MA, about 61 miles south: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room. It does not show the gas, plumbing or wiring work, and it is not a Danville kitchen."
+ },
+ "faqs": [
+  {
+   "q": "Can my new range run on the same propane tank as my furnace?",
+   "a": "Usually, if the tank and regulator are sized for both loads. Ask your propane supplier and the gas fitter to confirm the demand before the range is ordered."
+  },
+  {
+   "q": "Do I need a permit to replace cabinets and counters?",
+   "a": "Replacing finishes in place is generally not structural work, but gas, plumbing and electrical changes need permits from licensed trades. Confirm the town's rule before demolition."
+  },
+  {
+   "q": "Is polybutylene pipe a problem if it is not leaking?",
+   "a": "It has a history of failing without warning at fittings. If walls are open anyway, replacing it costs far less than it will after a leak."
+  }
+ ],
+ "sources": "U.S. Census ACS 2020-2024 (B25040).",
+ "derived": {}
+}

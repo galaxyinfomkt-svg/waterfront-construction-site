@@ -1,0 +1,40 @@
+{
+ "service": "interior-painting",
+ "town": "rockport",
+ "meta": "Interior painting in Rockport, MA: plaster repair, lead-safe prep in pre-1978 rooms, rented units and occupied homes. Itemized written estimate.",
+ "answer": "Most interior painting in Rockport happens in houses built before 1980, so the work starts with old plaster and the lead question before any color goes on. Waterfront Construction itemizes prep, repair and coats by room. What an interior job covers is set out on [our interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old plaster and old paint",
+   "paragraphs": [
+    "By the Census decade figures, 80% of Rockport homes were built before 1980. Inside, that means plaster on wood lath in the older ones and early drywall in the mid-century ones, both with decades of coats. Plaster cracks along lath lines and comes loose from the lath where the keys break; a coat of paint on top just shows the crack again within a year.",
+    "Ask the painter how loose plaster will be secured, with plaster washers or adhesive injection, and how cracks will be taped and skimmed. Trim with many coats may need stripping in places where doors bind or detail has filled in. Glossy old oil paint needs to be cleaned and deglossed or primed with a bonding primer before latex will stick.",
+    "In a home built before 1978, disturbing more than 6 square feet of painted surface in a room brings in the state lead-safe work practices: plastic sheeting, no dry sanding without a HEPA vacuum, and specialized cleanup and verification at the end. That is often the case when walls are scraped and patched, so the quote should say which rooms go over the threshold and what the containment costs."
+   ]
+  },
+  {
+   "heading": "Painting around tenants and residents",
+   "paragraphs": [
+    "Owners live in 68% of Rockport's occupied homes and renters in 32%. In a rented apartment the painter works around someone's furniture and schedule, and the unit has to stay livable while rooms are closed. Ask how many rooms will be closed at once, how long each takes to dry, and whether furniture moving is included.",
+    "In an occupied house, the order of work matters: ceilings first, then walls, then trim, with each room cleaned before the next one opens. Ask what paint is used, how much odor to expect, and whether low-VOC products are an option for bedrooms. Closets, stair halls and the backs of doors are easy to leave off a quote, so ask that they be listed or excluded in writing.",
+    "Painting needs no building permit. When comparing estimates, line up the rooms, the surfaces in each, the repairs counted, the primer, the number of finish coats and the lead-safe steps. Town details are on our [Rockport page](/service-areas/rockport)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to paint inside in Rockport?",
+   "a": "No. Interior painting does not need a building permit, though lead-safe rules may apply in older homes."
+  },
+  {
+   "q": "Can cracked plaster be saved?",
+   "a": "Usually. Loose plaster can be reattached and cracks taped and skimmed; full replacement with drywall is rarely needed for painting."
+  },
+  {
+   "q": "Is lead paint a concern in my apartment?",
+   "a": "If the building is older than 1978, yes. Scraping or sanding more than the threshold in a room requires lead-safe work, done and cleaned to the state standard."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25034 and B25003; lead rule 454 CMR 22.00."
+}

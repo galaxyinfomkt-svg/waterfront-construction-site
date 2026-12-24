@@ -1,0 +1,41 @@
+{
+ "service": "interior-painting",
+ "town": "amesbury",
+ "meta": "Interior painting in Amesbury, MA, where 43% of homes predate 1960: lead rules per room, plaster repair, painting around a family or between tenants.",
+ "answer": "In Amesbury, 43% of homes were built before 1960, when lead paint was still common on interior trim, doors and window sash. We take interior paint work in the city, from walls and ceilings to woodwork, and below is how prep and the lead rule apply to each room; the general process is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Older rooms and the lead threshold",
+   "paragraphs": [
+    "Census estimates show 43% of the city's homes predating 1960. In houses of that age, lead often survives in the bottom coats on windowsills, doors, stair parts and baseboards, even when the walls themselves were repainted many times.",
+    "Under state rules, paid work in a pre-1978 home becomes lead-safe work once it disturbs over 6 square feet of paint in a single room. Stripping the stools on three windows plus one door can exceed that by itself. The painter should test or assume lead, then cover the floor, close off the room, skip dry sanding and open flame, and clean with a HEPA vacuum before anyone moves back in.",
+    "Plaster walls crack along the lath. Wide cracks take mesh tape and setting compound, not caulk, and loose plaster needs screw-in washers or a patch before any paint goes on. Ask the estimate to say how much plaster repair is included, and whether ceilings with a sagging section will be secured or only painted."
+   ]
+  },
+  {
+   "heading": "Working around the people who live there",
+   "paragraphs": [
+    "Painting around a family is mostly a scheduling job. Take a room or two at a time, pull furniture to the middle under drop cloths, and finish bedrooms early enough that they can be slept in by evening. Kitchens and baths are easier on days when they can be closed off for a few hours.",
+    "With nearly a third of the city's homes rented, many paint jobs happen between tenants. Lead rules apply in rental units as in owner homes, and state lead law adds duties where a child under six lives, so a landlord should keep records of how the work was done.",
+    "Ceilings take flat paint, walls eggshell or satin, doors and trim semi-gloss, and bathrooms a mildew-resistant product. Old oil-based trim paint needs a bonding primer before latex will stick. No building permit is involved in painting; for related work that does need one, see our [Amesbury city page](/service-areas/amesbury)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the ceilings be painted at the same time?",
+   "a": "If they are stained or yellowed, yes. Ceilings go first so drips land on walls that are still to be painted."
+  },
+  {
+   "q": "Is painting over old wallpaper a good idea?",
+   "a": "Only if the paper is tight to the wall, and even then the seams tend to show. Steaming it off and priming for the leftover glue gives a cleaner result."
+  },
+  {
+   "q": "How do I choose colors?",
+   "a": "Paint large samples on two walls that get different light and look at them in the morning and the evening before deciding."
+  }
+ ],
+ "sources": "ACS 5-yr 2020-2024 (B25034, B25003); lead rule, 454 CMR 22.00.",
+ "derived": {}
+}

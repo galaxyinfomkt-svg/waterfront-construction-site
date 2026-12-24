@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "ipswich",
+ "meta": "Home remodeling in Ipswich, MA: moving walls in timber-framed and mid-century houses, two- to four-family buildings, basements and permits. Free estimate.",
+ "answer": "Waterfront Construction takes on layout remodels in Ipswich, moving walls, joining rooms and finishing basements in single houses and in the town's multi-unit buildings. The structure of the house decides what can move, so that is where the planning starts. The full scope of a remodel is described on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Two framing systems, two sets of rules",
+   "paragraphs": [
+    "An old Ipswich house may be timber-framed: heavy posts and beams joined with pegs, with the walls between them carrying little load. In that kind of frame, a partition can often come out easily, but a post or a summer beam cannot be cut without replacing what it holds. A mid-century house works the other way. Its studs and joists share the load along whole walls, so removing a bearing wall means a new beam, posts to the foundation and a building permit, with the beam sized by someone qualified to do it.",
+    "Before any wall comes down, the estimate should identify which walls bear load and what runs inside them. Plumbing vents, heating ducts and wiring rerouted out of a removed wall are often a large share of the cost. New or moved plumbing, gas and wiring each need a permit from the licensed trade."
+   ]
+  },
+  {
+   "heading": "Two- to four-family buildings",
+   "paragraphs": [
+    "The Census counts 16% of Ipswich homes in buildings of two to four units, and another 816 in buildings of five or more. Remodeling one unit in a two-family or a small apartment house touches shared things: the wall or floor between units, the common stair, the fire separation and sometimes a shared boiler or electrical service.",
+    "In those buildings, ask how the work will keep the fire-rated separation between units intact, how noise and dust will be kept out of the occupied unit next door, and whether utilities to the other unit will be shut off at any point. If the building is a condominium, the association's approval may be needed before work starts on anything structural."
+   ]
+  },
+  {
+   "heading": "Basements and old foundations",
+   "paragraphs": [
+    "Turning a basement into living space starts with water. Old fieldstone or rubble foundations, found under many houses built before 1900, let moisture through, so drainage and a vapor control plan come before framing. A new basement bedroom also needs an emergency escape opening, a window or door large enough to climb out of, under the residential code.",
+    "Ceiling height is the other limit; ductwork and beams often leave less headroom than the floor plan suggests, so measure under the lowest obstruction before planning the rooms. More about local housing is on our [Ipswich page](/service-areas/ipswich)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to remove a wall?",
+   "a": "Yes, a building permit for any wall or structural change, plus trade permits for plumbing, gas or wiring that moves."
+  },
+  {
+   "q": "Can I finish my basement as a bedroom?",
+   "a": "Yes, if it has a code-sized emergency escape opening, enough ceiling height and a dry, ventilated space."
+  },
+  {
+   "q": "Can one unit of my two-family be remodeled while the other is rented?",
+   "a": "Yes, with the separation between units kept intact and the tenant's utilities planned around the work."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; MA permit rules."
+}

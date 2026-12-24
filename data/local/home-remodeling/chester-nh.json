@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "chester-nh",
+ "meta": "Home remodeling in Chester, NH: opening walls in 1970s and 1980s houses, basement bedrooms and egress, two-unit homes, the minor renovation permit.",
+ "answer": "Remodeling a Chester, NH house usually means changing how existing rooms connect: removing a wall, moving a stair or finishing a basement. Waterfront Construction checks the structure and the permit path first, because Chester files renovations under its minor building permit with a scaled site plan. The general remodeling process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Layouts from the 1970s and 1980s",
+   "paragraphs": [
+    "Census tables place 8% of Chester's homes in the 1970s and 12% in the 1980s. Houses from those years were often built with separate formal rooms, a closed kitchen and a center hall, while an owner today may want one larger living space. The wall in the way may be a simple partition or may carry ceiling joists that splice over it, a point load from a second-floor wall or a stair header. Look from the attic or the floor above before pricing anything: joists that lap or butt over the wall mean it is bearing.",
+    "A bearing wall can still come out. The written scope ought to give the beam's dimensions and material, say whether it hangs below the ceiling or sits flush in it, and trace the load down through posts to whatever footing receives them in the basement. A new point load on an old slab or a footing that was never designed for it is the mistake that shows up as a cracked floor a year later. Building work of this kind needs a permit and a framing inspection before walls close."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "A house from the 1980s or later often stands on a full poured foundation, and turning that space into living area adds rooms without touching the footprint. Two conditions come first. The space has to be dry, so check for efflorescence on the walls, stains at the slab edge and how well the gutters and grading shed water before framing. And a room intended for sleeping must have a way out under IRC R310, typically an egress window saw-cut through the concrete wall with an areaway dug outside it.",
+    "On a house with its own well and septic, ask that the pressure tank, treatment equipment and septic pipe cleanouts stay reachable behind access panels, and remember that a bedroom changes the septic design load."
+   ]
+  },
+  {
+   "heading": "Two-unit homes, manufactured homes and the permit",
+   "paragraphs": [
+    "Chester has 80 homes in two-unit buildings and 16 mobile homes in the Census count. Work on a two-unit building brings up the rated wall or floor that separates the units and keeps two households working around the crew, so the schedule and the access route should be written down. A manufactured home has its own construction standard and framing, and structural changes to it need a different plan than a site-built house.",
+    "Chester's minor building permit form covers additions, renovations and accessory buildings, and asks for a scaled site plan with lot lines, setbacks, buildings, septic, wetlands and the well. Electrical, plumbing and mechanical permits are separate. The office contact is on our [Chester, NH page](/service-areas/chester-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "What tells me a wall carries load?",
+   "a": "Look at what lands on it from above: joists that end or overlap on its top plate, a wall stacked on the floor above, or a beam pocket. Have a doubtful wall checked before it goes into a price."
+  },
+  {
+   "q": "Can a finished basement room be used as a bedroom?",
+   "a": "Only with an escape route to the outside, which in a basement means an egress window or door, plus smoke and CO alarms and adequate headroom. The added bedroom also counts against the septic design."
+  },
+  {
+   "q": "Which permit covers a remodel in Chester?",
+   "a": "The minor building permit for renovations, with separate electrical, plumbing and mechanical permits where those trades are involved."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034, B25024); IRC R310; Chester minor permit form, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

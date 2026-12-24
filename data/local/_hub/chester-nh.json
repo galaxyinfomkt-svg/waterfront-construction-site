@@ -1,0 +1,54 @@
+{
+ "service": "_hub",
+ "town": "chester-nh",
+ "meta": "Chester, NH home projects: 1,850 homes, a 1991 median, 23% built in the 2000s, and how the Building Department on Chester Street handles permits.",
+ "answer": "Waterfront Construction handles exterior and interior work in Chester, NH, a Rockingham County town about 48 miles northeast of our Northborough office: siding, windows, doors, decks, painting, kitchens, baths, additions and remodels. The town's Building Department and New Hampshire law set the rules here, and this page lays out the local record each estimate starts from.",
+ "sections": [
+  {
+   "heading": "A town built mostly after 1980",
+   "paragraphs": [
+    "Chester has 1,850 homes in the Census Bureau's latest five-year count, and the median one dates from 1991. The 2000s were the busiest decade on record, adding 23% of everything standing today. The 1990s contributed 16%, the 1980s 12% and the 2010s another 12%, so 64% of the housing went up in 1980 or later. The older layer is real but thin: 16% predate 1940, and the four decades from the 1940s through the 1970s add only 20% combined.",
+    "For a builder that split means two different kinds of job. A house from the 1990s or 2000s usually has OSB sheathing, vinyl or clad windows, a fiberglass tub and the first-generation finishes of a subdivision home, many of them now at the age where they wear out together. A farmhouse or village house from before 1940 is another matter: plank or board sheathing, plaster, older wiring, and paint that almost certainly contains lead somewhere under the top coats.",
+    "Owners live in 98% of Chester homes and renters in 2%, so the person asking for the estimate is nearly always the person who will live with the result. The Census puts the median home value at $552,300. At that value a scope written in plain lines, with materials, quantities and an allowance for damage found during tear-out, is what lets two bids be compared honestly."
+   ]
+  },
+  {
+   "heading": "Ground, weather and the schedule",
+   "paragraphs": [
+    "The town center sits at about 456 feet. NOAA's 1991 to 2020 normals for that spot give an average of 145 frost nights a year and about 46 inches of precipitation, with 36 days that stay below freezing all day. Those figures matter less as a headline than as a planning tool: they decide when concrete can be poured, when paint can cure and how long an opening can be left covered with plastic. Each service page below takes the one number that changes its own work."
+   ]
+  },
+  {
+   "heading": "Permits through the Chester Building Department",
+   "paragraphs": [
+    "The Building Department's permit forms give its address as 84 Chester Street, Chester, NH 03036, with an office line of 603-887-3636. The department notes that its staff are often out on inspections or at training, so call ahead or set an appointment before driving over with drawings. It also says fines may be charged for work begun without the right permit, and asks owners to check with the office before any project starts.",
+    "Two building forms cover most residential jobs. The minor permit, revised in 7.2022, is for additions, renovations and accessory buildings, and its site plan has to be drawn to scale with lot lines, setbacks, existing and proposed buildings, the septic system, wetlands and the well. The major packet adds items such as a septic application, a driveway permit, roof ventilation and a deck design sheet where a deck is part of the job. Electrical, plumbing and mechanical permits go on separate forms. The forms cite New Hampshire RSA 676:13, III, which gives the building inspector 30 days from a complete application to approve or deny a residential permit.",
+    "The department's page also lists what does not need a permit: a re-roof, or residential window and door replacements, when nothing structural changes. We read these town pages through a search-engine copy because the town website refused a direct connection, so confirm the details by phone before a schedule is set. Massachusetts registration and permit rules do not apply in Chester; on houses built before 1978 the federal EPA lead renovation rule does."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The closest project we have documented",
+  "text": "We have not published a Chester job. The nearest one on record is about 12 miles south in Salem, NH: a pressure-treated deck built around an above-ground pool, with gray boards set inside a picture-frame border, white railings over black balusters, and stairs from both the house and the yard. That record covers a deck and nothing else. The other trades are shown on Massachusetts projects in our [projects](/projects) list."
+ },
+ "faqs": [
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "Sandown is about 4 miles away, Derry 6, Hampstead and Danville 7, Londonderry 9, and Atkinson, Manchester and Kingston about 10."
+  },
+  {
+   "q": "Can I just replace my windows without a permit in Chester?",
+   "a": "The Building Department page says residential window and door replacements need no permit when no structural change is made. Widening an opening or adding a new one is a different case, so call the office first."
+  },
+  {
+   "q": "Why does the town want my well and septic on the site plan?",
+   "a": "The minor permit form asks for both, along with wetlands and setbacks, so the inspector can check that new construction keeps its distance from them under the zoning rules."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 housing tables; NOAA normals 1991-2020; Chester Building Department page and permit forms, search-engine copy, Dec. 24, 2026.",
+ "derived": {
+  "20": "1+6+5+8",
+  "64": "12+16+23+12+1"
+ }
+}

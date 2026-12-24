@@ -282,9 +282,17 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Gloucester Inspectional Services Department (City of Gloucester), 3 Pond Road, Gloucester, MA 01930. Per the city website, building permit applications are submitted online through the city's Online Permitting Center, and inspections are scheduled by calling the department.",
+  "permitSource": "gloucester-ma.gov Building Inspector page (gloucester-ma.gov/231/Building-Inspector), Inspectional Services staff directory (gloucester-ma.gov/Directory.aspx?did=21) and a Zoning Board of Appeals document headed 3 Pond Road; search-engine copy read 2026-12-24 because the site refused direct connection (ECONNREFUSED). A third-party guide (jaspector.com) names the portal ViewPoint Cloud, not confirmed on the city site.",
+  "localRule": "Central Gloucester Historic District and Front Street Block are local historic districts (MHC/MACRIS via MassGIS, in the city sheet); exterior changes visible from a public way there go to the district commission under M.G.L. c.40C before work starts.",
+  "notConfirmed": "portal vendor name; office hours (directory and an older permit document disagree); whether the commission reviews paint color; district boundaries by street; demolition delay ordinance; local wetlands ordinance; sewer or septic share; flood zones"
+ },
  "_allowedNumbers": [
   "1",
   "2",
+  "3",
   "4",
   "5",
   "6",
@@ -296,6 +304,7 @@
   "14",
   "20",
   "21",
+  "24",
   "25",
   "29",
   "30",
@@ -321,6 +330,7 @@
   "185",
   "195",
   "212",
+  "231",
   "270",
   "351",
   "715",
@@ -333,12 +343,14 @@
   "1991",
   "2020",
   "2024",
+  "2026",
   "2439",
   "2534",
   "2769",
   "4030",
   "5422",
   "7348",
+  "01930",
   "13444",
   "14867",
   "25003",

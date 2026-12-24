@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "hooksett-nh",
+ "meta": "Window replacement in Hooksett, NH: gas heats 36% of homes and oil 32%, nail-fin frames behind siding, bedroom egress and lead rules on pre-1978 sashes.",
+ "answer": "In Hooksett, NH, 46% of occupied homes heat with oil or bottled propane, so heat escaping past a worn sash is paid for by the gallon. Waterfront Construction quotes each opening on its own line and states how it will be installed. Our [window replacement page](/services/window-replacement) explains the two install methods in detail.",
+ "sections": [
+  {
+   "heading": "How the town heats, and what that means for glass",
+   "paragraphs": [
+    "Hooksett's 5,500 occupied homes split four ways in the Census heating table for 2020-2024. Piped utility gas serves 2,004, or 36%. Oil tanks supply 1,756 (32%), propane cylinders and tanks another 795 (14%), and 662 homes, roughly 12%, heat with electricity. Oil and propane customers pay a delivered price that swings with the market; electric households pay at the meter. Whatever the source, a drafty window shows up on the next bill.",
+    "Compare bids on rated performance rather than brand. Each new unit carries a sticker from the National Fenestration Rating Council, and the two numbers to copy onto every quote are the U-factor, where lower means less heat lost, and the solar heat gain coefficient. North and east walls gain little from winter sun, so the lowest U-factor pays off there. A big window facing south can be ordered with a higher solar gain to collect free heat on clear days. Warm-edge spacers cut the frost line that forms along the bottom of the glass in deep cold, a problem that often gets worse once old drafts are sealed and indoor humidity climbs."
+   ]
+  },
+  {
+   "heading": "Frames from the town's building years",
+   "paragraphs": [
+    "Hooksett's median house dates from 1988, so many windows coming out are vinyl or clad-wood units installed new with a nailing fin. That fin is nailed to the sheathing and lies under the siding and trim. Removing the whole unit therefore means cutting back or lifting the siding around each opening, re-flashing and patching it, which is why full-frame work on these houses is often scheduled together with a siding job.",
+    "Where the old frame is square, dry and firm, a pocket unit can slide inside it and the siding stays untouched, at the cost of a little glass area. Test the lower frame and the sill beneath with an awl; if the point sinks, the opening has to be exposed, repaired, and fitted with a pan that slopes water to the outside before anything new is set. Each line on the quote should name the method chosen for that opening and the reason, with the frame-to-opening gap sealed with window-and-door foam that will not bow the jambs."
+   ]
+  },
+  {
+   "heading": "Egress, permits and old paint",
+   "paragraphs": [
+    "A bedroom window doubles as the emergency exit under residential code section R310. Swapping to a unit with a fatter frame or a different style can shrink the clear opening below what that room requires, so measure the net opening before ordering. The Hooksett pages we read do not say whether a same-size swap needs a building permit; Code Enforcement, listed on our [Hooksett page](/service-areas/hooksett-nh), can answer. In a home built before 1978, the federal EPA renovation rule covers every window replacement as lead work, however small the opening."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have photographed",
+  "text": "Our photographed window work is about 44 miles southeast in Lynnfield, MA: black units, including three with round tops, framed into a two-story addition, and fresh units on the original house's second floor after it was rewrapped. Those went into open walls during a larger remodel, not into a lived-in New Hampshire house as pocket replacements."
+ },
+ "faqs": [
+  {
+   "q": "Should windows and siding be replaced at the same time?",
+   "a": "On a house with nail-fin windows it often makes sense, because full-frame removal disturbs the siding anyway. If the siding is sound, insert windows can be done alone."
+  },
+  {
+   "q": "Why do my new windows fog up inside in winter?",
+   "a": "Tighter windows hold more moisture in the house. Running bath and kitchen fans, and choosing warm-edge spacers, usually helps."
+  },
+  {
+   "q": "Can a bedroom window be replaced with a smaller style?",
+   "a": "Only if the clear opening still meets the escape requirement for that room. Measure the net opening of the new unit before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040, B25035); IRC R310; EPA Renovation, Repair and Painting rule.",
+ "derived": {
+  "46": "32+14"
+ }
+}

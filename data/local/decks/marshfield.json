@@ -1,0 +1,43 @@
+{
+ "service": "decks",
+ "town": "marshfield",
+ "meta": "Deck building in Marshfield, MA: footings below frost, ledger flashing, salt-air fasteners, the floodplain permit and wetland review near the marsh.",
+ "answer": "Waterfront Construction builds and rebuilds decks in Marshfield. Planning starts below the boards, with frost, footings and, on lots near the water, whether the yard lies in a flood zone or close to a wetland. Framing, decking and railings in general are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost and footings",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals put Marshfield at about 106 nights a year below freezing, with as few as 78 and as many as 129 in a given year. Every freeze and thaw works on a shallow footing, so the concrete piers under a deck need to bear below the frost line on undisturbed soil, with each post set in a bracket that keeps its end grain off the concrete. Ask for footing depth and diameter on the plan, and for the soil to be judged once the hole is open; loose sand or wet ground may call for a wider base.",
+    "The ledger, where an attached deck meets the house, is the other weak point. It needs flashing tucked behind the siding and lapped over the board, and through-bolts or rated structural screws into the rim joist, never nails alone. Hot-dip galvanized or stainless fasteners outlast plain steel in salt air, and current treated lumber calls for hangers and screws rated for contact with it."
+   ]
+  },
+  {
+   "heading": "Flood zones, wetlands and the order of permits",
+   "paragraphs": [
+    "An attached deck needs a building permit, filed with the Marshfield Building Department at Town Hall. If the lot sits in the Floodplain Overlay District, the town also requires a floodplain permit, filed with the Building Department before anything goes to the Conservation Commission. Footings in a V or VE zone are a different design problem from a yard near the town center, which by the USGS figure sits about 16 feet above sea level.",
+    "Work within 100 feet of a wetland may need Conservation Commission review under the state rule (310 CMR 10.02), and Marshfield's commission also applies its own local wetlands regulations, ratified in 2022. Find out early whether a marsh, pond or bank is near the planned deck, because that review can set the schedule. The [Marshfield page](/service-areas/marshfield) has more on the town offices."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Decks we have photographed",
+  "text": "Our deck case studies are a pool deck in Salem, NH, about 54 miles northwest, with a pressure-treated frame, a picture-frame border and white railings, and a walk-around video of a deck and stairs with lattice skirting whose town is not published. Neither one shows a deck built in a flood zone."
+ },
+ "faqs": [
+  {
+   "q": "Can a deck sit on concrete blocks laid on the ground?",
+   "a": "Blocks on the surface heave with frost, so even a freestanding deck needs footings below the frost line to stay level. Ask the Building Department whether yours needs a permit."
+  },
+  {
+   "q": "Which decking holds up in salt air?",
+   "a": "Composite and PVC boards do not rot and need no stain; treated pine costs less but needs a finish. Whatever the board, the hidden fasteners and joist hangers decide how long the frame lasts near salt."
+  },
+  {
+   "q": "How do I know if my yard is in a flood zone?",
+   "a": "The town's flood maps show the zones, and the Building Department can confirm a parcel. If the house has a FEMA elevation certificate, keep it with the deck plans."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; USGS; 310 CMR 10.02; Marshfield floodplain and wetlands pages, search copy 2026-12-24.",
+ "derived": {}
+}

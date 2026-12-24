@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "manchester-by-the-sea",
+ "meta": "Interior painting in Manchester-by-the-Sea, MA: plaster repair, old trim and lead per room, rentals and occupied homes, and the prep a bid should list.",
+ "answer": "Inside a Manchester-by-the-Sea house, painting is mostly plaster and trim work, and Waterfront Construction scopes it room by room. More than half the town's homes predate 1960, so cracked plaster, layered trim and lead in the lower coats are the normal starting point, and a quarter of the homes are rented, which adds a tenant to the schedule. The general process is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, trim and old coats",
+   "paragraphs": [
+    "Census estimates put 55% of the town's homes before 1960. Walls of that age are usually plaster on wood or rock lath, and plaster moves: hairline cracks running from door corners, popped nails, and soft bulges where the plaster keys have broken off behind it. Cracks get opened, taped with mesh and skimmed; loose sections are reattached with plaster washers before any coat goes on. Painting over a bulge only hides it until it falls.",
+    "Old trim and doors often carry many coats of oil-based paint. Latex over glossy oil peels unless the surface is cleaned, sanded to dull it and primed with a bonding primer. Ask whether the bid assumes this or prices it separately, since it can be most of the labor on a trim-heavy room.",
+    "Old ceilings are sometimes coated in calcimine or distemper, which a modern paint will not stick to. A wet-sponge test shows it: if the ceiling rubs off chalky, it has to be washed off or sealed first."
+   ]
+  },
+  {
+   "heading": "Lead in each room",
+   "paragraphs": [
+    "For a pre-1978 home, the state lead-safe method applies once hired work disturbs over 6 square feet of paint in a single room. Prepping a sill, a banister and one patched wall can cross that small line together on a job that looks minor. Lead-safe work means plastic over floors and furniture, no dry sanding without a HEPA vacuum, and cleanup verified before the room is used again.",
+    "Ask the bidder how many square feet each room will disturb and how that will be contained. A test of the trim, by a licensed inspector or with an EPA-recognized kit, tells you where the rules apply."
+   ]
+  },
+  {
+   "heading": "Rentals and lived-in homes",
+   "paragraphs": [
+    "One home in four here is renter-occupied, 25% by the Census count. Repainting a vacant unit between leases is the easy case; working while someone lives there takes notice, a room-by-room schedule and a plan for furniture. In a pre-1978 rental where a child under six lives, the owner has duties under the state lead law beyond the painter's work rules, so check them before the job is booked.",
+    "In an owner-occupied house, the order matters: bedrooms done in a day so they can be slept in, kitchens and baths done around use. No building permit is needed for interior paint. Notes on the town are on the [Manchester-by-the-Sea page](/service-areas/manchester-by-the-sea)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should cracked plaster be replaced with drywall?",
+   "a": "Rarely for cracks alone. Repaired and skimmed plaster holds paint well and keeps the original trim depth. Replacement makes sense where the plaster is failing across a whole wall."
+  },
+  {
+   "q": "Which finish hides wavy plaster?",
+   "a": "A dead-flat or low-luster paint, since shine shows every ripple. Kitchens and baths need a scrubbable low-sheen product, and trim and doors take a harder, glossier enamel."
+  },
+  {
+   "q": "Can a painter work while tenants are home?",
+   "a": "Yes, with notice and a schedule. In a pre-1978 unit with lead disturbance, occupants stay out of the work area until it passes cleanup."
+  }
+ ],
+ "sources": "ACS 2020-24, B25034 and B25003; 454 CMR 22.00; Massachusetts lead law.",
+ "derived": {}
+}

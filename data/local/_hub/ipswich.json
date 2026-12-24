@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "ipswich",
+ "meta": "Ipswich, MA home improvement by an owner-led contractor: what the Census and the state inventory show about local houses, and written estimates.",
+ "answer": "Ipswich is on the Essex County coast, about 48 miles northeast of our Bearfoot Road shop in Northborough. Ernando Nunes started Waterfront Construction in 2017 and still runs it himself; for Ipswich houses the company quotes exterior jobs such as cladding, glazing, doors, decks and paint, and interior ones such as kitchens, baths, extra rooms and new floor plans. Each quote is written, broken into lines, and free.",
+ "sections": [
+  {
+   "heading": "Six thousand homes spread over four centuries",
+   "paragraphs": [
+    "The Census puts the Ipswich housing count at 6,224, with owners living in 74% of the occupied ones. The middle year of construction comes out at 1964, and that midpoint hides a wide spread: more than a quarter of the stock predates 1940, while the decades since 2000 added comparatively little.",
+    "For anyone pricing work here, that spread means two different trades under one roof name. A post-war ranch or cape opens up with few surprises; its framing is dimensional lumber, its walls are drywall or thin plaster, and its wiring has usually been touched at least once. A house framed before 1940, and above all one framed before 1800, can hold hand-hewn posts, plank walls in place of studs, horsehair plaster on wood lath and a century of patching laid over the original surfaces. An honest estimate for that second kind of house leaves a priced allowance for what the demolition uncovers instead of pretending to know.",
+    "The Census estimate of the median home value in Ipswich is $745,400. On a property in that range the expensive error tends to be the quick repair that covers a wet sill or a failed flashing for a season or two and then has to be torn out with the finish on top of it."
+   ]
+  },
+  {
+   "heading": "Three and a half centuries on the inventory",
+   "paragraphs": [
+    "Ipswich has 780 buildings entered in the state's historic inventory. Of those with a date, 131 were built before 1800, 344 in the 1800s and 274 in the first half of the 1900s, and the earliest year on record is 1650. Colonial is the style entered most often, with Federal close behind.",
+    "Six areas of town are listed on the National Register: the Brown Stocking Mill, East End, High Street, Ipswich Mills, Meeting House Green and South Green districts. That same map layer records no c.40C district in Ipswich, meaning no local commission whose sign-off is needed for visible exterior work. A Register listing alone puts no extra approval step in front of a private owner repainting or re-siding, though anyone planning exterior work on a listed address should still ask the town whether a preservation restriction is recorded on that property."
+   ]
+  },
+  {
+   "heading": "Permits, and which jobs need one",
+   "paragraphs": [
+    "Building permits for Ipswich are issued by the town's building department. We could not confirm its current filing method on the town's own pages, so ask that office directly before a start date is set rather than relying on a directory listing.",
+    "State rules sort the services roughly like this. New cladding and replacement windows both need a building permit. An attached deck needs one too, and work near a wetland may go to the Conservation Commission first. Paint needs none. Exterior door swaps are left to the local building official. In kitchens and baths, finishes alone need no building permit, but moved plumbing, gas or new circuits are filed by the licensed trade doing them. Additions and wall changes need a building permit and must meet zoning setbacks.",
+    "Each Ipswich service page takes one of the facts above, or the climate and fuel figures behind them, and follows what it changes on that particular job: the old walls on [siding](/services/siding/ipswich), the oil heat on [windows](/services/window-replacement/ipswich), the frost count on [decks](/services/decks/ipswich)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our photographed work nearest Ipswich",
+  "text": "We have not yet published an Ipswich case study. The closest one is in Lynnfield, about 14 miles southwest: a two-story addition sheathed in ZIP System panels, black windows that include three arched-top units, a new front porch and white siding on the remodeled main house. It shows how we build and finish an exterior, on a house of a different age from most of the Ipswich inventory."
+ },
+ "faqs": [
+  {
+   "q": "How far away are you?",
+   "a": "Roughly 48 miles as the crow flies from Northborough. Call (508) 816-2726 between 7am and 6pm, Monday through Saturday."
+  },
+  {
+   "q": "Which towns around Ipswich do you also cover?",
+   "a": "Hamilton, about 4 miles south; Wenham and Topsfield at about 6; Manchester-by-the-Sea, Georgetown, Boxford and Danvers at about 8; and Beverly at about 9."
+  },
+  {
+   "q": "Where can I verify your contractor registration?",
+   "a": "Look up #196540 on the state's home improvement contractor registry; the record is for Waterfront Construction, Inc., valid until 2028."
+  }
+ ],
+ "sources": "US Census 5-year ACS, 2020-2024; MACRIS inventory, MassGIS layer; permit rules from 780 CMR and 310 CMR 10.02."
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "manchester-by-the-sea",
+ "meta": "Decks in Manchester-by-the-Sea, MA: footings for about 102 frost nights a year, ledge and wet ground, coastal hardware, wetland review and the permit.",
+ "answer": "Waterfront Construction builds and rebuilds decks in Manchester-by-the-Sea, where a frame in the yard has to ride out frost, salt air and, on many lots, ground that is either ledge or wet. Those three decide the footings and the hardware before anyone talks about boards. General framing and decking choices are on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "What a coastal winter does to footings",
+   "paragraphs": [
+    "PRISM climate normals for 1991-2020 put the town center at about 102 nights a year below freezing, ranging from 69 in a mild season to 122 in a hard one. Only about 24 days a year stay below freezing all day, and a night at or below zero comes about once a year. Read together, those numbers describe ground that freezes and thaws over and over rather than staying locked hard, and that repeated cycling is what heaves a shallow pier.",
+    "Footings belong below the frost depth the Building Department sets, bearing on undisturbed soil, with a standoff post base so end grain never sits in water on the concrete. Helical piles are an option where digging is hard or the lot is soft; the estimate should name the pier type, size and depth for each post, and the inspector checks holes before concrete is poured."
+   ]
+  },
+  {
+   "heading": "Ledge, wet yards and the 100-foot line",
+   "paragraphs": [
+    "A coastal lot can hold shallow rock in one corner and saturated ground in another, so each post location deserves its own probe before the layout is fixed. Where ledge stops a hole short, the usual fix is a footing pinned to the rock with drilled steel, which the plan should show. Where the ground stays wet, wider footings or piles spread the load.",
+    "Any work within 100 feet of a wetland, a bank or the shore may need Conservation Commission review before the building permit, and on a waterfront lot that line can cross the whole backyard. Find out early which side of it the deck sits on; a freestanding deck does not escape that review."
+   ]
+  },
+  {
+   "heading": "Ledger, hardware and the permit",
+   "paragraphs": [
+    "An attached deck hangs on a ledger bolted through the house rim, and on an older house that rim may be undersized or decayed behind the siding. The siding comes off at the ledger, the rim is inspected, and flashing laps over the top. Through-bolts or rated structural screws at a stated spacing hold it; nails never do. If the rim is poor, a beam on its own posts beside the house removes the load from the wall.",
+    "Salt air eats standard zinc connectors. Ask for hot-dip galvanized or stainless hangers and screws rated for treated lumber, and stainless fasteners if the deck is within sight of the water. Attached decks need a building permit in Massachusetts; where to file is on the [Manchester-by-the-Sea page](/service-areas/manchester-by-the-sea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The deck we can show",
+  "text": "Around an above-ground pool in Salem, NH, about 26 miles northwest, we built a pressure-treated frame with gray decking, a picture-frame border, white railings with black balusters and two sets of stairs. It is an inland yard, so it does not show coastal hardware, ledge footings or wetland review."
+ },
+ "faqs": [
+  {
+   "q": "How deep do the footings have to go?",
+   "a": "To the frost depth the Building Department requires for the town. Have that number written on the permit drawing, along with the pier size for each post."
+  },
+  {
+   "q": "Does a deck near the marsh need Conservation Commission approval?",
+   "a": "If it is within 100 feet of a wetland resource area, it may. File with the commission early; its decision can change where the deck goes."
+  },
+  {
+   "q": "Composite or wood near salt water?",
+   "a": "Both work. Composite needs less upkeep but gets hot in sun and has its own fastener rules; treated or cedar boards need a sealer schedule. The frame underneath is treated wood either way."
+  }
+ ],
+ "sources": "NOAA ACIS, PRISM 1991-2020 normals; MA wetlands regulations, 310 CMR 10.02.",
+ "derived": {}
+}

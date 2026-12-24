@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "manchester-by-the-sea",
+ "meta": "Home improvement in Manchester-by-the-Sea, MA: the town's housing by the numbers, its historic district, the Building Department and a written estimate.",
+ "answer": "Manchester-by-the-Sea is a harbor town in Essex County, about 48 miles east of our office at 44 Bearfoot Road in Northborough. Waterfront Construction, owner-led since 2017, takes exterior and interior projects here, from cladding, windows, doors and decks to paint, kitchens, baths, additions and layout changes, and puts every price on paper, itemized, at no charge.",
+ "sections": [
+  {
+   "heading": "The houses, counted",
+   "paragraphs": [
+    "The Census counts 2,226 homes in Manchester-by-the-Sea, and the typical one was built in 1955. That median hides a split. Some 41% of the housing predates 1940, the 1940s added only 4%, and a later wave in the 2000s accounts for 13%. A remodeling plan therefore has two very different starting points: a prewar house with board sheathing, plaster and generations of repair, or a much newer one where the surprises are fewer and mostly about builder-grade details.",
+    "Owners live in 75% of the homes and renters in the other 25%. The Census puts the median home value at $942,000. On a house in that range, the cost of redoing a shortcut a few years later usually outruns the saving, so it pays to spend estimate time on the layer under the finish: flashing, framing, venting and drainage.",
+    "The town center sits about 15 feet above sea level, right at the harbor. That low, open setting is the reason exterior work here leans on fastener grade, drainage behind cladding and flood maps, subjects each of our service pages takes up where it matters."
+   ]
+  },
+  {
+   "heading": "A long building record",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists hundreds of buildings in town, with Federal and Greek Revival the styles it records most often and the oldest dated entry from 1635. Two districts overlap the old village: one created locally by the town, and one listed on the National Register as the village historic district. Both names appear in the state inventory.",
+    "Those are different things. A National Register listing is an honor and a planning flag; on its own it does not stop a private owner from changing a house. A local district under the state's c.40C act does: exterior work visible from a public way needs the district commission's approval before the building permit. Whether that review covers paint color here we have not confirmed, and the street boundaries of the local district should be checked with the town before a project is designed."
+   ]
+  },
+  {
+   "heading": "Permits and the Building Department",
+   "paragraphs": [
+    "Building permits come from the Manchester-by-the-Sea Building Department. The town lists Town Hall at 10 Central Street, and a business directory places the department there. We could not read how applications are filed, online or on paper, because the town website refused our connection on December 24, 2026, so call the department before preparing an application.",
+    "Plumbing, gas and electrical permits are pulled by the licensed trades doing that work. Near the harbor, marshes or streams, a project within 100 feet of a wetland may need the Conservation Commission first. An older Massachusetts Historical Commission map lists the town among places with a demolition delay bylaw; its current terms are a question to put to the town before tearing down any older structure."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our nearest documented work",
+  "text": "We have no published job in Manchester-by-the-Sea yet. The closest case study with photos is the two-story addition and exterior remodel in Lynnfield, about 14 miles west. Each of our 7 documented jobs is on the projects page under its real town."
+ },
+ "faqs": [
+  {
+   "q": "How far is Manchester-by-the-Sea from your office?",
+   "a": "About 48 miles in a straight line, east of our base in Northborough."
+  },
+  {
+   "q": "Which nearby towns do you also serve?",
+   "a": "Hamilton, about 5 miles away; Beverly, Gloucester and Wenham, about 6; Marblehead, about 7; and Salem, Ipswich and Danvers, about 8."
+  },
+  {
+   "q": "Is my house in the historic district?",
+   "a": "Ask the town. The local district and the National Register district have different boundaries and different effects, and only the local one requires commission approval for exterior changes."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25035, B25003, B25077); MHC MACRIS via MassGIS; USGS; manchester.ma.us, search copy 2026-12-24.",
+ "derived": {}
+}

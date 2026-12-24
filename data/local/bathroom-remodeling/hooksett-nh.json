@@ -1,0 +1,53 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "hooksett-nh",
+ "meta": "Bathroom remodeling in Hooksett, NH: 387 homes in two- to four-unit buildings with stacked baths, shower waterproofing and fans vented through cold attics.",
+ "answer": "Bathrooms in Hooksett, NH run from a fiberglass tub surround in a 1990s colonial to stacked baths in a two- to four-unit house. Drains, venting and waterproofing behind the tile decide whether a remodel lasts. Waterfront Construction prices demolition, rough plumbing and the wet-area system as separate lines; the full scope is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Stacked baths in small multi-family houses",
+   "paragraphs": [
+    "Census counts for 2020-2024 place 116 Hooksett homes in two-unit buildings and 271 in buildings of three or four, 387 in all. In those houses the baths are usually stacked one over another on a shared drain stack, and the water shutoff may serve the whole building. Work on the upper bath affects the unit below: the ceiling under the tub may need opening to reach the drain, neighbors lose water during the tie-in, and any leak after the job shows up in someone else's kitchen.",
+    "Ask for the drain and stack to be inspected with the floor open, since cast iron and old fittings at a shared stack are cheaper to replace while everything is exposed. Insulation in the floor cavity cuts the noise of running water between units."
+   ]
+  },
+  {
+   "heading": "Waterproofing and ventilation",
+   "paragraphs": [
+    "Tile and grout are not waterproof. A tiled shower needs a continuous membrane behind and under it, either a sheet product or a liquid coating over cement board, with a pre-sloped base or a pan that drains to the outlet. Seams, niches, the bench and the valve opening are where leaks begin, so a flood test of the pan before tile goes on is a fair request. A floor that will take tile should be checked for stiffness; bouncy joists crack grout.",
+    "The exhaust fan vents to the outdoors, not into the attic. Hooksett's winters make the duct route matter: an uninsulated duct across a cold attic fills with condensation that drips back into the fan or the ceiling. An insulated, short and sloped duct with a damper at the exterior hood avoids that. All bathroom outlets need ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Small and older bathrooms",
+   "paragraphs": [
+    "About 6% of the town's homes were built in the 1940s and 1950s, when a bath was often a narrow room with an alcove tub at the end. A cast iron tub there may be worth keeping and refinishing, since removing one is heavy work and a new one has to fit the same space. Galvanized supply pipes from that era narrow inside with rust and should be replaced while the walls are open. On houses built before 1978, cutting into painted plaster or trim brings in the federal lead rule.",
+    "Moving a toilet, shower or vanity drain means a plumbing permit pulled by a New Hampshire licensed plumber, and Hooksett's PermitEyes portal lists plumbing permits. Moving a wall is building work for Code Enforcement, listed on our [Hooksett page](/service-areas/hooksett-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our records",
+  "text": "Our bathroom photos are a set from several remodels in Massachusetts, with tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel and frameless glass throughout. The town is not published for these jobs, and none of them is in Hooksett or in a stacked multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be replaced with a walk-in shower?",
+   "a": "Usually, if the drain can be moved to the new outlet and the floor framing allows the slope. A curbless shower needs the floor lowered or built up."
+  },
+  {
+   "q": "Is a fiberglass surround easier than tile?",
+   "a": "It goes in faster and has fewer seams, but it comes in fixed sizes. Tile fits any space and needs a proper membrane behind it."
+  },
+  {
+   "q": "Why does my fan drip in winter?",
+   "a": "Warm, wet air condenses in a cold duct. Insulating the duct and keeping it short and sloped to the outside usually stops it."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024, B25034); EPA Renovation, Repair and Painting rule; Town of Hooksett Code Enforcement page.",
+ "derived": {
+  "387": "116+271",
+  "6": "1+5"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "service": "exterior-painting",
+ "town": "rockport",
+ "meta": "Exterior painting in Rockport, MA on Greek Revival and Federal trim: scraping old coats, lead-safe prep, salt air, and color in the local districts.",
+ "answer": "Painting a house in Rockport is mostly prep on old wood, and the trim on the town's Greek Revival and Federal houses takes more of the hours than the clapboard does. Waterfront Construction breaks a paint quote into prep, repair, priming and finish coats. How the work runs in general is on [our exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The trim the inventory describes",
+   "paragraphs": [
+    "Greek Revival is the style the Massachusetts Historical Commission records most often among Rockport's inventoried buildings, with 95 entries, followed by Federal with 56, Colonial Revival with 33, and Italianate and Colonial with 30 each. Those styles carry a lot of exterior millwork: wide corner pilasters and deep frieze boards on the Greek Revival houses, fanlights and thin cornice moldings on the Federal ones, brackets under the eaves on the Italianate.",
+    "Every one of those pieces has horizontal tops and end grain where water settles. Before any paint goes on, the estimate should list which trim is scraped and primed, which is repaired with epoxy filler, and which is replaced with new stock milled to match. Swapping a molded cornice for flat board saves money once and changes the look of the house for good, so ask how matching profiles are priced.",
+    "Paint failure on old trim usually starts under the surface: moisture from inside the wall or from a failed gutter lifts the coats from behind. A painter who only scrapes the loose flakes will see the same peeling within a few seasons."
+   ]
+  },
+  {
+   "heading": "Lead, salt and the district",
+   "paragraphs": [
+    "On a house built before 1978, disturbing more than 20 square feet of painted exterior surface puts the job under the state's lead-safe rules. In practice that means plastic on the ground, misting or wet scraping, no open-flame burning or dry power sanding without a vacuum shroud, and daily cleanup. Those steps cost time and should be written into the quote, not added later.",
+    "Salt air leaves a film that stops new paint from bonding, so the surface should be washed and allowed to dry before priming, and bare wood primed the same day it is exposed. Ask what primer goes on the bare spots and whether the finish is two full coats.",
+    "Painting needs no building permit in Massachusetts. Rockport's four local historic districts may still apply: a district commission under chapter 40C may review exterior paint color, depending on its own rules, so a house on Broadway, Main Street, in the downtown or on Mount Pleasant and South Street should check before choosing colors. Contacts are on our [Rockport page](/service-areas/rockport)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to paint the outside of my Rockport house?",
+   "a": "No building permit is needed. If the house is in a local historic district, ask the commission whether it reviews color."
+  },
+  {
+   "q": "Can old trim be saved or does it need replacing?",
+   "a": "Much of it can be saved with epoxy repairs if the wood is sound below the surface. Pieces soft through should be replaced with matching profiles."
+  },
+  {
+   "q": "When is the right time of year to paint near the water?",
+   "a": "When the wood is dry and temperatures stay within the paint maker's range through the day and night. Ask the painter which product limits apply."
+  }
+ ],
+ "sources": "MACRIS inventory via MassGIS; lead rule 454 CMR 22.00; M.G.L. c.40C; 780 CMR."
+}

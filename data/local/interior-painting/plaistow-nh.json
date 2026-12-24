@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "plaistow-nh",
+ "meta": "Interior painting in Plaistow, NH: a town whose median home dates to 1978, the 6 sq ft lead limit per room, and painting around tenants in 22% rentals.",
+ "answer": "The median house in Plaistow, NH was built in 1978, right at the line where the federal lead rule ends, so the first question for any interior repaint is the build year. Waterfront Construction sorts rooms by age and use before quoting; what our interior work includes is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Before 1978, or after",
+   "paragraphs": [
+    "For pre-1978 homes, federal lead-safe practices start when hired work disrupts over 6 square feet of paint inside one room. Easing a sticking door, scraping a sill and cutting out loose plaster together cross that line quickly. Past it, doorways and vents are taped off in plastic, sanding is done wet or with a vacuum-shrouded tool, and cleanup is verified before the room is used again.",
+    "Because so many houses here were built in the years either side of that cutoff, read the year from the assessor's record rather than the listing sheet. A house finished in 1978 or later sits outside the rule; one completed a year earlier does not. For a home from the 1980s, the main question becomes the condition of the drywall and the trim, not lead."
+   ]
+  },
+  {
+   "heading": "Prep that decides the finish",
+   "paragraphs": [
+    "Paint follows the surface. Nail pops, open seams at drywall corners and cracked caulk at trim joints show through two topcoats. Shiny trim enamel needs scuffing or an adhesion primer, and latex laid straight over oil lets go in strips. Old leak marks overhead bleed through latex and need a stain-blocking primer.",
+    "Ask the estimate to list each room's prep, primer and number of finish coats, and the sheen for walls, ceilings and trim. A flat finish hides drywall flaws on ceilings; an eggshell or satin wall can be wiped; semi-gloss on doors and trim takes the most handling. Sprayed popcorn ceilings from before the 1980s sometimes contain asbestos, so send a scraping to a lab before anyone sands, scrapes or skims one."
+   ]
+  },
+  {
+   "heading": "Rentals and occupied homes",
+   "paragraphs": [
+    "Renters occupy 22% of the town's homes. Painting a rental between tenants is simple; painting around people who live there is not. Furniture is shifted and draped one space at a time, one bathroom stays usable, and drying times are planned around bedrooms. In a pre-1978 rental, the EPA rule also requires the tenants to be given the lead hazard pamphlet before the work starts.",
+    "Painting needs no building permit under the town's guidance. Other projects that do are listed on our [Plaistow page](/service-areas/plaistow-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "My house was built in 1978. Does the lead rule apply?",
+   "a": "No. The federal rule covers homes built before 1978. Confirm the year on the assessor's record."
+  },
+  {
+   "q": "Can rooms be painted while we live in the house?",
+   "a": "Yes, one area at a time, with furniture covered and the bedrooms scheduled so nobody sleeps in fresh paint."
+  },
+  {
+   "q": "Why is the paint on my trim peeling?",
+   "a": "Usually latex was put over oil-based paint without a bonding primer. The loose paint has to come off before recoating."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25035, B25003); EPA RRP rule; Plaistow permit guidance, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

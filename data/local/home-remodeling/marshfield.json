@@ -1,0 +1,41 @@
+{
+ "service": "home-remodeling",
+ "town": "marshfield",
+ "meta": "Home remodeling in Marshfield, MA: removing bearing walls, old wiring, basement bedrooms with egress, condo units in larger buildings, permits.",
+ "answer": "Waterfront Construction changes the layout of Marshfield homes: walls moved or removed, a finished basement, a reworked plan in a house or a condo unit. The work starts with structure, then plumbing, gas and wiring, then finishes, and each step has its own permit question. The general scope is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out a wall in a 1968 house",
+   "paragraphs": [
+    "Half of Marshfield's housing was built before 1968 and half after. A house from those years is likely to have a center bearing wall over a beam line in the basement, and rafters or trusses above that may or may not rest on interior walls. Before any wall comes out, someone has to trace what it carries from the roof down to the footing. A bearing wall replaced by a beam needs posts with solid bearing below, and the building permit will ask for the beam size.",
+    "Wiring from those decades can include ungrounded circuits and, in some houses, aluminum branch wiring, and ducts and pipes often run inside the very walls being moved. A sound estimate says what happens to each: rerouted, replaced or capped, and by which licensed trade."
+   ]
+  },
+  {
+   "heading": "Basements and condominium units",
+   "paragraphs": [
+    "A finished basement adds living space with no new footprint, but a basement bedroom needs an emergency escape and rescue opening (IRC R310), usually an egress window with a well outside. Check for water first; a basement that is dry in August can still take water in a spring storm. A sump, drainage at the foundation walls and insulation that tolerates damp belong ahead of drywall.",
+    "The Census counts 1,329 Marshfield homes in buildings of five or more units. Remodeling a condominium unit means working within the association's rules on hours, contractors, noise and which walls belong to the owner. Plumbing stacks and fire separations between units usually stay put, and work that touches them needs board approval as well as permits.",
+    "Inspections follow the order of the work: framing is seen before insulation, and rough plumbing and wiring before the walls close. Build the schedule around those visits, because drywall hung ahead of an inspection has to come back off.",
+    "Layout and wall changes need a building permit, and moved plumbing, gas or wiring need permits from licensed trades; the [Marshfield page](/service-areas/marshfield) says where they are filed."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I open the kitchen to the living room?",
+   "a": "Often, if the wall's load can go onto a beam, either dropped below the ceiling or set flush with it. A flush beam takes more work in the floor above."
+  },
+  {
+   "q": "Is finishing a basement worth it if it sometimes takes water?",
+   "a": "Not until the water is solved. Tile floors and closed-cell foam tolerate damp, but they do not replace drainage."
+  },
+  {
+   "q": "Do I need the condo board's approval?",
+   "a": "For anything beyond paint and finishes, usually yes. Bring the plan to the board before ordering materials."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035, B25024); IRC R310.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "hooksett-nh",
+ "meta": "Interior painting in Hooksett, NH: 19% of homes are rented, the lead rule per room in pre-1978 houses, drywall repair and soot in 83 wood-heated homes.",
+ "answer": "Interior painting in Hooksett, NH ranges from a rental turned over between tenants to an owner's whole house painted while the family lives in it. Waterfront Construction plans the order of rooms, the prep and any lead-safe steps before a brush comes out. What a full interior job includes is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rentals and lived-in rooms",
+   "paragraphs": [
+    "Renters occupy 19% of Hooksett's occupied homes in the Census 2020-2024 survey. For a landlord, the useful window is usually the gap between leases, when rooms are empty and can be painted in sequence without moving furniture. If a tenant is still in place, the schedule should say which rooms are closed on which days and how long each needs to air out. Low-odor, low-VOC paints shorten that, though bedrooms still need ventilation overnight.",
+    "In an occupied house, the estimate should say who moves the furniture, how floors and fixtures are covered, and which switch plates, outlet covers and hardware come off and go back. Painting ceilings first, then walls, then trim and doors keeps drips off finished surfaces."
+   ]
+  },
+  {
+   "heading": "The lead threshold, room by room",
+   "paragraphs": [
+    "About 33% of the town's homes predate 1980. In one built before 1978, the federal renovation rule applies to paid interior work that disturbs more than 6 sq ft of painted surface in a room. Sanding window stools, scraping a door frame or cutting out a section of plaster can pass that quickly. Above the threshold the room is sealed with plastic, the work is done with wet scraping or a shrouded sander on a HEPA vacuum, and the room is cleaned and checked before anyone moves back in.",
+    "The rule also has a notice requirement for rentals and occupied homes: before the work, owners and tenants of a pre-1978 home receive EPA's Renovate Right pamphlet. Ask the painter how they handle it, and keep the signed record."
+   ]
+  },
+  {
+   "heading": "Drywall, soot and sheen",
+   "paragraphs": [
+    "Most of Hooksett's houses have drywall rather than plaster. Common repairs are nail pops, cracked tape at ceiling corners and dents along hallways; each needs mud, sanding and a primer spot before the finish coat, or the patch shows through as a dull mark.",
+    "The heating table lists 83 homes in town that burn wood as their main heat. A woodstove leaves a film of soot on walls and ceilings that new paint will not stick to well, and it can bleed through. Those rooms should be washed with a degreasing cleaner and sealed with a stain-blocking primer first. Flat paint hides ceiling flaws; eggshell or satin washes better on walls, and semi-gloss holds up on trim, kitchens and baths. Our [Hooksett page](/service-areas/hooksett-nh) has the rest of the town's housing figures."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay in the house while it is painted?",
+   "a": "Usually yes, if the work moves room by room. Pre-1978 rooms where lead paint will be disturbed should be empty until they are cleaned and checked."
+  },
+  {
+   "q": "Do I need primer over paint that is already there?",
+   "a": "Not on clean, sound paint in a similar color. Patches, stains, soot, glossy surfaces and big color changes need primer."
+  },
+  {
+   "q": "What should the estimate list?",
+   "a": "Rooms, surfaces, number of coats, the paint line and sheen, repair work, furniture handling and any lead-safe steps."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25003, B25034, B25040); EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

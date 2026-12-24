@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "plaistow-nh",
+ "meta": "Home remodeling in Plaistow, NH: layout changes under the 2021 ICC codes, 469 homes in buildings of five or more units, bearing walls and basements.",
+ "answer": "Plaistow, NH says it has adopted the 2021 ICC building codes, and those set the bar for any remodel that moves a wall, finishes a basement or reworks a stair. Waterfront Construction scopes the structure and the trades before the finishes; what a layout remodel covers is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condos and larger buildings",
+   "paragraphs": [
+    "The Census counts 469 Plaistow homes in buildings of five or more units. In a condominium, the walls between units, the floor and ceiling structure, and often the plumbing risers belong to the association, not the owner. Moving an interior partition inside the unit is usually yours to decide; cutting a floor, relocating a kitchen wet wall or opening a wall that holds a common pipe is not. Read the master deed and ask the management company for its alteration rules before any plan is drawn.",
+    "Fire-rated separations between units have to be kept intact. Every new outlet box or pipe penetration in one of those walls gets sealed with a listed firestop material, and the inspector will look for it."
+   ]
+  },
+  {
+   "heading": "Opening up a floor plan",
+   "paragraphs": [
+    "Taking out a wall between the kitchen and living room is the most requested change, and the first question is what the wall carries. A wall running across the joists near the middle of the house usually holds the floor or roof above. Removing it means a beam sized for the span and load, posts that carry the load down to a footing in the basement, and temporary shoring while the work is done.",
+    "Ask for the beam size and the post locations on the drawing, and check what is inside the wall before pricing it. Duct runs, a plumbing vent or a gas line in that cavity can cost as much to reroute as the beam itself."
+   ]
+  },
+  {
+   "heading": "Basements and the oldest houses",
+   "paragraphs": [
+    "A quarter of the town's homes, 25%, were built before 1960. Their basements often have low beams, a fieldstone or block wall that takes on water in spring, and stairs steeper than current code. A finished basement needs a dry wall first: grading, gutters and, where water still comes through, an interior drain and sump before any framing.",
+    "A basement bedroom needs an emergency escape opening under IRC R310, which usually means cutting a larger window into the foundation and digging a window well. New plumbing, gas and wiring go to New Hampshire licensed trades and the town's own inspectors. The department's address is on our [Plaistow page](/service-areas/plaistow-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Structural work we documented",
+  "text": "The closest structural work in our files is a covered porch added across a two-story colonial in Needham, MA, 39 miles south: excavation beside the house, a new concrete foundation, porch posts and roof framing, and Tyvek on the wall behind. It shows framing and footings, not an interior layout change or a condominium."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to remove an interior wall?",
+   "a": "Yes, when the wall is structural, and most layout changes come with trade work that needs its own permit. Ask the building office before demolition."
+  },
+  {
+   "q": "Can my condo unit get an open kitchen?",
+   "a": "Often, if the wall is not structural and holds no shared pipes. The association's alteration rules decide first, then the town permit."
+  },
+  {
+   "q": "My basement is damp. Can it still be finished?",
+   "a": "Only after the water is handled. Framing over a wet wall traps moisture and grows mold behind the drywall."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024, B25034); Plaistow Building Department page, search-engine copy, Dec. 24, 2026; IRC R310.",
+ "derived": {}
+}

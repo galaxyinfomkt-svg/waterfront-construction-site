@@ -1,0 +1,53 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "hooksett-nh",
+ "meta": "Kitchen remodeling in Hooksett, NH: 31% of homes built since 2000, older kitchens from the 1960s and 1970s, NH-licensed trades and permits via PermitEyes.",
+ "answer": "A kitchen remodel in Hooksett, NH can mean anything from refacing a kitchen built after 2000 to gutting one from the 1960s down to the studs. What the house hides behind the cabinets decides which trades and permits the job needs. Waterfront Construction itemizes demolition, rough work and finishes; layouts and materials are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Three generations of kitchens",
+   "paragraphs": [
+    "Census figures for 2020-2024 count 21% of Hooksett homes from the 1960s and 1970s and 31% built in 2000 or later. Those two groups call for different jobs. A kitchen from the 1960s or 1970s often has a closed or galley layout, undersized circuits, ungrounded outlets and sometimes branch wiring in aluminum, which needs specific connectors or replacement when walls are opened. Galvanized or early copper supply lines and a steel gas pipe to the range are also worth checking at that age.",
+    "Kitchens from the 1980s and 1990s, the town's biggest building years, tend to be oak cabinets under a dropped soffit. Before a soffit is torn out to get taller uppers, find out what runs inside it; a duct, a plumbing vent or a pipe to an upstairs bath will need rerouting and changes the price. In a house built after 2000 the wiring and plumbing are usually close to current, and a new layout, counters and cabinets may be the whole job."
+   ]
+  },
+  {
+   "heading": "Trades and permits",
+   "paragraphs": [
+    "Wiring, plumbing and gas work in New Hampshire is done by electricians, plumbers and gas fitters holding New Hampshire licenses, each pulling a permit for their part. Hooksett's online PermitEyes portal lists electrical, gas and plumbing permits among those it handles. Taking out or moving a wall, enlarging a window or adding a beam is building work for Code Enforcement at Town Hall, whose contact is on our [Hooksett page](/service-areas/hooksett-nh). Cabinets, counters and flooring alone do not change structure.",
+    "On a house built before 1978, cutting into painted walls and trim brings in the federal lead renovation rule. Ventilation is the other code item people miss: a large range hood can trigger a make-up air requirement, and a recirculating hood does not remove moisture."
+   ]
+  },
+  {
+   "heading": "Order of work and what to ask",
+   "paragraphs": [
+    "A full remodel runs in a set order: protection and demolition, framing changes, rough plumbing, gas and electrical, inspections, insulation and drywall, flooring if it runs under the cabinets, then cabinets, countertop templating once the bases are set, backsplash, fixtures and final inspections. Ask how the house will cook and wash dishes in the meantime, where the dust wall goes, and who orders appliances, since their sizes set the cabinet layout.",
+    "The median home value in town is $407,000, a useful reference when deciding how far the budget should go. The estimate should list each trade, each permit and each allowance for cabinets, counters and tile."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our documented kitchen is in Mansfield, MA, about 75 miles south: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room, not the wiring or plumbing behind it, and the house is in Massachusetts."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my layout and save money?",
+   "a": "Yes. Leaving the sink, range and refrigerator where they are avoids moving plumbing, gas and dedicated circuits, which is often the biggest cost after cabinets."
+  },
+  {
+   "q": "Is an island always possible?",
+   "a": "It needs clear walkways on every side and, with a sink or cooktop, a drain, vent and circuits under the floor. A small room may suit a peninsula better."
+  },
+  {
+   "q": "Who files the permits?",
+   "a": "Each licensed trade files its own. Structural changes are filed with Code Enforcement."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); Town of Hooksett Code Enforcement page; EPA Renovation, Repair and Painting rule.",
+ "derived": {
+  "21": "7+14",
+  "31": "14+14+3"
+ }
+}

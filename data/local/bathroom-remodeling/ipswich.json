@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "ipswich",
+ "meta": "Bathroom remodeling in Ipswich, MA: 1980s and 1990s tub surrounds, pipes on cold outside walls, drains, fan venting and waterproofing. Free estimate.",
+ "answer": "In Ipswich, Waterfront Construction takes on bathrooms ranging from a cramped bath tucked under the eaves of an old house to a dated 1980s or 1990s main bath. Most of the work that matters sits behind the tile: the drain, the waterproofing, the fan duct and the pipes in the outside wall. For fixtures and tile, see [our bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths from the 1980s and 1990s",
+   "paragraphs": [
+    "The Census places 12% of Ipswich homes in the 1980s and 10% in the 1990s, about one house in five between them. Bathrooms of that age were often finished with tile over moisture-resistant drywall, the green or blue board of the period, or with a one-piece fiberglass tub surround. Neither is a true waterproof layer. After thirty-odd years of showers, the tile grout cracks at the corners, water wicks into the board, and the tub flange can rot the subfloor along the front edge.",
+    "Removing that wall down to the studs is the point where a remodel earns its cost. Behind new tile, a cement board with a liquid or sheet membrane, or a foam board system, keeps water on the room side of the wall, and the shower floor gets a sloped pan sealed to the drain. Ask which system will be used and how the seams and the niche corners are sealed, since that is where shortcuts hide.",
+    "Retiling on its own needs no building permit. Relocating a drain, whether toilet, shower or sink, takes a plumbing permit, and only a licensed plumber can pull it."
+   ]
+  },
+  {
+   "heading": "Cold walls, fans and small rooms",
+   "paragraphs": [
+    "In NOAA's long-term averages the town center sees about 27 days a year that stay below freezing from morning to night. A shower valve or supply line set in an outside wall without insulation on the cold side can freeze on those days, especially on the windward face of a coastal house. Where the lines must remain in an exterior wall, the estimate should show insulation placed between the pipes and the cold sheathing; otherwise, move them to an inside wall.",
+    "The fan's duct must end outside the house, through a roof cap or a wall hood; a duct that stops in the attic lets damp air condense on the underside of the roof. GFCI protection is required on each outlet in the room. In a small older bath, a fan with a humidity switch clears the room without relying on anyone remembering to run it.",
+    "Old houses add a space problem. A bath tucked under a sloped roof may have only a narrow strip of full ceiling height, so the layout starts with where a person can stand at the shower and the sink. Local housing facts are on our [Ipswich page](/service-areas/ipswich)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "The bathrooms in our photo set are from several Massachusetts jobs whose towns are not published: curbless tiled showers, a pair of corner showers with angled glass fronts, and a bathtub enclosure closed by one hinged pane. None is identified as an Ipswich house, and they show finished rooms rather than what went behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to redo my bathroom?",
+   "a": "Not for new tile and fixtures that stay where the old ones were. Shifting a drain brings in a plumbing permit; shifting a wall brings in a building permit."
+  },
+  {
+   "q": "Can a tub be swapped for a walk-in shower?",
+   "a": "Usually, if the drain can be moved and sloped correctly. Older floor framing sometimes needs to be cut or reinforced to set the new drain."
+  },
+  {
+   "q": "Is a bath remodel worth doing in a rental unit?",
+   "a": "In a rental, durable finishes and a reliable fan matter more than looks. A tiled shower with a proper membrane holds up to heavy use."
+  }
+ ],
+ "sources": "ACS 2020-2024 table B25034; NOAA PRISM-grid averages, 1991-2020; Massachusetts plumbing and electrical codes."
+}

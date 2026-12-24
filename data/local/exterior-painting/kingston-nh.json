@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "kingston-nh",
+ "meta": "Exterior painting in Kingston, NH: 19% of houses predate 1960, lead-safe prep above 20 sq ft, and a Historic District Commission to ask about color.",
+ "answer": "About one Kingston, NH house in five was built before 1960, and on those the prep and the paint layers underneath decide more than the color. Waterfront Construction covers coatings and the painting process on the [exterior painting page](/services/exterior-painting); this page is about Kingston clapboard and trim.",
+ "sections": [
+  {
+   "heading": "Old paint on old wood",
+   "paragraphs": [
+    "Census figures show 11% of Kingston's homes built before 1940 and 19% before 1960. Clapboard and trim on those houses often carry many coats, the lower ones oil-based and likely to contain lead. When fresh latex goes on over a chalky or failing oil layer, it lifts in sheets within a few seasons, taking the topcoat with it. A test patch scraped and primed on the worst wall, usually the one that faces the weather, shows whether spot priming is enough or the side needs to go down closer to bare wood.",
+    "Peeling at the bottom of every clapboard, rather than across the face, usually points to moisture from inside the wall, not to bad paint. A new coat will not hold there until the cause is found: a bathroom without an exhaust fan, missing gutters, or soil and mulch piled against the sill."
+   ]
+  },
+  {
+   "heading": "Lead-safe prep is part of the price",
+   "paragraphs": [
+    "On a house built before 1978, scraping or sanding more than 20 square feet of painted exterior is renovation under the federal EPA lead rule. That means a certified renovator on the job, plastic sheeting on the ground extended past the work area, no open-flame burning or uncontained power sanding, and daily cleanup of chips. Dry scraping with a shroud-equipped sander tied to a HEPA vacuum is the common method.",
+    "Ask every bidder to state how lead-safe prep is handled, because a low price can mean that step was left out. Keep children and pets off the drip line until the final cleaning."
+   ]
+  },
+  {
+   "heading": "Color, weather windows and the district",
+   "paragraphs": [
+    "Kingston has a Historic District Commission that issues Certificates of Approval for exterior changes inside its district. Whether it reviews paint color is something we have not confirmed, so an owner on or near the town's older center should ask the commission before ordering paint. If a certificate is required, New Hampshire law gives the commission 45 days to act once the application is filed, which affects when a crew can be booked.",
+    "Paint needs dry wood and air and surface temperatures above the label minimum through the curing hours, so a spring or fall job here leaves less margin than one in high summer. The bid should name the primer and finish products, the number of coats, which areas get full scraping versus spot work, and how rotten clapboard or sills will be replaced and priced. Town contacts are on our [Kingston page](/service-areas/kingston-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a permit to paint my house in Kingston?",
+   "a": "We have not confirmed Kingston's rule for paint alone. Ask the building office, and for a house inside the historic district, ask the commission whether a certificate applies."
+  },
+  {
+   "q": "How do I know if my siding has lead paint?",
+   "a": "Assume it may if the house predates 1978. A certified renovator can test it with an EPA-recognized kit before work starts."
+  },
+  {
+   "q": "Can new paint go over peeling paint?",
+   "a": "No. Loose paint must be scraped back to a firm edge and primed, or the new coat fails with the old one."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); EPA lead-safe renovation rule; Kingston HDC page and NH RSA 676:9.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "plaistow-nh",
+ "meta": "Decks in Plaistow, NH: footings for 136 frost nights a year, which deck repairs the town exempts from a permit, and our pool deck 6 miles away in Salem.",
+ "answer": "Plaistow, NH lets an owner replace worn deck boards without a permit, but railings, stairs and anything structural put the job back in front of the building office. Waterfront Construction starts every deck estimate at the footings and the ledger; framing, boards and rails are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost under the posts",
+   "paragraphs": [
+    "NOAA normals for the town center show 136 nights a year at or below freezing, and the range runs from 115 in a mild year to 154 in a hard one. That many freeze-thaw cycles work on any footing that stops in the frozen layer. Water in the soil freezes into lenses that push up, and a shallow pier rises a little each winter, so a deck that was level in its first fall leans away from the house within a few seasons.",
+    "The drawing should give the footing depth in inches and the diameter of each pier, and the hole should be inspected before concrete goes in. Dig into undisturbed soil, not the backfill that slopes away from a foundation wall, which is softer and wetter. Set posts on galvanized bases above the concrete so the end grain never sits in water. Where the site is low and holds water in spring, ask about wider bearing pads or helical piles, which reach firm ground without a deep hole."
+   ]
+  },
+  {
+   "heading": "What the town exempts and what it does not",
+   "paragraphs": [
+    "Plaistow's permit guidance exempts replacing decking boards, as long as the railings and stairs are left alone. Its page does not address new decks directly, so plan on a building permit for any new or rebuilt deck and confirm it with the Department of Building Safety before the design is settled. A board-only job is also the moment to look at what the boards were hiding: joist tops that hold water, a ledger with no flashing, and hangers rusted thin.",
+    "Replacing a railing is not a cosmetic change. Guard height, baluster spacing and the strength of each post connection are checked against the code, and an older deck with posts notched and bolted at the rim usually needs blocking or new hardware to hold a code-level load. The town's office and hours are on our [Plaistow page](/service-areas/plaistow-nh)."
+   ]
+  },
+  {
+   "heading": "The ledger on the house",
+   "paragraphs": [
+    "When an attached deck fails, the house connection is a common place for it to start. The ledger should be bolted or lag-screwed through the rim joist on a schedule the inspector can check, never nailed, with the siding removed behind it and metal or membrane flashing lapped over the top so water runs down the face rather than into the rim. On a 1980s house, open one spot at the ledger to see the rim's condition before the new frame is priced."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our pool deck in Salem",
+  "text": "The deck we documented closest to Plaistow is in Salem, NH, 6 miles southwest: a pressure-treated frame built around an above-ground pool, gray boards with a picture-frame border, white rails with black balusters, and two runs of stairs, one from the house and one from the yard. The photos show the finished deck. They do not show its footings or a Plaistow lot."
+ },
+ "faqs": [
+  {
+   "q": "Can I resurface my deck without a permit?",
+   "a": "Replacing the boards alone is exempt under the town's guidance. New railings, new stairs or any change to the frame are not."
+  },
+  {
+   "q": "My deck has sunk at one corner. What does that mean?",
+   "a": "A footing has settled or rotted, or a post has decayed at grade. Dig at that post before buying new decking."
+  },
+  {
+   "q": "Is composite decking lighter on the frame?",
+   "a": "No. It is usually heavier than wood and often needs closer joist spacing, so check the frame before switching."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; Plaistow permit guidance, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

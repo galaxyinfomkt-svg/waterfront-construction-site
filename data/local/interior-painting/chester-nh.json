@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "chester-nh",
+ "meta": "Interior painting in Chester, NH: owner-occupied homes, truss-uplift cracks, flat 2000s builder paint, and the lead rule for rooms in older houses.",
+ "answer": "Owners live in 98% of Chester, NH homes, so interior painting here nearly always happens around a family that is still sleeping, cooking and working in the house. Waterfront Construction plans the job room by room, with the prep, the sequence and the lead question settled before the first drop cloth goes down. Finishes and the full process are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Painting a house people are living in",
+   "paragraphs": [
+    "With so few rentals in town, there is rarely an empty unit to paint between tenants. The practical questions are about order and access: which rooms are done first so the family can move between them, where furniture goes while a room is open, how long each coat needs before the room is usable, and whether bedrooms are finished and aired out before evening. Ask for that sequence in writing, along with how floors, vents and fixtures are protected and how dust from sanding is kept out of the rest of the house.",
+    "Low-odor, low-VOC paints shorten the wait before a room can be used again, but they still need ventilation while they cure. In winter, when windows stay shut, that means planning for fans and the drying times printed on the can."
+   ]
+  },
+  {
+   "heading": "Cracks, nail pops and builder paint",
+   "paragraphs": [
+    "Much of Chester was built after 1990, and drywall from that period has its own repair list before any color goes on. Nail and screw pops show along studs and ceiling joists. Hairline cracks open at the corners of door and window openings as framing shrinks. In rooms under a trussed roof, a crack along the joint where the wall meets the ceiling that opens in winter and closes in summer is often truss uplift, as the bottom chords move with cold attic air. Filling that joint with hard compound only lets it crack again; a flexible caulk or a trim detail at the corner holds up better.",
+    "The original finish in many subdivision homes was a flat builder-grade paint that does not take scrubbing and shows every patch. Spot-priming repairs, or priming whole walls where patches are many, keeps the new finish from flashing. Kitchens, baths and hallways do better with an eggshell or satin sheen that can be wiped."
+   ]
+  },
+  {
+   "heading": "Older rooms and lead",
+   "paragraphs": [
+    "About 36% of Chester houses were built before 1980. In a house built before 1978, paid interior work that disturbs more than 6 square feet of painted surface in a room falls under the federal EPA lead renovation rule. Scraping a window stool, sanding a stair rail or cutting out a patch of plaster can pass that limit quickly. Containment with plastic and tape, no dry sanding without a HEPA vacuum attached, and a cleaning check before the room is reopened are part of the rule, not extras.",
+    "If you are not sure when the house was built, a lead test on the trim before work starts settles the question. More about the town and its permit office is on our [Chester, NH page](/service-areas/chester-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Why does the crack at my ceiling keep coming back?",
+   "a": "If it opens in winter and closes in summer, it is likely truss uplift. A flexible caulk or a crown or corner molding fixed to one surface only handles the movement."
+  },
+  {
+   "q": "Can we stay in the house during painting?",
+   "a": "Usually, if rooms are done in a planned order and each one is ventilated while it cures. Agree on the sequence before work starts."
+  },
+  {
+   "q": "Does interior painting need a permit in Chester?",
+   "a": "The Building Department's page does not list painting either way, and paint changes nothing structural; call if unsure. Lead-safe rules still apply to disturbed paint in houses built before 1978."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003, B25034); EPA lead renovation rule.",
+ "derived": {}
+}

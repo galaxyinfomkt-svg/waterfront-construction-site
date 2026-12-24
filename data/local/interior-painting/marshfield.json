@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "marshfield",
+ "meta": "Interior painting in Marshfield, MA: lead-safe prep in older rooms, glossy oil trim, cracked plaster, damp coastal summers, painting around tenants.",
+ "answer": "Waterfront Construction repaints rooms in Marshfield houses and apartments: ceilings, walls, doors, stairs and window trim. In a town where two homes in three predate 1980, the hours go into the surface under the paint, and the color is the quick part. Prep steps, primers and sheens are laid out in [how we approach interior repaints](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead and the age of the room",
+   "paragraphs": [
+    "If a house went up before 1978, Massachusetts treats paid interior work as lead work once it disrupts over 6 sq ft of old paint in any one room (454 CMR 22.00). A day of ordinary prep can cross that: a stair rail sanded smooth, two sills scraped, a door planed so it latches. Crossing it changes the setup. Doorways get sealed with sheeting, sanding is done wet or with a vacuum-attached sander, and the room is wiped and verified clean before the family uses it again.",
+    "Ask, before the price is set, which rooms the painter expects to cross that line and what containment adds for each. A bid that shows it plainly is easier to judge than one that leaves it out."
+   ]
+  },
+  {
+   "heading": "Trim, plaster and summer damp",
+   "paragraphs": [
+    "Woodwork in older rooms usually carries alkyd enamel somewhere under the latex. Water-based paint laid straight over glossy alkyd peels off in strips, so a swab of denatured alcohol tells which is there; alkyd trim then gets a scuff sand and an adhesion primer before any finish.",
+    "Plaster asks for patience. Hairline cracks are cut open in a V, filled and bridged with mesh tape; plaster that has let go of its lath is pinned back with screws and washers before a skim coat; fresh patches get a primer formulated for them so the finish dries to one even sheen.",
+    "NOAA puts Marshfield's yearly precipitation near 51 inches, and humid summers show up indoors as mildew on bathroom ceilings and in closets on outside walls. Wash the growth off with a mildewcide cleaner, let the surface dry fully, and finish with a coating labeled mildew resistant; better ventilation is still the real cure."
+   ]
+  },
+  {
+   "heading": "Tenants, owners and the calendar",
+   "paragraphs": [
+    "Some 19% of Marshfield homes are rented. Between leases a crew can empty the unit and take every room in sequence. With a tenant at home, rooms go one or two at a time, furniture is pulled to the center under drop cloths, and the lead steps repeat wherever a room needs them. Low-odor, low-VOC products are easier on whoever sleeps there.",
+    "Painting inside a Massachusetts home involves no building permit. Winter suits the work as long as the heat stays on and a window can be cracked to carry off moisture. The [Marshfield overview](/service-areas/marshfield) has the rest of the town's details."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it worth painting over wallpaper?",
+   "a": "Seldom. Seams telegraph through, and water in the paint can loosen the paste. Steaming the paper off and priming the bare wall leaves a surface that lasts."
+  },
+  {
+   "q": "Which finish holds up on doors and trim?",
+   "a": "A satin or semi-gloss enamel wipes clean and resists scuffs. Ceilings look right in flat, which also hides small ripples in old plaster."
+  },
+  {
+   "q": "Do painted ceilings count toward the lead limit?",
+   "a": "They do. Scraping a flaking ceiling in an old room can reach 6 sq ft by itself, so plan containment before the scraper comes out."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); NOAA RCC-ACIS, PRISM 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

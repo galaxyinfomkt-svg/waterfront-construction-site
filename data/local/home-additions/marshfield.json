@@ -1,0 +1,44 @@
+{
+ "service": "home-additions",
+ "town": "marshfield",
+ "meta": "Home additions in Marshfield, MA: the floodplain permit and substantial improvement test, setbacks, Title 5 for added bedrooms, the ADU rule.",
+ "answer": "Waterfront Construction builds additions in Marshfield, from a porch or one room to a second story or an accessory apartment. Before design, three questions shape the project: zoning setbacks, how the house handles wastewater, and, on lots near the coast, the floodplain rules. Planning and building an addition in general is covered on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The floodplain test for a bigger house",
+   "paragraphs": [
+    "Construction inside Marshfield's Floodplain Overlay District needs a floodplain permit from the Building Department, and what it asks depends on the lot's flood zone and the building's elevation. The department keeps a written policy for deciding substantial improvement and substantial damage, the federal test that weighs the cost of work on an existing building against that building's value. When an addition crosses the line, the whole house may have to meet current flood standards, which can mean raising it. Learn that early, and keep a copy of any FEMA elevation certificate for the house.",
+    "Value enters that test. The Census puts the median value of an owner-occupied Marshfield home at $680,300, but the comparison looks at the structure itself, and the town's policy describes how cost and value are counted. Ask the Building Commissioner, before drawings, which figures the office will use."
+   ]
+  },
+  {
+   "heading": "Zoning, septic and an accessory unit",
+   "paragraphs": [
+    "Every addition needs a building permit and has to respect the setbacks for its zoning district. If the house is on septic, a new bedroom goes to the Board of Health for review under Title 5 (310 CMR 15.000), and the system may have to grow with the house. Whether a street is on sewer or septic is one of the first facts to settle.",
+    "Since February 2, 2025, Massachusetts lets a single-family lot add one accessory dwelling unit by right, up to 900 square feet or half the main house if that is smaller. It still needs a permit and must meet the building code, and in a flood zone the rules above reach it too. The [Marshfield page](/service-areas/marshfield) has the permit office.",
+    "Matching the old house is the final test: roof pitch, trim widths, window proportions and siding exposure should read as one building from the street."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Additions in our case studies",
+  "text": "Our nearest addition case study is a covered front porch built across a two-story colonial in Needham, about 30 miles northwest, photographed from the excavation and new concrete foundation to the post and roof framing. The two-story Lynnfield addition, 36 miles northwest, shows ZIP System sheathing and new windows. Neither shows a floodplain foundation."
+ },
+ "faqs": [
+  {
+   "q": "Can I build up instead of out?",
+   "a": "A second story adds no footprint, but the existing foundation and framing must carry it, which an engineer checks first. In a flood zone its cost also counts toward the improvement test."
+  },
+  {
+   "q": "Does an accessory unit need its own septic system?",
+   "a": "Not necessarily. Adding bedrooms on septic brings in Title 5 review, and the Board of Health decides whether the existing system is large enough."
+  },
+  {
+   "q": "How close to the lot line can I build?",
+   "a": "The zoning bylaw for the district sets it, and the Building Department checks setbacks with the permit. Measure from a plot plan, not from a fence."
+  }
+ ],
+ "sources": "Census ACS 2020-24; 310 CMR 15.000; Marshfield floodplain pages and SI/SD policy, search copy 2026-12-24.",
+ "derived": {}
+}

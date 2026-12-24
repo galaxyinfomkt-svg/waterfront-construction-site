@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "hooksett-nh",
+ "meta": "Exterior painting in Hooksett, NH: 33% of homes predate 1980, so lead-safe prep matters on those; newer houses need work on hardboard and pine trim.",
+ "answer": "About a third of Hooksett, NH homes were built before 1980, and on those the old paint may contain lead, which sets how the scraping is done. The rest of the town's houses carry newer siding and trim that fail in their own ways. Waterfront Construction writes each elevation's prep into the estimate; coatings and process are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Where lead comes into it",
+   "paragraphs": [
+    "Census figures for 2020-2024 put 33% of Hooksett homes before 1980, 12% before 1960 and 5% before 1940. Lead paint was banned for residential use in 1978, so nearly all of that older third can still hold it under later coats. Testing the trim and the siding before work starts tells you which rules apply.",
+    "Federal EPA rules make paid outside work on a pre-1978 home lead-safe once it disturbs over 20 sq ft of painted surface, and the firm doing it must hold EPA's renovation firm certification. On site, that looks like poly laid on the ground below the wall, nearby windows shut, heat guns kept low and torches banned, sanders run only through a HEPA-shrouded tool, and a final pickup that leaves no flakes in the lawn or the garden bed. Ask any bidder for the firm's EPA certificate and the name of the trained renovator who will be on site."
+   ]
+  },
+  {
+   "heading": "Prep on newer houses",
+   "paragraphs": [
+    "The two-thirds of Hooksett built from 1980 on tend to carry painted hardboard lap siding, cedar or pine trim, or primed composite boards. Hardboard has to be kept sealed at its bottom edges and nail heads; once paint fails there, the board absorbs water and swells, and no coating fixes a soft board. Those courses should be replaced before painting, with the new board primed on all six sides. Finger-jointed pine trim tends to open at the joints and peel at the miters, which need filling and spot priming.",
+    "Mildew on the north and shaded walls should be washed off with a cleaner that kills it, then rinsed and given time to dry. A moisture meter on the siding before the first coat is a simple check, since paint over wet wood blisters. The town averages about 45 inches of precipitation a year under NOAA's 1991-2020 normals, so waiting out a wet stretch belongs in the schedule. Each can lists a minimum temperature, and the air and surface have to stay above it into the following night, which closes the season well before snow."
+   ]
+  },
+  {
+   "heading": "Colors and the written estimate",
+   "paragraphs": [
+    "We found no local historic district rule on the Hooksett pages we read, but a condominium association often controls exterior colors, so its approval comes first. More on the town and its permit office is on our [Hooksett page](/service-areas/hooksett-nh). The estimate should list per elevation the cleaning, scraping, caulking, carpentry repairs, primer on bare wood, number of finish coats and the product line, so two bids can be compared line by line."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint vinyl siding?",
+   "a": "Yes, using a paint formulated for vinyl and a shade within the light range the siding maker lists. Very dark colors can heat the panels enough to warp them."
+  },
+  {
+   "q": "How can I tell whether my paint has lead?",
+   "a": "A lab test of paint chips or an inspection by a lead professional settles it. An untested pre-1978 house should be worked on as though lead were there."
+  },
+  {
+   "q": "Is one coat enough?",
+   "a": "Over bare or primed wood, two finish coats last longer. A repaint in the same color over sound paint can sometimes take one."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); NOAA RCC-ACIS normals 1991-2020; EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

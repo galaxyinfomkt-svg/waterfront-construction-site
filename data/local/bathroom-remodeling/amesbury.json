@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "amesbury",
+ "meta": "Bathroom remodeling in Amesbury, MA, where 31% of homes are rented: tenants and units below, drain moves, outdoor venting, GFCI and shower waterproofing.",
+ "answer": "Renters occupy 31% of Amesbury's homes, so a bathroom remodel here is often planned around a tenant, or around a ceiling that belongs to the unit below. Our crews rebuild baths throughout the city; this page covers the wet room itself, drains, venting and waterproofing, and the full process is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Rentals and baths over other homes",
+   "paragraphs": [
+    "Census figures show 31% of the city's occupied homes rented. In a rental or a building with units on several floors, a bath job touches someone else: water shutoffs for the whole building, noise, and a ceiling below that may have to be opened to reach a drain. Ask for the shutoff plan in writing and give the downstairs occupant notice before demolition starts.",
+    "A landlord tearing out painted plaster or trim in a pre-1978 building should know that disturbing more than the state thresholds is lead-safe work, and Massachusetts lead law adds duties toward tenants where a young child lives."
+   ]
+  },
+  {
+   "heading": "Drains, the fan and the joists",
+   "paragraphs": [
+    "Retiling alone needs no permit. Relocating a toilet, shower or vanity drain is licensed plumbing work under its own permit, and shifting a wall takes a building permit. In older framing, check the joist layout before promising a new toilet location; a drain moved a foot can mean cutting a joist, sistering it, or running the pipe a different way below.",
+    "Vent the fan to the outdoors, never into the attic space or a soffit, and give every outlet in the room ground-fault protection. Size the fan to the room and wire it to a timer or humidity sensor so it keeps running after the shower is off."
+   ]
+  },
+  {
+   "heading": "Waterproofing behind the tile",
+   "paragraphs": [
+    "Tile and grout let water through. A shower wall needs a sheet or liquid membrane over cement board or foam board; greenboard does not belong in a wet wall. A shower pan should be flood tested before any tile goes down, and the membrane should turn up a few inches beyond the curb.",
+    "In a small older bath, a 30-inch shower is the code's smallest, and a curbless entry needs the floor framing recessed so the slope fits. The Amesbury office that issues permits is listed on our [Amesbury city page](/service-areas/amesbury)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "The bathroom pictures on this site come from several Massachusetts jobs, towns unpublished. They show walk-in showers finished in tile, a pair of neo-angle glass enclosures, and a tub with a hinged glass screen. None is in Amesbury, and what you see is surface tile and glass, with no view of the membrane underneath."
+ },
+ "faqs": [
+  {
+   "q": "Tub or shower in a small bath?",
+   "a": "If it is the only tub in the house, keep one; a tub with a fixed or hinged glass screen saves space. A walk-in shower suits a second bath or a household without small children."
+  },
+  {
+   "q": "Can new tile go over old tile?",
+   "a": "On a floor, sometimes, if the old tile is solid and flat, though it raises the floor and hides any leak. In a shower, tear out to the studs."
+  },
+  {
+   "q": "Is an electric heated floor worth it?",
+   "a": "A heating mat under tile takes the chill off a floor over a cold basement. It needs its own GFCI-protected circuit, installed under a licensed electrician's permit."
+  }
+ ],
+ "sources": "ACS 5-yr 2020-2024 (B25003); 248 CMR plumbing; 527 CMR 12.00; lead rule 454 CMR 22.00.",
+ "derived": {}
+}

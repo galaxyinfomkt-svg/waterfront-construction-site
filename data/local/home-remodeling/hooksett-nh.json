@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "hooksett-nh",
+ "meta": "Home remodeling in Hooksett, NH: 844 units in buildings of five or more, trusses and I-joists in newer framing, basement bedrooms and egress windows.",
+ "answer": "Changing the layout of a Hooksett, NH home starts with finding out what holds it up and who is allowed to change it. Newer houses rely on engineered framing that cannot be cut freely, and condominium units come with an association in the decision. Waterfront Construction plans structure, trades and permits before demolition; the full process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "Census counts for 2020-2024 put 844 Hooksett homes in buildings of five or more units, the condominium and apartment blocks. In a condominium, the owner usually controls the interior finishes, while the walls between units, the structure, the main plumbing and the exterior belong to the association. Read the declaration and the rules, and get written approval before any wall moves, a bathroom is relocated or a floor finish changes, since hard flooring over a neighbor's ceiling is a common subject of association rules on sound.",
+    "Walls between units are fire separations, so they are not opened casually, and wiring or plumbing in them is routed with care. Ask the association who carries the risk if a shared pipe is damaged during the work, and in what hours noise is allowed."
+   ]
+  },
+  {
+   "heading": "Opening walls in a newer house",
+   "paragraphs": [
+    "Houses from the 1980s on often use roof trusses and engineered I-joists. A truss carries load through every member, so cutting or removing one without an engineer's design weakens the roof. I-joists can be drilled only in the zones the maker allows, and never through the top or bottom flange. Before a wall comes out, someone should go into the attic and the basement to see what sits on it and what it sits on.",
+    "When a bearing wall is removed, a beam takes its place, often an LVL sized by the supplier or an engineer, and the posts at each end carry the load down to a footing that can take it. That path has to be continuous to the foundation, which may mean a new pad in the basement floor. The estimate should show the beam, posts, footing work and the patching of floors and ceilings on both sides."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "A finished basement is the most common way to add living space without an addition. Any new bedroom there needs an emergency escape opening under the residential code (R310), which usually means cutting a larger window with a well outside, or a door. Look for moisture first: stains on the foundation wall, efflorescence, or a damp smell mean the drainage needs work before walls go up. A radon test before finishing is a sensible step. Layout and wall changes need a building permit from Code Enforcement, and wiring, plumbing and gas go through New Hampshire licensed trades; details are on our [Hooksett page](/service-areas/hooksett-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at what rests on it in the attic or the floor above and what is under it in the basement. Joists or trusses landing on it, or a beam below, usually mean it is bearing."
+  },
+  {
+   "q": "Can a basement bedroom use a regular window?",
+   "a": "Only if its clear opening, sill height and the window well outside meet the escape requirements. Most basement windows are too small."
+  },
+  {
+   "q": "Does a condo remodel need the association's approval?",
+   "a": "For anything beyond paint and finishes, almost always. Get it in writing before ordering materials."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024); International Residential Code R310; Town of Hooksett Code Enforcement page.",
+ "derived": {}
+}

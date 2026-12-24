@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "manchester-nh",
+ "meta": "Decks in Manchester, NH: 144 frost nights a year, footings below frost, ledgers on older rims, tight city lots and rear porches on multi-family homes.",
+ "answer": "Waterfront Construction designs and builds decks in Manchester, NH. Long freezing seasons, older house framing and small city lots shape a deck here more than the choice of boards does. Framing, materials and railings are explained in general on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost from fall to spring",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals for the city center average 144 nights a year at or below freezing, with the count running from 126 in a mild year to 164 in a hard one. On about 37 days the air never climbs above freezing at all, and roughly 8 nights a year fall to zero Fahrenheit or lower.",
+    "That many freeze-thaw cycles lift anything whose base sits in soil that freezes. A deck footing therefore goes below the local frost depth, which the city's building officials set, with a concrete pier or a helical pile bearing on undisturbed soil. Precast blocks on the surface, or posts buried in dirt, will heave and rack the frame within a few winters. Post bases should hold the wood off the concrete so meltwater drains instead of soaking the end grain. Joist hangers, screws and flashing should be rated for contact with treated lumber, since the copper in it corrodes plain steel."
+   ]
+  },
+  {
+   "heading": "Fastening to an older house",
+   "paragraphs": [
+    "Nearly half of the city's homes went up before 1960, and plenty of older houses have a rim that is not what a modern deck expects: a thin board, a sill on stone, or framing that runs straight past the floor. Before a ledger is bolted on, someone should open the siding and look at what is behind it. A solid rim takes through-bolts or structural screws in a staggered pattern, with flashing tucked behind the house wrap above the ledger and lapped over it. Where the rim is weak, or the wall is brick or stucco, a freestanding deck on its own beam and footings near the house is the safer design.",
+    "On two- and three-story multi-family buildings, rear porches on every floor are part of how people leave the building. Rebuilding one is a structural project with guard height, stair and landing rules, and it should be drawn and permitted as such."
+   ]
+  },
+  {
+   "heading": "Small lots and paperwork",
+   "paragraphs": [
+    "City lots are narrow, so a deck can run into side or rear setbacks faster than on a suburban acre, and the new Zoning Ordinance in force from March 1, 2026 is the text to check. If the yard backs onto a pond, stream or wetland, New Hampshire's Department of Environmental Services may also have a say. Our [Manchester page](/service-areas/manchester-nh) lists the permit office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A New Hampshire deck we built",
+  "text": "About 19 miles southeast, in Salem, NH, we built a deck around an above-ground pool: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters, and stairs to the house and the yard. It is a single-family backyard, not a multi-story rear porch."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated boards?",
+   "a": "Composite costs more up front and skips staining; treated wood is cheaper and needs regular sealing. The frame under either is treated lumber."
+  },
+  {
+   "q": "Can a deck be built in winter?",
+   "a": "Framing can, once footings are in. Digging and pouring in frozen ground is the hard part, so footings should go in before the ground locks up."
+  },
+  {
+   "q": "Does an old deck need to come down?",
+   "a": "Not always. If footings, ledger and joists are sound, new boards and rails may be enough. Rot at the ledger is the usual reason to rebuild."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM normals 1991-2020; US Census ACS 2020-2024 (B25034); City of Manchester planning page.",
+ "derived": {}
+}

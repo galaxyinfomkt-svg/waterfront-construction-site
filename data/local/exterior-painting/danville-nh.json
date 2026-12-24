@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "danville-nh",
+ "meta": "Exterior painting in Danville, NH: 33 days a year below freezing and 47 inches of precipitation shape the season, prep and coating on wood and trim.",
+ "answer": "Exterior painting in Danville, NH is a warm-season job: the town averages 33 days each winter with the thermometer pinned at or under freezing all day, and a coating needs both air and wood above its minimum temperature to cure. On houses this young, the work is mostly trim, doors and wood siding rather than century-old clapboard. Prep and coating systems are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The calendar and the wood",
+   "paragraphs": [
+    "Danville's NOAA normals for 1991-2020 show 33 days annually with a daytime high at or under freezing, and about 47 inches of rain and melted snow. Those figures do not mark a painting season by themselves, but they explain why the work gets booked between the end of mud season and the first hard frosts. Check the label: most acrylic finishes list a minimum air and surface temperature that must hold for a day or more after application, and dew on a cool evening can leave a soft, streaked film.",
+    "Wet wood is the other half of the problem. Siding soaked by a rainy spell should dry out before paint goes on, and a moisture meter reading is a better test than a glance. Paint applied over wet wood blisters from behind, and that failure gets blamed on the paint when it is really the timing."
+   ]
+  },
+  {
+   "heading": "Prep on trim and siding of this age",
+   "paragraphs": [
+    "Where a Danville house has vinyl siding, the painting is the trim, fascia, rake boards, doors and any wood porch or rail. Those parts fail first at joints: the bottom of a corner board, the end of a sill, the lap where fascia meets the soffit. Prep means scraping loose paint, sanding edges flat, replacing wood that a screwdriver sinks into, priming bare spots, and caulking joints that move, but not the drip edge or the gap under a clapboard that lets water out.",
+    "A house with wood or fiber cement siding takes the same sequence over the whole wall. Ask the estimate to name the primer and finish, the number of coats, and which boards will be replaced versus filled. Two thin coats outlast one heavy one."
+   ]
+  },
+  {
+   "heading": "Lead paint and town rules",
+   "paragraphs": [
+    "In a house built before 1978, the federal EPA lead-safe work rule starts to apply once scraping or sanding reaches 20 square feet of outside painted area: sheeting spread below the work, a ban on torching old paint and on unshrouded power sanding, and a verification of cleanup before the crew leaves. Testing a chip first tells you whether the rule is in play at all.",
+    "We do not know of a historic district color review in Danville and have not confirmed any permit requirement for painting; ask the town if the house is in doubt. Our [Danville page](/service-areas/danville-nh) lists what we could verify."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can exterior paint go on in October?",
+   "a": "Sometimes, on a dry stretch with warm afternoons. Check the product's minimum surface temperature and stop early enough in the day that the film sets before dew."
+  },
+  {
+   "q": "Should vinyl siding be painted along with the trim?",
+   "a": "Rarely. Vinyl carries its color through the panel. If it is painted anyway, the coating must be made for vinyl and stay as light as the factory shade, since a deeper tone absorbs heat and can distort the panels."
+  },
+  {
+   "q": "Why does paint peel on the sunny side first?",
+   "a": "Heat and ultraviolet light age the film faster, and moisture driven out of the wall pushes on it. Bare wood under the peel needs primer before the finish coat."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 normals; EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

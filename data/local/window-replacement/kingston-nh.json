@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "kingston-nh",
+ "meta": "Window replacement in Kingston, NH: 2,535 homes burn oil or tank gas, 45% of houses predate 1980, and every pre-1978 window swap is lead work.",
+ "answer": "Half of Kingston, NH homes heat with oil and another 44% burn tank gas, so warm air escaping around a worn sash is paid for one fuel delivery at a time. Waterfront Construction sets out how replacement units are fitted on the [window replacement page](/services/window-replacement); here is what Kingston houses bring to the decision.",
+ "sections": [
+  {
+   "heading": "Heating by the tankful",
+   "paragraphs": [
+    "The Census tallies 2,715 occupied homes in Kingston. Of those, 1,350 burn fuel oil and 1,185 run on bottled or tank gas, which in practice is propane, for 2,535 houses with a tank in the basement or out by the driveway. Just 21 homes are on a gas main and 81 heat with electricity. With almost the whole town buying heat by the truckload, every drafty opening is charged at delivered-fuel rates.",
+    "So line up quotes by the ratings printed on each unit's NFRC label, not by the product family's name. Have every contractor write down the heat-loss rating and the solar gain figure opening by opening. The lowest heat-loss ratings earn their cost on walls facing north or west and in rooms above a cold garage. A south wall is different: glass that admits more low winter sun gives the boiler a little help, so one glass type for every window in the house is not automatically right."
+   ]
+  },
+  {
+   "heading": "Which method fits which frame",
+   "paragraphs": [
+    "A pocket or insert window is set into the existing frame, leaving casing and outside trim alone, and needs less labor. It only works when that frame is square, the sill resists a screwdriver tip and the plaster or drywall below shows no water marks. A full tear-out goes back to the studs and header, which lets the installer build a sloped pan under the sill, tape the flanges and seal the gap to the framing; trim and a strip of siding around each opening come off and go back.",
+    "Kingston's older houses push one way or the other. Capes and farmhouses from before 1960 often have weight pockets beside the original sash that are empty cavities; if inserts go in, those pockets should be filled with insulation or low-expansion foam first. Many 1980s houses have vinyl or aluminum units nailed through a flange hidden under the siding, and those usually need the full tear-out to come out cleanly."
+   ]
+  },
+  {
+   "heading": "Lead and the permit question",
+   "paragraphs": [
+    "About 45% of Kingston's houses date from before 1980. If yours was built before 1978, the federal EPA lead rule applies to every window swap regardless of size, because pulling a sash and stops abrades old painted wood. That calls for an EPA-certified renovation firm, plastic containment inside and outside the opening, and a cleaning verification before the room is used. The estimate should state the year the house was built.",
+    "Ask Kingston's building office, listed on our [Kingston page](/service-areas/kingston-nh), whether your swap needs a permit. The federal 25C efficiency credit stopped covering windows put in service after December 31, 2025."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have documented",
+  "text": "About 27 miles south, in Lynnfield, MA, black units went into a new two-story addition and into the second floor of the original house after it was rewrapped, three of them with arched heads. The photos record those windows once installed. A Kingston house, lead-safe containment and glass ratings are not part of that record."
+ },
+ "faqs": [
+  {
+   "q": "Do triple-pane units pay off in an oil-heated house?",
+   "a": "Maybe on the north and west walls. Price them against double-pane glass with a low-e coating, opening by opening, before ordering for the whole house."
+  },
+  {
+   "q": "Can I keep my old wood windows instead?",
+   "a": "If the sash is sound, new weatherstripping and storm panels may be enough. Paint disturbed during repairs on a pre-1978 house still falls under the lead rule."
+  },
+  {
+   "q": "Why does my window bid ask what year the house was built?",
+   "a": "Year built decides whether lead-safe work is required and hints at what the old frames hide, so it belongs on the estimate."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 heating fuel and year built; EPA renovation rule; federal 25C credit.",
+ "derived": {
+  "2535": "1350+1185"
+ }
+}

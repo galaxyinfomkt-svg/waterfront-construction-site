@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "manchester-nh",
+ "meta": "Kitchen remodeling in Manchester, NH: kitchens from the 1960s to the 1980s, gas or induction, stacked apartment kitchens, and which trades pull permits.",
+ "answer": "Waterfront Construction remodels kitchens in Manchester, NH, in single-family houses and in apartments inside multi-unit buildings. The city's middle-aged housing means many kitchens being replaced now were last built between the 1960s and the 1980s, and that shapes what is found behind the cabinets. Planning, layout and materials in general are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens from the 1960s, 1970s and 1980s",
+   "paragraphs": [
+    "Census figures put 8% of Manchester's homes in the 1960s, 12% in the 1970s and 16% in the 1980s, the busiest building decade the city has had since before 1940. Kitchens of that era tend to share a pattern: soffits boxing in ducts or nothing at all above the upper cabinets, a single overhead light, few counter receptacles, and a range on an outside wall with a recirculating hood.",
+    "Once the cabinets come off, the questions are practical. Is the floor level enough for a long run of base cabinets, or does it need shimming or new underlayment? Can the soffit be removed, or does it hide a duct, a drain from the floor above, or a beam? Is the panel big enough for the new appliances? Older homes in the city can also hold wiring from before the 1960s, and open walls are the moment to find it and replace it rather than extend it."
+   ]
+  },
+  {
+   "heading": "Gas, induction and the hood",
+   "paragraphs": [
+    "Half of the city's occupied homes heat with utility gas, so a gas line is often already in the building. Keeping a gas range means a range hood ducted to the outside, sized to the cooktop, with makeup air considered for large hoods. Switching to induction removes combustion from the room but needs a dedicated circuit with enough capacity, which may mean panel work. Either change is easier to plan before the cabinet layout is final than after."
+   ]
+  },
+  {
+   "heading": "Apartments and the permits each trade needs",
+   "paragraphs": [
+    "In a multi-unit building, kitchens are often stacked one above the other on a shared drain and vent. Moving the sink across the room means a new drain run that has to reach that stack with the right slope, and in a condominium the stack belongs to the association. Floors above and below also share sound and fire separations that a remodel should leave intact.",
+    "New cabinets and counters alone are usually finish work. Moving walls changes structure and brings in a building permit, while new or relocated plumbing, gas and wiring are filed by a plumber, gas fitter or electrician licensed in New Hampshire on the city's separate trade forms. The Building Regulations Division contact is on our [Manchester page](/service-areas/manchester-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "Our photographed kitchen is in Mansfield, MA, about 68 miles south: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It is a finished single-family kitchen and does not show an apartment in a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Can the kitchen stay usable during the remodel?",
+   "a": "Not the work area itself. A temporary sink, microwave and fridge set up in another room is the usual workaround."
+  },
+  {
+   "q": "Is it worth moving the sink to an island?",
+   "a": "It can be, if the drain can reach the stack with proper slope and venting. That should be checked before the design is final."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "Not for a cabinet replacement. For removing a bearing wall, an engineer usually sizes the beam."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25040); City of Manchester permit forms.",
+ "derived": {}
+}

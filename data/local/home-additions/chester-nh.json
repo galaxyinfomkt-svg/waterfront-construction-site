@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "chester-nh",
+ "meta": "Home additions in Chester, NH: the major permit packet, setbacks, septic capacity for a new bedroom, the 30-day decision rule, matching the old house.",
+ "answer": "An addition in Chester, NH goes through the town's major building permit packet, which asks for a site plan with lot lines, setbacks and the septic system, along with septic, driveway and occupancy items. Waterfront Construction works out those constraints before drawing a room, because on a lot with its own septic the new floor area has to fit what the ground can handle. How an addition is framed and tied in is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "What the town asks for",
+   "paragraphs": [
+    "Chester's major permit checklist calls for a site plan showing all boundary lines, setbacks and existing and proposed buildings, plus the septic system, and it lists septic, driveway, roof ventilation and occupancy items as part of a complete packet. Electrical, plumbing and mechanical work is permitted separately on the town's own forms. Under New Hampshire RSA 676:13, III, cited on the forms, the building inspector has 30 days from a complete residential application to approve or deny it, so the clock starts only when nothing is missing.",
+    "Setbacks decide where an addition can go before style does. Measure from the lot lines on a recorded plan, not from a fence or a stone wall, and mark wetlands and the well on the same sheet. A two-story addition that stays inside the setbacks is often easier to place than a wide single-story one that runs into them."
+   ]
+  },
+  {
+   "heading": "Septic capacity and the bedroom count",
+   "paragraphs": [
+    "In New Hampshire a septic system is approved for a design load, and adding a bedroom increases that load. The state Department of Environmental Services reviews septic designs, and the Chester packet carries its own septic item. Before the plans are drawn, find the approved design for the existing system, usually on file with the town or the state, and check how many bedrooms it was sized for. A family room or office with no closet may not change the count; a room drawn as a bedroom will. If the system needs to be enlarged or replaced, a designer and test pits come before construction.",
+    "New Hampshire law also requires towns to allow an accessory dwelling unit with a single-family home in some form. Ask the Chester office how its zoning applies that rule to your lot before designing an in-law suite."
+   ]
+  },
+  {
+   "heading": "Making the new part match",
+   "paragraphs": [
+    "The Census median home value in Chester is $552,300, and an addition that looks added on can pull against that. On a house from the 1990s or 2000s the matching details are rooflines, eave depth, window style and siding profile, many of which are still made. On a pre-1940 house, wall thickness, ceiling height and trim profiles usually have to be built rather than bought. Ask for the bid to name the siding, roofing and window products that will meet the old ones and how the joint between old and new walls is flashed. More on the town's permit office is on our [Chester, NH page](/service-areas/chester-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed during framing",
+  "text": "Our framing videos come from a home addition in Lynnfield, MA, 31 miles south of Chester, shot in winter as green ZIP System sheathing went up over the gray-sided first floor and roof framing and red roof sheathing were underway. They show the structure going up in cold weather. They do not show the septic review, the permit or a New Hampshire lot."
+ },
+ "faqs": [
+  {
+   "q": "Does an office or den count as a bedroom for septic purposes?",
+   "a": "It depends on how it is drawn and used. A room with a closet labeled as a bedroom will usually count; confirm with the septic designer and the town."
+  },
+  {
+   "q": "How long does Chester take to decide on a permit?",
+   "a": "The forms cite RSA 676:13, III: 30 days from a complete residential application. An incomplete packet does not start that clock."
+  },
+  {
+   "q": "Can I add an in-law apartment in Chester?",
+   "a": "State law requires towns to allow an accessory dwelling unit in some form. The town's zoning sets the conditions, so check with the office first."
+  }
+ ],
+ "sources": "Chester major permit packet, search-engine copy, Dec. 24, 2026; NH RSA 676:13; Census ACS 2020-2024 median value.",
+ "derived": {}
+}

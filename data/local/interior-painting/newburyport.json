@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "newburyport",
+ "meta": "Interior painting in Newburyport, MA: plaster walls in homes built before 1960, the lead limit per room, and painting occupied rooms and units.",
+ "answer": "More than half of Newburyport's homes, 55%, went up before 1960, so an interior repaint here usually means lath-and-plaster walls, painted woodwork and ceilings that have been coated over and over. Waterfront Construction paints inside houses and apartments in the city; prep, products and the order of rooms are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old walls under new paint",
+   "paragraphs": [
+    "Plaster hung on wood lath shifts as the frame does. Cracks run up from door and window corners, ceilings droop where the plaster has let go of the lath, and walls are rarely flat. Small cracks get fiberglass tape and compound; a ceiling that has separated is screwed back up with wide washers before any patch. The bid should say how much crack repair is included, and whether the worst walls get a full skim coat or only spot repairs.",
+    "Casings, doors and baseboards in an older house usually carry oil-based coats somewhere in the stack. Acrylic put straight onto oil lets go in sheets. Wipe a hidden spot with denatured alcohol: paint that goes soft and comes off on the rag is latex, paint that ignores it is likely oil and needs a scuff and a bonding coat first.",
+    "Kitchens and baths in older houses may have paint that has absorbed grease or moisture. Wash these walls first, and use a stain-blocking primer over water marks."
+   ]
+  },
+  {
+   "heading": "The lead limit inside a room",
+   "paragraphs": [
+    "In a house from before 1978, disturbing over 6 square feet of painted surface inside one room puts the work under state lead-safe rules. One door and its trim scraped back can exceed it. From there the room needs sheeting, taped doorways, misting while scraping, a HEPA shroud on any sander and a thorough daily cleanup. Ask which painter holds the renovator certificate and how the rest of the house will be kept clean.",
+    "Painting needs no building permit under the state code."
+   ]
+  },
+  {
+   "heading": "Painting where people live",
+   "paragraphs": [
+    "In a lived-in house, the order of rooms matters. Plan bedrooms on days when they can be emptied, and keep a clear path for the family. Furniture should be moved to the middle and covered, not out of the house unless necessary.",
+    "In a two- to four-unit building or a rental, the landlord should give tenants notice, and units should be painted between tenancies where possible. Lead rules apply to rental units the same as owner homes, and a tenant with young children makes containment more urgent. Building figures for the city are on our [Newburyport page](/service-areas/newburyport)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat or eggshell on plaster walls?",
+   "a": "Flat hides surface flaws in old plaster. Eggshell is easier to wash. A common split is flat on ceilings and living rooms, eggshell in halls and kitchens."
+  },
+  {
+   "q": "Should I paint the ceiling the same color as the walls?",
+   "a": "A lighter ceiling makes rooms feel taller. On a low old ceiling, white or a very light tint is the usual choice."
+  },
+  {
+   "q": "Do I need to move out for interior painting?",
+   "a": "Usually not, if rooms are done in sequence. With lead work in a pre-1978 house, keep children and pregnant family members away from the work area."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

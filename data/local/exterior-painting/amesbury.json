@@ -1,0 +1,40 @@
+{
+ "service": "exterior-painting",
+ "town": "amesbury",
+ "meta": "Exterior painting in Amesbury, MA: Italianate, Federal, Greek Revival and Queen Anne trim, lead-safe prep on pre-1978 clapboard, and color review.",
+ "answer": "In Amesbury, 36% of homes were built before 1940, and the state inventory records more Italianate, Federal and Greek Revival buildings in the city than any other style. Waterfront Construction paints exterior wood and trim here; this page covers prep and coatings on older houses, and the general process is on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "House styles that set the paint plan",
+   "paragraphs": [
+    "Massachusetts Historical Commission records for Amesbury list 79 Italianate buildings, 68 Federal, 61 Greek Revival and 55 Queen Anne. Each brings its own trim. Italianate houses have brackets and deep eaves, Federal ones fanlights and thin cornices, Greek Revival wide corner pilasters and cornice returns, Queen Anne shingle bands, spindles and several colors on one wall.",
+    "Brackets and turned work take far more hand scraping than flat clapboard, so a bid priced only by wall area underestimates them. Ask for trim counted and priced apart from the body, with a note on which pieces will be repaired, replaced in kind with a matching profile, or left alone. Missing brackets and split cornice moldings can be milled to match from a surviving piece; that is shop work with its own line, and the bid should say whether it is included or quoted after the house is scraped."
+   ]
+  },
+  {
+   "heading": "Prep on layers of old paint",
+   "paragraphs": [
+    "On a house built before 1978, assume lead in the lower coats. Scraping or sanding more than 20 square feet of exterior paint makes the job lead-safe work under state rules: plastic sheeting on the ground, no open-flame burning, no power sanding without a HEPA shroud, and cleanup every day. Ask the painter how each of those will be done.",
+    "Paint that peels to bare wood often points to moisture inside the wall rather than bad paint. Check for a leaking gutter, a missing vent or a bath fan venting into the attic before paying for a coat that will fail the same way. On clapboard, a moisture meter reading taken before priming tells you whether the wood is dry enough to hold paint. Bare wood should be primed the day it is exposed, and old oil paint under new latex needs a bonding primer.",
+    "Painting needs no building permit under the state code. The Amesbury and Salisbury Mills Village district is on the National Register, and our sheet shows no local historic district that would review colors in the city, but confirm your street with the office listed on our [Amesbury city page](/service-areas/amesbury)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How many colors suit a Queen Anne house?",
+   "a": "Houses of that style were often painted in three or more colors. Each added color means more cutting-in, so the bid should list colors by element: body, trim, accents and sash."
+  },
+  {
+   "q": "Spray or brush on clapboard?",
+   "a": "Spraying lays paint fast but must be back-brushed into the laps and needs everything nearby masked. Brushing is slower and works paint into old, rough wood."
+  },
+  {
+   "q": "When is it too late in the year to paint?",
+   "a": "Once nights fall near freezing, latex may not cure even if the afternoon is warm. Check the minimum temperature on the label and let the morning dew dry off before the first coat."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

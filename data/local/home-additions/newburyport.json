@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "newburyport",
+ "meta": "Home additions in Newburyport, MA: the Downtown Overlay special permit, setbacks on narrow lots, the ADU rule, and matching a pre-1800 frame.",
+ "answer": "In Newburyport, an addition can face a review that most suburbs do not have: inside the Downtown Overlay District, new construction and alterations need a Planning Board special permit before the building permit is issued. Waterfront Construction builds additions in the city; design and build stages are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning comes before design",
+   "paragraphs": [
+    "Every addition needs a building permit and must fit the zoning: setbacks from the lot lines, height, lot coverage. On a narrow city lot, the setback lines can leave very little room, and a plan drawn without them is wasted money. Order a plot plan from a surveyor early if the lot lines are uncertain.",
+    "Inside the Downtown Overlay District, the zoning ordinance adds a special permit from the Planning Board ahead of the building permit, unless one of its exclusions applies, and the text asks that historic buildings be repaired and kept. Outside downtown, the rest of the Newburyport Historic District has its own demolition control overlay, which could matter if the addition replaces an old ell or shed. On the Fruit Street block, the historic commission sees visible exterior changes. Check the maps and the full text with the city before paying for drawings."
+   ]
+  },
+  {
+   "heading": "Room for an in-law unit",
+   "paragraphs": [
+    "State law since February 2, 2025 lets an owner in a single-family zone add one accessory apartment without a special permit, capped at 900 square feet or half the floor area of the main house, whichever is less. That opens the door to a unit over a garage or off the back of the house for a parent or a tenant. Setbacks, the building code and any overlay review downtown still have to be met.",
+    "Where a house has a septic system instead of city sewer, adding a bedroom brings Title 5 review by the Board of Health. Our sheet has no count of Newburyport homes on sewer, so check how your own house is served before the bedroom count is set."
+   ]
+  },
+  {
+   "heading": "Matching an old house",
+   "paragraphs": [
+    "The city's inventory includes 394 buildings dated before 1800 and 1,848 from the nineteenth century. An addition to one of those has to sit beside a frame that has settled for a long time. Floors of the old house are rarely level, so the transition between the old floor and the new one needs a plan, and the new foundation should not undermine the old one where they meet.",
+    "Rooflines, trim depth, siding exposure and window proportions decide whether the addition reads as part of the house or as something bolted on. Elevation drawings should put the new wing beside the old facade, with the clapboard reveal and the cornice line carried across. Where the old wall is opened to connect, check for lead paint, rotted sills and old wiring before the connection is priced. Office contacts and the overlay notes are on our [Newburyport page](/service-areas/newburyport)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "Our photos from Needham, about 41 miles southwest, follow a covered porch added across the front of a two-story colonial: digging along the house, a new concrete foundation, and framing for the posts and roof against Tyvek-wrapped wall. It shows a new foundation meeting an old house, not a hearing before a Newburyport board."
+ },
+ "faqs": [
+  {
+   "q": "Do I need an architect for an addition?",
+   "a": "For a larger addition or one in a reviewed district, drawings by an architect or designer help the hearing and the permit. For a small single-story room, a designer working with the builder can be enough."
+  },
+  {
+   "q": "Is a second story easier than building out?",
+   "a": "Going up keeps the footprint inside the setbacks, but it adds weight to the old foundation and walls. Have an engineer look at both before drawings start."
+  },
+  {
+   "q": "Could I add a rental apartment to my house?",
+   "a": "In a single-family zone, state law allows one accessory unit, no larger than 900 square feet, without a special permit. The city's dimensional rules and the building code still apply."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; zoning Section XXVII (third-party copy), read 2026-12-24; 310 CMR 15.000; 780 CMR.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "manchester-by-the-sea",
+ "meta": "Bathroom remodeling in Manchester-by-the-Sea, MA: tight older baths, cast-iron drains, fans vented outdoors, shower waterproofing and plumbing permits.",
+ "answer": "Waterfront Construction remodels bathrooms in Manchester-by-the-Sea, where about three homes in four predate 1980 and many baths were fitted into space that was never planned for one. The work that lasts is the part behind the tile: the drain, the vent and the waterproof layer. What a bath remodel covers in general is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms in older houses",
+   "paragraphs": [
+    "Census data puts 74% of Manchester-by-the-Sea homes before 1980 and 55% before 1960. Baths in houses of that age were often added under a stair, carved from a bedroom closet or tucked under a roof slope, so ceilings slope, walls are out of square and the toilet sits where the only drain could reach. Gaining a few inches usually means rethinking fixture sizes rather than moving walls: a wall-hung or narrow-depth vanity, a compact shower base where a tub was, or a pocket door in place of a swinging one.",
+    "Floor framing deserves a look before tile is chosen. Old joists notched for a drain, or a floor that deflects when you bounce on it, will crack a tile floor within a season. Stiffening or sistering joists is cheap while the floor is open and costly afterward."
+   ]
+  },
+  {
+   "heading": "Drains, vents and the plumbing permit",
+   "paragraphs": [
+    "Older houses here may still have cast-iron stacks and galvanized supply lines. Cast iron often has years left in the vertical runs, but horizontal sections rust through from the inside; a camera look at the stack before demolition is worth asking for. Old galvanized supply piping is worth swapping out while the walls are open.",
+    "Moving a toilet, shower or vanity drain needs a plumbing permit, which a Massachusetts-licensed plumber pulls. Each moved fixture also needs a proper vent, and in a tight old bath the vent route through the floor above can decide whether a layout works at all.",
+    "The exhaust fan has to discharge outside the house, through the roof or a wall cap, never into an attic. Size it to the room, put it on a timer or humidity switch, and have every receptacle in the room GFCI protected."
+   ]
+  },
+  {
+   "heading": "Waterproofing and what to ask",
+   "paragraphs": [
+    "Water passes through grout over time, so the tile is only a finish. Behind it, a shower wants one unbroken waterproof layer, sheet or brushed-on liquid over cement or foam board, run into the niche, over the curb and lapped onto the pan, and the pan should hold standing water overnight as a test before any tile is set. Ask which system will be used and whether the bidder follows that maker's details.",
+    "In a pre-1978 house, opening painted walls brings in the state lead-safe method once the disturbed area passes the per-room threshold. Plain retiling needs no building permit, but moving walls does. Town filing details are on the [Manchester-by-the-Sea page](/service-areas/manchester-by-the-sea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "The bath photos on our site come from several jobs with no town published. They are finished views of tiled showers, frameless glass and a tub with a hinged screen, so they say nothing about the plumbing or waterproofing underneath, and none was taken in this town."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be swapped for a walk-in shower in an old bath?",
+   "a": "Usually, if the drain can be moved to the new location and the floor framing allows a properly sloped base. The plumber confirms both before the layout is final."
+  },
+  {
+   "q": "Does retiling a bathroom need a permit?",
+   "a": "No building permit is needed for tile alone. Moving fixtures needs a plumbing permit, and moving walls a building permit."
+  },
+  {
+   "q": "Can the fan just blow into the attic?",
+   "a": "No. Shower vapor released under the roof freezes or condenses on the sheathing through a New England winter and feeds mold; code sends it out through a cap."
+  }
+ ],
+ "sources": "ACS 2020-24, B25034; MA plumbing code rules; 780 CMR; 454 CMR 22.00.",
+ "derived": {}
+}

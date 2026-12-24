@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "manchester-nh",
+ "meta": "Interior painting in Manchester, NH: a city where 51% of homes are rented, repainting between leases, lead dust in pre-1978 rooms, plaster and old trim.",
+ "answer": "Inside painting in Manchester, NH is work Waterfront Construction does for owners living in their homes and for landlords turning over apartments. Slightly more of the city's homes are rented than owned, so a lot of interior painting here happens on a lease schedule. Our [interior painting page](/services/interior-painting) compares paint lines and sheens.",
+ "sections": [
+  {
+   "heading": "Repainting between tenants",
+   "paragraphs": [
+    "According to the Census, renters occupy 51% of Manchester's occupied homes and owners 49%. A landlord faces a short, fixed gap between one lease and the next, and the painting has to fit inside it along with cleaning and repairs. A turnover plan pays off when it is written once and reused: one wall color and sheen across all units, one trim enamel, the product names and color codes recorded, and a labeled can left in each unit for later repairs.",
+    "Patching comes before paint. Nail holes, anchor holes from shelves and TV mounts, and dents at door handles are filled and sanded flush, and water stains from a past leak are sealed with a stain-blocking primer so they do not bleed through. Walls in hallways and kitchens take a scrubbable finish such as eggshell or satin; ceilings stay flat to hide imperfections."
+   ]
+  },
+  {
+   "heading": "Lead dust in older rooms",
+   "paragraphs": [
+    "Many Manchester apartments and houses predate 1978, and their trim, doors and window parts often hold old lead paint under the newer coats. Once paid work in one of those rooms disturbs over 6 square feet of old paint, the EPA renovation rule applies: plastic goes over doorways and floors, dry sanding and heat guns above set temperatures are off the table, debris is contained, and a cleaning check confirms the room is safe before anyone moves back in. Friction surfaces like window sashes and door edges are where lead dust comes from most often. For a rental with young children, this matters even more, and the work should be done by a firm with an EPA-certified renovator."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and old enamel",
+   "paragraphs": [
+    "Older houses in the city have plaster on wood or metal lath. Hairline cracks are cut open slightly, taped with mesh and filled with setting compound rather than caulk, which cracks again. Plaster that has come loose from its lath, felt as a soft spot that moves when pressed, is pinned back to the lath with plaster washers and screws first. Newer rooms have drywall, softer and easier to dent, and they show roller marks if the sheen is too glossy.",
+    "Trim in older rooms is often oil-based enamel, and latex laid straight over it lets go. Degrease it, scuff it, then apply an adhesion primer. Where people are living in the home, ask for a day-by-day room order and a plan for moving and draping furniture. For the city's offices, see our [Manchester page](/service-areas/manchester-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can an entire unit be painted in one turnover?",
+   "a": "Usually, if the unit is empty and repairs are known in advance. Cabinets and doors add the most time."
+  },
+  {
+   "q": "Do ceilings need repainting every time?",
+   "a": "Not always. Kitchens and baths show grease and moisture first; bedrooms can often go two turnovers."
+  },
+  {
+   "q": "What is the most durable finish for trim?",
+   "a": "A semi-gloss or satin enamel, waterborne alkyd or acrylic, which cleans easily and resists scuffs."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25003, B25034); EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

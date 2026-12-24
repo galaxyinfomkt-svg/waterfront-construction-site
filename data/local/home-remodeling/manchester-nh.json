@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "manchester-nh",
+ "meta": "Manchester, NH remodels: 17,081 units in buildings of five or more, bearing walls in older houses, oil tanks in basements and egress for new bedrooms.",
+ "answer": "Waterfront Construction plans remodels that change the layout of a home in Manchester, NH: opening walls, reworking a floor plan, finishing a basement. A third of the city's housing sits in buildings of five units or more, and much of the rest is older wood framing altered by past owners. How a remodel moves from design to final inspection is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Working inside a larger building",
+   "paragraphs": [
+    "The Census counts 17,081 Manchester homes in buildings of five or more units. Remodeling one of those is as much about the building's rules as about the apartment. The association or landlord typically sets working hours, where materials come in, whether the elevator or a stair is protected, and what proof of coverage the contractor must hand over before starting. Get those rules in writing before the schedule is drawn.",
+    "Within the unit, walls between apartments and floor and ceiling assemblies are rated for fire and sound and usually belong to the building. Plumbing stacks and main ducts run through several floors. A new layout that keeps wet rooms near their stacks and leaves rated walls alone is far easier to approve and build than one that moves a bath across the plan. A container parked on the street may need city approval; ask before booking it."
+   ]
+  },
+  {
+   "heading": "Opening walls in older houses",
+   "paragraphs": [
+    "In a detached house or a two- to four-family building from before the 1960s, removing a wall starts with tracing the load. A wall under the middle of the joists, one with a wall above it, or one that lands on a basement girder is probably bearing. Taking it out means a beam engineered for that span, posts carried to proper footings in the basement, and temporary walls holding the floor while the swap happens. Old houses can also hide previous alterations, such as a notched joist or a removed post, and the estimate should explain how surprises found behind plaster are priced."
+   ]
+  },
+  {
+   "heading": "Basements, oil tanks and egress",
+   "paragraphs": [
+    "Some 12,585 homes in the city still heat with fuel oil. Where the tank and boiler share the basement an owner wants to finish, plan around them early: clearances at the burner, access for deliveries and service, and whether the tank is better relocated or replaced before walls go up. Basement moisture comes next. The slab and walls should be dry before framing, insulation should tolerate damp, and wood should not touch concrete directly.",
+    "A bedroom in the basement needs an emergency escape opening, an opening a person can climb through, under the residential code (IRC R310). Manchester keeps building, plumbing, electrical and heating permits on separate forms, filed by the right licensed trade; the city office is on our [Manchester page](/service-areas/manchester-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a remodel be phased so we stay in the house?",
+   "a": "Often, by working one area at a time behind dust walls. Losing the kitchen or the only bath is the hardest part to live through."
+  },
+  {
+   "q": "Which walls can come out?",
+   "a": "Look at what sits above and below it, and confirm with someone who opens the ceiling. An engineer sizes any replacement beam."
+  },
+  {
+   "q": "Who approves work inside a condo unit?",
+   "a": "Usually both: the board for anything touching common elements, the city for structural, plumbing, electrical and heating work."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024, B25040); International Residential Code R310.",
+ "derived": {}
+}

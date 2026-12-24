@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "amesbury",
+ "meta": "Decks in Amesbury, MA: 133 freezing nights a year, piers below frost, ledgers on old foundations, wetland review and guard rules. Pool deck 15 miles west.",
+ "answer": "Under an Amesbury deck the ground freezes on roughly 133 nights in a normal year, and on about 31 days the air stays below freezing from morning to night. We build decks here out of our Northborough office, and the nearest one we have photographed rings a pool in Salem, NH, about 15 miles west. Boards and railings are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Freeze cycles and the footings",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals for the town center put the yearly count of freezing nights near 133, ranging from 111 to 147, with 4 nights that reach zero or lower. The city sits at only 48 feet above sea level, yet with that many freezes, wet ground swells and lifts a footing that stops short of the frost line.",
+    "Dig every pier below the frost depth the building code sets and bear it on native, unexcavated soil, with a wider pad where the soil is soft and a steel post base that keeps the end grain of the post dry. The inspector looks at the excavations prior to concrete, so the schedule needs room for that visit. Precast blocks set on the lawn suit a low platform that stands alone; they are wrong for a deck tied to the house."
+   ]
+  },
+  {
+   "heading": "Hanging a ledger on an older house",
+   "paragraphs": [
+    "Houses from the 1800s can rest on fieldstone or brick, with a band joist never meant to carry a deck. A ledger needs through-bolts or rated structural screws into solid framing, the siding cut back along its full length, and a metal or membrane cap above it tucked behind the water barrier.",
+    "If the band joist is soft, or stone sits right below the sill plate, a self-supporting deck carried on a beam and posts set just off the wall avoids the problem and leaves the house untouched.",
+    "A deck fastened to the house is permit work in Massachusetts. If the yard lies within 100 feet of a wetland or a stream, the local conservation commission may have to see the plan under the state wetlands regulations first, so ask before the drawings are final. Amesbury's permit desk and online filing are on our [Amesbury city page](/service-areas/amesbury)."
+   ]
+  },
+  {
+   "heading": "Air under the boards",
+   "paragraphs": [
+    "Leave gaps between boards and a space at the house wall, and keep the underside open to air. A deck skirted tight to the ground holds damp against the framing and invites rot long before the decking wears out."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our nearest deck, across the state line",
+  "text": "The closest deck we have pictures of is about 15 miles west in Salem, NH. It rings an above-ground pool on a treated frame, with gray boards edged in a contrasting border, white rail posts and black balusters, and steps both to the house and down to the lawn. The photos stop at the finished surface: no footings and no Massachusetts paperwork."
+ },
+ "faqs": [
+  {
+   "q": "Composite or pressure-treated decking?",
+   "a": "Composite costs more at the start and is washed rather than stained; treated lumber is cheaper and needs stain or sealer on a schedule. Both sit on a treated frame."
+  },
+  {
+   "q": "Can a deck be built in winter?",
+   "a": "Footings can be poured in cold weather if the ground at the hole is not frozen and the concrete is protected while it cures. Frozen ground or deep snow usually moves the start to spring."
+  },
+  {
+   "q": "Does a low deck need a railing?",
+   "a": "The code requires guards where the walking surface is more than 30 inches above the ground below, and stairs with four or more risers need a handrail."
+  }
+ ],
+ "sources": "NOAA normals 1991-2020 (PRISM); USGS; state building code; wetlands rules, 310 CMR 10.02.",
+ "derived": {}
+}

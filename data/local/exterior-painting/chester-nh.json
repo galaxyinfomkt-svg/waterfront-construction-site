@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "chester-nh",
+ "meta": "Exterior painting in Chester, NH: prep on pre-1940 clapboards, lead-safe scraping, 46 inches of yearly precipitation and a short curing season.",
+ "answer": "In Chester, NH, 16% of homes were built before 1940, and those clapboard houses carry many layers of old paint, some of it lead. Waterfront Construction treats prep, containment and curing weather as the core of an exterior paint job here, with the coating itself chosen last. Primers, finishes and the full process are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old wood, old paint",
+   "paragraphs": [
+    "The Census puts 22% of Chester's houses before 1960, most of that share in the pre-1940 group. On those buildings the siding is usually solid wood clapboard or shingle, and decades of oil and latex coats have built up on it. Paint that fails on a house like this tends to fail down to the wood: alligatored layers on the south side, peeling where moisture from inside pushes through the wall, and bare gray wood at sill noses and the bottoms of corner boards.",
+    "A coat over that will not last. The estimate should describe how loose paint is removed, how far edges are feathered, which bare areas get a primer meant for weathered wood, where rotted pieces are cut out and replaced, and how open joints are caulked. Ask whether the price assumes scraping and spot priming or a heavier strip on the worst walls, because that single choice moves the labor more than anything else."
+   ]
+  },
+  {
+   "heading": "Lead-safe prep",
+   "paragraphs": [
+    "Where a house predates 1978, the federal EPA renovation rule takes over once hired outside work scrapes or sands past 20 square feet of paint, a line one porch and a few window frames can cross. From then on the firm doing it must be EPA certified, poly is spread on the soil several feet out from the wall, torches and high-speed sanders without a shroud and vacuum are off the table, and chips are picked up each evening instead of at the end of the job.",
+    "Chester's permit forms ask owners to mark the well on a site plan, because a Chester lot may draw its own drinking water. Scrapings should not drift onto a vegetable bed, a play area or near the well head. Ask how far the poly reaches and how the debris leaves the property."
+   ]
+  },
+  {
+   "heading": "Weather that decides the calendar",
+   "paragraphs": [
+    "Chester averages about 46 inches of precipitation a year in NOAA's 1991 to 2020 normals, and frost returns late in spring and again early in autumn. Most exterior coatings list a minimum surface and air temperature for application and for the hours after it, and wood has to be dry before primer goes on. A wall that sits in shade under tall trees can stay damp long after a sunny one is ready. The contract should say what happens on a day when the weather fails, and the crew should check wood moisture before priming rather than assume.",
+    "The Building Department's list of permit-free work does not mention painting, and repainting changes nothing structural, but a call costs little; the number is on our [Chester, NH page](/service-areas/chester-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Will fresh paint hold over flaking paint?",
+   "a": "Not for long. Flaking areas are scraped, the edges sanded smooth and the bare wood primed; otherwise the old layer lifts and takes the new one with it."
+  },
+  {
+   "q": "Is lead a concern on my older Chester house?",
+   "a": "If it was built before 1978, assume lead may be in the lower layers. Paid outside work that disturbs more than 20 square feet of paint falls under EPA lead-safe rules."
+  },
+  {
+   "q": "How late in the year can an exterior be painted?",
+   "a": "That depends on the product's minimum temperature for application and curing. Compare the label with the forecast for the nights after painting as well as the day itself."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); NOAA normals 1991-2020; EPA lead renovation rule; Chester minor permit form.",
+ "derived": {}
+}

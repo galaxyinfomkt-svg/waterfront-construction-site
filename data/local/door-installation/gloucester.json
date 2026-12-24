@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "gloucester",
+ "meta": "Door installation in Gloucester, MA: shared entries in multi-family buildings, sills that take wind-driven rain, swing direction and the permit question.",
+ "answer": "Waterfront Construction installs entry, storm and patio doors in Gloucester, where a front door may open onto a stair shared by two or three households. The estimate covers the opening itself, sill, framing and flashing, not only the slab. Door styles and hardware options are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Doors in shared buildings",
+   "paragraphs": [
+    "The Census counts 805 attached single-family homes in the city, rowhouses and townhouse units that share a party wall, plus thousands of units in two- to four-family buildings. In both, the street door is rarely one owner's alone. Before choosing a style, check whether a condominium association sets the color, glass or hardware, and whether the door serves as a required exit for an upper unit, which affects the lockset and the swing.",
+    "A shared entry also takes more wear than a single-family front door. Ask for a heavier hinge, a closer sized for the door's weight, and a threshold that can be adjusted when the frame moves with the seasons. On a three-decker the back doors on each porch level are worth pricing in the same visit, since one setup covers all of them."
+   ]
+  },
+  {
+   "heading": "The sill on the weather side",
+   "paragraphs": [
+    "On a peninsula, the wind decides which door works hardest. A door facing the open water or the prevailing storm direction gets rain driven at the bottom corners, where entry doors tend to fail first. The fix is under the threshold: a sloped sill pan, flashing that laps over the house wrap rather than behind it, and a sill that sits on solid framing, not on old rot packed with shims.",
+    "Swing and step height come next. An outswing door seals tighter against wind pressure but needs room on the landing and a lockset with non-removable hinge pins. An inswing door is the norm for entries with a storm door outside. If the old threshold was set low, the step down to the porch may be too short or too tall once a new sill raises it; the estimate should say whether the landing or a stair tread needs rework."
+   ]
+  },
+  {
+   "heading": "Permit and paint",
+   "paragraphs": [
+    "Whether swapping an exterior door needs a building permit is for the local building official to decide; the state table leaves it open. Ask Inspectional Services before the door is ordered, especially if the rough opening will change size. In a house older than 1978, a door swap falls under the lead-safe rules only when the painted trim and casing it disturbs pass the state thresholds, so ask the estimator to measure that. Office details are on our [Gloucester page](/service-areas/gloucester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our photos",
+  "text": "Door work appears in the Lynnfield two-story addition, about 20 miles west, as part of a wider exterior remodel with a new front porch. The photos do not show a shared entry in a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Does a new entry door in Gloucester need a permit?",
+   "a": "It depends on the job and on the building official. A changed rough opening is more likely to need one than a same-size swap. Ask the city before ordering."
+  },
+  {
+   "q": "Should a door facing the harbor swing out?",
+   "a": "An outswing door resists wind-driven water better, but it needs landing space and security hinges. An inswing door behind a good storm door is the other workable setup."
+  },
+  {
+   "q": "Can I replace the door and keep the old frame?",
+   "a": "Only if the sill and jambs are sound and square. On older houses the sill is often the rotted part, which is the reason for replacing the whole unit."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25024; 780 CMR permit table; 454 CMR 22.00.",
+ "derived": {}
+}

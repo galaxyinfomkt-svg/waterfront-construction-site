@@ -1,0 +1,57 @@
+{
+ "service": "_hub",
+ "town": "danville-nh",
+ "meta": "Danville, NH home projects: 1,906 homes, a median build year of 1993, 189 manufactured homes, and what that means for exterior and interior work.",
+ "answer": "Danville, NH is a Rockingham County town about 49 miles northeast of our Northborough office, with Sandown 3 miles west and Hampstead and Kingston each about 4 miles away. Its houses are young by New England standards, mostly owner-occupied, and about one in ten is a manufactured home. The sections below lay out what the Census and NOAA records say about Danville and which rules a project here answers to.",
+ "sections": [
+  {
+   "heading": "A town that grew in the 1980s and 1990s",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 American Community Survey counts 1,906 homes in Danville, and the median one dates from 1993. Two decades did most of the building: 27% of today's homes went up in the 1980s and 30% in the 1990s, together 57% of the town. The 2000s added 12%, the 2010s 10%, and 5% are from 2020 or later. Older houses are scarce. Just 7% were built before 1940, 2% in the 1950s, 6% in the 1970s, and the survey found essentially none from the 1940s or 1960s.",
+    "That age profile shapes the work. A house from 1993 rarely hides plaster, knob-and-tube wiring or a stone foundation; what it tends to hide is first-generation vinyl, builder-grade windows near the end of their seals, and bathrooms and kitchens that have never been opened up. Only 15% of the stock predates 1980, so the federal lead-paint rule, which covers housing built before 1978, applies to a minority of jobs here, but it still applies in full to each of those houses.",
+    "By building type, 1,596 homes are detached single-family houses, 84% of the total. The survey also counts 189 mobile or manufactured homes, 59 attached units, 42 homes in two-unit buildings and 20 in buildings of three or four units, with no larger apartment buildings at all. A manufactured home is built to a federal standard rather than the state building code, and its doors, windows and floor framing come in its own sizes; the door and siding pages take that up.",
+    "Ownership is nearly universal: 97% of occupied homes are lived in by their owners and 3% are rented. The Census puts the median home value at $437,600. On a house worth that much, ask for an estimate that lists materials and labor line by line, so two bids can be compared item against item."
+   ]
+  },
+  {
+   "heading": "The climate on the ground at 203 feet",
+   "paragraphs": [
+    "Danville's town center sits at about 203 feet. NOAA's 1991-2020 normals for that spot record 141 nights a year at or below freezing, between 123 and 156 depending on the winter, along with 33 days when the temperature never climbs above freezing and 5 nights that fall to zero or lower. Precipitation, rain and melted snow together, averages about 47 inches. Each service page uses the one figure that changes its own work, from footing depth to the length of the painting season."
+   ]
+  },
+  {
+   "heading": "How homes here are heated",
+   "paragraphs": [
+    "Utility gas plays almost no part in Danville heating. Of 1,804 occupied homes, 961 burn fuel oil and 630 burn bottled gas, which is propane delivered by truck; wood heats 130 homes, and electricity and utility gas serve only 22 and 15. Heating fuel decides how quickly better windows earn back their cost and what a new gas range needs, so the window and kitchen pages work through those numbers."
+   ]
+  },
+  {
+   "heading": "Permits and the rules that apply",
+   "paragraphs": [
+    "We could not reach Danville's own website in December 2026, so this page names no permit office and quotes no local permit list. Before any structural, exterior or trade work, call the town and ask who reviews building permits, which jobs need one, and whether plans or a plot sketch must accompany the application.",
+    "A Danville project falls under New Hampshire's state building code as the town enforces it, the town's zoning ordinance, and New Hampshire licensing for electricians and plumbers. Massachusetts rules quoted on other pages of this site, such as that state's contractor registration and its lead regulation, stop at the border. For a house built before 1978, the federal EPA lead-safe work rule governs any paint disturbance."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The documented job closest to Danville",
+  "text": "Our nearest photographed project is in Salem, NH, about 9 miles southwest: a deck wrapped around an above-ground pool, with a pressure-treated frame, gray decking inside a picture-frame border, white railings with black balusters, and stairs both from the house and from the yard. It shows deck work only, and it is not in Danville. Photos of additions, siding, kitchens and baths come from Massachusetts jobs on the [projects page](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "Do you work on manufactured homes in Danville?",
+   "a": "The Census counts 189 of them in town. Exterior and interior work on one starts with the data plate and the home's own sizes, since many parts differ from site-built houses. Ask at the estimate which parts of the job the home's design allows."
+  },
+  {
+   "q": "Which nearby towns are also in your service area?",
+   "a": "Sandown is about 3 miles west, Hampstead and Kingston about 4, Atkinson and Plaistow about 5, Chester about 7, Salem about 9, and Haverhill, MA about 10 miles south."
+  },
+  {
+   "q": "Does the lead-paint rule matter in a town with such young houses?",
+   "a": "Only in houses built before 1978, a small group here, since 15% of the stock predates 1980. In those, the federal EPA rule applies to sanding, scraping and demolition of painted surfaces above its thresholds, and to every window replacement."
+  }
+ ],
+ "sources": "U.S. Census ACS 2020-2024 (B25034, B25035, B25003, B25024, B25040); NOAA RCC-ACIS 1991-2020 normals.",
+ "derived": {"57": "27+30"}
+}

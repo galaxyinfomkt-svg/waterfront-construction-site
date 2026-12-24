@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "marshfield",
+ "meta": "Bathroom remodeling in Marshfield, MA: pipes out of cold walls, membranes behind tile, moved drains and venting, GFCI, and work in rented units.",
+ "answer": "In Marshfield, Waterfront Construction rebuilds bathrooms, from a shower retiled in place to a room with the toilet, vanity and shower in new spots. The job comes down to drains, ventilation and waterproofing done in the right order, and in rented units to keeping the disruption contained. Fixtures and finishes in general are covered under [our bathroom work](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Pipes, walls and the coldest days",
+   "paragraphs": [
+    "By the NOAA 1991-2020 normals, Marshfield averages about 20 days a year when the air never rises above freezing. A supply line in an outside wall is the one that freezes on those days. Once a bathroom is gutted, the supply lines can move to an interior wall, or at least to the warm side of the insulation, and the wall behind the shower can be air-sealed before any tile goes up.",
+    "Waterproofing belongs behind the tile, not in the grout. A sheet membrane, or a liquid one brushed over backer board, lapped into the shower pan and run higher than the showerhead, keeps the framing dry. Ask how the niche, the bench and the valve opening are sealed, because those penetrations are where membranes leak.",
+    "Relocating a toilet, vanity or shower drain is licensed-plumber work under its own permit, and the new line needs pitch and a vent that tie into the old stack. Tiling over the same layout needs no building permit. Every receptacle in the room needs GFCI protection, and the fan must exhaust to the outside air, never into an attic."
+   ]
+  },
+  {
+   "heading": "Rented units and narrow baths",
+   "paragraphs": [
+    "The Census shows 19% of Marshfield homes are rented. A landlord renovating between tenants, or with a tenant at home, needs the room back in service soon and the dust kept out of the rest of the unit, and in a pre-1978 building the lead-safe rules apply once enough painted surface is disturbed. Sequence the work so the toilet is disconnected for as little time as possible.",
+    "Older baths tend to be narrow. A curbless shower, a wall-hung vanity or a pocket door can win back floor space, though each one changes framing or drains. Where those permits are filed is on the [Marshfield overview](/service-areas/marshfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photos",
+  "text": "Our bathroom photos come from several remodels whose towns are not published. They show tiled showers you step straight into, two neo-angle enclosures and a tub-shower with a hinged panel, all in frameless glass. They record finished showers; they do not show a Marshfield house or the plumbing inside the walls."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub become a step-in shower?",
+   "a": "Usually, when the drain can shift to suit the new pan or a linear drain fits. A low or curbless entry may mean recessing the floor joists."
+  },
+  {
+   "q": "Why does my bathroom mirror stay fogged?",
+   "a": "The fan may be too small, may vent into the attic, or may lack makeup air under the door. A fan ducted outside and sized to the room solves most of it."
+  },
+  {
+   "q": "Do I have to move out during the work?",
+   "a": "Not for one bathroom when the house has another. With only one, plan around the days the toilet is disconnected."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; Census ACS 2020-24 (B25003).",
+ "derived": {}
+}

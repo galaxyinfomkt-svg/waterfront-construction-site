@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "gloucester",
+ "meta": "Bathroom remodeling in Gloucester, MA: small baths in pre-1960 houses, cast-iron drains, a fan vented outside, waterproofing and the plumbing permit.",
+ "answer": "Waterfront Construction rebuilds bathrooms in Gloucester, where 61% of the housing was standing by 1960 and the bath was often fitted into a room that was never planned for one. The work is mostly behind the tile: drains, venting and a waterproof shower. Fixture and tile options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths added to old floor plans",
+   "paragraphs": [
+    "Houses framed before indoor plumbing was routine got their baths later, carved from a back hall, a slice of a bedroom or the low side of an attic, with the tub placed wherever a drain could drop. Rooms made that way tend to be tight: the toilet wedged against the tub, the door hitting the sink cabinet. Before a new layout is drawn, measure the clearances in front of the toilet and the vanity, and check whether the door can be rehung to swing out or replaced with a pocket door.",
+    "A 5-foot alcove tub converted to a walk-in shower is the usual way to gain room. It needs a pan or a sloped mortar bed, a linear or center drain, and a curb or curbless threshold that the floor framing can actually be lowered for. In old joists, notching to recess a shower floor can weaken them; sistering or a shallow-profile pan is the safer route."
+   ]
+  },
+  {
+   "heading": "Drains, vents and the plumbing permit",
+   "paragraphs": [
+    "Houses of this age usually drain through cast-iron or galvanized pipe. Iron soil pipe holds up for generations yet thins along the underside of flat runs, while galvanized supply closes up with scale. When the floor is open, the estimate should say whether the drain under the tub and toilet will be replaced back to the stack. New tile over the same layout is permit-free. Relocating where a fixture drains is different: that job is permitted by the plumber holding a Massachusetts license, and shifting a partition goes to the building inspector.",
+    "Fan ducting must end at the exterior; ending it in the attic or at a soffit just returns the damp air to the house. On a house near the water, ask for a wall or roof cap with a damper that will not rattle open in the wind. Receptacles in the room all get ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Waterproofing behind the tile",
+   "paragraphs": [
+    "Water gets through grout. What keeps it out of the studs is the membrane under the tile, rolled on as a liquid or set as a fabric sheet over cement backer or foam panels, tied into the drain flange and run above the shower head. Find out which product goes in, whether the pan is filled with water for a day before tiling, and how inside corners of a niche or seat are treated. Plaster walls next to the shower should come out to the studs. City permit details are on our [Gloucester page](/service-areas/gloucester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have built",
+  "text": "A set of finished bathrooms from several of our jobs is posted together, with tile shower stalls, a pair of corner enclosures, and a tub fitted with a swinging glass screen. Where each one was built is not given, and nothing in the set shows piping or the waterproof layer under the tile."
+ },
+ "faqs": [
+  {
+   "q": "Is there room for a shower stall in a narrow Gloucester bath?",
+   "a": "The 5-foot tub space is the usual place for it. Joist depth and where the drain lands decide if the entry can be flush with the floor."
+  },
+  {
+   "q": "Is a permit required just to retile?",
+   "a": "Not for tile on the same layout. A relocated drain or a moved wall changes that."
+  },
+  {
+   "q": "Should old iron piping come out while the floor is up?",
+   "a": "If the floor is open and the pipe shows rust or scale, yes. It costs far less to replace it then than to reopen new tile later."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25034.",
+ "derived": {}
+}

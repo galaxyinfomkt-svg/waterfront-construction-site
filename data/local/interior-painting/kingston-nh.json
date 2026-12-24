@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "kingston-nh",
+ "meta": "Interior painting in Kingston, NH: 45% of homes predate 1980, a 6 sq ft lead line per room, wood-heated houses, and painting around tenants.",
+ "answer": "Some 45% of Kingston, NH homes were built before 1980, so on many interior jobs the first step is finding out what the old paint contains. Waterfront Construction covers paint products and the room-by-room process on the [interior painting page](/services/interior-painting); this page is about Kingston interiors.",
+ "sections": [
+  {
+   "heading": "Older walls, older paint",
+   "paragraphs": [
+    "Census figures put 45% of the town's housing before 1980, and the federal lead line falls in 1978, inside that group. In those houses, scraping, sanding or cutting into painted surfaces beyond 6 square feet in a single room is renovation under the EPA lead rule: a certified renovator, plastic sealing the room and the doorway, HEPA vacuuming and a cleaning check at the end. Windows, doors, stair treads and baseboards are where old lead paint tends to be worn and dusty, so they need the most care.",
+    "Plaster in the oldest houses cracks along lath lines and at corners as the frame moves. Those cracks need taping or a mesh patch before paint; filling them with caulk lasts a season. Glossy oil paint on trim needs scuffing and a bonding primer, or new latex peels off with a fingernail. A short test with rubbing alcohol on a hidden spot tells latex from oil."
+   ]
+  },
+  {
+   "heading": "Wood stoves, damp rooms and stains",
+   "paragraphs": [
+    "The Census counts 27 Kingston homes heated mainly with wood. Soot film on ceilings and walls near a stove or fireplace has to be washed off with a degreasing cleaner before primer, or the new paint will not bond and the stain will bleed through. Smoke and water stains need a stain-blocking primer, oil- or shellac-based, rather than an extra coat of wall paint.",
+    "Bathrooms, laundry rooms and basements need a finish rated for moisture, and the cause of any peeling or mildew, such as a weak exhaust fan, should be fixed before painting."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "With 26% of homes rented, a lot of interior painting here happens between tenants or around them. Painting a vacant unit is faster and cleaner; painting an occupied one means working a few rooms at a time, moving furniture to the center under covers, and planning when each room can be used again. In a pre-1978 rental, the lead rule applies the same way as in an owner's house, and the renovator must hand the owner and the tenants the EPA Renovate Right pamphlet before work starts.",
+    "A useful estimate lists each room, whether ceilings and trim are included, how many coats, which repairs are covered and which primer goes over stains. Questions about whether any part of the job needs a permit go to the building office, listed on our [Kingston page](/service-areas/kingston-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my walls have lead paint?",
+   "a": "If the house was built before 1978, assume it may. A certified renovator can test the surfaces with an EPA-recognized kit before work begins."
+  },
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It is possible with a sealing primer, but seams and bubbles usually show. Removing the paper and skim-coating gives a cleaner result."
+  },
+  {
+   "q": "What finish should go on trim and doors?",
+   "a": "Semi-gloss or satin enamel resists scuffs and cleans easily. Walls usually get eggshell or matte."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003, B25034, B25040); EPA lead-safe renovation rule.",
+ "derived": {}
+}

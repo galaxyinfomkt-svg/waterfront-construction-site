@@ -1,0 +1,51 @@
+{
+ "service": "siding",
+ "town": "manchester-nh",
+ "meta": "Siding in Manchester, NH: 13,552 homes in two- to four-unit buildings, three-story walls, porch stacks, old cladding layers and the exterior lead rule.",
+ "answer": "Waterfront Construction replaces siding on houses and on two- to four-family buildings in Manchester, NH. In this city a siding job is often a three-story wall with porches stacked up the back, which changes staging, material choice and how tenants are handled. Our [siding page](/services/siding) weighs vinyl, fiber cement and wood against each other.",
+ "sections": [
+  {
+   "heading": "Two-family and three-or-four-unit buildings",
+   "paragraphs": [
+    "According to the Census, 6,478 Manchester homes sit in two-family buildings and 7,074 in three- and four-family buildings. Together that is 13,552 dwellings, about 26% of the city's housing. Those buildings carry more wall per foundation than a ranch or a cape, and the upper courses are reached from pump jacks, scaffold or a lift rather than a ladder.",
+    "Height shifts the material decision. Vinyl is light and quick to hang on tall walls, but long horizontal runs move with temperature, so the nailing has to leave room for the panel to slide; a crew that nails tight gets ripples by the first warm afternoon. Fiber cement is heavier, has to be cut with dust control, and needs trim and clearance details at every roof line and porch deck. Cedar or other wood looks right on an older building and asks for paint on a cycle that a landlord should budget for honestly."
+   ]
+  },
+  {
+   "heading": "Where stacked porches meet the wall",
+   "paragraphs": [
+    "On buildings with a porch on every floor, the hard part of the job is the intersections: each porch roof or floor ledger, each stair stringer, each ceiling that meets the wall. Water runs down the building and finds every gap at those points. The proposal should say how the siding is flashed above each ledger, whether kick-out flashing goes where a porch roof ends against siding, and whether rotted ledger boards found during tear-off are replaced or only covered.",
+    "Tear-off on an older Manchester building may reveal two or three earlier claddings: original clapboard, a mid-century layer of asbestos-cement shingle, and aluminum or vinyl on top. The cement shingle gets sampled by a lab, and if it tests positive an abatement contractor takes it off before carpenters continue; price it on its own line. With the boards exposed, sheathing, sill and corner boards show their condition, and that is when to add a proper weather barrier or furring strips that leave a drainage space and, if wanted, a layer of rigid insulation outside the studs. Thicker walls mean window and door trim has to be built out to match."
+   ]
+  },
+  {
+   "heading": "Painted walls, tenants and the federal lead rule",
+   "paragraphs": [
+    "Under the EPA renovation rule, paid exterior work on a home built before 1978 that disturbs more than 20 square feet of painted surface is lead-safe work: ground covered in plastic, debris contained, and cleanup checked. Pulling old painted clapboard or trim almost always crosses that line. In an occupied building, the schedule should spell out the order of elevations, keep a clear path to every door, and fix a spot for the dumpster that does not block parking. Permit questions go to the city; contacts are on our [Manchester page](/service-areas/manchester-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Photographed siding work",
+  "text": "The siding we have on camera is 38 miles southeast of the city, in Lynnfield, MA, where a detached house got an addition, house wrap, new windows and white cladding. It does not show a multi-family building or a three-story wall."
+ },
+ "faqs": [
+  {
+   "q": "Can the back of the building be done before the front?",
+   "a": "That works as long as every elevation is fully wrapped and trimmed before the crew moves on. Ordering all the material at once helps the color match across sides."
+  },
+  {
+   "q": "Do the porches have to come down?",
+   "a": "Not usually. Railings and trim may come off for access, and rotted ledgers found during tear-off should be repaired before new siding hides them."
+  },
+  {
+   "q": "Is vinyl over the old siding acceptable?",
+   "a": "Over a single flat layer it is possible, though rot stays hidden and window casings end up sunk behind the new face. Where the old layer is damaged or is cement shingle, strip it."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024); EPA Renovation, Repair and Painting rule.",
+ "derived": {
+  "13552": "6478+7074"
+ }
+}

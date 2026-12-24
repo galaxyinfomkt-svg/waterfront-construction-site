@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "sandown-nh",
+ "meta": "Kitchen remodeling in Sandown, NH: what a 1986-era kitchen hides, propane already in 845 homes, licensed NH trades, and the town remodel permit.",
+ "answer": "Sandown, NH lists remodeling among the work that needs a building permit, so a kitchen project should be planned with one, and changes to gas, water or wiring bring in licensed trades. Waterfront Construction itemizes cabinets, counters, trades and finish work; the [kitchen remodeling service page](/services/kitchen-remodeling) explains each stage.",
+ "sections": [
+  {
+   "heading": "Inside a kitchen from the town's median year",
+   "paragraphs": [
+    "Half of Sandown's homes were built after 1986, the Census median. A kitchen from that era often came with particleboard cabinet boxes, a laminate or tile counter, a few 20-amp counter circuits that may lack GFCI protection, and a range hood that recirculates into the room or is ducted only as far as the cabinet above. Supply lines are likely copper with older shutoff valves under the sink.",
+    "Behind the drywall there are fewer surprises than in a pre-war house, but two questions should be settled before the layout is drawn: whether the wall you want gone carries the floor or roof above, and whether a drain or duct runs through the joist bay an island or a new opening would need."
+   ]
+  },
+  {
+   "heading": "Gas, water and wire",
+   "paragraphs": [
+    "Census counts show 845 Sandown homes heated with bottled gas, so a propane tank is already on site at a large share of houses and a gas range is within reach. Moving a range, running a line to an island or upgrading to a bigger cooktop is work for a New Hampshire licensed gas fitter, and the propane supplier may need to confirm that the regulator handles the added load. Induction is the electric alternative and needs a dedicated circuit, sometimes a larger service panel.",
+    "Moving the sink means a new drain path with proper venting, rerouted by a licensed plumber, and a dishwasher and disposal that follow it. A hood vented outdoors through a wall or roof cap clears cooking moisture that a recirculating fan leaves behind."
+   ]
+  },
+  {
+   "heading": "Order of work and permit",
+   "paragraphs": [
+    "On site the sequence runs: protect floors, demolish, frame, rough wiring, plumbing and gas, inspection, insulation and drywall, flooring if it runs under the cabinets, cabinets, counter template and install, backsplash, fixtures and a final inspection. Counters are templated only once base cabinets are fixed and level. Ask the Building Inspector, listed on our [Sandown page](/service-areas/sandown-nh), which trade permits the job needs alongside the building permit.",
+    "At the estimate, ask which walls are bearing, where the hood will exhaust, how the cabinet boxes are built (plywood or particleboard, the drawer slides) and where a temporary kitchen can be set up while the room is open."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we have photographed",
+  "text": "The kitchen we have documented is in Mansfield, MA, 62 miles south of Sandown: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room, not the rough trades, a propane line or a Sandown house."
+ },
+ "faqs": [
+  {
+   "q": "Should flooring go under the cabinets?",
+   "a": "Running tile or wood under them costs more material but makes a later layout change easier. A floating floor should stop at the cabinets so it can move."
+  },
+  {
+   "q": "Can I keep my cabinets and replace the counters?",
+   "a": "If the boxes are level and solid, yes. Stone is heavy, so check that the base cabinets and any overhang supports can carry it."
+  },
+  {
+   "q": "Can we live in the house while the kitchen is open?",
+   "a": "Yes, with a temporary kitchen elsewhere. Water and gas are shut off at points during rough-in, so plan meals around those days."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25035, B25040); Sandown permit page, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

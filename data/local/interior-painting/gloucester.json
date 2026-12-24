@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "gloucester",
+ "meta": "Interior painting in Gloucester, MA: plaster on lath, lead limits per room, tenants at home, and the sheen and prep that suit old walls.",
+ "answer": "Waterfront Construction paints interiors in Gloucester, where renters occupy 36% of homes and the work often happens around tenants or a second household in the building. The price carries plaster repair and the lead limit room by room as their own lines. Paint scope and finishes are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster on lath",
+   "paragraphs": [
+    "Walls in a prewar house are usually three-coat plaster on wood lath, harder than drywall and less forgiving. Hairline cracks open again unless they are taped with mesh and skimmed; a bulge that gives when pressed has lost its grip on the wood strips behind it, and needs to be screwed back with washers or cut out and filled. Repairing that before painting is what makes the finish last.",
+    "Sheen matters more on old walls. A dead-flat finish hides waves and patching; eggshell is easier to wash but shows every ridge in raking light from a window. Kitchens and baths want a harder satin, ceilings are almost always flat, and old trim carries a gloss that needs scuffing and a bonding primer before new paint will hold."
+   ]
+  },
+  {
+   "heading": "Where the lead limit is crossed",
+   "paragraphs": [
+    "For a house built before 1978, the state's lead-safe rules apply once paid work disturbs more than 6 square feet of painted surface in one room. Scraping a door frame, sanding window stools and patching a cracked wall can pass that in an afternoon. Past that point the quote should cover plastic over floors and doorways, misting instead of dry sanding, and a wipe-test of the floor and sills before the room goes back into use. Ask the estimator to say which rooms are expected to cross the line.",
+    "A lead test of the trim and walls before the quote settles the question for each room. Window stools, door casings and stair balusters are the surfaces where old lead coats tend to survive under newer paint, because they were repainted rather than replaced."
+   ]
+  },
+  {
+   "heading": "Painting around tenants and families",
+   "paragraphs": [
+    "In a rental unit or a two-family where someone stays home, the schedule should name which rooms are worked each day, where furniture goes, and how the occupants will move through the house. Low-odor paints help, but a closed door and a covered return vent help more. For a unit between tenants, the turnover window is the time to fix plaster properly instead of covering it.",
+    "Paint inside the house is not permitted work under the state code. For anything else on the project, the city office is listed on our [Gloucester page](/service-areas/gloucester)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How is a rented apartment painted with people living in it?",
+   "a": "One room or a pair of rooms at a time, on a schedule posted for the household ahead of time. Lead work needs the room closed off until it is cleaned."
+  },
+  {
+   "q": "Is it worth keeping plaster that has cracked?",
+   "a": "Usually. Cracks and loose spots can be reattached with washers and skimmed with a finish coat. Full replacement is for plaster that has failed across a whole wall."
+  },
+  {
+   "q": "Which sheen suits old walls?",
+   "a": "Low sheen on walls and ceilings disguises uneven plaster; a satin or gloss finish on trim and in wet rooms stands up to scrubbing."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25003; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

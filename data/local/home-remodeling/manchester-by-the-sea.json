@@ -1,0 +1,51 @@
+{
+ "service": "home-remodeling",
+ "town": "manchester-by-the-sea",
+ "meta": "Home remodeling in Manchester-by-the-Sea, MA: opening walls in old houses, beams, basements, condo units, and the permits each step needs.",
+ "answer": "Waterfront Construction takes on layout changes in Manchester-by-the-Sea houses and in units inside the town's larger buildings, from opening a wall between rooms to finishing a basement. In an old house the plan is only as good as what the framing allows, so the first visit is about structure, not finishes. Our [home remodeling page](/services/home-remodeling) covers the process in general.",
+ "sections": [
+  {
+   "heading": "Taking out walls in an older frame",
+   "paragraphs": [
+    "Houses built before 1940 here were framed by many hands over many decades. A wall that looks like a partition may carry the floor above, hold a chimney flue, or hide a post that a former owner added when the floor sagged. Before a layout depends on removing one, have the joist direction and bearing confirmed from the basement and the attic, and get the beam sized on paper.",
+    "A flush beam hidden in the ceiling keeps the room open but means cutting and hanging joists; a dropped beam is simpler and cheaper and leaves a header line. Either one needs posts carried all the way down to a footing, which in an old basement may mean breaking the slab and pouring a new pad. Any wall or structural change needs a building permit.",
+    "Opening walls also exposes the trades. Wiring, heating pipes or a duct often run through the wall that is coming out, and rerouting them needs permits from the licensed trades. In a pre-1978 house, demolition of painted surfaces follows the state lead-safe method."
+   ]
+  },
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "The Census counts 204 homes in Manchester-by-the-Sea in buildings of five or more units. A remodel inside one of them answers to the condominium documents or the landlord as well as the town. Ask the association early what it requires: proof of the contractor's registration, work hours, elevator and hallway protection, and approval of any change to plumbing risers or common walls.",
+    "Sound is the other issue in a stacked building. Replacing a carpeted floor with tile or wood transmits footsteps to the unit below unless an acoustic underlayment goes down, and many associations specify one. Plumbing moves are limited by where the shared stack runs."
+   ]
+  },
+  {
+   "heading": "Basements near the coast",
+   "paragraphs": [
+    "In a harbor town with a low center, a basement remodel begins with water. Check for efflorescence on the walls, stains at the floor joint and a sump that runs often before planning finished space. Insulate foundation walls with rigid foam rather than fiberglass against the concrete, and keep wood off the slab.",
+    "A new basement bedroom needs an emergency escape opening sized to code, which in a fieldstone or poured wall often means cutting the foundation and adding a window well. Permit and office notes are on the [Manchester-by-the-Sea page](/service-areas/manchester-by-the-sea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Structural work we have photographed",
+  "text": "In Needham, about 31 miles southwest, we excavated along a two-story colonial, poured a new foundation and framed posts and roof for a covered porch. It shows foundation and framing work on an existing house; it is an addition, not a wall removed inside one."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Check what sits on it from above and below: joists landing on it, a wall or beam directly under it in the basement. A builder or engineer should confirm before demolition."
+  },
+  {
+   "q": "Can I finish a basement that sometimes gets damp?",
+   "a": "Fix the water source first: gutters, grading, a sump or drain. Finish materials should tolerate moisture, and a dehumidifier is often still needed."
+  },
+  {
+   "q": "Does a condo remodel need a town permit?",
+   "a": "Yes, for wall, plumbing and electrical changes, the same as a house, plus whatever approval the condominium association requires."
+  }
+ ],
+ "sources": "ACS 2020-24, B25024 and B25034; IRC R310; 454 CMR 22.00; USGS elevation.",
+ "derived": {}
+}

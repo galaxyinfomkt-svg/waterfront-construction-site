@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "gloucester",
+ "meta": "Home remodeling in Gloucester, MA: opening walls in old frames, units in larger buildings, converting a two-family, basements and the permits.",
+ "answer": "Waterfront Construction reworks floor plans in Gloucester, from opening a kitchen to a dining room to rebuilding an entire apartment in a multi-unit property. In a city where about three quarters of the housing predates 1980, the plan has to account for framing and wiring nobody has seen for decades. How a remodel is planned and staged is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which walls carry the house",
+   "paragraphs": [
+    "The Census puts 76% of Gloucester homes as built before 1980. In older balloon-framed houses the studs run from the sill to the roof, and a wall that seems to be only a divider may support the floor above, the framing around a chimney, or a stair. Before a wall comes out, someone should look at the joists from above and below to see which way they run and where they break. Taking out a load-bearing partition is possible with a properly sized beam, posts that carry down to the foundation, and a building permit.",
+    "Balloon framing has another trait: open cavities that run floor to floor. Opening a wall is a chance to add fire blocking at each level, which slows fire and stops drafts that pull cold air up the wall."
+   ]
+  },
+  {
+   "heading": "Apartments, condos and shared walls",
+   "paragraphs": [
+    "Gloucester has 1,712 homes in apartment and condo buildings with at least five units, on top of its two- and three-families. Rebuilding one of them means neighbors above, below and beside, and a set of rules nobody in the unit wrote. Condo documents commonly reserve approval of plumbing, structural and exterior changes to the board, and work hours and dust control need to be agreed before the start date.",
+    "Converting a building, joining two units into one or splitting a house into two, is a change of use. It brings zoning, fire separation between units and egress into the review, so talk to the city before any design work."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "A basement under an old house can be fieldstone or rubble, low, and damp in spring. Finishing one starts with water: grading and gutters outside, a drainage plan inside, and walls insulated with materials that can tolerate moisture. Sleeping space below grade needs an escape and rescue opening of code size, and that often means cutting the foundation for an egress well. New wiring, plumbing and gas each need permits from the licensed trades. Contacts for the city office are on our [Gloucester page](/service-areas/gloucester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A project we can show",
+  "text": "Our closest remodel photos come from the Lynnfield addition and exterior remodel, about 20 miles west. That job added space and reclad the outside; it does not document taking out walls, rearranging rooms or finishing a basement."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit required to open up a wall in Gloucester?",
+   "a": "Yes. Any change to walls or layout is permitted work, and a load-bearing one gets an engineered beam with posts carried to the foundation."
+  },
+  {
+   "q": "Could the basement hold a legal bedroom?",
+   "a": "Only with an emergency escape opening and a dry space. That usually means a new egress window and a plan for water first."
+  },
+  {
+   "q": "Can I combine two units of my two-family?",
+   "a": "Possibly, but it is a change of use. Zoning and the building department review it before any work starts."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25034, B25024; IRC R310.",
+ "derived": {}
+}

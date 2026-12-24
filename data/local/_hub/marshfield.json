@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "marshfield",
+ "meta": "Home improvement in Marshfield, MA: 11,813 homes, permits filed online with the Town Hall building office, and the floodplain permit near the water.",
+ "answer": "Waterfront Construction works on homes in Marshfield, Massachusetts, a Plymouth County town about 50 miles east of our office at 44 Bearfoot Road in Northborough. The work runs from cladding, windows, entry doors, decks and paint on the outside to kitchens, baths, added rooms and new layouts inside. Ernando Nunes, who owns the company, runs each job, and every estimate is written out item by item without charge.",
+ "sections": [
+  {
+   "heading": "What the Census shows about Marshfield houses",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 survey counts 11,813 homes in town. Of those, 9,426 are detached houses, 81% are lived in by their owners, and the middle year of construction is 1968. Building came in waves: 19% of today's homes went up in the 1950s, 13% in each of the 1960s and the 1970s, and another 13% are older than 1940. Two out of three were standing before 1980.",
+    "Those dates say more about a project than the street name does once a wall is opened. Paid work on a house built before 1978 that disturbs painted surfaces past small set areas falls under the state's lead-safe rules; a postwar ranch may still have its first wiring and duct runs; a 1990s colonial has its own soft spots around window openings and roof valleys. Each Marshfield service page takes the part of this record that changes that one job.",
+    "The same survey puts the median value of an owner-occupied home at $680,300. On property at that value, a bid that hides everything in one lump sum is hard to judge. Ask that each bid show labor, material, debris removal and fees apart, so two contractors can be read side by side."
+   ]
+  },
+  {
+   "heading": "Permits at Town Hall, and the floodplain step",
+   "paragraphs": [
+    "Marshfield's Building Department works out of Town Hall at 870 Moraine Street. Floodplain, building, electrical, plumbing, gas and sheet metal permits all go through one online program: the applicant opens an account, uploads the application and follows the review by email. Once a permit is approved it has to be collected at the office in person, because the town says it cannot be printed at home. The same department checks plans against the state building code and the town's zoning bylaws.",
+    "Close to the water there is an extra step. Any construction or other development inside the Floodplain Overlay District needs a floodplain permit, and the district takes in every special flood hazard area on the Plymouth County flood map, from A and AE zones to the V and VE zones that FEMA maps where waves are expected. The town's forms page says a flood-zone project files that permit with the Building Department before it files with the Conservation Commission, and the department suggests a meeting with the Building Commissioner before plans are drawn. The rules that apply follow the parcel's zone and the height of the building, so the first question on a shoreline job is which zone the lot is in.",
+    "The town center stands about 16 feet above sea level by the USGS figure. That number describes one point; for a given house the flood map and an elevation certificate are what count."
+   ]
+  },
+  {
+   "heading": "Old buildings on the state's list",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory records 283 Marshfield buildings. Of those, 54 are dated before 1800 and 158 to the nineteenth century, and the oldest date on the list is 1637. Colonial is the style recorded most often, followed by Greek Revival. Three places are on the National Register: the Hatch Homestead and Mill Historic District, the Hatch Mill, and the Marshfield Hills Historic District.",
+    "The inventory shows no local historic district under M.G.L. c.40C, which means no district commission reviews exterior changes to a private house before work starts. Owners of listed or inventoried houses still have good reason to keep original trim and windows where they can, and the town's exterior painting page explains what that involves."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our nearest published job",
+  "text": "No Marshfield job has been published as a case study. The nearest one with photos is a kitchen in Mansfield, about 27 miles west: white shaker cabinets around a dark veined island with a waterfall edge, under three glass pendants. It shows our finish work, not a coastal house or a floodplain permit. The other documented jobs are on the [projects page](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "Which towns near Marshfield do you also serve?",
+   "a": "Hanover, about 6 miles west, and Norwell, about 7 miles northwest, are the closest. Rockland and Abington lie 11 to 12 miles west, and Weymouth and Bridgewater are roughly 15 miles off."
+  },
+  {
+   "q": "My house is in a flood zone. Where does a project start?",
+   "a": "With the floodplain permit at the Building Department, filed before any Conservation Commission filing. What the town asks for follows the lot's zone and the height of the building, so an elevation certificate, if the house has one, is worth finding before the estimate."
+  },
+  {
+   "q": "How do I check your state registration?",
+   "a": "Search the Massachusetts Home Improvement Contractor lookup for #196540. The record is in the name of Waterfront Construction, Inc. and is active through June 8, 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; USGS; Marshfield Building Dept. and floodplain pages, search copy read 2026-12-24.",
+ "derived": {}
+}

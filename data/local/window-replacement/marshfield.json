@@ -1,0 +1,44 @@
+{
+ "service": "window-replacement",
+ "town": "marshfield",
+ "meta": "Window replacement in Marshfield, MA: glass matched to gas, oil or electric heat, insert vs full-frame, wind pressure ratings, lead rule, permit.",
+ "answer": "Waterfront Construction replaces windows in Marshfield homes. Two questions shape each opening: whether the old frame is worth keeping for a pocket unit, and which glass makes sense for the fuel that heats the house. On exposed walls the unit's pressure rating and its flashing count as much as its look. Styles and install methods are explained in [our window replacement work](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Fuel decides how much glass to buy",
+   "paragraphs": [
+    "Of Marshfield's 10,416 occupied homes, the Census finds 61% heated by utility gas, 23% by fuel oil and 14% by electricity. Heat escaping through glass costs the most in the oil and electric houses, and that is where a tighter package pays: a lower U-factor, warm-edge spacers, possibly triple panes on north and windward walls. In a house on gas, part of the same budget may do more as foam and tape around each new frame.",
+    "Every unit carries a label with its U-factor and solar heat gain coefficient. Get both for each quoted window, so bids from different makers can be lined up honestly."
+   ]
+  },
+  {
+   "heading": "Pocket unit or tear-out, and the wind",
+   "paragraphs": [
+    "A pocket replacement sets the new window inside the old frame, leaving interior casing and plaster alone. That suits a frame that is square, sound and dry. Stripping everything down to the studs costs more, yet it exposes the sill and the framing under it, makes room for a sloped pan and new flashing tied into the wall wrap, and lets the cavity around the unit be insulated. Old double-hungs with sash weights hide hollow weight pockets beside the jambs, a real air leak, and those can be filled even when the frame stays.",
+    "One of the papers the Marshfield Building Department lists is a state checklist for compliance in a 110 mph wind zone. At a window, that comes down to the design pressure (DP) rating and the anchoring its manufacturer prescribes. Ask for the DP of each unit, above all for big openings and for walls looking out over open water.",
+    "In Massachusetts a replacement window needs a building permit, and in a house from before 1978 each one is covered by the lead-safe rules regardless of size. Filing details are in the [Marshfield overview](/service-areas/marshfield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "Our photographed windows went into the Lynnfield addition and exterior remodel, about 36 miles northwest: black units, three of them arched at the top, in new framing and along the rewrapped second floor of the original house. That job shows new openings, not a pocket unit in an aging frame."
+ },
+ "faqs": [
+  {
+   "q": "Is triple glazing worth it here?",
+   "a": "That hinges on the fuel and the wall. On an oil-heated house the windward side is where it earns most; with gas heat, good double panes plus tight air sealing may close much of the difference."
+  },
+  {
+   "q": "Can I replace only a few windows this year?",
+   "a": "Yes. Starting with the worst walls is a reasonable plan, and the permit and the lead rule apply to each window either way."
+  },
+  {
+   "q": "What does a DP rating tell me?",
+   "a": "It is the wind and water pressure the unit withstood in testing. A higher number means it held under a stronger simulated storm."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); Marshfield Building Dept. file list, search copy 2026-12-24; 454 CMR 22.00.",
+ "derived": {}
+}

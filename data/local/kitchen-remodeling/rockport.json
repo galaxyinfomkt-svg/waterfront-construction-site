@@ -1,0 +1,44 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "rockport",
+ "meta": "Kitchen remodeling in Rockport, MA: older walls and wiring, propane or electric cooking, which trades file permits, and how to read the estimate.",
+ "answer": "A kitchen remodel in Rockport usually happens inside a house built before 1960, where the walls, the wiring and the floor framing set limits on the new layout. Waterfront Construction writes the cabinets, the trades and the hidden-condition allowance on separate lines. What a kitchen job includes is set out on [our kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What a pre-1960 kitchen wall holds",
+   "paragraphs": [
+    "The Census places 61% of Rockport homes before 1960. Kitchens in houses of that age have often been redone once or twice already, and each round left something behind: a patched plaster wall over wood lath, a soffit built to hide a duct or a pipe, two layers of vinyl over the original floor, a circuit added off another room. Older wiring may still include ungrounded runs that cannot be extended into new counters.",
+    "A sound estimate states what can be known before demolition and what cannot. Ask for an allowance written as a figure for things such as a sagging floor joist under the old sink, a missing header over a widened opening or a section of knob-and-tube found in the wall, and ask how changes to that allowance will be documented. In a house older than 1978, opening painted walls also brings in the state lead-safe work practices once the disturbed area passes the threshold.",
+    "Layout depends on where the walls carry load. Removing a wall between kitchen and dining room in an old house often means a beam, posts down to the foundation and a building permit, which changes the schedule more than the cabinets do."
+   ]
+  },
+  {
+   "heading": "Cooking fuel and the trades involved",
+   "paragraphs": [
+    "By the Census heating figures, piped natural gas reaches only about 2% of homes in town while 13% burn bottled gas, so a gas range here is likely fed by a propane line from an outdoor tank. Moving that range, adding a gas cooktop on an island, or switching to an induction range on a new dedicated circuit each needs a different trade. Gas lines are permitted and run by a licensed gas fitter, a relocated sink by a licensed plumber, and new circuits by a licensed electrician; cabinets, counters and finishes on their own need no building permit.",
+    "Ventilation belongs in the plan from the start. A range hood ducted outside through an old exterior wall means a hole in the siding and a sealed, flashed cap, and a large hood in a tight house may need makeup air.",
+    "When comparing quotes, line up cabinet construction, counter material and edge, sink and faucet, appliance installation, lighting, the electrical scope, the plumbing and gas scope, wall repair, flooring and the hidden-condition allowance. Town permit contacts are on our [Rockport page](/service-areas/rockport)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos",
+  "text": "Our documented kitchen is in Mansfield, about 53 miles southwest of Rockport: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room, not the demolition or what was found inside the walls."
+ },
+ "faqs": [
+  {
+   "q": "Does a kitchen remodel in Rockport need a permit?",
+   "a": "Replacing cabinets, counters and finishes does not need a building permit. Moving walls does, and plumbing, gas and electrical changes need permits from the licensed trades."
+  },
+  {
+   "q": "Can I switch from propane to an induction range?",
+   "a": "Usually, if the electrical panel has room for a new dedicated range circuit. The electrician should check the panel before the range is ordered."
+  },
+  {
+   "q": "How do I keep surprises from wrecking the budget?",
+   "a": "Ask for a written allowance for hidden conditions and for unit prices on the likely repairs, so a finding behind a wall has a known cost."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25034 and B25040; state permit rules; lead rule 454 CMR 22.00."
+}

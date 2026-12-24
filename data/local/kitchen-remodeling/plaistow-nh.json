@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "plaistow-nh",
+ "meta": "Kitchen remodeling in Plaistow, NH: 1,240 homes on piped gas and 339 on propane, cooktop and hood choices, the three trade inspectors, and septic loads.",
+ "answer": "Piped utility gas already reaches 1,240 heated homes in Plaistow, NH, and another 339 run on propane, so the cooking fuel for a new kitchen is often decided by what comes into the basement today. Waterfront Construction fixes the layout, the appliances and the trades before a cabinet is ordered; how a remodel runs start to finish is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Start with the fuel at the meter",
+   "paragraphs": [
+    "The Census asks about heating, so those counts say nothing direct about stoves, yet they tell a remodeler where pipe already runs. On a house fed from the street, a range connection means checking that the meter and the existing trunk line can carry the cooktop and the furnace together, then teeing off at the closest sound point. A propane house adds the tank and regulator to that check. An all-electric or oil-heated home without gas can still go to induction, which needs a dedicated circuit and room in the panel; ask for a load calculation before choosing.",
+    "Whichever fuel wins, place the range first. Its spot fixes the hood duct route to an outside wall or the roof, and a powerful hood in a tight house can draw combustion gases backward out of a water heater or boiler. The estimate should state the hood's airflow rating and say how replacement air gets in."
+   ]
+  },
+  {
+   "heading": "Three inspectors, three licenses",
+   "paragraphs": [
+    "Plaistow keeps a plumbing inspector and an electrical inspector alongside its building inspector, and each one sees the part of the job filed under its trade. That filing belongs to a New Hampshire licensed plumber, electrician or gas fitter, never to the general contractor's carpenters. Ask the estimate to name the person or firm holding each permit, and to show where inspections fall in the sequence, since walls cannot be closed until rough work passes.",
+    "New cabinets, a countertop swap or a floor are finish work. A wall that comes out between kitchen and dining room is structural until proven otherwise and needs a building permit, a sized header or beam, and support carried to the foundation. Contact details for the department are on our [Plaistow page](/service-areas/plaistow-nh)."
+   ]
+  },
+  {
+   "heading": "Details that change the plan",
+   "paragraphs": [
+    "Floors in older kitchens are seldom level. Cabinets set on a sloping floor are shimmed to a laser line, and a stone counter will crack if it bridges a dip, so the base run gets leveled before templating. Old vinyl tile and its mastic in a pre-1980 kitchen can contain asbestos; have a sample tested before anyone grinds or scrapes it.",
+    "A house on a private septic system should think twice about a garbage disposal, which sends solids to the tank and shortens the interval between pumpings. Ask the septic designer or pumper before adding one. Where water comes from a well, leave space for a filter or softener near the line into the house."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our finished kitchen in Mansfield",
+  "text": "The one kitchen in our project files was remodeled in Mansfield, MA, about 56 miles south of Plaistow. It has painted white shaker doors, an island topped in dark veined stone that drops to the floor at both ends, three glass pendants and gray backsplash tile. The pictures are of the completed room only, without the rough-in, the permit file or any New Hampshire house."
+ },
+ "faqs": [
+  {
+   "q": "Is induction a good choice if I have no gas?",
+   "a": "It avoids running a fuel line and heats quickly, but it needs a dedicated circuit. Have an electrician confirm the panel can carry it."
+  },
+  {
+   "q": "Should I add a disposal if my house is on septic?",
+   "a": "Ask the septic professional first. A disposal adds solids to the tank and usually means pumping more often."
+  },
+  {
+   "q": "Who files the permits for a kitchen in Plaistow?",
+   "a": "The licensed plumber, electrician and gas fitter file their own trade permits. A building permit is added when walls or framing change."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040); Plaistow Building Department pages, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

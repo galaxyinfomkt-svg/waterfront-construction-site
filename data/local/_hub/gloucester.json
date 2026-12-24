@@ -1,0 +1,57 @@
+{
+ "service": "_hub",
+ "town": "gloucester",
+ "meta": "Home improvement in Gloucester, MA: a prewar housing stock, two local historic districts, Inspectional Services on Pond Road and a free written estimate.",
+ "answer": "Gloucester is the Cape Ann port city in Essex County, about 54 miles northeast of our Northborough office. Waterfront Construction, run by its owner since 2017, prices exterior and interior work here on paper, line by line and free of charge: siding, windows, doors, decks, paint, kitchens, baths, additions and remodels.",
+ "sections": [
+  {
+   "heading": "A city that was mostly built before 1940",
+   "paragraphs": [
+    "The Census counts 14,867 homes in Gloucester, and the median year built is 1946. Almost half of them, 47%, went up before 1940. After that the building came in small doses: no decade since has added more than 9% of today's stock, and the 2010s and 2020s together account for only 6%. In practice that means a typical project here starts inside an old frame, with balloon or early platform framing, board sheathing, plaster on lath and a century of patches by different hands.",
+    "Single-family houses are a minority of the count, 49%. Another 33% of homes sit in buildings with two to four units, the two-families and three-deckers, and 1,712 more are in buildings of five units or larger. Owners occupy 64% of homes and renters the other 36%, so many jobs happen in a building where a second household lives upstairs or next door. That changes scheduling, noise, shared stairs and, for anything older than 1978, how paint dust is contained.",
+    "The Census median home value is $600,600. When a house carries that kind of value, the expensive mistakes tend to hide under the finished surface: flashing that was skipped, a sill that was patched instead of replaced, a vent run into an attic. An estimate is worth reading for those lines, not only for the materials."
+   ]
+  },
+  {
+   "heading": "Four centuries on the state's inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 1,671 Gloucester buildings, the oldest dated to 1656. Of the dated entries, 147 are from before 1800 and 975 from the 1800s, and the style it records most is Italianate, followed by Greek Revival and Colonial Revival. Six areas appear on the National Register, among them Rocky Neck, East Gloucester Square, the Eastern Point and Annisquam Harbor light stations, Central Gloucester and the Front Street Block.",
+    "Only two of those are also local historic districts: Central Gloucester and the Front Street Block. The difference matters. A National Register listing records significance; it does not by itself limit what a private owner may do. A local district created under the state's c.40C law does: exterior work there that can be seen from a public way needs the district commission's sign-off before construction. We have not confirmed whether that review extends to paint color, or exactly which streets each boundary takes in, so check an address with the city before drawings are made."
+   ]
+  },
+  {
+   "heading": "Inspectional Services and the permit",
+   "paragraphs": [
+    "Building permits in Gloucester are issued by the Inspectional Services Department at 3 Pond Road. The city website says applications go in online through its Online Permitting Center, and inspections are booked by calling the department. We read those pages through a search-engine copy on December 24, 2026, because the city site refused a direct connection, and office hours differed between two city documents, so confirm them before going in person.",
+    "Plumbing, gas fitting and wiring are permitted separately, by the licensed trade doing that part of the job. Near the harbor, the marshes behind the beaches or any stream, work within 100 feet of a wetland can need the Conservation Commission before anything is dug. Whether Gloucester has a demolition delay ordinance we have not confirmed; ask before removing an older outbuilding, porch or wing."
+   ]
+  },
+  {
+   "heading": "Weather on a low, wet peninsula",
+   "paragraphs": [
+    "The city center sits about 49 feet above sea level. NOAA's 1991-2020 normals put roughly 49 inches of precipitation on it a year and about 100 frost nights, with around 25 days when the temperature never climbs above freezing. Each service page covers what that means for its own part of the house, from the drainage gap behind siding to the depth of a deck footing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our closest documented project",
+  "text": "No Gloucester job has been published yet. The nearest case study with photos is the Lynnfield two-story addition and exterior remodel, about 20 miles west, with ZIP System sheathing, arched black windows, a porch and white siding. All 7 documented jobs are on the projects page under the towns where they were built."
+ },
+ "faqs": [
+  {
+   "q": "How far is Gloucester from your office?",
+   "a": "About 54 miles in a straight line, northeast of Northborough."
+  },
+  {
+   "q": "Which nearby places do you also serve?",
+   "a": "Rockport, about 4 miles off; Manchester-by-the-Sea, about 6; Hamilton and Ipswich, about 10; Wenham and Beverly, about 12; Marblehead, about 13; and Salem, about 14."
+  },
+  {
+   "q": "My house is in Rocky Neck. Does that mean commission review?",
+   "a": "Not by that listing alone. Rocky Neck is on the National Register, which does not carry local review. Only the Central Gloucester and Front Street Block local districts require the commission's approval for visible exterior changes."
+  }
+ ],
+ "sources": "ACS 2020-2024 (B25034, B25035, B25003, B25024, B25077); MHC MACRIS via MassGIS; NOAA ACIS/PRISM; USGS; gloucester-ma.gov, search copy 2026-12-24.",
+ "derived": {}
+}

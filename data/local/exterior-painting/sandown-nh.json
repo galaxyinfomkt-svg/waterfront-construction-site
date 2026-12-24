@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "sandown-nh",
+ "meta": "Exterior painting in Sandown, NH: 35% of homes predate 1980, EPA lead-safe rules over 20 sq ft, and prep for 46 inches of precipitation a year.",
+ "answer": "Painting the outside of a Sandown, NH house is mostly preparation: washing, scraping, repairing wood and priming before the finish coats. Waterfront Construction writes prep, repairs and coats as separate lines, and the [exterior painting service page](/services/exterior-painting) covers the full scope.",
+ "sections": [
+  {
+   "heading": "Older paint and the lead rule",
+   "paragraphs": [
+    "Census tables place 35% of Sandown's homes before 1980. The cutoff that matters for paint is 1978, and the Census bins stop two years later, so the pre-1978 share is a little smaller than that. The federal EPA Renovation, Repair and Painting rule applies to paid work on a pre-1978 home that disturbs more than 20 square feet of painted exterior surface, and scraping one full side of clapboard passes that easily. The rule calls for a certified renovator, plastic sheeting on the ground reaching out from the wall, no open-flame burning or high-speed sanding without a shroud and HEPA vacuum, and a cleanup check at the end.",
+    "If nobody knows when the paint went on, an EPA-recognized test kit or a lab test of a chip settles it. Ask the painter whether the quote assumes lead-safe work and what changes if a test comes back clean."
+   ]
+  },
+  {
+   "heading": "Wet weather, dry wood",
+   "paragraphs": [
+    "The NOAA normals for the town give 46 inches of precipitation a year, rain and snowmelt together. Paint more often fails from moisture behind it than from sun on it: water entering at a sill end, an open butt joint or an overflowing gutter lifts the film from the back. Check suspect boards with a moisture meter, and if a wall reads wet, find the leak or wait before priming.",
+    "Sound prep runs in order: wash, scrape to a firm edge, feather the edges, replace rotted trim with primed stock or PVC, caulk joints that move, prime bare wood the same day, then two acrylic finish coats. An oil-based primer still earns its place on cedar and redwood, where tannins bleed through latex. Ask that the quote state the number of coats and name each product."
+   ]
+  },
+  {
+   "heading": "Timing and approvals",
+   "paragraphs": [
+    "Latex paint needs the air and surface above the label minimum through the night while it cures, and heavy dew on a cold morning can mark a coat put on late in the day. North walls dry last each morning, so they are painted after the sun has had time on the others.",
+    "Painting is not among the jobs Sandown's permit page names, though trim carpentry that goes past repair can raise the question; the Building Inspector's details are on our [Sandown page](/service-areas/sandown-nh). A house in a condominium association or a manufactured home community may still need approval for a color change."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should trim be painted with the body?",
+   "a": "Doing both together saves setup and lets caulk and primer go on in one pass. If the budget forces a split, trim and sills come first because they fail first."
+  },
+  {
+   "q": "Can vinyl siding be painted?",
+   "a": "Yes, with a paint rated for vinyl and a color no darker than the siding maker allows, since dark colors absorb heat and can warp panels."
+  },
+  {
+   "q": "Will power washing take off loose paint?",
+   "a": "It cleans, but on a pre-1978 house high pressure can scatter lead chips across the yard. Low-pressure washing and hand scraping are the lead-safe choices."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); NOAA normals 1991-2020; EPA RRP rule; Sandown permit page, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

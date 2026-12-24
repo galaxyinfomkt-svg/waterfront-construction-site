@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "danville-nh",
+ "meta": "Home remodeling in Danville, NH: opening walls in 1980s and 1990s framing, wood stoves in 130 homes, and finishing a basement with a legal bedroom.",
+ "answer": "Remodeling a Danville, NH house usually means changing the layout of a home built in the 1980s or 1990s: taking out a wall, opening the kitchen to the living room, or finishing the basement. Those houses have their own framing, and 130 of them heat with wood, which brings stove clearances into any plan that moves walls. The general remodel process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which walls can come out",
+   "paragraphs": [
+    "Houses of that era are framed with dimensional lumber, roof trusses, engineered floor joists, or a mix. Trusses usually span from outside wall to outside wall, so interior walls under them may carry little roof load, but that is a conclusion to confirm in the attic, not assume. A wall running at right angles to the floor joists above, with joists lapping or ending over it, is likely bearing.",
+    "Removing a bearing wall means a beam sized for the span, posts that carry the load down to a footing in the basement, and temporary shoring while the work is done. That is structural work and needs a building permit. Engineered I-joists add a caution: holes for new ducts or drains may only go where the maker's chart allows, and a flange should never be notched. A sketch of the existing framing, made after opening a ceiling section, should come before the price."
+   ]
+  },
+  {
+   "heading": "Wood stoves and an open plan",
+   "paragraphs": [
+    "The Census counts 130 Danville homes heated mainly with wood, 7% of occupied homes, and a stove used only for backup heat does not show up in that count. A stove sets fixed clearances to anything combustible, a hearth pad underneath and a chimney that has to stay where it is. Moving or removing a wall near it can put new framing, trim or furniture inside those clearances.",
+    "Before a layout change near a stove, get the stove's listing label and the chimney type, and draw the clearances on the plan. If the stove is to be moved, the chimney, the hearth and any new connector pipe become part of the permit. Check also that smoke and carbon monoxide alarms cover the new layout."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "A dry poured concrete basement is the easiest space in the house to turn into rooms, and dryness is the first thing to prove. Check for efflorescence on the walls, water at the floor joint after a rain and a working sump if there is one. Insulate the walls with rigid foam against the concrete, not fiberglass batts behind plastic, which traps moisture.",
+    "A bedroom in the basement needs an emergency escape opening, a window or door of the size the code sets, with a well outside if the window is below grade. Run a radon test before the walls are closed in. Confirm with the town what drawings the permit needs; the [Danville page](/service-areas/danville-nh) has what we could verify."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take out the wall between my kitchen and living room?",
+   "a": "Often, but find out first whether it carries load. If it does, a beam and posts take over, with a permit and an inspection. Look in the attic and the basement before deciding."
+  },
+  {
+   "q": "Is it safe to finish a basement that gets damp?",
+   "a": "Fix the water first: grading, gutters, downspouts and a sump if needed. Then insulate with foam against the concrete. Finishing over a damp wall grows mold."
+  },
+  {
+   "q": "Do I need a permit to move my wood stove?",
+   "a": "A new stove location changes the chimney, hearth and clearances, which is the kind of work a permit and inspection cover. Ask the town before moving it."
+  }
+ ],
+ "sources": "U.S. Census ACS 2020-2024 (B25040, B25034); IRC R310 emergency escape openings.",
+ "derived": {}
+}

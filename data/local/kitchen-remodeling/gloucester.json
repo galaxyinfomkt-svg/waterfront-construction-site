@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "gloucester",
+ "meta": "Kitchen remodeling in Gloucester, MA: tight rooms in prewar houses, kitchens stacked in two-families, the gas line, the trades and the permits.",
+ "answer": "Waterfront Construction remodels kitchens in Gloucester houses whose wiring, drains and framing were laid out long before anyone planned for a dishwasher. In a two- or three-family the kitchen also sits above or below a neighbor's, which shapes where plumbing can go. The scope and cabinet choices are on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Stacked kitchens and the plumbing wall",
+   "paragraphs": [
+    "In a two-family or a three-decker the kitchens usually stack, one above the other, sharing a drain and vent stack in the wall behind the sink. Keeping the sink near that stack is the cheapest layout; moving it across the room means a new drain run that needs slope, may cut through joists over the unit below, and needs a plumbing permit pulled by a Massachusetts-licensed plumber. Ask the estimator to open the floor or ceiling at one spot to see joist direction before a new layout is drawn.",
+    "Sound and fire separation between units also come into play when ceilings are opened. If the work exposes the floor between two apartments, ask what will go back in the cavity and how the ceiling below will be closed."
+   ]
+  },
+  {
+   "heading": "What prewar kitchen walls hold",
+   "paragraphs": [
+    "With the median Gloucester home built in 1946, a kitchen wall opened here is likely to show plaster on wood lath, framing in full-dimension lumber, and wiring from several eras: some old two-wire runs, some newer cable, and a few splices that were never in a box. Counter circuits, a dishwasher and a microwave each want their own capacity today, so new circuits from a licensed electrician are a normal part of the scope rather than an extra. The panel's size should be checked at the estimate, not after the walls are open.",
+    "The floor is the other surprise. Old kitchens were often re-floored by layering, vinyl over linoleum over boards, and the build-up can be thick enough that new cabinets and a dishwasher no longer fit under the counter height. Plan on taking the layers down to the subfloor."
+   ]
+  },
+  {
+   "heading": "Gas, venting and the permits",
+   "paragraphs": [
+    "The Census counts 5,422 homes on utility gas and 715 on bottled gas. Moving a range on either needs a permit from a licensed gas fitter, and a tank-fed range needs its orifices set for propane. A range hood should exhaust outdoors, which on a brick or stucco wall is worth pricing early.",
+    "New cabinets, counters and finishes need no building permit; taking out or moving a wall does. City contacts are on our [Gloucester page](/service-areas/gloucester)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we have finished",
+  "text": "Our kitchen case study is in Mansfield, about 49 miles southwest: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room, not the walls behind it or a stacked multi-family kitchen."
+ },
+ "faqs": [
+  {
+   "q": "Does a kitchen remodel in Gloucester need a permit?",
+   "a": "A cabinet and counter swap does not. Moving walls needs a building permit, and new plumbing, gas or wiring needs permits from the licensed trades."
+  },
+  {
+   "q": "Can the sink move to an island?",
+   "a": "Often, if the joists run the right way and the drain can keep its slope to the stack. In a building with a unit below, check the ceiling underneath first."
+  },
+  {
+   "q": "Do I have to replace old wiring during a remodel?",
+   "a": "Any new circuits must meet current code. Old runs inside walls that are opened are worth replacing then, since the walls will not be open again for years."
+  }
+ ],
+ "sources": "ACS 2020-2024, B25035, B25040.",
+ "derived": {}
+}

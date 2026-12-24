@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "newburyport",
+ "meta": "Home remodeling in Newburyport, MA: condominium units in 1,340 larger-building homes, opening walls in old frames, basements and permits.",
+ "answer": "Newburyport counts 1,340 homes in larger buildings, with five units or more, and 1,621 in buildings of two to four, so a layout change here often happens inside a condominium or a converted house with neighbors through the wall. Waterfront Construction remodels interiors in the city; the stages of a whole-house job are on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling inside a shared building",
+   "paragraphs": [
+    "In a condominium, the walls between units, the floor structure and most pipes and wires outside your unit usually belong to the association. Read the master deed and the rules before you plan. An association may require written approval and proof of the contractor's paperwork before work starts, and it may limit work hours or loading access.",
+    "Converted older houses, where one building was split into several units, often have surprises: a bearing wall running through two units, a shared drain stack, or electrical service that was subdivided without much planning. Ask the estimate to cover how the work will be coordinated with the other owners, and whether any shut-offs will affect them.",
+    "Sound matters in a stacked building. If floors are being replaced, ask what underlayment will be used, since a hard floor without one carries footsteps to the unit below."
+   ]
+  },
+  {
+   "heading": "Opening a floor plan in an old frame",
+   "paragraphs": [
+    "Before any wall comes out of an older house, someone has to trace its load. A wall that looks like a simple divider may carry joist ends, the weight of a chimney, or a partition stacked on the floor above. Have an engineer or a seasoned framer look from the attic down to the cellar. If it bears load, its replacement is a beam sized by calculation, sitting on posts that run down to real footings.",
+    "Taking walls out also means dealing with plaster and lath, old cable and painted trim. On a house built before 1978, ask how the work zone will be sealed and cleaned under the state lead rules. Removing a wall calls for a building permit; plumbing, gas lines and wiring that are added or relocated need permits filed by the licensed trades."
+   ]
+  },
+  {
+   "heading": "Cellars and escape openings",
+   "paragraphs": [
+    "An old cellar has to prove it stays dry before it becomes living space. Look after a hard rain for damp walls, white mineral crust on the foundation and water at the base of the stairs, and plan drainage before framing. Insulation against the foundation should be a type that does not mind moisture.",
+    "A bedroom below grade must have an emergency escape opening under the residential code, which can mean cutting a larger window into the foundation and adding a well outside. In a building with several units, confirm the cellar space is part of your unit first. Permit filing for the city is described on our [Newburyport page](/service-areas/newburyport)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "May I take out a wall inside my condominium unit?",
+   "a": "If the wall is a common element or carries structure, only with the association's written approval. A partition wholly inside your unit may still need a building permit."
+  },
+  {
+   "q": "How can I tell whether a wall carries load?",
+   "a": "Check above and below it. Joists that land on it, or a wall stacked over it, mean it carries weight. An engineer can confirm."
+  },
+  {
+   "q": "Is it better to remodel in phases?",
+   "a": "Phasing spreads the cost, but each phase repeats setup and may reopen finished work. Group work that shares walls, plumbing or wiring."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 454 CMR 22.00; 780 CMR; IRC R310.",
+ "derived": {
+  "1621": "793+828"
+ }
+}

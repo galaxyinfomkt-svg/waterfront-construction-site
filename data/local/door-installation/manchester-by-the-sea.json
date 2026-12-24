@@ -1,0 +1,53 @@
+{
+ "service": "door-installation",
+ "town": "manchester-by-the-sea",
+ "meta": "Entry and patio doors in Manchester-by-the-Sea, MA: rotted sills on old houses, storm-side swing, shared entrances in small multi-family buildings.",
+ "answer": "Waterfront Construction installs entry, storm and patio doors in Manchester-by-the-Sea, where many front doors belong to houses built long before standard prehung units existed. The job is decided at the sill: how wet the old one is, how high the new threshold can sit, and which way the door swings against a wind off the water. Door types and hardware in general are on the [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "The sill on an old opening",
+   "paragraphs": [
+    "Old exterior doors here often sit on a wood sill that was set straight on the sill plate, with no pan under it. Decades of rain running off the threshold soak into that joint, so the first thing to check is whether the framing under the door is still solid. A screwdriver test at the corners tells a lot; a bid that skips it is pricing a surprise.",
+    "A new prehung unit should go onto a sloped sill pan, either a formed plastic pan or flexible flashing turned up at the back and sides, so any water that gets under the threshold drains outward. Ask whether the old opening will be squared and shimmed or reframed, since older walls are rarely plumb and a door hung out of square never seals at the latch side.",
+    "Threshold height is a trade-off. Raising it helps keep wind-driven rain out on an exposed elevation, but it adds a step at the door and may not clear existing flooring or a porch deck. Decide the height before the door is ordered."
+   ]
+  },
+  {
+   "heading": "Shared entrances and attached units",
+   "paragraphs": [
+    "The Census counts 113 homes in two-family buildings and 155 in buildings of three or four units, 268 in all, about 12% of the town's housing, plus 119 attached single-family homes. On those buildings a front door often serves more than one household, and a back stair door may be someone's fire exit.",
+    "For a shared door, settle in writing who approves the style, when the opening can be closed, and how the building stays secure if the unit is not hung by evening. A door that serves as a required exit should keep its swing direction and lever or knob hardware usable from inside without a key. On attached homes, check how the new frame meets the neighbor's trim so the two do not leave a gap that the party wall has to absorb."
+   ]
+  },
+  {
+   "heading": "Weather side, district and the permit",
+   "paragraphs": [
+    "An inswing door is the norm, but on a wall that faces the harbor an outswing unit presses against its own weatherstrip when wind pushes on it. Fiberglass and steel skins handle salt air without the swelling that wood shows; a wood door near the water needs a full paint or varnish seal on all six edges.",
+    "Whether a door swap needs a building permit is left by the state to the local building official, so ask the Building Department before ordering. On a historic district house, a new front door visible from the street may need the district commission first. Filing notes are on the [Manchester-by-the-Sea page](/service-areas/manchester-by-the-sea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our photo set",
+  "text": "The exterior remodel in Lynnfield, about 14 miles west, includes a new front porch and the openings around it. It shows doors as part of a larger exterior job, not a stand-alone replacement on a rotted prewar sill."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to replace my front door?",
+   "a": "The state leaves that call to the local building official. Ask the Building Department; resizing the opening or changing structure will need one."
+  },
+  {
+   "q": "Is an outswing door a good idea on a windy side?",
+   "a": "It can be, because wind presses it tighter into the frame. Hinges then sit outside, so ask for security pins, and check that the door does not swing into a stair landing."
+  },
+  {
+   "q": "Do lead rules apply to a door swap?",
+   "a": "On a pre-1978 house only if the work disturbs more painted surface than the state thresholds. Removing old painted trim around the frame can push a door job over them."
+  }
+ ],
+ "sources": "ACS 2020-24, B25024; MA building code permit table (780 CMR); 454 CMR 22.00.",
+ "derived": {
+  "268": "113+155"
+ }
+}

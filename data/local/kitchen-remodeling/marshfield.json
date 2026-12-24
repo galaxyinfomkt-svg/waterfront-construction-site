@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "marshfield",
+ "meta": "Kitchen remodeling in Marshfield, MA: opening small 1950s kitchens, beams, new circuits, moving a gas range or sink, and which trades pull permits.",
+ "answer": "In Marshfield, Waterfront Construction takes kitchens from a cabinet swap in the same footprint to a new plan that relocates the sink, the range and a wall. The age of the house decides what is probably behind the plaster, and the layout decides which trades and permits come in. Scope and sequence for the whole service are described in [how a kitchen job runs](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "A postwar kitchen, opened up",
+   "paragraphs": [
+    "About 40% of Marshfield's homes were built before 1960, and the 1950s alone account for 19% of the town's housing, more than any other decade. Kitchens from those years were small and closed, often with a single window over the sink, a chimney or stair in the way, and wiring sized for a refrigerator and a toaster. Opening one up typically means a beam where a wall comes out, dedicated circuits for the appliances today's code expects, and a look at what the old cabinets were hiding: water stains under the sink, patched subfloor, sometimes old sheet flooring that should be tested before it is torn up.",
+    "In houses of that era the main drain and gas pipe often cross the basement right below the room, which can make shifting a sink a few feet simpler than it sounds, as long as the drain keeps its slope and venting."
+   ]
+  },
+  {
+   "heading": "Which trades, which permits, and the gas line",
+   "paragraphs": [
+    "Replacing cabinets, counters and finishes while the layout stays put requires no building permit under Massachusetts rules. Shifting a wall or touching structure brings one in. A relocated sink calls for a licensed plumber filing a plumbing permit, and each added circuit for an electrician filing an electrical permit.",
+    "Gas heats 61% of the town's occupied homes, so a gas range may only need a short run from a line already in the basement. Moving it, or bringing gas into a kitchen for the first time, is work for a licensed gas fitter under a gas permit, and the hood should be sized to the cooktop and ducted outdoors. Ask the estimate to list each trade and each permit on its own line; the [Marshfield overview](/service-areas/marshfield) explains where they are filed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished",
+  "text": "The kitchen we have documented is in Mansfield, about 27 miles west. Its photos show shaker cabinets in white, an island topped in dark veined stone that drops to the floor at the ends, a row of three glass pendants and gray backsplash tile. They record the room once it was done, not the walls or framing behind it."
+ },
+ "faqs": [
+  {
+   "q": "Could the counters change while the cabinets stay?",
+   "a": "Yes, when the cabinet boxes are sound. Stone tops are heavy and templated on site, so old cabinets are checked for level and strength before anything is cut."
+  },
+  {
+   "q": "Is there room for an island in a 1950s kitchen?",
+   "a": "An island needs a clear walkway on every side. In a small room that may mean taking out a wall or settling for a peninsula, so measure before you choose."
+  },
+  {
+   "q": "Do I need drawings for a kitchen remodel?",
+   "a": "Not for cabinets in the same layout. When a bearing wall comes out, the building permit will ask for a beam sized by a qualified designer or engineer."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040).",
+ "derived": {}
+}

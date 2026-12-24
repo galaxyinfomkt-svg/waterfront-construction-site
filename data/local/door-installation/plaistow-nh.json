@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "plaistow-nh",
+ "meta": "Door installation in Plaistow, NH: 367 attached homes with shared entries, sills that face 30 days a year below freezing, and why door swaps need a permit.",
+ "answer": "In Plaistow, NH, replacing an exterior door is on the town's building permit list, so even a straight swap starts with paperwork. Waterfront Construction plans the sill, swing and threshold around the house type, which matters here because 367 homes are attached units; how a door is hung and sealed is covered on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Attached units and the shared front",
+   "paragraphs": [
+    "A townhouse-style unit usually shares its facade, its steps and sometimes a landing with the neighbor. The association, if there is one, may set the door style, color and glass pattern, and a door that projects or swings differently can collide with the unit next door. Bring the association's rules to the estimate, and get their written approval before the door is ordered, since custom units are rarely returnable.",
+    "Fire separation is the other attached-home question. A door from an attached garage into the living space has to meet the code's rating for that opening, and a self-closing hinge may be required. On a party wall, ask what the original assembly was before changing anything in it."
+   ]
+  },
+  {
+   "heading": "The sill on a cold, wet threshold",
+   "paragraphs": [
+    "NOAA's normals give the town 30 days in a typical winter that never climb above freezing. Snow melts against a door by day and refreezes at night, and water that gets under a sill stays there. The fix is below the door, not in it: a sloped sill pan or flexible flashing that turns up at the back and the jambs, set on a subfloor checked for rot, with the exterior trim sealed so water drains out rather than back in.",
+    "Threshold height is a trade-off. A taller sill sheds water and drifting snow better; a low one is easier to roll a stroller or wheelchair across. Ask what height the existing landing allows, because a step that ends up a few inches below the new sill leaves a trip edge. An outswing door seals tighter against wind but needs security hinges; an inswing keeps snow from blocking it."
+   ]
+  },
+  {
+   "heading": "Permit and patio doors",
+   "paragraphs": [
+    "Plaistow names replacement exterior doors next to windows on its permit list, so the swap is inspected like any other opening. Sliding and hinged patio doors fall under the same line. A wider opening for a patio door means a new header and an inspection of the framing before it is closed up. Filing details sit on our [Plaistow page](/service-areas/plaistow-nh).",
+    "On a pre-1978 home, trim and jamb removal can disturb old paint. A single door usually stays below the EPA rule's size limits, but a patio opening cut into a painted wall can pass them."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Entry work in Lynnfield",
+  "text": "Entry work on our record sits inside the Lynnfield, MA job, 21 miles south, where an addition, windows and siding came with a porch built across the front. You can see that porch on the completed house; you cannot see a door going in, the pan beneath it, or a townhouse."
+ },
+ "faqs": [
+  {
+   "q": "Is a door permit needed if the size stays the same?",
+   "a": "Yes. The town lists replacement exterior doors among permit work, without a size exception."
+  },
+  {
+   "q": "Should my new entry door swing in or out?",
+   "a": "Inward is usual where snow drifts against the door. Outward seals better in wind but needs room on the landing and hinges that cannot be pulled from outside."
+  },
+  {
+   "q": "Why does water come in under my door every spring?",
+   "a": "Look under the threshold first: a missing pan or a soft subfloor is the usual culprit, more often than the slab or the weatherstrip."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); NOAA RCC-ACIS 1991-2020; Plaistow permit guidance, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

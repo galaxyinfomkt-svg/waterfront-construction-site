@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "kingston-nh",
+ "meta": "Home remodeling in Kingston, NH: 1960s and 1970s houses with closed plans, basements turned into rooms, and 330 units in larger buildings.",
+ "answer": "Remodeling a Kingston, NH house usually means changing how its rooms connect: opening a closed 1960s or 1970s floor plan, finishing a basement, or reworking a unit in one of the town's apartment buildings. Waterfront Construction explains how a whole-house remodel is planned on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Closed plans from the 1960s and 1970s",
+   "paragraphs": [
+    "The Census places 12% of Kingston homes in the 1960s and 13% in the 1970s. Ranches, raised ranches and capes from those years were built with a separate kitchen, a formal living room and a narrow hall. Joining two of those rooms is the point where a remodel stops being cosmetic and becomes structural.",
+    "Whether the wall can go depends on what lands on it. In a ranch, the center wall often carries the ceiling joists or the roof; in a raised ranch, a beam in the lower level may already pick up part of the load. Removing it needs a beam sized for the span, posts carried down to a footing, and a building permit. Ducts, a plumbing vent or a panel feed often run through the same wall and need new routes, which belong in the estimate rather than in a change order."
+   ]
+  },
+  {
+   "heading": "Basements turned into living space",
+   "paragraphs": [
+    "Finishing a basement starts with water, not drywall. Check the foundation walls after a heavy rain and during the spring thaw: efflorescence, a tide line or a damp corner at the bottom of the wall means drainage or grading has to be fixed first. Insulate the walls with rigid foam or closed-cell spray against the concrete, not fiberglass batts pressed onto it, which trap moisture.",
+    "A new bedroom below grade needs an emergency escape opening under IRC R310: a window or door big enough to climb out of, with a sill low enough to reach and, for a window below grade, a well wide enough to open and exit. An oil or propane boiler in the same basement needs clear access and combustion air, and an indoor oil tank has to stay reachable for filling and inspection, which limits how that corner can be enclosed. Ask how the remodel keeps the heating equipment serviceable."
+   ]
+  },
+  {
+   "heading": "Units in the town's larger buildings",
+   "paragraphs": [
+    "Kingston has 330 units in buildings of five or more apartments, 90 in three- and four-unit buildings and 23 in two-family houses. Remodeling a unit there usually needs the owner's or association's approval, and shared walls, floors and ceilings carry fire separation and sound requirements that a single-family house does not. Moving a kitchen or bath in a stacked unit means following the drain and vent stacks that serve the units above and below.",
+    "On a pre-1978 building, opening painted walls past 6 square feet in a room is lead-safe work under the federal EPA rule. New or moved plumbing, gas and wiring are permitted to New Hampshire-licensed trades; the building office is listed on our [Kingston page](/service-areas/kingston-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove the wall between my kitchen and living room?",
+   "a": "Often, with a beam sized for the span and a permit. Have the framing checked first so the price covers the beam, posts and rerouted utilities."
+  },
+  {
+   "q": "Is a basement bedroom allowed?",
+   "a": "Yes, if it has an emergency escape opening, adequate ceiling height and smoke alarms. A dry basement comes first."
+  },
+  {
+   "q": "Do condo remodels need association approval?",
+   "a": "Usually, especially for plumbing moves, flooring that changes sound transfer, and any work on shared walls."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024, B25034); IRC R310.",
+ "derived": {}
+}

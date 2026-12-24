@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "manchester-by-the-sea",
+ "meta": "Kitchen remodeling in Manchester-by-the-Sea, MA: what prewar and mid-century kitchens hide, which trades pull permits, layout changes and the estimate.",
+ "answer": "A kitchen remodel in Manchester-by-the-Sea starts with the age of the room around it, and Waterfront Construction scopes it that way. The town's houses split between prewar homes and a mid-century wave from the 1950s through the 1970s, and each era leaves different wiring, pipes and framing behind the cabinets. What a remodel includes in general is on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Two eras behind the cabinets",
+   "paragraphs": [
+    "Census estimates put 9% of the town's homes in the 1950s, 11% in the 1960s and 7% in the 1970s, with a later burst of 13% in the 2000s. The mid-century houses tend to have kitchens that were never moved: one wall of cabinets, a window over the sink, and a single 15- or 20-amp circuit doing more than it should. Ungrounded two-wire cable, steel drain lines and plaster on rock lath are all possible once the old cabinets come off.",
+    "In a house from before 1940, the kitchen may have migrated over the years from a back room or a former pantry, so floors step up, walls run out of plumb and old knob-and-tube wiring may still feed a ceiling light. Sistered joists and patched subfloor are common finds under old linoleum. Neither era is a problem by itself, but each deserves an allowance on the estimate for what the demolition uncovers, with the rule for how that allowance is spent written down."
+   ]
+  },
+  {
+   "heading": "Layout, trades and permits",
+   "paragraphs": [
+    "New cabinets, counters and flooring in the same footprint need no building permit. Removing or shifting a wall is different, since that one in an older house may carry floor joists from above, so have someone confirm what it holds before the plan depends on removing it. Relocating the sink or a gas pipe is filed by a plumber or gas fitter holding a Massachusetts license, and added circuits go on an electrician's permit.",
+    "Code also asks more of a new kitchen than an old one had: dedicated circuits for appliances, GFCI and AFCI protection on receptacles, and a hood that exhausts to the outside instead of blowing cooking air back into the room. If the kitchen grows into a former porch or adds an island, the electrical service size is worth checking before the layout is final, since a small older panel may not carry an induction range and the rest of the house."
+   ]
+  },
+  {
+   "heading": "What to settle at the estimate",
+   "paragraphs": [
+    "Ask for the work broken into demolition, rough trades, inspections, cabinets and counters, finishes and cleanup, so changes can be priced against a line. Settle who orders cabinets and appliances, because lead times drive the schedule more than the carpentry does. In a pre-1978 house, opening painted walls brings in the state lead-safe method once the disturbed area passes the small per-room threshold.",
+    "Permit filing for the town is covered on the [Manchester-by-the-Sea page](/service-areas/manchester-by-the-sea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we have finished",
+  "text": "The kitchen in our project gallery is in Mansfield, about 44 miles southwest. Its pictures are of the completed room, with painted shaker doors, an island wrapped in dark stone down both ends, glass pendants and gray backsplash tile, and they say nothing about what was found behind the old walls."
+ },
+ "faqs": [
+  {
+   "q": "Does a kitchen remodel need a permit in Manchester-by-the-Sea?",
+   "a": "Cabinets and counters in place do not. Wall changes need a building permit, and plumbing, gas and electrical work each need a permit from the licensed trade."
+  },
+  {
+   "q": "Can I stay in the house during the work?",
+   "a": "Usually, with a temporary kitchen set up in another room and dust walls around the work area. Ask the bidder to describe how the rest of the house is protected."
+  },
+  {
+   "q": "Should old plaster walls come down?",
+   "a": "Only where the work requires it. Opening a wall for new wiring is often enough; full demolition adds lead-safe steps in an older house and more disposal."
+  }
+ ],
+ "sources": "ACS 2020-24, B25034; 780 CMR; 454 CMR 22.00; MA plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

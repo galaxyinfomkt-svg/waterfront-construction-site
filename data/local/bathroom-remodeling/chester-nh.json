@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "chester-nh",
+ "meta": "Bathroom remodeling in Chester, NH: 39% of homes from the 1990s and 2000s, fiberglass tubs, attic fan ducts, well water and a separate plumbing permit.",
+ "answer": "Chester, NH built 39% of its homes in the 1990s and 2000s combined, and the bathrooms from those years are now old enough to need a full redo rather than new fixtures. Waterfront Construction scopes a Chester bath from the subfloor and the fan duct up, since that is where builder-grade work from the period tends to fail. Shower systems, tile and glass are explained on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The subdivision bathroom, thirty years on",
+   "paragraphs": [
+    "Census counts show 16% of Chester's housing from the 1990s and 23% from the 2000s. A bath from that era typically has a one-piece fiberglass or acrylic tub-shower, a cultured marble vanity top, sheet vinyl or small tile on a plywood or OSB subfloor, and a toilet flange set on that same subfloor. The weak points are predictable. Caulk at the tub flange fails and water wicks behind the surround; the subfloor softens near the toilet and the tub apron; and a small exhaust fan, often ducted with flexible pipe, pushes moist air only as far as the attic.",
+    "The estimate should plan for what tear-out uncovers. Ask for a unit price on subfloor replacement per sheet, a statement on whether the toilet flange will be reset or replaced, and a clear line for the fan: its rated airflow, the duct type and length, and where it ends. A fan duct that stops in attic insulation wets the roof sheathing every winter, and the fix is a rigid or insulated duct to a proper roof or wall cap."
+   ]
+  },
+  {
+   "heading": "Waterproofing a tiled shower",
+   "paragraphs": [
+    "Replacing a fiberglass unit with tile changes the job. Tile and grout are not waterproof, so the wall behind them needs a continuous membrane or a waterproof foam board system with sealed seams, lapped into a shower pan that slopes to the drain. Ask which system the bid uses, whether the pan will be flood-tested before tile goes down, and how the niche and bench, if any, are sealed. Corners and the joint where the pan meets the wall are where leaks begin.",
+    "Every bathroom receptacle needs ground-fault protection, and lights and fans in the shower area need ratings for that location; New Hampshire requires a licensed electrician for that wiring."
+   ]
+  },
+  {
+   "heading": "Drains, wells and the plumbing permit",
+   "paragraphs": [
+    "Chester files plumbing permits on their own form, and a New Hampshire licensed plumber should pull it whenever a drain, toilet or shower valve moves. Moving a toilet across a floor framed with joists running the wrong way can mean sistering or a new drain route through the basement, so ask that the route be checked from below before the layout is fixed.",
+    "Houses on a private well may have hard water or iron that stains fixtures and clogs aerators and valve cartridges. Before choosing a shower valve or a glass finish, find out whether the water is treated, and whether the new fixtures handle the minerals in it. Office contacts are on our [Chester, NH page](/service-areas/chester-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Our bathroom gallery collects photos from several remodels: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout. The towns of those projects are not published, none is confirmed as a Chester house, and the photos show finished rooms, not the membranes or drains behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Can the fiberglass tub stay while the rest is redone?",
+   "a": "It can, if it is not cracked and the floor around it is solid. Replacing it later usually means opening the new walls again, so decide now."
+  },
+  {
+   "q": "Why is my bathroom ceiling stained near the fan?",
+   "a": "Often the duct leaks or ends in the attic, and moisture condenses and drips back. The duct should run sealed to an outside cap."
+  },
+  {
+   "q": "Who pulls the plumbing permit in Chester?",
+   "a": "A New Hampshire licensed plumber, on the town's separate plumbing permit form."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); Chester permit forms, search-engine copy, Dec. 24, 2026.",
+ "derived": {
+  "39": "16+23"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "danville-nh",
+ "meta": "Decks in Danville, NH: 141 frost nights a year set the footing depth, plus ledger attachment, septic areas and our pool deck 9 miles away in Salem.",
+ "answer": "Danville, NH averages 141 nights a year at or below freezing, so a deck here is only as good as the footings under it. Ledger attachment and where the deck lands on the lot come next. Framing, decking and railing options are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings below a long freeze",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals for Danville's town center count 141 frost nights in an average year, with a range from 123 in a mild winter to 156 in a cold one. Over that many nights, water in the soil turns to ice and lifts whatever sits in the frozen layer. A pier that stops short of the frost line rises a fraction each winter and settles back unevenly, and the first sign is usually a stair that no longer meets its landing or a gate that drags.",
+    "The plan should give the footing depth the town requires and the diameter of each pier, and the holes should be inspected open, before concrete. Dig to undisturbed soil. The ground next to a foundation was backfilled when the house was built and stays softer than the native soil a few feet out, which is why a post that lands in that zone needs a deeper or wider footing. A concrete base with a metal post anchor keeps the end grain of the post dry."
+   ]
+  },
+  {
+   "heading": "The ledger, where most decks fail",
+   "paragraphs": [
+    "A deck attached to the house hangs half its weight on the ledger board. It should be bolted or through-screwed into the house rim joist on the spacing the plans call for, never just nailed, and it should not be fastened through siding. Cut the siding back, flash the top of the ledger with a membrane and a metal cap that laps under the housewrap, and leave the joint able to shed water.",
+    "On a house from the 1980s or 1990s, check what the ledger will bolt into. Some homes of that era have an engineered rim or a band that sits over a foundation sill, and the fastener schedule changes with it. If the deck replaces an old one, open the area behind the old ledger before deciding to reuse anything; rot there is hidden until the boards come off."
+   ]
+  },
+  {
+   "heading": "Placing the deck on a Danville lot",
+   "paragraphs": [
+    "We have not confirmed Danville's setback or wetland rules, so bring a plot plan to the town before the design is fixed. A lot near a pond or stream may also fall under New Hampshire's shoreland or wetlands rules, which are separate from the building permit. Locate the septic tank, distribution box and leach field before laying out piers; none of them should carry a footing, a pad or a stair.",
+    "What we could and could not verify about local filing is on the [Danville page](/service-areas/danville-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our nearest documented deck",
+  "text": "About 9 miles southwest in Salem, NH, we built a deck around an above-ground pool: pressure-treated framing, gray decking with a picture-frame border, white railings with black balusters, and stairs down from the house and up from the yard. The photos show the finished structure. They do not show the footings, the inspection, or a Danville lot."
+ },
+ "faqs": [
+  {
+   "q": "Can I build a deck on concrete deck blocks?",
+   "a": "A low freestanding platform sometimes sits on them, but blocks rest on the surface and move with frost. A deck attached to the house needs footings below the frozen layer."
+  },
+  {
+   "q": "Should I re-deck or rebuild?",
+   "a": "Probe the joists at the ledger, the ledger itself and each post at grade. If they are sound, new boards and rails may be enough. A nailed or unflashed ledger should be replaced."
+  },
+  {
+   "q": "Does composite decking change the framing?",
+   "a": "Often. Many composite boards need joists closer together than wood decking, and stairs need tighter stringer spacing. Check the maker's span table before reusing an old frame."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020 normals for Danville town center.",
+ "derived": {}
+}

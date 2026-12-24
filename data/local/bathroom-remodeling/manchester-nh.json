@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "manchester-nh",
+ "meta": "Bathroom remodels in Manchester, NH: small 1940s and 1950s baths, cast iron and galvanized pipe, waterproofing, venting and stacked baths.",
+ "answer": "Waterfront Construction remodels bathrooms in Manchester, NH, from a single tub-to-shower swap to a full gut of an older bath. Many of the city's houses were built in the 1940s and 1950s, when bathrooms were small and the pipes behind them were cast iron and galvanized steel. What a bathroom remodel covers in general is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar baths and what is in their walls",
+   "paragraphs": [
+    "The Census dates 7% of Manchester's homes to the 1940s and 11% to the 1950s. Bathrooms in houses of that period are usually compact, with a built-in tub along the back wall, a toilet beside it and a small sink, often on a floor of mortar-set tile over a thick bed. That layout leaves little room to move fixtures, so most gains come from better use of the same footprint: a curbless or low-curb shower in place of the tub, a wall-hung vanity, recessed storage between studs.",
+    "Opening those walls tends to show cast iron drain and vent pipe and galvanized steel supply lines. Galvanized pipe narrows inside as it rusts, which shows up as weak pressure, and it is normally replaced back to a solid point while the wall is open. Cast iron can stay if it is sound, but cracked hubs or a rusted-through section at the bottom of the stack should be cut out and replaced."
+   ]
+  },
+  {
+   "heading": "Water, air and electricity",
+   "paragraphs": [
+    "Tile is not waterproof; the layer behind it is. A shower needs a continuous membrane or a fully waterproofed board system on the walls and a properly sloped pan, with the drain clamped to or sealed into that membrane, and a flood test of the pan before tile goes down. Niches and benches need the same care at every corner.",
+    "An exhaust fan should discharge outside through a duct to the roof or wall, not into the attic, and be sized for the room. Every receptacle in a bathroom needs GFCI protection. Moving a toilet, shower drain or vanity changes the plumbing and is filed by a plumber licensed in New Hampshire; the electrical side goes on its own permit."
+   ]
+  },
+  {
+   "heading": "Stacked bathrooms in multi-family buildings",
+   "paragraphs": [
+    "In a two- or three-family house, or an apartment building, bathrooms commonly sit directly above one another on a shared stack. A leak in the new shower ends up in the ceiling below, so the waterproofing and the flood test matter even more. Shutting the water off may affect other units, which means notice to tenants or neighbors and coordination with the owner or association. Our [Manchester page](/service-areas/manchester-nh) covers city permit contacts."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have photographed",
+  "text": "Our bathroom photos come from several Massachusetts remodels whose towns are not published: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel and frameless glass. None of them is in Manchester, and they do not show a stacked bath in a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be replaced with a shower in a small bath?",
+   "a": "Usually, in the same footprint. Keeping one tub somewhere in the home is worth considering for resale and for small children."
+  },
+  {
+   "q": "Should the old tile floor come out?",
+   "a": "If it sits on a thick mortar bed, removing it adds work but lets the floor be leveled and the subfloor checked."
+  },
+  {
+   "q": "Why does a fan matter so much?",
+   "a": "Moisture left in a bath grows mold on ceilings and peels paint. A fan ducted outside, run during and after showers, prevents most of it."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034).",
+ "derived": {}
+}

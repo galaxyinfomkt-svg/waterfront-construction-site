@@ -1,0 +1,46 @@
+{
+ "service": "home-additions",
+ "town": "manchester-nh",
+ "meta": "Additions in Manchester, NH: the new Zoning Ordinance from March 2026, accessory units, sewer or septic, a $365,600 median value, matching old houses.",
+ "answer": "Waterfront Construction builds additions in Manchester, NH: second stories, rear extensions, porches and accessory dwelling units. With very little new housing going up in the city, adding space to an existing house is often the only way to get it, and the rules for doing so changed in 2026. Design and construction steps in general are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning under the new ordinance",
+   "paragraphs": [
+    "Manchester's planning page says a new Zoning Ordinance was adopted on December 16, 2025 and applies from March 1, 2026. Any addition is measured against it: setbacks from each lot line, lot coverage, height, and the uses allowed in that district. Plans drawn against the older text that still circulates online may not survive review, so the first step on any addition is to read the district rules for the actual lot in the new ordinance, or ask the planning staff.",
+    "New Hampshire law requires communities to allow accessory dwelling units in single-family zones, with the local ordinance setting details such as size, parking and owner occupancy. For an in-law apartment over a garage or at the back of a house, the unit's size and entrance should be checked against the new text before design. In a two- or three-family building, adding a unit is a different, larger zoning question."
+   ]
+  },
+  {
+   "heading": "Value, sewer and the existing house",
+   "paragraphs": [
+    "The Census puts the median home value in Manchester at $365,600. Since the 2010s and 2020s together account for only 5% of the city's homes, buyers have few new houses to choose from, but an addition still has to make sense against what the house would sell for. A design that adds a bedroom and a bath tends to hold its value better than one that adds a large room the house cannot support with parking or storage.",
+    "Confirm early whether the lot is on city sewer or a private septic system. On septic, more bedrooms can mean a larger system approved by the state's Department of Environmental Services. Check also whether the addition removes any existing structure; the city's Heritage Commission handles demolition review, and it is worth asking whether a porch or ell coming down falls under it.",
+    "Matching an older house is where an addition looks right or looks added on. Roof pitch, eave depth, window proportions, siding exposure and trim width should follow the original. The new foundation goes below frost and is tied to the old one at the connection, with a detail that lets the two settle without cracking the finishes. Building permits come from the city; see our [Manchester page](/service-areas/manchester-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition during framing",
+  "text": "Our winter site videos from Lynnfield, MA, about 38 miles southeast, show an addition being framed: green ZIP System sheathing rising over the gray-sided first floor, roof framing and red roof sheathing underway. It shows the structure going up, not a finished interior or an accessory unit."
+ },
+ "faqs": [
+  {
+   "q": "Is it better to build up or out?",
+   "a": "Up keeps the yard and avoids new foundation, but the existing walls and footing must carry the load. Out is simpler structurally and uses more lot."
+  },
+  {
+   "q": "Can we stay in the house during an addition?",
+   "a": "Often, until the connection between old and new is opened. That phase brings dust and noise into the living space."
+  },
+  {
+   "q": "Do I need an architect or engineer?",
+   "a": "For most additions, drawn plans are required for the permit, and an engineer sizes beams or checks the existing structure for a second story."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, median home value); City of Manchester planning and Heritage Commission pages, read 2026-12-24.",
+ "derived": {
+  "5": "4+1"
+ }
+}

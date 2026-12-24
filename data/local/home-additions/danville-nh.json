@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "danville-nh",
+ "meta": "Home additions in Danville, NH: zoning setbacks, state septic approval for a new bedroom, accessory dwelling units, and matching a 1990s house.",
+ "answer": "An addition in Danville, NH has to clear three checks before framing: the town's zoning setbacks, the septic system if a bedroom is added, and New Hampshire's rules for accessory dwelling units if the space is a separate apartment. With a median home value of $437,600, getting those answers on paper first protects a large investment. The design and building sequence is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning, lot lines and a site plan",
+   "paragraphs": [
+    "We have not confirmed Danville's setback distances or lot coverage limits, so the first document to collect is the zoning ordinance and the property's survey or plot plan. Draw the addition on that plan with its distance to each line, the well if the house has one, the driveway and any wet ground. An addition that encroaches on a setback needs a variance from the zoning board, which means a public hearing before a building permit can be issued.",
+    "The [Danville page](/service-areas/danville-nh) explains what we could verify about the town's permit process; call the town before paying for full construction drawings."
+   ]
+  },
+  {
+   "heading": "Bedrooms and the septic system",
+   "paragraphs": [
+    "Our data does not say which Danville houses are on private septic, so confirm it from the property records. On a private system, the septic design is sized by the number of bedrooms. Under state law, adding a bedroom generally needs a septic approval from the New Hampshire Department of Environmental Services before the building permit, and if the existing system is too small, a new design by a licensed designer. Ask that question before the floor plan is fixed, because labeling a room an office does not change how an inspector reads a closet and a door.",
+    "New Hampshire also requires towns to allow one accessory dwelling unit with a single-family home, under conditions each town sets in its zoning, such as size, parking and owner occupancy. Read Danville's ADU section before planning an in-law suite; its septic load counts as well."
+   ]
+  },
+  {
+   "heading": "Matching a house from the 1980s or 1990s",
+   "paragraphs": [
+    "Joining new work to a younger house is usually simpler than to an antique, but it has its own details. Match the roof pitch and the overhang, carry the siding courses level across the joint, and decide early whether the old siding will be replaced so both parts weather alike. Inside, the new floor should meet the old one at the same height, which means checking the existing joist depth before the new foundation is set.",
+    "The foundation, frost wall or slab, follows the same frost rules as the house. Ask whether the heating system can carry the added space or whether the addition needs its own zone or a heat pump. On a manufactured home, an attached addition is a structural question for the home's maker and the town; a separate structure is often the cleaner answer."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition we filmed while framing",
+  "text": "In Lynnfield, MA, about 26 miles south, we filmed an addition in winter as it was framed: new walls in green ZIP System sheathing above a gray-sided first floor, with the roof framing and red roof sheathing going on. It shows the structure mid-build. It does not show the zoning or septic approvals, and it is not in Danville."
+ },
+ "faqs": [
+  {
+   "q": "Does adding a bedroom always require a new septic system?",
+   "a": "Not always. If the existing system's approved design already covers the added bedroom, it may be enough. The state approval process decides, so check before the plans are drawn."
+  },
+  {
+   "q": "Can I build an in-law apartment in Danville?",
+   "a": "New Hampshire requires towns to allow one accessory dwelling unit with a single-family house, but the town sets the conditions. Read the zoning ordinance for size and parking rules."
+  },
+  {
+   "q": "Should the addition get its own heating?",
+   "a": "Sometimes. If the existing boiler or furnace has spare capacity, a new zone may work. Otherwise a ductless heat pump for the new space is a common alternative to compare."
+  }
+ ],
+ "sources": "U.S. Census ACS 2020-2024 (median home value); NH Department of Environmental Services subsurface rules; NH accessory dwelling unit statute.",
+ "derived": {}
+}
