@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "hudson-nh",
+ "meta": "Hudson, NH home projects: what the Census shows about 10,217 homes, NOAA frost counts, and how Inspectional Services at 12 School Street issues permits.",
+ "answer": "Hudson, NH lies a mile east of Nashua and about 32 miles north of our Northborough shop, and Waterfront Construction takes on siding, windows, doors, decks, painting, kitchens, baths, additions and remodels there. Every job starts with a free written estimate split into line items. What follows is drawn from public records for Hudson itself; the trade pages linked below each pick up the one local fact that changes their work.",
+ "sections": [
+  {
+   "heading": "A town built mostly after 1960",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 survey counts 10,217 homes in Hudson, and the median one dates from 1983. The 1980s were the busiest decade, leaving 23% of the houses standing today. The 1970s added 19%, the 1990s 15% and the 1960s 14%. Houses older than 1940 are only 5% of the stock, and the years right after the war left very little: under one home in twenty comes from the 1940s and 1950s combined.",
+    "That spread is the useful part. A split-level from the late 1960s and a garrison colonial from the 1990s can face each other across a cul-de-sac, and the two were framed, wired, insulated and glazed to different habits. A price or a schedule that fit one of them tells you little about the other, so any estimate for a Hudson house should be written after someone has walked that house, attic and basement included.",
+    "By building type, 7,083 homes are detached and 1,309 are attached units such as townhouses and duplex halves. Another 823 sit in buildings of five or more apartments and 157 are mobile homes. The Census median value of an owner's home in town is $438,900, which is a fair reason to ask for a scope that names materials and quantities instead of a single lump figure."
+   ]
+  },
+  {
+   "heading": "Weather at 156 feet",
+   "paragraphs": [
+    "The town centre is about 156 feet above sea level, low ground by New Hampshire standards. Low does not mean mild. NOAA's 1991-2020 normals for that point count roughly 147 nights a year at or below freezing and about 47 inches of rain and melted snow. Frost governs footings and door sills; water governs flashing, caulk and paint. Each trade page uses the single figure that matters to it and leaves the rest here."
+   ]
+  },
+  {
+   "heading": "How a permit moves through Town Hall",
+   "paragraphs": [
+    "In Hudson the building permit comes from Inspectional Services, which the town runs under its Fire Department. The office is on the main level of Town Hall at 12 School Street, open Monday through Friday from 8:00am to 4:30pm, phone 603-886-6005. The application form is posted on the town's Permits & Applications page or can be picked up at the counter; a completed set can be dropped off, emailed to the office if the files are small, or uploaded electronically.",
+    "A residential application does not stop at one desk. The town says plans are routed to the Town Planner, the Town Civil Engineer, the Zoning department and the Fire Department, that state law gives it 30 days to finish that review, and that the applicant gets a call when the permit is ready to collect at Town Hall. Inspections are booked by phone with the same office. We read these pages through a search-engine copy on December 24, 2026, because the town's site refused a direct request; call before relying on any detail.",
+    "Hudson answers to New Hampshire law and its own ordinances. The Massachusetts rules quoted on our pages for towns south of the border, from the state lead regulation to contractor registration, do not decide anything on a job here."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "The nearest documented job",
+  "text": "No Hudson project is published yet. The closest case study is about 12 miles east in Salem, NH: a deck around an above-ground pool with a pressure-treated frame, gray boards inside a border, white rails over black balusters and two sets of stairs. It documents a deck and nothing else; kitchens, baths, additions and exterior work appear on Massachusetts jobs listed under [our projects](/projects)."
+ },
+ "faqs": [
+  {
+   "q": "Which towns around Hudson do you also cover?",
+   "a": "Nashua is about a mile west. Litchfield and Merrimack are 6 and 7 miles north, Pelham and Windham 6 and 7 miles east, Londonderry and Hollis about 8, and Derry about 10 miles northeast."
+  },
+  {
+   "q": "How long does the town take to review a building permit?",
+   "a": "Inspectional Services says state law allows it up to 30 days, since the plans also go to planning, engineering, zoning and fire staff. Filing a complete application is the one part of that clock you control."
+  },
+  {
+   "q": "Is this the Hudson in Massachusetts?",
+   "a": "No. This page covers Hudson in Hillsborough County, New Hampshire. Our Massachusetts page for Hudson, closer to our office, has its own permit office and rules."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024, B25003); NOAA RCC-ACIS normals 1991-2020; Hudson Inspectional Services pages, search-engine copy read 2026-12-24.",
+ "derived": {}
+}

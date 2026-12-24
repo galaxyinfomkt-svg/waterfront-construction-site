@@ -1,0 +1,52 @@
+{
+ "service": "siding",
+ "town": "everett",
+ "meta": "Re-siding a two-family or triple-decker in Everett, MA: what older layers hide, staging on tight lots, tenants, and the city permit. Free written estimate.",
+ "answer": "In Everett the wall that needs new siding usually belongs to a two- or three-family building, not a single house. Waterfront Construction re-sides those buildings and plans the job around their height, the narrow gaps between them and the people living inside. Materials and the install sequence are laid out on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Two-families and triple-deckers set the scale",
+   "paragraphs": [
+    "Of the 18,827 homes the Census counts in Everett, 4,839 are in two-unit buildings and 5,049 in buildings of three or four units. That is 9,888 homes, a bit more than half the city, sitting in the building types that define its streets. A triple-decker wall runs three full stories plus an attic gable, so the job is really about staging: pump jacks or pipe scaffold on the long sides, and some way to reach the back without trampling a neighbor's yard.",
+    "Side yards in a dense city are often a few feet wide. Before signing, ask where the dumpster goes, whether staging needs a neighbor's permission to stand on their side of the line, and how the drip edge of a neighboring roof affects the wall you are re-siding. Those answers change the cost more than the choice between two vinyl profiles."
+   ]
+  },
+  {
+   "heading": "What is under the siding you see",
+   "paragraphs": [
+    "A building put up before the Second World War has often been re-clad once or twice already. The usual stack, from the inside out, is wood clapboard or shingle, then asbestos-cement shingle from mid-century, then aluminum or vinyl. Each layer matters. Asbestos-cement shingles must be removed whole by a properly trained crew and disposed of under state rules, and painted wood underneath an old building brings the Massachusetts lead-safe rules into play once more than 20 square feet of painted exterior is disturbed.",
+    "The estimate should say how many layers come off and what happens if the tear-off finds rot at sills, window heads or the corner boards. Ask for a unit price for replacing sheathing and trim so a surprise does not turn into an open-ended change order. Also ask whether the wall will get a new weather-resistive barrier and taped seams before cladding: walls of that era were built with felt paper at most, and often with nothing behind the boards."
+   ]
+  },
+  {
+   "heading": "Choosing a material for this housing stock",
+   "paragraphs": [
+    "Vinyl is the light, cheap option and suits a rental building where upkeep has to be minimal, but it needs room to move and dents where bikes and bins lean on it. Fiber cement holds paint and shape well and looks closer to the original clapboard, at the cost of weight, which matters when every board has to go up three stories by hand. Cedar shingles suit a house worth restoring, but they need finishing and care on a schedule. Whatever goes up, the meters, vents and cable lines that multiply on a multi-unit wall each need a mounting block and flashing, and they belong as separate lines in the estimate.",
+    "A building permit is required to re-side in Massachusetts. Where to file and what the office needs is on our [Everett page](/service-areas/everett)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our siding in photos",
+  "text": "Our documented siding work is in Lynnfield, about 9 miles north of Everett: white lap siding over a wrapped second floor, next to new black windows and a front porch, on a two-story addition and remodel. It shows the wrap and trim details; it was a single-family house, so it does not show a three-story staging setup."
+ },
+ "faqs": [
+  {
+   "q": "Can we re-side only the front of the building?",
+   "a": "It can be done, but matching color and profile later is hard, and the sides of a tightly spaced building are often the ones in worse shape."
+  },
+  {
+   "q": "Do the tenants need to leave?",
+   "a": "No. They do need clear notice of which days each side is worked on and which doors or porches will be blocked."
+  },
+  {
+   "q": "Is going over the old layer allowed?",
+   "a": "Sometimes, but covering asbestos shingle or soft wood hides problems and adds weight; the estimate should explain why one option was chosen."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); lead rules 454 CMR 22.00.",
+ "derived": {
+  "9888": "4839+5049"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "wakefield",
+ "meta": "Kitchen remodeling in Wakefield, MA: what a 1940s or 1950s kitchen hides, which trades pull permits, and planning a layout around old walls.",
+ "answer": "A quarter of Wakefield's homes date from the 1940s and 1950s, and their kitchens were laid out as small closed rooms with wiring and plumbing sized for a percolator and a toaster. Waterfront Construction remodels kitchens here, and the useful first visit looks at what is behind the cabinets before anyone sketches an island. How a kitchen job runs from demolition to punch list is explained under [kitchen remodeling](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Postwar kitchens and what is behind them",
+   "paragraphs": [
+    "Census data shows 9% of Wakefield homes from the 1940s and 16% from the 1950s, and 1956 is the median year built for the whole town. Kitchens from that period were planned around one wall of cabinets, a single window over the sink and a range on a dedicated circuit, with one or two outlets for small appliances.",
+    "Open those walls and a few things turn up often enough to plan for. Plaster over gypsum lath or early drywall. Cloth-sheathed or ungrounded wiring, sometimes a few runs of the older knob-and-tube. Galvanized steel water lines narrowed by scale, and cast-iron drains with tired joints. None of it is a reason to stop, but the estimate should carry an allowance for what is found, and an electrician should look at the panel before the appliance list is final.",
+    "Cooking on gas suits most streets in town, since utility gas is Wakefield's leading heating fuel and a pipe often already runs through the basement. Extending it to a new range spot is work for a gas fitter, and a range that powerful should be paired with a hood ducted outside rather than a recirculating one."
+   ]
+  },
+  {
+   "heading": "Who pulls which permit",
+   "paragraphs": [
+    "Swapping cabinets, counters, flooring and backsplash counts as finish work, with nothing to file at the building office. Removing or shifting a wall, cutting in a window or setting a beam changes that. Relocating the sink, the dishwasher hookup or a gas pipe happens under a permit held by a plumber or gas fitter carrying a Massachusetts license, and added circuits under one held by an electrician. Each trade gets its own inspection, so the schedule needs slack for those visits before insulation and drywall close the walls.",
+    "Which Wakefield office handles the building side, and how to reach it, is on our [Wakefield page](/service-areas/wakefield)."
+   ]
+  },
+  {
+   "heading": "Opening up a small kitchen",
+   "paragraphs": [
+    "Knocking through to the dining side of a postwar kitchen is the change people raise first, and everything hangs on whether that partition holds up joists or rafters. Joist direction in the cellar and attic usually tells a builder; if it is bearing, a beam and posts carry the load to the foundation, sized by an engineer and drawn for the permit.",
+    "Old kitchens also tend to have a radiator under the window and a chimney chase or a back stair taking a corner. Moving a cast-iron radiator, or swapping it for a toe-kick heater, has to be planned with the heating system, and those fixed points often decide where the sink and the refrigerator end up more than any design preference."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our finished kitchen on record",
+  "text": "The kitchen in our portfolio is in Mansfield, roughly 34 miles south. Its photos show painted shaker doors in white, an island wrapped top to floor in dark veined stone, three glass pendants over it, and gray tile behind the counters. They are pictures of the completed room only, with nothing on the demolition, the wiring or the inspections behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep living at home while the kitchen is torn out?",
+   "a": "Usually. Move the old refrigerator and a microwave into another room as a stopgap kitchen, and plan on plastic dust walls at the doorways."
+  },
+  {
+   "q": "Is a new panel always needed?",
+   "a": "No. Modern kitchens need several dedicated circuits, so an older, smaller panel may run out of room; the electrician decides after a load calculation."
+  },
+  {
+   "q": "Should the cabinets be ordered before demolition?",
+   "a": "Measure after the old cabinets are out when possible. Older walls are seldom straight or square, and final dimensions avoid filler strips."
+  }
+ ],
+ "sources": "US Census 5-year survey 2020-24, tables B25034, B25035 and B25040.",
+ "derived": {}
+}

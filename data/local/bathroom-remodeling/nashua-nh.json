@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "nashua-nh",
+ "meta": "Nashua, NH bath remodels: tight rooms in pre-1960 houses, old iron drain lines, fan ducts that survive 32 sub-freezing days, and membranes behind tile.",
+ "answer": "In Nashua, NH, Waterfront Construction rebuilds bathrooms from a single hall bath to a primary suite. About 29% of the city's homes were built before 1960, and the baths in them are small rooms with old drains under the floor. Fixtures, shower glass and tile are compared in general terms on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Rooms sized for a tub and little else",
+   "paragraphs": [
+    "Per the Census, 29% of Nashua's housing predates 1960. A bath from that era often measures barely enough for a tub, toilet and pedestal sink in a row, with the tub resting on a sand-and-cement setting bed over plank subfloor and the drains in cast iron or galvanized steel.",
+    "Once demolition exposes the framing, look at the joists beneath the old tub and toilet for notches cut by earlier plumbers and for rot around the flange. Cast iron that is cracked or scaled inside is replaced in PVC back to a sound fitting; galvanized supply is usually replaced outright because it narrows from inside.",
+    "Space can sometimes be gained by swapping a swing door for a pocket door, or by trading the tub for a shower with a low threshold or none. A drain moved even a few inches is plumbing work for a New Hampshire-licensed plumber, under its own city permit."
+   ]
+  },
+  {
+   "heading": "Moist air out, water held in",
+   "paragraphs": [
+    "Nashua averages about 32 days a year that never rise above freezing. A fan exhausting to attic air, or ducted through a cold attic with no insulation wrap, condenses on those days and drips back onto the ceiling. The duct should be short, insulated and ended at a hooded exterior cap, and the fan sized for the room with a timer or humidity control so it actually runs.",
+    "Tile itself is not waterproof. The substrate behind it gets a continuous membrane, sheet or painted-on over cement board, lapped into the pan at the bottom and run higher than the shower head at the top. Green drywall is not a waterproof backer. Ask the bid to name the system, and whether the pan is filled and left overnight to test for leaks before tiling.",
+    "Outlets near water need GFCI protection. Walls and fixture moves are listed on the permit page of the city; filing details are on our [Nashua page](/service-areas/nashua-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished baths we have shown",
+  "text": "The bathroom page of our portfolio gathers photos from several jobs whose towns are not published: walk-in showers in tile, a pair of neo-angle enclosures, and a tub with one hinged glass panel in place of a curtain. The set includes no Nashua job."
+ },
+ "faqs": [
+  {
+   "q": "Is the old iron tub worth saving?",
+   "a": "When its enamel is intact, yes; walls can be rebuilt around it. Worn enamel can be refinished in place."
+  },
+  {
+   "q": "Tub or shower in the only bathroom?",
+   "a": "With one bath in the house, keeping a tub is worth weighing for small children and for resale."
+  },
+  {
+   "q": "Can I stay in the house during the work?",
+   "a": "With a second toilet in the house, yes. If this is the only bath, ask how the schedule keeps the time without it short."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); NOAA RCC-ACIS normals 1991-2020."
+}

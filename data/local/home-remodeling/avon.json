@@ -1,0 +1,52 @@
+{
+ "service": "home-remodeling",
+ "town": "avon",
+ "meta": "Home remodeling in Avon, MA: opening walls in two- to four-family buildings, beams for bearing walls, basement bedrooms with egress, and trade permits.",
+ "answer": "Nearly a third of Avon homes, 31%, sit in buildings of two to four units, so a remodel here often changes one floor of a stacked house while people live above or below it. Waterfront Construction takes on layout changes in Avon, and the remodeling process as a whole is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Two-, three- and four-family buildings",
+   "paragraphs": [
+    "By the Census tally, 264 Avon dwellings share a building with one other unit and 271 share it with two or three others, 535 between them. In these houses bearing walls generally stack floor over floor, and the drains and supply lines for the upper units run down through the walls of the lower ones. Removing a first-floor wall can mean shoring the floor above while a beam goes in, and moving a kitchen can cut into a stack that serves the neighbors upstairs.",
+    "Three things belong in the plan from day one: the fire-rated assembly that divides one dwelling from the next, sound control through the floor, and a schedule for shutting water or heat without leaving the other households cold. A building with three or more units falls outside the one- and two-family residential code, which changes which rules govern the work."
+   ]
+  },
+  {
+   "heading": "Walls and beams",
+   "paragraphs": [
+    "Removing a load-carrying wall calls for a header or flush beam calculated for the weight above and posts carried down to a proper footing. Ask for an engineer's letter or a span calculation in the bid. Partitions are simpler, but even a non-bearing wall can hide ducts, wiring or a vent pipe that has to be rerouted.",
+    "Old framing is rarely the size printed on lumber today. Joists may be full-dimension, notched, or doubled by a past owner, so the plan should allow for what is found."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Any sleeping room created below grade must have a way out to daylight under IRC R310, usually a larger window with a well, or a door to the outside. Moisture comes before framing: look for water stains, white mineral bloom on the concrete and a working sump before any wall goes up.",
+    "Layout and wall changes need a building permit, and plumbing, gas and wiring each need their own permit pulled by a Massachusetts-licensed trade. The Avon permit office is listed on our [Avon page](/service-areas/avon)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing on video",
+  "text": "Our nearest framing record is a winter video of an addition in Lynnfield, about 28 miles north: new walls in green ZIP System sheathing rising over a gray-sided first floor, with roof framing in progress. It shows new framing for an addition, not a layout change inside an existing house."
+ },
+ "faqs": [
+  {
+   "q": "Can I remodel my unit without the other owners agreeing?",
+   "a": "Inside your unit, usually yes, if no shared structure, common plumbing or fire wall is touched. A condominium's documents decide the rest."
+  },
+  {
+   "q": "How do I know if a wall is bearing?",
+   "a": "Look at what sits above it and which way the joists run. Have an engineer or an experienced builder confirm it before demolition."
+  },
+  {
+   "q": "Can the other apartments stay occupied while one is gutted?",
+   "a": "Generally, if dust is contained at the stairwell and each water or power shutoff is posted ahead of time. Living in the gutted unit itself is seldom practical."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR; IRC R310.",
+ "derived": {
+  "535": "264+271"
+ }
+}

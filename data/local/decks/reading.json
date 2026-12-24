@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "reading",
+ "meta": "Deck building in Reading, MA: 122 frost nights a year, piers below frost, ledger attachment, 50 psf snow and the wetland setback. Free written estimate.",
+ "answer": "A deck in Reading spends half the year on ground that freezes and thaws, so Waterfront Construction settles the footings and the connection to the house before anyone picks boards. Deck surfaces and rail systems are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "How cold the ground gets",
+   "paragraphs": [
+    "Over the 1991 to 2020 period, NOAA's gridded data shows the town centre averaging 122 nights each year at or below freezing, with single years landing anywhere from 98 to 140. Roughly 3 nights in a winter drop to zero Fahrenheit or below.",
+    "Every one of those freeze-thaw swings pushes on a footing that stops short of the frost line. A precast block on the lawn or a shallow sonotube rises a little each year, the stairs stop meeting the landing and the rail loosens. Piers need to go deeper than frost, flare or bell at the base where loads are heavy, and bear on undisturbed soil. The building inspector checks each hole before concrete, so excavation and that inspection have to be scheduled together.",
+    "Ask what the posts sit on. A galvanized standoff base keeps the end grain out of puddles on the pier top."
+   ]
+  },
+  {
+   "heading": "Snow load and the ledger",
+   "paragraphs": [
+    "Reading's design ground snow load in the state code is 50 psf. Put a deck below the drip edge of a roof and it also catches whatever sheds from the shingles. Take joist depth and spacing, beam span and post positions from a drawing made for that weight, never from the deck being torn down.",
+    "The ledger deserves the closest look of any part. It should be bolted, or fastened with rated structural screws, through to a sound rim joist, with metal flashing over its top edge and the siding cut back so nothing is trapped between ledger and house. Once that siding comes off an older house, the rim may prove too thin or partly rotted, and the quote should say how that would be handled."
+   ]
+  },
+  {
+   "heading": "Wet yards and the permit",
+   "paragraphs": [
+    "Attaching a deck to a house is permitted work. Where any part of it falls inside 100 feet of a wetland resource such as a marsh, brook or pond bank, the Conservation Commission can require its own filing under 310 CMR 10.02 ahead of construction. Settle that before the design is locked. The building office is listed on our [Reading page](/service-areas/reading)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our pool deck in New Hampshire",
+  "text": "The deck we have photographed most fully wraps an above-ground pool in Salem, NH, around 19 miles north of Reading. It has a treated lumber frame, gray boards edged by a contrasting border course, white rail posts with black balusters, and stairs both from the house and from the lawn. The photos show finished surfaces only; footings and ledger are not visible."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the old frame and just put new boards on it?",
+   "a": "Only after the ledger, the posts and the footings have been uncovered and checked. A new surface on a tired frame looks good for a season and hides the real problem."
+  },
+  {
+   "q": "Composite boards or treated lumber?",
+   "a": "Composite costs more at the start and mostly needs washing. Treated boards are cheaper and need a sealer or stain every few years. Pricing both over the same frame shows the real difference."
+  },
+  {
+   "q": "Does a deck that stands on its own skip the permit?",
+   "a": "Leaving out the ledger removes one risk, but the deck still needs footings below frost, and its height and size can still require a permit. Ask the building office first."
+  }
+ ],
+ "sources": "Frost: NOAA RCC-ACIS, PRISM, 1991-2020 normals. Snow: 780 CMR, Table 301.2(2). Wetlands: 310 CMR 10.02.",
+ "derived": {}
+}

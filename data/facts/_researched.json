@@ -1021,5 +1021,69 @@
   "otherSource": "https://www.phillipston-ma.gov/sites/g/files/vyhlif3676/f/pages/zba_procedures_and_documents.pdf and zba_hearing_application.pdf (search-engine copies, 2026-12-24)",
   "checked": "2026-12-24",
   "notConfirmed": "office hours; whether permits can be filed online (no portal found); fee amounts; whether the inspector is shared with another town; local wetlands bylaw; zoning setbacks; whether any street has town sewer or water"
+ },
+ "everett": {
+  "permitOffice": "City of Everett Inspectional Services Department (ISD), City Hall, 484 Broadway, Room 26, Everett, MA 02149; hours Monday and Thursday 8am-7:30pm, Tuesday and Wednesday 8am-5pm. Building, electrical, gas, plumbing and mechanical permits are applied for, paid and issued through the city online permit center (payment online, or in person by check or card); returning users had to register again after a system update.",
+  "permitSource": "https://cityofeverett.com/city-hall/departments/inspectional-services/ and https://cityofeverett.com/city-hall/departments/inspectional-services/online-permitting/ (search-engine copies; the city site returned 403 on 2026-12-24)",
+  "otherRule": "Everett is a city: permits are filed with the city ISD, not a town office. A driveway application needs sign-off from the City Engineer and the Planning Department before it reaches the Building Commissioner.",
+  "otherSource": "https://cityofeverett.com/wp-content/uploads/2021/10/DrivewayPermitApplicationRevised2010-01-2020_202010080512171102.pdf (search-engine copy, 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "which phone line is current for building permits (city pages list 617-394-2433 and 617-394-2220); the exact list of permit-exempt work; fees; local historic district or demolition-delay ordinance; wetlands ordinance; zoning setbacks"
+ },
+ "avon": {
+  "permitOffice": "Avon Building Department, Town Hall, 65 East Main Street, Avon, MA 02322; Town Hall main line (508) 588-0414. Building permit applications use the Building Permit Application Packet listed on the department page. The Electrical Inspector and the Plumbing & Gas Inspector work from the same Town Hall address. Under the town bylaws the Select Board appoints an Inspector of Buildings, who enforces the State Building Code and also the zoning bylaw.",
+  "permitSource": "https://www.avon-ma.gov/node/17 , https://www.avon-ma.gov/departments , https://www.avon-ma.gov/print/37 , https://www.avon-ma.gov/print/35 and https://ecode360.com/AV1285/index (search-engine copies; avon-ma.gov returned 403 on 2026-12-24)",
+  "otherRule": "The Avon Board of Health takes its permit applications online through Permit Eyes (Full Circle Technologies); no online portal was found for building permits.",
+  "otherSource": "Avon Board of Health Online Permitting Guide on avon-ma.gov (search-engine copy, 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "name of the current Inspector of Buildings; building department extension and inspection phone line; fees; whether building permits can be filed online; demolition delay bylaw; local wetlands bylaw; zoning setbacks; whether every street has town sewer; whether exterior door replacement needs a permit in Avon"
+ },
+ "ware": {
+  "checked": "2026-12-24",
+  "permitOffice": "Building Department & Inspection Services, Ware Town Hall, 126 Main Street, Ware, MA 01082; phone 413-967-9648. The town says it files permits through an online permitting portal called Viewpoint, where contractors and homeowners can follow each stage of a permit. The electrical and gas inspectors are listed under the Building Department; the plumbing inspector page sits under the Health Department.",
+  "permitSource": "https://townofware.com/departments/building_inspector/ ; https://townofware.com/departments/building_inspector/electrical_inspector.php ; https://www.townofware.com/departments/health_department/plumbing.php ; https://townofware.com/government/boards_and_committees/historical_commission.php (Town Hall = 126 Main Street) (town site returned 403 to automated reading on 2026-12-24; read through the search-engine copy)",
+  "historicDistrictRule": "Church Street, Ware Center and Ware Millyard are National Register districts; the MHC data list no local historic district (M.G.L. c.40C) in Ware, so a National Register listing alone brings no local design review.",
+  "notConfirmed": "Office hours (a third-party directory says weekdays 8-4 with Wednesday by appointment; not used), the exact portal address (a third-party guide names OpenGov instead of Viewpoint), fee amounts, review times, wetlands bylaw terms, and any demolition delay bylaw."
+ },
+ "hudson-nh": {
+  "permitOffice": "Hudson Inspectional Services (part of the Hudson Fire Department), Town Hall, 12 School Street, Hudson, NH, main level, phone 603-886-6005, Monday-Friday 8:00am-4:30pm. The building permit application is on the town's Permits & Applications page or at Town Hall; electronic copies can be uploaded or emailed to Inspectionalservices@hudsonnh.gov, or the application can be dropped off. Before a permit issues, the plans are routed to the Town Planner, Town Civil Engineer, Zoning and the Fire Department; the town says it has 30 days to review under state law and calls the applicant when the permit is ready to pick up. Inspections are scheduled by calling the office.",
+  "permitSource": "https://hudsonnh.gov/node/6231 ; https://www.hudsonnh.gov/node/9061 (Inspectional Services FAQ) ; https://hudsonnh.gov/node/1471 ; https://www.hudsonnh.gov/node/43236 , search-engine copy read 2026-12-24; the town site returned 403 to a direct fetch",
+  "localPermitRule": "Inspectional Services FAQ: residential windows require a permit; residential roofing and siding do not (commercial and industrial need permits for all three).",
+  "deckRule": "Town of Hudson Fire Department Inspectional Services deck handout (Rev. 6/18), for 1 and 2 family residential decks: piers are required to be 48 inches deep for frost protection and at least 8 inches round, possibly larger depending on deck size; decks near electric or gas service, an oil fill and vent or other utilities carry additional requirements outside the handout.",
+  "deckSource": "https://www.hudsonnh.gov/sites/default/files/fileattachments/inspectional_services/page/6211/fd-deckinformation.pdf (Rev. 6/18), search-engine copy read 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "which building code edition is in force; permit fees; whether exterior doors or painting need a permit; whether the 2018 deck handout is still current; historic district or wetland bylaw details; sewer or septic share of homes"
+ },
+ "reading": {
+  "checked": "2026-12-24",
+  "permitOffice": "Reading Building Department, Town Hall, 16 Lowell Street, Reading, MA 01867; permits coordinator phone 781-942-6620. The department page says a building permit must be picked up before an inspection is scheduled, and electrical and plumbing permits must be issued before their inspections are scheduled. The town directory lists the office as open Monday-Thursday, closed Friday (town hall hours differ; confirm before visiting).",
+  "permitSource": "https://www.readingma.gov/186/Building-Department ; https://readingma.gov/Directory.aspx?DID=18 (town site refused connection on 2026-12-24; read from the search-engine copy; a person should confirm with the department)",
+  "otherRule": "Reading Historical Commission administers a demolition delay bylaw; its Rules, Regulations and General Information document on the town site sets out the demolition delay hearing procedure. Three local historic districts under M.G.L. c.40C (Kemp Place, Summer Avenue, West Street) per MACRIS.",
+  "otherSource": "https://www.readingma.gov/DocumentCenter/View/2290/Rules-Regulations-and-General-Information-PDF and https://readingma.gov/620/Demolition (search-engine copies, 2026-12-24)",
+  "notConfirmed": "whether building permits can be filed online; fee amounts; length of the demolition delay on an official page; local wetlands bylaw; zoning setbacks; which streets are inside each local historic district"
+ },
+ "wakefield": {
+  "permitOffice": "Wakefield Inspectional Services & Zoning (office of the Inspector of Buildings), Town Hall, 1 Lafayette Street, Wakefield, MA 01880; phone 781-246-6388. The office enforces the state building code and the town zoning bylaw and issues permits for construction, alterations, repairs and demolition; building and electrical inspection calls have set time windows. The town posts monthly reports of permits issued.",
+  "permitSource": "https://www.wakefieldma.gov/273/Inspectional-Services-Zoning and https://www.wakefieldma.gov/375/Monthly-Building-Reports (search-engine copies; the town site returned 403 on 2026-12-24)",
+  "otherRule": "Demolition delay bylaw (adopted at the June 1, 1992 Annual Town Meeting as Chapter VII of the town bylaws): the Wakefield Historical Commission advises the Building Inspector on demolition permits for significant buildings. The zoning bylaw has the Building Inspector act on a permit application, granting it or disapproving it, within 30 days of receipt.",
+  "otherSource": "https://www.ecode360.com/12314527 and https://ecode360.com/12314519 (Wakefield code, search-engine copies, 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "whether permits are filed online (no portal name found); office hours; fee amounts; the length of the demolition delay and which buildings count as significant; local wetlands bylaw; zoning setbacks"
+ },
+ "stoughton": {
+  "permitOffice": "Stoughton Building Department, 10 Pearl Street, 2nd Floor, Stoughton, MA 02072; phone 781-344-6070. Public hours listed as Monday-Wednesday 8:30am-4:30pm, Thursday 8:30am-7pm, Friday 8:30am-noon. Applications are filed through the online permitting portal linked from the town site (paper submissions are accepted with an added administrative fee). All inspections (wiring, gas/plumbing, building) are scheduled by calling the department staff during business hours.",
+  "permitSource": "https://www.stoughton.org/163/Building-Department, https://www.stoughton.org/1765/Online-Permitting and https://www.stoughton.org/m/directory/department?did=8 (search-engine copies; the town site refused connection on 2026-12-24)",
+  "otherRule": "Work may not begin until the permit is issued and posted at the job site. Stoughton has a demolition delay bylaw under which the Historical Commission advises the building official on demolition permits for buildings the bylaw covers (delay length not confirmed).",
+  "otherSource": "https://www.stoughton.org/163/Building-Department (search copy, 2026-12-24); Stoughton general bylaws on ecode360 (search snippet only; page returned 403 on 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "name of the online portal on the town page; current fee amounts; length of the demolition delay and which buildings it covers; local wetlands bylaw; zoning setbacks; which streets have town sewer"
+ },
+ "nashua-nh": {
+  "permitOffice": "Nashua Department of Building Safety (Community Development Division), City Hall, 229 Main Street, 2nd floor, Nashua, NH 03060, phone (603) 589-3080, permit desk Monday-Friday 8am-4:30pm. Residential applications (the city's Building and Land Use Application, a PDF form) go in person at City Hall, by mail, or in the after-hours drop box at the Elm Street entrance to City Hall; the department asks for one paper plan set and one electronic set; fees are normally set by the square footage of the project; inspections are requested through the city's online Form Center. The city's 'When Do I Need a Permit?' page lists building an addition, building or altering a structure, and demolishing or moving a structure.",
+  "permitSource": "https://www.nashuanh.gov/275/Building-Safety-Department ; https://www.nashuanh.gov/278/Permits ; https://nashuanh.gov/280/When-Do-I-Need-a-Permit ; https://www.nashuanh.gov/279/FAQs ; https://www.nashuanh.gov/1365/Contractors-PagePermits ; https://nashuanh.gov/DocumentCenter/View/9364/Building-and-Landuse-Permit-Application , search-engine copy read 2026-12-24; the city site refused a direct connection",
+  "historicDistrictRule": "Nashua Historic District Commission (HDC): reviews and approves all building permit applications for properties in the Nashua Historic District; exterior changes that need a building permit go to the HDC and must conform to the Secretary of the Interior's Standards for Rehabilitation. Ordinary maintenance and repair, siding or painting that does not alter or destroy architectural features, same-plane re-roofing and storm windows or doors that keep existing elements need no review. HDC approval does not replace the building permit. Applications (written explanation of the change) go to the HDC office in the Community Development Division, 2nd floor of City Hall; questions to the Zoning Official, (603) 589-3090.",
+  "historicSource": "https://www.nashuanh.gov/603/Historic-District-Commission , search-engine copy read 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "which building code edition is in force; permit fees; boundaries of the Nashua Historic District; whether siding, a like-for-like window or door swap, or exterior painting needs a building permit in Nashua; whether email submission applies to residential permits (the city mentions it for commercial submittals); sewer or septic share of homes; any local wetland buffer rule"
  }
 }

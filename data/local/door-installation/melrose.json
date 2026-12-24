@@ -1,0 +1,50 @@
+{
+ "service": "door-installation",
+ "town": "melrose",
+ "meta": "Door installation in Melrose, MA: 49 inches of yearly precipitation, sill pans and thresholds, out-of-square Victorian openings, and the permit question.",
+ "answer": "A new entry or patio door in Melrose has to shed about 49 inches of rain and snowmelt a year at the one spot where water most wants into a wall: the sill. On older houses the opening is rarely square, so the frame, the pan underneath and the threshold height deserve more thought than the slab. Slab materials and locksets are compared on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Where the water goes under a door",
+   "paragraphs": [
+    "Climate normals for the middle of the city, averaged over 1991 to 2020, come to roughly 49 inches of yearly precipitation. A door facing the storms catches the most of it, and wind pushes it sideways beneath the threshold.",
+    "The cure lives below the door. A pan, bent from membrane or bought preformed and pitched outward, collects whatever slips past the threshold and returns it outdoors instead of into the subfloor. Side flashing overlaps the pan and head flashing overlaps the sides, so every seam sheds downhill. Ask how the pan will be built and whether the subfloor at the doorway will be opened up, because that wood tends to rot first.",
+    "A storm door or a small hood over the stoop takes weather off the entry. On a sunny south or west face, a full-glass storm can cook a painted slab behind it, so ask about a vented model."
+   ]
+  },
+  {
+   "heading": "Old openings and threshold height",
+   "paragraphs": [
+    "Front doors on houses from before the war often come with a transom, sidelights or a wide casing, and the framing around them has usually settled. A prehung unit needs a plumb, square rough opening; if the old one is out by half an inch, the installer has to shim, plane or reframe rather than force the jamb. Forcing it makes a door that binds in August and leaks in January.",
+    "Threshold height is a trade-off. A taller sill keeps water out, while a lower one is easier to step over and to roll a stroller or wheelchair across. Where the porch floor has sagged toward the house, the stoop may need adjusting before any threshold works well. Patio sliders bring the same issue at the back of the house, plus a long sill that must be fully supported along its length."
+   ]
+  },
+  {
+   "heading": "Permit, lead and the district",
+   "paragraphs": [
+    "State rules leave it to whoever holds the building official's job in each city to say if a like-for-like exterior door swap needs a permit. Settle that before ordering, and expect a permit when an opening is widened or a new one is cut. In a pre-1978 house, lead-safe practices kick in once the painted area disturbed passes the state's thresholds. Inside the local historic district, a visible front-door change can also need approval; the [Melrose city page](/service-areas/melrose) covers it."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors on a documented job",
+  "text": "Our closest documented doors are 6 miles north in Lynnfield, on a two-story addition and exterior remodel that also got a front porch, black windows and white siding. The doors there went into new or freshly wrapped walls; the photos say nothing about refitting a transom entry into an old, sagging frame."
+ },
+ "faqs": [
+  {
+   "q": "Which slab material suits an older Melrose house?",
+   "a": "Wood matches a period facade but needs refinishing on a schedule. Fiberglass shrugs off dents and swelling and takes a wood-look stain. Steel is strong and costs less, though it dents."
+  },
+  {
+   "q": "Can the old transom and sidelights stay?",
+   "a": "Often yes. A new slab or prehung door can be sized to the existing frame between them, provided that frame is sound."
+  },
+  {
+   "q": "Why does my current door stick only in summer?",
+   "a": "Wood swells with humidity, and a frame that is out of square leaves no room for it. Reframing the opening fixes the cause."
+  }
+ ],
+ "sources": "NOAA normals, PRISM grid, 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

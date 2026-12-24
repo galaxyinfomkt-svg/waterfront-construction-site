@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "everett",
+ "meta": "Kitchen remodeling in Everett, MA where 53% of homes predate 1940: what old walls hide, stacked kitchens in multi-family buildings, trades and permits.",
+ "answer": "A kitchen in Everett usually sits in a building that went up before 1940, often directly over or under a neighbor's kitchen. Waterfront Construction remodels these rooms, from new cabinets and counters to reworked layouts, and lines up the trades and permits each change calls for. How any kitchen project is planned is on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "How old the kitchens are",
+   "paragraphs": [
+    "In the Census, 53% of Everett homes were built before 1940. The 1940s add 6% and the 1950s 8%, so 67% predate 1960. Building since then has been light: between 4% and 9% per decade, and 1% so far in the 2020s.",
+    "Opening a wall in a room that old tells you a lot. Expect plaster on wood lath, framing in full-dimension lumber, and wiring that may be anything from original knob-and-tube to several generations of additions. Plumbing may still include galvanized steel or cast iron. None of this rules a project out, but each piece found has to be handled, so ask for an allowance in the estimate and a clear statement of what happens if a wall reveals a problem."
+   ]
+  },
+  {
+   "heading": "Kitchens on top of kitchens",
+   "paragraphs": [
+    "Two-families and triple-deckers were usually built with each floor's kitchen in the same spot, so the units share one waste line running down through the building and sometimes the vent and gas pipe too. That pins the sink. Sliding it to the opposite wall needs a new drain run with enough pitch, which can mean cutting into the downstairs neighbor's ceiling and planning around their schedule.",
+    "Plan the job around the floors below and above: water shut-offs that affect other units, dust control at shared stairs, and a schedule that keeps the work inside reasonable hours. Ask whether the building has a shared electric service that limits new circuits, and whether a gas range or a new hood vent will run through a wall that faces a neighbor's window."
+   ]
+  },
+  {
+   "heading": "Which trades and permits",
+   "paragraphs": [
+    "New cabinets, counters and finishes alone do not require a building permit. Taking out a wall, shifting a window or altering framing does. State rules put a relocated sink or gas pipe in the hands of a licensed plumber or gas fitter under their own permit, and any added circuit with a licensed electrician; the estimate should show each trade as its own line. Everett's permit office is described on our [Everett page](/service-areas/everett)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we completed",
+  "text": "Our photographed kitchen is in Mansfield, roughly 27 miles south: shaker-style cabinets in white, an island topped in dark veined stone that runs down both ends, a row of three glass pendants and gray backsplash tile. Use it to judge finish work; it was a single-family kitchen, so it shows no shared stack or downstairs neighbor."
+ },
+ "faqs": [
+  {
+   "q": "Can a closed kitchen be opened to the dining room?",
+   "a": "Often, but in an older building that wall may hold up the floors above; have it checked before the plan depends on removing it."
+  },
+  {
+   "q": "Do tenants downstairs have to be told?",
+   "a": "Yes, when their ceiling, water or gas is affected. Give dates in writing."
+  },
+  {
+   "q": "Is a gas range still allowed in a remodel?",
+   "a": "Yes, through a permit by a licensed gas fitter, with a hood vented to the outside."
+  }
+ ],
+ "sources": "ACS 5-year estimates through 2024 (B25034).",
+ "derived": {
+  "67": "53+6+8"
+ }
+}

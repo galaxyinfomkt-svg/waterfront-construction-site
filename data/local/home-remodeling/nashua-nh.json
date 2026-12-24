@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "nashua-nh",
+ "meta": "Nashua, NH remodels that move walls: 12,156 units in large buildings, two- to four-family houses, bearing walls and finished basements.",
+ "answer": "Layout changes and whole-house remodels in Nashua, NH, are work Waterfront Construction plans room by room. A large share of the city's homes are units inside apartment and condominium buildings or in two- to four-family houses, which changes what can be moved and who has to approve it. How a remodel runs from design to final inspection is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "According to the Census, 12,156 Nashua dwellings are in buildings with five units or more. A unit owner can generally choose cabinets, floors and paint, but bearing walls, rated separations between units, shared stacks and the building envelope are common elements governed by the condominium documents. A layout change that moves a kitchen or bath away from its stack, or cuts into a demising wall, needs the board's written approval and often an engineer's letter.",
+    "Floors in those buildings also carry sound rules. Swapping carpet for hard flooring may require an acoustic underlayment of a set rating; get the requirement before choosing a floor."
+   ]
+  },
+  {
+   "heading": "Two- to four-family houses",
+   "paragraphs": [
+    "Another 16% of the city's homes are in two- to four-unit buildings. Remodeling one apartment touches the others: a shared stair, a common basement with several meters, a fire separation between floors. Opening a ceiling between units should be followed by restoring it to its rated assembly, and new circuits should land on the right unit's panel.",
+    "Converting a two-family back to a single house, or adding a unit, is a zoning question before it is a construction one. Older multi-family houses also tend to have wiring and plumbing altered piecemeal by past owners, so open walls often reveal a mix of eras; the estimate should say how unexpected conditions behind the plaster are priced."
+   ]
+  },
+  {
+   "heading": "Walls, beams and basements",
+   "paragraphs": [
+    "Removing a wall starts with finding out what it carries. A wall under the middle of the ceiling joists, or one with a wall directly above it, is usually bearing; replacing it means a sized beam, posts down to a footing, and temporary shoring during the swap.",
+    "Finishing a basement in Nashua deals with water first: a dry floor and walls before framing, insulation that tolerates damp, and no wood touching concrete. Any sleeping room below grade also needs a window or door large enough to climb out of, as the residential code requires. Permits for each trade are filed with the city; see our [Nashua page](/service-areas/nashua-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I open the kitchen to the living room?",
+   "a": "If the wall is not bearing, yes, after checking what runs inside it. If it is bearing, a beam replaces it."
+  },
+  {
+   "q": "Does a condo remodel need a city permit?",
+   "a": "Structural, plumbing and electrical work does, in addition to the association's approval."
+  },
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "Often, if the work is phased by area and dust walls are kept up. Losing the only kitchen is the hardest part, so a temporary sink and counter elsewhere helps."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024)."
+}

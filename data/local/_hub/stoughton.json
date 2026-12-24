@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "stoughton",
+ "meta": "Stoughton, MA home projects: what Census and state records say about its 11,742 homes, the Pearl Street permit office and the town's listed old houses.",
+ "answer": "Stoughton sits in Norfolk County, roughly 31 miles southeast of our yard at 44 Bearfoot Road in Northborough. Waterfront Construction, run by owner Ernando Nunes since 2017, takes on siding, replacement windows, entry and patio doors, decks, painting inside and out, kitchens, baths, additions and layout changes here. Ask for an estimate and you get it on paper, line by line, at no charge.",
+ "sections": [
+  {
+   "heading": "What the housing record says",
+   "paragraphs": [
+    "The American Community Survey counts 11,742 homes in Stoughton and puts the median year built at 1969. The heaviest building decade was the 1970s, which produced a fifth of what stands today, followed by the 1960s at 16 percent. Only about one home in six, 17 percent, is older than 1940, and construction slowed sharply after 1990: the 1990s, 2000s and 2010s together account for less housing than the 1970s did on their own.",
+    "Put another way, 71 percent of the town was built before 1980. That single figure matters on almost every job, because it places most houses before the 1978 cutoff for lead paint, before modern air sealing, and in an era when wiring, drain lines and insulation were sized for a different way of living.",
+    "Owners live in 74 percent of the occupied homes, and the survey's median value is $523,800. Detached houses make up the largest share, with a sizable group of apartment buildings and two- to four-family houses alongside them. Each Stoughton service page picks up one thread of this record where it changes the work, so the siding page deals with wind, the window page with heating fuel, the deck page with frost, and so on."
+   ]
+  },
+  {
+   "heading": "Filing for a permit in Stoughton",
+   "paragraphs": [
+    "The Building Department is on the second floor at 10 Pearl Street, phone 781-344-6070. According to the town website, applications go in through an online permitting portal; paper filing is still accepted but carries an extra administrative charge. Inspections for building, wiring and gas or plumbing are booked by calling the department's office staff during business hours, and the town states that work may not start until the permit has been issued and posted at the site.",
+    "We read those pages as search-engine copies because the town server refused a direct connection on the day we checked, so confirm hours and fees by phone before a visit. As a rule of thumb under the state code: new siding, new windows, an attached deck, an addition or a moved wall call for a permit, and painting does not."
+   ]
+  },
+  {
+   "heading": "Old houses on the state list",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's MACRIS inventory holds 109 Stoughton entries. Eighteen carry dates before 1800, 59 date from the nineteenth century and 20 from the first half of the twentieth; the earliest is dated 1732. Federal and Colonial houses are the styles recorded most often, followed by Greek Revival, Queen Anne and Classical Revival.",
+    "MACRIS shows no local historic district and no National Register district for the town, so there is no district commission reviewing exterior changes. Stoughton does have a demolition delay bylaw, under which the Historical Commission advises the building official when certain older buildings are to be taken down. We could not read the full text, so for any project that removes part of an early house, ask the Building Department first whether the bylaw reaches it."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "The closest job in our gallery",
+  "text": "Our project gallery has nothing in Stoughton yet. The nearest documented job is a kitchen in Mansfield, about 9 miles southwest, photographed after completion: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. Those pictures show the finished room only, not the tear-out or what was behind the walls."
+ },
+ "faqs": [
+  {
+   "q": "Which towns around Stoughton do you also serve?",
+   "a": "Avon and Canton are about 3 miles off; Sharon and Randolph about 4; Brockton and Holbrook about 5; Norwood and Easton about 7."
+  },
+  {
+   "q": "How do I reach you about a Stoughton project?",
+   "a": "Call (508) 816-2726, Monday through Saturday from 7am to 6pm, or use the form on this page. The office is at 44 Bearfoot Road, Northborough, MA 01532."
+  },
+  {
+   "q": "Is your contractor registration public?",
+   "a": "Yes. The state's home improvement contractor lookup lists Waterfront Construction, Inc. under #196540, active through 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Town of Stoughton Building Department pages, search copies read 2026-12-24.",
+ "derived": {}
+}

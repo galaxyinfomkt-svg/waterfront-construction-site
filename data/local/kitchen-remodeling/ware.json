@@ -1,0 +1,43 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "ware",
+ "meta": "Kitchen remodeling in Ware, MA: homes from the 1940s to the 1970s, wiring and plumbing behind old walls, gas and propane, permits by trade.",
+ "answer": "In Ware the middle home was built around 1960, and that age decides what shows up when old kitchen cabinets come off the wall. We plan and build kitchens there from our Northborough office, about 31 miles east. Layouts, cabinet options and our process are on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening a mid-century kitchen",
+   "paragraphs": [
+    "The Census puts the typical Ware home's year built at 1960. Spread by decade, 5% of homes date from the 1940s, 8% from the 1950s, 10% from the 1960s and 11% from the 1970s, on top of the large pre-1940 stock. Kitchens from those decades were built for fewer appliances. A single circuit often feeds the counter outlets and the refrigerator, and two-prong ungrounded wiring or cloth-sheathed cable is still found behind plaster.",
+    "A modern layout needs separate circuits for the range, microwave, dishwasher and disposal, plus GFCI protection along the counters. That is an electrician's work under its own permit, and the panel may need room for it. Galvanized supply pipe and cast-iron waste lines of the same age are worth replacing while everything is open, because doing it later means pulling out new cabinets.",
+    "Ask that the estimate spell out the process for surprises behind the plaster: who decides, how a change is priced, and that it is written down first."
+   ]
+  },
+  {
+   "heading": "Fuel, ventilation and the right permits",
+   "paragraphs": [
+    "Only 293 Ware homes heat with piped utility gas, per the Census heating table, so many kitchens may have no gas line to tap. A propane range draws from a tank through a regulator set up by a licensed gas fitter. An induction range instead needs its own heavy circuit from the panel. Either way, the hood over the cooktop should exhaust outdoors rather than recirculate.",
+    "Swapping cabinets and counters is permit-free. Shifting a wall, a sink or a gas line is not, and each goes through its own trade. Ware lists its plumbing inspector under the Health Department rather than the building office; details are on the [Ware service-area page](/service-areas/ware)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One kitchen we finished",
+  "text": "Our kitchen case study is from Mansfield, about 55 miles east of Ware. The photos show white cabinets with shaker doors, an island in dark veined stone that runs down to the floor at one end, a row of three glass pendant lights and gray backsplash tile. You see the room complete; you do not see what the old walls held."
+ },
+ "faqs": [
+  {
+   "q": "If the layout stays put, can the old wiring stay too?",
+   "a": "Possibly, but new appliances usually want their own circuits. An electrician can tell whether the existing ones will carry them."
+  },
+  {
+   "q": "No gas on my street: propane or induction?",
+   "a": "Propane works with a tank and a licensed fitter; induction needs a dedicated heavy circuit. Compare the work each one adds."
+  },
+  {
+   "q": "Who inspects the plumbing in Ware?",
+   "a": "The town lists its plumbing inspector under the Health Department, so the plumber files there."
+  }
+ ],
+ "sources": "House age and fuel: U.S. Census five-year survey 2020-2024, B25034, B25035, B25040. Inspectors: Ware town site via a search copy, Dec. 24, 2026."
+}

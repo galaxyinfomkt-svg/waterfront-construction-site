@@ -1,0 +1,59 @@
+{
+ "service": "_hub",
+ "town": "wakefield",
+ "meta": "Wakefield, MA renovation work: 11,750 homes with a typical build year of 1956, permits at 1 Lafayette Street, and a 1992 demolition bylaw.",
+ "answer": "Waterfront Construction takes on siding, windows, doors, decks, painting, kitchens, baths, additions and remodels in Wakefield, a town 32 miles northeast of our Northborough office. Its 11,750 homes have a typical build year of 1956, and close to a third were standing before 1940. Knowing which of those eras a house belongs to is the first thing a fair quote has to settle.",
+ "sections": [
+  {
+   "heading": "A town that was mostly built before the interstate",
+   "paragraphs": [
+    "The Census American Community Survey for 2020 to 2024 counts 11,750 dwellings in Wakefield. Thirty-two percent predate 1940, so plaster walls, old wood clapboard and pre-war wiring are part of the picture on a large share of streets. A little over half the town is single-family housing, 6,327 detached houses plus 560 attached ones, and the rest is split between two- to four-unit buildings and 2,388 units in buildings of five or more.",
+    "Owners live in 71% of the occupied homes, and the median value of an owner-occupied house is $723,500. A house in that range is usually worth repairing carefully rather than covering up, so the estimate should separate what is sound from what is failing instead of pricing everything as new.",
+    "Each service page picks up the Wakefield fact that changes that job. Wind exposure is on [siding](/services/siding/wakefield), heating fuel on [windows](/services/window-replacement/wakefield), freezing nights and snow on [decks](/services/decks/wakefield), and the larger buildings on [home remodeling](/services/home-remodeling/wakefield)."
+   ]
+  },
+  {
+   "heading": "Permits go through Town Hall on Lafayette Street",
+   "paragraphs": [
+    "Building permits in Wakefield are issued by Inspectional Services and Zoning, the office of the Inspector of Buildings, at Town Hall, 1 Lafayette Street, Wakefield, MA 01880, phone 781-246-6388. That office enforces the state building code and the town zoning bylaw and signs off on construction, alterations, repairs and demolition. Calls to book building and electrical inspections are taken in set time windows, and the town posts a monthly report of the permits it has issued.",
+    "The zoning bylaw also sets a deadline for the Building Inspector to grant or refuse an application once it arrives, and it has a permanent file opened for each street address. Plumbing, gas and electrical permits are pulled separately by the licensed trades doing that work.",
+    "We could not open the town website directly on December 24, 2026; these details were read from the search-engine copy of the official pages. We found no name for an online filing portal, so call the office to ask how applications are submitted now."
+   ]
+  },
+  {
+   "heading": "Historic houses and the demolition bylaw",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory records 407 buildings and sites in Wakefield, the oldest dated 1644. Six National Register listings fall in town: the Common, the Church and Lafayette Streets district, Wakefield Park, Yale Avenue, the Wakefield Rattan Company and the Breakheart Reservation Parkways. None of them is a local historic district, so no district commission reviews siding, windows or paint.",
+    "Demolition is different. A bylaw adopted at the June 1, 1992 Town Meeting lets the Wakefield Historical Commission advise the Building Inspector on demolition permits for significant buildings, and that can delay a teardown. Removing a rear ell or a porch to make room for an addition may count, so raise it with the office before the plans are drawn. We could not confirm the length of the delay or how a building is judged significant."
+   ]
+  },
+  {
+   "heading": "Utilities, ground and the towns next door",
+   "paragraphs": [
+    "Electricity in Wakefield comes from the town-owned Wakefield Municipal Light Department, and gas from that department or National Grid. A heat pump, a car charger or a bigger panel in an addition therefore means a call to the light department about the service size before the electrician orders parts.",
+    "The town centre is 102 feet above sea level and about 9 miles inland. We also work in the surrounding towns: [Reading](/service-areas/reading) and [Stoneham](/service-areas/stoneham) are about 2 miles off, [Lynnfield](/service-areas/lynnfield) and [Melrose](/service-areas/melrose) about 3, [Saugus](/service-areas/saugus) and [Woburn](/service-areas/woburn) about 4, and [North Reading](/service-areas/north-reading) and [Winchester](/service-areas/winchester) about 5."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "The nearest project on record",
+  "text": "No Wakefield job is on our projects page yet. The closest is in Lynnfield, about 3 miles northeast: a two-story addition wrapped in ZIP System sheathing, black windows with three arched tops, a new front porch and white siding, plus new windows on the existing second floor. It documents exterior work on a wood-frame house. It says nothing about kitchens, baths or a building with several units."
+ },
+ "faqs": [
+  {
+   "q": "Who issues building permits in Wakefield?",
+   "a": "The Inspector of Buildings, through Inspectional Services and Zoning at Town Hall, 1 Lafayette Street. The office phone is 781-246-6388; ask there how applications are filed and when inspection calls are taken."
+  },
+  {
+   "q": "Is my house inside a historic district that reviews exterior changes?",
+   "a": "Wakefield has National Register districts but no local historic district, so no commission approves siding, window or paint choices. The 1992 demolition bylaw is the step to watch if any part of an old building is coming down."
+  },
+  {
+   "q": "Our project needs more electrical capacity. Who do we call?",
+   "a": "The Wakefield Municipal Light Department supplies power in town. Your electrician files the wiring permit, but a larger service or a new meter is arranged with the light department, so contact it early."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; MassGIS utility layers; Wakefield Inspectional Services and ecode360 bylaw pages (search copies), 2026-12-24.",
+ "derived": {}
+}

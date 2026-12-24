@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "attleboro",
+ "meta": "Bathroom remodeling in Attleboro, MA: stacked baths in two- to four-family buildings, small mid-century bathrooms, waterproofing and fans vented outdoors.",
+ "answer": "Bathrooms in Attleboro range from cramped tiled rooms in mid-century houses to baths stacked floor over floor in two- and three-family buildings. Waterfront Construction rebuilds both kinds. Fixtures, tile and glass in general are on the [bathroom remodeling page](/services/bathroom-remodeling); this page is about water, air and room size.",
+ "sections": [
+  {
+   "heading": "Stacked baths in shared buildings",
+   "paragraphs": [
+    "One Attleboro home in five, 20%, sits in a building holding between two and four households. Their baths often line up vertically and share one waste stack, sometimes one vent too. Water escaping an upstairs shower turns up as a stain in the unit beneath, and rerouting a drain on one level can disturb the apartment under it.",
+    "Before any tile is set, find out how the shower pan and walls will be made watertight, with a traditional liner under a mortar bed or a sheet membrane adhered beneath the tile, and whether the pan gets a flood test. In a condominium the association may own the stack and set shut-off and work-hour rules, while the master deed settles who pays for what."
+   ]
+  },
+  {
+   "heading": "Small rooms from the 1950s and 1960s",
+   "paragraphs": [
+    "Houses built in the 1950s and 1960s make up 9% and 11% of the city's homes. Their baths are tight, often a five-foot tub wedged between two walls, with tile floated on a thick mortar bed that is heavy to break out and may cover cast-iron waste lines and galvanized supply.",
+    "Swapping that tub for a stall shower means the drain normally has to shift to the shower's center or end, plumbing work that a plumber files for under a state license. A curbless entry needs the floor dropped or the subfloor reframed to slope, a structural question in an old joist bay."
+   ]
+  },
+  {
+   "heading": "Air and electrical",
+   "paragraphs": [
+    "Moisture is the slow enemy of a bath. The fan should discharge outside the building through a wall or roof cap; one dumping into the attic rots the roof sheathing over time. Size it for the room and control it with a timer or humidity sensor so it runs long enough. Outlets in the room all need ground-fault protection. The [Attleboro page](/service-areas/attleboro) notes how permits are handled in the city."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom gallery",
+  "text": "The gallery gathers showers from more than one Massachusetts job, frameless glass among them, without naming the towns, so it is not offered as proof of work in Attleboro."
+ },
+ "faqs": [
+  {
+   "q": "Can a stall shower use the old tub drain?",
+   "a": "Sometimes, if the shower base is made with its outlet where the tub's was. Otherwise the floor is opened and the drain moved by a plumber under permit."
+  },
+  {
+   "q": "Membrane or liner?",
+   "a": "Both work when built right. A sheet membrane stops water just under the tile so the mortar stays dry; a liner lets the bed soak and depends on weep holes to drain it."
+  },
+  {
+   "q": "Is a permit needed just to replace tile?",
+   "a": "New tile on its own involves no building permit. Moving fixtures or walls changes that."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25024); MA plumbing and electrical permit rules.",
+ "derived": {}
+}

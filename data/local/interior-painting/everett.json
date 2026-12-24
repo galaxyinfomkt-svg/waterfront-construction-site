@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "everett",
+ "meta": "Interior painting in Everett, MA: cracked plaster, lead-safe prep in rooms built before 1978, working around tenants and painting units on turnover.",
+ "answer": "Inside an Everett home, a paint job usually begins with cracked plaster and old trim, and in most buildings with the lead-safe rules. Waterfront Construction paints rooms, stairwells and trim for owners who live in the unit and for landlords between tenants. Coatings and the standard sequence are explained on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rooms older than the lead cutoff",
+   "paragraphs": [
+    "Census figures put 77% of Everett's homes before 1980, and the bulk of that share before 1940. Massachusetts draws its line at 1978: in an older home, paid work that disturbs over 6 square feet of painted surface in any one room is lead-regulated. Scraping a sash, sanding a door that sticks or chipping around a radiator crosses it quickly.",
+    "In practice that brings plastic over floors and furniture, zip doors at openings, misting and hand scraping in place of power sanding, and a HEPA vacuum plus wet wipe at day's end. Windows, doors and stair parts carry the most coats and see the most rubbing, so ask how each will be handled and whether the crew will leave a written record of the work for the owner's files."
+   ]
+  },
+  {
+   "heading": "Plaster, stairwells and trim",
+   "paragraphs": [
+    "Plaster on wood lath tends to crack in straight runs along the lath and at room corners, and ceilings sag where the keys have let go. Good prep opens each crack, bridges it with mesh tape, fills with a setting-type compound and sands it flat. Where a ceiling has pulled away, plaster buttons screwed into the joists draw it back before any filling starts.",
+    "Common stairwells in two-families and triple-deckers take hard wear: hand marks, scuffed stringers and railings that have been painted many times. A scrubbable finish on walls and a hard enamel on rails and treads last longer there. Old trim with alligatored or crazed paint has to be scraped back to a sound layer and primed with a bonding primer, or new paint will lift with the old. Ask the estimate to separate the repair work from the painting itself so the two can be compared."
+   ]
+  },
+  {
+   "heading": "Painting around tenants",
+   "paragraphs": [
+    "Most Everett homes are rented, so a good deal of indoor painting is a turnover job with a move-in date fixed in advance. An empty unit is the moment for plaster repair and lead-safe prep, since the dust and the containment do not have to work around anyone. In a unit with people living in it, doing a room or two per day keeps the kitchen and at least one bedroom in use. Painting carries no building permit requirement; other local notes are on our [Everett page](/service-areas/everett)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should every room be repainted between tenants?",
+   "a": "Not always. Start with damaged and worn rooms, then decide whether the rest need a full coat or touch-up."
+  },
+  {
+   "q": "Does low-odor paint matter if people are home?",
+   "a": "It helps. Lower-solvent paints cut the smell that lingers in a small apartment with closed windows in winter."
+  },
+  {
+   "q": "Can cast iron radiators be painted?",
+   "a": "Yes, once the heat is off and they are cool, using a paint made for hot metal."
+  }
+ ],
+ "sources": "ACS 5-year estimates through 2024 (B25034, B25003); 454 CMR 22.00.",
+ "derived": {}
+}

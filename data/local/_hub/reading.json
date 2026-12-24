@@ -1,0 +1,60 @@
+{
+ "service": "_hub",
+ "town": "reading",
+ "meta": "Home projects in Reading, MA: 9,951 homes, three local historic districts, the Lowell Street permit office, demolition review. Free written estimate.",
+ "answer": "Waterfront Construction handles siding, windows, doors, decks, painting, kitchens, baths, additions and layout remodels in Reading, about 31 miles northeast of our Northborough office. Half of the town's housing was standing by 1960, so the first site visit is about how the house was put together and which town office or commission the job will pass through.",
+ "sections": [
+  {
+   "heading": "Mostly detached houses, mostly owned, mostly old",
+   "paragraphs": [
+    "The Census American Community Survey puts Reading at 9,951 housing units. Of those, 7,085 are detached single-family houses, 71% of the total, and owners live in 82% of the occupied homes. The median owner-occupied value is $809,000.",
+    "Age is the bigger story. The typical home dates from 1960. About 27% of the stock predates 1940, 51% predates 1960 and 75% predates 1980. Construction then slowed sharply: only 4% of today's homes came from the 1980s, before a second wave added 10% in the 2010s. A street can therefore pair a plaster-walled house from between the wars with a builder colonial finished a few years ago, and the two need different questions at the estimate: knob-and-tube or modern wiring, lath or drywall, lead paint or none.",
+    "Our service pages for this town take that mix one trade at a time. Wind on cladding is covered under [siding in Reading](/services/siding/reading), oil versus gas heat under [window replacement](/services/window-replacement/reading), and apartment and condominium buildings under [home remodeling](/services/home-remodeling/reading)."
+   ]
+  },
+  {
+   "heading": "The building office on Lowell Street",
+   "paragraphs": [
+    "Reading's Building Department is at Town Hall, 16 Lowell Street, Reading, MA 01867; the permits coordinator answers at 781-942-6620. The department's own page says a building permit has to be picked up before any inspection can be booked, and electrical and plumbing permits must be issued before their inspections are scheduled. The town directory lists the office as open Monday through Thursday and closed Friday.",
+    "We could not load the town website on December 24, 2026 (it refused the connection), so those details come from the search-engine copy of the official pages. A call before filing is the safe step, and we did not confirm whether applications can be submitted online.",
+    "The town adopted the state's stretch energy code on January 1, 2021. It matters most for new floor area, and the [home additions page](/services/home-additions/reading) explains what it adds to the drawings."
+   ]
+  },
+  {
+   "heading": "Historic districts and the demolition bylaw",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 419 buildings and sites in Reading. The oldest carries a date of 1694, and 41 of the entries are older than 1800.",
+    "Three of the town's areas are local historic districts under Chapter 40C: Kemp Place, the Summer Avenue district and the West Street district. Inside them, exterior changes visible from a public way go to the district commission before work begins. The Reading Common and Woburn Street districts are on the National Register, which records a place without adding a separate approval step.",
+    "Reading's Historical Commission also runs a demolition delay bylaw, and its posted rules describe the hearing process. When a plan removes a building or a large part of one, ask the Building Department early whether the commission has to see it."
+   ]
+  },
+  {
+   "heading": "Utilities and the towns next door",
+   "paragraphs": [
+    "Electricity comes from the Reading Municipal Light Department rather than a private utility, and gas service comes from National Grid. Both matter when a remodel adds circuits, moves a meter or converts a heating system.",
+    "Nearby we also work in [Wakefield](/service-areas/wakefield), about 2 miles southeast; [Lynnfield](/service-areas/lynnfield) and [Stoneham](/service-areas/stoneham), about 3; [North Reading](/service-areas/north-reading), [Wilmington](/service-areas/wilmington) and [Woburn](/service-areas/woburn), about 4; and [Melrose](/service-areas/melrose) and [Burlington](/service-areas/burlington), about 5."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "The nearest job we have documented",
+  "text": "No Reading project is on our projects page yet. The closest is roughly 3 miles east in Lynnfield: a two-story addition sheathed in ZIP System panels, a second floor rewrapped and fitted with new black windows (three of them arched at the top), a new front porch and white siding. It shows exterior and structural work on a wood-frame house; it shows no kitchen, bath or painting."
+ },
+ "faqs": [
+  {
+   "q": "Is my house inside one of Reading's local historic districts?",
+   "a": "The state inventory names Kemp Place, Summer Avenue and West Street as local districts, but it does not give us street-by-street boundaries. The Historical Commission or the Building Department can confirm a specific address before you plan exterior work."
+  },
+  {
+   "q": "Which stretch code applies to a project here?",
+   "a": "Reading has been on the Massachusetts stretch energy code since January 1, 2021. It changes insulation and air-sealing requirements for additions and other new construction more than it changes a kitchen or bath."
+  },
+  {
+   "q": "How can I confirm who I am hiring?",
+   "a": "Look up Home Improvement Contractor registration #196540 on the state's contractor search. It belongs to Waterfront Construction and is active through 2028."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25003, B25035, B25034); MHC MACRIS via MassGIS; MassGIS utility layers; Mass. DOER; Reading Building Dept. pages (search copy), 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "reading",
+ "meta": "Kitchen remodeling in Reading, MA: postwar kitchens, what the walls hold, which trade pulls which permit, gas lines. Free written estimate.",
+ "answer": "In Reading, roughly one home in four was built during the 1940s or 1950s, and the kitchens in those houses tend to be closed rooms wired and plumbed for far fewer appliances. Waterfront Construction plans a kitchen remodel there by first finding out what is inside the walls.",
+ "sections": [
+  {
+   "heading": "Kitchens from the postwar decades",
+   "paragraphs": [
+    "Census estimates date 9% of Reading's homes to the 1940s and 15% to the 1950s. Kitchens of that period were typically built for a range, a sink under the window and a refrigerator in a corner. Turning one into a room with an island and counter seating usually means taking out a wall into the dining room or a hallway.",
+    "Before anything is drawn, find out whether that wall carries load. In a two-story house it may support the joists of the floor above; in a single-story ranch or a cape, it can be holding up rafters. Opening it calls for a beam engineered for the opening, posts that carry down to a footing, and a building permit. A dropped beam is simpler; a flush beam hidden in the ceiling costs more and leaves an uninterrupted ceiling."
+   ]
+  },
+  {
+   "heading": "What sits behind the plaster",
+   "paragraphs": [
+    "Opening the walls of an older kitchen may expose cloth-jacketed cable, ungrounded circuits that also feed other rooms, galvanized water lines and heavy iron waste pipe. Age alone is no reason to rip them out, but counters, dishwasher, disposal and microwave each expect their own circuit, and newer appliances want steady water pressure.",
+    "The estimate should say what is included once the walls are open and how surprises are priced. Plaster also hides lead paint in houses from before 1978, so demolition in those rooms follows lead-safe practice."
+   ]
+  },
+  {
+   "heading": "Who pulls which permit",
+   "paragraphs": [
+    "Cabinets, counters, backsplash and floors can be replaced in Massachusetts with no building permit at all. Structural changes need one. A relocated sink or gas line means a permit taken out by a licensed plumber or gas fitter, and added circuits need a licensed electrician's. National Grid supplies gas in town, so turning an electric range into a gas one starts with checking that service reaches the house.",
+    "Layouts and finishes are covered on our [kitchen remodeling page](/services/kitchen-remodeling), and the town's building office is listed on our [Reading page](/service-areas/reading)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos",
+  "text": "The one kitchen we have published is in Mansfield, roughly 35 miles to the south: shaker doors painted white, an island topped in a dark veined stone that drops to the floor at the end, a row of three glass pendants and gray backsplash tile. Those are photos of the completed room, with nothing of the opened walls or the systems behind them."
+ },
+ "faqs": [
+  {
+   "q": "Is it possible to update without moving anything?",
+   "a": "Yes. Leaving the sink, range and refrigerator where they are keeps the trade permits to a minimum and is the least disruptive way to get new cabinets and counters."
+  },
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look at what sits above it and which way the joists run, ideally from the basement and the attic. A contractor or engineer should confirm before any wall comes out."
+  },
+  {
+   "q": "Should I switch to an induction range?",
+   "a": "It removes the gas line and adds a dedicated high-amperage circuit. If the panel has room, it is often simpler than extending gas to a new island."
+  }
+ ],
+ "sources": "Year built: Census ACS 2020-24, B25034. Gas utility: MassGIS. Permit rules: 780 CMR and state trade licensing.",
+ "derived": {}
+}

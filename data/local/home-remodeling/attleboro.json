@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "attleboro",
+ "meta": "Home remodeling in Attleboro, MA: opening walls in older houses, load paths, basement bedrooms with egress, and condo units in larger buildings.",
+ "answer": "Waterfront Construction takes on layout changes in Attleboro homes, from opening a kitchen to the living room to finishing a basement or reworking a condominium unit. What a full remodel involves is on our [home remodeling page](/services/home-remodeling); here are the structural and building-type questions the city raises.",
+ "sections": [
+  {
+   "heading": "Taking out a wall",
+   "paragraphs": [
+    "The first question with any wall is whether it carries load. In a house framed before 1940, joists may bear on interior walls in ways that do not follow modern spans, and the center wall of a 1960s or 1970s ranch typically supports the ceiling joists and sometimes the roof. A beam that replaces a bearing wall needs posts that carry the load all the way to footings below the floor.",
+    "Plumbing vents, ducts and wiring often run inside the wall that is coming out, and the estimate should say where they will be rerouted. Layout changes need a building permit, and moved plumbing, gas or wiring is permitted separately by the licensed trades."
+   ]
+  },
+  {
+   "heading": "Basements",
+   "paragraphs": [
+    "Finishing a basement starts with water: grading outside, gutters and downspouts, and whether the floor has stayed dry through a wet spring. A room meant for sleeping must have an emergency escape opening that meets IRC R310, usually a large egress window with a well dug outside it. Foundation walls should be insulated with materials that tolerate damp, and the panel, cleanouts and shut-off valves left reachable.",
+    "Headroom is the other limit. Ducts and beams under the first floor often hang lower than a finished ceiling can, and moving a main trunk line is a heating job in its own right. An oil tank or boiler in the same space needs clearances and combustion air that a new wall cannot cut off. Measure all of that before the room is drawn, so the plan fits the basement you have."
+   ]
+  },
+  {
+   "heading": "Units in larger buildings",
+   "paragraphs": [
+    "Attleboro has 2,953 homes in buildings of five or more units. Remodeling one of those condominiums usually means the association's approval, set working hours, protection for halls and elevators, and limits on what can change. Bearing walls, fire separations between units and shared plumbing stacks are generally off limits without engineering and the board's consent.",
+    "Read the master deed and the rules first, then bring the questions to the estimate. The [Attleboro page](/service-areas/attleboro) has the city overview."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a remodel be done in phases?",
+   "a": "Yes, though rough work such as framing, wiring and plumbing goes better all at once while walls are open. Finishes can follow room by room."
+  },
+  {
+   "q": "Who sizes the beam when a bearing wall comes out?",
+   "a": "An engineer, or the manufacturer's tables for an engineered beam, and the calculation normally goes in the permit file. Ask who is doing it."
+  },
+  {
+   "q": "Can a basement bedroom use an existing small window?",
+   "a": "Not if it is too small or too high to climb through. Meeting the escape rule often means cutting the foundation for a larger opening."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25024); IRC R310; MA permit rules.",
+ "derived": {}
+}

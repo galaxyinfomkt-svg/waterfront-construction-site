@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "wakefield",
+ "meta": "Replacement windows in Wakefield, MA: glass picked for gas, oil or electric heat, insert versus full-frame on sash-weight openings, and the lead rule.",
+ "answer": "Window replacement in Wakefield starts with the fuel bill: 48% of occupied homes heat with utility gas and 33% burn oil, according to the Census. The glass package, the frame type and how the old opening is handled should follow from that, and from how old the frame is. Frame materials and glass packages are compared under [window replacement](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "How the house is heated changes the glass",
+   "paragraphs": [
+    "Of Wakefield's 11,270 occupied homes, 5,462 use utility gas, 3,752 use fuel oil and 1,681 heat with electricity. Oil is delivered and paid for by the gallon, so in those 3,752 houses heat leaking past a loose sash turns straight into extra tank fills. Electric heat, from baseboard to a newer heat pump, is billed by the Wakefield Municipal Light Department, which makes a drafty bedroom easy to spot on the monthly statement.",
+    "For any of these, compare quotes by the numbers on the NFRC label: the U-factor, where lower means less heat lost through the unit, and the solar heat gain coefficient. A low-e coating and argon fill are the usual starting point. Triple glazing adds weight and cost and is worth pricing on the north and windward walls of an oil- or electric-heated house, less so on a sunny south side.",
+    "Glass is only part of it. Air leaking around the frame often matters more than the glass itself, so the quote should say how the gap between the new unit and the rough opening gets sealed: low-expansion foam, backer rod and caulk, or tape."
+   ]
+  },
+  {
+   "heading": "Insert or full-frame in an old opening",
+   "paragraphs": [
+    "Seventy-one percent of Wakefield's homes went up before 1980, and the older ones still have wood double-hung sash that slide on cords and iron weights hidden in pockets beside the frame. Those pockets are hollow and uninsulated. An insert unit slips inside the existing frame, keeps the interior casing and plaster intact, and is the quicker job, but it gives up some glass area and leaves the empty pockets behind.",
+    "Full-frame replacement removes everything down to the rough opening. It lets the installer fill the weight pockets with insulation, replace a rotted sill and flash the opening into the weather barrier. Pick it when the sill is soft, when the siding is coming off anyway, or when the frame is out of square. Insert units suit sound frames in rooms where the trim is worth saving."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "In a house built before 1978, swapping a window is covered by the state lead-safe rules every time, regardless of size, because sliding sash grinds old paint into dust. The crew should contain the work area, mist and bag debris, and clean with a HEPA vacuum. Massachusetts also asks for a building permit before replacement windows go in; the Wakefield office that issues it is named on [the town overview](/service-areas/wakefield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows on a nearby job",
+  "text": "About 3 miles northeast in Lynnfield, we set black units, three of them with arched heads, into a new wing, and replaced the windows across the wrapped second story of the original house. Every opening in those photos was freshly framed or stripped and wrapped. None of them is an insert going into an old weighted sash frame."
+ },
+ "faqs": [
+  {
+   "q": "Is vinyl or fiberglass the better frame?",
+   "a": "Vinyl costs less and is fine on most walls. Fiberglass moves less with temperature and takes dark paint colors without warping, which helps on a sunny wall or a large unit."
+  },
+  {
+   "q": "Can we replace a few windows now and the rest later?",
+   "a": "Yes. Start with the rooms that are coldest or where the sash no longer stays up, and keep the brand and model on record so the later units match."
+  },
+  {
+   "q": "Do storm windows over old sash make sense instead?",
+   "a": "For a house with good original sash they can, and they keep the old glass. They will not stop the air leaking through the weight pockets, though."
+  }
+ ],
+ "sources": "US Census 5-year survey 2020-24: heating fuel B25040, year built B25034. Utility: MassGIS. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

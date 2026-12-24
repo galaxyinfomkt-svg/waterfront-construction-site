@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "attleboro",
+ "meta": "Exterior painting in Attleboro, MA: Queen Anne and Italianate trim, scraping and lead-safe prep on older wood, and no local district color review.",
+ "answer": "On an Attleboro Victorian the clapboard is the easy part; brackets, spindles and cornices decide how long a paint job lasts. Waterfront Construction scrapes, primes and repaints wood exteriors in the city, and our [exterior painting page](/services/exterior-painting) lays out the general process. Below is what local architecture and rules add.",
+ "sections": [
+  {
+   "heading": "Victorian trim in the state inventory",
+   "paragraphs": [
+    "Queen Anne leads the styles that MACRIS records for Attleboro, with 124 buildings. Colonial Revival accounts for 86, Italianate 51, Victorian Eclectic 47, Greek Revival 44 and Federal 19.",
+    "Those styles bring eave brackets, lathe-made porch columns, spindle friezes, patterned shingle in the gables and cornices built up from several boards. Every such piece has far more edge and seam than a plain wall, and seams are where a film cracks first. A useful estimate prices body, trim and ornament on separate lines, since the hours pile up on the ornament."
+   ]
+  },
+  {
+   "heading": "Preparation and lead",
+   "paragraphs": [
+    "A coating lasts only as long as whatever it is stuck to. Flaking film gets scraped and feathered to a tight edge, exposed wood is primed the same day, gaps are caulked, and punky trim is either swapped or hardened with epoxy before topcoats go on. Once over 20 square feet of old exterior paint will be disturbed on a pre-1978 house, Massachusetts lead-safe practice takes over: poly sheeting on the ground, no torch or dry power sanding, and debris collected daily.",
+    "Have each of those steps written into the bid, along with the number of topcoats and the primer chosen for bare wood and for old oil paint. A quote that names only gallons says little about the scraping."
+   ]
+  },
+  {
+   "heading": "Color is the owner's call",
+   "paragraphs": [
+    "Four city sites hold National Register listings, among them two mills and the Attleboro Jewelry Industry Historic District, yet no local historic district appears on the inventory, and only such a district can rule on paint colors. The choice stays with the owner. Someone after a period palette can pull the house's own inventory form, which gives its recorded style and date. The state code asks for no building permit to paint; more on the listed buildings is on the [Attleboro page](/service-areas/attleboro)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Why does paint peel on one side of my house only?",
+   "a": "Usually moisture from behind: a bath or kitchen without a working fan, a leaking gutter, or a wall with no vapor control. Repainting without fixing the source buys a season or two."
+  },
+  {
+   "q": "How late in the year can the outside be painted?",
+   "a": "Until nights stay above the minimum printed on the can and the wood dries by mid-morning. Heavy autumn dew on north walls is what usually ends the season."
+  },
+  {
+   "q": "Should trim be stripped to bare wood?",
+   "a": "Only where the paint has failed down to the wood or the layers are too thick to hold detail. Sound old paint makes a good base once it is cleaned and scuffed."
+  }
+ ],
+ "sources": "MACRIS inventory (MassGIS layer); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

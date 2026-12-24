@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "attleboro",
+ "meta": "Home additions in Attleboro, MA: zoning setbacks, sewer or septic, the by-right accessory apartment rule since 2025, and matching an older house.",
+ "answer": "Attleboro has seen little new building since 2010, so extra room usually comes from enlarging the house already on the lot. Waterfront Construction builds those enlargements, from one room or a porch to a second floor or an in-law apartment. Our general approach is on the [home additions page](/services/home-additions); here is what zoning, utilities and an older house change.",
+ "sections": [
+  {
+   "heading": "Adding on instead of moving",
+   "paragraphs": [
+    "The Census dates 9% of the city's homes to the 2000s, 5% to the 2010s and 1% to the years since 2020. With the median home value estimated at $448,100, it pays to weigh what an addition costs against what bigger houses on nearby streets sell for before committing.",
+    "The lot comes first. Zoning fixes how near the new wall may come to each boundary, what share of the parcel buildings may cover and the height allowed. A surveyor's plot plan answers those questions before any design fee is spent."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and bedrooms",
+   "paragraphs": [
+    "Check whether the house drains to city sewer or to a private septic system before anything is drawn. Septic capacity is figured from the number of bedrooms, so adding one puts the plan in front of the health officials under Title 5, and a system too small for the larger house may need replacing before the permit is granted. A den or office with a closet can be counted as a bedroom, which makes the labels on the plan matter."
+   ]
+  },
+  {
+   "heading": "In-law apartments and joining old to new",
+   "paragraphs": [
+    "Since February 2, 2025, state law allows a single in-law unit on any lot zoned for one family, by right. Its size tops out at 900 sq ft, or at half the main home's floor area when that figure is lower. City zoning still controls details such as setbacks and site layout.",
+    "Tying new framing to old is where additions go wrong. Floor levels seldom match, older lumber is often full-dimension, and a roof slope, overhang or siding exposure that differs from the original marks the addition from the street. Ask to see how the two roofs meet and how the new foundation joins the old one. The [Attleboro page](/service-areas/attleboro) has more on the city's housing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the foundation up",
+  "text": "In Needham, 24 miles north, we added a roofed porch across the front of a colonial. The photos run from the digging beside the house and the new poured foundation to the posts and rafters standing against wrapped walls."
+ },
+ "faqs": [
+  {
+   "q": "Can the addition sit on a slab?",
+   "a": "A slab or crawlspace can carry a one-story room as long as its footings reach below frost. A full basement under the addition costs more but adds storage and space for utilities."
+  },
+  {
+   "q": "Can an accessory apartment be rented?",
+   "a": "Rental and occupancy terms come from state law and the city's zoning. Read both before designing the unit for a tenant."
+  },
+  {
+   "q": "Will my furnace or boiler heat the new room?",
+   "a": "Only if the equipment has capacity to spare and the ducts or pipes can reach. If not, a separate mini-split for the addition avoids oversizing the old system."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034); 310 CMR 15.000; MA accessory dwelling unit law.",
+ "derived": {}
+}

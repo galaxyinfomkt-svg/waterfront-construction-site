@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "everett",
+ "meta": "Replacement windows in Everett, MA: inserts vs full-frame in pre-war openings, glass chosen for gas or electric heat, lead-safe work. Free estimate.",
+ "answer": "Replacing windows in an Everett building is mostly a question of what the old frames can still carry and how the home is heated. Waterfront Construction measures each opening, then recommends an insert or a full-frame unit and a glass package for that heating system. The product types themselves are explained on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "How Everett homes are heated",
+   "paragraphs": [
+    "The Census counts 17,466 occupied homes in Everett. Utility gas heats 11,633 of them, 67%. Electricity heats 3,154, or 18%, and fuel oil 2,098, or 12%. Bottled gas covers another 500. Those numbers point the glass decision in two directions.",
+    "In a gas-heated unit the payback from better glass is real but modest, and comfort near the glass is often the bigger gain: a low-emissivity coating and an insulated spacer keep the room-side pane warmer, which cuts the cold draft people feel along a window wall in January. In the units heated by electric baseboard, each degree lost through a leaky sash is paid for at electric rates, so a lower U-factor carries more weight and air sealing around the frame matters as much as the glass. Oil-heated buildings sit between the two. Ask the estimate to state the U-factor of the unit offered, rather than only a product line."
+   ]
+  },
+  {
+   "heading": "Pre-war openings: insert or full frame",
+   "paragraphs": [
+    "A pre-war Everett frame was typically built for double-hung wood sash hung on ropes and weights. An insert window sits inside the old frame and keeps the interior trim. It is quicker and disturbs less plaster, but it only works if the jambs and sill are sound and roughly square, and the empty weight pockets behind them should be insulated first, not left as a chimney for cold air.",
+    "A full-frame replacement takes the opening back to the rough framing. It costs more and means new interior and exterior trim, yet it is the right call when the sill is rotted, the frame is badly out of square or the building is being re-sided at the same time, because the new unit can then be flashed into a fresh weather barrier. On a three-story building, check how upper windows will be reached and whether the units chosen tilt in for cleaning from inside."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "For a home built before 1978, Massachusetts treats every window replacement as lead-regulated work, regardless of size. That means containment, cleanup and the paperwork that goes with it, and in a rented unit the tenants are told in advance. A building permit is also required for replacement windows; where Everett takes applications is on our [Everett page](/service-areas/everett).",
+    "Egress is the last check. A bedroom window that was big enough to climb through has to stay that way, so ask whether the replacement's clear opening is at least as large as the old one."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "Our window photos come from Lynnfield, about 9 miles north: black units, three of them with arched tops, set in a new addition and in the rewrapped upper floor of the original house. They show new and full-frame openings flashed into fresh wrap; there are no inserts in old sash frames among them."
+ },
+ "faqs": [
+  {
+   "q": "Should one unit in a two-family get windows before the other?",
+   "a": "It can, but buying the same product and color for both at once keeps the outside of the building consistent."
+  },
+  {
+   "q": "Are triple-pane windows worth it here?",
+   "a": "They make most sense where heat is electric or rooms run cold; in a gas-heated unit a good double-pane low-E unit is often enough."
+  },
+  {
+   "q": "Can the original wood sash be kept instead?",
+   "a": "Yes, if it is repairable. Restoring sash with storms is a real option on a house worth preserving, and it is still lead work."
+  }
+ ],
+ "sources": "ACS 5-year estimates through 2024 (B25040); 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "hudson-nh",
+ "meta": "Home remodeling in Hudson, NH: opening walls, finishing basements and reworking apartments in a town with 823 homes in buildings of five or more units.",
+ "answer": "Waterfront Construction takes on layout changes in Hudson, NH: walls taken out, basements finished, and apartments reworked inside multi-unit buildings. Each of those touches structure or shared systems and needs a building permit. The general scope of a remodel is laid out on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Multi-unit buildings",
+   "paragraphs": [
+    "The Census counts 823 Hudson homes in buildings of five or more units, plus 558 in two-family houses and 287 in buildings of three or four. In any of these, a remodel inside one unit can reach the others through shared plumbing stacks, fire separations and sound. Ask the owner or association what may change, get approval in writing, and schedule shutoffs of shared water or gas with the other residents.",
+    "Walls between units are often rated assemblies, so a new outlet or a recessed light in them needs the right box and sealing to keep the rating."
+   ]
+  },
+  {
+   "heading": "Opening a wall",
+   "paragraphs": [
+    "Before any wall comes out, find out what it carries. A wall running perpendicular to the joists, especially one under a second-floor wall, is likely bearing; a beam, posts down to the footing and temporary shoring are needed. Wires, ducts and plumbing inside the wall have to be rerouted, and that is where much of the cost hides. An exploratory hole at the top of the wall answers most of these questions before the estimate is final.",
+    "Plan the floor as well. Where two rooms join, one may have carpet over plywood and the other vinyl over particleboard at a different height, and the strip where the wall stood is bare. Decide early whether new flooring runs through both rooms, since patching a gap in old hardwood or tile rarely matches. Ceilings show the wall's outline too, so the drywall and paint for both rooms belong in the scope."
+   ]
+  },
+  {
+   "heading": "Basements and the boiler room",
+   "paragraphs": [
+    "Where a house is heated with oil, the tank and boiler sit in the basement and need clear space and combustion air, which shapes where finished rooms can go. A basement bedroom needs an egress window or door, and any finished space below grade should start with dealing with water: grading, gutters, and a vapor-tolerant wall assembly. Ask Inspectional Services what the permit for your scope needs; office details are on our [Hudson, NH page](/service-areas/hudson-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need an engineer to remove a wall?",
+   "a": "If the wall is bearing, yes: the beam and posts should be sized by an engineer or from a span table the inspector accepts."
+  },
+  {
+   "q": "Can a basement be finished if it gets damp?",
+   "a": "Fix the water first: gutters, grading and any cracks. Then use an insulated wall assembly that can dry and no carpet on the slab."
+  },
+  {
+   "q": "Can work happen while we live in the house?",
+   "a": "Usually, with dust walls and one area worked at a time. Plan for some days without water or power in part of the house."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25024, B25040).",
+ "derived": {}
+}

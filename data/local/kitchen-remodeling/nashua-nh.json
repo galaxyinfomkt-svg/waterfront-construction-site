@@ -1,0 +1,46 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "nashua-nh",
+ "meta": "Nashua, NH kitchen remodels: rooms built in the 1970s and 1980s, gas ranges in a 70% gas city, and which New Hampshire-licensed trades file permits.",
+ "answer": "Kitchen projects by Waterfront Construction in Nashua, NH, often start in an original builder kitchen. Nearly four homes in ten here date from the 1970s or 1980s, and the layout, cabinets and wiring usually date from the day the house was finished. Cabinet lines, counter materials and layout planning in general sit on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Builder kitchens from two busy decades",
+   "paragraphs": [
+    "The Census dates 19% of Nashua's homes to the 1970s and 20% to the 1980s, the two largest decade shares in the Census breakdown. Kitchens from those years tend to share traits worth checking before design: one shared circuit feeding the whole counter, a range hood that recirculates instead of venting outside, particleboard cabinet boxes, and and a boxed bulkhead over the uppers that may conceal a duct, a vent stack or empty air.",
+    "Cutting a small inspection hole in that bulkhead and pulling the panel cover before drawings are final saves surprises. The bulkhead's contents decide whether tall uppers are possible; the panel decides whether an induction range or a second oven needs a service upgrade.",
+    "Condo owners face one more layer: shared walls, vertical pipes and the path a hood duct would take are often common property, so the association's written renovation rules come before the cabinet order."
+   ]
+  },
+  {
+   "heading": "Gas lines, plumbing and wiring",
+   "paragraphs": [
+    "Utility gas heats 70% of the city's homes, and many of the same kitchens cook on it. Moving a range, adding a gas cooktop on an island or capping an old line is gas-fitting work for a New Hampshire-licensed gas fitter. Relocating the sink falls to a plumber, added circuits to an electrician, each under its own state license and its own city permit.",
+    "Cabinets and counters dropped into the same footprint are finish work. Taking out the wall that separates the kitchen from the dining area is structural work more often than it looks, because many houses from that era carry ceiling joists on interior walls. Confirm with an opened ceiling or the original plans, and ask the city's permit desk what it needs; contacts are on our [Nashua page](/service-areas/nashua-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our photographed kitchen",
+  "text": "Fifty-two miles south of Nashua, in Mansfield, MA, is the one kitchen in our project photos: white shaker doors, an island whose dark veined stone wraps down its end to the floor, a gray tiled backsplash and three glass pendant lamps. The photos cover finishes only; wiring and plumbing are out of frame."
+ },
+ "faqs": [
+  {
+   "q": "My hood just blows air back into the room. Can it be ducted out?",
+   "a": "Usually, through the nearest outside wall or up through the roof. A condo board normally has a say in any new opening."
+  },
+  {
+   "q": "Can I keep my layout and change everything else?",
+   "a": "Yes. Keeping the sink, range and refrigerator where they are avoids most plumbing and gas work and keeps the permit list short."
+  },
+  {
+   "q": "Electric or gas range?",
+   "a": "Either works. Switching from gas to induction may need a new circuit, so check panel capacity before ordering."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25040).",
+ "derived": {
+  "39": "19+20"
+ }
+}

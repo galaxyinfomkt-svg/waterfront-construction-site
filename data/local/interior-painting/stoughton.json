@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "stoughton",
+ "meta": "Interior painting in Stoughton, MA: the six-square-foot lead line per room in older homes, plaster and drywall prep, and painting around tenants or family.",
+ "answer": "Inside a Stoughton home, the paint job is decided mostly by the house's age and by who is living there while the brushes are out. Our painters cover ceilings, walls, casings and interior doors in lived-in houses and apartments around town, sequencing rooms so a family or tenant keeps a working kitchen, bath and bedroom. Sheen choices, products and how a room gets prepped are explained on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "The lead line is small indoors",
+   "paragraphs": [
+    "Seventy-one percent of Stoughton's homes predate 1980, so most were painted, at least at first, before lead was taken out of house paint in 1978. Indoors the state's lead line sits far lower than on the siding. Once a paid painter scrapes, sands or cuts away over six square feet of old coating within one room, the job calls for containment, plastic sheeting sealed at the doorways, HEPA vacuuming and a specific cleanup. That is a small area: sanding a couple of sills and a door casing in one room can pass it.",
+    "The written estimate should name which rooms involve disturbing old paint and how that work will be contained. Painting over sound, intact surfaces with no sanding does not trigger the rules, but most real prep does."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and the prep that shows",
+   "paragraphs": [
+    "Older homes in town have plaster on wood or metal lath; later ones have drywall. Plaster cracks along the lath lines and at corners of doors and windows, and a crack that is only caulked reappears within a season or two; it has to be opened, bridged with mesh tape and skimmed before primer. Drywall shows nail pops and dented corners that need resetting and patching. Shiny oil enamel on old casings wants scuffing and a bonding coat, or new paint will peel off it with a fingernail.",
+    "Water marks from an old roof leak, smoke shadows and marker on a kid's wall bleed through latex unless sealed with a shellac or oil-based blocker. Ask what primer each surface gets; a single coat of paint-and-primer over a stain rarely holds."
+   ]
+  },
+  {
+   "heading": "Painting while people live there",
+   "paragraphs": [
+    "About one occupied Stoughton home in four is a rental, and owners and renters alike tend to stay put while rooms get painted around them. Plan rooms in an order that leaves a bed, a bathroom and the kitchen usable each night. Low-odor, low-VOC paints help in bedrooms and nurseries. In a rental, tell the tenant the schedule in writing and which rooms are affected each day. Paint indoors requires nothing from the town's permit office; the rest of the local picture is collected on our [Stoughton page](/service-areas/stoughton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is there lead under my wall paint?",
+   "a": "In a pre-1978 house, plan as if there is until a test proves the opposite. An inspector or an EPA-recognized test kit can check a particular surface."
+  },
+  {
+   "q": "Should old plaster walls be skim-coated before painting?",
+   "a": "Only where they are cracked or uneven. Sound plaster just needs cleaning, patching and a primer suited to the surface."
+  },
+  {
+   "q": "Can tenants stay during interior painting?",
+   "a": "Yes. Work one or two rooms at a time and keep lead-safe containment wherever older paint gets sanded."
+  }
+ ],
+ "sources": "ACS year-built and tenure tables; state lead regulation 454 CMR 22.00.",
+ "derived": {}
+}

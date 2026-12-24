@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "melrose",
+ "meta": "Home additions in Melrose, MA: the specialized energy code since July 2024, 40 and 30 psf snow loads, setbacks, the ADU rule and matching an old house.",
+ "answer": "Adding space to a house in Melrose means building new rooms to the state's specialized energy code and attaching them to a house that was probably built before 1940. Zoning sets the size; the code sets the walls; the old house sets the look. How additions are planned and built in general is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The specialized energy code",
+   "paragraphs": [
+    "The state energy department's adoption list shows Melrose taking the stretch code on January 1, 2011 and the specialized opt-in code on July 1, 2024. For new floor area that raises the bar on insulation, airtightness and heating and cooling equipment compared with towns on the base code. Settle early how the new rooms will be heated and cooled, and confirm with the building official which parts of the specialized code govern an addition as opposed to a new house.",
+    "Expect an air-tightness focus: taped sheathing or a continuous air barrier, sealed rim joists and careful detailing where the new wall meets the old one. The Lynnfield addition below shows the kind of taped panel sheathing used for that."
+   ]
+  },
+  {
+   "heading": "Loads, roof shape and the joint with the old house",
+   "paragraphs": [
+    "State code tables give Melrose a ground snow load of 40 psf and a flat-roof figure of 30 psf. A shallow-pitched roof over a back addition, sitting below an upstairs window, catches drift sliding off the taller roof, so size its rafters for that pile rather than for the table value alone.",
+    "Where new meets old, the foundations behave differently. A new footing should reach below frost and the two structures should be tied so they do not crack at the seam. Old houses are rarely level, so floors are usually set to meet the existing floor at the doorway, with any slope handled inside the new room.",
+    "On a Victorian, the outside of the addition should read as part of the house: same clapboard exposure, matching corner boards, a roof pitch that echoes the main roof, and windows proportioned like the originals. In the local historic district, the commission looks at visible additions before construction."
+   ]
+  },
+  {
+   "heading": "Lot rules, septic or sewer, accessory units",
+   "paragraphs": [
+    "Each addition is permitted work and must fit the lot's setbacks and coverage limits. A house on septic that gains a bedroom triggers a Title 5 review; a house on city sewer skips that step, so find out which serves the lot. State law has also allowed, since February 2, 2025, one accessory apartment by right in single-family zoning, capped at 900 square feet or half the main house, whichever is less. The local review steps we could confirm are on the [Melrose city page](/service-areas/melrose)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition we filmed while framing",
+  "text": "The closest addition we have on video is in Lynnfield, 6 miles north of Melrose, shot in winter mid-framing: green ZIP panels on the new walls above a first story in gray siding, rafters going up and red roof sheathing being laid. It shows the shell and the sheathing; the finished rooms, the energy paperwork and any historic review are not in it."
+ },
+ "faqs": [
+  {
+   "q": "Could we build upward rather than into the yard?",
+   "a": "At times. A second floor keeps the yard, but the existing foundation and ground-floor framing have to carry it, so an engineer should check before design starts."
+  },
+  {
+   "q": "Is an in-law apartment treated as an addition?",
+   "a": "When it adds floor area, yes. The state ADU rule may allow it by right on a single-family lot within the size cap, and it still goes through permits."
+  },
+  {
+   "q": "Who prepares the drawings?",
+   "a": "An architect or designer usually draws the addition, and an engineer sizes the beams and headers. The permit application relies on both."
+  }
+ ],
+ "sources": "DOER energy code adoption list; 780 CMR, 10th ed.; 310 CMR 15.000.",
+ "derived": {}
+}

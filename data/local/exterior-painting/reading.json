@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "reading",
+ "meta": "Exterior painting in Reading, MA: Greek Revival and Federal trim, 49 inches of rain a year, lead prep and local district review. Free written estimate.",
+ "answer": "A large share of the buildings Reading has on the state's historic inventory date from the 1800s, and their trim is where an exterior paint job is won or lost. Waterfront Construction prices that prep in detail, and on any house painted before 1978 the scraping is done under the Massachusetts lead-safe rule once the outdoor threshold is crossed.",
+ "sections": [
+  {
+   "heading": "Old trim, many styles",
+   "paragraphs": [
+    "Reading's listings with the Massachusetts Historical Commission include 209 from the 1800s and 136 from the first half of the twentieth century. By style, Greek Revival leads with 74 entries; Colonial Revival has 69, Federal 55, Queen Anne 46, Craftsman 37 and Italianate 31.",
+    "Those styles mean wide corner boards, heavy cornices and returns, dentils, turned porch posts and plenty of window casing. On that kind of trim the paint usually fails at end grain and joints first. Good prep scrapes to a sound edge, sands the transition, treats bare wood with an oil or bonding primer, and caulks only joints that should be sealed; caulking the bottom edge of clapboards traps moisture behind them. Rotten sections of sill or rail are cut out and replaced with matching profiles before primer goes on."
+   ]
+  },
+  {
+   "heading": "Weather and timing",
+   "paragraphs": [
+    "The town gets about 49 inches of precipitation a year by NOAA's normals. Paint needs a dry surface and a few dry hours after it is applied, so an exterior schedule leaves room for rain days. Siding should be checked with a moisture meter after a wet stretch, and the label's minimum temperature, including overnight, sets the end of the season.",
+    "Ask which product and how many coats the quote includes, and whether the price covers the body, trim and doors or only the body."
+   ]
+  },
+  {
+   "heading": "Lead and the district commissions",
+   "paragraphs": [
+    "When a pre-1978 house is involved and paid work will disturb over 20 sq ft of painted exterior surface, 454 CMR 22.00 governs the job. Expect tarps on the ground, containment, a HEPA vacuum and a defined cleanup, each listed on the written estimate.",
+    "Painting does not need a building permit in Massachusetts. Inside Reading's local historic districts, though, a district commission reviews visible exterior changes, and some commissions in the state include paint color. Ask the commission before choosing colors there; the districts are named on our [Reading page](/service-areas/reading). Products and the full process are on our [exterior painting page](/services/exterior-painting)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my old paint contains lead?",
+   "a": "Assume it does on a house built before 1978 unless a test shows otherwise. A licensed inspector or a certified renovator's test kit can check specific surfaces."
+  },
+  {
+   "q": "What about painting vinyl siding?",
+   "a": "It can be done with a coating labeled for vinyl, but the color has to stay within the light reflectance the paint maker lists. Going darker than the original lets the panels absorb heat and buckle."
+  },
+  {
+   "q": "Is it worth replacing rotted trim instead of filling it?",
+   "a": "Small soft spots can be consolidated and filled. Rot that runs along a sill or the bottom of a corner board should be cut out, or the paint will fail there first again."
+  }
+ ],
+ "sources": "Inventory and styles: MHC MACRIS via MassGIS. Precipitation: NOAA RCC-ACIS normals, 1991-2020. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

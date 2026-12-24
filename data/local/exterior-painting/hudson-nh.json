@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "hudson-nh",
+ "meta": "Exterior painting in Hudson, NH: 43% of homes predate 1980, so old coats may hold lead; prep, primer and the weather window decide how long paint lasts.",
+ "answer": "Waterfront Construction paints house exteriors and trim in Hudson, NH, where 43% of homes were built before 1980 and the first coats on those houses may contain lead under later layers. On those houses, the scraping and sanding come with rules about dust and debris. Coatings and prep steps are described on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old coats on 1960s and 1970s trim",
+   "paragraphs": [
+    "Residential lead paint was banned in 1978, and the Census puts 43% of Hudson's homes before 1980, most of them from the 1960s and 1970s rather than the older village. Clapboards from that era were often repainted many times; window trim, fascia and porch posts are where the old layers are thickest. For paid work on a pre-1978 home, the federal EPA renovation rule asks for a contractor firm certified for lead-safe work, containment on the ground, and cleanup that does not leave chips in the lawn. Ask to see the firm's certificate and how the crew will set up the tarps.",
+    "A home test kit or a paint chip sent to a lab will tell you what is there; testing before the estimate avoids guessing."
+   ]
+  },
+  {
+   "heading": "Prep is the paint job",
+   "paragraphs": [
+    "Loose paint is scraped back to a firm edge and feathered with sanding, bare wood is primed the same day, and failed caulk at corner boards and window casings is cut out and replaced. Peeling that returns in the same spot year after year usually points to moisture behind it: a missing drip cap, a gutter overflowing, or a bathroom without an exhaust fan pushing vapor into the wall. The estimate should say how much scraping and how many coats it includes, and whether rotted trim is replaced or filled.",
+    "Oil-based primer still has a place over chalky old oil coats and stained knots; an acrylic topcoat over it stays flexible through freeze and thaw."
+   ]
+  },
+  {
+   "heading": "Picking the days",
+   "paragraphs": [
+    "Most exterior paints list a minimum air and surface temperature on the can, and a dew-wet wall in late afternoon will blush or fail to cure. Plan the sunny side for the morning and the shaded side for midday. In spring and fall, stop early enough that the last coat skins over before the evening dew; in midsummer, follow the shade around the house so paint is not baked on a hot south wall. Contact details for town offices are on our [Hudson, NH page](/service-areas/hudson-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does exterior painting need a permit in Hudson?",
+   "a": "The town's permit FAQ does not list painting. Confirm with Inspectional Services if the job also includes replacing trim boards or porch parts."
+  },
+  {
+   "q": "Can vinyl siding be painted?",
+   "a": "Yes, with a paint rated for vinyl in a color no darker than the maker allows, since dark coats absorb heat and can warp the panels."
+  },
+  {
+   "q": "How do I know if my paint has lead?",
+   "a": "A lab test of a chip or an EPA-recognized test kit answers it. Any home built before 1978 should be tested before scraping."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); US EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

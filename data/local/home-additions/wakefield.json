@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "wakefield",
+ "meta": "Home additions in Wakefield, MA: building under the specialized energy code since 2024, setbacks, ADUs up to 900 sq ft, and matching an older house.",
+ "answer": "Wakefield adopted the Massachusetts specialized energy code on July 1, 2024, so any new floor area designed here today is held to the strictest version of the state energy rules. Waterfront Construction builds additions in town, and that code, the zoning setbacks and the age of the main house shape the plan long before framing starts. Design, permit and build steps are set out under [home additions](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The energy code you are building to",
+   "paragraphs": [
+    "According to the state energy office's adoption list, Wakefield took the stretch code on July 1, 2021 and then the specialized code three years later. For an addition, that means the walls, roof and windows have to meet tight insulation and air-sealing targets, usually proved by an energy model or a checklist prepared at design stage, and a blower-door test at the end.",
+    "In practice the drawings should show the wall assembly, for example 2x6 studs with cavity insulation plus continuous exterior foam or a sheathing system with built-in air barrier, the roof insulation depth and the window U-factor. Heating is the other question: tying a new wing into an old oil or gas boiler is possible, and a separate heat pump sized for the new rooms is the other route. Ask the contractor which route their energy compliance assumes."
+   ]
+  },
+  {
+   "heading": "Zoning, sewer and the ADU rule",
+   "paragraphs": [
+    "Every addition needs a building permit and has to fit within the setbacks of its zoning district. Before paying for full plans, get the lot's zone and setbacks confirmed and measure the space left beside and behind the house. Ask the office whether a surveyor's plot plan has to go in with the application.",
+    "State law, in force from February 2, 2025, allows one accessory apartment by right on a lot zoned single-family, capped at 900 sq ft or at half the main house when that is less. Wakefield's median home value of $723,500 makes that option worth pricing against a plain addition. On a private septic system instead of town sewer, any extra bedroom has to clear local health review under the Title 5 septic rules first. We could not confirm which Wakefield streets have sewer, so ask the town."
+   ]
+  },
+  {
+   "heading": "Snow, roofs and the old house",
+   "paragraphs": [
+    "Many additions get a lower-slope roof to tuck under upstairs windows. The building code gives Wakefield a flat-roof snow load of 30 psf, and drifting where the new roof meets the old wall can add more, so the framing plan should account for it.",
+    "Matching the original house matters too. Floor heights rarely line up in older homes, and siding exposure, trim width and window proportions should be copied from the main house. If part of an old building is coming down to make room, Wakefield's demolition bylaw may bring in the Historical Commission; it is explained on [the town overview](/service-areas/wakefield)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition framed nearby",
+  "text": "About 3 miles northeast in Lynnfield, we filmed a two-story addition during winter framing: green ZIP System sheathing rising over the gray-sided first floor, with roof framing and red roof sheathing underway. It shows structure and sheathing in progress; it does not show the energy paperwork, the foundation or the finished interior."
+ },
+ "faqs": [
+  {
+   "q": "Is an addition or an ADU the better fit?",
+   "a": "An addition expands your own living space; an ADU is a separate unit with its own kitchen and entry. The ADU rule caps size, so start from how the space will be used."
+  },
+  {
+   "q": "Can we build up instead of out?",
+   "a": "Sometimes. A second story needs the existing foundation and first-floor walls checked by an engineer, but it avoids setback limits on a tight lot."
+  },
+  {
+   "q": "When should we start design for a spring build?",
+   "a": "Over the winter. Survey, drawings, energy compliance and the permit all take time, and they can be done while the ground is frozen."
+  }
+ ],
+ "sources": "Energy code: Mass. DOER adoption list, 2026-11-03. Snow: 780 CMR, Table 301.2(2). Value: US Census 5-year survey. Septic: 310 CMR 15.000.",
+ "derived": {}
+}

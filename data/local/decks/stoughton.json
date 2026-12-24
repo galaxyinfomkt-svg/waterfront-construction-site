@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "stoughton",
+ "meta": "Building a deck in Stoughton, MA: about 119 frost nights a year, footings below the frost line, the ledger, wetland review and the permit.",
+ "answer": "Most of the trouble with a Stoughton deck starts underground, where about 119 freezing nights a year work on every post. Waterfront Construction plans and frames decks in town, from the holes in the yard to the last baluster, and files the permit a house-mounted deck requires. Board, railing and stair choices are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "What winter does to a post",
+   "paragraphs": [
+    "Climate normals for 1991-2020, taken at the middle of town, average about 119 frost nights in a year; a mild winter brings 99, a hard one 134. On roughly 26 days the air never gets above freezing from morning to night. Wet soil expands each time it freezes and settles back when it thaws, and a post standing on a concrete block or a shallow pad gets lifted a fraction with each cycle. After a few seasons the stairs rub, a gate sticks and the rail leans.",
+    "A sound footing goes deeper than the depth Stoughton's building official sets for frost and bears on native ground, not on the backfill that was shoved against the cellar wall when the house went up. Before signing, find out the hole depth and diameter, whether the plan calls for poured piers, a flared form or helical steel piles, and at what point the inspector looks at the excavation.",
+    "Snow sits on a deck all winter. The code value for ground snow in Stoughton is 35 psf, and the strip of decking under an eave catches whatever slides off the roof as well. Joists, beams and their spans belong on a drawing sized for that weight."
+   ]
+  },
+  {
+   "heading": "The ledger on a 1960s or 1970s house",
+   "paragraphs": [
+    "Houses from the decades when Stoughton grew fastest were seldom framed with a deck in mind. The band joist a ledger attaches to may be a single board, sometimes sitting over a sill with some decay. The ledger itself wants through-bolts or rated structural screws in a staggered pattern, siding cut back where it lands, and a metal or membrane flashing that tucks under the wrap above. If the band is questionable, or a raised ranch puts the door halfway up the wall, a second beam on its own posts lets the deck stand without leaning on the house.",
+    "Guard posts carry a person's weight pushing outward, so they belong bolted and blocked inside the frame. Stair stringers want their own landing pad, not a patio stone dropped on grass."
+   ]
+  },
+  {
+   "heading": "Wet yards and the permit",
+   "paragraphs": [
+    "Attach a deck to the house and Massachusetts requires a building permit for it. A yard that reaches within 100 feet of a marsh, brook or pond may also need the Conservation Commission to sign off first under the state wetlands regulation, so raise it early. How Stoughton's Building Department accepts filings is on our [Stoughton page](/service-areas/stoughton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck you can walk around",
+  "text": "One of our deck jobs is posted as a 52-second video without its town: stairs and a deck in gray boards, risers painted white, lattice skirting closing in the space underneath, next to a gray-sided house. Our photographed pool deck is farther off, in Salem, NH, about 46 miles north. Neither one documents the digging below grade."
+ },
+ "faqs": [
+  {
+   "q": "Can only the boards be swapped on an aging deck?",
+   "a": "When the joists, the ledger connection and the posts are still solid, yes. Get those checked first, since new decking on a tired frame just postpones the rebuild."
+  },
+  {
+   "q": "Composite or pressure-treated boards?",
+   "a": "Composite costs more to buy and skips the staining; treated pine is cheaper and wants sealing every few years. The structure under either is normally treated lumber."
+  },
+  {
+   "q": "Is a permit needed for a low platform that is not attached?",
+   "a": "The attached kind always needs one. For a freestanding platform close to the ground, the Building Department decides based on its size and height."
+  }
+ ],
+ "sources": "NOAA climate normals (PRISM grid); state residential code snow table; wetlands regulation 310 CMR 10.02.",
+ "derived": {}
+}

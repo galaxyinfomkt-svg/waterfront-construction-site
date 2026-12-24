@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "everett",
+ "meta": "Entry and patio doors in Everett, MA: shared front doors on multi-family buildings, rowhouse entries, sills, swing and the permit question. Free estimate.",
+ "answer": "An Everett door job often means a front door several households pass through, or a row house entry set right on the sidewalk. Waterfront Construction replaces entry, back and patio doors and sizes the sill, swing and hardware to how that door is used. Door types and the install steps are on the [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Shared entries and attached houses",
+   "paragraphs": [
+    "Everett has 3,692 detached single houses and 1,157 single-family homes that share a wall with the next one, the attached and row type. Everything else is in buildings with two or more units, where the street door is a common door. That changes what to buy.",
+    "A shared entry takes far more openings and closings a day than a single family's door, so ask about a commercial-grade or heavy-duty hinge set, a closer that pulls the door shut without slamming, and a lockset that works with the number of keys in circulation. If the building owner wants an intercom or a keypad, the door is the moment to plan the wiring. For an attached house, the party wall limits how far the frame can be widened, and the trim on one side may belong visually to the neighbor's facade."
+   ]
+  },
+  {
+   "heading": "Sill, swing and the weather side",
+   "paragraphs": [
+    "On an old building the sill is where a door fails. Water running off a stoop with no overhang soaks the threshold and the framing under it, and by the time the door drags the sill may be soft. Before quoting, have the installer probe the sill and the subfloor below the threshold, then flash the new sill pan so water drains out and away instead of into the floor.",
+    "Swing matters on narrow porches and steep stoops. An outswing door can be the better fit where an inswing would hit a stair or radiator, but it needs security hinges. Threshold height is the other check: too tall and it becomes a trip at a shared entry; too low and the first wind-driven rain gets under it. Ask which side faces the prevailing storms, and choose glass and finish for that exposure."
+   ]
+  },
+  {
+   "heading": "Is a permit needed?",
+   "paragraphs": [
+    "Massachusetts leaves it to the local building official to decide whether a same-size exterior door replacement needs a building permit. Widening an opening or adding a door is structural and does. Ask the Everett office, listed on our [Everett page](/service-areas/everett), before the door is ordered. In a building put up before 1978, lead-safe rules cover the door work when the painted area disturbed passes the state's thresholds."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work in our photos",
+  "text": "The door installation we have documented is part of the Lynnfield addition and exterior remodel, about 9 miles north, set into newly wrapped walls with a front porch. It shows the new opening and porch; it is not a shared entry on a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can the front door of a three-family be swapped while people live there?",
+   "a": "Yes, with a temporary closure ready in case of delay, but tenants should know the time so nobody is locked out."
+  },
+  {
+   "q": "Steel or fiberglass for a common entry?",
+   "a": "Both work. Steel resists forced entry well; fiberglass shrugs off dents and does not rust where the sill stays wet."
+  },
+  {
+   "q": "Can a back door become a slider to the yard?",
+   "a": "Often, but it widens the opening, so it needs a header sized for the load and a building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Massachusetts building code permit table, 780 CMR; lead rules 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,44 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "ware",
+ "meta": "Bathroom remodeling in Ware, MA: 34 days a year that stay below freezing, rental units, small old baths, drains, venting and waterproofing.",
+ "answer": "Rebuilding a bath in Ware, about 31 miles west of our Northborough office, means planning for cold weeks that freeze pipes and, often, for a tenant who still needs the room. Fixtures, tile and the general order of work are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Pipes, outside walls and cold spells",
+   "paragraphs": [
+    "On average, about 34 days a year in Ware never climb above freezing, according to the NOAA normals for the town centre. In an older house the bathroom was often squeezed into whatever corner was left, with the tub or vanity set against an uninsulated exterior wall. Supply lines in that wall are the ones that split during a cold week.",
+    "Gutting the room is the chance to reroute those lines into a wall between two heated rooms, or at least to insulate behind them so the pipes stay on the warm side. PEX tolerates ice inside it longer than copper does, though it can still burst. Ask where each supply line will run and whether any of it stays on an outside wall.",
+    "Fan ducts deserve the same care. The duct has to end at a hood on the outside of the house, never in the attic or at a soffit. Running through a cold attic, a bare duct collects condensation that drips back to the ceiling, so it should be wrapped in insulation and pitched toward the outlet. GFCI protection is required at each receptacle in the bathroom."
+   ]
+  },
+  {
+   "heading": "Small baths and rental units",
+   "paragraphs": [
+    "Renters occupy 28% of Ware homes, by the Census count. A landlord rebuilding a bath between tenants, or with someone still living in the unit, needs a tight schedule and a clear statement of which days the bathroom is unusable. In a building with one bath per unit, that matters more than tile choice.",
+    "Old baths are often small, with a tub tucked under a sloped ceiling. Waterproofing behind tile is the part nobody sees: a membrane, sheet or brushed on, over cement board, carried up the walls and tied into the drain or the pan, with any niche or bench sealed the same way. Grout and tile alone do not keep water out of the framing.",
+    "Tile work alone is permit-free. Relocating the drain of a toilet, tub or sink brings in a plumbing permit taken out by a licensed plumber; Ware lists its plumbing inspector with the Health Department rather than the building office. Contacts are on the [Ware service-area page](/service-areas/ware)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bath photos from past jobs",
+  "text": "We keep one gallery of bathroom photos drawn from several Massachusetts remodels: tile showers you walk into, a pair of glass enclosures cut at an angle for a corner, and a bathtub with a single glass panel on hinges. Their towns were never published, so we cannot claim any of them is in or near Ware."
+ },
+ "faqs": [
+  {
+   "q": "Is it a problem to keep the shower on an exterior wall?",
+   "a": "Not if the wall behind the pipes is insulated and the valve can be reached. Where the layout allows, moving the lines inward is safer."
+  },
+  {
+   "q": "Can I swap my vanity without a permit?",
+   "a": "Yes, as long as the drain stays put. Relocating it means a licensed plumber pulls a plumbing permit."
+  },
+  {
+   "q": "Can a bath in a rented unit be redone in stages?",
+   "a": "Sometimes, but plumbing and waterproofing go faster and safer in one push, so plan for the days the unit has no working bath."
+  }
+ ],
+ "sources": "Cold days: NOAA normals, PRISM grid, 1991-2020. Tenure: U.S. Census five-year survey 2020-2024, B25003. Inspectors: Ware town site via a search copy, Dec. 24, 2026."
+}

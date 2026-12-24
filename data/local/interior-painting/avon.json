@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "avon",
+ "meta": "Interior painting in Avon, MA: rentals and owner homes, the 6 square foot lead threshold per room, old plaster walls, and scheduling around tenants.",
+ "answer": "About one Avon home in four, 24%, is rented, and painting a rental runs on a different calendar from painting an owner's living room. Waterfront Construction handles interior repainting for both kinds of household in Avon; how rooms get prepped, primed and finished is covered on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Turnovers and lived-in rooms",
+   "paragraphs": [
+    "When the owner lives there, a repaint usually moves through the house in stages, so bedrooms stay usable and the kitchen is never out of service for long. A rental works the other way: the empty days between one lease and the next are the whole window, and every wall in the unit is filled, sanded where it is safe to, primed and rolled in a single push so the landlord can show it.",
+    "Owners of rental units have a second calendar to watch. Massachusetts law expects a home where a child younger than 6 lives to be deleaded or brought into compliance, and any paint job in an apartment older than 1978 that breaks old coats is regulated on top of that. Fold the lead question into the painting plan from the beginning instead of finding out mid-job."
+   ]
+  },
+  {
+   "heading": "Lead, counted room by room",
+   "paragraphs": [
+    "The middle Avon house dates from 1954, well ahead of the federal lead-paint ban. The trigger indoors is small: once prep breaks up more than 6 square feet of old paint in one room, the job moves under the lead-safe rules. That means sealed doorways and floors, misting instead of dry sanding, a HEPA-filtered vacuum, and a wipe test before anyone moves back in. A clear quote names the rooms where those controls are priced.",
+    "Friction surfaces are the ones to watch. Double-hung sash rubbing in its track, treads under foot traffic, and door edges that scrape their jambs grind old paint into fine dust long before a painter arrives."
+   ]
+  },
+  {
+   "heading": "Plaster, cracks and ceilings",
+   "paragraphs": [
+    "Houses from before the war were mostly finished in three-coat plaster over wood strips. Small cracks along the corners of doors and windows widen in January and close up in July; filler alone tends to reopen, so a crack that returns calls for fiberglass mesh embedded in compound or a full skim coat. Where a wall flexes when you press it, or rings hollow when tapped, the keys behind it have snapped, and it needs screws with wide plaster washers before primer.",
+    "Ceilings in very old rooms may still wear calcimine, a powdery coating that sheds any modern paint rolled over it. It is washed down with warm water or locked in with an oil-based sealer first. Woodwork last painted in alkyd enamel gets a light sanding and a bonding primer so latex will hold.",
+    "No building permit applies to painting under the Massachusetts code. Avon's town offices appear on our [Avon page](/service-areas/avon)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we have to move out while the rooms are painted?",
+   "a": "Usually not. Work goes a room or two at a time with furniture grouped and wrapped, and where lead controls apply, the family keeps clear of the sealed area until it passes cleanup."
+  },
+  {
+   "q": "Which sheen survives tenants longest?",
+   "a": "Eggshell or a low satin on walls takes scrubbing that flat paint cannot, and a harder semi-gloss belongs on doors, casings and baseboards."
+  },
+  {
+   "q": "Why do ceilings get a different paint?",
+   "a": "Dead-flat ceiling paint hides waves and roller marks under overhead light. Water stains from an old leak need a stain-blocking primer under it or they bleed back through."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25035); 454 CMR 22.00; M.G.L. c.111.",
+ "derived": {}
+}

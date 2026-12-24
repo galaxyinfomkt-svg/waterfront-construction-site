@@ -1,0 +1,48 @@
+{
+ "service": "home-remodeling",
+ "town": "reading",
+ "meta": "Home remodeling in Reading, MA: opening walls, beams, basement bedrooms with egress and 1,856 condo-building units. Free written estimate.",
+ "answer": "Waterfront Construction remodels layouts in Reading houses and condominium units: removing walls, reworking floor plans and finishing basements. Each change to structure or systems involves a permit and, in a condo, the association as well.",
+ "sections": [
+  {
+   "heading": "Opening up a floor plan",
+   "paragraphs": [
+    "Taking out a wall between kitchen, dining and living rooms changes how a house lives more than any finish can. A load-bearing wall needs a beam and posts carried down to proper bearing, which may mean a new footing in the basement. A building permit is required, and the beam size should come from a span calculation or an engineer, not a guess.",
+    "Expect the floor to have a seam where the wall was, heating runs or ducts to reroute, and outlets and switches to move. The estimate should name all of these.",
+    "Before demolition, ask what the plan is for materials that need testing. Nine-inch floor tile, its black mastic, and the white wrap on old heating pipes in a basement can contain asbestos, and paint on pre-1978 walls and trim may contain lead. Sampling first costs little and keeps a crew from spreading either through the house; the results also tell you whether a separate abatement contractor has to come in before the remodel starts."
+   ]
+  },
+  {
+   "heading": "Basements and bedrooms",
+   "paragraphs": [
+    "Finishing a basement adds living space without a foundation pour. Check for moisture first: efflorescence on the walls, a damp smell or a sump that runs often are reasons to address drainage before framing. Insulate foundation walls with rigid foam rather than fiberglass against the concrete.",
+    "A bedroom below grade needs an emergency escape opening under IRC R310, which usually means cutting a larger window and digging a well outside it. Ceiling height, smoke and CO alarms, and egress should be confirmed with the building office before the plan is fixed.",
+    "Stairs are the other basement constraint. An old stair is often steep, narrow and short on headroom; rebuilding it to current rise, run and headroom can take floor area from the room above, so settle the stair before laying out the rest."
+   ]
+  },
+  {
+   "heading": "Condominium and apartment buildings",
+   "paragraphs": [
+    "Reading has 1,856 housing units in buildings with five or more units. A remodel inside one of those units usually needs the association's written approval, paperwork on file with the management, and limits on work hours, elevator use and debris removal. Walls between units, and anything touching shared plumbing stacks or fire separation, are commonly the association's call.",
+    "Moved plumbing, gas or wiring needs permits from licensed trades. Our [home remodeling page](/services/home-remodeling) explains the process; the town permit office is on our [Reading page](/service-areas/reading)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I live in the house during a remodel?",
+   "a": "Often, with the work area sealed off and a plan for which rooms stay usable. Kitchen remodels are the hardest to live through."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For a single wall removal, an engineer's beam calculation may be enough. For a full floor-plan change, drawings help the permit and the estimate."
+  },
+  {
+   "q": "What does a condo association usually ask for?",
+   "a": "A scope of work, the contractor's state registration and other paperwork, and a schedule. Ask the manager for the form before planning."
+  }
+ ],
+ "sources": "Building types: Census ACS 2020-24, B25024. Egress: IRC R310.",
+ "derived": {}
+}

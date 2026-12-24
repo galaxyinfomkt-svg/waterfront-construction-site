@@ -1,0 +1,52 @@
+{
+ "service": "siding",
+ "town": "attleboro",
+ "meta": "Siding in Attleboro, MA: pre-war clapboard, mid-century shingle layers, two- to four-family walls, and what to ask before old cladding comes off.",
+ "answer": "Waterfront Construction re-sides houses in Attleboro, and on an older wall here the first question is what is already underneath. More than a third of the city's homes were standing by 1960. Products, trims and profiles are compared on the [siding service page](/services/siding); this page covers what Attleboro's housing adds to the job.",
+ "sections": [
+  {
+   "heading": "Layers on a pre-war wall",
+   "paragraphs": [
+    "Census figures date 24% of Attleboro homes to before 1940 and another 13% to the 1940s and 1950s, so 37% were built before 1960. A wall from that era started as wood clapboard or shingle nailed over board sheathing, usually with no housewrap, and many have since been covered once or twice.",
+    "A common sequence runs from the original wood to cement-asbestos or asphalt shingle around mid-century, then to aluminum or vinyl. Cement-asbestos shingle is brittle, gray-white and pressed with an imitation grain. If a lab sample confirms it, removal belongs to a trained abatement contractor and should sit on its own line of the estimate. Stripping painted wood from a pre-1978 house disturbs far more than 20 square feet of exterior paint, so the state lead-safe procedure applies to the tear-off.",
+    "Covering the old layer costs less at the start and hides the wall. Tearing off shows the sheathing, the sill and the flashing at each window head, which is where water gets in. Ask the bid to price rotten sheathing by the sheet, so an opened wall has a known cost."
+   ]
+  },
+  {
+   "heading": "Two-, three- and four-family buildings",
+   "paragraphs": [
+    "Attleboro has 1,438 homes in two-family buildings and 2,311 in buildings of three or four units, 3,749 homes in all. Those buildings tend to have taller walls, back porches stacked one above another and side walls close to the next lot.",
+    "Each of those details changes the siding job. Staging replaces ladders past the second floor, porch roofs need protection while the wall above them is stripped, and a wall near the lot line may be limited in what it can be clad with under the fire separation rules, a point to settle with the building official before vinyl is ordered. Where the building is a condominium, the association may control color and profile for every side."
+   ]
+  },
+  {
+   "heading": "Wind and water at the cladding",
+   "paragraphs": [
+    "Vinyl and aluminum fail at their fasteners and joints, seldom across the panel. A course nailed too tight buckles in summer heat; one nailed too loose lifts in a winter gale. With about 50 inches of precipitation a year, the details that keep water out of the wall matter more than the panel: kickout flashing where a roof meets a wall, sloped head flashing over each window and door, and a starter strip that lets the bottom course drain. Re-siding needs a building permit in Massachusetts, and the [Attleboro page](/service-areas/attleboro) has what we know about the city side."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding we have photographed",
+  "text": "The siding in our records is on a two-story addition and exterior remodel in Lynnfield, about 43 miles north of Attleboro: ZIP System sheathing, the older second floor wrapped, then white siding. It is a single-family house, so it shows nothing about staging a three-family wall."
+ },
+ "faqs": [
+  {
+   "q": "How can I tell if my old shingles contain asbestos?",
+   "a": "Only a lab test settles it. A small sample, cut by someone trained to do so, answers the question before the tear-off is priced."
+  },
+  {
+   "q": "Can the original clapboard stay under new siding?",
+   "a": "It can stay as a layer, but it hides rot and gives the new panels an uneven base. If the clapboard is sound, ask whether repairing and painting it is an option instead."
+  },
+  {
+   "q": "Does replacing a few damaged panels need a permit?",
+   "a": "A small repair may not; a re-siding job does. The city's building official draws that line, so ask before work starts."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25024); 454 CMR 22.00; MA permit table; NOAA normals 1991-2020.",
+ "derived": {
+  "3749": "1438+2311"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "service": "decks",
+ "town": "wakefield",
+ "meta": "Decks in Wakefield, MA: footings below frost for 117 freezing nights a year, framing for a 50 psf ground snow load, ledger flashing and wetland review.",
+ "answer": "A Wakefield deck has to survive around 117 freezing nights each winter and hold up snow on a lot the building code rates at 50 psf of ground load. Waterfront Construction designs the piers and framing around those two forces first and picks boards and rails afterward. For decking and railing materials side by side, see [decks](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost pushes from below",
+   "paragraphs": [
+    "NOAA climate normals for 1991 through 2020 show the town centre logging anywhere from 97 to 135 freezing nights in a year. Roughly 27 days each winter stay below 32 degrees Fahrenheit from dawn to dusk, and about 2 nights fall to zero. Saturated soil swells as it freezes, and that swelling lifts whatever rests on it above frost depth.",
+    "That is why aging decks around town tilt: posts dropped onto precast blocks or into shallow tubes heave unevenly, and the boards slope away from the house a little more each spring. A rebuild should carry every post on a poured pier bearing on undisturbed soil under frost depth, with the inspector looking into the open hole before concrete is placed. Book the excavation around that visit.",
+    "Ask what the footing diameter is, whether the footing has a widened base, and how the post is held off the concrete. Wood set directly in concrete or soil wicks water and rots at grade."
+   ]
+  },
+  {
+   "heading": "Snow load on the framing",
+   "paragraphs": [
+    "The 10th edition of 780 CMR assigns Wakefield a ground snow load of 50 psf. Joists, beams and their spans should be sized for that figure, not copied from the deck being torn down, and a deck under a roof edge also collects what slides off the shingles. On a large deck, that can push joist spacing tighter or the beam deeper than a quick quote assumes.",
+    "Where the deck hangs on the house, the ledger carries one side of all that weight. It should be through-bolted or fastened with structural screws into a solid rim, with flashing lapped up behind the siding. If the existing ledger was nailed over clapboard, open the wall and check the rim for rot. A freestanding deck on its own beam and posts sidesteps the ledger entirely, which helps on old foundations or brick veneer."
+   ]
+  },
+  {
+   "heading": "Permit and wet ground",
+   "paragraphs": [
+    "Fastening a deck to a house is permitted work in Massachusetts. If the lawn falls away toward a pond, a brook or a marshy corner, measure first: closer than 100 feet to a wetland, the plan may need a filing with the local Conservation Commission under the state wetlands regulations before building review moves ahead. Our [Wakefield page](/service-areas/wakefield) lists the permit office.",
+    "Lot shape matters too. On a narrow lot the deck has to respect the side setback like any structure, and stairs that land near the property line can be the piece that does not fit. Sketch the stairs and landing on the plot plan, not only the platform."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our most complete deck record",
+  "text": "The deck job we documented most fully wraps an above-ground pool across the state line in Salem, NH, about 21 miles north of Wakefield. Pictures cover the treated lumber frame, gray boards finished with a border course around the edge, white posts and rails holding black balusters, and steps both to the back door and down to the grass. Nothing in them shows Massachusetts frost footings or a wetland filing."
+ },
+ "faqs": [
+  {
+   "q": "Can new boards go on the old frame?",
+   "a": "Only if the joists, ledger and posts pass a close look. Probe the joist tops and the ledger with an awl; soft wood there means a rebuild."
+  },
+  {
+   "q": "What railing height is needed?",
+   "a": "Guards are required once the walking surface is far enough above grade; the plan reviewer checks height and baluster spacing, so put both on the drawing."
+  },
+  {
+   "q": "Does composite need a different frame?",
+   "a": "Many composite boards call for closer joist spacing than wood, especially for diagonal patterns. Check the maker's span table before the frame is built."
+  }
+ ],
+ "sources": "NOAA climate normals 1991-2020 (RCC-ACIS); state building code 780 CMR, Table 301.2(2); wetlands rule 310 CMR 10.02.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "attleboro",
+ "meta": "Kitchen remodeling in Attleboro, MA: what 1970s and 1980s kitchens hide, gas or propane for a range, which trades pull permits, and layout choices.",
+ "answer": "In Attleboro, 27% of homes were built during the 1970s or 1980s, and kitchens from those two decades are the ones now reaching the end of their life. Waterfront Construction plans and rebuilds them, and older ones too; scope and materials sit on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a 1970s or 1980s house",
+   "paragraphs": [
+    "Census figures give 13% of the city's homes to the 1970s and 14% to the 1980s. Kitchens from those years share a few habits: boxed soffits above the uppers that may conceal a duct or empty air, fewer countertop circuits than today's code wants, which is at least 2, and a hood that blows cooking air back into the room. Some houses wired around the turn of the seventies used aluminum branch circuits, which need rated connectors at every outlet and switch.",
+    "A house from before 1940 hides other things: plaster on lath, knob-and-tube wiring, sloping floors and old galvanized water lines. At any age, the bid should hold a contingency line for whatever opened walls reveal, and explain how that line gets spent."
+   ]
+  },
+  {
+   "heading": "Gas, propane or electric",
+   "paragraphs": [
+    "About 6,299 Attleboro homes heat with utility gas, so a branch to a gas cooktop is a modest job for a gas fitter holding a state license. Another 975 burn bottled gas, and there a range can draw from the furnace's propane tank if the regulator and piping are big enough for both. Oil-heated and electrically heated houses often have no gas at all; induction then skips a new line but may call for a heavier circuit and room in the panel."
+   ]
+  },
+  {
+   "heading": "Layout and permits",
+   "paragraphs": [
+    "Swapping cabinets, tops and finishes in the same footprint involves nothing from the building inspector. Opening the wall to the dining room does, and the bid should say whether that wall holds up joists and how a new beam's load reaches the foundation. Relocating the sink or cooktop puts plumbing or gas work under that trade's own filing, and the electrician files for added circuits. The [Attleboro page](/service-areas/attleboro) covers the city side."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished nearby",
+  "text": "Seven miles up the road in Mansfield we finished a kitchen built around an island whose stone runs down to the floor at both ends, lit by three pendants beside a run of shaker doors. Those pictures are of the completed room; they say nothing about what its walls held."
+ },
+ "faqs": [
+  {
+   "q": "What is usually inside a kitchen soffit?",
+   "a": "Sometimes a bath fan duct, a plumbing vent or a heating run, and sometimes nothing. A small inspection hole before the design is final settles whether taller cabinets can go up."
+  },
+  {
+   "q": "Is there room for an island in a narrow kitchen?",
+   "a": "Only if clear aisles remain on each working side. Where they do not, a peninsula adds counter without cutting the walkway."
+  },
+  {
+   "q": "Can the old floor stay under new cabinets?",
+   "a": "It can if it is flat and sound, but cabinets set on old vinyl fix the layout for good. Laying the new floor first means a later change will not leave a gap."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25040); MA permit rules for plumbing, gas and electrical work.",
+ "derived": {
+  "27": "13+14"
+ }
+}

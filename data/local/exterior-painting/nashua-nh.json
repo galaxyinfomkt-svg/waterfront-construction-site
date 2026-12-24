@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "nashua-nh",
+ "meta": "Exterior painting in Nashua, NH: prep on houses older than 1980, the federal lead rule on pre-1978 paint, and association color rules.",
+ "answer": "Waterfront Construction paints the outside of houses in Nashua, NH, clapboard, shingle and trim. With six in ten homes in the city built before 1980, the scraping and sanding under the new coat is the bigger part of the job and the part with rules attached. Coating types and the full process are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old paint, federal rules",
+   "paragraphs": [
+    "Sixty percent of Nashua's housing went up before 1980, and 20% before 1940. On a house built before 1978, the layers closest to the wood often contain lead. The federal EPA renovation rule applies in New Hampshire just as it does elsewhere: once paid work disturbs more than 20 square feet of painted exterior surface, it has to be done by a firm working lead-safe.",
+    "In practice that means plastic laid out beyond the drip line, wet scraping instead of dry, no open-flame burning and no power sanding without a vacuum shroud, and paint chips bagged rather than raked into the lawn. Ask how the bid handles each of those, and whether a lead test of the existing layers is included before prep begins."
+   ]
+  },
+  {
+   "heading": "Prep that decides how long it lasts",
+   "paragraphs": [
+    "Paint fails from behind. Peeling in a band near the bottom of a wall points to splash-back or wet sheathing; peeling under a window points to a missing drip cap or a failed sill. Fix the water source first, replace soft clapboards and sills with primed stock, and only then talk about colors.",
+    "The bid should say how much of each wall is scraped to sound paint versus stripped bare, which primer goes on bare wood and knots, and whether caulk goes on before or after priming. Nashua's yearly precipitation of about 47 inches keeps the bottom courses wet often, so back-priming new boards on all sides before they go up is worth asking for.",
+    "Temperature limits on the can matter more than the calendar. Most exterior coatings need the surface and air above a set minimum through the night after application, so late-fall work depends on the forecast."
+   ]
+  },
+  {
+   "heading": "Who chooses the color",
+   "paragraphs": [
+    "On a condominium or a row of attached houses, the association often fixes body, trim and door colors, and sometimes the brand line, so one building does not drift from the next. Get the approved list in writing and have the painter draw down a sample on the actual wall before ordering in volume. For a rental building, a durable satin on trim and doors cuts down on touch-ups between tenants. Permit and city contacts are on our [Nashua page](/service-areas/nashua-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over aluminum or vinyl siding?",
+   "a": "Yes, with a coating made for it and a color no darker than the maker allows, since dark colors can warp vinyl in sun."
+  },
+  {
+   "q": "Is a lead test necessary?",
+   "a": "On a pre-1978 house it tells everyone what rules apply. Without one, the work should be treated as if lead is present."
+  },
+  {
+   "q": "Do you paint brick?",
+   "a": "Unpainted brick is better left bare; paint can trap moisture in it. Painted brick can be repainted with a breathable masonry coating."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034); NOAA RCC-ACIS normals 1991-2020; EPA Renovation, Repair and Painting rule; City of Nashua HDC page, read 2026-12-24."
+}

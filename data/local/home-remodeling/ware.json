@@ -1,0 +1,39 @@
+{
+ "service": "home-remodeling",
+ "town": "ware",
+ "meta": "Home remodeling in Ware, MA: hundreds of homes in two-family, three- and four-unit buildings. Walls, structure, basements and permits.",
+ "answer": "A Ware remodel can easily be a job inside a multi-family building, where moving a wall touches more than one household. We travel from Northborough, about 31 miles east, for layout changes of that kind and for single-family houses too. Our general approach is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Two-families, triples and larger buildings",
+   "paragraphs": [
+    "The Census places 587 Ware homes in two-unit buildings, 722 in three- and four-unit buildings, and 352 in structures holding five units or more. Reworking a floor in one of them means walls that may carry the floor above, drain stacks that every apartment shares, and fire separation between units that has to stay intact.",
+    "Before a wall comes out, find out what it carries. In an old balloon-framed multi-family, studs can run from the sill to the roof, and an interior wall may hold up joists from two floors. Removing it calls for a beam sized by calculation, posts down to proper footings and a building permit. A stack can be rerouted, but every unit's drain is on it, so plan when the water is off.",
+    "Separation between units, often plaster on lath or a fire-rated board, should be restored to at least what was there before. Ask how penetrations for new pipes and wires will be sealed."
+   ]
+  },
+  {
+   "heading": "Basements and the paperwork",
+   "paragraphs": [
+    "Turning a basement into living space adds room without touching the footprint. A sleeping room down there needs an escape route under IRC R310, which in practice means an egress window and a dug well outside it. Old foundations also call for a moisture plan before any drywall: grading, a vapor strategy and a way to handle water that gets in anyway.",
+    "Moving walls is permitted work under the building code, and every new or relocated pipe, gas line and circuit goes through a licensed trade with its own permit. The Ware offices are listed on the [Ware service-area page](/service-areas/ware)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I open up the first floor of my two-family?",
+   "a": "Often, once someone confirms what the wall carries and a beam is sized for it. That needs a building permit."
+  },
+  {
+   "q": "Can tenants stay during a remodel of another unit?",
+   "a": "Usually, if water shutoffs on shared stacks are scheduled and dust is contained to the unit being worked on."
+  },
+  {
+   "q": "What does a bedroom in the basement require?",
+   "a": "An escape opening that meets IRC R310, smoke alarms, and a plan for damp in the foundation."
+  }
+ ],
+ "sources": "Units per building: U.S. Census five-year survey 2020-2024, B25024. Egress: IRC R310. Code: 780 CMR."
+}

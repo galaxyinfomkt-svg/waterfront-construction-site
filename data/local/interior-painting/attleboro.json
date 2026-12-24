@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "attleboro",
+ "meta": "Interior painting in Attleboro, MA: rentals between tenants, plaster walls, the 6-square-foot lead threshold per room, and prep in occupied homes.",
+ "answer": "Waterfront Construction paints interiors in Attleboro, both in owner-occupied houses and in the rental units that make up about a third of the city's homes. Products and the general sequence are on the [interior painting page](/services/interior-painting); this page covers what older walls and rentals add.",
+ "sections": [
+  {
+   "heading": "Rentals and turnover",
+   "paragraphs": [
+    "Renters occupy 34% of Attleboro's occupied homes. A landlord can paint between tenants, when the unit is empty and the work moves quickly, or with tenants in place, which means scheduling room by room and keeping a path clear. Massachusetts also puts duties on a landlord when a child under six lives in a unit built before 1978. Repainting is not deleading, and the two should not be confused.",
+    "Turnover painting has its own checklist. Patch and spot-prime anchor holes left by the last tenant's shelves, wash kitchen and bath walls before coating, and pick one standard color and sheen for the building so the next touch-up matches without a full repaint. Keep the product names and colors on file for the unit."
+   ]
+  },
+  {
+   "heading": "The lead threshold, room by room",
+   "paragraphs": [
+    "With 61% of the city's homes built before 1980, many interiors have lead paint somewhere under the current coats, most often on window trim, doors and baseboards. Paid work that breaks up over 6 square feet of old paint inside a single room falls under the state's lead-safe procedure, and scraping one door plus its casing can exceed it. The room should be sealed with plastic, sanding done wet or with a HEPA-attached sander, and the cleanup finished with HEPA filtration and damp cloths."
+   ]
+  },
+  {
+   "heading": "Plaster, drywall and finish",
+   "paragraphs": [
+    "Walls in the older houses are often plaster over lath, and they crack at corners and above door heads as framing shifts with the seasons. A hairline gets mesh tape and a skim coat; plaster that has let go of its lath is screwed back with wide washers first, otherwise the same crack comes back through the new paint.",
+    "Drywall from the 1970s and 1980s brings its own issues: nail pops, flat paint over unprimed patches, and kitchen grease that must be washed off before new paint will bond. Textured ceilings of that period are worth testing for asbestos before anyone scrapes them. The [Attleboro page](/service-areas/attleboro) has more about the city's homes."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does interior painting need a permit?",
+   "a": "No building permit is needed. Lead-safe rules still apply in pre-1978 homes once the area threshold is passed."
+  },
+  {
+   "q": "Can we stay home while rooms are painted?",
+   "a": "Yes. Rooms are done one or two at a time, furniture is moved to the center and covered, and the room is usable again once the paint has dried."
+  },
+  {
+   "q": "Which sheen goes where?",
+   "a": "Matte hides uneven plaster and suits ceilings; a low-luster finish wipes clean in halls and family rooms; a harder gloss stands up to hands on trim and doors."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25003); 454 CMR 22.00; MA lead law.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "wakefield",
+ "meta": "Exterior painting in Wakefield, MA: prep on Greek Revival, Federal and Italianate trim, lead-safe scraping, and why no board reviews your colors.",
+ "answer": "Wakefield's recorded old houses are mostly Greek Revival, Federal and Italianate, and painting them is mostly a carpentry and prep job with a coat of paint at the end. Waterfront Construction repaints existing wood clapboard, shingles and trim here, and the scraping, priming and repairs should be priced as clearly as the paint. Coatings and the step-by-step process sit under [exterior painting](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old styles, specific weak spots",
+   "paragraphs": [
+    "The state's MACRIS inventory holds 407 Wakefield entries. Of those, 39 date before 1800, 242 to the 1800s and 110 to the first half of the twentieth century. Greek Revival leads the style counts with 66, then Federal with 52, Italianate with 51, Queen Anne with 50, Colonial Revival with 47 and Craftsman with 30.",
+    "Federal houses have thin, flat trim and multi-pane sash where putty dries out and lets water reach the muntins. On Greek Revival fronts the flat boards under the eaves and the broad corner boards open at their seams, and the end grain at the bottom of each board drinks water. Italianate eaves rest on brackets whose upper faces collect snowmelt. Queen Anne walls change texture from clapboard to cut shingles at each floor, which multiplies the hand work on every elevation. Craftsman houses usually have deep rafter tails, and the tails rot first.",
+    "On any of them, the prep line on the estimate should say how loose paint comes off, what gets primed, which rotten pieces are replaced or consolidated with epoxy, and what is caulked versus left open to drain."
+   ]
+  },
+  {
+   "heading": "Lead comes off with the paint",
+   "paragraphs": [
+    "Coatings put on before 1978 are treated as lead paint. When paid outdoor work breaks up over 20 square feet of them, Massachusetts lead-safe practices apply: ground cover weighted at the edges, wet scraping, no open-flame burning, and a daily cleanup of chips. Power sanding without a shroud and HEPA vacuum should not be on the menu. Ask the painter to say on paper how chips will be collected and where they go.",
+    "Bare wood exposed by scraping needs primer within days, before it greys. An oil-modified or bonding primer goes on bare spots and chalky old paint, then two finish coats of exterior acrylic."
+   ]
+  },
+  {
+   "heading": "Colours and permits",
+   "paragraphs": [
+    "The state building code, 780 CMR, asks for no permit to repaint. Wakefield also has no local historic district, so no commission reviews paint colors, even on houses inside one of its National Register districts such as the Common or Yale Avenue. The choice is yours. Wakefield's other rules, including the demolition bylaw, are summarized on [the town overview](/service-areas/wakefield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How long should an exterior paint job last here?",
+   "a": "That depends on the prep, the exposure and the wood. South and west walls weather fastest; checking and touching them up every few years stretches the time before a full repaint."
+  },
+  {
+   "q": "Can you paint over peeling paint?",
+   "a": "Not without scraping it first. New paint stuck to failing paint lifts with it; loose material has to come off, and bare edges need feathering and primer."
+  },
+  {
+   "q": "Is it worth stripping the house to bare wood?",
+   "a": "Only where paint layers have failed down to the wood across a whole wall. Full stripping is slow and, on old paint, falls entirely under the lead rules."
+  }
+ ],
+ "sources": "Inventory: Massachusetts Historical Commission (MACRIS, through MassGIS). Rules: 454 CMR 22.00 and 780 CMR.",
+ "derived": {}
+}

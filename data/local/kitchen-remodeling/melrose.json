@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "melrose",
+ "meta": "Kitchen remodeling in Melrose, MA: plaster walls, old wiring and gas lines, National Grid service, the trades and permits a new layout brings.",
+ "answer": "A kitchen remodel in Melrose is usually an old room getting a new life, and the walls decide much of the budget. Plaster, early wiring, iron or galvanized pipe and a gas line from National Grid all shape where the sink and range can go. Cabinet and counter choices are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening walls in an older house",
+   "paragraphs": [
+    "Many kitchens here sit inside houses that went up before the Second World War. Behind the plaster that can mean wiring with cloth insulation, ungrounded circuits added in stages, and drain lines of cast iron with galvanized branches that narrow from the inside. Nobody sees any of it until demolition, so the written estimate should say how it handles surprises: a unit price per circuit, per fixture line, or an allowance with a clear limit.",
+    "Old plaster on wood lath is heavy and dusty to remove. If only one wall is changing, patching plaster to new drywall at a clean seam keeps the rest of the room undisturbed. Before demolition on a pre-1978 house, painted surfaces should be treated as containing lead unless a test says otherwise, with containment and cleanup to match."
+   ]
+  },
+  {
+   "heading": "Layout, utilities and the trades",
+   "paragraphs": [
+    "National Grid supplies both gas and electricity in Melrose. Relocating a gas range or adding a gas cooktop means a licensed gas fitter runs the line and takes out the permit; going to induction instead calls for a large dedicated circuit, and an older panel may lack the spaces. Have the electrician open the panel at the first visit, because a service upgrade brings in the utility and can reshape the plan.",
+    "Shifting the sink across the room means the drain has to reach the stack with proper slope and a vent. In a house with a basement this is usually solvable; over a slab or a finished ceiling, it is harder. A licensed plumber permits that work.",
+    "New cabinets, tops and finishes in the same footprint are permit-free. Taking out or widening a wall is not, and if the wall holds up the floor above, a properly sized header or beam is installed before the old studs come out."
+   ]
+  },
+  {
+   "heading": "What to settle at the estimate",
+   "paragraphs": [
+    "With a median owner-occupied home value of $822,900 in Melrose, the kitchen is a large investment in a valuable house, so the scope should be on paper before anything is ordered: which walls move, which stay, who supplies appliances, and how long cabinets take to arrive. The [Melrose city page](/service-areas/melrose) lists what else is known about the local housing stock."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we documented",
+  "text": "The one kitchen we have photographed for the site is in Mansfield, roughly 30 miles south of Melrose. It has white shaker boxes, a dark stone island whose top folds down to the floor at the ends, three glass pendant lights and gray tile behind the counters. Only the finished room is pictured; there is nothing on what the walls held or on the old layout."
+ },
+ "faqs": [
+  {
+   "q": "How do we eat while the kitchen is torn out?",
+   "a": "Set up a stopgap kitchen in the dining room or basement with the old fridge, a microwave and a plug-in cooktop. Decide in advance where dishes get washed."
+  },
+  {
+   "q": "Is an architect necessary?",
+   "a": "Not for a kitchen that keeps its footprint. Moving a bearing wall or adding space generally needs a stamped plan or an engineer's beam calculation for the permit."
+  },
+  {
+   "q": "Is opening the kitchen to the dining room realistic in an old house?",
+   "a": "Often yes, but the wall frequently carries load and may hide a heating pipe or duct. Have it inspected from the basement and the floor above before deciding."
+  }
+ ],
+ "sources": "Census ACS 2020-24, median value; MassGIS utility layers; 454 CMR 22.00.",
+ "derived": {}
+}

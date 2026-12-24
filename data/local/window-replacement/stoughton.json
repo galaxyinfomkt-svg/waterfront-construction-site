@@ -1,0 +1,44 @@
+{
+ "service": "window-replacement",
+ "town": "stoughton",
+ "meta": "Replacement windows in Stoughton, MA: insert or full-frame on older frames, glass for gas and oil heat, lead-safe work and the town permit.",
+ "answer": "In Stoughton, where gas heats 58 percent of occupied homes and heating oil another 24 percent, the glass you choose is measured against a fuel bill. We swap out windows in Stoughton homes, sort out with the owner whether each opening gets a pocket insert or a full tear-out, and handle the building permit Massachusetts asks for. Frame materials and glass packages are compared on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Fuel, glass and what the bill shows",
+   "paragraphs": [
+    "Survey data for the 11,302 occupied homes break down this way: 6,517 on utility gas, 2,763 on oil, 1,471 on electricity, and a few hundred on bottled gas, wood, solar or nothing at all. Gas here is delivered by Eversource and power by National Grid. The fuel decides how quickly a better window repays itself. On oil or electric resistance heat, a lower U-factor shows up faster on the bill than it does in a house burning gas.",
+    "Get the NFRC sticker figures for each unit in the quote: U-factor, SHGC and air leakage. Low-e coatings and an argon fill are the usual way to bring U-factor down. Facing south or west, more SHGC warms a room in January; on a sunny kitchen or bedroom wall it can overheat the room in July. Stoughton has followed the state's stretch energy code since July 2015, which governs new work and additions more than one-for-one window swaps, but it is a fair benchmark for what a good window should reach."
+   ]
+  },
+  {
+   "heading": "Pocket unit or tear-out",
+   "paragraphs": [
+    "A pocket unit drops into the old jamb once the sashes, balances and stops are pulled, so inside casing and outside cladding stay put; it only makes sense in a frame that is square and sound. Tearing out the whole frame exposes the framed opening and lets the installer replace a rotted sill, insulate the gap around the frame and flash the opening properly into the wall wrap.",
+    "Houses from the town's busiest building years, the 1960s and 1970s, often have wood or early aluminum frames that have shifted or let water in at the bottom corners. Have the estimator probe the sills with an awl and check whether the frames are square before agreeing to inserts; a soft sill under a new insert will keep rotting out of sight.",
+    "Every window replacement in a house built before 1978 counts as lead work under Massachusetts rules, regardless of size, because the friction surfaces of old sashes are a common source of lead dust. The written estimate should say who does the lead-safe setup and cleanup. The Building Department's address and filing method are on our [Stoughton page](/service-areas/stoughton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our gallery",
+  "text": "Our documented glass work is in Lynnfield, 29 miles north. Dark-framed units went into a two-story addition, with a trio of round-topped ones among them, and the original house's upper floor got new units after it was wrapped. Those pictures show finished openings; none of them records a choice between a pocket unit and a tear-out in an old jamb."
+ },
+ "faqs": [
+  {
+   "q": "Will Stoughton want a permit for my new windows?",
+   "a": "Yes. State code treats window replacement as permitted work, and the application goes to the town before installation."
+  },
+  {
+   "q": "Triple glazing on a house that burns gas: does it pay?",
+   "a": "Compare the U-factor gain against the price difference. On gas the payback is slower than on oil or electric heat, so double-pane low-e with argon is often enough."
+  },
+  {
+   "q": "Is there still a federal credit for efficient windows?",
+   "a": "Not any more. The 25C credit stopped covering anything installed once 2025 ended."
+  }
+ ],
+ "sources": "ACS heating-fuel table; MassGIS utilities; DOER stretch code list; 454 CMR 22.00.",
+ "derived": {}
+}

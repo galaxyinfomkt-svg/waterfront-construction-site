@@ -1,0 +1,38 @@
+{
+ "service": "interior-painting",
+ "town": "ware",
+ "meta": "Interior painting in Ware, MA: 71% of homes built before 1980, wood-heated rooms, rentals between tenants, lead rules per room and prep.",
+ "answer": "Most Ware homes are old enough that lead paint is a fair question under the newer coats, and the prep has to account for it. We paint interiors in Ware from Northborough, about 31 miles east. Products, preparation and process are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old walls under new paint",
+   "paragraphs": [
+    "By the Census count, 71% of Ware homes were built before 1980. The state draws its lead line at 1978, so in most houses in town the original layers should be treated as leaded until a test shows otherwise. Breaking up more than 6 square feet of painted surface in any one room, whether by scraping, sanding or cutting, triggers the lead-safe rules: plastic sheeting, no machine sanding without dust capture, HEPA cleanup and a check before the room is used again.",
+    "Plaster in those houses cracks along the lath and at the corners of door openings. A crack filled with setting compound and mesh tape stays closed; one filled with spackle alone usually telegraphs through the new paint within a season. Glossy old trim has to be cleaned and scuff-sanded, inside the lead rules, or coated with a bonding primer before latex goes on."
+   ]
+  },
+  {
+   "heading": "Wood heat and rental turnovers",
+   "paragraphs": [
+    "Wood is the main heat in 391 Ware homes, about 9%. Rooms with a stove collect a film of soot and resin on the ceiling and upper walls, and paint rolled over it peels or lets stains bleed through. Wash those surfaces first, then use a stain-blocking primer. Check the chimney side of the room for hairline cracks too, since repeated heating can open them.",
+    "Renters occupy 28% of Ware homes, and a landlord repainting between tenants has different priorities from an owner-occupant. A flat finish hides wall flaws but scuffs easily; eggshell or satin wipes clean in hallways and kitchens. Picking one standard color and sheen per building keeps touch-ups invisible and keeps paint stock simple for the owner. Painting needs no building permit, and the [Ware service-area page](/service-areas/ware) covers the town."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does every old room need lead precautions?",
+   "a": "Only when more than 6 square feet of painted surface in a room is disturbed. Painting over intact paint stays outside the rule."
+  },
+  {
+   "q": "Why do ceilings near a wood stove need extra prep?",
+   "a": "Soot and resin stop new paint from bonding. Washing and a stain-blocking primer come first."
+  },
+  {
+   "q": "What sheen holds up in a rental?",
+   "a": "Eggshell or satin on walls and semi-gloss on trim clean better than flat between tenants."
+  }
+ ],
+ "sources": "Age, fuel and tenure: U.S. Census five-year survey 2020-2024, B25034, B25040, B25003. Lead: 454 CMR 22.00."
+}

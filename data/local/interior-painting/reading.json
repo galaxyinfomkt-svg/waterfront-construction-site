@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "reading",
+ "meta": "Interior painting in Reading, MA: plaster and drywall prep, the 6 sq ft lead threshold per room, rooms still in use. Free written estimate.",
+ "answer": "Three of every four homes in Reading went up before 1980. Waterfront Construction paints interiors there with that age in mind: plaster that cracks along its own lines, trim with decades of oil enamel underneath, and room-by-room lead rules for anything older than 1978.",
+ "sections": [
+  {
+   "heading": "Plaster, enamel and what to fix first",
+   "paragraphs": [
+    "According to the Census, 75% of the town's housing predates 1980, and a good part of it has walls of plaster over wood or metal lath. Plaster holds paint better than drywall, but it splits over doorways and along ceiling lines as framing shrinks and settles. Small splits are widened a little, bridged with fiberglass mesh and skim-coated. Where a section has let go of the lath, a knuckle tap gives a dull sound; it needs screws with plaster buttons or a cut-out and patch, otherwise the repair reopens.",
+    "Old woodwork usually carries layers of oil-based enamel. Water-based paint rolled straight over it will lift with a fingernail. Rub a hidden spot with denatured alcohol: if the finish softens it is latex, if not it is oil and needs scuff sanding plus an adhesion primer."
+   ]
+  },
+  {
+   "heading": "Lead in a single room",
+   "paragraphs": [
+    "For a house older than 1978, the state lead-safe rule starts once paid work disturbs over 6 sq ft of painted surface within one room. Scraping a sill, sanding a stair rail and stripping some baseboard reach that figure fast. Beyond it, the room gets plastic on the floor, doorways sealed, cleanup with a HEPA vacuum and a verification wipe before the plastic comes down.",
+    "Each room on the estimate should be marked as over or under that line, with the added cost shown. Power sanding without a vacuum shroud and heat guns above the allowed temperature are not options on old finishes."
+   ]
+  },
+  {
+   "heading": "Keeping the house usable",
+   "paragraphs": [
+    "If the household stays put, plan a sequence: a couple of rooms at a time, the kitchen and a bathroom always reachable, furniture grouped and covered in the middle of the room instead of hauled to the garage. Waterborne paints with low solvent content dry with little smell, so a bedroom painted in the morning can usually be slept in that night.",
+    "No building permit is involved in painting. Sheen, color and product choices are on our [interior painting page](/services/interior-painting); the town's housing profile is on our [Reading page](/service-areas/reading)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do ceilings need a special paint?",
+   "a": "A flat ceiling paint hides roller marks and small dents and reflects light evenly. In a low room, a ceiling a shade lighter than the walls can make it feel taller."
+  },
+  {
+   "q": "Which finish holds up in a kitchen or bathroom?",
+   "a": "Satin or eggshell on walls and semi-gloss on trim wipe clean and shed moisture better than flat paint."
+  },
+  {
+   "q": "Repair the plaster or cover it with drywall?",
+   "a": "If most of it is still holding tight to the lath, repair. Laminating drywall over plaster changes the depth at every window and door casing, which then has to be extended."
+  }
+ ],
+ "sources": "Year built: Census ACS 2020-24, B25034. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

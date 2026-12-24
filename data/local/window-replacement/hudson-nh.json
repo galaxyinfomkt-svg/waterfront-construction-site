@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "hudson-nh",
+ "meta": "Window replacement in Hudson, NH: the town requires a permit for residential windows, and the house's heating fuel should steer the glass you buy.",
+ "answer": "Waterfront Construction replaces windows in Hudson, NH, and here the town's permit FAQ is explicit: residential windows need a building permit, even though siding and roofing do not. That puts an application with Inspectional Services ahead of the first cut. Frame types and glass packages are explained on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What heats the house changes the glass",
+   "paragraphs": [
+    "Of the 9,930 occupied homes in Hudson, the Census counts 4,512 heated by utility gas, 2,317 by fuel oil, 1,746 by bottled propane, 953 by electricity and 209 by wood. Put as shares, that is 45% gas, 23% oil, 18% propane and 10% electric.",
+    "The fuel matters because the cost of a lost BTU is not the same in every house. A home on oil or propane, which together cover about four in ten households, pays delivered-fuel prices for every bit of heat that leaks out through glass, so a lower U-factor earns its cost back faster there than in a house on gas. On an electric-resistance house the same logic is sharper still. For a south wall with good sun, a higher solar gain coating can help in winter; on a west wall over a deck it can overheat the room in July. The quote should list U-factor and solar heat gain for each opening, not one number for the whole order."
+   ]
+  },
+  {
+   "heading": "Insert or full frame",
+   "paragraphs": [
+    "An insert sits inside the existing frame and keeps the interior trim and exterior casing. It works when the old frame is square, dry and solid. A full-frame replacement strips the opening to the rough framing, which lets the crew insulate the gaps around the unit, replace a rotted sill and flash the rough opening properly into the wall's weather barrier. In houses from the 1970s and 1980s the original units were often wood or early vinyl in frames that may have taken water for decades; pull a piece of interior trim on one window before deciding.",
+    "Ask for every window to be measured on site and listed by room, size, type and operation, and for the estimate to say what happens to the casing and the sill if rot is found."
+   ]
+  },
+  {
+   "heading": "The permit and the paint",
+   "paragraphs": [
+    "Since Hudson wants a permit for this job, the application will go through the town's review before work starts; the steps are on our [Hudson, NH page](/service-areas/hudson-nh). On a house built before 1978, the old window parts can carry lead paint, and federal EPA renovation rules call for lead-safe work practices when a contractor disturbs them. Ask how the crew contains dust and cleans up."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows on a documented job",
+  "text": "In Lynnfield, MA, about 25 miles southeast, black windows went into a new two-story addition, three of them arched-top units, and the main house's second floor was wrapped and fitted with new windows. The photos show the units set in wrapped walls. They do not show a Hudson permit or an insert replacement."
+ },
+ "faqs": [
+  {
+   "q": "Does replacing one window also need a permit in Hudson?",
+   "a": "The town's FAQ says residential windows require a permit without naming a minimum count, so ask Inspectional Services before ordering even a single unit."
+  },
+  {
+   "q": "Are triple-pane windows worth it?",
+   "a": "They lower the U-factor and cut noise, but they weigh more and cost more. On a house heated with oil or propane the payback is shorter than on gas."
+  },
+  {
+   "q": "Can windows be replaced in winter?",
+   "a": "Yes, one opening at a time, so each room is open only briefly. The foam and sealants must be rated for the temperature on the day."
+  }
+ ],
+ "sources": "Hudson Inspectional Services FAQ, search-engine copy read 2026-12-24; US Census ACS 2020-2024 (B25040).",
+ "derived": {}
+}

@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "stoughton",
+ "meta": "Bathroom remodels in Stoughton, MA: small postwar baths, moving a drain, fan ducts that reach outdoors, waterproofing behind tile, and rental units.",
+ "answer": "A Stoughton bathroom remodel is usually a fight for inches inside a room laid out decades ago, plus decisions about drains and air that the tile will hide for good. Our crews take Stoughton bathrooms apart and put them back together in houses and rental units alike, from a retiled tub alcove to a gutted room with the toilet in a new spot. For shower systems, tile choices and glass, see the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Narrow baths from the postwar years",
+   "paragraphs": [
+    "Survey figures date about 7 percent of Stoughton's housing to the 1940s and another 12 percent to the 1950s, 19 percent between them. House plans of that period tended to squeeze one full bath into a narrow room with a heavy enameled tub wedged across the far wall. Swapping that tub for a curbless or low-curb shower can work, but the drain under the tub sits where it sits. Shifting it a few inches toward the center of a new shower pan means opening the floor and re-pitching the line back to the stack, and that work goes on a plumbing permit that only a plumber holding a Massachusetts license can pull. The same is true when the toilet or vanity drain moves.",
+    "Old iron waste pipe and galvanized supply found under those floors are often worth replacing while the room is open. Ask the estimator how the old pipe will be judged once it is exposed and how a replacement would be priced."
+   ]
+  },
+  {
+   "heading": "Water and air",
+   "paragraphs": [
+    "Tile is not waterproof; grout passes water through to whatever is behind it. In a shower the wall needs either a sheet or liquid-applied membrane over cement board, or a foam board system with sealed seams, carried into the pan without a gap. Ask which system the bid uses and whether the shower pan will be flood-tested before tile goes down.",
+    "The exhaust fan must discharge directly outside through a duct, never into the attic or a soffit vent where moist air condenses on the roof sheathing. Pick a fan rated for the room's volume, keep the duct short and smooth with a damper at the outlet, and put the fan on a humidistat or run-on timer so it clears the mirror after the water is off. Ground-fault protection is required on each outlet in the bathroom."
+   ]
+  },
+  {
+   "heading": "Rental units and shared buildings",
+   "paragraphs": [
+    "About 26 percent of the occupied homes in Stoughton are rented. Bathrooms in a rental often need to be back in service quickly between tenants, which favours a scope planned to the fixture: a tub-to-shower conversion with no moved drains, a vanity swap, a new fan. In an apartment over another unit, a leak test before the ceiling below is closed is worth asking for. New tile by itself goes ahead without a building permit; how the Pearl Street office takes filings for the rest is on our [Stoughton page](/service-areas/stoughton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have finished",
+  "text": "Several bathroom jobs share one album in our gallery, posted without town names. You will find tiled walk-ins, two corner showers with angled fronts and a tub fitted with one swinging glass screen, no metal frames anywhere. Because each was shot when finished, the waterproofing and drains stay hidden behind the tile."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub be turned into a walk-in shower in a small bathroom?",
+   "a": "Usually, if the floor framing allows the drain to be placed for a proper pan slope. It needs a plumbing permit if the drain moves."
+  },
+  {
+   "q": "Does my bathroom need a building permit in Stoughton?",
+   "a": "Retiling and fixture swaps in place do not. Moving walls needs a building permit, and moving drains needs a plumbing permit."
+  },
+  {
+   "q": "My fan runs but the mirror stays fogged. Why?",
+   "a": "Often the duct is too long, crushed or ends in the attic. A fan sized to the room and ducted straight outside works much better."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); state plumbing and electrical permit rules.",
+ "derived": {
+  "19": "7+12",
+  "26": "100-74"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "service": "decks",
+ "town": "ware",
+ "meta": "Deck building in Ware, MA: about 142 frost nights a year and 7 nights at or below zero. Footings, ledger flashing, wetland review and permits.",
+ "answer": "Planning a deck in Ware, roughly 31 miles west of our Northborough yard, starts underground. The ground there spends much of the year freezing and thawing, so footings and the connection to the house carry most of the design work. Framing and board materials in general are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "A long freeze season under the posts",
+   "paragraphs": [
+    "Averaged over 1991-2020, the NOAA grid point at Ware's centre records about 142 nights a year at or below freezing, with single years ranging from 119 to 161. On roughly 7 nights a winter the low reaches zero Fahrenheit or colder. Soil that freezes and thaws that often heaves anything resting near the surface: precast blocks set on the lawn, shallow sonotubes, posts buried in gravel.",
+    "Footings belong below the frost depth the building official enforces, on undisturbed soil, sized for the load each post carries. Ask how deep the holes will be and whether the inspector will see them open before concrete goes in. Posts should sit on metal bases above the concrete, not buried in it, so end grain does not soak up water.",
+    "Freeze-thaw also works on the fasteners. Pressure-treated lumber is corrosive to plain steel; hangers and screws should be hot-dip galvanized or stainless, matched to the treatment rating on the lumber tag."
+   ]
+  },
+  {
+   "heading": "The ledger, the yard and the permit",
+   "paragraphs": [
+    "On an attached deck, the ledger board is where most failures start. It should be through-bolted or fixed with structural screws into the rim joist of the house, never nailed, and capped by flashing that throws water clear of the board rather than into the wall. On old houses with stone or brick foundations and no solid rim, a freestanding deck carried on its own beam line is often the cleaner answer.",
+    "If your lot has a stream, a wet hollow or a pond somewhere near the yard, check the distance. When any part of the work lands inside 100 feet of a wetland edge, state rules (310 CMR 10.02) can send the plan to the local Conservation Commission before construction. Mark the wet areas on your plot plan early so that review does not surprise you.",
+    "Fastening a deck to the house means filing for a permit; the office and the online portal are on the [Ware service-area page](/service-areas/ware)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Photos from one of our decks",
+  "text": "The deck we have photographed most fully wraps an above-ground pool in Salem, NH, around 64 miles northeast of Ware. Look for the treated-lumber frame, gray boards edged with a border course, white rails holding black balusters, and steps both from the house and from the lawn. Those pictures are of the finished structure; they do not show footings dug through frozen soil."
+ },
+ "faqs": [
+  {
+   "q": "Are precast deck blocks enough for an attached deck?",
+   "a": "No. They rest on the surface and ride up and down with frost, while a code footing sits below the frost depth."
+  },
+  {
+   "q": "When should deck footings be dug in Ware?",
+   "a": "Before the ground locks up for the winter, so holes can be dug and inspected easily. Framing and boards can go on in cold weather."
+  },
+  {
+   "q": "My yard backs onto a brook. Does that change anything?",
+   "a": "Measure from the wet edge. Inside 100 feet, plan for a conservation filing ahead of the deck permit."
+  }
+ ],
+ "sources": "Frost and cold: NOAA normals on the PRISM grid, 1991-2020. Wetlands: 310 CMR 10.02. Building code: 780 CMR."
+}

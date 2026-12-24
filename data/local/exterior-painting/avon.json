@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "avon",
+ "meta": "Exterior painting in Avon, MA: 137 inventoried historic buildings, Greek Revival and Italianate trim, lead-safe prep before 1978, no district color review.",
+ "answer": "On an older Avon house, the brush work is the short part of an exterior repaint; most of the hours go into scraping, mending and priming clapboard and trim that may predate 1900. Waterfront Construction repaints house exteriors in Avon, and each stage of the work, from washing to the final coat, is set out on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Avon's listed buildings",
+   "paragraphs": [
+    "State historical records include 137 buildings in Avon. Nine carry dates earlier than 1800, 105 belong to the nineteenth century, 21 to the early twentieth, and the earliest date given is 1745. Among recorded styles, Greek Revival leads with 14, then Italianate with 11, Queen Anne with 9 and Victorian Eclectic with 8.",
+    "Style tells a painter where the hours will go. A Greek Revival front has broad flat boards at the corners, a plain band under the eaves and a pedimented or pilastered doorway, all big surfaces that are quick to coat once scraped. Italianate eaves sit on carved brackets with deep underside shadows, and Queen Anne porches add spindles, fishscale shingles and lathe-turned posts. Every one of those profiles traps layers of paint in its recesses, and the hand scraping there can outweigh the time spent on open siding."
+   ]
+  },
+  {
+   "heading": "Scraping old paint safely",
+   "paragraphs": [
+    "Of the town's homes, 64% existed by 1960, decades ahead of the 1978 cutoff for lead paint. Once outdoor prep breaks up more than 20 square feet, Massachusetts lead-safe practice takes over: sheeting spread under the work area, no torches and no power sanders without a HEPA shroud, and chips collected at the end of each day. Look for that commitment, in writing, in any quote.",
+    "Moisture, not age, kills most paint jobs. When one wall peels down to gray wood while the others hold, look for the cause: an overflowing gutter, a leaking roof edge, or steam from a bath or kitchen pushing out through the wall. Fix that, or the new coat blisters the same way. Soft sill ends and rotted window aprons get cut out and patched with new wood or epoxy filler ahead of primer."
+   ]
+  },
+  {
+   "heading": "Color is the owner's call",
+   "paragraphs": [
+    "The state record shows Avon with neither a local historic district nor a National Register district, so no board reviews exterior colors in town, and the Massachusetts building code does not require a permit to paint. The only approvals left are a condominium association's, where one exists. The town offices are listed on our [Avon page](/service-areas/avon).",
+    "For the period houses above, three colors usually read correctly: one for the body, one for trim, and a darker accent on doors or window sash. Brush a sample square of each onto a sunny wall and a shaded one before ordering gallons."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is there lead in the paint on my window trim?",
+   "a": "On a house older than 1978, plan as if there is. A certified lead inspector or an EPA-recognized test kit gives a real answer."
+  },
+  {
+   "q": "Can an exterior still be painted in late autumn?",
+   "a": "Check the lowest application temperature printed on the can, and watch the overnight forecast, since the coating cures through that first cold night."
+  },
+  {
+   "q": "Does my house need stripping down to bare wood?",
+   "a": "Rarely the whole house. Remove paint where it has let go; well-bonded old coats, once scraped and primed, make a stable base, and stripping everything multiplies lead dust."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

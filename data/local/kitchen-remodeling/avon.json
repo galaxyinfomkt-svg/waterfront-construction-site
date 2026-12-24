@@ -1,0 +1,45 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "avon",
+ "meta": "Kitchen remodeling in Avon, MA: 1950s postwar houses, old circuits and pipe behind the walls, which trade pulls which permit, and the order of work.",
+ "answer": "Close to one Avon house in four dates from the 1950s, which means a new kitchen here often starts by opening walls framed just after the war. Waterfront Construction plans and builds kitchens in Avon, and the full sequence, from first sketch to installed cabinets, is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "A town built in two waves",
+   "paragraphs": [
+    "Avon's year-built table is lopsided. Of today's homes, 37% predate 1940, 3% came in the 1940s and 24% in the 1950s, so 64% were standing before 1960. Later decades added much smaller shares.",
+    "Worn doors and laminate are the visible part of a postwar kitchen; the wiring is the hidden one. A room of that vintage might feed its whole counter from one shared circuit, whereas the electrical code now wants a pair of 20-amp countertop circuits and separate feeds for appliances like the dishwasher. Houses that age also tend to have plaster over lath, steel water pipe that rusts shut from the inside, and heavy iron drains. Get a written answer, with a figure, for what changes if any of that is found during demolition.",
+    "In the older pre-1940 houses, expect floors that are out of level and walls that are not square. Cabinets and counters are shimmed and scribed to that, so ask how the installer plans to handle it."
+   ]
+  },
+  {
+   "heading": "Trades, permits and order of work",
+   "paragraphs": [
+    "Swapping cabinets, tops and finishes is outside the building permit in Massachusetts. Removing or moving a wall is not, and each trade carries its own paperwork: the electrician files for new circuits, the plumber or gas fitter for a relocated sink or gas pipe. With 48% of Avon homes on utility gas, switching between a gas range and induction is a real decision, and a hood ducted to the outdoors belongs in the plan either way.",
+    "The sequence matters: layout and appliance sizes first, then demolition, rough plumbing and wiring, inspections, insulation, drywall, cabinets, and the countertop template only after the base cabinets are set and level. Changing the plan after rough-in is where budgets slip.",
+    "The permit desk for the town is listed on our [Avon page](/service-areas/avon)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we finished nearby",
+  "text": "Eleven miles southwest, in Mansfield, is the kitchen we have on record closest to Avon. It pairs white shaker boxes with an island in dark, veined stone that drops to the floor at the ends, under a row of three glass pendants, with gray tile behind the counters. Only the finished space was photographed, so the rough-in stage is not shown."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep the layout and only change the cabinets?",
+   "a": "Keeping the footprint is the simplest route for paperwork. Relocate the sink or the range and you add trade permits."
+  },
+  {
+   "q": "Will all the old plaster have to come out?",
+   "a": "No, only the sections cut open for new wire or pipe. The seam where old plaster meets drywall needs a careful taped joint, or it cracks."
+  },
+  {
+   "q": "What should a kitchen estimate list?",
+   "a": "Cabinets, counters, appliances, each trade and any allowances on separate lines, plus a stated price for old wiring or pipe found during demolition."
+  }
+ ],
+ "sources": "Census ACS 2020-24 year built (B25034) and heating fuel (B25040); 780 CMR.",
+ "derived": {}
+}

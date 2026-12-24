@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "stoughton",
+ "meta": "Home additions in Stoughton, MA: setbacks on detached lots, sewer or septic, the by-right ADU rule, roof snow load, and tying into an older house.",
+ "answer": "Adding space to a Stoughton house starts with the lot: where the zoning lines fall, how the house drains, and whether the extra space enlarges the family's house or becomes its own unit. Waterfront Construction designs and builds additions here, from a porch closed in on a ranch to a second story or an accessory apartment, and files the permit no addition can skip. The full sequence is set out on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room on a detached lot",
+   "paragraphs": [
+    "Stoughton has 7,339 detached single-family houses, 63 percent of its housing by Census count, and on lots like those the first questions are about lines on the ground. Before any drawing, find out the zoning district the lot sits in and its front, side and rear setbacks, along with any limit on lot coverage. A surveyed sketch of the lot, showing the house measured to each boundary, shows quickly whether a rear addition fits or whether going up is the better path. If the addition needs relief from a setback, a zoning hearing comes before the building permit, and that adds time to the calendar.",
+    "The survey's median home value in town is $523,800. That helps frame how much new space a house can carry without outpacing the street, a question worth putting to an appraiser or agent as well as to the builder."
+   ]
+  },
+  {
+   "heading": "Drainage and the backyard cottage",
+   "paragraphs": [
+    "An added bedroom means different paperwork depending on where the toilets drain. With an on-site system, Title 5 sizes the leach field by bedroom count, so health officials look at the plan; homes tied to municipal sewer skip that review. Check the property's sewer status with the town before the floor plan is fixed.",
+    "State law has, from February 2, 2025, let a single-family lot carry one ADU with no special permit, capped at 900 square feet or at half the primary dwelling's floor area if that is less. An apartment for a parent or a rental over the garage becomes possible that way, though it is still built under a building permit and inside Stoughton's dimensional limits."
+   ]
+  },
+  {
+   "heading": "Joining new to old",
+   "paragraphs": [
+    "Rafters on the new section must be sized for 35 psf of ground snow, the code figure for Stoughton, and for the drift that piles up where a low roof butts into a higher wall. Where the addition ties in, the existing house may sit out of level or out of square after decades, and the floor heights rarely match the new framing exactly. Ask how the crew will handle the transition at the floor, how the new roof will be flashed into the old wall, and whether the boiler or furnace has capacity left for the new rooms. How the town takes permit applications is on our [Stoughton page](/service-areas/stoughton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition under way",
+  "text": "Thirteen miles northwest, in Needham, we photographed a roofed porch being added to a colonial: the trench dug beside the house, fresh concrete for the foundation, then posts and rafters going up against a wrapped wall. That record is of a porch while under construction; it does not cover enclosed living space or a second floor."
+ },
+ "faqs": [
+  {
+   "q": "Could my Stoughton lot hold an in-law unit?",
+   "a": "Very likely, if it stays within the state size caps; one ADU per single-family lot is allowed by right, and it still goes through the building permit."
+  },
+  {
+   "q": "Second story or a rear addition?",
+   "a": "Setbacks, what the current foundation and walls can carry, and drainage capacity settle it. Measure the lot, then look at the attic and cellar."
+  },
+  {
+   "q": "Will one more bedroom matter to my septic?",
+   "a": "It can. Title 5 links design flow to bedrooms, so the health board reviews the change and may ask for a larger system."
+  }
+ ],
+ "sources": "ACS building-type and value tables; state snow table; Title 5; state ADU statute.",
+ "derived": {}
+}

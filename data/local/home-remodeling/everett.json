@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "everett",
+ "meta": "Remodeling in Everett, MA: reworking floor plans in two- and three-family houses and condo units, bearing walls, shared systems and basement rooms.",
+ "answer": "Changing a floor plan in Everett almost always happens inside a building shared with other households. Waterfront Construction opens up rooms, moves walls and finishes basements, handling the beam sizing, the trades and the permits the change brings. The steps of a layout remodel in general are on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condo units in apartment blocks",
+   "paragraphs": [
+    "Beyond the two-families and triple-deckers, Everett has 4,090 homes in buildings with five units or more. In a condominium of that size the owner controls the space inside the unit walls, while the association controls structure, shared plumbing and heating, and the exterior. Read the master deed and rules before drawing anything: many associations require board approval for plans, set working hours, and ask the contractor for proof of coverage and a deposit for elevator pads or hallway damage.",
+    "Walls between units and between floors are fire separations, and a remodel cannot weaken them. Risers serving neighbors may run through the very partition you want removed, and relocating a shared riser is a building-wide decision, not a unit decision."
+   ]
+  },
+  {
+   "heading": "Bearing walls in two- and three-family houses",
+   "paragraphs": [
+    "In a classic triple-decker the stair hall and the chimney fix much of the plan, and a wall running down the middle of the building usually carries the floors above. Opening it means a beam designed for the load, posts carried down through each floor to a footing in the basement, and temporary shoring while the wall comes out. The unit below is affected too, since the posts pass through it. Ask who calculates the beam, who inspects it, and where each post lands.",
+    "Moving walls or changing the layout needs a building permit, and plumbing, gas or electrical changes are filed separately by licensed trades. A complete estimate lists each permit, who pulls it and what inspection it brings, so nothing appears as an extra halfway through."
+   ]
+  },
+  {
+   "heading": "Basements in old buildings",
+   "paragraphs": [
+    "An Everett basement under a multi-family is usually low, sometimes wet after a storm, and crowded with a meter and heating plant for each unit. Before turning it into living space, measure clear height under ducts and beams, watch where water comes in during heavy rain, and plan access panels for valves and shutoffs the other units depend on. Any basement bedroom needs an escape window or door of code size. Filing details for the city are on our [Everett page](/service-areas/everett)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can two units be merged into one home?",
+   "a": "That changes the building's unit count, so it is a zoning question for the city before it is a construction question."
+  },
+  {
+   "q": "Does the condo board have to sign off?",
+   "a": "Usually yes, under the association documents, in addition to the city permit."
+  },
+  {
+   "q": "Is a shared basement a candidate for a bedroom?",
+   "a": "Only if headroom, dryness, an egress opening and access to the other units' equipment can all be solved."
+  }
+ ],
+ "sources": "ACS 5-year estimates through 2024 (B25024); 780 CMR; IRC R310.",
+ "derived": {}
+}

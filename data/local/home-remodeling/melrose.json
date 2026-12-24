@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "melrose",
+ "meta": "Home remodeling in Melrose, MA: single houses, two-families and condo buildings, bearing walls, basement bedrooms with egress, and permits.",
+ "answer": "Remodeling a house in Melrose means changing the layout of a building that may already have been remodeled several times, and the kind of building sets the rules. A single house, a two-family and a condominium in a larger building each bring different approvals before a wall moves. How we plan larger remodels is described on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Which kind of building you live in",
+   "paragraphs": [
+    "The Census tallies 6,772 detached houses in Melrose and 462 attached ones. Two-family houses account for 1,316 units, three- and four-unit houses for 494, and the 3,526 units in structures of five or more make up the city's apartment and condominium stock.",
+    "In a detached house, the owner decides and the building department reviews. In a two-family owned as two condominiums, the other owner and the association documents have a say in anything touching shared walls, the roof or the plumbing stack. In a larger condo building, the association usually requires its own approval, proof of contractor registration and rules on work hours, elevators and debris before a permit application is filed. Ask for the master deed and rules early."
+   ]
+  },
+  {
+   "heading": "Walls, beams and the structure above",
+   "paragraphs": [
+    "Opening a floor plan is the most common request, and in an old house the wall you want gone often carries load. Check from the basement up: a wall that sits over a beam or a line of posts, or that has joists lapping on top of it, is bearing. Removing it means a new beam, sized by an engineer, carried down to footings, plus temporary shoring while the work is done.",
+    "Old framing has its own habits. Joists may have been notched for pipes over the years, and floors are often out of level after a century. Decide before the drywall stage whether floors are leveled, sistered or left with their character."
+   ]
+  },
+  {
+   "heading": "Basements, permits and paint",
+   "paragraphs": [
+    "Any change to walls or room layout goes through the building permit; plumbing, gas and electrical changes are permitted separately by the licensed trades. A basement bedroom must have an emergency escape opening, a window or door of code size and height that a person can climb out of, and in a fieldstone or block foundation that can mean cutting a new hole and setting a well outside. Fix any dampness before finishing; a basement that smells musty will rot carpet and drywall.",
+    "Houses from before 1978 need lead-safe methods when painted walls and trim are torn out. More local detail is on the [Melrose city page](/service-areas/melrose)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live at home through the work?",
+   "a": "Often, when the job runs in phases and a bathroom and some way to cook stay open. Zip walls and fans pulling air out of the work area keep dust down, and lead-safe containment adds to that."
+  },
+  {
+   "q": "How can I tell if a wall holds up the house?",
+   "a": "Check above and below it. Joists resting on top, or a girder or posts underneath, usually mean it carries load; have an engineer or seasoned builder confirm."
+  },
+  {
+   "q": "Will our condo board have to sign off?",
+   "a": "For anything beyond paint and finishes, usually yes. Read the master deed and bylaws and get written approval before materials are ordered."
+  }
+ ],
+ "sources": "ACS 2020-24, units in structure; IRC R310; 454 CMR 22.00.",
+ "derived": {}
+}

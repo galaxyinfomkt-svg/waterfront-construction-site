@@ -1,0 +1,45 @@
+{
+ "service": "door-installation",
+ "town": "attleboro",
+ "meta": "Entry and patio doors in Attleboro, MA: rotted sills, threshold height, townhouse rows and manufactured homes, ice at the step, and the permit question.",
+ "answer": "Waterfront Construction replaces entry, storm and patio doors in Attleboro, a city that mixes old porches, townhouse rows and a sizable number of manufactured homes. Door types and materials in general are on our [door installation page](/services/door-installation); this page deals with the opening itself.",
+ "sections": [
+  {
+   "heading": "The sill decides the job",
+   "paragraphs": [
+    "Entry doors mostly fail at the bottom. Rain runs down the door face, sits on the sill and wicks into the end grain of the jambs and the framing beneath. On an older house the rot can reach the rim joist, and a pre-hung unit set on soft wood will sag and bind before long.",
+    "Ask that the old door come out first and the rough opening be checked, with sill repair priced as a separate line if the framing is damaged. A sill pan, a formed or flexible tray under the threshold, sends water that gets past the door back outside. It costs little and protects the floor framing from the slow leak nobody sees."
+   ]
+  },
+  {
+   "heading": "Townhouse rows and manufactured homes",
+   "paragraphs": [
+    "The Census counts 1,257 attached single-family homes in Attleboro, townhouse and rowhouse units that share side walls. Their entry doors are often part of the look an association controls, so color, glass pattern and hardware finish may need approval. A unit's door may also open onto a shared walk, where its swing and threshold height affect neighbours as well.",
+    "The city also has 766 mobile homes. Doors on manufactured housing come in their own sizes, commonly swing outward and fasten through a flange to a thin wall, so a standard house door rarely fits without reframing. Measure the rough opening and the wall thickness before choosing a unit."
+   ]
+  },
+  {
+   "heading": "Ice, steps and the weather side",
+   "paragraphs": [
+    "NOAA normals give Attleboro about 22 days a year when the air never climbs above freezing. On those days meltwater from a roof edge freezes at the step, and an entry with no overhang takes all of it. A low threshold is easier to cross but lets drifting water and ice build against the door; a storm door or a small roof over the step does more for that side than a heavier door. Whether swapping an exterior door needs a building permit is for the local building official to decide under the state table; the [Attleboro page](/service-areas/attleboro) has the city notes."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should an entry door swing in or out?",
+   "a": "In New England most entry doors swing in, which keeps the hinges inside and leaves room for a storm door outside. Outswing doors resist wind-driven rain better and suit a tight landing."
+  },
+  {
+   "q": "Can a sliding patio door become a hinged one?",
+   "a": "Often in the same opening, if the header is sized for it. Hinged doors need floor space to swing, so furniture and the deck layout come into the choice."
+  },
+  {
+   "q": "Fiberglass, steel or wood?",
+   "a": "Fiberglass does not dent and copes with a damp north-facing entry; steel is usually cheaper and strong but rusts where its skin is scratched. Wood suits an old front entry and needs the most upkeep."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024); NOAA RCC-ACIS normals 1991-2020; MA permit table.",
+ "derived": {}
+}

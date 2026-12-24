@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "melrose",
+ "meta": "Bathroom remodeling in Melrose, MA: small baths in old houses, cast-iron drains, shower waterproofing, exhaust venting, and work in rented units.",
+ "answer": "Many Melrose bathrooms were squeezed into houses laid out before indoor plumbing was routine, so they run narrow, rest on old floor framing and empty into cast-iron stacks. A bath that holds up for decades is one where the water handling behind the tile was done right. Fixture and finish choices are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms, old floors",
+   "paragraphs": [
+    "Old bathrooms tend to share a wall with the stairs, or to sit on joists that some plumber cut deep decades ago to pass a pipe. Once the subfloor is up, look at each joist under the tub and the toilet. Cast-iron tubs and mortar-set shower pans are heavy, and tile cracks on a floor that bounces; sistering a weakened joist costs little while the room is gutted and a great deal once the tile is set.",
+    "The room's size picks the fixtures. Trading the alcove tub for a stand-up shower is a frequent ask; it moves the drain to the new spot and forces a decision about a curb or a zero-step entry, which depends on the framing. A pocket door, or a door that swings out into the hall, can find clearance a tight room does not have."
+   ]
+  },
+  {
+   "heading": "Drains, vent and waterproofing",
+   "paragraphs": [
+    "Tile replaced in the same spots is permit-free. Relocate the toilet, the shower or the vanity drain and a licensed plumber files for a plumbing permit. If the old piping is cast iron, inspect the stack and its joints while the wall is open; swapping a cracked length now beats tearing out fresh tile next year.",
+    "A shower needs one unbroken waterproof skin behind its tile, either a thin-set sheet membrane or a roll-on one over backer board, with seams taped and the membrane clamped or sealed to the drain. Moisture-resistant drywall is not a waterproofing layer. Ask which system is going in and whether the pan will be water-tested before tile.",
+    "Steam has to leave the house through a fan ducted to an exterior wall or roof cap; venting into the attic just moves the moisture. Each outlet in the room must be GFCI protected, and ungrounded two-wire circuits may have to be rewired to get there."
+   ]
+  },
+  {
+   "heading": "Owners, landlords and two-family houses",
+   "paragraphs": [
+    "Owners occupy 67% of Melrose's homes, so about a third are rented. A bath remodel in a rented unit, or in one half of a two-family, means scheduling around tenants, keeping a working toilet available, and on a pre-1978 building following lead-safe practice during demolition. In stacked units, plumbing changes upstairs can mean opening the ceiling of the unit below. See the [Melrose city page](/service-areas/melrose) for more on the housing mix."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have photographed",
+  "text": "The bathroom set on our projects page gathers several Massachusetts jobs whose towns are not listed. It includes tiled stand-up showers, two neo-angle enclosures, a tub with a single hinged glass panel, and frameless glass in each. These are finished pictures; nothing in them is from Melrose, and none show the membrane under the tile or plumbing shared between units."
+ },
+ "faqs": [
+  {
+   "q": "Does the old clawfoot tub have to go?",
+   "a": "No. It can be refinished where it sits or moved out and brought back, but check the floor under it first, since those tubs weigh a lot when full."
+  },
+  {
+   "q": "Could my old floor take a zero-step shower?",
+   "a": "Possibly, either by dropping the framing under the shower area or raising the rest of the floor. Joist size and direction decide it, and those are visible only with the floor up."
+  },
+  {
+   "q": "Where does the fan duct go?",
+   "a": "Outdoors, through a wall or roof cap. Use insulated duct across any cold attic so condensation does not run back into the housing."
+  }
+ ],
+ "sources": "ACS 2020-24, tenure table; 454 CMR 22.00.",
+ "derived": {
+  "33": "100-67"
+ }
+}

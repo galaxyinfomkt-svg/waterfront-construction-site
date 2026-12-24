@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "stoughton",
+ "meta": "Kitchen remodeling in Stoughton, MA: what 1950s-1970s walls hide, gas range lines, which trades pull which permits, and planning the layout.",
+ "answer": "Nearly half of Stoughton's houses went up in the 1950s, 1960s and 1970s, and their kitchens were laid out for appliances a fraction of today's size. Our crews rebuild Stoughton kitchens anywhere from a cabinet-and-counter refresh to a gutted room with walls moved, lining up the licensed plumber, gas fitter and electrician each change calls for. Layouts and the order of work are explained on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of a mid-century kitchen",
+   "paragraphs": [
+    "Census estimates break Stoughton's housing down by decade: 12 percent from the 1950s, 16 percent from the 1960s, 20 percent from the 1970s. A kitchen wired in those years was planned around a toaster and a percolator, and the current electrical code asks for dedicated counter circuits plus their own lines for the dishwasher, disposal and microwave. Drain lines may be galvanized steel or early copper; supply may be copper with soldered joints near the end of their life. None of that shows until the base cabinets come out, so the estimate should list what happens, and at what price basis, when it does.",
+    "Plaster on wood lath is common in the older half of that range, drywall in the later houses. Plaster takes more care to cut cleanly for new boxes and vents, and patches need to be feathered to match the old surface."
+   ]
+  },
+  {
+   "heading": "Gas, power and the right permits",
+   "paragraphs": [
+    "Utility gas reaches 58 percent of the occupied homes in Stoughton through Eversource, so a gas range is often an option even where the current stove is electric. Running pipe to a new range location falls to a gas fitter holding a state license, under that trade's own permit. A relocated sink brings in a plumber on a plumbing permit, and added circuits an electrician on a wiring permit. An exhaust hood ducted outdoors needs a properly sized duct and, in a tight house, may call for make-up air.",
+    "New cabinets, counters, flooring and backsplash need no building permit by themselves. Opening the kitchen to the dining room or taking out a bearing wall does, and so does any new header. The Building Department's filing process is described on our [Stoughton page](/service-areas/stoughton)."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask which walls are bearing before the layout is fixed, where the new dishwasher and sink will drain, and whether the floor will be leveled before cabinets go in. Ask for cabinets, counters and appliances to be listed separately from labor so the choices can be compared. And ask how the family will cook during the work, since a temporary sink and a working fridge in another room make the whole stretch easier to live with."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen next door to Stoughton",
+  "text": "Nine miles southwest, in Mansfield, sits the nearest kitchen we have published. Its pictures were taken at handover: painted shaker doors in white, an island whose dark stone runs down both ends to the floor, a row of three glass lights above it, gray tile behind the range. What went on inside those walls is not part of the set."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to replace kitchen cabinets in Stoughton?",
+   "a": "Not for cabinets, counters and finishes alone. Moving walls, plumbing, gas lines or adding circuits brings in building and trade permits."
+  },
+  {
+   "q": "Can I switch from an electric stove to gas?",
+   "a": "If a gas service reaches the house, a licensed gas fitter can run a line to the range under a gas permit."
+  },
+  {
+   "q": "Should old plaster walls be replaced?",
+   "a": "Only where they are badly cracked or must be opened anyway. Sound plaster can stay and be patched around new outlets and vents."
+  }
+ ],
+ "sources": "American Community Survey, year-built and heating-fuel tables; MassGIS gas service map.",
+ "derived": {
+  "48": "12+16+20"
+ }
+}

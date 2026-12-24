@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "wakefield",
+ "meta": "Interior painting in Wakefield, MA: loose plaster and calcimine ceilings, lead-safe prep room by room, and scheduling around tenants or family.",
+ "answer": "Renters live in roughly 29% of Wakefield's occupied homes and owners in the rest, so an interior repaint here nearly always works around somebody's beds, desks and daily routine. Our crews brush and roll walls, ceilings and woodwork in town, and in a house of any age the repairs made before the first coat are what the finished room is judged on. Prep, products and sequence are spelled out under [what our painters do indoors](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster that moves and ceilings that peel",
+   "paragraphs": [
+    "Per the Census, owners occupy 71% of Wakefield's occupied dwellings, and a big slice of the housing went up before the Second World War. Walls from that period are typically three coats of plaster pressed through wood lath. Fine surface crazing is cosmetic. A crack that widens every January, or a patch that rings hollow under your knuckle, means the plaster has let go of the lath; it should be screwed back with perforated plaster buttons or cut out and rebuilt, otherwise the line telegraphs through new paint by spring.",
+    "Ceilings are the second trap. Some early houses had their ceilings coated in calcimine, a powdery whiting finish that modern acrylic cannot hold onto, and the symptom is paint curling off in sheets. Scrub it off with warm water or lock it down under an oil-based sealer made for the purpose before any topcoat. Old alkyd enamel on doors and casings needs a scuff sand and an adhesion primer, or latex will peel away under a fingernail."
+   ]
+  },
+  {
+   "heading": "Old paint, counted per room",
+   "paragraphs": [
+    "Massachusetts treats paint in a house built before 1978 as lead-bearing unless tested otherwise. Inside, paid work crosses into the lead-safe rules when it breaks up more than 6 square feet of it in any one room, and dry-scraping two window stools and a door jamb can get there. Once it does, expect sheeting over floors and doorways, misting before scraping, HEPA-filtered vacuuming and a damp wipe of every surface at the end of the day. Young children and anyone pregnant should stay out of that room until the final cleaning is done.",
+    "Washing walls and rolling fresh paint over intact old coats, without scraping or sanding, barely disturbs anything. Ask the painter to list, room by room, which surfaces get scraped and which only get washed."
+   ]
+  },
+  {
+   "heading": "Working in a house that is still lived in",
+   "paragraphs": [
+    "For a rented apartment, give the tenant written notice and agree on which rooms go first; a landlord with two units can often paint the vacant one between leases instead. In a family house, taking one bedroom at a time keeps everyone with a place to sleep. Low-odor, low-VOC acrylic lets a room be used again the same evening. Heavy pieces get pushed into the centre and wrapped, and canvas drop cloths go on the floors because plastic underfoot gets slippery.",
+    "Paint, inside or out, involves no building permit. For work in town that does need one, the office and the local rules are on our [Wakefield page](/service-areas/wakefield)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which finish holds up in a hallway with kids?",
+   "a": "A scrubbable eggshell or satin on the walls, and a harder enamel on the stair skirt and handrail, where hands and shoes hit most."
+  },
+  {
+   "q": "Should we clear the rooms ourselves?",
+   "a": "Take down pictures, mirrors and anything breakable, and empty bookshelves. The bigger furniture can stay and be shifted and wrapped on the day."
+  },
+  {
+   "q": "Is dark trim a mistake in an old house?",
+   "a": "No. A deep color on original casings and baseboards shows off the profiles; painting trim the same color as the walls makes a tight room feel wider."
+  }
+ ],
+ "sources": "US Census 5-year survey, tables B25003 and B25034; state lead regulation 454 CMR 22.00.",
+ "derived": {"29": "100-71"}
+}

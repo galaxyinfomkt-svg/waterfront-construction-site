@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "wakefield",
+ "meta": "Whole-house remodeling in Wakefield, MA: moving walls in old frames, condo and multi-family rules, basement bedrooms with egress, and trade permits.",
+ "answer": "Wakefield counts 2,388 dwellings inside complexes of five units or larger, plus thousands in two- to four-unit houses, so a remodel here is often a unit inside a larger building rather than a stand-alone house. Waterfront Construction changes layouts, removes walls and finishes basements in both kinds of property. Planning, phasing and pricing of a remodel are described under [home remodeling](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Working inside a shared building",
+   "paragraphs": [
+    "Census counts put 1,654 Wakefield units in two-family houses and 811 in three- and four-unit buildings, beside the 2,388 in larger complexes. In a condominium, the walls between units, the floor structure and the main plumbing stacks are usually common property, so moving a bathroom or taking out a wall needs the association's written consent before a permit is filed. The master deed and rules say what is yours to change.",
+    "Noise and access count too. Associations often limit work hours, require floor protection in hallways and want the contractor's paperwork on file with the manager. Sound between units is worth thinking about early: new floors over a downstairs neighbor may need an underlayment the association specifies.",
+    "In an owner-occupied two-family, the work may disturb paint in common hallways or the other unit. Plan with the tenant or co-owner, and keep the heating and water shut-offs in mind, because some of these houses still share a boiler or a water main."
+   ]
+  },
+  {
+   "heading": "Walls, beams and the permit",
+   "paragraphs": [
+    "Any change to the layout or to a wall is building permit work in Massachusetts, and anything that moves water, gas or wiring needs permits from licensed trades. Before removing a wall in an older house, confirm what it carries. In balloon-framed houses, studs run from the sill to the roof, and an interior wall may also block fire spread between floors; a carpenter or engineer should check it before demolition.",
+    "The Wakefield building office and how it takes applications are noted on [the town overview](/service-areas/wakefield)."
+   ]
+  },
+  {
+   "heading": "Turning a basement into living space",
+   "paragraphs": [
+    "A finished basement adds room without changing the footprint. Any bedroom below grade needs an escape-and-rescue opening per IRC R310, and in practice that means sawing the foundation for a larger window with a dug well and ladder outside. Before finishing, deal with any water: check the grading and gutters, look for efflorescence on the walls, and decide on a vapor-open wall build-up, so the room stays dry."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do we need an architect to remove a wall?",
+   "a": "Not always. For a load-bearing wall, a structural engineer's beam design is usually enough for the permit; a full architect makes sense when the whole floor plan changes."
+  },
+  {
+   "q": "Can an old two-family be combined into one house?",
+   "a": "It can, but it changes the use of the building, so zoning and the building office decide. Plumbing, heating and electrical often have to be reworked as well."
+  },
+  {
+   "q": "What should be checked before a condo remodel?",
+   "a": "The master deed and rules, the association's approval process, work hours, and which pipes and walls are common property."
+  }
+ ],
+ "sources": "US Census 5-year survey 2020-24, units in structure (B25024); escape openings: IRC R310.",
+ "derived": {}
+}

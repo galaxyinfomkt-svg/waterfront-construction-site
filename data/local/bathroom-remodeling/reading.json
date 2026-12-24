@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "reading",
+ "meta": "Bathroom remodeling in Reading, MA: compact older baths, drains, venting, waterproofing behind tile, living at home. Free written estimate.",
+ "answer": "Bathroom projects in Reading are mostly done for people who keep living in the house: owners occupy 82% of the town's occupied homes. Waterfront Construction plans the sequence of a bath remodel around that, because the order of demolition, plumbing and tile decides how many days the room is out of service.",
+ "sections": [
+  {
+   "heading": "Small rooms in older houses",
+   "paragraphs": [
+    "A bath in a house from the middle of the last century is often a compact room with a tub across the back wall, a toilet beside it and a pedestal sink. Its tile may be set in a thick mortar bed, which outlasts most modern work but is heavy to break out, and a cracked grout line can have fed water into the subfloor for years without showing.",
+    "Trading that tub for a stall shower means a floor sloped to the drain, either a mortar bed or a foam tray, and possibly a drain moved from where the tub sat. Measure the doorway, the hall and the stair turn before choosing a one-piece shower unit; in an older house getting it upstairs can be the hard part."
+   ]
+  },
+  {
+   "heading": "Water stays in the shower",
+   "paragraphs": [
+    "Tile is not a waterproof surface on its own. Under it the wall wants an unbroken membrane, sheet or brushed-on liquid, over cement board or foam board, carried down into the pan and sealed at every valve body and niche. Moisture-resistant drywall alone fails behind a shower. Ask the estimate to name the membrane system and say whether the maker's flood test is done before tile.",
+    "Code sets two things here. The fan has to discharge to the outside, never into the attic space, and its rating should suit the room size. Each outlet in the room must be GFCI protected."
+   ]
+  },
+  {
+   "heading": "Living in the house during the work",
+   "paragraphs": [
+    "If this is the only full bath, plan the sequence so the toilet is back in service each night or arrange another option for the demolition and tile days. Dust control at the doorway and a protected path to the room keep the rest of the house usable.",
+    "Replacing tile in place is not permitted work. A relocated drain, toilet or shower is, and a licensed plumber pulls that plumbing permit; a wall moved or removed calls for a building permit. Fixture and layout choices are on our [bathroom remodeling page](/services/bathroom-remodeling); local permit contacts are on our [Reading page](/service-areas/reading)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photo set",
+  "text": "Our photos of finished baths come from several Massachusetts jobs, and their towns have not been published. They include tiled stall showers, two corner showers with angled glass, a tub with a hinged glass screen, and doors without frames. None of them is identified as a house in Reading."
+ },
+ "faqs": [
+  {
+   "q": "Should the old tub stay or go?",
+   "a": "A heavy enameled tub in good shape can be refinished and kept while the surround and floor are rebuilt. If its drain or overflow leaks, or the enamel is chipped to the iron, replacement is usually the better money."
+  },
+  {
+   "q": "Can the shower be built with no curb?",
+   "a": "Sometimes. The floor usually has to drop between the joists to make room for the slope, which is structural work, so the framing should be checked from below before it is promised."
+  },
+  {
+   "q": "Why does the mirror still fog with a fan?",
+   "a": "The fan may be undersized, ducted too far or switched off too soon. A humidity-sensing control keeps it running until the room has dried."
+  }
+ ],
+ "sources": "Owner occupancy: Census ACS 2020-24, B25003. Bath rules: Mass. plumbing and electrical codes as summarized on our services page.",
+ "derived": {}
+}

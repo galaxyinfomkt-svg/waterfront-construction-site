@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "melrose",
+ "meta": "Interior painting in Melrose, MA: plaster walls and ceilings, original trim, lead-safe prep room by room, and painting around tenants in rentals.",
+ "answer": "Interior painting in Melrose often means plaster: walls and ceilings that are a century old, with hairline cracks, old wallpaper underneath and many coats on the woodwork. Good prep on plaster is slower than on drywall, and in a pre-1978 home it has to follow lead-safe practice. Paint types and sheens are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, trim and old wallpaper",
+   "paragraphs": [
+    "Plaster cracks as the house shifts with the seasons. Hairlines are raked open a little, filled with setting-type compound and taped if they return. Plaster that has let go of its lath gets pinned back with plaster washers or injected adhesive before any patching; skim coating over a loose area only hides the bulge for a season or two.",
+    "Painted wallpaper is common in older rooms. If it is bubbling, it should come off rather than be painted again, which sometimes reveals damaged plaster that needs a skim coat. Stained or dark ceilings may need a stain-blocking primer before the finish coat.",
+    "Original woodwork, such as wide casings, baseboards and doors, often has oil paint under later latex. Latex over oil without a bonding primer peels in sheets. A quick test with a rubbing alcohol swab tells which is there."
+   ]
+  },
+  {
+   "heading": "Lead rules inside the house",
+   "paragraphs": [
+    "When a pre-1978 home is painted, the state's lead-safe rules take over once the work disturbs more than 6 square feet of painted surface per room. Sanding one door, scraping a sill and patching a wall can cross that threshold in an afternoon. Expect sheeting taped down, the doorway sealed, HEPA vacuums, wet wiping at the end of each day and a cleaning check before the room is handed back.",
+    "For a family with small children, ask how the work will be sequenced so that bedrooms are done when the children can sleep elsewhere, and how dust is kept out of the rest of the house."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "Owners live in 67% of Melrose's occupied homes, which leaves roughly a third rented. Painting a rented unit, or the common hallway of a two-family, means notice to tenants, a schedule that keeps a bedroom and bathroom usable, and moving furniture in stages. Between tenants is the easiest time.",
+    "No building permit is needed for interior painting. For more about local homes, see the [Melrose city page](/service-areas/melrose)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Patch the plaster or hang drywall over it?",
+   "a": "Keep sound plaster; it is dense, quiet and resists fire. Cover a wall only when it is failing across most of its surface."
+  },
+  {
+   "q": "What sheen works on old trim?",
+   "a": "Semi-gloss or satin wipes clean, though it shows every dent. On heavily dented woodwork a satin finish hides more."
+  },
+  {
+   "q": "How much prep is in a painting quote?",
+   "a": "Ask that it list crack repair, wallpaper removal, priming and lead-safe steps by room, so you can compare quotes line by line."
+  }
+ ],
+ "sources": "ACS 2020-24, tenure table; 454 CMR 22.00.",
+ "derived": {
+  "33": "100-67"
+ }
+}

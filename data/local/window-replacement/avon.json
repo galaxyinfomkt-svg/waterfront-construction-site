@@ -1,0 +1,44 @@
+{
+ "service": "window-replacement",
+ "town": "avon",
+ "meta": "Replacement windows in Avon, MA: glass for homes on oil, gas and electric heat, weighted sash frames, lead-safe work before 1978 and the state permit.",
+ "answer": "In Avon, 593 of the 1,717 occupied homes still burn fuel oil for heat, so a new window here is often judged by the gallons it saves. Waterfront Construction replaces windows across Avon with the heating bill in view; insert units and full-frame units are explained side by side on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "How the town heats, and what it means for glass",
+   "paragraphs": [
+    "The Census heating table splits Avon roughly like this: 823 homes on utility gas (48%), 593 on oil (35%), 204 on electricity (12%), and 50 on bottled propane. Oil and propane are delivered fuels whose price swings between seasons, and electric heat in an older house is mostly baseboard resistance, the most expensive way to replace lost warmth.",
+    "For homes in those three groups, request two prices for each opening, one for ordinary low-E double glazing and one for a tighter package, each carrying its NFRC rating for heat loss and solar gain. That lets the premium be weighed against the fuel it should save. On a house heated by gas, more of the benefit tends to come from the install: foam or backer rod and a continuous bead of sealant closing the gap around the frame."
+   ]
+  },
+  {
+   "heading": "Old frames and the lead rule",
+   "paragraphs": [
+    "Because 77% of Avon's houses were finished by 1980, a lot of its windows are original double-hungs or a first generation of replacements fitted into them. State lead rules catch every window job on a pre-1978 home, small or large, since the stops and sashes come out through decades of paint. Get the containment plan in writing: plastic, who runs the HEPA vacuum, and how the final wipe test is done.",
+    "Counterweight windows leave a hollow chase down each side of the frame. An insert closes over those chases without touching them, so they need to be packed with insulation first. Probe the sill and the bottom of each jamb with an awl; where it sinks in, take the whole frame out and lap flashing tape into the wall around the new one.",
+    "Massachusetts requires a building permit for replacement windows, and the town office that issues it is on our [Avon page](/service-areas/avon). Leave the 25C federal credit out of your budget, since it stopped applying to anything installed after December 31, 2025."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photos",
+  "text": "We have photographed window work on one exterior remodel in Lynnfield, about 28 miles away: dark-framed units, including a trio with arched tops, in a new two-story addition and in the older upper floor after it was rewrapped. Every opening shown is a new frame flashed into fresh wrap; none is an insert in an old counterweight frame."
+ },
+ "faqs": [
+  {
+   "q": "Our house is on oil. Is replacing everything at once the smart move?",
+   "a": "Not always. Doing the coldest rooms and the north and west walls first spreads the cost, and a phased price shows what each stage buys."
+  },
+  {
+   "q": "Will my inside trim survive?",
+   "a": "With inserts it normally stays. Full-frame work usually brings new casing, so the bid should mark the method for every opening."
+  },
+  {
+   "q": "Is vinyl a good fit for an older house?",
+   "a": "It performs, but the frame is bulkier than old wood sash and shrinks the glass. Wood or fiberglass keeps thinner lines where the look matters."
+  }
+ ],
+ "sources": "Census ACS 2020-24 heating fuel (B25040) and year built (B25034); 454 CMR 22.00.",
+ "derived": {}
+}

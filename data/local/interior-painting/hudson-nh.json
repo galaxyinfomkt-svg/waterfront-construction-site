@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "hudson-nh",
+ "meta": "Interior painting in Hudson, NH: prep for walls and trim, lead-safe work in pre-1980 homes, and painting occupied houses and rentals in the cold months.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim in Hudson, NH, much of it in houses where people are living or tenants are moving in. On homes built before 1978, which take in a large part of the town, disturbing old coats calls for lead-safe work. Paint types and prep steps are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lived-in rooms",
+   "paragraphs": [
+    "With 83% of Hudson homes owner-occupied and 17% rented, most interior painting happens around furniture and daily routines. Ask for a room order agreed in advance, furniture moved to the middle and covered, floors protected with taped drop cloths, and outlet covers and hardware bagged and labeled. In a rental between tenants, the work can move faster, but the patching should still be done properly, since small holes from anchors and nails add up in a turnover. Ask too which rooms will be unusable each day, so a bedroom is never left wet with paint at bedtime."
+   ]
+  },
+  {
+   "heading": "Lead in older paint",
+   "paragraphs": [
+    "Of Hudson's homes, 43% were built before 1980. In a house older than 1978, window sills, door casings and stair trim are where lead-based layers are most likely. Under the federal EPA renovation rule, paid work that disturbs those surfaces must use lead-safe practices: plastic sheeting, no dry sanding or open-flame removal, and a careful cleanup. Ask to see the firm's lead-safe certificate and how they will handle dust."
+   ]
+  },
+  {
+   "heading": "Winter painting",
+   "paragraphs": [
+    "On about 32 days a year in Hudson the temperature stays below freezing all day, and windows stay shut. Low-odor, low-VOC paints make work on those days easier to live with, but every coat still needs fresh air and time to dry. Keep the heat steady and run bath fans. Primer goes on stains, patches and glossy old trim before the finish. Town office details are on our [Hudson, NH page](/service-areas/hudson-nh).",
+    "Ceilings in houses from the 1970s and 1980s were often sprayed with a popcorn texture. Before scraping or painting one, have a sample tested for asbestos, which some texture products from that period contained. Painting over a sound texture with a thick-nap roller and a flat ceiling paint is simpler than removal, though it makes later removal harder. Hairline cracks along the tape joints of drywall ceilings usually come from framing that moves with the seasons; a flexible patch and a primer coat keep them from showing again right away."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat, eggshell or satin?",
+   "a": "Flat for ceilings, eggshell or matte for living spaces, satin or semi-gloss for trim, kitchens and baths where wiping is needed."
+  },
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It is better to remove it, since paint can loosen the paste and show seams. If it must stay, seal it with an oil-based primer."
+  },
+  {
+   "q": "How many coats does a color change need?",
+   "a": "Usually a primer and two finish coats for a strong color change; a tinted primer can reduce it."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25034, B25003); NOAA RCC-ACIS normals 1991-2020; US EPA RRP rule.",
+ "derived": {}
+}

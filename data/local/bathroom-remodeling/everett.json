@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "everett",
+ "meta": "Bathroom remodeling in Everett, MA: small pre-war baths, drains and vents in old buildings, waterproofing showers, and remodeling rentals.",
+ "answer": "Everett bathrooms tend to be cramped, decades old and set over another household's ceiling. Waterfront Construction rebuilds them with most of the attention on what keeps water in the room: the drain, the fan and the membrane behind the tile. Planning basics for any bath are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A rental city's bathrooms",
+   "paragraphs": [
+    "Renters live in 63% of Everett's occupied homes, so many bathrooms here are redone by an owner who lives elsewhere. Durability ranks high in that case: tile and grout that clean easily, fixtures with parts sold everywhere, and a valve that can be serviced without opening the wall. A tenant also needs the toilet back as fast as possible, so phase the work and confirm when the toilet is reset each day.",
+    "In an owner-occupied unit the same building often has a second bathroom on another floor. If it does not, set up the schedule so the bathroom is out of service for the shortest stretch possible."
+   ]
+  },
+  {
+   "heading": "Drains, vents and old floors",
+   "paragraphs": [
+    "Pre-war bathrooms in two-families and triple-deckers are stacked, usually sharing a cast iron stack. Replacing a toilet or vanity in the same spot is simple. Moving them means a new drain path with slope, possibly through joists that were already notched by an earlier plumber. Ask whether the floor joists under a tile floor need sistering before tile goes down; a bounce in an old floor cracks grout.",
+    "Relocating the toilet, the shower or the vanity's waste line calls for a plumbing permit, filed by a plumber holding a Massachusetts license. State code also wants the exhaust fan ducted all the way outside rather than dumped into an attic or a wall bay, and every outlet in the room on ground-fault protection. In a pre-war building the hard part is usually finding a path for that duct, so ask where it will leave the building."
+   ]
+  },
+  {
+   "heading": "Waterproofing the shower",
+   "paragraphs": [
+    "Tile and grout let water through. What stops it is a continuous waterproof layer behind them, either a sheet membrane stuck to the backer board or a brushed-on liquid, sealed at every seam, inside corner, niche and around the valve, and pitched toward the drain at the floor. A curbless shower in a small bath only works if the subfloor can be dropped, and old joists may not allow it. Ask which membrane goes in and whether the shower floor is filled with water and left to sit before any tile is set. A straight retile needs no building permit, though moving walls does; where Everett takes applications is on our [Everett page](/service-areas/everett)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photo set",
+  "text": "We publish bathroom pictures from a handful of Massachusetts jobs without naming the towns. They include walk-in showers finished in tile, two corner showers with neo-angle glass, and a tub enclosure closed by one hinged glass panel. Look at them for tile and glass work; none of them is an Everett building, and none shows the plumbing behind the walls."
+ },
+ "faqs": [
+  {
+   "q": "Can the old tub be swapped for a shower in the same space?",
+   "a": "Usually yes, keeping the drain close to its present spot."
+  },
+  {
+   "q": "Why does the fan matter so much?",
+   "a": "Without it moisture stays in the room, and on old plaster that means peeling paint and mold within a few winters."
+  },
+  {
+   "q": "Can the bathroom of one unit be redone while the others are occupied?",
+   "a": "Yes. Water shut-offs and noise affect the others, so tell them in advance."
+  }
+ ],
+ "sources": "ACS 5-year estimates through 2024 (B25003).",
+ "derived": {}
+}
