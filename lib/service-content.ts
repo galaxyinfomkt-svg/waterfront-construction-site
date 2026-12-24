@@ -43,7 +43,9 @@ export type ServiceContent = {
   og?: { slug: string; alt: string }; // public/og/{slug}.jpg (1200×630: a real-photo crop, or the typographic card); undefined → default brand card
   intro: string[];
   sections: Section[]; // hub-specific modules (materials tables, code basics, …)
-  cost: { h2: string; answer: string; benchmark?: Benchmark[]; drivers: string[]; guides: string[] };
+  cost: { h2: string; answer: string; benchmark?: Benchmark[]; drivers: string[]; guides: string[]; note?: string }; // note: one line under the Cost vs. Value table, in this hub's own words
+  where?: string; // "Where we work" line of the "At a glance" box, in this hub's own words (Fase 2: no repeated sentence across hubs)
+  bandHeading?: string; // heading of the mid-page estimate band (default "Tell us about your project")
   permitShort: string; // one-line permit answer for the "At a glance" box (Massachusetts)
   permits: { intro: string; table: Table; nh: string };
   // "Homes built before 1978" section. `full` = the ONE canonical copy of LEAD_SAFE_RULES (exterior-painting hub,

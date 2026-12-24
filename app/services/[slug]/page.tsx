@@ -126,7 +126,8 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
   const gallery = s.gallery.filter((g) => !shown.has(g.src));
   const guides = serviceGuides(c.guides);
   const costGuides = serviceGuides(c.cost.guides);
-  const quotes = serviceTestimonials(c);
+  // Fase 2 (24/12/2026): client quotes live on /reviews only; the hubs no longer repeat them (repeated block rule).
+  const quotes: ReturnType<typeof serviceTestimonials> = [];
   const proof = proofPlaces(c);
   const related = c.related.map((r) => services.find((x) => x.slug === r)).filter((x): x is (typeof services)[number] => Boolean(x)); // ServiceSlug[] (§3)
   const updated = fmtDate(s.updated);
@@ -167,7 +168,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
     ["Cost benchmark", c.cost.benchmark?.length
       ? benchmarkGlance(c.cost.benchmark)
       : "Priced per project after a free site visit; see what drives the cost below."],
-    ["Where we work", `${serviceArea.short}, from our base in Northborough, MA.`],
+    ["Where we work", c.where ?? `${serviceArea.short}, from our base in Northborough, MA.`],
   ];
   // Chapter surfaces alternate paper / stone by running index over the chapters actually rendered (spec §6 hubs). The same
   // template serves all ten hubs; hubs without a photo (exterior/interior painting, whole-home) skip "our-work".
@@ -269,7 +270,6 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
           <div className="container-x">
             <span className="eyebrow">Real projects</span>
             <h2 id="our-work-h" className={head}>Our {lower} work: case studies and job photos</h2>
-            <p className="mt-5 text-muted max-w-[38em] mx-auto">Every photo here is from a Waterfront Construction job, captioned with what it shows and, where the job&apos;s town is recorded, where it was taken.</p>
             {hero && (
               /* sizes follow the rendered box (12-col grid, 32px gaps, 1136px content from 1200px): landscape spans 8
                  (747px; about 60vw from md), portrait spans 5 (455px; about 37vw from md). */
@@ -353,7 +353,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
                   caption: `Remodeling 2025 Cost vs. Value report: ${CVV_LABEL}`,
                   head: ["Benchmark project", "Scope of the benchmark", "Average job cost", "Cost recouped at resale"],
                   rows: c.cost.benchmark.map((b) => [b.project, b.scope, usd(b.jobCost), `${b.recouped}%`]),
-                  note: "These are published regional averages for a standard scope, not our prices. We give every homeowner an itemized estimate for their own house.",
+                  note: c.cost.note ?? "Regional averages for a standard scope, not our prices.",
                 }}
               />
               <p className={`mt-3 text-[13px] text-muted ${note}`}>
@@ -393,7 +393,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
       </section>
 
       {/* MID-PAGE ESTIMATE — the bare form again (second, lazy instance), in its turn of the surface alternation */}
-      <FormBand tone={surface("form") === "bg-stone" ? "stone" : "paper"} />
+      <FormBand tone={surface("form") === "bg-stone" ? "stone" : "paper"} heading={c.bandHeading} />
 
       {/* LEAD-SAFE — stated as rules; never a company certification claim. The full rule list lives in ONE canonical
           section (exterior-painting hub, LEAD_SAFE_HREF); other hubs give their service-specific rule and link there (V3.10). */}
@@ -478,7 +478,6 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
           <div className="max-w-[40rem] mx-auto">
             <span className="eyebrow">FAQ</span>
             <h2 id="faq-h" className={`mt-4 ${h2}`}>{s.name} questions, answered</h2>
-            <p className="mt-5 text-muted">Have a different question? Call <a href={site.phoneHref} className="link tel">{site.phone}</a> or <a href="#estimate" className="link">send us your project details</a>.</p>
           </div>
           <div className="faq-list mt-10 max-w-[48rem] mx-auto">
             {c.faqs.map((f) => (
@@ -497,7 +496,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
       </section>
 
       {/* GUIDES + RELATED SERVICES — two hairline indexes whose headings share one row */}
-      <section id="guides" aria-labelledby="guides-h" className={`section-doc ${surface("guides")}`}>
+      <nav id="guides" aria-labelledby="guides-h" className={`section-doc ${surface("guides")}`}>
         <div className="container-x grid lg:grid-cols-2 lg:grid-rows-[auto_1fr] gap-x-16 gap-y-14 lg:gap-y-0">
           <div className="grid lg:grid-rows-subgrid lg:row-span-2">
             <h2 id="guides-h" className="font-display text-[1.875rem] leading-[1.15] text-navy">Guides for planning your {c.noun}</h2>
@@ -530,10 +529,10 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
             </ul>
           </div>
         </div>
-      </section>
+      </nav>
 
       {/* WHERE WE'VE DONE THIS + EVERY TOWN, BY COUNTY (replaces the 198 chips and "200+ towns") */}
-      <section id="towns" aria-labelledby="towns-h" className={`section-doc ${surface("towns")}`}>
+      <nav id="towns" aria-labelledby="towns-h" className={`section-doc ${surface("towns")}`}>
         <div className="container-x">
           <span className="eyebrow">Service area</span>
           <h2 id="towns-h" className={head}>Where we&apos;ve done {lower}, and every town we serve</h2>
@@ -560,7 +559,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
           <h3 className="mt-12 text-h3 text-navy">{s.name} by town</h3>
           <ServiceTownDirectory slug={s.slug} label={s.name} className="mt-6" />
         </div>
-      </section>
+      </nav>
 
       {/* SOURCES + PAGE DETAILS (AEO-H5: cited sources, real Updated date) */}
       <section id="sources" aria-labelledby="sources-h" className={`section-doc ${surface("sources")}`}>
@@ -572,12 +571,9 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
               <li key={src.url}><a href={src.url} className="link">{src.label}</a></li>
             ))}
           </ol>
-          <p className={`mt-4 text-[13px] text-muted ${note}`}>Code and permit details are general: your town&apos;s building department has the final word on what applies to your project.</p>
           <p className={`mt-6 text-sm text-muted ${note}`}>
-            Published by Waterfront Construction Inc, an owner-led general contractor based in Northborough, Massachusetts.{" "}
-            <Link href={OWNER_PAGE} className="link">{site.owner}</Link> has {site.experience}+ years of hands-on construction experience and founded the company in {site.founded}.
-            {c.reviewedOn && <> Reviewed by {site.owner} on <time dateTime={c.reviewedOn} className="whitespace-nowrap">{fmtDate(c.reviewedOn)}</time>.</>}
-            {" "}Updated <time dateTime={s.updated} className="whitespace-nowrap">{updated}</time>.
+            {c.reviewedOn && <>Reviewed by <Link href={OWNER_PAGE} className="link">{site.owner}</Link> on <time dateTime={c.reviewedOn} className="whitespace-nowrap">{fmtDate(c.reviewedOn)}</time>. </>}
+            Updated <time dateTime={s.updated} className="whitespace-nowrap">{updated}</time>.
           </p>
         </div>
       </section>
@@ -586,7 +582,6 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
       <section className="section bg-navy text-white on-dark">
         <div className="container-x">
           <h2 className="text-h2 text-white max-w-[18em] mx-auto">Planning a {c.noun}?</h2>
-          <p className="mt-5 text-lead text-white/80 max-w-[34em] mx-auto text-balance">Get a free, itemized estimate from Waterfront Construction Inc. Call <span className="tel">{site.phone}</span> or use the estimate form on this page.</p>
           <div className="mt-8 flex flex-col sm:flex-row sm:justify-center gap-3">
             <a href="#estimate" className="btn btn-primary w-full sm:w-auto">Get a free estimate</a>
             <a href={site.phoneHref} className="btn btn-on-dark w-full sm:w-auto"><PhoneIcon className="w-4 h-4" /> <span className="tel">{site.phone}</span></a>

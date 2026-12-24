@@ -1,5 +1,4 @@
 import { useId } from "react";
-import { site } from "@/lib/site";
 import LeadForm from "./LeadForm";
 import NearMount from "./NearMount";
 import { CheckIcon } from "./chrome-icons";
@@ -12,8 +11,8 @@ import { CheckIcon } from "./chrome-icons";
  *  (scripts/check-town-pages.mjs leaves it out of the town-page similarity measure, like header and footer).
  *  Fase 2 (23/12/2026): the pitch is one line; "500+ projects" and the second call button came out, so the band adds
  *  as little shared text as possible to every page. The "Insured" seal stays on every band (owner, 23/12 15h58). */
-export default function FormBand({ tone = "stone", heading = "Tell us about your project", doc = false, short = false }: {
-  tone?: "stone" | "paper"; heading?: string; doc?: boolean; short?: boolean; // short: town pages, heading only (the phone is in the hero and header)
+export default function FormBand({ tone = "stone", heading = "Tell us about your project", doc = false }: {
+  tone?: "stone" | "paper"; heading?: string; doc?: boolean; short?: boolean; // short: kept for old callers; since 24/12 every band is heading + seal only (the phone is in the hero, header and CTA rows)
 }) {
   const h = `form-band-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}-h`;
   return (
@@ -23,11 +22,6 @@ export default function FormBand({ tone = "stone", heading = "Tell us about your
           <p className="eyebrow">Free estimate</p>
           <h2 id={h} className={`mt-4 mx-auto max-w-[18em] ${doc ? "text-h2-doc" : "text-h2"} text-navy text-balance`}>{heading}</h2>
           <p className="mt-4 inline-flex items-center gap-1.5 text-[15px] text-ink"><CheckIcon className="w-4 h-4 text-navy" />Insured</p>
-          {!short && (
-            <p className="mt-5 mx-auto text-lead text-muted max-w-[34em]">
-              Free and no-obligation. Prefer to talk? Call <a href={site.phoneHref} className="link tel">{site.phone}</a> <span className="whitespace-nowrap">({site.hours})</span>.
-            </p>
-          )}
         </div>
         <div className="lg:col-span-7 min-w-0">
           <NearMount><LeadForm instance={2} /></NearMount>

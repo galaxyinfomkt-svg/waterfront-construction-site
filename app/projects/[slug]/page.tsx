@@ -373,7 +373,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       )}
 
       {/* MID-PAGE ESTIMATE FORM — after the photo stages (or the overview), on the surface opposite its neighbours */}
-      <FormBand tone={tone("form")} />
+      <FormBand tone={tone("form")} heading={`Want a ${p.category.toLowerCase()} like this one?`} />
 
       {/* VIDEOS — each with a written description (the clips have no sound) */}
       {restVideos.length > 0 && (
@@ -413,7 +413,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       )}
 
       {/* RELATED — service hubs, the service-by-town pages for this town, nearby towns, guides */}
-      <section className={`section-doc ${bg("related")} ${joined("related") ? "pt-0" : ""}`} aria-labelledby="related-h">
+      <nav className={`section-doc ${bg("related")} ${joined("related") ? "pt-0" : ""}`} aria-labelledby="related-h">
         {joined("related") && <Join />}
         <div className={`container-x ${joined("related") ? "pt-[var(--section-doc-y)]" : ""}`}>
           <h2 id="related-h" className="mx-auto text-h2-doc text-navy max-w-[24em]">Related services{town ? ` and towns near ${town.n}` : ""}</h2>
@@ -477,11 +477,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           )}
           {ctaRelated && <CtaRow className="mt-14" />}
         </div>
-      </section>
+      </nav>
 
       {/* MORE PROJECTS — same service first, then the nearest towns */}
       {others.length > 0 && (
-        <section className={`section-doc ${bg("more")} ${joined("more") ? "pt-0" : ""}`} aria-labelledby="more-h">
+        <nav className={`section-doc ${bg("more")} ${joined("more") ? "pt-0" : ""}`} aria-labelledby="more-h">
           {joined("more") && <Join />}
           <div className={`container-x ${joined("more") ? "pt-[var(--section-doc-y)]" : ""}`}>
             {/* Stacked, centered head: the H2, then the link to the full index under it. */}
@@ -506,14 +506,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               ))}
             </ul>
           </div>
-        </section>
+        </nav>
       )}
 
       {/* CTA — the page's one navy band, last (after More projects) */}
       <section className="section bg-navy text-white on-dark">
         <div className="container-x">
           <h2 className="mx-auto text-h2 text-white max-w-[18em]">Planning a similar project?</h2>
-          <p className="mt-5 mx-auto text-lead text-white/80 max-w-[34em]">Tell us about your house and what you want to change. Estimates are free and there is no obligation.</p>
           <div className="mt-8 flex flex-col sm:flex-row sm:justify-center gap-3">
             <EstimateLink className="btn btn-primary w-full sm:w-auto">Get a free estimate</EstimateLink>
             <a href={site.phoneHref} className="btn btn-on-dark w-full sm:w-auto"><PhoneIcon className="w-4 h-4" /> <span className="tel">{site.phone}</span></a>

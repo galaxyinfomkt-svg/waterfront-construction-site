@@ -61,6 +61,7 @@ export type Post = {
   faqs: Faq[];
   sources: Source[];
   tags: string[];
+  bandHeading?: string; // heading of the mid-article estimate band, in this guide's own words (default "Tell us about your project")
 };
 
 // ---------- dates (git: GitHub commit history of lib/posts.ts; converted to America/New_York) ----------

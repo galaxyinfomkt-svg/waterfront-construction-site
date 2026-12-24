@@ -215,7 +215,7 @@ export default async function PostPage({ params }: Props) {
           </div>
         </div>
 
-        <FormBand tone="stone" doc />
+        <FormBand tone="stone" doc heading={p.bandHeading} />
 
         <div className="section-doc bg-paper">
           {/* Same 7/12 reading column as the first part from lg, so the text never jumps sideways after the band. */}
@@ -247,21 +247,16 @@ export default async function PostPage({ params }: Props) {
                     </li>
                   ))}
                 </ol>
-                <p className="small-note">
-                  Laws, codes and program rules change. This guide is general information, not legal advice; confirm the rules for your project with your town&apos;s building department or the state agency linked above.
-                </p>
+                <p className="small-note">General information, not legal advice.</p>
               </section>
 
               {/* PUBLISHER BOX (audit B-03): who publishes these guides; links to the company and owner pages */}
               <section aria-labelledby="author" className="author-box">
-                <h2 id="author">About the publisher</h2>
+                <h2 id="author">Publisher</h2>
                 <p>
-                  <Link href="/about">{site.name}</Link> is an owner-led general contractor based in Northborough, Massachusetts, founded in {site.founded} by <Link href={OWNER_PAGE}>{site.owner}</Link>, who has {site.experience}+ years of hands-on construction experience. Figures in this guide come from the sources listed above.
+                  <Link href="/about">{site.name}</Link>, Northborough, MA · <Link href={OWNER_PAGE}>{site.owner}</Link>
                 </p>
                 {(hasHic || hasCsl) && <p>{credentialLine({ insured: false })}</p>}
-                <p>
-                  <Link href={OWNER_PAGE}><ArrowLabel text="About the owner, Ernando Nunes" /></Link>
-                </p>
               </section>
             </div>
           </div>
@@ -270,7 +265,7 @@ export default async function PostPage({ params }: Props) {
 
       {/* RELATED: service hubs, real projects, explicit next reads (audit B-08). Centered rows: each list wraps with
           justify-center and fixed column widths (2rem gaps), so a short last row sits in the middle, never at the left. */}
-      <section className="section-doc bg-stone" aria-labelledby="related-heading">
+      <nav className="section-doc bg-stone" aria-labelledby="related-heading">
         <div className="container-x space-y-16 md:space-y-20">
           <h2 id="related-heading" className="sr-only">Related services, projects and guides</h2>
 
@@ -337,7 +332,7 @@ export default async function PostPage({ params }: Props) {
             </div>
           )}
         </div>
-      </section>
+      </nav>
     </>
   );
 }
