@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "salem",
+ "meta": "Bathroom remodeling in Salem, MA: small baths in pre-1960 houses, aging drain lines, a sealed shower and moisture sent outside. Itemized estimate.",
+ "answer": "Most Salem bathrooms sit in houses built before 1960, often as a small room squeezed in after the walls were up. Waterfront Construction prices tear-out, drain and vent piping, the shower's waterproof layer, tile, glass and the fan line by line. What a bath project covers in general is on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Pipes added to houses built without them",
+   "paragraphs": [
+    "Six in ten Salem homes, 61% by the Census count, went up before 1960, and the oldest were framed before anyone planned for running water upstairs. Their bathrooms were retrofitted, sometimes twice, so under the floor you can find heavy iron soil pipe, threaded steel supply and waste lines narrowed by rust, soft lead bends at the toilet and branch drains pitched almost flat. Replacing those while the room is gutted costs far less than opening the finished tile later.",
+    "Relocating a toilet, tub or shower drain means a plumbing permit, which only a Massachusetts-licensed plumber can pull. Joists limit where a new drain can go: it can follow them, or cross them only inside the code's allowances for holes and notches. A floor already hacked up for earlier piping may need new lumber sistered alongside before the tile layer. Ask the estimate how it prices soft subfloor found around the old flange."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout lets water through, and so does most tile over time. What protects the framing is the layer underneath: a sheet membrane set in thinset or a roll-on coating over cementitious or foam backer board, tied into the pan with no gaps and run higher than the spray reaches. Ask which product the bid names, and whether the pan is filled and left to stand for a leak check before tiling starts.",
+    "The fan matters as much in a tight old room. Code wants its duct to end outside the building, so a fan dumping into the attic or behind a soffit vent is not acceptable, and finding a path through an old roof or exterior wall can take real thought. A unit rated for the room's size, on a timer or a humidity switch, keeps plaster and window sills from staying damp. Outlets there all need GFCI protection."
+   ]
+  },
+  {
+   "heading": "When there is a unit below",
+   "paragraphs": [
+    "Salem's two-family and larger buildings usually line their baths up floor over floor, so a failed pan drips into someone else's kitchen. Shutting the water for a tie-in may affect every unit on the riser. Settle hours, access and the shutoff with the other households before tear-out, and in a condominium read the association's renovation rules before signing. How permits are filed in the city is on our [Salem page](/service-areas/salem)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bath photos",
+  "text": "The bath pictures on our site come from several Massachusetts projects whose towns we have not published. They show showers tiled to the ceiling, frameless enclosures including two corner units and a tub closed by a single swinging panel. No Salem address is among them."
+ },
+ "faqs": [
+  {
+   "q": "Is a permit needed to retile a bath in Salem?",
+   "a": "Not for new tile on its own. Relocating fixtures takes a plumbing permit, and shifting walls takes a building permit."
+  },
+  {
+   "q": "My bath is tiny. What works in a room that small?",
+   "a": "A shower in place of the tub frees floor area, and a wall-hung vanity or a pocket door helps. What is possible depends on where the stack can be reached."
+  },
+  {
+   "q": "Why is there mildew on my bath ceiling?",
+   "a": "Moist air is staying in the room. A fan ducted to the outdoors and left on for a while after each shower solves more than mildew-resistant paint does."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Salem ISD pages, search copy 2026-12-24.",
+ "derived": {}
+}

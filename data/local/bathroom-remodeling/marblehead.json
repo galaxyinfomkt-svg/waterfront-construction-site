@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "marblehead",
+ "meta": "Marblehead, MA bathroom remodeling: small baths in older framing, drain and vent changes, shower waterproofing, fans and work in rented units.",
+ "answer": "Marblehead bathrooms are wet rooms Waterfront Construction strips and rebuilds. With 67% of the town's houses built before 1960, many baths here are small rooms fitted into older framing, and that sets the limits for drains, vents and tile. The general scope of a bath remodel is on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A small room in an old frame",
+   "paragraphs": [
+    "A bath in a house from before 1960 may sit over joists that were notched for the first drain and cut again for later ones. Before any tile is chosen, ask that the floor be opened enough to see the joists under the toilet and tub, and that any cut joist be sistered or headed off. Tile laid on a floor that flexes cracks along the grout lines first.",
+    "Small rooms also leave little space for a larger shower. Moving a toilet a few inches to fit a wider vanity may mean a new drain path through those same joists, and under Massachusetts rules any relocated fixture drain is a licensed plumber's permit, so it is a framing and plumbing question as much as a tile one."
+   ]
+  },
+  {
+   "heading": "Water behind the tile, steam out of the room",
+   "paragraphs": [
+    "Shower walls need one continuous waterproof layer, a sheet membrane set in thinset or a liquid membrane applied to the maker's stated thickness, carried into the pan and sealed around the valve, the niche and every screw hole. Ask which system goes in and whether the pan holds standing water for a day before any tile is set.",
+    "Ask, too, where the fan duct will end. A duct that dumps into the attic puts warm, wet air against cold roof boards; in an old house the route out through a finished ceiling or an exterior wall is worth settling at the estimate, before the ceiling is closed."
+   ]
+  },
+  {
+   "heading": "Remodeling a bath in a rented unit",
+   "paragraphs": [
+    "The Census counts 15% of occupied Marblehead homes as rented. When a tenant lives in the unit, or the bath being redone is the only one in the apartment, the schedule decides how the job is staged: agree in writing whether the toilet is reset at the end of each day or a temporary arrangement is made. In a two-family, also find out whether the stack behind the wall carries the upstairs unit too. The town's building office is listed on the [Marblehead page](/service-areas/marblehead)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Finished showers in our photos",
+  "text": "The gallery gathers several of our remodels without naming the towns: walk-in showers in tile, a pair of neo-angle enclosures, a tub with one hinged glass panel, all of it frameless. None is in Marblehead, and the pictures show completed work, not the waterproofing under it."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub become a walk-in shower in a small bath?",
+   "a": "If the tub alcove is as long as the shower needs, yes. The drain moves from the end of the tub toward the shower center, so the joists under it have to be checked first."
+  },
+  {
+   "q": "Is the original iron drain still good?",
+   "a": "A camera run from a cleanout, or a direct look when the floor is open. Cracks and heavy scale along the bottom of the pipe are the warning signs."
+  },
+  {
+   "q": "Will the new tile raise the floor at the door?",
+   "a": "Backer board and thicker tile can add height. Ask for the finished floor height and a threshold detail where the bath meets the hallway."
+  }
+ ],
+ "sources": "ACS 2020-2024, tables B25034 and B25003.",
+ "derived": {}
+}

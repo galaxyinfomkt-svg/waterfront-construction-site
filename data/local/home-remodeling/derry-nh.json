@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "derry-nh",
+ "meta": "Home remodeling in Derry, NH: 3,571 homes in buildings of five or more units, 329 mobile homes, and finished basements in split-level houses.",
+ "answer": "Remodeling in Derry, NH covers three very different kinds of home: detached houses, the 3,571 units in buildings of five or more, and 329 mobile homes. Waterfront Construction starts each layout change by asking who controls the structure and what it was built to. The general sequence for reworking walls and rooms is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condominium and apartment units",
+   "paragraphs": [
+    "About a quarter of Derry's homes sit in larger buildings, by the Census count of units in structure. In a condominium, the owner usually holds the space inside the unit's walls while the association holds the structure, the exterior and the systems that serve more than one unit. Removing or moving a partition is often within the owner's rights; touching a demising wall between units, a floor-ceiling assembly, or a shared riser almost never is without board approval.",
+    "Those shared assemblies also carry fire and sound separation. Cutting a new recessed light into a ceiling that is the floor of the unit above breaks a rated layer, and the fix is a rated box or a different fixture. Ask the property manager for any alteration agreement, required proof of coverage from contractors, working hours and elevator or hallway protection rules before work is scheduled."
+   ]
+  },
+  {
+   "heading": "Mobile and manufactured homes",
+   "paragraphs": [
+    "The 329 mobile homes in town are built to a federal manufactured-housing standard rather than to the site-built code, and the differences matter for a remodel. Walls are often 2x4 or thinner with lighter top plates, some interior walls are part of the structure because they support the roof trusses, and the floor sits on steel chassis beams rather than a framed foundation. Before a wall is taken out, check the manufacturer's data plate and any available floor plan, and get the alteration reviewed by the building office."
+   ]
+  },
+  {
+   "heading": "Basements in split-level and raised-ranch houses",
+   "paragraphs": [
+    "Split-levels and raised ranches were common through the 1970s and 1980s, and their lower levels look ready to finish. Two checks come before framing. First, moisture: run a dehumidifier for a season, tape a square of plastic to the slab and the wall for a few days, and look for condensation underneath; a damp slab needs a vapor-tolerant subfloor and insulation that does not hold water. Second, egress: a basement bedroom needs an emergency escape opening, a window or door of the required size with a sill low enough to climb out and a window well if it is below grade.",
+    "Moving walls on any floor can involve a beam or a bearing line, and new plumbing and wiring each require their own licensed trade and permit. Filing steps for the town are on our [Derry, NH page](/service-areas/derry-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Structural work on a documented job",
+  "text": "In Needham, MA, we added a covered front porch across a two-story colonial: excavation along the house, a new concrete foundation and framing for the posts and roof. It shows structural work tied into an existing house. It is not an interior remodel, not a condominium unit and not in Derry."
+ },
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my Derry condo?",
+   "a": "Interior partitions are often the owner's, but check the association's documents and get board approval for anything structural or shared."
+  },
+  {
+   "q": "Is remodeling a mobile home different?",
+   "a": "Yes. It is built to a federal standard, and some interior walls carry the roof, so confirm the structure before removing any of them."
+  },
+  {
+   "q": "What does a basement bedroom need?",
+   "a": "An emergency escape window or door of the required size, plus smoke and carbon monoxide alarms, and a dry slab."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (units in structure).",
+ "derived": {}
+}

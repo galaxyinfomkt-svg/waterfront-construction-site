@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "salem-nh",
+ "meta": "Home additions in Salem, NH: Planning Department zoning review, wetland setbacks, sewer or septic, and tying new framing to a 1960s or 1970s house.",
+ "answer": "An addition in Salem, NH is a zoning and lot question before it becomes a framing question. Waterfront Construction starts with setbacks, wetlands and where the waste line goes; design steps and the stages of an addition are on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "The lot comes first",
+   "paragraphs": [
+    "Salem's building permit applications pass through the Planning Department, which reads them against the zoning code: distances to lot lines, coverage and allowed use. A surveyed plot plan showing the house, the new footprint and the distance to every line is what that review works from, so order it before paying for drawings.",
+    "Wetland setbacks come next. The Conservation Commission's distances, summarized on our [Salem page](/service-areas/salem-nh), apply to structures, and an addition is one; any part of it inside a buffer goes to the Planning Board.",
+    "Then the waste line. We have no figure for how many Salem lots are sewered and how many use septic, so ask the Engineering Division about sewer, or pull the septic design on file if the house has one. An added bedroom can change what that system has to handle, and it is cheaper to learn that before design."
+   ]
+  },
+  {
+   "heading": "Joining a 1960s or 1970s house",
+   "paragraphs": [
+    "The new frame has to meet an old one that may be slightly out of level along its length and built with lumber sizes and spacing that differ from today's. The roof tie-in decides how the addition reads from the street: matching pitch and overhang, and carrying the eave line across. Inside, floors should either line up or step on purpose, never end in a small lip at a doorway.",
+    "Heat is the other seam. On an oil-heated house, ask whether the existing boiler has capacity for the new rooms or whether a separate source, such as a ductless heat pump, is planned, and see it written into the scope."
+   ]
+  },
+  {
+   "heading": "Value and the paperwork",
+   "paragraphs": [
+    "The Census median home value in Salem is $473,300. New square footage costs what it costs to build, and resale may or may not rise by the same amount, so a line-item estimate is what lets an owner weigh the two. Ask for the insulation values of the new walls, ceiling and floor in writing, since those are inspected before drywall."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed in winter",
+  "text": "Our nearest addition footage is from Lynnfield, MA, 19 miles southeast, shot in winter: new walls sheathed in green ZIP System panels rising over a gray-sided first floor, with roof framing and red roof sheathing going on. It shows framing and sheathing in cold weather. It does not show Salem zoning, a wetland lot or the finished interior."
+ },
+ "faqs": [
+  {
+   "q": "Can a small addition go closer to the wetland?",
+   "a": "Size alone does not change the setback. Any work inside a buffer needs Planning Board approval first."
+  },
+  {
+   "q": "Do I need an architect for an addition?",
+   "a": "The permit set needs drawings with foundation, framing and insulation details. A designer can draw a simple addition; a complex one benefits from an architect or engineer."
+  },
+  {
+   "q": "Can we build up instead of out?",
+   "a": "Only if the existing walls and foundation can carry the extra load. An engineer's check of the footings and framing answers that before design."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 median value; Salem permitting page and wetlands brochure, search-engine copy read 2026-12-24.",
+ "derived": {}
+}

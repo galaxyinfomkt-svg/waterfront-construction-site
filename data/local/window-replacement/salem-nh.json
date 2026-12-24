@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "salem-nh",
+ "meta": "Window replacement in Salem, NH: glass for a town where 48% heat with oil and 21% with propane, the federal lead rule on every sash, insert or full frame.",
+ "answer": "In Salem, NH, 69% of occupied homes heat with oil or propane brought in by delivery truck, and that fact shapes a window order more than any brand name. Waterfront Construction quotes each opening on its own line; the two ways of setting a new unit are explained on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Delivered fuel and the glass",
+   "paragraphs": [
+    "Of 12,618 occupied homes in the Census count, 6,083 burn fuel oil and 2,624 use bottled gas, 48% and 21%. Piped utility gas reaches 15% and electric heat 12%. Oil and propane generally cost more per unit of heat than utility gas, so a leaky sash on a Salem house loses more money each winter than the same sash would in a town on gas mains.",
+    "Ask for two glass packages priced on the same opening: a low-emissivity, gas-filled double pane, and a triple pane for the colder exposures. Each unit's label lists its U-factor and solar heat gain coefficient. Those two numbers, rather than the brochure, are what to line up across bids."
+   ]
+  },
+  {
+   "heading": "Insert or full frame on an older opening",
+   "paragraphs": [
+    "A pocket insert slides a new unit inside the old frame and keeps the interior casing and exterior trim. It works when the frame is square and the sill solid. On an original wood window from the 1960s or 1970s, press an awl into the sill and the bottom of the brick mold; if it sinks, the frame comes out and the opening is rebuilt.",
+    "Full-frame work also allows a sloped pan flashing under the sill, which windows of that age were often built without, and a fresh seal between the new frame and the wall wrap. It costs more in trim and patching, so the estimate should say which method each opening gets and why."
+   ]
+  },
+  {
+   "heading": "Lead on every sash",
+   "paragraphs": [
+    "On a home built before 1978, the EPA's Renovation, Repair and Painting rule covers paid window replacement no matter how small the painted area, because pulling a sash grinds paint at the friction points. With so much of Salem's housing from the 1960s and 1970s, ask how old sashes are wrapped before they leave the room, how the work area is sealed, and how cleanup is checked. Whether replacements need a building permit in Salem is for Inspectional Services to answer; the office is listed on our [Salem page](/service-areas/salem-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Window work we photographed",
+  "text": "Our photographed window work is in Lynnfield, MA, 19 miles southeast: three arched-top black units on a new addition and new windows across the main house's second floor, set into walls wrapped before the siding went on. It shows full installations in new and old walls, not a Salem house or an insert job."
+ },
+ "faqs": [
+  {
+   "q": "Is triple glazing worth it on an oil-heated house?",
+   "a": "It can be on the coldest walls. Ask for both glass packages priced per window and compare the U-factors on the labels."
+  },
+  {
+   "q": "Can windows be replaced in the middle of winter?",
+   "a": "Openings can be done one at a time, so each stays open only briefly. Ask how the room is protected while the old unit is out."
+  },
+  {
+   "q": "What about storm windows over my originals?",
+   "a": "Exterior storms help a sound old window but do nothing for a rotten sill. They make sense where the original sash is worth keeping."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25040); EPA Renovation, Repair and Painting rule; NFRC label definitions.",
+ "derived": {
+  "69": "48+21"
+ }
+}

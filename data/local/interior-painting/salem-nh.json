@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "salem-nh",
+ "meta": "Interior painting in Salem, NH: the federal 6-square-foot lead limit per room, drywall, plaster and textured ceilings, and painting with the family home.",
+ "answer": "Inside a Salem, NH house built before 1978, the federal lead rule starts at a patch of disturbed paint smaller than a closet door. Waterfront Construction scopes the prep room by room for that reason; finishes and sheens are covered on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Six square feet per room",
+   "paragraphs": [
+    "The EPA's Renovation, Repair and Painting rule treats paid work that disturbs more than 6 square feet of painted surface in a room as renovation requiring lead-safe practices, on homes built before 1978. Sanding several patched walls, scraping a window stool and stripping a door casing can pass that limit in one room.",
+    "The plan should name how the room is sealed with plastic, how dust is picked up with HEPA vacuums and wet wiping rather than sweeping, and how cleanup is checked before the room is used again. New Hampshire work answers to this federal rule, not to the Massachusetts lead law cited elsewhere on our site."
+   ]
+  },
+  {
+   "heading": "What the walls are made of",
+   "paragraphs": [
+    "Salem houses from the 1960s and 1970s may have gypsum drywall, veneer plaster over blueboard, or sprayed texture on the ceilings. A popcorn ceiling applied before the 1980s can contain asbestos and should be tested before it is scraped or even painted with a wet roller.",
+    "Glossy oil-based trim needs a deglosser or a bonding primer before latex goes over it, or the new coat will peel at the first scuff. Nail pops and taped seams that have cracked are reset and re-taped first, since paint makes them more visible, not less. Kitchens and baths of that age may also carry a film of grease or soap residue that has to be washed off with a degreaser and rinsed, or the primer will lift with it."
+   ]
+  },
+  {
+   "heading": "Painting a lived-in house",
+   "paragraphs": [
+    "Interior work is often done with the household at home. Working room by room, moving furniture to the center under covers, using low-odor paint and keeping windows open for drying all make that easier. Children and anyone pregnant should stay out of a room where lead-disturbing prep is under way until the room passes its cleaning check.",
+    "A sensible order is ceilings first, then walls, then trim and doors last, so drips land on surfaces not yet finished. Paint alone needs no town filing on the pages we read; for carpentry that comes with it, Inspectional Services can be reached through our [Salem page](/service-areas/salem-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It can be done, but seams and bubbles tend to show through. Stripping it and priming the wall gives a cleaner finish."
+  },
+  {
+   "q": "Which sheen works in a kitchen or bathroom?",
+   "a": "Satin or semi-gloss wipe clean and resist moisture better than flat. Ceilings are usually left flat to hide small flaws."
+  },
+  {
+   "q": "Do we need to move out while rooms are painted?",
+   "a": "Not for ordinary painting. Where old lead paint is being disturbed, keep children and anyone pregnant away from that room until cleanup is verified."
+  }
+ ],
+ "sources": "EPA Renovation, Repair and Painting rule; Census ACS 2020-2024 (B25034).",
+ "derived": {}
+}

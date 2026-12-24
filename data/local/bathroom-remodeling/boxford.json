@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "boxford",
+ "meta": "Bathroom remodeling in Boxford, MA: 1950s and 1960s baths, mortar-bed tile, drains to a septic system, fans vented outdoors, GFCI and the permits.",
+ "answer": "Roughly a quarter of Boxford's houses were built in the 1950s and 1960s, and the original bathrooms in those houses are small rooms with heavy tile and drain lines laid out for fewer fixtures. The full scope of a bath remodel is on our [bathroom remodeling page](/services/bathroom-remodeling); here are the Boxford details.",
+ "sections": [
+  {
+   "heading": "Opening a postwar bathroom",
+   "paragraphs": [
+    "Census estimates date 11% of Boxford's homes to the 1950s and 16% to the 1960s. Baths from those years were often set in tile over an inch or more of mortar and wire mesh, with a cast-iron tub, galvanized supply pipes and cast-iron drains. Demolition is heavier and dustier than in a newer house, and the floor under the mortar may sit lower than the hallway once it is removed.",
+    "When the walls are open, check three things: the condition of the subfloor around the toilet flange and the tub drain, where water leaks for years without showing; whether galvanized supply lines remain, since they narrow inside and lower the water pressure; and whether the vent stack is sized for the fixtures planned. An estimate for a house this age should carry an allowance for subfloor repair and supply pipe replacement."
+   ]
+  },
+  {
+   "heading": "Water, steam and the septic tank",
+   "paragraphs": [
+    "In a shower, tile and grout are not the waterproof layer. Water is stopped by a membrane behind them, a sheet or a painted-on coating over cement or foam backer, carried up the walls and lapped into the drain. A zero-threshold shower means dropping or tapering the joists, which is easier to plan from the start.",
+    "Moist air must exit the building: run the fan duct all the way outside, through roof or wall, not into attic insulation, and size the fan to the room. Outlets in a bath all get ground-fault protection.",
+    "Since Boxford has no sewer, the bathroom drains to the on-site septic system. Title 5 sizes that system by bedroom count, so remodeling a bath or adding a half bath does not by itself change the design, but confirm with the Board of Health before adding fixtures. Large soaking tubs and multi-head showers send more water to the tank at once."
+   ]
+  },
+  {
+   "heading": "Permits for a bath",
+   "paragraphs": [
+    "New tile and fixtures in their old spots skip the building permit. A relocated toilet, shower drain or vanity is a plumbing permit, pulled by a licensed plumber, and a moved partition is a building permit. Tearing out over 6 square feet of painted wall in a pre-1978 bath puts the job under lead rules. Other local notes are on our [Boxford page](/service-areas/boxford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers and glass we have built",
+  "text": "A gallery from several of our Massachusetts baths, towns left off, has walk-in tiled showers, a pair of neo-angle enclosures and a tub with a hinged glass screen, all in frameless glass. Only completed rooms appear; the waterproofing and drains are out of sight."
+ },
+ "faqs": [
+  {
+   "q": "Can the old cast-iron tub stay?",
+   "a": "Often it can, if the enamel is sound and the drain works. It can be refinished, and keeping it saves the work of removing a very heavy fixture."
+  },
+  {
+   "q": "Is a bigger tub a problem for my septic system?",
+   "a": "A large tub sends a lot of water at once. Ask the Board of Health or a septic designer if the system is older or near its limit."
+  },
+  {
+   "q": "Do I need a permit to replace a vanity?",
+   "a": "Not when it goes back where the old one stood. Shifting its pipes calls for a plumber's permit."
+  }
+ ],
+ "sources": "Decade of construction: ACS B25034. Septic: Boxford health rules on ecode360 and 310 CMR 15.000. Lead: 454 CMR 22.00."
+}

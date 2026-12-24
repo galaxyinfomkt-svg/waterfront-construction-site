@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "salem",
+ "meta": "Home remodeling in Salem, MA: reworking layouts in old balloon-framed houses, units inside apartment buildings and condos, and basement egress rules.",
+ "answer": "Remodeling in Salem means changing the layout of houses and units that were built for a different way of living, often inside a building shared with other households. Waterfront Construction itemizes demolition, structure, trades, permits and finish work so changes in scope show up as separate lines. The general process is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Units inside larger buildings",
+   "paragraphs": [
+    "The Census counts 6,862 Salem homes in buildings of five or more units, close to a third of the city's housing and more than in any other building type. When such a unit is a condominium, remodeling it means working under the association's rules: approved hours, protection for elevators and stairs, paperwork the board asks of the contractor before work starts, and board approval for anything touching common walls, risers or the floor structure.",
+    "Inside the unit, plumbing stacks and sprinkler lines usually cannot move, and soundproofing between floors may be required when hard flooring replaces carpet. Ask the association for its renovation rules and any building drawings before design, and plan the layout around the fixed points."
+   ]
+  },
+  {
+   "heading": "Taking out walls in an old frame",
+   "paragraphs": [
+    "Houses built before 1940 were usually laid out as separate rooms, each with its own door, heated and closed off one by one. Opening them up changes how the house lives, and the walls that come out are not always simple partitions. In a balloon-framed house, studs run from sill to roof and a wall in the middle may carry the floor above. An engineer should size any beam, and the building permit needs that design.",
+    "Expect surprises behind plaster: a chimney that has to be supported or removed, a pocket of old wiring, a joist cut decades ago for a pipe. A contingency line in the estimate, and a clear rule for how changes are priced, avoids arguments later. Pre-1978 painted surfaces disturbed by demolition fall under the state lead-safe rules."
+   ]
+  },
+  {
+   "heading": "Basements and the permit",
+   "paragraphs": [
+    "A basement under an old Salem house can be low, with rubble or brick foundation walls and water seeping in during wet months. Finishing one starts with drainage and moisture control, not drywall. A basement bedroom needs an emergency escape opening, a window or door sized under the residential code, and in a multi-unit building the fire separation between units has to stay intact. Wall changes need a building permit, and new plumbing, gas and wiring need permits from licensed trades, all filed online in Salem. Office details are on our [Salem page](/service-areas/salem)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I combine two condo units in Salem?",
+   "a": "It may be possible, but it needs the association's approval, the city's zoning and building review, and changes to the master deed. Start with the board."
+  },
+  {
+   "q": "Is my pre-1940 house balloon-framed?",
+   "a": "It may be; balloon framing was common in that era. Looking up from the basement at the sill, or into an attic at the wall plate, usually shows whether studs run continuously."
+  },
+  {
+   "q": "Do I need a permit to remove a wall?",
+   "a": "Yes, layout and wall changes need a building permit, and a load-bearing wall needs a beam design."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 780 CMR; IRC R310; Salem ISD pages, search copy 2026-12-24.",
+ "derived": {}
+}

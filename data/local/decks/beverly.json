@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "beverly",
+ "meta": "Decks in Beverly, MA: 107 frost nights a year, a 50 psf ground snow figure, ledgers on old foundations, salt-rated hardware and conservation review.",
+ "answer": "Waterfront Construction builds and rebuilds decks in Beverly. Three local conditions shape the frame: long freezing winters that heave shallow footings, a code snow figure of 50 pounds per square foot on the ground, and yards close enough to marsh, beach or a brook that conservation review can come before the building permit. Framing and decking choices in general are on our [deck building page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Below the frost, not on the lawn",
+   "paragraphs": [
+    "Averaged over 1991-2020, the federal climate grid shows the middle of Beverly dropping to freezing or lower on 107 nights in a typical winter, anywhere from 74 to 126 depending on the year, plus 25 days when the thermometer stays below freezing from morning to night. Moist ground freezes, swells and jacks up any post resting in it, so the code makes deck footings bear deeper than frost reaches. Concrete deck blocks resting on grass and posts sunk in loose gravel lean first.",
+    "Poured concrete piers on a spread footing are the usual answer; helical steel piles screwed in by machine are another, useful where the yard is tight or the soil is soft. When digging turns up ledge, old fill or groundwater, the footing design changes, and the estimate should say in writing what happens then and how it is priced."
+   ]
+  },
+  {
+   "heading": "Snow load and the connection to the house",
+   "paragraphs": [
+    "Code puts Beverly's ground snow at 50 psf. Under an eave or a valley a deck also catches the load sliding off the roof, much heavier than that open-yard number, so joists, beams and posts are sized for where the snow actually lands.",
+    "On an older house, question the ledger before anything else. It must bolt through sheathing into a solid rim joist, with flashing lapped over it; fastening into an old sill sitting on a stone or brick foundation is not acceptable. When the rim is rotten or absent, a self-supporting frame with its own posts along the wall sidesteps it. Lateral load hardware tying the deck joists back to the house floor framing is also required."
+   ]
+  },
+  {
+   "heading": "Near the water: hardware, boards and conservation",
+   "paragraphs": [
+    "Salt in the air attacks plain galvanized connectors, and treated lumber is corrosive to steel on its own. Ask for hot-dipped or stainless hangers and screws matched to the lumber treatment. Composite and PVC boards shrug off salt and wet, but they still sit on a treated frame that needs the same care.",
+    "Any deck fastened to the house is permitted, and since the wetlands regulations (310 CMR 10.02) reach 100 feet out from resource areas, coastal ones like salt marsh, beach and coastal bank included, digging inside that band can need the Beverly Conservation Commission's sign-off ahead of the building permit. The [Beverly city page](/service-areas/beverly) lists the permit office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our deck case study",
+  "text": "The documented deck is in Salem, NH, roughly 23 miles northwest: it rings an above-ground pool, on treated lumber, with gray decking edged by a border course, white rails over dark balusters, and steps both to the house and to the yard. You can judge the framing and finish there; a coastal lot and a ledger on an old foundation are not part of it."
+ },
+ "faqs": [
+  {
+   "q": "Is new decking on the old frame enough?",
+   "a": "That depends: the footings must be level, the ledger is bolted and flashed, and the joists are sound. Those are checked before new boards are quoted."
+  },
+  {
+   "q": "My yard backs onto a marsh. Is there another approval?",
+   "a": "Possibly. Footings dug near salt marsh can fall in the band the Conservation Commission looks at, and its decision comes before construction."
+  },
+  {
+   "q": "Is composite decking worth it near the ocean?",
+   "a": "It resists salt and moisture better than wood boards, though it costs more. The frame underneath still needs coastal-rated hardware."
+  }
+ ],
+ "sources": "NOAA PRISM normals; 780 CMR; 310 CMR 10.02.",
+ "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "derry-nh",
+ "meta": "Exterior painting in Derry, NH: 40% of homes predate 1980, the federal 20-square-foot lead threshold outside, and prep for old wood trim.",
+ "answer": "Exterior painting in Derry, NH touches a lot of pre-1978 paint: the Census places 40% of the town's homes before 1980. Waterfront Construction treats that as the first question on any repaint, because federal lead rules decide how the scraping is done. Coatings and the prep sequence are explained on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "How much of Derry's paint may contain lead",
+   "paragraphs": [
+    "Of the town's housing, 8% was built before 1940, 13% across the 1940s, 1950s and 1960s combined, and 20% in the 1970s. Because the lead line sits at 1978 rather than 1980, that 40% runs a little high as a lead count, yet it gives the order of magnitude: thousands of Derry houses where the oldest coats on trim, porch floors or clapboards could hold lead.",
+    "The EPA Renovation, Repair and Painting rule draws its outdoor line at 20 square feet: past that much disturbed paint on a pre-1978 home, paid work must follow lead-safe practice. In the yard that looks like sheeting spread out from the foundation, scrapers and shrouded sanders with a HEPA vacuum instead of torches or bare power sanding, chips picked up at the end of every day, and a certified renovator responsible for the setup. One full side of a colonial is well past the threshold, so on an older Derry house expect the rule to govern the job unless testing clears the paint."
+   ]
+  },
+  {
+   "heading": "Prep that decides how long the paint holds",
+   "paragraphs": [
+    "A new coat is only as sound as the layer under it. Before color is discussed, the house should be walked for loose and alligatored paint, bare gray wood, open seams in corner boards, and soft spots in sills and the bottom ends of trim boards where water wicks in. Rotted pieces get replaced or consolidated; caulk goes into joints that move, not into the drip gaps under clapboards that let the wall breathe.",
+    "Bare wood takes a primer matched to the topcoat and to whatever is left on the surface. Over old oil-based layers, a bonding primer prevents the new acrylic from peeling in sheets. Two finish coats on the weather sides, south and west, are worth asking about, since those faces take the most sun and the most wind-driven rain."
+   ]
+  },
+  {
+   "heading": "Timing and the town",
+   "paragraphs": [
+    "Each exterior acrylic lists a minimum temperature that the wall and the air must hold through the night after application, and a wet morning from dew can wash an uncured coat. Spring and fall jobs should be scheduled around the forecast rather than a fixed calendar date. Painting by itself does not usually involve the building office; replacing clapboards or rotted trim may, and our [Derry, NH page](/service-areas/derry-nh) has the office details."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should I test my Derry house for lead before painting?",
+   "a": "For a home built before 1978, either test or treat the paint as lead. A certified lead inspector or an EPA-recognized kit gives the answer."
+  },
+  {
+   "q": "Can old paint be removed with a heat gun?",
+   "a": "The federal rule bans open-flame burning and torching, and it caps the temperature a heat gun may run at, so a high-heat gun is out on lead paint."
+  },
+  {
+   "q": "Can vinyl siding take paint?",
+   "a": "With a coating formulated for vinyl, yes. Stay at or lighter than the factory shade so the panels do not absorb enough sun to warp."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (year built); EPA Renovation, Repair and Painting rule.",
+ "derived": {
+  "13": "3+4+6"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "taunton",
+ "meta": "Home remodeling in Taunton, MA: removing walls in postwar and older houses, basements turned into rooms, and layout changes in two- to five-unit buildings.",
+ "answer": "Waterfront Construction takes on layout remodels in Taunton, about 40 miles southeast of Northborough: walls moved or removed, basements finished into rooms and floor plans reworked inside shared buildings. In each case the structure and the permits come first and the finishes last. The full scope of the service is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a postwar or older plan",
+   "paragraphs": [
+    "Census numbers date 4% of homes to the 1940s, 7% to the 1950s and 8% to the 1960s, the years of the small cape and ranch with a closed kitchen and a separate dining room. In those houses the wall an owner wants gone often runs down the middle of the plan and carries the ceiling joists. Taking it out means a beam, flush in the ceiling or dropped below it, with posts that carry the load down to footings in the basement, not to the slab or a floor joist.",
+    "In the city's older houses the framing can be balloon-framed, with studs running from sill to roof and no fire blocking between floors. That opens a path for fire and air through every wall, so fire blocking belongs in every cavity that gets opened. Expect the plan to include it and to deal with whatever old wiring the open cavity reveals."
+   ]
+  },
+  {
+   "heading": "A basement that becomes rooms",
+   "paragraphs": [
+    "Turning a basement into living space starts with water: grading and downspouts outside, then a check for seepage or a high water table inside before any wall goes up. Insulate the foundation walls with rigid foam or another material that tolerates damp, keep wood off the concrete, and plan where a dehumidifier drains.",
+    "Under state rules any layout or wall change takes a building permit, moved plumbing, gas or wiring takes the trade's own permit, and a basement bedroom needs an escape opening sized to IRC R310, which usually means a window well cut through the foundation. Ceiling height and smoke alarms are checked at the same inspection."
+   ]
+  },
+  {
+   "heading": "Two units, five units and condominiums",
+   "paragraphs": [
+    "Beyond its two- and three-family houses, Taunton has 4,024 homes in buildings of five or more units. Remodeling inside one of them touches shared things: the fire separation between units, a common stair, a plumbing riser and, in a condominium, the association's rules about what owners may change. Converting a two-family to a single home or the other way is a zoning question first and a building-code question second.",
+    "Contacts and nearby places are on the [Taunton city page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Look in the basement or attic for joists that sit on top of it, or have a builder check. A wall that runs perpendicular to the joists near the middle of the span is the usual suspect."
+  },
+  {
+   "q": "Can I finish a basement that floods sometimes?",
+   "a": "Not until the water is under control. Fixing grading, gutters and drainage first, then choosing materials that tolerate moisture, keeps the finished space from being lost the next spring."
+  },
+  {
+   "q": "Does the condominium association have to approve interior work?",
+   "a": "Often for anything touching structure, plumbing risers or common walls. Read the master deed and bylaws, and get approval in writing before the permit is filed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); IRC R310.",
+ "derived": {}
+}

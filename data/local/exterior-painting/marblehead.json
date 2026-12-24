@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "marblehead",
+ "meta": "Exterior painting in Marblehead, MA on clapboard and trim of colonial and Victorian houses: prep, lead-safe work and the color question in districts.",
+ "answer": "Waterfront Construction paints the exterior wood and trim of Marblehead houses. Among the buildings the state has inventoried here, hundreds date from before 1800 and nearly a thousand from the 1800s, which means old wood under many layers of paint. The prep sequence and the coatings themselves are explained on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Paint on very old clapboard",
+   "paragraphs": [
+    "The MACRIS inventory dates 375 Marblehead buildings before 1800, 946 to the 1800s and 859 to the first half of the twentieth century. On clapboard that old the paint film can be many coats thick, and it fails first at the bottom edges of boards and on end grain, where water sits after a storm.",
+    "Prep is the job. Scrape back to paint that still holds tight, feather the edges, repair split boards with epoxy or a dutchman, prime bare wood the same day, and caulk only the joints meant to be sealed, leaving the laps of the clapboard open so the wall can dry. Ask that the estimate split prep from coating for each side of the house, so the weather side that needs more scraping is priced as such."
+   ]
+  },
+  {
+   "heading": "Lead-safe work on a crowded street",
+   "paragraphs": [
+    "Every one of those dated buildings predates 1978, and once paid work disturbs more than 20 square feet of exterior paint on such a house, the state lead-safe rules govern how it is done. That decides how scraping is done, how chips are caught on the ground and kept off a neighbor's lot, and how the site is cleaned at the end of each day.",
+    "On narrow streets in the old part of town, the house next door may stand a few feet away. Ask how the ground sheeting will be laid where the side yard is that tight, and how windows and doors on the neighboring house will be protected while scraping goes on."
+   ]
+  },
+  {
+   "heading": "Color in the districts",
+   "paragraphs": [
+    "We could not confirm whether Marblehead's Old and Historic Districts Commission reviews paint color. The state act lets a district exempt color, and districts across Massachusetts differ, so before choosing a new scheme for a house in the Old Town, on Gingerbread Hill or at the Glover property, call the Commission and ask. Rebuilt trim, a new porch rail or replaced columns are a separate matter and may need a permit; the building office is listed on the [Marblehead page](/service-areas/marblehead)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should cedar shingles be painted or stained?",
+   "a": "Both are done. Stain is easier to renew because it does not build a thick film that peels, while paint gives a harder color but needs more prep each cycle."
+  },
+  {
+   "q": "When does exterior painting work on the coast?",
+   "a": "Check the label for minimum surface temperature and dew point. Morning dew on north and ocean-facing walls can push the start time well past sunrise."
+  },
+  {
+   "q": "Does all the old paint have to come off?",
+   "a": "Full stripping is needed only where paint has failed to bare wood. Sound paint makes a good base; the estimate should say which areas get which treatment."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; lead rules, 454 CMR 22.00; M.G.L. c.40C; Marblehead OHDC pages, search copy read 2026-12-24.",
+ "derived": {}
+}

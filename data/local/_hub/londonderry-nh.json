@@ -1,0 +1,52 @@
+{
+ "service": "_hub",
+ "town": "londonderry-nh",
+ "meta": "Londonderry, NH home projects: Census figures on 10,197 homes, weather at 414 feet, and how Building & Zoning Enforcement on Mammoth Road takes permits.",
+ "answer": "Waterfront Construction works in Londonderry, NH, roughly 40 miles up from our Northborough, MA base, on siding, windows, doors, decks, painting, kitchens, baths, additions and remodels. Below is what the Census, NOAA and the town's permit pages record about Londonderry, gathered so that a quote for a house here begins with this town and not a generic one.",
+ "sections": [
+  {
+   "heading": "Two decades built half the town",
+   "paragraphs": [
+    "Federal survey data for 2020-2024 counts 10,197 dwellings, with a median construction year of 1986. Houses finished in the 1970s make up 24% of today's stock and those from the 1980s 23%, so nearly half of Londonderry dates from a single twenty-year stretch. Building did not stop afterward: 13% came in the 1990s, 11% in the 2000s, 12% in the 2010s and 4% since 2020.",
+    "Very little is old in the New England sense. Barely 3% of homes go back before 1940, the war years and the 1950s add another 3%, and only 6% predate 1960. For renovation the sharper line is 1980: 38% of the stock was standing by then, and that group includes every house old enough to fall under the federal 1978 lead paint cutoff. It is also where wiring, insulation and window sizes drift furthest from a house framed last year.",
+    "Sorted by structure, 7,008 are freestanding houses and 1,185 are townhouses or other attached units. Two-unit buildings hold 251 homes and three- or four-unit buildings 114. Larger complexes of five or more apartments or condos account for 1,362, and there are 277 mobile homes. In 86% of occupied homes the owner is the occupant. The median owner-occupied value reported by the Census, $505,200, is reason enough to expect a proposal that itemizes materials, quantities and allowances."
+   ]
+  },
+  {
+   "heading": "Weather at 414 feet",
+   "paragraphs": [
+    "Londonderry's town center stands about 414 feet up. Climate normals from NOAA for 1991-2020 at that spot show around 144 freezing nights each year and 37 days that stay below freezing from dawn to dusk, with about 46 inches of total precipitation. Cold decides pier depth and sill design; water decides how cladding, flashing and paint are detailed. The service pages linked from here each take the single figure that changes that trade."
+   ]
+  },
+  {
+   "heading": "Filing a permit on Mammoth Road",
+   "paragraphs": [
+    "Building & Zoning Enforcement issues permits from 268B Mammoth Road, Londonderry, NH 03053, telephone 603-432-1100 ext. 115, weekdays 8:30 a.m. to 5 p.m. Filing is split. The town's online portal takes electrical, plumbing, gas and mechanical, wood and pellet stove, septic, well and sign permits. The building permit is the exception: it is turned in on paper, in person or by mail.",
+    "One residential building permit application serves additions and remodels. A deck or a pool adds its own form to that packet, and an accessory dwelling unit has a separate application with written instructions. Our reading of these pages came from a search-engine copy on December 24, 2026, since the town website would not accept a direct connection; phone the office to confirm anything that matters. Projects here follow New Hampshire law and Londonderry ordinances, plus the federal EPA rule wherever paint on an older house is disturbed."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Closest job on file",
+  "text": "There is no published Londonderry project yet. Our nearest documented job is roughly 10 miles southeast in Salem, NH, where pressure-treated framing carries gray deck boards around an above-ground pool, edged by a border, with white rails and black balusters and two stairways. That record covers a single deck. Kitchen, bath, addition and exterior work from Massachusetts is on [our projects](/projects) page."
+ },
+ "faqs": [
+  {
+   "q": "What towns near Londonderry are also in your area?",
+   "a": "Derry lies about 3 miles northeast; Litchfield, Merrimack and Windham about 6; Hudson and Nashua about 8 southwest; and Chester and Bedford about 9."
+  },
+  {
+   "q": "Is the building permit filed online in Londonderry?",
+   "a": "The town says no. Electrical, plumbing and other trade permits use the portal, but the building permit is submitted at the counter or by mail."
+  },
+  {
+   "q": "Where does the town publish deck and pool rules?",
+   "a": "In stand-alone deck and pool forms that accompany the residential building permit application; the office can provide current copies."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 tables B25034, B25035, B25024, B25003; NOAA normals 1991-2020; Londonderry Building & Zoning pages via search-engine copy, 2026-12-24.",
+ "derived": {
+  "47": "24+23"
+ }
+}

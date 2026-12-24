@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "taunton",
+ "meta": "Decks in Taunton, MA: 123 frost nights a year, footings on ground 15 feet above sea level, ledgers on old framing, stacked rear porches, wetland review.",
+ "answer": "Waterfront Construction builds and rebuilds decks and rear porches in Taunton, about 40 miles southeast of Northborough. The city sits low and wet, freezes most nights from late fall to spring, and has many tall houses with porches stacked at the back, so the structure below the boards gets most of the attention. Materials and design options are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Low ground and a long freezing season",
+   "paragraphs": [
+    "USGS places the city center about 15 feet above sea level, and NOAA's 1991-2020 normals record 123 nights a year at or below freezing there, ranging from 97 to 136 across those years. Ground that low can mean a high water table and soil that holds water near the surface. Wet soil that freezes heaves, and a post set on a shallow pad or a precast block will rise and drop with it until the frame racks and the stairs pull away from the landing.",
+    "Footings belong below the local frost depth, on undisturbed soil, sized for the load each post carries. If the hole fills with water while it is dug, that is information: the footing may need a wider base, gravel and a form that keeps the concrete from mixing with mud. Posts should sit on metal bases above the concrete, never buried in it, so the end grain can dry."
+   ]
+  },
+  {
+   "heading": "Porches stacked at the back of the house",
+   "paragraphs": [
+    "In a city where 29% of homes are in two- to four-unit buildings, a rear deck on such a building may not be a single deck at all but a stack of porches, one per floor, that also serve as the second way out for the upper units. Rebuilding one level means looking at the whole stack: the posts usually run continuous from the ground to the top, so a soft post at the bottom carries every floor above it. Guards, stair rise and run, and the landing at each door all have to work for an exit, not only for a grill.",
+    "Where the frame meets the house, the ledger is the joint that fails first. On an old house the band board behind it may be decayed or may not exist in the form a modern ledger detail expects. Open the siding, check the framing, flash over the ledger with a membrane and metal cap, and fasten it with through-bolts or structural screws on the pattern the code shows. Where the house framing cannot take a ledger, a freestanding frame on its own beam and footings is the safer answer."
+   ]
+  },
+  {
+   "heading": "Permit and wetland edges",
+   "paragraphs": [
+    "An attached deck needs a building permit in Massachusetts, and where the yard lies within 100 feet of a wetland the city's Conservation Commission may have to review the work before a footing is dug. Ask about both early. Nearby towns and other contacts are on the [Taunton city page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck from our project records",
+  "text": "Our photographed deck is around an above-ground pool in Salem, New Hampshire, about 62 miles north of Taunton: a pressure-treated frame, gray decking with a picture-frame border, white railings with black balusters and stairs at both ends. It is a single-level deck in another state; it shows nothing about multi-story porches or Taunton soil."
+ },
+ "faqs": [
+  {
+   "q": "Can the top-floor porch be rebuilt without touching the others?",
+   "a": "Only if the posts and beams below are sound. When the posts run through all floors, a rot problem at the bottom has to be fixed first, whichever level is being rebuilt."
+  },
+  {
+   "q": "Composite or pressure-treated decking?",
+   "a": "Either can go on a sound frame. Composite costs more and needs less upkeep; the frame under both is pressure-treated lumber and decides how long the deck lasts."
+  },
+  {
+   "q": "How do I know if a wetland is near my yard?",
+   "a": "A plot plan or a call to the Conservation Commission answers it. Standing water in spring, cattails or a brook nearby are signs to ask before applying for the permit."
+  }
+ ],
+ "sources": "USGS elevation; NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25024); 310 CMR 10.02.",
+ "derived": {}
+}

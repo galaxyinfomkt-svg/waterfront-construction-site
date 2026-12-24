@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "derry-nh",
+ "meta": "Kitchen remodeling in Derry, NH: a typical house from 1983, propane in 3,141 homes, soffits, small circuits and the trades a new layout needs.",
+ "answer": "The typical Derry, NH house was built in 1983, so a kitchen remodel here usually replaces a room that has had one set of cabinets for four decades. Waterfront Construction plans the layout around what that era left in the walls and ceiling, and around fuel: 3,141 Derry homes run on bottled propane. How a kitchen project is staged is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What a 1980s kitchen hides",
+   "paragraphs": [
+    "Kitchens from that period follow a pattern. Upper cabinets often hang under a boxed soffit that may be empty framing or may carry a duct, a vent stack or a run of wire, and nobody knows which until the drywall comes off. Countertop receptacles were fewer than a modern layout needs and frequently share one or two circuits with the dishwasher or disposal. Range hoods tended to recirculate rather than vent outside.",
+    "None of that is a reason not to remodel, but each item has a price that belongs in the estimate as a line, not as a surprise. Ask for an allowance for soffit contents, a separate count of new small-appliance circuits, and a statement on whether the hood will be ducted through the wall or roof and how that hole gets flashed."
+   ]
+  },
+  {
+   "heading": "Propane, oil and the cooking line",
+   "paragraphs": [
+    "Only 8% of occupied homes in Derry heat with utility gas, while 24% use bottled propane. A gas range here is far more likely to be a propane appliance fed from a tank outside, and moving it means a new run of pipe by a gas fitter licensed in New Hampshire, a permit for that work, and a range set up with the propane orifices rather than natural gas. Switching from an electric range to propane, or the reverse, also changes the circuit or the supply line behind the cabinet run.",
+    "Where the house is heated by an oil boiler, the kitchen may be on a hot-water baseboard loop or kickspace heater; relocating cabinets can mean rerouting that line too."
+   ]
+  },
+  {
+   "heading": "Layout and the people who sign off",
+   "paragraphs": [
+    "Swapping cabinets and counters in the same footprint keeps the scope narrow. Taking out a wall to open the kitchen to the family room changes it: the wall may carry ceiling joists or a beam above, the plumbing and electrical trades each need their own permits from licensed professionals, and the building inspector will want to see the framing before it closes. A sink moved to an island needs a vent strategy, either a loop vent or an air admittance valve where allowed. Town filing steps are on our [Derry, NH page](/service-areas/derry-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we documented",
+  "text": "In Mansfield, MA, we completed a kitchen with white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room. They do not show a Derry house, a propane line or what was behind the old walls."
+ },
+ "faqs": [
+  {
+   "q": "Can my propane range be moved to the island?",
+   "a": "Yes, with a new supply line run by a New Hampshire licensed gas fitter under a permit, and a hood or downdraft planned for that spot."
+  },
+  {
+   "q": "What is inside the soffit over my cabinets?",
+   "a": "It may be empty or may carry ductwork, plumbing vents or wiring. Plan an allowance until it is opened."
+  },
+  {
+   "q": "Does a kitchen remodel need a permit in Derry?",
+   "a": "Ask the building office whether a same-footprint cabinet swap needs one. Moving walls, plumbing, gas or adding circuits brings in building and trade permits."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (median year built, heating fuel).",
+ "derived": {}
+}

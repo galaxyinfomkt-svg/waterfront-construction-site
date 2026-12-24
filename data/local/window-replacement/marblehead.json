@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "marblehead",
+ "meta": "Marblehead, MA window replacement: rotted sills and sash pockets, glass choices for gas and oil heat, district storm-window guidelines, lead rules.",
+ "answer": "Marblehead window jobs run from post-war houses to clapboard buildings in the Old Town, and Waterfront Construction takes on both. Three things shape the work here: the condition of the old frame, the fuel that heats the house, and whether the Old and Historic Districts Commission has a say. Installation methods in general are on the [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Keep the old jamb or take it out",
+   "paragraphs": [
+    "An insert unit slips inside the old jamb and leaves the interior casing and surrounding plaster alone. A full-frame unit strips everything back to the studs and header. On a frame from before the war the deciding check is the sill: if it is soft, split or out of level, an insert only seals over the problem, and the rot keeps going under the new window.",
+    "Ask the estimator to probe the sill and the bottom of the blind stop at each opening and to write down which windows get which method, opening by opening. Old double-hung windows also hide sash-weight pockets beside the frame. A full-frame job gives the chance to fill them with insulation; an insert job should at least seal the pulley holes so cold air stops pouring through."
+   ]
+  },
+  {
+   "heading": "Glass for how the house is heated",
+   "paragraphs": [
+    "In the Census count, 74% of occupied Marblehead homes burn utility gas for heat and 17%, or 1,420 homes, run on fuel oil. In an oil-heated house each bit of heat lost through the glass is paid for again at the next delivery, so the glass package deserves more attention than the frame color.",
+    "Ask to see each unit's NFRC sticker, both its U-factor and its SHGC, and lay those out side by side for the sunny and shaded walls rather than accepting one package for the whole house. A south-facing room can use glass that admits winter sun; a north wall gains more from the lowest U-factor on offer."
+   ]
+  },
+  {
+   "heading": "Storms and sash in the historic districts",
+   "paragraphs": [
+    "The Commission's windows guidelines encourage storm windows, wood storms in particular, and treat manufacturer-specific storm panels, the kind sold as energy panels, as work that needs a certificate of appropriateness. On a house in a district, restoring the original sash and adding a storm can therefore make a simpler application than replacing the units outright.",
+    "Massachusetts counts each replaced window in a pre-1978 house as lead-regulated work, whatever the number. Where to file and how to reach the building office is listed on the [Marblehead page](/service-areas/marblehead)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our window photos",
+  "text": "Lynnfield, about 10 miles west, is where our window photos come from: black units, three of them arched at the top, set in a freshly framed addition and in the rewrapped upper story of the main house. Sash restoration on a historic house is not among them."
+ },
+ "faqs": [
+  {
+   "q": "Do I need approval to replace windows in the Old Town district?",
+   "a": "Windows seen from a public way are exterior features, so apply to the Old and Historic Districts Commission before the building permit is filed."
+  },
+  {
+   "q": "Can I keep my old sash and just add storms?",
+   "a": "Yes, and the Commission's guidelines favor that route in a district. The sash should be reglazed and weatherstripped at the same time to cut drafts."
+  },
+  {
+   "q": "Can a 1950s house take insert units?",
+   "a": "It depends on the frame, not the decade. A sound, square frame can take an insert; a rotted sill or a frame racked out of square calls for full-frame."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040); Marblehead OHDC Windows Guidelines, search copy read 2026-12-24; lead rules, 454 CMR 22.00.",
+ "derived": {}
+}

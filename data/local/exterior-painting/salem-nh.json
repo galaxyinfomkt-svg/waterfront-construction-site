@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "salem-nh",
+ "meta": "Exterior painting in Salem, NH: the federal lead rule on houses from before 1978, scraping and priming layered 1960s trim, and picking dry days to paint.",
+ "answer": "Painting the outside of a Salem, NH house is mostly preparation, and on an older house that preparation is lead work too. Waterfront Construction scopes the scraping, priming and containment before anyone talks about color; paint products and coat counts are on the [house painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The federal line outside",
+   "paragraphs": [
+    "Census figures date 56% of Salem's homes to before 1980. On a house built before 1978, the EPA's Renovation, Repair and Painting rule kicks in once a paid job breaks up over 20 square feet of exterior paint, and scraping one full side of clapboard gets there fast. The written scope should name the ground cover and how far it reaches from the wall, which nearby windows and doors stay shut, the ban on torches, high-temperature heat guns and sanders without dust collection, and how the yard is inspected before the crew leaves.",
+    "Ask which crew member holds the EPA renovator training and how chips and sheeting are hauled away. The lead rules quoted on our Massachusetts pages do not apply in New Hampshire; the federal rule does."
+   ]
+  },
+  {
+   "heading": "Prep on clapboard and trim",
+   "paragraphs": [
+    "Paint lasts only as long as what lies under it. Every loose flake comes off until what remains will not lift under a putty knife, ridges are sanded so they do not telegraph through, and any wood left bare takes primer before the end of that workday. Caulk goes into casing and corner joints only after the primer, so it has something to grip. Window sills, the lowest courses of siding and the tops of horizontal trim take the most water and deserve the most time.",
+    "Trim from Salem's peak building years often carries several coats, oil-based under latex. Paint lifting off in sheets means those layers have lost their hold on each other; that area needs either a bonding primer over a sound base or stripping to bare wood, and the written scope should say which."
+   ]
+  },
+  {
+   "heading": "Picking the days",
+   "paragraphs": [
+    "Every can lists the lowest temperature at which it may go on, for the air and for the siding itself, and that limit has to hold while the film cures. Evening dew can ruin a coat that felt dry at noon. Plan the work for late spring through early fall, begin each morning on a wall the sun has already dried, and quit with enough daylight left for the film to skin over before the damp settles.",
+    "The town pages we read say nothing about permits for painting alone. Carpentry that rides along, such as replacing rotted trim or a porch post, is a separate question for Inspectional Services, reachable through our [Salem page](/service-areas/salem-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is it safe to paint on top of flaking paint?",
+   "a": "The new coat will fail along with the old one. Remove what is loose, sand the edges and prime bare spots, then paint."
+  },
+  {
+   "q": "Will paint stick to vinyl siding?",
+   "a": "Some acrylic lines are made for vinyl and list light and medium colors that will not overheat the panels in sun. Stay within that color chart."
+  },
+  {
+   "q": "How can I find out whether my trim paint contains lead?",
+   "a": "A lab analysis of a paint chip is the surest answer; EPA-recognized spot tests give a quicker reading. Until then, on a pre-1978 house, assume it is there."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25034); EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

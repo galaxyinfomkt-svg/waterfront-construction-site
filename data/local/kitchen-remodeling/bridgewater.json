@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "bridgewater",
+ "meta": "Kitchen remodeling in Bridgewater, MA: electrical capacity for new appliances, layout and trade permits, and what kitchens of 1980s houses hide.",
+ "answer": "A Bridgewater kitchen remodel often turns on a question nobody sees: whether the electrical service can feed the appliances the owner wants. Waterfront Construction rebuilds kitchens in town, and cabinet, counter and layout choices are set out on our [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Start at the electrical panel",
+   "paragraphs": [
+    "Census data show 1,402 Bridgewater homes heated by electricity. In those houses, baseboard heaters or a heat pump already take a large part of the service, and adding an induction range, a wall oven, a second dishwasher circuit or under-cabinet lighting can push the panel past what it was sized for. Gas-heated and oil-heated homes face the same question when the owner switches from a gas range to electric cooking.",
+    "Before cabinets are ordered, have a licensed electrician read the panel: its amperage, the open breaker spaces and the load already on it. The answer sets the plan. A panel with room needs only new circuits; a full one needs a subpanel or a service upgrade, which brings in the utility and adds lead time. Kitchen countertop receptacles need their own circuits and ground-fault protection, so even a cosmetic job can change the wiring along the backsplash."
+   ]
+  },
+  {
+   "heading": "What sets off a permit",
+   "paragraphs": [
+    "New cabinets, counters and floors set in the existing footprint need no building permit. Removing or relocating a wall needs one, as does widening a doorway into the dining area or any other change to framing. Each trade change carries its own paperwork: a sink or dishwasher drain that moves, a gas line rerouted to a new range spot, a circuit added for an appliance. The plumber, gas fitter or electrician doing that piece files for it. A useful estimate names every permit the design sets off, so the schedule leaves time for rough inspections before drywall closes the walls."
+   ]
+  },
+  {
+   "heading": "Inside a 1980s kitchen wall",
+   "paragraphs": [
+    "The median house in town was built in 1984. A kitchen from that time often has particleboard cabinet boxes, a soffit above the uppers that may hide a duct or a vent stack, and an over-range fan that only recirculates rather than exhausting outside. That soffit is a frequent surprise when opened; ask that the estimate say what happens if it holds a pipe that cannot move.",
+    "In the older houses, the 20% of local homes built before 1960, expect plaster over wood lath, aging branch wiring and cast iron or galvanized drains below the sink. Each of those adds cost once exposed, so a unit price per item is fairer than one lump allowance. Demolishing painted surfaces in a home from before 1978 also triggers lead-safe rules. Office details for the town's permits are on our [Bridgewater page](/service-areas/bridgewater)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A kitchen we documented nearby",
+  "text": "The kitchen case study closest to Bridgewater is in Mansfield, about 13 miles west. Its pictures show the completed room: painted shaker-style doors, an island whose stone top drops to the floor at the end, pendant lights over it and gray tile on the wall. Nothing in them shows panel or circuit work."
+ },
+ "faqs": [
+  {
+   "q": "Can I switch from a gas range to induction?",
+   "a": "Usually, if the panel has room for a dedicated circuit. Have the panel checked first; the gas line is then capped by a licensed gas fitter."
+  },
+  {
+   "q": "Will keeping the same layout lower the cost?",
+   "a": "Leaving the sink, range and refrigerator in place avoids plumbing and gas permits and most framing work, which keeps the scope tight."
+  },
+  {
+   "q": "Who pulls the permits for a kitchen?",
+   "a": "The building permit covers walls and structure; each trade files its own permit for plumbing, gas or electrical work."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25035, B25034); Town of Bridgewater Building Department page, checked 2026-12-24."
+}

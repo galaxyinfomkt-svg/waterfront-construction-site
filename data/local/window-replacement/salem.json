@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "salem",
+ "meta": "Window replacement in Salem, MA: old weight-and-pulley sash, lead-safe work on every opening, and glass chosen for gas, electric or oil heat.",
+ "answer": "Most Salem windows being replaced sit in walls built before 1940, often still holding weight-and-pulley sash. Waterfront Construction writes each opening into the estimate with its own method, insert or full-frame, and the lead-safe steps it needs. The general guide to window types is on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What an old sash opening hides",
+   "paragraphs": [
+    "A double-hung window from the 1800s or early 1900s has hollow pockets on each side of the frame where cast-iron weights once hung on ropes. Those pockets are open channels to the outside, and they are a large part of why an old window feels cold even with a storm panel over it. An insert window slides into the old frame and leaves the pockets behind its jambs, so ask whether the estimate includes filling them with low-expansion foam or insulation before the insert goes in.",
+    "Full-frame replacement removes the old jambs and sill down to the rough opening. It costs more in labor and trim but lets the installer see the framing, flash the opening properly and fix a rotted sill. On a wall with sound wood and square frames, an insert is reasonable; on a sill that is soft or a frame that has racked out of square, full-frame is the honest answer. A good estimate names which method goes in which opening instead of one method for the whole house.",
+    "Measure the sight lines as well. Inserts shrink the glass area a little, which shows more on narrow Federal and Greek Revival windows than on wide later ones."
+   ]
+  },
+  {
+   "heading": "Lead dust comes with every opening",
+   "paragraphs": [
+    "Under the Massachusetts lead-safe rules, replacing a window in a pre-1978 home is covered regardless of how small the painted area is, and in Salem that describes most of the housing. The work should be set up with plastic sheeting inside and out, the old sash bagged at the opening and the area cleaned with a HEPA vacuum and wet wipes before anyone moves back in. If the home is rented, the landlord's lead obligations to tenants run alongside the contractor's."
+   ]
+  },
+  {
+   "heading": "Picking glass by the fuel bill",
+   "paragraphs": [
+    "Of Salem's 20,267 occupied homes, 55% heat with utility gas, 25% with electricity and 17% with fuel oil. That spread matters when choosing glass. An oil or electric-resistance home pays more per unit of heat lost, so a lower U-factor or triple glazing on the north and harbor-facing sides can earn back more over time. A gas-heated home on the same street may get most of the benefit from a standard low-e double pane and tight air sealing around the frame.",
+    "Heat pumps change the math again, because they lose efficiency in the coldest weeks. Ask for the U-factor and solar heat gain figures on the label for each window, and compare the same figures across bids. In a local historic district, the Historical Commission reviews replacement windows visible from a public way before the building permit; details are on our [Salem page](/service-areas/salem)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have documented",
+  "text": "Our photos of new windows come from Lynnfield, about 8 miles west, where black windows, three of them with arched tops, went into an addition and the main house's second floor. That job does not show an insert in an old sash frame."
+ },
+ "faqs": [
+  {
+   "q": "Does replacing windows in Salem need a permit?",
+   "a": "Yes, replacement windows need a building permit in Massachusetts. In Salem it is filed online with Inspectional Services."
+  },
+  {
+   "q": "Can I keep my old windows and add storms?",
+   "a": "Often yes. Restored sash with weatherstripping and a good storm can work well on a sound frame, and in a district it can be the simpler approval. Price both options."
+  },
+  {
+   "q": "Will new windows stop condensation?",
+   "a": "Usually less of it forms on the room side of better glass, but a damp house still fogs glass. Bath and kitchen ventilation matter as much as the window."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00; Salem ISD and Historical Commission pages, search copy 2026-12-24.",
+ "derived": {}
+}

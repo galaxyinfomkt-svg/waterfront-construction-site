@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "derry-nh",
+ "meta": "Bathroom remodeling in Derry, NH: 30% renter homes, 1,081 units in two- to four-family buildings, master plumber permits and fans vented outdoors.",
+ "answer": "Bathroom remodels in Derry, NH often mean replacing a one-piece fiberglass tub from the 1980s, and in a town where 30% of homes are rented, many of those baths sit in units with tenants next door or below. Waterfront Construction plans the drain, the waterproofing and the vent for that situation. Tile, glass and fixture choices are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths stacked over other baths",
+   "paragraphs": [
+    "The Census counts 769 homes in two-unit buildings and 312 in buildings of three or four units, 1,081 in all, plus the large apartment and condominium complexes. In those buildings a bathroom drain usually runs straight down into a shared stack, and the ceiling under the tub belongs to a neighbor. That changes the work in three ways: the water has to be shut off at a point that may affect other units, a leak during the job lands in someone else's home, and any moved drain has to tie back into the stack without disturbing the pipe that serves the bath below.",
+    "For a landlord, the order of work matters too. A tenant without a working toilet is a problem the schedule has to solve, whether by keeping one fixture live or by phasing the job."
+   ]
+  },
+  {
+   "heading": "Pulling out a 1980s tub surround",
+   "paragraphs": [
+    "One-piece fiberglass and acrylic tub units were the standard in houses from the building boom, and many were set in before the walls were closed, so they will not come out through the door in one piece. Cutting them up is normal. Behind them there is often bare framing or plain drywall with no moisture barrier, and a slow leak at the drain or valve can rot the subfloor where the tub sat.",
+    "A tiled replacement needs a real waterproofing layer: a sheet or liquid membrane adhered over cement board, or a foam board system with sealed seams, carried to the ceiling in a shower and lapped into the tub flange. Ask the estimate to name the system and to include a flood test of the shower pan before tile goes down."
+   ]
+  },
+  {
+   "heading": "Plumbing permits and ventilation",
+   "paragraphs": [
+    "In Derry, only a New Hampshire master plumber may apply for a plumbing permit, so any relocated drain, toilet or valve should be priced with that plumber's name on it. The exhaust fan should discharge through the roof or a wall cap, not into the attic, where 1980s fans were often left. Receptacles near the sink need GFCI protection. The town's filing details are on our [Derry, NH page](/service-areas/derry-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have documented",
+  "text": "Our bathroom gallery collects photos from several remodels: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel, and frameless glass throughout. The towns of those jobs are not published, and the photos do not show a Derry home or a shared drain stack."
+ },
+ "faqs": [
+  {
+   "q": "Can the old fiberglass tub be taken out whole?",
+   "a": "Usually not. Most were installed before the walls closed in, so they are cut into pieces for removal."
+  },
+  {
+   "q": "Who pulls the plumbing permit in Derry?",
+   "a": "A licensed New Hampshire master plumber. The town does not accept the application from anyone else."
+  },
+  {
+   "q": "Where should the bathroom fan vent?",
+   "a": "Outdoors, through the roof or a wall. A fan that empties into the attic causes frost and mold on the roof sheathing."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (tenure, units in structure); Derry online permits page, search-engine copy, Dec. 24, 2026.",
+ "derived": {
+  "1081": "769+312"
+ }
+}

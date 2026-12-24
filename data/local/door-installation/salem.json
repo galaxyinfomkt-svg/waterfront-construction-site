@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "salem",
+ "meta": "Door installation in Salem, MA: entries on old rowhouses and multi-unit porches, sills that face harbor weather, and the storm-door paint rule.",
+ "answer": "Replacing a door in Salem often means fitting a modern slab into an opening that settled long ago, on a rowhouse, a shared porch or a Federal-era front with sidelights. Waterfront Construction itemizes the door, the sill and threshold, the trim and any framing repair. Door types and hardware are covered on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "Entries on attached and shared buildings",
+   "paragraphs": [
+    "The Census counts 1,320 Salem homes in attached single-family buildings, the rowhouses and townhouses where one front door sits a few feet from the next. Add the many two- and three-unit buildings with a common front entry, and a single door often serves more than one household. A common door takes far more cycles than a private one, so ask for heavy-duty hinges, a closer sized for the slab and a lockset rated for frequent use.",
+    "On an attached house, the door often has to look like its neighbors, and an association or a shared deed may say so. In a local historic district, the Historical Commission reviews front doors visible from the street, and the city notes that while storm doors themselves are outside its jurisdiction, their paint color is not. Check before ordering a colored storm door for a district house."
+   ]
+  },
+  {
+   "heading": "Sills, thresholds and the weather side",
+   "paragraphs": [
+    "Old houses settle, and a front opening that was square a century ago may be out by half an inch today. A pre-hung unit set into a racked opening binds at the head or gaps at the latch, so the rough opening should be checked for plumb and level, and shimmed or reframed, before the door is set. The sill is where rot starts: a sill pan or flexible flashing under the threshold, turned up at the back and sides, sends water out instead of into the floor framing.",
+    "A door that faces the harbor or an open street catches wind-driven rain, and salt air is hard on steel skins and plain hardware. Fiberglass and properly finished wood both do well; ask about the finish on the hinges and lock, and choose an inswing door with a tall enough sill and a weather-sweep that seals against the threshold. Raising a threshold changes the step at the porch, so the estimate should say what happens to the trim, the floor and the stoop."
+   ]
+  },
+  {
+   "heading": "The permit question",
+   "paragraphs": [
+    "Under the state code, whether an exterior door swap needs a building permit is the local building official's call. Ask Salem Inspectional Services when the work includes widening the opening, cutting in a new patio door, or replacing a door on a multi-unit building's means of egress, where a permit is likely. If the house was built before 1978 and the job disturbs more painted trim than the state thresholds allow, lead-safe practices apply. Office details are on our [Salem page](/service-areas/salem)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our documented work",
+  "text": "The Lynnfield addition and exterior remodel, about 8 miles west, included door work along with the new siding and windows. It shows how an opening is wrapped and trimmed; it does not show a shared entry or a district review."
+ },
+ "faqs": [
+  {
+   "q": "Can I swap my front door myself in a Salem district?",
+   "a": "The Historical Commission approval applies to the change, not to who does it. A like-for-like door may still need review, so ask the Commission staff first."
+  },
+  {
+   "q": "Is a fiberglass door allowed on a historic house?",
+   "a": "That depends on the district and the Commission's review. Outside a local district, the choice is yours."
+  },
+  {
+   "q": "Why does my old door stick every summer?",
+   "a": "Humidity swells wood, and a frame out of square leaves no room for it. Planing helps for a season; fixing the opening and sealing all six faces of the slab lasts longer."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 454 CMR 22.00; Salem ISD and Historical Commission pages, search copy 2026-12-24.",
+ "derived": {}
+}

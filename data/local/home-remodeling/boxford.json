@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "boxford",
+ "meta": "Remodeling a Boxford, MA home: removing walls in 1970s and 1980s colonials, beams and posts, finished basements with egress and the multi-unit buildings.",
+ "answer": "Most Boxford remodels start inside a detached house, but the town also has 181 homes in buildings of three or more units, and those follow different rules. What a layout change involves in general is explained on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening the first floor",
+   "paragraphs": [
+    "The colonial floor plan, with separate living room, dining room and kitchen, is the one owners most often want to open. The wall between kitchen and dining room in a two-story house often carries the floor joists above, sometimes a point load from the roof as well. Pulling it out calls for a beam with a calculated size, posts carrying that load straight to the cellar floor, and a pad of concrete under each post.",
+    "Before deciding, look in the basement directly under the wall. A steel or wood girder below usually means the wall above is bearing. Ask the estimate to say whether the beam will be flush, set into the ceiling, or dropped below it, since that changes both the look and the cost. Ducts, plumbing vents and wires running through the wall have to be rerouted, which is easier to plan once the drywall is open.",
+    "Any change to walls is permitted through the building department, and relocated pipes, gas lines or circuits get their own permits from the licensed trade doing them."
+   ]
+  },
+  {
+   "heading": "The cellar as living space",
+   "paragraphs": [
+    "A basement in a house on a private well and septic may hold the pressure tank, the water treatment equipment and the septic line leaving the house. Those must stay reachable after the walls go up, so plan an access door or a utility room around them. Insulate the foundation walls with foam board against the concrete, not fiberglass and plastic, which traps moisture.",
+    "Sleeping space below grade has to have a way out in a fire, an egress window or door sized under IRC R310. In Boxford a new bedroom also has to fit the septic system's design, so check with the Board of Health before calling the room a bedroom on the plans."
+   ]
+  },
+  {
+   "heading": "Attached units and larger buildings",
+   "paragraphs": [
+    "Boxford's Census tally includes 126 attached homes, 20 homes in two-family houses, 80 in three- and four-unit buildings, and 101 in complexes with five units or more. Under a condo master deed, the walls separating units, the structure and often the plumbing risers belong to the association. Get written approval for any change that touches them before a permit is filed, and check the master deed for rules about work hours and building access.",
+    "Sound between units is the other issue. When a wall or floor shared with a neighbor is opened, adding mineral wool and resilient channel costs little compared with the rest of the job. Local notes are on our [Boxford page](/service-areas/boxford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is the wall I want gone holding anything up?",
+   "a": "Check the cellar beneath it for a beam or a wall, and see whether joists overhead end on it. Get a builder or engineer to confirm before anything is cut."
+  },
+  {
+   "q": "Could the basement become a bedroom?",
+   "a": "With a code egress opening, yes, and in Boxford only when the septic design allows one more bedroom."
+  },
+  {
+   "q": "Do I need the condo association's approval for a remodel?",
+   "a": "Yes, whenever the work reaches shared structure, walls or pipes. Have the approval on paper first."
+  }
+ ],
+ "sources": "Building types: ACS B25024. Septic: Boxford Board of Health rules on ecode360. Egress: IRC R310.",
+ "derived": {
+  "181": "80+101"
+ }
+}

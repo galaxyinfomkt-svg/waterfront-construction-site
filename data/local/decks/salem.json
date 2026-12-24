@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "salem",
+ "meta": "Decks in Salem, MA: 103 freezing nights a year, 50 psf snow on the ground, yards a few feet above the harbor and conservation review near marsh.",
+ "answer": "Salem soil sees about 103 freezing nights in a typical year, the structural code asks a deck frame here to carry 50 psf of ground snow, and plenty of backyards sit just above tide level. Waterfront Construction splits a deck estimate into piers, house attachment, framing, boards, railings and steps. Layout and board options are compared on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "What holds the deck up through a coastal winter",
+   "paragraphs": [
+    "Climate normals for 1991 to 2020 at Salem's center count roughly 103 nights a year when the temperature reaches freezing, between 72 in an easy winter and 120 in a severe one, and about 24 days that stay below freezing from morning to night. Saturated ground close to salt water expands as it freezes and settles back as it thaws, and a post resting on a patio block or a shallow pier goes along for the ride. After a few seasons the stairs tilt and the joint at the house opens.",
+    "Each pier should reach under the code's frost line and rest on native, unexcavated soil, with a pad wide enough for its share of the weight. Lots in a city settled this long ago can hide buried rubble, an old cellar hole or bedrock just below the lawn. Get the bid to state what happens if a hole stops short, and to price screw piles as an option when no digging machine fits down the side of the house."
+   ]
+  },
+  {
+   "heading": "Snow weight and the house connection",
+   "paragraphs": [
+    "Salem's 50 psf ground snow value, from the state code's table, drives the sizes of girders, joists and posts, and snow sliding off a roof onto the boards below can pile on more. Where the deck sits under an eave changes the framing, which is why the drawings submitted for the permit, with spans and spacing written out, are worth reading before you sign.",
+    "Fastening to a house built before 1940 takes care. The board at the end of the floor joists may be sound old-growth lumber, decayed, or cut away by a past plumber. Strip the cladding where the deck meets the wall, inspect that board, then attach with through-bolts or rated structural screws and tuck metal or membrane flashing above so rain runs past. If the wall is not up to it, set the deck on its own row of posts a few inches off the house."
+   ]
+  },
+  {
+   "heading": "Marsh edges, district streets and the building permit",
+   "paragraphs": [
+    "Any deck attached to the house needs a building permit, filed online with Salem Inspectional Services. Under the state wetlands rules, work within 100 feet of a resource area, which along this coast can mean a salt marsh or coastal bank, may first need a Conservation Commission filing. A deck seen from the street in a local historic district also counts as an exterior change for the Historical Commission. Check both early; the districts are named on our [Salem page](/service-areas/salem).",
+    "Sea air eats plain steel. Joist hangers, screws and bolts in stainless or heavy hot-dip galvanizing last about as long as the treated frame they hold."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "A deck we built in the other Salem",
+  "text": "The deck in our photos with a named town is in Salem, New Hampshire, some 24 miles northwest: a treated frame wrapped around an above-ground pool, gray boards edged with a border course, white rails and two sets of steps. That is a different place; it shows framing and finish only, not a coastal lot."
+ },
+ "faqs": [
+  {
+   "q": "Does a small Salem deck still need a permit?",
+   "a": "Yes, if it is attached to the house, at any size. For a low freestanding platform, ask Inspectional Services."
+  },
+  {
+   "q": "Which boards hold up near salt water?",
+   "a": "Composite and capped boards shrug off moisture and need no stain; treated pine is cheaper and can be refinished. Either way the joists and beams underneath are treated lumber."
+  },
+  {
+   "q": "How can I tell if a wetland rule applies to my yard?",
+   "a": "Call the Conservation Commission before drawing plans. A marsh or coastal bank can be within 100 feet even when it is out of sight."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS PRISM 1991-2020; 780 CMR Table 301.2(2); 310 CMR 10.02; Salem ISD and Historical Commission pages, search copy 2026-12-24.",
+ "derived": {}
+}

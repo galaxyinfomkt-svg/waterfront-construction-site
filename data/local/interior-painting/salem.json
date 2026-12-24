@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "salem",
+ "meta": "Interior painting in Salem, MA: plaster walls and old trim, the 6 square foot lead line per room, and painting rented units between or around tenants.",
+ "answer": "Inside a Salem home, painting usually means old plaster, deep trim with decades of coats on it, and in many cases a tenant living there or about to move in. Waterfront Construction prices each room's prep, repairs, primer and finish separately. Our general approach to the work is on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rented rooms and lived-in rooms",
+   "paragraphs": [
+    "Only half of Salem's occupied homes are lived in by their owners, so a good part of the indoor painting in the city happens in rented units. The common window is the turnover between tenants: a few days with the unit empty, when ceilings, walls, trim and doors can be done in order without moving furniture. Ask for a schedule that fits the move-in date, and for a finish that stands up to cleaning, such as a washable low-sheen wall paint and a harder enamel on trim.",
+    "When the rooms are occupied, the job runs room by room: furniture to the center, floors covered, switch plates off, and the room usable again at the end of each day where possible. In a building with other households, keep stairways and shared halls clear and ask the landlord or association when work in common areas is allowed."
+   ]
+  },
+  {
+   "heading": "Lead counted by the room",
+   "paragraphs": [
+    "76% of Salem's homes were built before 1980, so most of them predate the 1978 cutoff for the Massachusetts lead-safe rules. Inside, the rules apply once paid work disturbs more than 6 square feet of painted surface in a room, and scraping a window stool, a door casing and a stretch of baseboard reaches that faster than people expect. Each room's line in the estimate should note whether the threshold is crossed and what containment follows: plastic on floors and doorways, misted scraping, HEPA vacuum and wet cleanup.",
+    "For a landlord, lead in a rental with a child under six brings separate duties under the state lead law. Painting over loose paint does not satisfy them, so check what the unit needs before choosing a painter."
+   ]
+  },
+  {
+   "heading": "Cracked plaster, chalky ceilings, glossy trim",
+   "paragraphs": [
+    "Plaster on wood lath cracks along the lath lines and pulls away from the ceiling as the keys break. Fine cracks get mesh tape and a skim coat; a sagging ceiling has to be pinned back with plaster buttons or covered with a new layer of drywall before it is painted. Old calcimine on ceilings flakes under latex and must be scrubbed away or locked down with a sealing primer first. Woodwork carrying many coats of old oil enamel will shed a water-based topcoat unless it is scuffed and given an adhesion primer. Our [Salem page](/service-areas/salem) has the housing figures for the city."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint my apartment while I live there?",
+   "a": "Yes, room by room. Painting needs no building permit, but lead-safe rules still apply in older units past the room threshold."
+  },
+  {
+   "q": "Is it safe to paint over old paint in a Salem house?",
+   "a": "Over sound paint, yes, after cleaning and priming. Loose or peeling paint in a pre-1978 home should be treated as lead until tested."
+  },
+  {
+   "q": "Do plaster walls need special paint?",
+   "a": "No, but they need repairs and a primer suited to the surface. A good primer hides patches and seals old finishes."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 454 CMR 22.00; Mass. lead law.",
+ "derived": {}
+}

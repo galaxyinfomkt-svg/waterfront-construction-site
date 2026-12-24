@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "marblehead",
+ "meta": "Marblehead, MA home additions: a town with little new building, setbacks on old lots, matching historic houses, septic, sewer and the ADU rule.",
+ "answer": "Waterfront Construction builds additions on Marblehead homes. Very little new housing has gone up here in decades, so added floor area joins an old house, and the hard part is making the two read as one inside zoning written around existing lots. General planning steps are on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "A town that has mostly stopped building new",
+   "paragraphs": [
+    "The Census attributes 2% of Marblehead's homes to the 1990s, 3% to the 2000s, 2% to the 2010s and none so far to the 2020s. The data implies few vacant lots, which leaves added space to come from building onto houses that already stand, either up or out.",
+    "That puts setbacks first. Before any drawings, ask for a plot plan showing the house's distance to each lot line. On a tight lot the required yards may leave space only for building upward or adding a dormer, and an older house already standing nearer the line than today's bylaw permits may have to go to the Board of Appeals for relief first."
+   ]
+  },
+  {
+   "heading": "Making new framing read like the old house",
+   "paragraphs": [
+    "Against a Colonial facade, new space tends to sit quietly if it is set a little behind the old front, copies the slope of the original roof, and uses boards with the same reveal and casings of the same width. Inside the Old Town or Gingerbread Hill districts, any addition the street can see needs the Old and Historic Districts Commission's certificate ahead of the building permit, so read the Commission's guidelines before paying for drawings.",
+    "Indoors, old joists and new engineered ones seldom land at the same floor height. Plan the step, ramp or leveled subfloor at the joint early, along with how the old exterior wall becomes an interior one: insulation, wiring and any old window openings."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and an accessory unit",
+   "paragraphs": [
+    "We did not confirm how much of Marblehead is on town sewer, so check the house's connection before planning bedrooms. A house on septic that gains a bedroom goes to the Board of Health under Title 5, and from February 2, 2025 the state has let single-family lots add one ADU by right, capped at 900 square feet or half the primary home, whichever is less. The town's building office is listed on the [Marblehead page](/service-areas/marblehead)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition going up",
+  "text": "In Lynnfield, about 10 miles west, we filmed an addition being framed in winter: new walls sheathed in green ZIP System panels above the gray-sided first floor, with roof framing and red roof sheathing in progress. It shows how a new frame ties to an existing house; it is not in a historic district."
+ },
+ "faqs": [
+  {
+   "q": "Should a small Marblehead lot build up or out?",
+   "a": "The plot plan decides. If setbacks leave no room to the side or rear, going up over the existing footprint may be the only option, and the foundation has to be checked for the added load."
+  },
+  {
+   "q": "Can an addition be framed in winter?",
+   "a": "Framing can carry on in cold weather, as the Lynnfield video shows. Concrete, some sealants and exterior paint have temperature limits that set the schedule."
+  },
+  {
+   "q": "Is an accessory unit the same as an addition?",
+   "a": "It can be built as one, but it is a separate dwelling with its own kitchen and bath, so it has its own size cap under the state rule and its own utility questions."
+  }
+ ],
+ "sources": "ACS 2020-2024 table B25034; M.G.L. c.40C; Title 5, 310 CMR 15.000; town OHDC guidance (search copy).",
+ "derived": {}
+}

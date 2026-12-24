@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "danvers",
+ "meta": "Home remodeling in Danvers, MA: changing layouts in single-family houses, condominium units and multi-family buildings, plus basements and bearing walls.",
+ "answer": "Remodeling in Danvers covers very different buildings, from detached houses to units inside large condominium and apartment complexes, and the rules for moving a wall change with each one. Waterfront Construction takes on layout changes, basement finishing and whole-floor renovations in Danvers; the full scope is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Detached houses and big buildings",
+   "paragraphs": [
+    "The Census tallies 6,643 detached houses in Danvers, but also 2,759 homes in buildings with five or more units, 488 in three- and four-unit buildings and 133 mobile homes. A layout change means something different in each.",
+    "In a detached house the owner decides, and the limits are structure and budget. In a condominium unit the walls between units, the floor structure and often the plumbing risers belong to the association, which may require its own approval and set working hours. In a three- or four-family building, fire separation between units and egress from each floor come into the plan as soon as walls move. Get those approvals in writing before demolition is scheduled."
+   ]
+  },
+  {
+   "heading": "Opening walls in a house of mixed ages",
+   "paragraphs": [
+    "Bearing walls rarely announce themselves. The clues are joists that overlap or splice on top of the wall, a girder or post directly under it in the basement, and another wall stacked over it upstairs. Taking one out means an engineered beam, temporary walls to hold the floor above while the old studs come out, and posts that carry the new load down to a proper footing.",
+    "Older framing adds surprises. Balloon-framed walls run from sill to rafter with no fire blocking, so cutting into one opens a chimney for fire unless blocking goes back in. Postwar houses may hide asbestos in floor tile, duct wrap or plaster texture; test before sanding or cutting."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Water decides whether a basement can be finished. Before any framing, look for tide lines on the walls, white mineral crust, and downspouts or grading that send roof water toward the foundation. A bedroom down there also needs an escape window or exterior door big enough for a person to get out in an emergency, a requirement of the residential code.",
+    "Moving or removing walls takes a building permit, and every new or relocated pipe, gas line and circuit goes under a permit filed by the matching Massachusetts-licensed trade. Ask for each one on the estimate. Town details live on our [Danvers page](/service-areas/danvers)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Whole-house work we documented",
+  "text": "In Lynnfield, about 7 miles west, our exterior remodel rebuilt the shell of an existing house alongside a two-story addition: new wrap and windows on the second floor, a porch and new siding. It shows exterior work; it does not show interior layout changes."
+ },
+ "faqs": [
+  {
+   "q": "Do I need association approval to remodel my condo?",
+   "a": "Paint and cabinets inside the unit are often fine on your own. Work touching shared walls, floors, plumbing risers or windows usually needs written consent first."
+  },
+  {
+   "q": "Is the wall I want gone a bearing wall?",
+   "a": "Check what rests on it from above and what supports it from below. If it is unclear, get it evaluated before the design depends on removing it."
+  },
+  {
+   "q": "Can a finished basement count as a bedroom?",
+   "a": "Yes, if the ceiling height, an escape opening, smoke alarms and moisture control all pass inspection."
+  }
+ ],
+ "sources": "Building types: Census ACS 2020-24 (B25024). Egress: IRC R310.",
+ "derived": {}
+}

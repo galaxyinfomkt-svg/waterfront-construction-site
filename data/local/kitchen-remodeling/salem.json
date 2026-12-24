@@ -1,0 +1,45 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "salem",
+ "meta": "Kitchen remodeling in Salem, MA: rooms in pre-1940 and postwar houses, gas lines and venting, plumbing and wiring permits through the city portal.",
+ "answer": "A Salem kitchen remodel usually opens walls in a house built before the Second World War, or in one of the smaller postwar and 1980s groups that followed. Waterfront Construction lists cabinets, counters, trades, permits and wall repair as separate lines in the estimate. What a kitchen project includes is set out on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Which decade is behind the cabinets",
+   "paragraphs": [
+    "Building in Salem did not stop after 1940; it slowed. The Census puts 4% of the city's homes in the 1940s, 6% in the 1950s, 8% in each of the 1960s and 1970s, and 10% in the 1980s. Each group leaves something different in the kitchen wall.",
+    "In the older houses, expect plaster on lath, framing that is out of plane by an inch or more, and old drain and vent lines in cast iron or galvanized steel. Straightening a wall so upper cabinets hang flat is part of the work, not an extra, and the estimate should say whether walls get skim-coated, furred out or opened to the studs. Kitchens from the 1950s through the 1970s often have two-prong circuits and a single small-appliance line, far short of what modern code wants on a counter. A 1980s kitchen is usually easier to open, but the subfloor under old sheet vinyl may need replacing before tile goes down.",
+    "Floor joists in old buildings are often notched for pipes. Before a heavy stone island goes in, ask whether the floor under it will be checked and stiffened."
+   ]
+  },
+  {
+   "heading": "Gas, ventilation and who pulls which permit",
+   "paragraphs": [
+    "Utility gas in Salem comes from National Grid. Moving a range, adding a gas cooktop or changing the line size needs a permit from a Massachusetts-licensed gas fitter, and moving the sink needs one from a licensed plumber; in Salem those are filed through the city's online portal along with the building permit if walls or structure change. New circuits need a licensed electrician. Cabinets, counters and finishes alone need no building permit.",
+    "Range hoods deserve a real plan. A gas cooktop produces combustion byproducts, so a hood ducted outdoors is far better than a recirculating one. A large hood can pull enough air to backdraft a gas water heater or boiler in a tight house, so ask whether the design needs make-up air.",
+    "In a two-family or three-unit building, kitchens often stack one above another and share a drain. Work on one floor can mean a shutoff for the others; schedule it with the neighbors or tenants. Permit details are on our [Salem page](/service-areas/salem)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we documented",
+  "text": "Our kitchen case study is in Mansfield, about 37 miles southwest: white shaker-style cabinets, a dark veined island with a waterfall edge, glass pendants and a gray tile backsplash. It shows a finished room, not the inside of a Salem wall."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit to replace kitchen cabinets in Salem?",
+   "a": "Not for cabinets, counters and finishes alone. Moving walls, plumbing, gas or wiring needs permits from the right trades."
+  },
+  {
+   "q": "Can I open the wall between kitchen and dining room?",
+   "a": "Often, but in an old house that wall may carry the floor above. A beam sized by an engineer and a building permit are needed if it does."
+  },
+  {
+   "q": "Is lead paint a concern in a kitchen remodel?",
+   "a": "In a pre-1978 home, demolition that disturbs painted surfaces past the state thresholds triggers lead-safe practices. The estimate should say how dust is contained."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; Salem ISD pages, search copy 2026-12-24.",
+ "derived": {}
+}

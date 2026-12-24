@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "beverly",
+ "meta": "Painting inside a Beverly, MA home: plaster repair, oil-painted woodwork, the per-room lead threshold, and working around the family.",
+ "answer": "Inside Beverly houses, Waterfront Construction takes on walls, ceilings, doors and woodwork. With a typical house in the city built in 1956, and many far older, most interiors here mean plaster, layered oil paint on the woodwork and the state lead rules. Our general method for inside work, room preparation to final coat, is on the [interior painting service page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, wallpaper and woodwork",
+   "paragraphs": [
+    "A 1956 median build year, the Census figure for Beverly, points to plaster over wood lath or over rock lath in a large share of rooms. It holds a finish nicely, yet it shifts as humidity rises and falls. Hairline cracks can be cut out and taped; a wall that sounds hollow when tapped has lost its grip on the lath and needs plaster washers or a skim before paint, or the bulge will crack again.",
+    "Wallpaper painted over decades ago bubbles when it gets wet, so a new coat over it is a gamble; it either comes off or gets sealed with an oil-based primer. Old ceilings sometimes carry calcimine, a chalky finish that latex will not grip, and it has to be washed off. Trim in an older house is almost always oil paint under any later coats, and it needs a scuff sand and a bonding primer before a water-based enamel will stay on.",
+    "These conditions are where the time goes, so an estimate for an older home should name the repair work room by room instead of folding it into a price per wall."
+   ]
+  },
+  {
+   "heading": "Counting disturbed paint per room",
+   "paragraphs": [
+    "Hired work in a pre-1978 house falls under the state lead-safe regulations as soon as the prep in any single room breaks up over 6 square feet of old paint. Sanding window stools, scraping a door casing and cutting out a cracked plaster seam all add to that total. The room is sealed off with plastic, dust is collected with a HEPA vacuum rather than swept, and the surfaces are wiped and checked before the room is handed back."
+   ]
+  },
+  {
+   "heading": "Painting while the house is lived in",
+   "paragraphs": [
+    "Most interior work happens with people at home. Plan the order so a bedroom and a bathroom always stay usable, gather furniture in the center and wrap it, and keep children and pets out of any room under lead containment until it has been cleaned. Low-odor water-based paints let a room be slept in sooner, though a window open for a day still helps.",
+    "Where the unit is rented, tenants should get notice of the dates and what will be moved. The [Beverly city page](/service-areas/beverly) has more on the city's housing."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is cracked plaster safe to paint over?",
+   "a": "Fine cracks can be filled and taped first. Loose plaster has to be reattached or skimmed, or the crack returns."
+  },
+  {
+   "q": "Do lead rules apply if I only repaint and do not sand?",
+   "a": "Painting over intact paint disturbs little. The rules apply once the prep disturbs more than the threshold in a room."
+  },
+  {
+   "q": "Why does paint peel off my old trim?",
+   "a": "Usually latex was put over oil-based paint without a bonding primer. The trim is sanded and primed before it is repainted."
+  }
+ ],
+ "sources": "ACS table B25035; 454 CMR 22.00.",
+ "derived": {}
+}

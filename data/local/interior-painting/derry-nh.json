@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "derry-nh",
+ "meta": "Interior painting in Derry, NH: wood heat in 488 homes, soot and oil film on walls, rentals between tenants and the 6-square-foot lead threshold.",
+ "answer": "Interior painting in Derry, NH has a prep problem that many towns do not: 488 homes heat with wood and 5,564 with oil, and both leave a film on walls and ceilings that new paint will not stick to without washing. Waterfront Construction plans cleaning, priming and lead-safe steps room by room. Finishes and sheen choices are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Stoves, boilers and what is on the wall",
+   "paragraphs": [
+    "A wood stove or insert deposits fine soot and creosote residue, heaviest on the ceiling above it and on the walls of the same room, and an oil burner that runs rich adds its own gray film around registers and at the top of stairways. Paint rolled over that layer may look fine for a month and then peel, or the stain bleeds through the new color as a yellow or brown shadow.",
+    "The fix is a degreasing wash with a cleaner meant for pre-paint prep, a full rinse, and on stained areas a stain-blocking primer, shellac-based over smoke damage. Run a damp white cloth across a ceiling corner: if it comes away gray, the room needs washing before any primer. Ask for the wash and primer to be listed as their own line in the quote."
+   ]
+  },
+  {
+   "heading": "Lead inside older Derry homes",
+   "paragraphs": [
+    "Forty percent of the town's housing predates 1980, and in any home built before 1978 the federal EPA rule applies to paid interior work that disturbs more than 6 square feet of painted surface in a single room. Sanding a stair rail, scraping a window stool, and cutting out an old door casing all count. Lead-safe practice inside means sealing doorways and vents with plastic, covering the floor, misting before scraping, and a HEPA vacuum and wet-wipe cleanup with a verification check at the end.",
+    "Painting over intact old paint without disturbing it is not covered by the rule. The work is in the prep, so the estimate should say which surfaces will be sanded or scraped."
+   ]
+  },
+  {
+   "heading": "Rentals and occupied rooms",
+   "paragraphs": [
+    "With 30% of Derry's homes rented, a good share of interior painting happens either between tenants or with tenants living there. Turnover jobs reward a standard: one wall color and one trim color across units, written down by brand-neutral color code, so touch-ups match next time. In an occupied unit, furniture moving, which rooms are off limits on which day, and drying time before a bedroom is used again all belong in the schedule. Town contacts are on our [Derry, NH page](/service-areas/derry-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Why does stain come back through new paint?",
+   "a": "Smoke, soot and water stains bleed through water-based paint. A stain-blocking primer has to go on first."
+  },
+  {
+   "q": "Is repainting an older Derry rental covered by lead rules?",
+   "a": "If the home predates 1978 and the work disturbs more than 6 square feet in a room, the federal EPA rule applies, and the renovation firm must hand the owner and the tenants the EPA Renovate Right pamphlet before work starts."
+  },
+  {
+   "q": "Can walls near a wood stove be painted with regular paint?",
+   "a": "Yes, once they are washed and primed, as long as the stove's required clearances are kept. Only the stove surfaces themselves need heat-rated coatings."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (heating fuel, year built, tenure); EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

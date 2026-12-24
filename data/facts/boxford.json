@@ -278,6 +278,18 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Not confirmed on an official page: the town site (boxfordma.gov) refused the connection on 2026-12-24 and only third-party directories describe the building department (Town Hall, 7A Spofford Road). Pages name no office address.",
+  "permitSource": "https://www.boxfordma.gov/ (connection refused 2026-12-24); third-party only: https://permitsaige.com/directory/ma/boxford-ma",
+  "historicDistrictRule": "The Town bylaw (adopted 3-1-1971 ATM, amended 10-28-1997 STM) establishes two historic districts and a Boxford Historic District Commission under M.G.L. c.40C. The Commission issues certificates of appropriateness, nonapplicability or hardship, and must make a determination within 60 days after an application for a certificate of appropriateness is filed, unless the applicant agrees in writing to more time. Exemptions (paint color, storm windows) not found.",
+  "historicSource": "https://ecode360.com/10133264 ; https://ecode360.com/10133257 (search-engine copies, 2026-12-24)",
+  "sewerRule": "Boxford has no sanitary sewer (town MS4 stormwater annual report to EPA, 2021: we do not have sanitary sewer). Wastewater disposal is regulated under Title 5 (310 CMR 15.000) plus local Board of Health regulations.",
+  "sewerSource": "https://www3.epa.gov/region1/npdes/stormwater/ma/reports/2021/BOXFORD_MA_AR21.pdf ; https://ecode360.com/34973266 (search-engine copies, 2026-12-24)",
+  "wellRule": "A Board of Health regulation states that the majority of dwellings in Boxford rely on private wells for drinking water; no well may be installed or repaired until the Board of Health issues a well drilling permit.",
+  "wellSource": "https://ecode360.com/10134567 ; https://ecode360.com/10134559 (search-engine copies, 2026-12-24)",
+  "notConfirmed": "building department address, hours, phone and filing method; HDC exemptions (paint color); local wetlands bylaw; demolition delay bylaw"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -297,6 +309,7 @@
   "16",
   "18",
   "20",
+  "21",
   "22",
   "24",
   "28",
@@ -309,6 +322,7 @@
   "48",
   "51",
   "52",
+  "60",
   "70",
   "80",
   "89",
@@ -321,13 +335,19 @@
   "144",
   "169",
   "285",
+  "310",
+  "360",
   "981",
   "1254",
   "1683",
+  "1971",
   "1979",
   "1991",
+  "1997",
   "2020",
+  "2021",
   "2024",
+  "2026",
   "2562",
   "2762",
   "2889",
@@ -336,6 +356,12 @@
   "25034",
   "25035",
   "25040",
-  "907000"
+  "15.000",
+  "907000",
+  "10133257",
+  "10133264",
+  "10134559",
+  "10134567",
+  "34973266"
  ]
 }

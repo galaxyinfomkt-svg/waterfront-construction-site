@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "taunton",
+ "meta": "Window replacement in Taunton, MA: glass matched to gas, oil or electric heat, sash-weight frames in old houses, lead-safe work on every pre-1978 window.",
+ "answer": "Waterfront Construction replaces windows in Taunton, the Bristol County city roughly 40 miles southeast of Northborough. The two questions that set the order here are how the house is heated and what kind of frame the old sash rides in. The general guide to styles and installation is on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Four fuels, four reasons to care about glass",
+   "paragraphs": [
+    "Of 24,063 occupied homes the Census surveyed, 50% heat with utility gas, 27% with fuel oil, 17% with electricity and 5% with bottled propane. The share on oil is high for a city, and oil and propane are the fuels whose cost per delivered unit of heat runs highest, so in those houses a lower U-factor pays back faster than it would on gas. Electric-heated homes split two ways: baseboard resistance heat makes every leak expensive, while a heat pump changes how much a south-facing window's solar gain is worth.",
+    "Ask the estimate to state the U-factor and solar heat gain coefficient of the glass package for each elevation, not one number for the house. North and street-facing windows in a dense neighborhood get little sun; the coefficient that suits them is not the one for an open south wall."
+   ]
+  },
+  {
+   "heading": "Pockets, weights and full tear-outs",
+   "paragraphs": [
+    "Roughly 35% of Taunton's homes predate 1940, and many of those still have double-hung frames with pulleys and sash weights hanging in hollow pockets beside the jamb. An insert replacement keeps that frame and slides a new unit inside it. It is quicker and leaves interior trim alone, but the weight pockets must be emptied and filled with insulation first or the new window sits beside two empty chimneys of cold air, and each side gives up some glass area.",
+    "Full-frame replacement takes the frame out to the rough opening. It costs more, disturbs trim inside and out, and is the only way to see and fix a rotted sill or a header that sagged. On a building where the old frames are soft at the bottom, insert units only move the problem behind new vinyl.",
+    "In a two- or three-family, egress size matters in bedrooms: a replacement that shrinks the clear opening can leave a bedroom window too small to climb out of in a fire. Measure the net opening of the new unit before ordering."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "On a pre-1978 home every window replacement falls under the state's lead-safe rules whatever the size of the job, and the city must issue a building permit for it, so containment, cleanup, verification and the permit all belong on the estimate. Local contacts and district questions are collected on the [Taunton page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our project photos",
+  "text": "The Lynnfield addition and exterior remodel, about 44 miles north of Taunton, includes black windows, three of them arched at the top, set in the new addition and in the main house's second floor after it was wrapped. The photos show the units installed; they do not show a sash-weight frame being opened or any Taunton house."
+ },
+ "faqs": [
+  {
+   "q": "My house heats with oil. Does triple glazing make sense?",
+   "a": "It can on the windward and north walls, where the gain is largest. Compare the U-factor of double and triple units for those openings alone and see how many windows it really affects."
+  },
+  {
+   "q": "Can I keep the original trim inside?",
+   "a": "With an insert replacement, usually yes. With a full-frame replacement the interior casing is often removed and either reset or replaced, which the estimate should state."
+  },
+  {
+   "q": "Do I have to replace every window in a rental unit at once?",
+   "a": "No. The work can be phased by unit or by elevation, one season at a time. Each round still follows the lead-safe rules on a pre-1978 building."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "salem",
+ "meta": "Exterior painting in Salem, MA: Federal, Italianate and Colonial Revival trim, lead-safe prep on old clapboard, and color review in local districts.",
+ "answer": "Painting a Salem house is mostly prep: many layers of old paint on clapboard and trim, much of it lead, on houses whose style sets the color scheme. In a local historic district the color itself can need the Historical Commission's approval. Waterfront Construction itemizes scraping, repairs, primer and finish coats by elevation; the service is described on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Styles on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission records more Colonial Revival buildings in Salem than any other style, 698, followed by Federal at 518, Victorian Eclectic at 500, Italianate at 428, Greek Revival at 401 and Queen Anne at 295. Each style carries a different amount of trim. A Federal house has flat clapboard walls, a fanlight and pilasters at the door and fine cornice moldings; an Italianate one has brackets under deep eaves; a Queen Anne may have shingles, spindles and three or four body colors.",
+    "That trim is where the hours go. Brackets, dentils and turned work need hand scraping, and soft wood should be consolidated with epoxy or replaced with a matching piece, not filled with caulk. A bid that lists body, trim, sash and porch separately lets you compare the prep each painter plans."
+   ]
+  },
+  {
+   "heading": "Lead and moisture on old wood",
+   "paragraphs": [
+    "Exterior work that disturbs more than 20 square feet of paint on a pre-1978 house is covered by the state lead-safe rules. In practice on a Salem clapboard house, that means ground sheeting, containment against the neighbor's yard on a tight lot, wet scraping or HEPA-shrouded sanders, and daily cleanup. Open-flame burning and dry power sanding without a vacuum are not allowed methods.",
+    "With 48 inches of precipitation a year and salt air off the harbor, paint fails first where water sits: drip edges, window sills, the bottom courses of clapboard and the north side of the house. Peeling down to bare wood in one area often means moisture from inside, such as a bath with no fan, and paint alone will not fix that. Prime bare wood the same day it is exposed."
+   ]
+  },
+  {
+   "heading": "Color inside a Salem district",
+   "paragraphs": [
+    "In many Massachusetts districts the color of paint is exempt from review. Salem's practice is different. The city says the Historical Commission has jurisdiction over the paint color of storm doors and windows, and its meeting minutes show body and trim colors being approved, or sent back, as part of a certificate. Submit paint chips and photos with the application and wait for the certificate before any color goes on; repainting in the existing colors is a question to ask the Commission staff. Painting itself needs no building permit. District names are on our [Salem page](/service-areas/salem)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does painting my house in Salem need approval?",
+   "a": "No building permit is needed. Inside a local historic district, a color change may need the Historical Commission's certificate first."
+  },
+  {
+   "q": "How often does an old Salem house need painting?",
+   "a": "It depends on prep, exposure and the paint. The harbor side and the south side wear fastest; touching up sills and trim between full jobs extends the cycle."
+  },
+  {
+   "q": "Should I strip to bare wood?",
+   "a": "Only where paint has failed. Full stripping of lead paint is slow and expensive; sound, well-bonded layers can be scraped, sanded with a vacuum shroud and repainted."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA PRISM 1991-2020; 454 CMR 22.00; Salem Historical Commission page and minutes, search copy 2026-12-24.",
+ "derived": {}
+}

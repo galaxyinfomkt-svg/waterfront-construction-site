@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "taunton",
+ "meta": "Exterior painting in Taunton, MA: Italianate brackets, Greek Revival trim, lead-safe prep on pre-1978 wood and the Church Green historic district review.",
+ "answer": "Waterfront Construction paints the outside of houses in Taunton, roughly 40 miles southeast of our shop. The city's inventory of older buildings is heavy on ornate nineteenth-century wood, and that trim decides how much of a paint job is preparation. Coatings and our general process are on the [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The trim the inventory describes",
+   "paragraphs": [
+    "Of the Taunton buildings the Massachusetts Historical Commission has inventoried, 175 are recorded as Italianate, 127 as Greek Revival, 94 as Queen Anne and 74 as Federal. Each style brings its own trouble spots. Italianate houses carry deep eaves on scrolled brackets, window hoods and paneled corner boards: lots of end grain and joints facing up. Greek Revival means wide frieze boards, pilasters and a pedimented gable, long flat runs where peeling shows. Queen Anne adds shingle bands, spindles and turned porch posts that take hours by hand for little square footage.",
+    "Those details are where water gets in and paint lets go first. A careful estimate prices them apart from the flat siding: brackets by count, porch posts and balusters by count, cornice by the linear foot. It should also say what happens when a bracket or a length of crown is too far gone to scrape, whether it is consolidated with epoxy, patched or copied in new wood."
+   ]
+  },
+  {
+   "heading": "Preparation on old paint",
+   "paragraphs": [
+    "Layers on a nineteenth-century house can be thick and brittle, with lead paint at the bottom. On a pre-1978 building, scraping or sanding more than 20 square feet of painted exterior surface brings the work under the state's lead-safe rules: plastic on the ground, no open-flame burning or dry power sanding without collection, daily cleanup and a final check. That shapes the schedule and the price more than the color does.",
+    "The sequence after that is the same on any old wood: wash, scrape to a sound edge, feather the edges, treat bare wood with an oil-based or adhesion primer, caulk joints that move, leave joints meant to drain open, then two finish coats. Painting over wood still damp from rain leads to blistering, so the wettest faces may need a dry spell of a few days before they are primed."
+   ]
+  },
+  {
+   "heading": "Church Green and the other districts",
+   "paragraphs": [
+    "Taunton has nine National Register districts, but that listing alone does not control what a private owner paints. The local layer does. The state lists the Church Green Local Historic District, and the city's Historic District Ordinance under M.G.L. c.40C gives its commission review of exterior changes seen from a public way. Whether that review covers color in Taunton is something we have not confirmed, so ask the commission before choosing paint for a house inside the district. Other city details are on the [Taunton page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should the brackets be replaced instead of painted?",
+   "a": "Only the ones that are too soft to hold paint. Sound brackets with surface checking can be scraped, primed and filled; rotted ones can often be copied from a good original on the same house."
+  },
+  {
+   "q": "Can lead paint be left under new paint?",
+   "a": "Yes, if it is sound and firmly attached. The rules govern how it is disturbed during prep, not whether every old layer has to come off."
+  },
+  {
+   "q": "What colors suit an Italianate house?",
+   "a": "Owners often pick a body color with a darker or lighter trim and a third color on sash or details. Inside the local district, check first with the commission."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Taunton Historic District Ordinance (ecode360, search-engine copy, 2026-12-24); 454 CMR 22.00.",
+ "derived": {}
+}

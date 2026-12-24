@@ -1,0 +1,49 @@
+{
+ "service": "window-replacement",
+ "town": "derry-nh",
+ "meta": "Window replacement in Derry, NH: electric heat in 2,273 homes, baseboard units under the sill, fogged 1980s glass and lead-safe work before 1978.",
+ "answer": "Window replacement in Derry, NH often starts with a fogged or drafty original unit, and Waterfront Construction sizes the glass and the opening to how the house is heated. In Derry that includes 2,273 homes on electric heat, where a leaky window shows up straight on the power bill. Frame styles and glass packages are compared on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Electric heat and the wall under the window",
+   "paragraphs": [
+    "The Census counts 18% of Derry's 12,970 occupied homes as heated by electricity. In many of them that means baseboard heaters running along the outside walls, typically right under the windows, where the warm air rises across the glass. Two practical points follow. First, a replacement that lowers the sill or enlarges the opening runs into the heater, and moving a baseboard unit is electrical work with its own permit and a licensed electrician. Second, cold glass above a heater drives a strong convection loop, so a low U-factor and a warm-edge spacer change comfort in that room more than they would over a forced-air register.",
+    "Ask for the U-factor and solar heat gain coefficient on every unit in writing. A low-gain coating suits west windows over a deck or driveway; a higher-gain glass on a clear south wall returns some winter sun."
+   ]
+  },
+  {
+   "heading": "Original units from the building boom",
+   "paragraphs": [
+    "About half of Derry's houses went up in the 1970s and 1980s, many with early double-pane units, either wood with clad or painted sash or the first generation of vinyl. Their failure points are predictable: the seal between panes breaks and the glass fogs, balances in double-hungs give out, and the bottom rail of a wood sash rots where condensation runs down.",
+    "Whether an insert unit will do depends on the frame left behind. If the jamb is straight and the sill is hard when you push a screwdriver into it, an insert keeps the interior trim and saves the casing. If the sill is soft, or water stains show on the drywall below, a full-frame replacement opens the rough opening so it can be flashed into the wall's barrier and the gaps can be insulated with low-expansion foam instead of stuffed fiberglass."
+   ]
+  },
+  {
+   "heading": "Lead rules and the town",
+   "paragraphs": [
+    "For a home built before 1978, the federal EPA Renovation, Repair and Painting rule treats window replacement as covered work no matter how small the painted area, because the job cuts through old sash, stops and trim. Plastic containment, careful cleanup and a lead-safe certified firm are what that rule expects. Where to file and how inspections are booked is on our [Derry, NH page](/service-areas/derry-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A documented window job",
+  "text": "On a Lynnfield, MA project we set black windows in a new two-story addition, including three arched-top units, and fitted new windows to the wrapped second floor of the main house. The pictures show those units installed in prepared walls. They do not show a Derry home, an insert replacement or electric baseboard heat."
+ },
+ "faqs": [
+  {
+   "q": "Why are my 1980s windows foggy between the panes?",
+   "a": "The edge seal failed and moist air got into the gap. The glass can sometimes be swapped alone, but the sash is often worn by then too."
+  },
+  {
+   "q": "Do I need to move the baseboard heater?",
+   "a": "Only if the new opening is lower or wider. A licensed electrician handles that under a separate electrical permit."
+  },
+  {
+   "q": "Is a replacement window covered by the lead rule?",
+   "a": "On a pre-1978 house, yes. The EPA rule covers window replacement regardless of the area disturbed."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (heating fuel, year built); EPA Renovation, Repair and Painting rule.",
+ "derived": {}
+}

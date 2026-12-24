@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "bridgewater",
+ "meta": "Interior painting in Bridgewater, MA: lead rules in pre-1978 rooms, repairing plaster and drywall before paint, rentals and furnished homes.",
+ "answer": "Forty-five percent of Bridgewater's homes were built before 1980, so many interior paint jobs here begin with a question about lead, asked room by room. Waterfront Construction takes interior work in town, from ceilings to baseboards, and finishes and prep steps are described on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "The six-square-foot line",
+   "paragraphs": [
+    "Census data put 45% of local homes before 1980, and any house finished before 1978 should be treated as holding lead paint until a test says otherwise. Indoors, paid work that disturbs more than 6 square feet of painted surface in a single room brings in the state's lead-safe work standards. The area is small: scraping one window stool and apron, sanding a few door casings or opening cracked plaster above a doorway can pass it.",
+    "Once the threshold is crossed, plastic sheeting closes off the room, floors and furniture get covered, dust is kept down by misting or by sanders hooked to a HEPA vacuum, and the space is cleaned and verified before the family moves back in. Ask how each of those steps will be done and recorded. If a test shows no lead in the paint being disturbed, the standards do not apply, and the test report belongs in the job file."
+   ]
+  },
+  {
+   "heading": "Repairs that decide the finish",
+   "paragraphs": [
+    "Fresh paint shows every flaw under it, so the estimate should list repairs separately from painting. In older houses, plaster on wood lath cracks along ceilings and corners and can let go of the lath; fine cracks get taped and skimmed, and sagging areas are screwed back with washers or removed and patched. In 1970s to 1990s drywall houses, the usual list is nail pops, split tape at corners, and dings along stairs and halls.",
+    "Glossy oil-based trim from earlier decades needs a scuff sand and a bonding primer before a waterborne finish will stick. Stains from old roof or plumbing leaks need a stain-blocking primer, or they bleed through two new coats. Ceilings in older kitchens and baths often carry grease or moisture residue and need washing first."
+   ]
+  },
+  {
+   "heading": "Painting where people live",
+   "paragraphs": [
+    "Owners occupy 76% of homes in town, which leaves 24% rented. In an occupied rental, tenants need notice, and pre-1978 units bring their own lead obligations for the owner. In any furnished house, ask how rooms will be sequenced so one bedroom and the bathroom stay usable, which products are low-odor, and how long each room stays closed. No building permit is needed to paint; the town's office details are on our [Bridgewater page](/service-areas/bridgewater) for work that does."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need a lead test before painting inside?",
+   "a": "In a house built before 1978, a test tells whether the lead-safe rules apply to the surfaces being disturbed. Without one, assume lead is present."
+  },
+  {
+   "q": "Can cracked plaster just be painted over?",
+   "a": "Hairline cracks come back if only painted. Tape and skim them, and reattach any plaster that has pulled away from the lath."
+  },
+  {
+   "q": "Which sheen goes where?",
+   "a": "Flat or matte for ceilings, a low luster such as eggshell for most walls, and semi-gloss for trim, doors and anything that gets wiped often."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); lead rule: 454 CMR 22.00; painting permit: 780 CMR."
+}

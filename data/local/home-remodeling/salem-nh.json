@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "salem-nh",
+ "meta": "Home remodeling in Salem, NH: layouts in 2,954 homes in larger buildings, 938 manufactured homes, two- to four-family houses, and bearing walls.",
+ "answer": "Changing the layout of a home in Salem, NH depends first on what kind of building it sits in. Waterfront Construction sorts that out at the first visit: who owns the walls, who must approve the change and what runs inside them; the remodeling process itself is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Condos and larger buildings",
+   "paragraphs": [
+    "Census figures place 2,954 Salem homes in buildings with five or more units. Owners there control the interior finish but seldom the structure: bearing walls, the floor and ceiling assembly, and any plumbing stack or sprinkler line are typically common elements. The association's alteration request, with drawings, comes before the town permit.",
+    "Ask the board for its contractor requirements, work hours and elevator or hallway protection rules in writing, and build them into the schedule and the price. A board that meets monthly can add weeks before demolition, so the request should go in as soon as the drawings exist."
+   ]
+  },
+  {
+   "heading": "Manufactured homes",
+   "paragraphs": [
+    "The same survey counts 938 manufactured homes in town. They are built to the federal HUD code rather than the state building code, with walls, floor and roof engineered to work together; taking out an interior wall can remove support the roof trusses depend on. Changes should follow the manufacturer's data or an engineer's review, and a home in a park may also need the park owner's consent. Plumbing and wiring in these homes often run through the floor cavity and the marriage line where two sections join, so map them before cutting."
+   ]
+  },
+  {
+   "heading": "Multi-family houses, bearing walls and basements",
+   "paragraphs": [
+    "Another 471 homes are in two-, three- or four-family buildings. A layout change there can touch the fire separation between units and each unit's exit path, so the permit drawing should show both.",
+    "In a ranch or colonial from the 1960s, a center wall often carries the ceiling joists. Removing it calls for a beam sized by an engineer, with posts carried down to proper footings in the basement. When a basement is finished and a bedroom added there, it needs an emergency escape window or door large enough to climb out of, and the boiler and oil tank need their clearances left open. Ask Inspectional Services which permits the plan needs; contact details are on our [Salem page](/service-areas/salem-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I take out a wall in my condo?",
+   "a": "Only with the association's written approval, plus a town permit if the wall is structural or carries pipes or wires. Get both before demolition starts."
+  },
+  {
+   "q": "How do I know if a wall is bearing?",
+   "a": "Look at what rests on it: joists that end or overlap above it, a wall directly over it, or a beam beneath it in the basement. An engineer or the building inspector can confirm."
+  },
+  {
+   "q": "Can a manufactured home be expanded?",
+   "a": "An addition to one is generally designed as its own structure with its own support. Ask the park, if there is one, and Inspectional Services before any design."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); IRC R310 for escape openings.",
+ "derived": {
+  "471": "334+137"
+ }
+}

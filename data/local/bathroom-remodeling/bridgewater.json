@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "bridgewater",
+ "meta": "Bathroom remodeling in Bridgewater, MA: molded tub surrounds and fans of 1970s-1990s houses, waterproofing under tile, drains, outlets and permits.",
+ "answer": "Nearly half of Bridgewater's homes went up in the 1970s, 1980s and 1990s, and their bathrooms tend to share the same original parts: a one-piece fiberglass tub, a fan ducted nowhere useful and a vinyl floor over particleboard. Waterfront Construction takes on bathroom renovations in town; fixtures, tile and shower options are on our [bathroom page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The original bath of a boom-era house",
+   "paragraphs": [
+    "Census figures give 18% of local homes to the 1970s, 14% to the 1980s and 17% to the 1990s, 49% in all. Bathrooms of that period were often built around a molded fiberglass or acrylic tub-shower unit set in during framing. These units are usually too large to come out through the door in one piece, so removal means cutting them apart, and the estimate should include that labor and the disposal.",
+    "Behind the unit, look for three things. First, the subfloor near the tub drain: years of small leaks at the overflow or the waste fitting soften particleboard underlayment, and it has to be cut out to solid framing. Second, the drain itself: a 1970s house may still have a metal drum trap or a slip-joint fitting buried in the floor, which should be replaced while it is open. Third, insulation on an outside wall behind the tub, which was often skipped or left loose."
+   ]
+  },
+  {
+   "heading": "Venting and waterproofing",
+   "paragraphs": [
+    "Many fans of that era dump air into the attic, or into a soffit that lets the damp air drift back in. Code today is plain about it: bathroom exhaust has to leave the building, through a roof or wall cap with a damper. While the ceiling is open, size the fan to the room and run a smooth, insulated duct outside.",
+    "A tiled shower is only as good as the layer under it. Cement board or a foam board behind the tile, with a liquid or sheet membrane over the whole wet zone, keeps water out of the framing; plain drywall or green board behind tile in a shower is the most common reason a tiled shower fails early. For a curbless shower, the floor has to be recessed or built up so the slope reaches the drain, which can mean changes to the joists. Ask which waterproofing system is used, and whether the pan is flood-tested before tile goes on."
+   ]
+  },
+  {
+   "heading": "Drains, outlets and the paperwork",
+   "paragraphs": [
+    "New tile over the same layout needs no building permit. Relocating the toilet, the shower or the vanity drain does need one, a plumbing permit pulled by a licensed plumber, and shifting a wall needs a building permit as well. Each receptacle in the room has to be ground-fault protected, so old outlets by the sink get replaced as part of the work. The Bridgewater office and its online filing are on our [Bridgewater page](/service-areas/bridgewater)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers in our photo set",
+  "text": "The bathroom pictures on our site come from several remodels with no town published: tiled walk-in showers, two neo-angle glass enclosures and a tub with a hinged glass panel. They record the finished tile and glass, not the membranes or drains beneath."
+ },
+ "faqs": [
+  {
+   "q": "Can a new liner go over my old fiberglass tub?",
+   "a": "It can, but it hides any leak damage underneath. Removing the unit lets the subfloor and drain be checked before the new finish goes in."
+  },
+  {
+   "q": "Can the tub become a walk-in shower?",
+   "a": "In the same footprint, usually. The drain may have to shift to the middle of the new pan and the floor may need reworking for slope, which means a plumbing permit."
+  },
+  {
+   "q": "The mirror stays fogged long after a shower. Why?",
+   "a": "Often the fan is too small or exhausts into the attic. A fan of the right size, ducted outdoors, clears the air and keeps moisture out of the ceiling."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Town of Bridgewater Building Department page, checked 2026-12-24.",
+ "derived": {
+  "49": "18+14+17"
+ }
+}

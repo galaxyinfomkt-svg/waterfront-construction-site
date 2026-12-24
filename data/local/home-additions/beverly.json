@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "beverly",
+ "meta": "Building an addition in Beverly, MA: zoning, the online permit, accessory apartments, the 2026 energy code, roof snow and matching an older house.",
+ "answer": "In Beverly, Waterfront Construction takes on additions of every scale, from one extra room to a full floor on top or a small apartment out back. Zoning draws the outline, the permit goes in online, and new work since January 1, 2026 falls under the tougher energy code the city picked. How we run an addition from design to final inspection is on the [additions service page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Zoning first, then the permit",
+   "paragraphs": [
+    "New floor area is permitted much like new construction, and it must fit the city's zoning: setbacks from each lot line, how much of the lot buildings may cover, and height. Check those numbers against a plot plan before paying for full drawings, because on a small lot they can rule out the footprint you had in mind and push the design upward instead.",
+    "Beverly's Department of Municipal Inspections handles building permits, and the city takes applications through its OpenGov online portal, so drawings, the plot plan and the contractor's registration are uploaded rather than carried in. The [Beverly city page](/service-areas/beverly) has more on the office.",
+    "A state law in force since early 2025 lets a single-family lot add one accessory apartment without a special permit, capped at 900 square feet or half the original home's floor area, whichever is less. On a septic system an extra bedroom also triggers a Title 5 review by the health board."
+   ]
+  },
+  {
+   "heading": "The energy code Beverly chose",
+   "paragraphs": [
+    "According to the state energy office's adoption list, Beverly took the stretch code in 2012 and moved to the specialized code from January 1, 2026. Both demand more insulation, airtightness and blower-door testing than the base code, and the specialized version leans further toward all-electric or electric-ready homes. The route a particular addition follows turns on how big it is and what else changes in the house, so have the architect write the compliance path on the plans. It affects wall thickness, window choice and how the new space is heated."
+   ]
+  },
+  {
+   "heading": "Roof snow and an addition that looks like it belongs",
+   "paragraphs": [
+    "Beverly's flat-roof snow figure in the code is 30 psf. A low-slope addition tucked under a taller main roof catches snow sliding off above, so the rafters at the junction are sized for drift, and the flashing where the two roofs meet is the detail most worth inspecting.",
+    "Making new work look native to an old house comes down to proportion: the slope of the roof, how far the eaves project, the reveal of each clapboard or shingle course, and window heads held at the same height as the originals. Where the old floor sags, the new floor is set to meet it at the doorway, not to a level line that leaves a step."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition going up in winter",
+  "text": "Lynnfield, roughly 9 miles west, is where we filmed an addition being framed in the cold months: the upper walls wrapped in ZIP System sheathing above the existing gray siding, rafters going up and red roof panels half laid. The videos cover the framing stage only, not the finished rooms or any Beverly permit."
+ },
+ "faqs": [
+  {
+   "q": "Can I add an in-law apartment in Beverly?",
+   "a": "On a single-family lot, yes, one unit within the state size cap. It still goes through the building permit and the city's dimensional rules."
+  },
+  {
+   "q": "Is going up a floor simpler than building out the back?",
+   "a": "It keeps the yard and the lot coverage the same, but the old foundation and walls have to carry the extra weight, which a structural check confirms before design goes far."
+  },
+  {
+   "q": "Does the new energy code mean the addition must be all-electric?",
+   "a": "Not automatically. The answer sits in the compliance path the architect chooses for the scale of the project."
+  }
+ ],
+ "sources": "Mass. DOER adoption list; 780 CMR; Beverly OpenGov portal, 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "danvers",
+ "meta": "Home projects in Danvers, MA, Essex County: what the Census and the state's historic inventory say about the houses, and how to get a written estimate.",
+ "answer": "Danvers sits in Essex County about 40 miles northeast of our Northborough office, and Waterfront Construction takes on ten kinds of home work there, from new clapboards and windows to kitchens, baths and added rooms. The town's houses span more than three centuries, so the first visit is spent looking at how a particular house was built before anything is priced.",
+ "sections": [
+  {
+   "heading": "Mostly postwar, around an older core",
+   "paragraphs": [
+    "The Census Bureau counts 11,536 homes in Danvers, and the typical one dates from 1963. A quarter of the stock, 25%, went up before 1940. The big surge came after the war: 15% of today's homes were built in the 1950s and 19% in the 1960s, so 43% were standing by 1960 and 69% by 1980. Construction never stopped entirely; the 2000s added another 10%.",
+    "That spread matters on a job site. A 1950s cape, a 1960s split-level and a Greek Revival farmhouse in the same neighborhood have different framing, different insulation (or none), and paint layers from different decades, so a price drawn up from photos alone tends to miss what the walls hold.",
+    "Owners live in 69% of the homes, and 58% are single-family houses. The rest range from two-families to apartment and condominium buildings, which brings condominium rules and landlord questions into some projects. The Census puts the median owner-occupied home value at $644,200."
+   ]
+  },
+  {
+   "heading": "Salem Village on the state inventory",
+   "paragraphs": [
+    "The Massachusetts Historical Commission's inventory shows how far back the town goes: 643 Danvers buildings are recorded, 57 of them dated before 1800 and 425 to the 1800s. The oldest recorded date is 1650. Greek Revival is the style the inventory names most often, followed by Italianate.",
+    "The commission's data lists three local historic districts in town: Glen Magna Estate, Holten House and the Salem Village Historic District. The State Lunatic Hospital at Danvers appears on the National Register list too, which is an honor roll rather than a review board. Inside a local district, changes to the outside that can be seen from a street go before the district commission before work starts, so the owner should ask the town about that review early."
+   ]
+  },
+  {
+   "heading": "Permits, utilities and the low ground near the coast",
+   "paragraphs": [
+    "We have not yet confirmed the details of the Danvers building office from the town's own website, so this page does not name it; the estimate will say which permits a job needs, and the owner can check the filing route with the town directly.",
+    "Two local facts shape the paperwork and the fittings. Electricity comes from the Danvers Electric Division, a light plant the town owns, while gas service is National Grid. And the town center sits about 23 feet above sea level, roughly 4 miles from salt water, which affects decks, siding and drainage on the low lots near the rivers."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our closest documented work",
+  "text": "No Danvers project is published on our site yet. The nearest case study with photos is a two-story addition and exterior remodel in Lynnfield, about 7 miles west: ZIP System sheathing on the new framing, black windows with three arched tops, a front porch and white siding. It shows how an addition was tied into an older house; it says nothing about Danvers permits or a Danvers lot."
+ },
+ "faqs": [
+  {
+   "q": "Which nearby places do you also serve?",
+   "a": "Wenham and Peabody, each about 3 miles from Danvers, plus Topsfield, Middleton, Hamilton and Marblehead, all within about 6 miles. Beverly and Salem are on the list as well."
+  },
+  {
+   "q": "Is my house in a historic district?",
+   "a": "The state inventory lists three local districts in Danvers: Glen Magna Estate, Holten House and Salem Village. A house can be on the inventory without being inside a district, so ask the town which applies to your address."
+  },
+  {
+   "q": "Does the town-owned electric utility change anything?",
+   "a": "It can. Service upgrades, meter moves and any rebate program run through the Danvers Electric Division rather than a private utility, so those questions go to the light plant."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; MassGIS utility layers; USGS elevation.",
+ "derived": {}
+}

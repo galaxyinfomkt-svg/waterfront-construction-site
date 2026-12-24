@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "londonderry-nh",
+ "meta": "Kitchen remodeling in Londonderry, NH: propane or gas for the range, trade permits on the town portal versus a paper building permit, and trade order.",
+ "answer": "Londonderry, NH splits a kitchen job's paperwork: wiring, plumbing and gas permits are applied for online, while a building permit for a moved wall is handed in on paper. Waterfront Construction lines those up with the layout before demolition; the scope of a complete kitchen is described on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Propane, utility gas or induction",
+   "paragraphs": [
+    "Bottled gas, almost always propane, heats 2,360 Londonderry homes in the Census tally, and a gas main serves 1,637: 24% and 17% of occupied households. Where the house already burns propane, a new range draws from that same outdoor tank. Two checks follow. The supply pipe and regulator have to deliver enough BTUs for the furnace and a large cooktop running together, and the range must be converted to LP, because propane burners use smaller orifices than natural gas burners do.",
+    "Venting the cooktop outside through rigid duct clears steam, grease and the byproducts of burning fuel. A hood rated for high airflow in a tightly sealed house can draw air back down a chimney or water heater flue, so the hood's rating should be weighed against the house before it is bought. Choosing induction removes the gas question altogether and replaces it with a heavy dedicated circuit, which may push an older panel past its capacity."
+   ]
+  },
+  {
+   "heading": "Which permit goes where",
+   "paragraphs": [
+    "The town's online portal handles electrical, plumbing and gas or mechanical permits, each filed by the tradesperson responsible for that part. A homeowner can ask each of them which New Hampshire license they hold before the work is scheduled. Structural changes, such as taking down the wall to a dining room or adding a beam, belong on the residential building permit application, which Londonderry accepts only at the counter or through the mail. Submitting that paper set before cabinets arrive keeps the crew from waiting on it. Office details are on our [Londonderry page](/service-areas/londonderry-nh)."
+   ]
+  },
+  {
+   "heading": "Sequencing the trades",
+   "paragraphs": [
+    "Kitchens go wrong when trades arrive out of order. The working sequence is measure and design, file the permits, tear out, run new drain, supply, gas and wire inside open walls, pass the rough inspections, close the walls, lay the floor, hang cabinets, template and set the tops, then tile, trim out fixtures and call for the finals.",
+    "A kitchen from the 1970s or 1980s was wired for a toaster and a coffee maker, not a counter full of appliances, so expect new dedicated circuits. Its sink drain was sized for one bowl and no disposal. The written estimate should keep cabinet, countertop and fixture allowances apart from labor, and name who places each order."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One kitchen we can show",
+  "text": "The kitchen in our project photos is about 58 miles south, in Mansfield, MA. Shaker cabinets in white surround an island topped in dark veined stone that drops to the floor at the ends, under three glass pendants, with gray tile behind the counters. Only the completed room appears in those pictures; rough wiring, gas piping and permit work are not documented there."
+ },
+ "faqs": [
+  {
+   "q": "Can a propane cooktop go in an island?",
+   "a": "Yes, when a gas line can reach it from below and the cooktop is converted to LP. That gas line is a separate permit on the town portal."
+  },
+  {
+   "q": "Does swapping cabinets alone need a building permit?",
+   "a": "Replacing cabinets and counters in the same footprint is generally finish work. Confirm with Building & Zoning Enforcement; removing a wall needs one."
+  },
+  {
+   "q": "Should the flooring go in before or after the cabinets?",
+   "a": "Before, in most layouts, so the floor runs continuously and a future cabinet change does not leave a bare patch."
+  }
+ ],
+ "sources": "US Census ACS 2020-2024 (B25040); Londonderry Building & Zoning web pages via search-engine copy, 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "salem-nh",
+ "meta": "Kitchen remodeling in Salem, NH: what hides behind a 1970s kitchen, propane and the range, and separate gas, plumbing and electric permits at Town Hall.",
+ "answer": "Half of the homes in Salem, NH were built in 1977 or earlier, so a kitchen remodel here frequently starts in a room laid out in the 1960s or 1970s. Waterfront Construction plans the layout, the trades and the permits as one sequence; how a remodel is staged is described on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Inside the walls of a 1970s kitchen",
+   "paragraphs": [
+    "Behind cabinets of that age there may be counter outlets shared with other rooms, a single 20-amp circuit feeding the whole counter, galvanized or early copper supply pipe, and a range hood that blew into the cabinet above it rather than outdoors. Some houses of the late 1960s and 1970s were wired with aluminum branch circuits, which need connectors rated for that metal.",
+    "None of this is visible during the estimate. Ask for written allowances for wiring, pipe and subfloor surprises, with the unit price for each, so the number found behind the wall is not a fresh negotiation."
+   ]
+  },
+  {
+   "heading": "Propane, oil and the range",
+   "paragraphs": [
+    "Census figures show 2,624 Salem households heating with bottled gas, so a propane line often runs near the kitchen already. Moving a propane range means extending that line, which is gas work under its own permit, and the new appliance needs its orifices set for propane rather than natural gas.",
+    "On an oil-heated house with no gas at all, an induction cooktop avoids a new fuel line but may need a dedicated heavy circuit and spare panel capacity. Check the panel label and the main breaker size before choosing the appliance."
+   ]
+  },
+  {
+   "heading": "Order of the trades and the permits",
+   "paragraphs": [
+    "Layout comes first: where the sink, range and refrigerator sit decides the plumbing, gas and electrical scope. After that the sequence runs demolition, rough plumbing, gas and wiring, inspections while the walls are open, insulation and drywall, cabinets, counter templating, backsplash and trim.",
+    "Salem's Inspectional Services issues building, electrical, plumbing and gas permits as separate applications. Ask which of them your layout triggers before the design is final; the office hours are on our [Salem page](/service-areas/salem-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we photographed",
+  "text": "The kitchen in our photos is in Mansfield, MA, 52 miles south: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and gray tile behind the counters. It shows the finished room. It does not show the wiring or pipe behind the walls, or a Salem house."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cabinet layout and replace everything else?",
+   "a": "Yes, and it leaves the plumbing and gas where they are, which cuts the trade work. Ask Inspectional Services what a same-footprint swap still requires."
+  },
+  {
+   "q": "How can I tell if my range hood vents outside?",
+   "a": "Look for a duct leaving the top or back of the hood and a cap on the outside wall or roof. A hood with a charcoal filter and no duct only recirculates."
+  },
+  {
+   "q": "What should a kitchen estimate list?",
+   "a": "Each cabinet run, the counter material and edge, every new circuit, the plumbing and gas changes, and allowances for what turns up behind the walls."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25035, B25040); Salem Inspectional Services directory, search-engine copy read 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "beverly",
+ "meta": "Bathroom remodeling in Beverly, MA: 40% of homes are rented, baths stacked over other units, drain and fan rules, and waterproofing a shower.",
+ "answer": "Bathroom work in Beverly is part of what Waterfront Construction takes on, in a city where four in ten homes are rented and many baths sit directly above another household's ceiling. That makes leak control and scheduling as important as the tile. How a bath is gutted, rebuilt and tiled in general is on our [bathroom service page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A bath above someone else's kitchen",
+   "paragraphs": [
+    "The Census reports 60% of Beverly's occupied homes as owner-occupied, so the other 40% are rented, and a good part of the city's housing is in two-families and larger buildings. In those buildings bathrooms are usually stacked: the upstairs drain passes over the downstairs ceiling, and a slow leak shows up as a stain in a neighbor's unit before anyone upstairs notices.",
+    "Before demolition, find out where the shutoffs are and whether they serve one unit or the whole stack. Some older buildings have a single main valve, and turning it off takes water away from every tenant. If the drain or the toilet flange has to be reached from below, settle in writing who opens the ceiling under the bath, who patches it, and when the downstairs household will be told.",
+    "For landlords, the length of time a unit has no working bathroom is often the real cost. Have the estimate show which days the toilet is out and whether a second bath in the unit can stay in service."
+   ]
+  },
+  {
+   "heading": "Drain, membrane and fan",
+   "paragraphs": [
+    "State rules leave retiling permit-free, yet relocating the drain of a toilet, shower or vanity calls for a licensed plumber's permit, the fan must vent straight to outside air, and each outlet in the room must be GFCI protected.",
+    "Tile is not waterproof; the layer behind it is. A shower should have a continuous membrane, sheet or liquid-applied, carried up the walls and lapped into the drain, and the pan should be flood-tested for a day before any tile is set. Older baths may have a mortar bed under the floor tile and a cast-iron tub set on the subfloor, both heavy, so the joists are checked when they are exposed.",
+    "Small older bathrooms leave little room. A curbless shower needs the joists dropped or a recessed pan, which is a structural change, and a pocket door or a smaller vanity can give back more space than moving the toilet. The [Beverly city page](/service-areas/beverly) covers who issues building permits in the city."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom gallery",
+  "text": "The gallery gathers photos from a number of our Massachusetts bathrooms: walk-in showers finished in tile, a pair of neo-angle enclosures, frameless glass, and one tub-shower closed by a hinged panel. Their towns are left unpublished, and none is identified as a Beverly job or a unit in a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can a bathroom in a rental be remodeled with tenants living there?",
+   "a": "Yes, with planning. The tenants need notice, a schedule for when water is off, and a working toilet each night where possible."
+  },
+  {
+   "q": "Do I need a permit to replace a tub with a shower?",
+   "a": "If the drain moves or new plumbing is run, yes: a licensed plumber pulls a plumbing permit. For a fixture swapped in place, ask the plumber what the city requires."
+  },
+  {
+   "q": "How do I keep a new shower from leaking into the unit below?",
+   "a": "Ask for a continuous waterproof membrane tied into the drain and a flood test of the pan before tiling."
+  }
+ ],
+ "sources": "ACS B25003 and B25024; state plumbing and electrical codes.",
+ "derived": {
+  "40": "100-60"
+ }
+}

@@ -299,6 +299,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "checked": "2026-12-24",
+  "permitOffice": "Beverly Department of Municipal Inspections, headed by the Director of Municipal Inspections (City of Beverly ordinances). Building permits are applied for online: the city moved its permitting and licensing to OpenGov in 2023, and the portal beverlyma.portal.opengov.com answered on 2026-12-24. Office street address not confirmed from an official page (www.beverlyma.gov refused connection on 2026-12-24), so name no address.",
+  "permitSource": "Beverly city code via ecode360 (search-engine copy, ecode360.com/29282133 and ecode360.com/29282675, read 2026-12-24); Patch, 'City announces launch of online building permits', 2016-05-10; OpenGov release on EIN Presswire, 2023-10-13; beverlyma.portal.opengov.com (HTTP 200, 2026-12-24)",
+  "localRule": "Fish Flake Hill is a local historic district under the city's Historic Districts Ordinance (M.G.L. c.40C). The Beverly Historic Districts Commission, which also acts as the Beverly Historical Commission, advises the Director of Municipal Inspections on demolition permits for historically significant buildings (city code, ecode360 search copy, 2026-12-24).",
+  "notConfirmed": "office street address and phone (third-party guides list 8 Dane Street / 191 Cabot Street mailing); demolition delay length and criteria; whether the district commission reviews paint color; permit fees; local wetlands ordinance"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -312,13 +319,16 @@
   "9",
   "01",
   "03",
+  "05",
   "10",
   "11",
   "12",
+  "13",
   "16",
   "19",
   "20",
   "23",
+  "24",
   "25",
   "26",
   "29",
@@ -345,7 +355,10 @@
   "126",
   "133",
   "158",
+  "191",
+  "200",
   "344",
+  "360",
   "441",
   "534",
   "633",
@@ -356,7 +369,9 @@
   "1956",
   "1991",
   "2012",
+  "2016",
   "2020",
+  "2023",
   "2024",
   "2026",
   "2202",
@@ -373,6 +388,8 @@
   "25035",
   "25040",
   "301.2",
-  "650300"
+  "650300",
+  "29282133",
+  "29282675"
  ]
 }

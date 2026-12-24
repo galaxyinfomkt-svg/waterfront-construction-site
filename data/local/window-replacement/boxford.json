@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "boxford",
+ "meta": "Replacement windows in Boxford, MA: oil and propane heat, picking glass, keeping or pulling frames, lead rules and district review for the two villages.",
+ "answer": "Close to half of Boxford's occupied homes burn oil or bottled gas for heat, fuel that arrives by truck and is paid for by the gallon, so the glass in a replacement window here is worth choosing with the heating system in mind. How the units are built and installed is covered on our [window page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Fuel bought by the gallon",
+   "paragraphs": [
+    "Boxford has 2,762 occupied homes in the Census tally. Oil heats 981 of them, or 36%, and bottled gas heats another 285, or 10%, so 1,266 houses rely on a delivered fuel. Utility gas heats 1,254 homes, 45%, and electricity 169, about 6%.",
+    "Where heat comes by delivery, a window that leaks air or loses heat through its glass shows up on every ticket the driver leaves. When comparing quotes, look for the NFRC label on each unit: the U-factor tells how readily heat escapes through glass and frame together, so a smaller figure means a warmer window, while the SHGC figure rates how much of the sun's warmth gets inside. On the north side of a house, a low U-factor matters most. Facing south, a moderate solar gain lets winter sun help the furnace or boiler. Ask for the label numbers in writing, window by window, rather than one brochure figure for the whole order."
+   ]
+  },
+  {
+   "heading": "Keeping the old frame or taking it out",
+   "paragraphs": [
+    "An insert window sits inside the existing frame and leaves interior trim and exterior casing alone. It works when the old frame is square, dry and solid, which is often the case on the clad wood or vinyl units installed when much of Boxford was built in the 1980s and 1990s. What you give up is a strip of daylight, because the new frame nests within the old.",
+    "A full-frame replacement takes the unit out down to the rough opening. Full-frame makes sense when the sill is soft, when water has stained the sheathing below, or when sash weights and pulleys sit in open pockets that leak cold air into the wall. It also lets the installer add a sill pan and tape the new flange to the wrap, which an insert cannot do. The estimate should say which method each opening gets and why."
+   ]
+  },
+  {
+   "heading": "Lead, the permit and the villages",
+   "paragraphs": [
+    "In a house built before 1978, state lead rules cover each window swapped out, even one with barely any paint around it, and the state also wants a building permit for the work.",
+    "In the Boxford Village and Howe Village districts, new windows visible from a public way need a certificate from the Historic District Commission, which has 60 days after filing to decide. Muntin pattern, sash profile and exterior color are the details that review tends to look at, so bring them to the application. The districts and other local notes are on our [Boxford page](/service-areas/boxford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Black windows in Lynnfield",
+  "text": "About 9 miles south, in Lynnfield, we fitted black windows in a new addition, including three with arched tops, and replaced the windows on the original house's second floor after rewrapping it. The photos show the openings and the finished units. They do not show glass ratings or an insert installation."
+ },
+ "faqs": [
+  {
+   "q": "Is triple glazing worth it with oil heat?",
+   "a": "A third pane trims heat loss a bit more, with added weight and expense. Compare the label numbers of double and triple units side by side for the rooms that lose the most heat before deciding."
+  },
+  {
+   "q": "Can I replace only a few windows this year?",
+   "a": "Yes. Begin with the units that fog between panes or let in drafts, and stay with one model so the house matches as the rest are replaced."
+  },
+  {
+   "q": "Is there still a federal tax credit for windows?",
+   "a": "The federal 25C credit ended for windows placed in service after December 31, 2025."
+  }
+ ],
+ "sources": "Heating fuel: ACS table B25040. District rule: Boxford bylaw on ecode360. Lead: 454 CMR 22.00.",
+ "derived": {
+  "1266": "981+285"
+ }
+}

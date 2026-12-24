@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "marblehead",
+ "meta": "Kitchen remodeling in Marblehead, MA: layouts in pre-war and post-war houses, what old walls hide, gas ranges and the trades each change brings in.",
+ "answer": "Kitchens in Marblehead homes are a room Waterfront Construction rebuilds from the studs or refits. The town's housing splits into a large pre-war core and a band of houses from the 1940s through the 1960s, and each era hides something different behind the kitchen walls. Cabinet, counter and layout options are covered on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Post-war kitchens and what they allow",
+   "paragraphs": [
+    "The Census places 8% of Marblehead homes in the 1940s, 12% in the 1950s and 13% in the 1960s. If the kitchen in a house from those decades is a closed room with one window over the sink, opening it to the dining room starts with one question: does the wall carry ceiling joists or a beam from the floor above? The answer sets whether the opening needs a header, a flush beam or a post down to the basement.",
+    "Wiring from those years may be two-wire cable lacking a ground conductor, and an ungrounded circuit cannot simply be extended to feed new countertop outlets. Ask the electrician to open a box early in the planning and note what is there, so the panel and circuit work is priced before the cabinets are ordered."
+   ]
+  },
+  {
+   "heading": "Older walls in the older core",
+   "paragraphs": [
+    "In a house built before 1940, the kitchen may have moved more than once. Look for abandoned pipes, a chimney flue behind the plaster, floors that slope toward an old drain, and joists notched for plumbing that is no longer there. Any of those changes where an island, a dishwasher or a range hood can go.",
+    "Ask for an allowance line in the estimate for hidden conditions found once plaster and old flooring come off, stated as a figure, plus a rule for how that allowance is spent and reported. It keeps a found problem from becoming an argument halfway through the job."
+   ]
+  },
+  {
+   "heading": "Gas, circuits and walls",
+   "paragraphs": [
+    "Since 74% of the town's homes run on utility gas, a range that moves usually drags a gas line with it, and in Massachusetts that line needs a gas fitter's permit, just as new circuits take a licensed electrician's permit and moved walls a building permit. Plan the hood at the same time: a gas range should exhaust outside, and the duct route through an old exterior wall or ceiling is easier to settle before the drywall goes up. The town's permit office is listed on the [Marblehead page](/service-areas/marblehead)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos",
+  "text": "They come from Mansfield, about 37 miles southwest: white shaker-style cabinets, an island whose dark veined top runs down both ends, a row of three glass pendants, and gray tile behind the counters. Only the completed room is pictured; demolition and whatever came out of the walls are not."
+ },
+ "faqs": [
+  {
+   "q": "Is an island cooktop possible?",
+   "a": "Yes, if a gas line and an exhaust route can both reach it. The fitter's permit and a hood ducted outside are the two items to plan first."
+  },
+  {
+   "q": "Should old wiring be replaced during the remodel?",
+   "a": "With the walls open it is the easiest time to bring circuits up to current code. The electrician should list what has to change and what can stay."
+  },
+  {
+   "q": "Can a pre-war kitchen keep its original window?",
+   "a": "Yes. The cabinet layout can be drawn around it, and the old casing can often be reused or copied so the window still matches the rest of the house."
+  }
+ ],
+ "sources": "ACS 2020-2024, tables B25034 (year built) and B25040 (heating fuel).",
+ "derived": {}
+}

@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "boxford",
+ "meta": "Painting inside a Boxford, MA home: drywall repair, plaster cracks, oil-coated trim, the small lead trigger per room and keeping the house livable.",
+ "answer": "Half of Boxford's housing went up before 1980, which means older coats often hide under today's trim paint, and nearly every job happens with the owners still at home. Products and the order of work are explained on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "What the walls and trim need",
+   "paragraphs": [
+    "The share dated earlier than 1980 is 51%, per the Census. Drywall in houses from the 1960s and 1970s shows nail pops, cracked tape at the ceiling line and metal corners lifting off the wall. Each of those needs to be reset or re-taped and sanded before primer, or the crack comes back with the next heating season. Older houses with plaster walls show hairline cracks and loose areas that sound hollow when tapped; small ones can be filled and taped, bigger ones get screwed back to the lath with washers and skimmed.",
+    "Trim is often the slow part. Doors, casings and baseboards in an older house frequently carry oil paint under latex, and latex laid over shiny oil peels unless the surface is dulled and primed with a product made to grip it. Ask the painter how they will check the old coat and which primer goes on, and expect the trim to take as long as the walls in a room with a lot of woodwork."
+   ]
+  },
+  {
+   "heading": "The lead line inside a room",
+   "paragraphs": [
+    "Massachusetts lead rules start, for a pre-1978 house, once prep disturbs over 6 square feet of paint inside one room, roughly one window with its trim. From there the job changes: doorways get taped off in poly, scraping is done wet or with a vacuum-shrouded sander, and nobody goes back in until the floor and sills have been wiped and pass a check. Ask how that containment will look and whether the quote already includes it."
+   ]
+  },
+  {
+   "heading": "Painting a house the family lives in",
+   "paragraphs": [
+    "With 95% of occupied Boxford homes lived in by their owners and only 5% rented, interior work here is almost always done around a household. Sequence the rooms so cooking and one bath remain in use, move furniture to the center of each room rather than out of the house, and agree on where tools and paint are stored at night.",
+    "Low-odor, low-VOC paints help in winter, when windows stay shut. Bedrooms can be painted early in the day so they can air out before night. No building permit applies to painting indoors. Local notes on Boxford are on our [Boxford page](/service-areas/boxford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should we stay somewhere else during the work?",
+   "a": "Rarely. Working a couple of rooms at once keeps the rest of the house open, and any room under lead containment stays shut until cleanup passes."
+  },
+  {
+   "q": "Flat or eggshell for walls?",
+   "a": "Flat paint masks a wavy wall; a little sheen wipes clean better where hands and boots pass."
+  },
+  {
+   "q": "Can wood trim be painted a new color without stripping it?",
+   "a": "If the existing coat is well stuck, yes: degrease it, dull it with fine paper and prime before the color."
+  }
+ ],
+ "sources": "Housing age and tenure: ACS tables B25034 and B25003. Lead: 454 CMR 22.00."
+}

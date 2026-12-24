@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "beverly",
+ "meta": "Kitchen remodeling in Beverly, MA: 56% of homes predate 1960, what old walls hide, gas and electrical permits, and laying out a narrow older room.",
+ "answer": "Beverly kitchen projects are part of Waterfront Construction's work, and in this city 56% of the homes are older than 1960. In a kitchen that old, what sits inside the walls and under the floor decides the schedule as much as the cabinets do. Design, ordering and the order of the trades are explained on our [kitchen service page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening the walls of a pre-1960 kitchen",
+   "paragraphs": [
+    "Counted by decade, the Census puts 16% of Beverly's homes in the 1950s and 5% in the 1940s, and together with everything prewar that comes to 56% from before 1960. A kitchen from those years was built for a range, a sink and a refrigerator, not for a dishwasher, a microwave drawer, an induction cooktop and a row of countertop appliances. Once the plaster is down, plan on meeting some of these: ungrounded two-conductor wiring, cloth-covered cable, a single circuit feeding the whole room, galvanized supply pipe narrowed inside by rust, and a cast-iron drain stack with old patches.",
+    "The floor tells its own story. Joists under a kitchen sink have often been notched by earlier plumbers, and layers of linoleum, plywood and tile can add an inch of height that has to come up before a level new floor goes down. Ask that the estimate list allowances for these finds by item, so the owner sees in advance what each one would add."
+   ]
+  },
+  {
+   "heading": "Which trade, which permit",
+   "paragraphs": [
+    "Massachusetts lets cabinets, countertops and surface finishes be replaced without a building permit; a wall coming out needs one, and a sink or gas pipe that moves, or a circuit that is added, goes under a permit pulled by the plumber, fitter or electrician holding the state license. In practice that means the plan for the room has to be settled before anyone orders cabinets, because each trade's permit follows the drawing.",
+    "National Grid is the gas utility serving Beverly. Switching from an electric range to gas means running a line from the meter with the fitter's permit; going the other way, to induction, usually means a new heavy-duty circuit and sometimes a panel upgrade. A range hood should duct to the outdoors, and a large one may need make-up air, which is worth asking about at the estimate."
+   ]
+  },
+  {
+   "heading": "Planning a long, narrow room",
+   "paragraphs": [
+    "Many older kitchens are long and narrow with doors on three sides. If the plan opens a wall, settle first whether it supports joists overhead; such a wall can still go, with an engineered beam and posts carried to a footing. A galley layout that keeps the sink under the existing window often avoids moving the drain at all. Where the city takes these permits is on the [Beverly city page](/service-areas/beverly)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A completed kitchen in photos",
+  "text": "The documented kitchen is in Mansfield, roughly 40 miles southwest: shaker-style cabinetry in white, an island in dark veined stone that drops to the floor at the end, three glass pendant lights and gray backsplash tile. The photos are of the finished space, not of old walls opened during demolition."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit just to replace cabinets?",
+   "a": "Not under the state building code, provided walls, pipes and wiring are left where they are."
+  },
+  {
+   "q": "Will my old wiring need to be replaced?",
+   "a": "Circuits that are rewired or added must meet current code. Old ungrounded cable found in the walls being opened is usually replaced at the same time."
+  },
+  {
+   "q": "Can I add an island to a narrow kitchen?",
+   "a": "Only if there is clear walking space on every side. In a tight room a peninsula or a longer run of counter often works better."
+  }
+ ],
+ "sources": "ACS B25034; MassGIS utility layers.",
+ "derived": {
+  "56": "35+5+16"
+ }
+}

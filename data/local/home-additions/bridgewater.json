@@ -1,0 +1,52 @@
+{
+ "service": "home-additions",
+ "town": "bridgewater",
+ "meta": "Home additions in Bridgewater, MA: growing a postwar cape or ranch, zoning setbacks, septic or sewer, the accessory unit rule and matching old siding.",
+ "answer": "Bridgewater's smallest houses are often its postwar capes and ranches, and they are the ones most likely to need more room. Waterfront Construction designs and frames additions in town, from a single room to a second story; the stages of an addition are explained on our [additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Adding to a postwar house",
+   "paragraphs": [
+    "The Census places 15% of local homes in the 1940s, 1950s and 1960s. A house of those decades is typically compact: a one-and-a-half-story cape with knee walls upstairs, or a one-story ranch on a full basement. Both grow well, but in different directions. A cape can gain space under a full shed dormer across the back, as long as the existing rafters and ceiling joists are checked for the new load. A ranch can go out with a rear wing on its own foundation, or up with a second floor, which needs an engineer to confirm that the walls and footings below can carry it.",
+    "The tie-in decides how the finished house looks and performs. Ask how the new roof will meet the old one, where the valleys will drain, and how floor heights will line up so there is no step at the doorway. In houses that old, the original framing is often full-size lumber of uneven dimension, so the plans should show how the new joists meet the old ones level."
+   ]
+  },
+  {
+   "heading": "Zoning, septic and the accessory unit",
+   "paragraphs": [
+    "Every addition goes through a building permit and the zoning bylaw's setbacks and coverage limits, so the first useful paper is a plot plan with the house and lot lines drawn on it. On a private septic system, one more bedroom sends the plan to the Board of Health for a Title 5 review, and the system may have to be shown adequate for the higher count before the permit issues. Ask the town whether your street has municipal sewer; the answer reshapes the design.",
+    "State law since February 2, 2025 lets an owner in a single-family zone build one accessory apartment without a special permit, capped at 900 square feet or half the size of the main house, whichever is smaller. With 5,990 detached single-family homes in town, that opens room for an in-law suite above a garage or in a back wing, still built to the code and to local site requirements."
+   ]
+  },
+  {
+   "heading": "Matching the house it joins",
+   "paragraphs": [
+    "Siding on a postwar house may be cedar shingles, aluminum or a vinyl that is no longer made, so an exact match is rare. Ask early whether the plan is to match the old material, to re-side the whole house so old and new read as one, or to use a deliberate change of material at the new wing. Window style, trim width and roof pitch carry the match as much as the siding does.",
+    "The permit office and filing method are on our [Bridgewater page](/service-areas/bridgewater)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Addition work in our photos",
+  "text": "The documented addition nearest to Bridgewater is a covered porch on a Needham colonial, about 24 miles northwest: digging along the house, a poured foundation and post and roof framing against a wrapped wall. It is a porch project, not a cape dormer or a second floor."
+ },
+ "faqs": [
+  {
+   "q": "Who draws the plans for an addition?",
+   "a": "The permit requires drawings. A modest back room can often be drawn by a residential designer; adding a floor usually calls for an engineer to check what sits underneath."
+  },
+  {
+   "q": "Is an in-law apartment allowed here?",
+   "a": "State law allows one accessory unit by right in single-family zones, within its size cap. Setbacks, septic capacity and the building code still apply."
+  },
+  {
+   "q": "Can I live in the house during the work?",
+   "a": "Often yes, until the tie-in to the existing house. Ask the plan to show when walls and roof are opened and how the house stays weathertight."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); Title 5: 310 CMR 15.000; ADU rule effective February 2, 2025; Town of Bridgewater Building Department page, checked 2026-12-24.",
+ "derived": {
+  "15": "3+6+6"
+ }
+}

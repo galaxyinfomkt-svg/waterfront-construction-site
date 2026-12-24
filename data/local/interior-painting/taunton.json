@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "taunton",
+ "meta": "Interior painting in Taunton, MA: lead-safe prep in pre-1978 rooms, plaster repair, and repainting rental units between tenants. Free written estimate.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Taunton homes, about 40 miles southeast of our base. With two thirds of the city's housing older than 1980 and a large share of it rented, interior painting here is often as much about safe prep and timing as about color. Our general process and products are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Rooms painted before 1978",
+   "paragraphs": [
+    "By the Census survey, 64% of Taunton homes were built before 1980, and almost all of those were painted at least once before lead paint left the market in 1978. Old lead paint that stays put on a wall harms no one; the danger begins when it is turned into dust and chips. Once a paid painter will disturb more than 6 square feet of it in one room, Massachusetts treats that room as a lead-safe job, and the routine changes: doorways taped shut with sheeting, floors covered, sanders fitted to a vacuum or replaced by wet methods, and a HEPA pass plus a wipe test before anyone moves back in.",
+    "Friction and impact points shed the most: window stools and jamb channels, the latch edge of a door, stair nosings. Ask for a room list on the estimate marking which spaces cross the 6-square-foot line, since containment adds hours to those rooms and none to the others."
+   ]
+  },
+  {
+   "heading": "Plaster, cracks and old trim",
+   "paragraphs": [
+    "Older houses in the city often have plaster on wood or metal lath. Hairline cracks can be taped and skimmed; bulging plaster that has lost its keys needs plaster washers or adhesive anchors before any paint goes on, or it will fall in a few years. Glossy oil-based trim paint needs a deglosser or bonding primer under a waterborne topcoat, or the new paint will peel with a fingernail.",
+    "Ceilings in old houses are often the worst surface: water stains from past leaks need a stain-blocking primer, and calcimine paint, a chalky early finish, has to be washed off or sealed before latex will stick."
+   ]
+  },
+  {
+   "heading": "Rentals between tenants",
+   "paragraphs": [
+    "Renters live in 38% of Taunton's occupied homes. For an owner, the gap between leases is the practical window to paint: the unit is empty, furniture is out and lead-safe containment is simpler. A repaint between leases is also the moment to deal with chipped paint on sills and trim before the next family moves in. Work in an occupied unit should be scheduled around tenants with notice. For city notes and nearby towns, see the [Taunton page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay home while a pre-1978 room is painted?",
+   "a": "Usually, provided the work area is sheeted off and nobody enters it until the final wipe test passes. Young children and anyone pregnant are safer in another part of the house or away for those days."
+  },
+  {
+   "q": "Should walls get one coat or two?",
+   "a": "Patched plaster and a color change both call for a primer and two finish coats. A refresh in the same color on a clean wall can sometimes be done in one."
+  },
+  {
+   "q": "What finish should I use in a rental?",
+   "a": "A washable eggshell on walls and a harder semi-gloss on doors, casings and baseboards make touch-ups between leases quicker; keep a labeled can of each color in the unit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); 454 CMR 22.00.",
+ "derived": {}
+}

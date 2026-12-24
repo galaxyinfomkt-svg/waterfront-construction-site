@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "boxford",
+ "meta": "Exterior painting in Boxford, MA: Federal and Greek Revival clapboards, old oil coats, lead-safe prep and the district commission.",
+ "answer": "Boxford's recorded old houses are mostly Federal and Greek Revival, wood buildings with layers of paint going back generations, and painting them is mostly a job of preparation. The coatings and the steps are on our [exterior painting page](/services/exterior-painting); this page is about the houses in Boxford.",
+ "sections": [
+  {
+   "heading": "Federal and Greek Revival wood",
+   "paragraphs": [
+    "Among the buildings the Massachusetts Historical Commission has inventoried in Boxford, Federal is the style recorded most, with 18, then Greek Revival with 15, Colonial with 12, Georgian with 4 and First Period with 3. These are clapboard houses with wide corner boards, pilasters at the entry, cornice returns and, on the Greek Revival ones, heavy frieze boards under the eaves.",
+    "Those trim pieces carry the most paint and fail first. Water sits on the top edge of a frieze or a window head, gets behind the film and lifts it. On old clapboards the paint underneath is often oil-based, sometimes many coats deep, and a latex topcoat put straight over chalky or glossy oil can peel in sheets within a season or two. The estimate should say how the surface will be tested and what primer goes on: a bonding or oil-based primer over sound old paint, back-priming for any new board, and caulk only at joints that should be sealed, never along the bottom lap of a clapboard where the wall needs to drain."
+   ]
+  },
+  {
+   "heading": "Scraping and lead",
+   "paragraphs": [
+    "Almost every one of these houses predates 1978, so lead-safe work rules take hold as soon as prep disturbs more than 20 square feet of painted exterior. That changes how the job is set up: plastic on the ground several feet out from the wall, no open-flame burning or dry power sanding without dust collection, wet scraping, daily cleanup and a final check of the soil line. Ask the painter to describe the setup and the cleanup in writing, and keep children and pets off the work area until it is cleared.",
+    "Rotten clapboards, sills and corner boards should be repaired before painting, with the repairs listed by piece. Paint over soft wood holds only until the next winter."
+   ]
+  },
+  {
+   "heading": "The commission and the color",
+   "paragraphs": [
+    "Inside the Boxford Village and Howe Village districts, exterior changes seen from a public way go to the Historic District Commission. We could not confirm whether its rules exempt paint color, as some Massachusetts commissions do, so ask the commission before choosing colors for a house in either village. For a repaint in the existing colors, ask whether a certificate of nonapplicability is the right filing.",
+    "Painting itself needs no building permit in Massachusetts. Plan the work for the warmer months, when the temperatures on the paint can stay above the maker's minimum through the night. Other Boxford notes are on our [Boxford page](/service-areas/boxford)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Should old clapboards be stripped to bare wood?",
+   "a": "Only where paint has failed down to the wood. Full stripping of an old house is slow and raises lead dust; sound paint can be cleaned, scuffed and primed."
+  },
+  {
+   "q": "Solid stain or paint on an old house?",
+   "a": "Over existing paint, paint is the usual choice. Solid stain suits bare or newly installed shingles and clapboards."
+  },
+  {
+   "q": "How do I know if my trim has old oil paint?",
+   "a": "Rub a spot with denatured alcohol on a cloth. Latex softens and comes off on the cloth; oil does not."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Boxford historic districts bylaw (ecode360, read 2026-12-24); lead rule 454 CMR 22.00; 780 CMR."
+}

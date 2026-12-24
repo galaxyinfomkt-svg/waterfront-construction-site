@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "danvers",
+ "meta": "Kitchen remodeling in Danvers, MA: opening up 1950s and 1960s kitchens, wiring and gas behind old walls, and which trades pull which permits.",
+ "answer": "A third of Danvers homes were built during the 1950s and 1960s, with closed-in rooms and wiring that was never meant for today's appliances. Waterfront Construction plans and builds kitchen remodels in Danvers; cabinet, counter and layout choices are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The postwar kitchen",
+   "paragraphs": [
+    "The Census splits that group into 15% from the 1950s and 19% from the 1960s. The kitchens they shipped with were small, separated from the dining room by a wall, and fitted for a range, a refrigerator and perhaps one counter outlet.",
+    "Before planning to take that wall down, find out what it holds up. In a cape or a ranch the wall between kitchen and dining room may carry ceiling joists or, in a cape, the knee walls above. Look in the attic or basement for where joists overlap or a beam runs. If it is bearing, a header or flush beam has to be sized, the load carried down to a footing, and the job becomes permitted structural work.",
+    "Split-levels bring another quirk: the kitchen often sits over a garage or a half-level below, which affects how ductwork for a range hood can run and how cold the floor gets in January."
+   ]
+  },
+  {
+   "heading": "What is inside a 1960s wall",
+   "paragraphs": [
+    "Expect old two-wire circuits without a ground, a single circuit feeding the whole room, and galvanized supply pipe that has narrowed with scale. A modern kitchen needs dedicated circuits for the dishwasher, disposal, microwave and refrigerator, GFCI protection on counter outlets, and often a service upgrade at the panel. In Danvers that upgrade involves the Danvers Electric Division, the town-owned utility, so it is worth calling them early.",
+    "Gas is common here, and moving a range across the room means a new line run by a gas fitter. A range hood that vents outside, rather than recirculating, needs a clear path through the wall or roof that does not cut a joist."
+   ]
+  },
+  {
+   "heading": "Who files for what",
+   "paragraphs": [
+    "New cabinets, counters and flooring alone need no building permit. Removing or moving walls does. Plumbing, gas and new circuits each need their own permit, filed by a Massachusetts-licensed plumber, gas fitter or electrician. The estimate should name which permits the plan triggers. Town contacts are on our [Danvers page](/service-areas/danvers)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen from our files",
+  "text": "Our documented kitchen is in Mansfield, MA, about 40 miles south of Danvers: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows finished materials, not the wall or wiring work behind them."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my kitchen while the work goes on?",
+   "a": "Usually not for long. A temporary setup with the refrigerator and a microwave in another room is the common workaround once demolition starts."
+  },
+  {
+   "q": "Is an island possible in a small postwar kitchen?",
+   "a": "Only with enough clearance on every side. Taking down a wall often makes the space; if not, a peninsula fits where an island will not."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For cabinets and finishes, no. When a bearing wall comes out, an engineer's beam calculation is often required for the permit."
+  }
+ ],
+ "sources": "Decade shares: Census ACS 2020-24 (B25034). Utilities: MassGIS.",
+ "derived": {
+  "34": "15+19"
+ }
+}

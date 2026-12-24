@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "marblehead",
+ "meta": "Decks in Marblehead, MA: footings for 101 frost nights a year, ledgers on old houses, salt-air hardware, wetland review and the building permit.",
+ "answer": "Marblehead decks, new and rebuilt, are part of what Waterfront Construction takes on. A deck here is a frame standing outside through a coastal winter, and three things decide most of the job: what goes into the ground, how the frame hangs on the house, and whether the yard is near a wetland. Framing, materials and railings in general are on the [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Freeze and thaw at the footings",
+   "paragraphs": [
+    "PRISM normals for 1991-2020 give the town center about 101 frost nights in an average winter season, as few as 69 in a mild one and up to 116 in a hard one, plus about 23 days that stay below freezing from dawn to dark. Nights at or below zero are rare, around 1 a year, so the stress here is the cycling: ground that freezes, thaws and refreezes many times in a winter lifts anything set shallow.",
+    "Footings should go past the frost line the inspector specifies, rest on native soil or rock, and take a post base that holds the wood up off the concrete. On a lot where ledge sits close to the surface, ask how the footing will be pinned to the rock if a full-depth hole cannot be dug."
+   ]
+  },
+  {
+   "heading": "Hanging a ledger on an old wall",
+   "paragraphs": [
+    "With the median house built in 1944, the band joist a ledger bolts into may be full-dimension lumber, a later patch, or rotted wood behind old siding. The siding has to come off where the ledger goes, the band has to be checked, and flashing must lap over the top so water cannot collect between the deck and the house.",
+    "Ask for carriage bolts through the band or ledger screws rated for the job, at a stated spacing, never nails, and for the ledger detail drawn on the permit plan. If the band is too far gone, a freestanding deck on its own beam next to the house can avoid the wall altogether."
+   ]
+  },
+  {
+   "heading": "Near the water, and the permit",
+   "paragraphs": [
+    "Any deck fastened to the house is permitted work, and a yard inside the 100-foot wetland buffer may go before the Conservation Commission first, so on a lot near the shore or a marsh ask early which side of that line it sits on. Salt spray also changes the hardware list: hot-dip galvanized or stainless connectors and fasteners outlast plain zinc on the coast. Where to file is on the [Marblehead page](/service-areas/marblehead)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "pool-deck-salem-nh",
+  "heading": "Our closest deck photos",
+  "text": "In Salem, NH, about 26 miles northwest, we framed a deck in treated lumber to surround a pool that sits above grade, laid gray boards edged with a border course, and ran white rails with black spindles, plus steps to the house and down to the lawn. It is an inland yard, so salt-air hardware is not part of what it shows."
+ },
+ "faqs": [
+  {
+   "q": "What footing depth does Marblehead want?",
+   "a": "To the frost depth the Building Inspection Department requires. Confirm the number at the permit stage and have it written on the plan."
+  },
+  {
+   "q": "Can a new deck reuse the old footings?",
+   "a": "Only if they are sound, deep enough and sized for the new load. The estimate should say how that was checked, not assume it."
+  },
+  {
+   "q": "Does a deck in the Old Town district need Commission approval?",
+   "a": "The state act limits district review to changes visible from a public way. If the deck can be seen from the street, ask the Old and Historic Districts Commission before applying for the permit."
+  }
+ ],
+ "sources": "PRISM 1991-2020 normals read through NOAA ACIS; ACS 2020-2024 table B25035; wetlands rule 310 CMR 10.02.",
+ "derived": {}
+}

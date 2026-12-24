@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "londonderry-nh",
+ "meta": "Exterior painting in Londonderry, NH: prep on 1970s and 1980s trim, the EPA lead rule for the 38% of homes built before 1980, and picking paint days.",
+ "answer": "An exterior repaint in Londonderry, NH is won or lost in the prep, and for the 38% of homes that predate 1980 lead can enter the picture too. Waterfront Construction spells out each prep step in the estimate; paint systems and the complete process are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Which houses carry lead risk",
+   "paragraphs": [
+    "Census data shows 38% of Londonderry homes standing before 1980; the federal lead cutoff of 1978 falls just inside that group. With only 3% of houses dating before 1940, the oldest coatings in town sit mainly on 1960s and early 1970s homes, where trim, doors and porch railings may still hold lead under newer layers.",
+    "On a pre-1978 house, the EPA renovation, repair and painting rule kicks in once paid work scrapes or sands more than 20 square feet of exterior paint. Then the job needs plastic sheeting on the ground, no torch stripping, power sanding only with shrouded tools and HEPA collection, and daily pickup of chips. Testing a chip from the oldest trim before bidding answers the question while it is still cheap."
+   ]
+  },
+  {
+   "heading": "What the prep line should say",
+   "paragraphs": [
+    "A paint film is only as sound as the surface under it. The sequence: wash and let it dry, remove anything loose until the edge holds, dull glossy spots, prime raw wood, caulk gaps, and swap out decayed boards. Many 1970s and 1980s houses here carry hardboard lap, plywood panel siding or pine trim, and each has its own failure: hardboard swells along its lower edge and around nails, plywood panels peel apart at the bottom, pine splits on the sunny side.",
+    "The estimate should itemize those steps, the number of coats, the paint line and how many feet of trim replacement are included. A quote that lists only colors and gallons leaves out the part that decides how long the paint lasts."
+   ]
+  },
+  {
+   "heading": "Choosing the days",
+   "paragraphs": [
+    "Every can of acrylic house paint prints a lowest temperature for air and surface, and the evening dip does the damage, since dew lands on a film that has not cured. Given the town's long freezing season, the practical window for outside painting runs from late spring into early fall, starting once morning dew burns off and quitting with enough daylight left for the coat to firm up. Gusty days blow grit into wet paint. If the work turns into replacing siding or trim, the permit office is on our [Londonderry page](/service-areas/londonderry-nh)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Is vinyl siding paintable?",
+   "a": "Yes, using a vinyl-safe paint in a shade within the manufacturer's light reflectance limit. Dark colors can heat panels enough to distort them."
+  },
+  {
+   "q": "Does all the old paint have to come off?",
+   "a": "Only what is loose or failing. Well-bonded paint, once washed and dulled, makes a sound base."
+  },
+  {
+   "q": "How can I find out whether my trim has lead?",
+   "a": "If the house is older than 1978, treat it as possible. A lab analysis of chips or an XRF reading by a certified inspector gives a firm answer."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 table B25034; EPA renovation, repair and painting rule.",
+ "derived": {}
+}

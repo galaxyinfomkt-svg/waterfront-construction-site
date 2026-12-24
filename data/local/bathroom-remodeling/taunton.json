@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "taunton",
+ "meta": "Bathroom remodeling in Taunton, MA: cast-iron and galvanized lines in pre-1960 houses, baths stacked over other units, venting and waterproofing.",
+ "answer": "Waterfront Construction remodels bathrooms in Taunton, about 40 miles southeast of our Northborough base. Nearly half the city's homes predate 1960, so a bath here is often a small room over old pipe, sometimes directly above someone else's ceiling. Fixture choices and our general approach are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Pipe from before 1960",
+   "paragraphs": [
+    "The Census survey puts 46% of Taunton's homes before 1960. Baths of that age commonly drain through cast-iron stacks and branches, with galvanized steel supply lines that narrow inside as they rust. Cast iron can last a long time in the vertical stack and still be cracked or scaled flat at the bottom of a horizontal run. Galvanized supply is worth replacing whenever the walls are open; it is the reason for low pressure at an upstairs shower.",
+    "A camera down the main drain before the price is set shows whether the bath ties into sound pipe. Where the stack is good, the new fixtures connect to it with transition couplings; where a branch is broken, it is replaced back to the stack. Lead bends at the toilet and old lead-and-oakum joints are common at this age and should be on the list of things to look for."
+   ]
+  },
+  {
+   "heading": "Baths stacked over other units",
+   "paragraphs": [
+    "In two- and three-family buildings the baths often sit one above the other on a shared stack. A leak in the upper unit shows up in the ceiling below, sometimes months later. That raises the value of the parts nobody sees: a sloped shower pan or a sheet membrane adhered to the walls and carried up and over the curb, a flood test of the pan before tile, and a toilet flange set on sound subfloor instead of shimmed over rot. Shutting off water may affect every unit on the riser, so the schedule needs warning time for neighbors or tenants.",
+    "Old baths are often vented by a window alone, which nobody opens in January. A fan sized for the room and ducted all the way outside, never into the attic, is what keeps new grout and paint dry."
+   ]
+  },
+  {
+   "heading": "Small rooms and what changes the permit",
+   "paragraphs": [
+    "A five-by-seven bath does not leave much room to move things, which keeps many jobs simple on paper: under state rules retiling or a vanity in place needs no building permit, while a moved drain needs a plumber's permit, a moved wall a building permit, and the finished room an outdoor-vented fan and GFCI on every receptacle. See the [Taunton city page](/service-areas/taunton) for local contacts and nearby towns."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo record",
+  "text": "Our bathroom gallery collects photos from several remodels in Massachusetts towns we have not published: tiled walk-in showers, two neo-angle glass showers, a tub-shower with a hinged glass panel and frameless glass throughout. It shows finished rooms. It does not show old drain lines, a stacked multi-family bath or a Taunton house. See the [project record](/projects/bathroom-remodels)."
+ },
+ "faqs": [
+  {
+   "q": "Do I have to replace the cast-iron stack?",
+   "a": "Not if a camera shows it sound. Replacement is usually reserved for cracked, badly scaled or leaking sections, and the estimate should say which sections and why."
+  },
+  {
+   "q": "Can a curbless shower fit an old floor?",
+   "a": "Sometimes. It needs the floor recessed or built up so the pan slopes to the drain, which in an older house depends on joist size and what lies below."
+  },
+  {
+   "q": "Will the unit below lose water during the work?",
+   "a": "Possibly, if both units share shut-offs. A plumber can often add a valve for each unit first, which makes this and future repairs easier."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 248 CMR; 527 CMR 12.00.",
+ "derived": {}
+}

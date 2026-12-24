@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "danvers",
+ "meta": "Bathroom remodeling in Danvers, MA: small baths in older houses and rentals, drains that may move, fans that vent outdoors, and waterproofing behind tile.",
+ "answer": "In Danvers a bathroom remodel often means making a small room work harder, in an old house or a rental unit, while keeping water where it belongs. Waterfront Construction rebuilds bathrooms across Danvers; tile, fixtures and shower options are compared on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Rentals and older baths",
+   "paragraphs": [
+    "Renters occupy about 31% of Danvers homes, and 11% of the housing sits in buildings with two to four units. A bath in a rental has its own priorities: surfaces that survive tenants, a fan that actually clears steam, and a schedule that keeps the unit out of service as briefly as possible. In a two- or three-family, the drain stack is often shared, so opening a floor can mean working above a neighbor's ceiling.",
+    "Bathrooms in houses built before 1940 tend to be tight, sometimes squeezed under a roof slope or carved out of a bedroom. Cast-iron tubs, plaster on wood lath and drains in lead or cast iron are what to expect behind the old tile. Moving the toilet even a foot depends on which way the floor joists run and where the stack is."
+   ]
+  },
+  {
+   "heading": "Keeping water out of the walls",
+   "paragraphs": [
+    "Tile and grout shed water but do not stop it; moisture soaks through grout lines and reaches whatever sits behind. A lasting shower has a continuous waterproof layer there, a sheet membrane set in thinset or a brushed-on liquid over cement board, or a foam panel system, with every seam taped and every inside corner reinforced. Under the floor tile the pan slopes to the drain and the membrane clamps into the drain body. The estimate should name the system it uses and include a flood test of the pan before tiling.",
+    "The exhaust fan has to push air all the way outside through its own duct and cap. A fan dumping into the attic or blowing at a soffit vent just moves wet air onto the roof sheathing, where mold follows; in older Danvers houses that shortcut is worth looking for during demolition. All receptacles in the bathroom need GFCI protection."
+   ]
+  },
+  {
+   "heading": "When a bath needs paperwork",
+   "paragraphs": [
+    "New tile and fixtures set in their old spots require no building permit. Shifting a toilet, shower or vanity drain does, through a plumbing permit pulled by a plumber licensed in Massachusetts, and taking out or moving a wall calls for a building permit. Ask that the estimate list each permit its plan would trigger. Town information is on our [Danvers page](/service-areas/danvers)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Showers we have tiled",
+  "text": "Photos from several of our bathroom jobs are grouped in one gallery: walk-in showers finished in tile, a pair of neo-angle glass enclosures, a tub-shower behind a hinged glass panel, and frameless glass on each. The galleries do not name the towns, so they show the finish we deliver rather than any house in Danvers."
+ },
+ "faqs": [
+  {
+   "q": "Can my tub become a walk-in shower?",
+   "a": "In most rooms, provided the drain can be relocated and the floor framing leaves depth for slope. Whether a curbless entry works depends on how deep those joists are."
+  },
+  {
+   "q": "How do I keep a rental bath usable during the work?",
+   "a": "Sequence the job so the toilet goes back early, or give the tenant use of another bathroom. Ask the estimate to show which days each fixture is out."
+  },
+  {
+   "q": "Should the old cast-iron tub go?",
+   "a": "Not if it is sound. A heavy tub can be reglazed or kept in place while the walls around it are rebuilt, and new tubs seldom feel the same."
+  }
+ ],
+ "sources": "Renters and two- to four-unit buildings: Census ACS 2020-24 (B25003, B25024).",
+ "derived": {
+  "31": "100-69"
+ }
+}

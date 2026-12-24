@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "taunton",
+ "meta": "Door installation in Taunton, MA: front, rear and hall doors on multi-family houses, sills in hard cold, swing, threshold height and the permit question.",
+ "answer": "Waterfront Construction installs entry, storm and patio doors in Taunton, about 40 miles southeast of our base. A large part of the city lives in buildings with more than one entrance, so a door job here is often a set of openings with different jobs to do. Door types and the installation sequence are on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "One building, several doors",
+   "paragraphs": [
+    "The Census survey counts 3,476 homes in two-unit buildings and 1,706 single-family attached homes, the townhouse and duplex type, in Taunton. On a two-family the front door usually opens to a shared hall, a second door to each unit off that hall, and a rear door to back stairs or a porch. Those openings do not need the same product. The street door takes weather and heavy traffic and wants a steel or fiberglass slab with a sturdy closer; the unit doors inside the hall are about security and keeping smoke out of the shared stair; the rear door often doubles as a second way out and should never be fitted with hardware that needs a key from inside.",
+    "List every opening on the walk-through and decide which are replaced now. Doing the shared front door and both unit doors in one visit keeps the hall trim consistent and saves a second round of patching."
+   ]
+  },
+  {
+   "heading": "The sill, the swing and the cold",
+   "paragraphs": [
+    "NOAA's normals for the city show about 20 days a year when the temperature never climbs above freezing, and on average 2 nights at or below zero. Cold of that kind finds the weak point of an entry, and on most doors it is the bottom. Before the unit goes in, the rough sill gets a formed pan or a flexible membrane turned up at the ends and pitched toward the yard; the threshold beds in a continuous bead of sealant; shims go behind each hinge and the strike plate so the slab closes evenly against its gasket. Weatherstrip set tight on a humid August afternoon can leave daylight showing in February, when the surrounding wood has dried and shrunk.",
+    "Entry steps on an older house may have settled. If the landing has dropped, a new door at the original height leaves a tall step down and invites water in under the sill. Check the landing before ordering, and choose the threshold height and swing together: an outswing door on a small porch can block the stairs, while an inswing unit needs room inside for the slab and the storm door."
+   ]
+  },
+  {
+   "heading": "Permit, lead and paperwork",
+   "paragraphs": [
+    "The city's building official decides whether a straight exterior door swap needs a permit, and on a pre-1978 building the state's lead-safe rules apply only once the painted area disturbed passes their thresholds, which tearing out a full frame can do. Ask both questions before the door is ordered. Contacts and nearby places are on the [Taunton city page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our documented work",
+  "text": "The Lynnfield addition and exterior remodel, about 44 miles north of Taunton, lists door installation along with a new front porch. The photos show the finished exterior and porch; they do not show a door sill being flashed or a multi-family entry."
+ },
+ "faqs": [
+  {
+   "q": "Can the shared hall door have a lock both tenants use?",
+   "a": "Yes. Keyed-alike cylinders or a keypad are common on shared entries. The rear exit door is the one to keep free of any lock that needs a key to open from inside."
+  },
+  {
+   "q": "Is a storm door worth adding in front of a new insulated door?",
+   "a": "On a sunny, exposed face a glass storm can trap heat against the slab; makers often limit which storm doors they allow. On a sheltered, shaded entry it adds wind protection."
+  },
+  {
+   "q": "What if the frame is rotted at the bottom?",
+   "a": "Then a slab-only swap will not hold. A pre-hung unit with a new frame, after the rot in the subfloor or sill below is repaired, is the fix, and the estimate should show the repair as its own line."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); NOAA RCC-ACIS 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

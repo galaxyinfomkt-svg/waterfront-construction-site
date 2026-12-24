@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "salem",
+ "meta": "Home improvement in Salem, MA: a city where half the homes predate 1940, permits filed online with Inspectional Services, historic district review.",
+ "answer": "Waterfront Construction takes siding, window, door, deck, painting, kitchen, bath, addition and remodeling work in Salem, about 40 miles east of our Northborough office. Salem is an Essex County city with a deep stock of old houses, a building department that takes applications online and a Historical Commission that reviews exterior work in its local districts. Estimates are written and itemized, at no charge.",
+ "sections": [
+  {
+   "heading": "A harbor city built mostly before the Depression ended",
+   "paragraphs": [
+    "The Census counts 21,492 homes in Salem, and the typical one was built in 1938. That single year says a lot: 51% of the homes went up before 1940, and by 1960 the share reaches 61%. Construction stayed modest afterward, with the 1980s adding the largest later wave at 10% of today's homes. Opening a wall in a house that old can turn up balloon framing, plaster on wood lath, wiring from several eras and many coats of paint over the original finish, and a careful estimate leaves room to deal with what is found.",
+    "Ownership splits almost exactly in two. Half of Salem's homes are lived in by their owners and the other half are rented, which shapes how a project is scheduled: work in a rented unit has to fit around tenants, and an owner who lives on one floor of a two-family is often both landlord and client. Only 24% of homes are single-family houses; the rest sit in attached rows, two-family houses, three- and four-unit buildings and larger apartment blocks.",
+    "The Census median home value is $542,800. The city center sits about 14 feet above sea level and roughly 2 miles from open coast by the measure in our data, so salt air, wind off the water and low, wet ground near the harbor all come into exterior work."
+   ]
+  },
+  {
+   "heading": "One of the oldest building records in the state",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 4,251 Salem buildings and structures. The earliest dated entry is from 1637, 212 entries are dated before 1800, and 2,197 fall in the 1800s. Federal houses, Greek Revival and Italianate blocks, Queen Anne and Colonial Revival homes are all recorded in the hundreds, so many jobs here start with figuring out what the original builder intended before deciding what to replace.",
+    "Salem also has local historic districts, among them the McIntire, Derby Street, Lafayette Street and Washington Square districts and Salem Common. Inside them, the city says owners need the Salem Historical Commission's approval under the state historic district law before starting exterior alterations, and no work may begin until the certificate is issued. The city page and the Commission's minutes show that paint color is part of that review here. A National Register listing, such as the Chestnut Street or Federal Street districts, is a separate thing and does not by itself require local approval, so check which list a house is on."
+   ]
+  },
+  {
+   "heading": "Permits and inspections in Salem",
+   "paragraphs": [
+    "Building permits come from the City of Salem Inspectional Services, the building department, at 98 Washington Street on the 2nd floor. City pages say building, gas and plumbing permits are all filed online through the city's ViewPoint Cloud portal under Inspectional Services, and Historical Commission applications go through the same online system. Salem adopted the state's stretch energy code in 2011 and the specialized code took effect here on July 1, 2024, which matters for additions and gut renovations.",
+    "The state requires a home-improvement contractor registration for work on owner-occupied homes of one to four units; ours is #196540. Each service page below covers what the permit question means for that job, and the full rules sit on the general service pages, such as [siding](/services/siding) and [home additions](/services/home-additions)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Our nearest documented work",
+  "text": "No Salem job is on our site yet. The nearest case study with photos is a two-story addition and exterior remodel in Lynnfield, about 8 miles west, with new windows, a front porch and white siding. It shows how we document a job, not a Salem house."
+ },
+ "faqs": [
+  {
+   "q": "Is your Salem, NH deck project in this city?",
+   "a": "No. The pool deck on our projects page is in Salem, New Hampshire, a different place about 24 miles northwest of here. Nothing we have published so far was built in Salem, Massachusetts."
+  },
+  {
+   "q": "Which nearby places do you also serve?",
+   "a": "Peabody and Marblehead, each about 2 miles away, Beverly at about 3, Swampscott and Danvers at about 4, Lynn at about 5, and Wenham and Nahant a little farther."
+  },
+  {
+   "q": "How do I find out if my house is in a local historic district?",
+   "a": "Ask the Department of Planning and Community Development, which staffs the Historical Commission, before any exterior work is priced. Being on the state inventory or the National Register is not the same as being in a local district."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024); MHC MACRIS via MassGIS; Mass. DOER code list; City of Salem ISD and Historical Commission pages, search copy read 2026-12-24.",
+ "derived": {}
+}

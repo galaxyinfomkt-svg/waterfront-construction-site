@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "salem",
+ "meta": "Home additions in Salem, MA: tight city lots, the specialized energy code since July 2024, 30 psf flat-roof snow and matching an old house. Free estimate.",
+ "answer": "Adding floor area in Salem starts with the lot and the code: city setbacks on small parcels, the specialized energy code the city adopted, and in a local district a Historical Commission review of the new exterior. Waterfront Construction itemizes design, foundation, framing, envelope, roofing and finish so each stage is visible. How an addition project runs is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room on a city lot",
+   "paragraphs": [
+    "Salem has 5,145 detached homes out of 21,492, and in a city laid out this long ago, the lot is often the first limit. An addition has to meet the zoning setbacks and lot coverage for its district, and a building permit from Inspectional Services. When the house already sits inside a setback, as some older buildings do, expanding it can need relief from the Zoning Board of Appeals, which adds a hearing and time before construction. Ask for a site plan from a surveyor before design starts so the numbers come from the lot, not a guess.",
+    "Since February 2, 2025, Massachusetts allows one accessory dwelling unit of up to 900 square feet, or half the main house if smaller, by right in single-family zones. A detached cottage or an in-law suite over a garage may be the way to add space on a lot where the main house cannot grow. A house on city sewer skips the septic review that an added bedroom triggers elsewhere; confirm how yours is connected."
+   ]
+  },
+  {
+   "heading": "Built to the specialized code",
+   "paragraphs": [
+    "Salem adopted the state's stretch energy code in 2011 and moved to the specialized code on July 1, 2024. For an addition, that affects wall and roof insulation, air sealing and how the new space is heated, and it can push the design toward heat pumps rather than extending an old gas or oil system. Get the energy path decided with the designer before framing is priced, because it changes wall thickness and window specifications.",
+    "The structural code sets the flat-roof snow load at 30 psf here, from a ground snow figure of 50 psf. A low roof built against a taller old wall catches drifting snow, so the rafters or trusses there should be designed for it rather than copied from the main house."
+   ]
+  },
+  {
+   "heading": "Matching what is already there",
+   "paragraphs": [
+    "An addition on a Federal or Greek Revival house looks right when it steps back from the main block, uses the same roof pitch and keeps the clapboard exposure and trim widths. Floor heights between old and new rarely line up; deal with them in the plan instead of with a ramp later. Inside a local historic district the Historical Commission reviews additions visible from a public way, which affects massing and materials. Districts and permit filing are on our [Salem page](/service-areas/salem)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "An addition we documented",
+  "text": "Our addition case study is in Lynnfield, about 8 miles west: a two-story addition framed and sheathed in ZIP System panels, joined to a main house whose second floor got new wrap and windows. It shows framing and tie-in, not a Salem zoning case."
+ },
+ "faqs": [
+  {
+   "q": "Do I need an architect for an addition in Salem?",
+   "a": "Construction drawings are needed for the building permit, and an engineer for structure if the design calls for it. A small addition may be drawn by a designer; ask what Inspectional Services requires."
+  },
+  {
+   "q": "Can I add a second story instead of building out?",
+   "a": "Sometimes, if the foundation and lower walls can carry it. An engineer should check them first, and height limits still apply."
+  },
+  {
+   "q": "Does an ADU in Salem need a special permit?",
+   "a": "Under the 2025 state rule, one ADU up to 900 square feet is allowed by right in single-family zones, but it still needs a building permit and must meet dimensional rules."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); Mass. DOER code list; 780 CMR 10th ed. Table 301.2(2); Salem ISD and Historical Commission pages, search copy 2026-12-24.",
+ "derived": {}
+}

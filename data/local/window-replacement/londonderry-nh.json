@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "londonderry-nh",
+ "meta": "Window replacement in Londonderry, NH: glass chosen for a town where oil and propane heat 69% of homes, insert or full-frame, and the EPA lead rule.",
+ "answer": "Oil or propane heats about seven of every ten Londonderry, NH homes, so a replacement window there is partly a decision about gallons burned each winter. Waterfront Construction writes up every opening by room, size, operation and glass before quoting; the difference between window styles and frame materials is laid out on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "What an oil tank pays for",
+   "paragraphs": [
+    "Among 9,879 occupied homes counted by the Census, 4,419 heat with fuel oil and 2,360 with bottled gas, which is mostly propane. That is 45% and 24%, together 69%. Another 1,637 homes, or 17%, are on a gas main, and electric heat covers 10%. Heating oil and propane prices jump from one season to the next, so heat lost through glass is felt directly, and a tighter unit can earn its extra cost back sooner here than in a town piped for gas.",
+    "Double panes with a low-emissivity coat and argon between them are the starting point. A third pane is worth pricing for bedrooms that face north or east and for rooms above a cold garage. Coatings can be tuned by elevation: one that rejects more sun for a west room that overheats, one that admits more for a south room that is cold in winter. Have the quote list U-factor and solar heat gain coefficient for each opening."
+   ]
+  },
+  {
+   "heading": "Insert unit or new frame",
+   "paragraphs": [
+    "With an insert, the new unit fits inside the old frame and the interior trim stays put. That only works when the old frame is square, solid and dry. Original windows on Londonderry's many 1970s and 1980s houses may be aluminum-clad wood, early vinyl, or wood with sills that have soaked up rain for forty years, and an insert set on rotten wood keeps the rot.",
+    "Full-frame replacement strips the opening to the studs. Trim and labor go up, but the framing is exposed, a decayed sill can be replaced, the gap can be filled with low-expansion foam, and flashing tape can be woven into the wall's weather barrier. Taking the stop off one suspect window before the order tells you which method the house needs. Ask the estimate to price rotten-sill repair in advance."
+   ]
+  },
+  {
+   "heading": "Painted sash and the EPA rule",
+   "paragraphs": [
+    "In any Londonderry house built before 1978, the federal EPA renovation, repair and painting rule treats every window replacement as covered work, whatever the size, because removing sash, stops and casing breaks up old paint. Ask how dust will be contained at each opening and how the room will be cleaned. A larger opening or a new window is a question for the town before ordering; see our [Londonderry page](/service-areas/londonderry-nh) for the office."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in one of our jobs",
+  "text": "In Lynnfield, MA, about 28 miles southeast, our project includes black windows in a two-story addition, three of them with arched heads, plus upstairs windows in the original house fitted after its walls were wrapped. That is new construction work on open walls. Inserts in old frames, and Londonderry houses, are not part of the record."
+ },
+ "faqs": [
+  {
+   "q": "Must all the windows be replaced together?",
+   "a": "No. Do the leaking or rotting ones first and phase the rest, keeping the model and color on file so later units match."
+  },
+  {
+   "q": "Does triple-pane glass pay off with oil heat?",
+   "a": "On the coldest sides of the house it can. Price both glass options for those particular windows and compare their U-factors."
+  },
+  {
+   "q": "Will new windows stop condensation?",
+   "a": "They cut it on the glass, but heavy fogging can also point to indoor humidity that a vent fan or dehumidifier should handle."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 table B25040; EPA renovation, repair and painting rule.",
+ "derived": {
+  "69": "45+24"
+ }
+}

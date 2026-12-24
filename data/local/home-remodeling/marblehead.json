@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "marblehead",
+ "meta": "Home remodeling in Marblehead, MA: moving walls in old frames, three- and four-unit buildings, damp basements and the permits a new layout needs.",
+ "answer": "Waterfront Construction reworks layouts across several rooms or a whole floor in Marblehead, from opening the floor plan of an old single-family to reworking units in a small apartment building. Layout changes here run into old framing and, where several households share a building, into the separations between them. The full scope of a remodel is on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Small apartment buildings",
+   "paragraphs": [
+    "Beyond the detached houses, 711 Marblehead homes sit in buildings holding three or four households and another 577 in larger ones of five or more, by the Census count; altogether 13% of the town's housing sits in two- to four-family buildings. Those buildings are where remodeling gets complicated.",
+    "When units are stacked or side by side, the walls and floors between households act as fire separations. A remodel that opens one should close it with a fire-rated wall or ceiling assembly that matches what was there, rather than plain drywall, and the work has to be planned around the people living above, below and next door: water shutoffs announced in advance, quiet hours agreed, and a clear path for debris that keeps shared halls usable."
+   ]
+  },
+  {
+   "heading": "Moving walls in an old frame",
+   "paragraphs": [
+    "In older houses an interior wall may carry the floor above even when it looks like a simple partition, because joists lap or splice over it. Before a wall is erased from a plan, ask that the joist direction and the bearing below it be checked from the basement and through an opened ceiling, and that the beam size be worked out before demolition, not during it.",
+    "Some pre-war houses are balloon-framed, with studs that run from the sill to the roof. Opening those walls exposes a clear path for fire from cellar to attic, and fire blocking at each floor line should be part of the scope wherever the walls are opened."
+   ]
+  },
+  {
+   "heading": "Basements and permits",
+   "paragraphs": [
+    "Layout and wall changes need a building permit, and a bedroom added below grade needs an egress window or door meeting IRC R310. In a coastal town, look at the basement through a wet season before finishing it: white mineral deposits, tide lines on the foundation and rusted nail heads in old framing all show where water has been. The town's building office is listed on the [Marblehead page](/service-areas/marblehead)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can we live in the house during a whole-house remodel?",
+   "a": "Often, if the work is phased so one bath and the kitchen or a temporary one stay usable, with dust walls and negative air between the work and the living space."
+  },
+  {
+   "q": "Is a three-family harder to remodel than a single?",
+   "a": "In two ways: the separations between units have to be kept or restored, and access, water and power shutoffs have to be coordinated with every household."
+  },
+  {
+   "q": "What makes a wall load-bearing?",
+   "a": "Check the joists above it and what sits under it in the basement. If joists stop on it or overlap above it, or a post or beam stands below, treat it as bearing until an engineer or builder says otherwise."
+  }
+ ],
+ "sources": "ACS 2020-2024 table B25024; 780 CMR, IRC section R310 on escape openings.",
+ "derived": {}
+}

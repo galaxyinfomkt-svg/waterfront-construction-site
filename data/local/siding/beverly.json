@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "beverly",
+ "meta": "Siding in Beverly, MA: 3,272 homes in two- to four-unit buildings, a 119 mph design wind, salt air near the shore, and what hides under old cladding.",
+ "answer": "Waterfront Construction re-sides homes in Beverly, a city whose center lies about two miles from salt water and 29 feet above sea level. Materials and the steps of a re-side in general are on our [siding service page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Tall frames with more than one household inside",
+   "paragraphs": [
+    "Census figures put 1,070 Beverly homes in two-unit buildings and 2,202 more in buildings of three or four units, so 3,272 homes share a frame with at least one neighbor. Many of those are tall wood buildings where the upper courses can only be reached from staging, and the scope should say how the high walls will be worked: pump jacks, pipe scaffold or a lift, and where it stands on a narrow lot.",
+    "Ownership changes the decision. When the units are condominiums, the exterior is usually common property and the association votes, so one owner re-siding a single face of the building rarely works. A scope written wall by wall, trim and corners included, lets a board compare bids line for line.",
+    "On material: fiber cement holds paint well and stands up to impact, but every butt joint needs flashing behind it and the bottom edge has to stay clear of roofs and grade. Vinyl is lighter to lift up three stories and needs no paint, yet it must hang loose on its nails to move with temperature. Cedar shingles suit many older facades and take a stain, provided they dry from behind."
+   ]
+  },
+  {
+   "heading": "What 119 miles an hour means at the nail line",
+   "paragraphs": [
+    "The state building code, 780 CMR, assigns Beverly a design wind speed of 119 mph. Siding products publish a wind rating that only holds if the installer follows the fastening schedule printed with it: nail type, length, spacing and how far into the framing it reaches. The estimate should name the product and say it will be fastened to that schedule. Corners, gable ends and the courses just under the eaves see the strongest suction, and those are where loose panels show up first after a storm.",
+    "Salt air shortens the life of plain steel. Ask for stainless or hot-dipped galvanized fasteners rated for coastal exposure, and the same for flashing and trim nails, so rust streaks do not run down a painted wall a few years later."
+   ]
+  },
+  {
+   "heading": "Stripping back to the sheathing",
+   "paragraphs": [
+    "An old Beverly house can carry two or three skins: original clapboard under asbestos-cement shingles under vinyl. Each layer that comes off reveals something, most often soft sheathing under window sills, rotted corner boards and a sill plate that has been wet for decades. Ask for a unit line in the estimate for replacing sheathing and trim boards, so repairs found mid-job are counted the way the contract already describes.",
+    "Once the wall is bare, a new water-resistive barrier goes on with taped seams and flashing at every opening. On a wall that takes wind-driven rain off the water, a drainage gap behind wood or fiber cement lets it dry between storms. In Massachusetts a re-side needs a building permit, and on a pre-1978 house stripping more than 20 square feet of painted siding brings in the state lead-safe work rules. The [Beverly city page](/service-areas/beverly) covers who issues that permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding on a nearby job",
+  "text": "Our closest siding work with photos is in Lynnfield, about 9 miles west of Beverly: a two-story addition sheathed in ZIP System panels and finished in white siding, with the main house's second floor wrapped and re-clad. It shows a re-side tied into new framing. It does not show a multi-family building or a wall facing the open water."
+ },
+ "faqs": [
+  {
+   "q": "Can I re-side only my half of a two-family?",
+   "a": "Sometimes, if you own the building outright. In a condo the exterior is usually common property, so the association decides and both halves are typically done together."
+  },
+  {
+   "q": "Is vinyl a poor choice close to the water?",
+   "a": "Not by itself. What fails near the shore is fastening: panels nailed too tight or below the rated schedule, and fasteners that rust. Ask which wind rating the product carries."
+  },
+  {
+   "q": "Will you cover the old siding or remove it?",
+   "a": "The estimate should say. Removal costs more but is the only way to see and fix the sheathing and flashing behind it."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25024); 780 CMR 10th ed. Table 301.2(2); USGS elevation; 454 CMR 22.00.",
+ "derived": {
+  "3272": "1070+2202"
+ }
+}

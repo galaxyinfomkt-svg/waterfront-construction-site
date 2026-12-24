@@ -1,0 +1,44 @@
+{
+ "service": "home-remodeling",
+ "town": "bridgewater",
+ "meta": "Home remodeling in Bridgewater, MA: units in condo and apartment buildings, opening walls in raised ranches and colonials, finished basements, permits.",
+ "answer": "In Bridgewater, 1,672 homes sit in buildings of five or more units, so a remodel here often happens inside a condominium, with an association between the owner and the walls. Waterfront Construction takes on layout changes in houses and units in town; the planning steps are on our [remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Remodeling a unit in a larger building",
+   "paragraphs": [
+    "Besides those 1,672 homes, the Census counts 301 more in buildings of three or four units. In a condominium, the owner generally controls the space inside the unit while the association holds the structure, the exterior, the shared pipes and often the floor and ceiling assemblies between units. Read the master deed and the house rules before any drawing is made, and send the plan to the board for a written yes.",
+    "Several items in a unit remodel go beyond the unit. Hard flooring over a neighbor's ceiling may need sound underlayment under the association rules. A wall between two units is often a fire-rated assembly and cannot be opened. Shutting off water to a riser affects other households and has to be scheduled with management. Work hours, elevator use and debris removal are usually set by the building, and the board may require proof of the contractor's coverage before work starts."
+   ]
+  },
+  {
+   "heading": "Opening walls in a raised ranch or a colonial",
+   "paragraphs": [
+    "Many houses of the 1970s and 1980s were built as raised ranches or center-hall colonials. In both, owners often want the kitchen opened to the living and dining rooms. Start by finding which walls carry load. In a raised ranch, the wall running the length of the upper floor typically holds the ceiling joists and sometimes the roof, and it usually stacks over a beam on the lower level. Taking it out means a new beam, posts carried to a footing, and a building permit with a drawing of the load path.",
+    "Even a partition wall can hold ductwork, a plumbing vent or a circuit that feeds half the floor. Ask that the plan show where those are rerouted, and who files the plumbing, gas or electrical permits each change needs."
+   ]
+  },
+  {
+   "heading": "Basements and the permit",
+   "paragraphs": [
+    "A finished basement can add a family room, an office or a bedroom. A bedroom down there needs a code-sized emergency escape opening, often a bigger window cut through the foundation with an egress well dug outside it. Before framing, check the slab and walls for moisture; insulation against the foundation and a dimpled or foam layer keep the new walls dry. Permit filing details for the town are on our [Bridgewater page](/service-areas/bridgewater)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does my condo association have to approve a remodel?",
+   "a": "Usually, for anything beyond paint and finishes. The master deed and bylaws say which parts belong to the unit and which to the association."
+  },
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Check what sits above it and below it: joists resting on it, or a beam or wall under it in the basement. An engineer or the building official can confirm."
+  },
+  {
+   "q": "Can I add a bedroom in the basement?",
+   "a": "Yes, with an escape opening that meets the code, proper ceiling height, and a building permit. On septic, a new bedroom also brings Board of Health review."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); egress: IRC R310; Town of Bridgewater Building Department page, checked 2026-12-24."
+}

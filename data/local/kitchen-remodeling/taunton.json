@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "taunton",
+ "meta": "Kitchen remodeling in Taunton, MA: 1970s-1990s kitchens due for change, rooms above other units, gas lines, trades and permits. Free written estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Taunton, about 40 miles southeast of Northborough and 11 miles from our documented Mansfield kitchen. Planning starts with the layout, then which trades and permits that layout calls for, and only then with cabinets and stone. Our full kitchen process is on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Kitchens from three late decades",
+   "paragraphs": [
+    "Census figures date 11% of Taunton's homes to the 1970s, 16% to the 1980s and 12% to the 1990s. Kitchens put in during those years are now thirty to fifty years old. Typical of the period: particleboard cabinet boxes swelling at the sink base, a soffit boxed over the upper cabinets that may hide ductwork or nothing at all, two-prong or ungrounded circuits added to over time, and a vinyl floor that may have a second floor underneath. None of that is visible from the room, so a few test openings before the price is fixed save a change order later.",
+    "In houses that old, the layout question is usually whether the room can open to the dining area. A wall between them may carry the floor joists above, a plumbing stack or a duct run. A builder can tell from the basement which way the joists run and whether a beam is needed, and the beam size then sets the cost of the open plan more than any finish does."
+   ]
+  },
+  {
+   "heading": "Gas, power and who signs the permits",
+   "paragraphs": [
+    "Half of the city's occupied homes heat with utility gas, and a gas range may run off the same service. Moving a range across the room means a new gas line, run and pressure-tested before the wall closes. A new sink location means a new drain and a vent for the trap, and a modern kitchen wants several new small-appliance circuits that an old panel may not have room for.",
+    "Under state rules cabinets, counters and flooring need no building permit while moving a wall does, and gas, plumbing and new circuits each go under a permit pulled by the licensed trade doing them. The estimate should list each trade, who holds each permit, and the inspections that have to pass before the walls close."
+   ]
+  },
+  {
+   "heading": "A kitchen in one unit of a two-family",
+   "paragraphs": [
+    "Where the kitchen sits above another unit, the plan has to account for the people below: water shut-offs that may feed both floors, noise during demolition and a floor that may need leveling before new cabinets go in. Agree on working hours in writing. For nearby towns and city notes, see the [Taunton city page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our Mansfield kitchen",
+  "text": "About 11 miles northwest of Taunton, our documented kitchen in Mansfield shows the finished room: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the result, not the walls opened or the trades at work, and the house is not in Taunton. See the [project record](/projects/kitchen-remodel-mansfield-ma)."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep my cabinets and change only the counters?",
+   "a": "If the boxes are solid and level, yes. Swollen particleboard at the sink or a sagging run of base cabinets will not support stone well, and replacing them later means removing the new top."
+  },
+  {
+   "q": "Is switching from gas to an electric induction range a big job?",
+   "a": "It means capping the gas line and adding a dedicated high-amperage circuit. Whether the panel has room for it is the question to answer first."
+  },
+  {
+   "q": "Can we keep cooking during the remodel?",
+   "a": "Not in the room itself once demolition starts. A temporary setup elsewhere, with the old refrigerator, a microwave and a utility sink if one exists, is worth planning before the start date."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 780 CMR; Waterfront Construction project records.",
+ "derived": {}
+}

@@ -1,0 +1,46 @@
+{
+ "service": "home-remodeling",
+ "town": "beverly",
+ "meta": "Home remodeling in Beverly, MA: 4,815 homes in buildings of five or more units, removing walls safely, oil-heated basements, egress and permits.",
+ "answer": "Beverly remodels that change how a home is laid out, such as walls moved or removed, a floor plan reworked, or a basement turned into living space, are work Waterfront Construction handles. Here that often happens inside a condo or apartment building, or in a basement shared with an oil tank and burner. The steps of a remodel in general are laid out on the [remodeling service page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Inside a condo or apartment building",
+   "paragraphs": [
+    "Census tables place 4,815 Beverly homes in structures holding five units or more, more than a quarter of the city's housing. Remodeling one of them starts with the master deed and the association's rules, not with a sketch. Structure, exterior walls, the space between floors and the shared pipes usually belong to the association, and the owner controls only the interior finish. Expect rules on working hours, parking, elevator pads and the paperwork the board wants on file before a crew walks in.",
+    "Floors are a frequent sticking point. Replacing carpet with tile or wood in an upstairs unit can carry footsteps into the unit below, and many associations require a sound-rated underlayment. Ask the board for its written requirement before choosing flooring."
+   ]
+  },
+  {
+   "heading": "When a wall comes out",
+   "paragraphs": [
+    "Ask what a wall carries before asking what it costs to remove. One that crosses the joists near midspan usually supports the floor above, and in an old house even a thin-looking divider can have taken on weight as framing settled. Taking out a structural wall means shoring the ceiling first, a header or flush beam engineered for the opening, and posts that pass the load down floor by floor to a proper footing.",
+    "Cutting into painted plaster in a pre-1978 house counts as disturbing paint, and past the state's area limits the job follows lead-safe practice. Wiring, ducts and pipes found inside are rerouted by the relevant trades, each under its own permit."
+   ]
+  },
+  {
+   "heading": "Basements that share space with the heating plant",
+   "paragraphs": [
+    "Fuel oil heats 4,284 Beverly homes, about a quarter of the occupied total, and in most of those the tank and the burner sit in the basement. A basement plan has to leave the clearances the fire and fuel codes require around both, keep a path for the oil delivery fill and vent, and decide early whether the tank stays, moves or goes with a heating conversion.",
+    "Moisture comes next: a basement that is damp in March needs drainage or sealing before any finished wall goes up. Massachusetts requires a building permit for the layout work and separate trade permits for any new piping or wiring, and a bedroom created below grade must have an escape window or door meeting IRC R310. The [Beverly city page](/service-areas/beverly) explains how permits are filed in the city."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need the condo board's approval to remodel my unit?",
+   "a": "Usually, for anything beyond paint and finishes. Read the master deed and rules, then submit the plan in writing before ordering materials."
+  },
+  {
+   "q": "Which of my walls hold the house up?",
+   "a": "Joist direction in the basement and attic gives the first clue. Before any demolition, have someone qualified open a small hole and confirm."
+  },
+  {
+   "q": "Can I finish a basement that has an oil tank?",
+   "a": "Yes, with the required clearances around the tank and burner and access kept for delivery and service."
+  }
+ ],
+ "sources": "ACS tables B25024 and B25040; IRC R310.",
+ "derived": {}
+}

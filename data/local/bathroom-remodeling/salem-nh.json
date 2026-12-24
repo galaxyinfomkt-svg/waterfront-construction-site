@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "salem-nh",
+ "meta": "Bathroom remodeling in Salem, NH: compact 1960s and 1970s baths, waterproofing behind tile, venting outdoors, and working around tenants in 24% of homes.",
+ "answer": "A Salem, NH bathroom from the 1960s or 1970s tends to be one compact room with a tub alcove, a vanity and little floor to spare. Waterfront Construction plans the drain, the vent and the waterproofing before anyone chooses tile; shower and tub options are on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "The original tub alcove",
+   "paragraphs": [
+    "Baths of that period were tiled over a mortar bed or over moisture-resistant drywall, the paper-faced green board that breaks down once water gets past the grout. Removing a tub surround frequently exposes soft studs at the valve wall and a stained subfloor in front of the tub.",
+    "Ask for a written allowance for subfloor and stud repair, priced by the sheet or the linear foot, and for photos of the opened wall before it is closed again. A cast-iron tub that is still sound can sometimes stay, which saves demolition but limits how the new wall waterproofing ties into its flange."
+   ]
+  },
+  {
+   "heading": "Water stays behind the tile",
+   "paragraphs": [
+    "Tile and grout shed most water but not all of it. The real seal is underneath: a sheet membrane adhered to cement board or a liquid coating rolled over it, lapped onto the tub flange or carried into a pre-sloped shower pan. Ask for the new pan to be flood-tested before tile goes down. A curbless shower can fit a small bath, but it generally means recessing the floor framing or raising the rest of the room, which is structural work.",
+    "The exhaust fan needs a duct that ends outside, not in the attic, where its warm, wet air would condense on cold roof framing all winter. Ask for GFCI protection on every receptacle in the room."
+   ]
+  },
+  {
+   "heading": "Tenants and the one-bath house",
+   "paragraphs": [
+    "Renters occupy 24% of Salem's homes. A landlord remodeling a unit's only bathroom has to plan for the tenant: a working toilet each night, or other arrangements agreed in writing. An owner with one bath faces the same puzzle, so ask the estimate to show which days the toilet will be out of service. Moving a drain or toilet involves a plumbing permit; Inspectional Services' contact is on our [Salem page](/service-areas/salem-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathroom work in our photos",
+  "text": "Our bathroom photos come from several remodels in Massachusetts towns we have not published: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower with a hinged glass panel, and frameless glass throughout. They show finished rooms, not membranes or drains, and none is in Salem."
+ },
+ "faqs": [
+  {
+   "q": "Can a tub become a walk-in shower in the same alcove?",
+   "a": "Usually. The drain moves to suit the new pan and the valve height changes. Check the floor framing under the new drain spot first."
+  },
+  {
+   "q": "What is a neo-angle shower?",
+   "a": "A corner enclosure with angled glass across the front. It suits a room where a square shower would block the door swing."
+  },
+  {
+   "q": "Does my bath fan really need to vent outside?",
+   "a": "Yes. A duct that stops in the attic puts moist air onto cold roof sheathing, where it can grow mold and rot."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (B25003); Salem Inspectional Services directory, search-engine copy read 2026-12-24.",
+ "derived": {}
+}

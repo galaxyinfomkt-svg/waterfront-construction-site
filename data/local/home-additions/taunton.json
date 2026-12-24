@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "taunton",
+ "meta": "Home additions in Taunton, MA: zoning on 11,281 detached lots, sewer or septic, the accessory dwelling rule, and tying new framing to an old house.",
+ "answer": "Waterfront Construction plans and builds additions in Taunton, the Bristol County city about 40 miles from our Northborough office. New floor area has to clear zoning and wastewater questions before it is drawn, and then has to match a house that may be a century old. Design and construction steps are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Which lots have room to grow",
+   "paragraphs": [
+    "Of the city's 25,188 homes, 11,281 are detached single-family houses, the building type most likely to have the yard an addition needs. The other half of the stock, in attached, multi-unit and mobile homes, rarely has the setback room or the ownership structure for one. On a detached lot the first check is the zoning district: front, side and rear setbacks, maximum lot coverage and building height. A survey or the mortgage plot plan shows how much of the yard is buildable before anyone sketches.",
+    "The survey's median home value is $422,800. An addition costs real money against that figure, so it helps to know early whether the plan fits by right or would need relief from the Zoning Board of Appeals, which adds a hearing and time to the schedule."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and the accessory unit",
+   "paragraphs": [
+    "Check first whether the lot drains to municipal sewer or to a private septic system. A septic system is sized by bedroom count, so on septic the plan should reach the Board of Health early. A deed, a past septic inspection or a call to the city answers which case applies.",
+    "A change in state law that took effect February 2, 2025 lets a single-family lot carry one accessory apartment without a special permit, capped at 900 square feet or half the floor area of the main house, whichever is less. The apartment still sits under the same setback lines, building code and septic or sewer review as any other addition, so it is planned the same way, only with a kitchen and its own entry added to the drawing."
+   ]
+  },
+  {
+   "heading": "New framing against an old frame",
+   "paragraphs": [
+    "Tying a new addition to an older house means meeting floor heights that are rarely level, walls that are out of plumb and a foundation that may be fieldstone or block. The new foundation needs its own footings below frost depth, and where it meets the old one the joint has to be detailed so the two can move a little without cracking the finish. Rooflines are easiest when the new ridge sits lower than the old one, and siding and trim that copy the existing profile keep the addition from looking stuck on. Local contacts are on the [Taunton city page](/service-areas/taunton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition we documented",
+  "text": "Our front porch addition in Needham, about 27 miles north of Taunton, shows excavation along the house, a new concrete foundation, and framing for the porch posts and roof, with Tyvek house wrap on the wall behind. It is a porch on a two-story colonial, not a heated room, and the house is not in Taunton. See the [project record](/projects/home-addition-needham-ma)."
+ },
+ "faqs": [
+  {
+   "q": "Can I add onto a two-family house?",
+   "a": "Sometimes. Zoning for multi-family buildings may limit expansion more than for single-family homes; the city's building and zoning staff can say what the district allows."
+  },
+  {
+   "q": "Do I need an architect?",
+   "a": "For a structural addition, the permit needs stamped or code-compliant drawings. A small addition can often be drawn by a designer; larger or complex ones usually need an architect or engineer."
+  },
+  {
+   "q": "Is an accessory unit allowed if I live off-site?",
+   "a": "The state rule allows the unit by right in single-family zones; whether the city adds owner-occupancy or rental limits should be checked with the building department."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25035); 310 CMR 15.000; state ADU law (2025).",
+ "derived": {}
+}

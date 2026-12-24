@@ -1,0 +1,59 @@
+{
+ "service": "_hub",
+ "town": "bridgewater",
+ "meta": "Home improvement in Bridgewater, MA: housing by decade, the historic district around the center, online permits at 66 Central Square, nearby work.",
+ "answer": "Waterfront Construction takes home projects in Bridgewater, a Plymouth County community 41 miles southeast of our Northborough base at 44 Bearfoot Road. Ten kinds of work are on offer, outside and inside the house, and every estimate is written and itemized at no charge. We have not yet published a job located in Bridgewater itself.",
+ "sections": [
+  {
+   "heading": "Three building waves and an old core",
+   "paragraphs": [
+    "The Census Bureau's 2020-2024 survey counts 9,429 homes here, and the median one dates from 1984. Construction did not arrive evenly. The 1970s left 18% of today's stock, the 1980s 14% and the 1990s 17%, so roughly half the houses in town went up across those three decades. The 2000s added 9%, the 2010s 10%, and 6% is newer than 2020. At the other end, 12% predates 1940, while the war years and the two postwar decades together contribute only 15%.",
+    "Read as a maintenance calendar, that spread matters. A 1970s raised ranch, a 1980s colonial and a 1990s garage-under hip-roof house each reach the end of original windows, cladding and kitchens at different moments, and the materials behind the finishes differ too. A house built before 1978 also brings the state lead-safe rules into any job that disturbs paint, and 45% of the local stock is older than 1980."
+   ]
+  },
+  {
+   "heading": "Who lives in what",
+   "paragraphs": [
+    "Owners occupy 76% of the homes. Single-family detached buildings account for 5,990 of them, and another 711 are attached single-family units such as townhouses. Apartment and condominium buildings of five or more units hold 1,672 homes, two-family buildings 526, three- and four-unit buildings 301, and 202 are mobile homes. Those last groups change who signs a contract: a condominium board, a landlord, or a park manager may have to approve exterior work before a permit application goes in.",
+    "The survey puts the median home value at $533,100. Heating is split almost evenly between natural gas, at 39% of occupied homes, and fuel oil at 37%; electric heat covers 15% and propane 6%. Fuel shapes several decisions on our service pages, from the glass in a new window to the circuits behind a new range."
+   ]
+  },
+  {
+   "heading": "The historic center and the permit office",
+   "paragraphs": [
+    "The Massachusetts Historical Commission inventory lists 325 Bridgewater buildings, the oldest dated 1700, with 253 of them from the 1800s. The state records one local historic district, Bridgewater Center, and a National Register district at the Bridgewater Iron Works. Inside the local district, a six-member Historic District Committee issues certificates of appropriateness for exterior architectural changes, signs, and the demolition of a building or part of one. Its town page sets no paint color rule; it links a list of recommended historic colors as guidance.",
+    "Building permits come from the Town of Bridgewater Building Department in the Municipal Office Building, 66 Central Square, Bridgewater, MA 02324, phone 508-697-0904. The department reviews every application through an online system, and its page says contractors and homeowners must file there; a paper application is still taken, at an added administrative fee. The same page carries a demolition delay form, so ask the office about it before taking down an old barn, porch or wing. Plumbing, gas and electrical permits are pulled by the licensed trade doing that work."
+   ]
+  },
+  {
+   "heading": "One page per kind of job",
+   "paragraphs": [
+    "Each Bridgewater service page starts from the local fact that changes that trade. [Siding](/services/siding/bridgewater) looks at the cladding the 1970s and 1980s houses were built with. [Window replacement](/services/window-replacement/bridgewater) weighs glass against the oil and gas split. [Doors](/services/door-installation/bridgewater) deal with sills through hard freezes and attached units. [Decks](/services/decks/bridgewater) start from the frost count and the mobile-home lots. [Exterior painting](/services/exterior-painting/bridgewater) covers the Italianate and Greek Revival houses on the state list.",
+    "Inside, [kitchens](/services/kitchen-remodeling/bridgewater) look at electrical capacity, [bathrooms](/services/bathroom-remodeling/bridgewater) at the molded tubs and fans of the building boom, [additions](/services/home-additions/bridgewater) at the smaller postwar houses, [remodeling](/services/home-remodeling/bridgewater) at units in larger buildings, and [interior painting](/services/interior-painting/bridgewater) at the lead line room by room."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our nearest documented work",
+  "text": "No Bridgewater project appears on our site yet. The closest case study with photos is a kitchen in Mansfield, about 13 miles west, photographed after completion with shaker-style cabinets and a stone-topped island. It documents the finished room only, not the permits or what was behind the walls."
+ },
+ "faqs": [
+  {
+   "q": "How far is Bridgewater from your office?",
+   "a": "About 41 miles in a straight line, southeast of Northborough, measured town center to town center."
+  },
+  {
+   "q": "Which nearby places do you also serve?",
+   "a": "Raynham, about 6 miles southwest, and Brockton, about 7 miles north, are closest. Abington and Easton are about 8 miles away, Taunton 9, Rockland and Avon 10, and Norton 11."
+  },
+  {
+   "q": "Can I file a Bridgewater building permit on paper?",
+   "a": "The department accepts paper for an added administrative fee, but its page asks applicants to use the online system."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003, B25024, B25040); MHC MACRIS via MassGIS; Town of Bridgewater Building Department and Historic District Committee pages, checked 2026-12-24.",
+ "derived": {
+  "15": "3+6+6"
+ }
+}

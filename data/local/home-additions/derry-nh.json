@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "derry-nh",
+ "meta": "Home additions in Derry, NH: 7,719 detached houses, a $432,000 median value, and a Fire Prevention plan review when the addition adds a bedroom.",
+ "answer": "An addition in Derry, NH that adds a bedroom goes through two reviews: the town's building permit and a separate plan review by the Derry Fire Prevention Bureau. Waterfront Construction sets up both, along with the septic and zoning checks, before the design is final. How an addition is sequenced from footing to finish is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Two applications for a bedroom",
+   "paragraphs": [
+    "Derry's Code Enforcement pages say that new houses and residential additions containing added sleeping rooms must be filed with Code Enforcement and, separately, with the Fire Prevention Bureau for plan review. A family room, a mudroom or a larger kitchen does not trigger that second review; a bedroom, a bedroom suite or an in-law space with a sleeping room does. Plan sets should therefore show smoke and carbon monoxide alarm locations, the egress window in each new bedroom, and how the alarms interconnect with the existing house.",
+    "Getting both reviews started at once saves calendar time. Inspections are booked by phone, and the town advises calling ahead because open dates can be a few days out."
+   ]
+  },
+  {
+   "heading": "Septic, setbacks and the lot",
+   "paragraphs": [
+    "Derry has 7,719 detached houses, and the first question for any of them is whether the lot drains to town sewer or to a private septic system; we have no count of which is which. On septic, the system is sized by bedroom count, and New Hampshire's Department of Environmental Services reviews changes that would increase the load. Before an extra bedroom is drawn, find the original septic approval, check its design capacity, and locate the tank and leach field so the new foundation does not land on them.",
+    "Zoning setbacks from the side and rear lines decide where the addition can go at all. A certified plot plan, or at least the recorded plan from the original subdivision, should be in hand before the footprint is set. Ask the town whether a variance would be needed, since that adds a hearing."
+   ]
+  },
+  {
+   "heading": "Matching a 1980s house",
+   "paragraphs": [
+    "With a Census median value of $432,000, an addition that looks bolted on can cost more at resale than it saved in construction. The usual mismatches are roof pitch, eave overhang and siding exposure, plus a floor that ends up a step above or below the old one because the new framing is deeper. Measure the existing floor height and wall thickness early; matching them is cheap on paper and expensive after the foundation is poured. Town contacts are on our [Derry, NH page](/service-areas/derry-nh)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition we filmed while framing",
+  "text": "In Lynnfield, MA, we recorded a home addition during a winter frame-up: new walls sheathed in green ZIP System panels above the gray-sided first floor, with roof framing and red roof sheathing going on. The videos show the structure, not a finished interior, a septic review or a Derry lot."
+ },
+ "faqs": [
+  {
+   "q": "Does every addition in Derry need a fire plan review?",
+   "a": "The town requires the separate Fire Prevention Bureau review for additions that add sleeping rooms. Other additions go through Code Enforcement."
+  },
+  {
+   "q": "Can my septic handle another bedroom?",
+   "a": "That depends on the design capacity in the original approval. Check it, and the state review requirement, before designing the room."
+  },
+  {
+   "q": "How do I keep the new floor level with the old one?",
+   "a": "Measure the existing floor framing and set the new foundation height to match it before the forms go up."
+  }
+ ],
+ "sources": "Census ACS 2020-2024 (units in structure, home value); Derry Code Enforcement pages, search-engine copy, Dec. 24, 2026.",
+ "derived": {}
+}

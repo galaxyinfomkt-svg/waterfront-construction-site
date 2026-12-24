@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "beverly",
+ "meta": "Exterior painting in Beverly, MA: Colonial Revival, Queen Anne and Greek Revival trim, 47 inches of yearly rain and snow, lead prep, Fish Flake Hill.",
+ "answer": "Waterfront Construction paints the outside of houses in Beverly, a city whose state inventory records more than a thousand historic buildings and whose weather drops about 47 inches of rain and melted snow a year. Most of the work on an older Beverly exterior is prep on wood trim, and that is what this page covers. Products and the painting sequence in general are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The trim the inventory describes",
+   "paragraphs": [
+    "In the Massachusetts Historical Commission's inventory for Beverly, the styles recorded most often are Colonial Revival with 158 entries, Queen Anne with 107, Greek Revival with 92, Colonial with 85, Federal with 78 and Italianate with 73. Each puts the labor in a different place. A Queen Anne front mixes clapboard, patterned shingles, turned porch posts and spindles, so there are many small surfaces to scrape and many edges to cut in. Greek Revival houses carry wide corner pilasters and a deep band of trim under the eaves, where water sits on flat ledges. Italianate brackets have end grain facing the weather and often hide rot behind the first coat.",
+    "An estimate for one of these houses should separate body from trim and list the porch, the brackets and the window casings on their own lines, because that is where the hours go."
+   ]
+  },
+  {
+   "heading": "Paint fails from behind",
+   "paragraphs": [
+    "With about 47 inches of precipitation a year, wood on a Beverly house is wet often, and paint that peels down to bare wood in sheets is usually being pushed off by moisture from inside the wall, not worn out. Look for the source before choosing a primer: a bath fan venting into the attic, a missing drip cap over a window, a gutter overflowing onto the same clapboards every storm. Repaint over the cause and the new coat lifts in the same spot.",
+    "Old houses usually carry oil-based layers under later latex. A cross-hatch tape test on a few spots tells whether the old film still holds; if it lifts, it is scraped back to a sound edge. Paint also needs warm, dry days to cure, so late-fall work is planned around overnight lows rather than the calendar.",
+    "No building permit is needed to paint in Massachusetts, but on a home built before 1978 disturbing more than 20 square feet of exterior paint brings in the state lead-safe work rules, with containment on the ground and cleanup checked at the end."
+   ]
+  },
+  {
+   "heading": "Fish Flake Hill and the other listed districts",
+   "paragraphs": [
+    "Fish Flake Hill is a local historic district under Beverly's Historic Districts Ordinance. Exterior changes visible from a public way there need the district commission's approval before work starts. Whether the commission reviews paint color in Beverly we have not confirmed; ask the commission before buying paint, and certainly before replacing trim boards, shutters or porch parts with different profiles.",
+    "Beverly Center and Beverly Depot - Odell Park are on the National Register, which records them without putting a private repaint under review. The [Beverly city page](/service-areas/beverly) lists the city's historic listings."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my house has lead paint?",
+   "a": "Assume it does if it was built before 1978. A lead inspector can test it, and the work is then planned under the lead-safe rules."
+  },
+  {
+   "q": "Can I change my color in Fish Flake Hill?",
+   "a": "Ask the historic district commission first. We have not confirmed whether it reviews color, and it does review other visible exterior changes."
+  },
+  {
+   "q": "Why is my paint peeling in the same place every year?",
+   "a": "Usually water behind the wood. Fix the leak, vent or flashing before repainting, or the new coat will fail the same way."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA RCC-ACIS / PRISM 1991-2020; Beverly Historic Districts Ordinance (ecode360, search copy, 2026-12-24); 454 CMR 22.00.",
+ "derived": {}
+}

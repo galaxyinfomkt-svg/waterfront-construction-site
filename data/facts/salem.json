@@ -312,6 +312,14 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "City of Salem Inspectional Services (Building Department), 98 Washington Street, 2nd floor, Salem, MA 01970. City permit pages say all building, gas and plumbing permits are filed online at salemma.viewpointcloud.com under Inspectional Services.",
+  "permitSource": "https://www.salemma.gov/node/101 ; https://salemma.gov/node/314216 ; https://www.salemma.gov/node/314316 ; https://salemma.gov/inspectional-services/files/permit-contact-sheet , search-engine copy read 2026-12-24; the city site refused a direct connection",
+  "localRule": "Salem Historical Commission: owners in the city's local historic districts must get Commission approval under M.G.L. c.40C before starting exterior alterations, and no work may start until the certificate is issued; applications go through the city online permit system, with the Commission clerk at the Department of Planning & Community Development. The city page says the Commission has no jurisdiction over storm doors and storm windows themselves but does over their paint color, and Commission minutes (e.g. 2023-12-20) show body and trim paint colors reviewed in certificates.",
+  "localRuleSource": "https://www.salemma.gov/node/5541 ; https://www.salemma.gov/node/2196 ; https://www.salemma.gov/node/5546 ; https://salemma.gov/historical-commission/minutes/historical-commission-meeting-minutes-12-20-23-draft , search-engine copy read 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "office hours; permit fees; whether paper applications are still accepted; full text of the Salem Historical Commission Design Guidelines 2022; which items qualify as minor changes; demolition delay ordinance; Conservation Commission procedures"
+ },
  "_allowedNumbers": [
   "1",
   "2",
@@ -326,8 +334,11 @@
   "07",
   "10",
   "11",
+  "12",
   "14",
   "17",
+  "20",
+  "23",
   "24",
   "25",
   "30",
@@ -344,6 +355,8 @@
   "72",
   "75",
   "76",
+  "98",
+  "101",
   "103",
   "119",
   "120",
@@ -364,8 +377,11 @@
   "1991",
   "2011",
   "2020",
+  "2022",
+  "2023",
   "2024",
   "2026",
+  "2196",
   "2197",
   "3384",
   "3743",
@@ -373,7 +389,10 @@
   "4417",
   "5078",
   "5145",
+  "5541",
+  "5546",
   "6862",
+  "01970",
   "11117",
   "20267",
   "21492",
@@ -383,6 +402,8 @@
   "25035",
   "25040",
   "301.2",
+  "314216",
+  "314316",
   "542800"
  ]
 }

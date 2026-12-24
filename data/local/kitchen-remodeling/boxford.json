@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "boxford",
+ "meta": "Kitchen remodeling in Boxford, MA: gas or propane ranges, septic and well water at the sink, layout, the trades and permits, and planning the room.",
+ "answer": "A Boxford kitchen sends its drain to a septic tank in the yard and, in most houses, draws its water from a private well, and both details affect choices at the sink and the range. What a kitchen remodel covers, step by step, is on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Where the drain goes, and where the water comes from",
+   "paragraphs": [
+    "Since the town has no sewer, everything that goes down the kitchen drain ends up in an on-site system. A disposal sends ground food to the tank and shortens the time between pumpings, so raise it with a septic designer before one is planned. Grease and coffee grounds are the same problem in smaller doses.",
+    "Well water changes the sink cabinet too. If the house has a softener, a sediment filter or a drinking-water filter, the remodel should leave room and a shutoff for it, and the plumber should know about it before placing the new supply lines. A pot filler or a refrigerator with a water line works on a well, but its small valves clog faster where the water carries sediment.",
+    "Putting the sink in an island needs a vent solution, usually a loop vent or an air admittance valve where the code allows it, plus a drain run in the floor. On a first floor over a full basement, that is simpler than on a slab."
+   ]
+  },
+  {
+   "heading": "Gas, propane or electric at the range",
+   "paragraphs": [
+    "Utility gas heats 45% of Boxford's occupied homes, so in those houses a gas line already reaches the basement. Another 10% heat with bottled gas, which means a propane tank on the property and, often, a line that can be extended to a range. Induction, the third option, wants its own heavy circuit, which may mean checking the panel's spare capacity.",
+    "Every fuel choice brings its own tradesperson and paperwork: the gas fitter files for any new or rerouted gas or propane pipe, the plumber for relocated drains and supplies, the electrician for added circuits. Swapping cabinets, tops and finishes stays outside the building permit, but removing a wall or touching framing brings it back. The estimate should name which permits apply and who pulls each one."
+   ]
+  },
+  {
+   "heading": "Decide the plan before the drawings",
+   "paragraphs": [
+    "Settle three things early: where the sink goes, whether any wall comes out, and what fuel the range uses. Those choices drive the trades, the permits and most of the cost. After that, cabinets, counters and lighting can be chosen without reopening the floor.",
+    "A remodel in an older house often finds old wiring, undersized circuits or a drain that was patched over the years. Put a written allowance in the estimate for surprises found once the old boxes come off the wall. Local notes on Boxford are on our [Boxford page](/service-areas/boxford)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in Mansfield",
+  "text": "The one kitchen in our case studies sits in Mansfield, roughly 45 miles south. Its pictures show shaker-style cabinets in white, an island topped in dark veined stone that drops to the floor at the end, a row of three glass pendants and gray backsplash tile, all after completion. Nothing about septic or well plumbing appears in them."
+ },
+ "faqs": [
+  {
+   "q": "Can I have a garbage disposal on septic?",
+   "a": "It depends on how the tank was sized. A septic designer can read the plan on file and say."
+  },
+  {
+   "q": "Do I need a permit to replace cabinets and counters?",
+   "a": "Not from the building department, provided walls and framing stay put. Trade work still gets trade permits."
+  },
+  {
+   "q": "Switching from an electric range to propane: possible?",
+   "a": "Yes. A gas fitter runs pipe from the tank, and the range needs its propane conversion kit installed."
+  }
+ ],
+ "sources": "Heating fuel: ACS B25040. Wells, septic and no sewer: Boxford health rules on ecode360 and the town's 2021 EPA report."
+}
