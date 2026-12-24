@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "baldwinville",
+ "meta": "Home remodeling in Baldwinville, MA: wood stoves and chimneys in a new layout, balloon framing, apartment buildings and basement bedrooms.",
+ "answer": "Wood is the main fuel in about a quarter of Baldwinville's homes, and that changes how a layout can be reworked: the stove, its hearth and the chimney stay fixed while walls move around them. Changing the plan of an older village house is covered generally on our [home remodeling page](/services/home-remodeling); the [Baldwinville page](/service-areas/baldwinville) has the village profile and Templeton's permit office.",
+ "sections": [
+  {
+   "heading": "Planning around the stove",
+   "paragraphs": [
+    "Census figures show 217 of the 923 occupied homes in the village heated mainly by wood, 24%. A stove needs clearance to anything that burns, a noncombustible hearth in front of it, and a chimney or listed flue that runs straight. When a wall is moved, a room opened, or a ceiling dropped, those clearances have to be rechecked against the stove's listing, and new framing has to stay off the masonry.",
+    "If the stove moves, the flue moves too, and a new chimney or connector is its own permitted job. Ask whether the plan keeps the stove where it is, and if not, what the chimney work costs as a line by itself."
+   ]
+  },
+  {
+   "heading": "Old frames and open walls",
+   "paragraphs": [
+    "Houses from the village's early decades may be balloon framed, with studs running from the sill to the roof and no break at the second floor. Opening a wall in such a house reveals a clear channel for fire from basement to attic. Fire blocking at each floor level belongs in the scope whenever a wall is opened. A bearing wall coming out needs a beam and posts carried to the foundation, under a building permit, and any plumbing, gas or wiring change needs its own permit from a licensed trade."
+   ]
+  },
+  {
+   "heading": "Apartments and shared buildings",
+   "paragraphs": [
+    "The Census places 117 homes in the village in buildings of five or more units. Remodeling one of them means working within the building: an association or owner approval, fire separations between units that must be kept intact, and limits on noise and work hours. Read the condominium documents before planning a layout change."
+   ]
+  },
+  {
+   "heading": "A bedroom in the basement",
+   "paragraphs": [
+    "A basement under an older house may be low, stone-walled and damp, and a lot near the river can add groundwater. A new basement bedroom needs an emergency escape opening, a window or door large enough to climb out of, under the residential code. Before planning one, check ceiling height and whether water comes in during spring melt."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I replace my wood stove with a pellet stove during the remodel?",
+   "a": "Yes. Pellet stoves vent differently and need a listed vent and an outlet, so plan the location with the new layout."
+  },
+  {
+   "q": "Is it worth opening up rooms in an old house?",
+   "a": "It can be, but it removes wall space and changes how heat moves. Check the stove location and the bearing walls before deciding."
+  },
+  {
+   "q": "Do condo rules apply to interior changes?",
+   "a": "Often they do for walls, plumbing and floors that touch shared parts of the building. Ask the association first."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Baldwinville CDP (B25040, B25024); IRC R310."
+}

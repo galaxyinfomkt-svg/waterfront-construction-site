@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "boston",
+ "meta": "Replacement windows in Boston, MA: sash-weight frames, insert or full-frame, glass for gas, electric or oil heat, and the lead rule on every window.",
+ "answer": "Nearly half of Boston's housing, 47%, went up before 1940, so many window openings in the city still carry counterbalanced wood sash, the kind that slides on sash cord over a pulley. Waterfront Construction swaps out units in those old frames and in later ones too. The general comparison of window types and the install steps is on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Weight pockets and wide old jambs",
+   "paragraphs": [
+    "A pre-war double-hung sits in a box frame with a hollow pocket on each side where the counterweights hang. Those pockets are open channels to the outside, and they leak air even when the sash is tight. Any replacement plan should say what happens to them: pulleys and weights removed, the cavities filled with insulation and the old pulley holes sealed.",
+    "An insert slips into the existing jamb, so neither the inside casing nor the outside trim gets pried off. It is the quicker job and keeps original moldings, but it gives up some glass, because the new frame sits inside the old one. Going full-frame means tearing the opening down to studs and header. It costs more labor and disturbs plaster and trim, yet it is the only way to see and fix a rotted sill or a crooked header.",
+    "Ask the estimator to open one or two typical windows at the visit, or at least to probe the sills from outside. A sound box frame can take an insert; a soft sill or a frame that has racked out of square points to full-frame."
+   ]
+  },
+  {
+   "heading": "Glass for the way the building is heated",
+   "paragraphs": [
+    "Census figures for Boston show 56% of occupied homes heated with utility gas, 32% with electricity and 7% with fuel oil. In a unit on electric baseboard or a heat pump, every bit of heat lost through glass shows up on the monthly electric bill, so the insulating value of the glass deserves a hard look there.",
+    "Compare quotes on the rated U-factor printed on each unit's label, not on brand names or vague descriptions of the glass. Low-e coatings and gas fills vary from one product line to the next. Leave the old 25C federal tax credit out of the budget: units installed after December 31, 2025 no longer qualify."
+   ]
+  },
+  {
+   "heading": "Paint, permits and the street front",
+   "paragraphs": [
+    "In a building from before 1978, Massachusetts lead-safe rules apply to every window replacement, whatever its size, because pulling a sash and casing always disturbs old paint. The contractor's plan for plastic sheeting, cleanup and disposal belongs in the written scope.",
+    "Replacement windows also need a building permit in Massachusetts. On a facade inside one of the city's landmark districts, the look of new sash can be reviewed as well. Filing details are on our [Boston page](/service-areas/boston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our project photos",
+  "text": "Our window pictures are from Lynnfield, 12 miles north of Boston, where a two-story addition got black-framed units, a trio of them round-topped, and the upper story of the original house was wrapped and refitted. It is a newer detached house, so the photos do not show work in a pre-war box frame."
+ },
+ "faqs": [
+  {
+   "q": "Will the old moldings survive?",
+   "a": "Usually, with insert units. The old casing stays put and the new frame fits inside the existing jamb, as long as that jamb and the sill are sound."
+  },
+  {
+   "q": "Does the lead rule apply if I replace just one window?",
+   "a": "Yes. In a pre-1978 home, Massachusetts covers every window replacement, even a single one, under its lead-safe work rules."
+  },
+  {
+   "q": "Do I need a permit to replace windows in Boston?",
+   "a": "Yes. State rules call for a building permit, which the city's Inspectional Services Department issues."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 454 CMR 22.00; federal 25C credit; boston.gov ISD and Landmarks pages, read 2026-12-24."
+}

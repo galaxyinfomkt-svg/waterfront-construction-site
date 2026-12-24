@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "milton",
+ "meta": "Interior painting in Milton, MA: cracked plaster, lead-safe limits per room, electric baseboard heaters, and painting through freezing winter weeks.",
+ "answer": "Waterfront Construction paints interiors in Milton, where owners live in 85% of homes, so the work usually goes on around the household. Older plaster, painted trim that may hold lead, and winter weeks when windows stay shut decide how a room is prepared and ventilated. Products and the general process are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Plaster, trim and the lead threshold",
+   "paragraphs": [
+    "Walls in an older Milton house may be plaster on lath, and plaster cracks along seams and around doors as the house moves. Those cracks come back through paint unless they are opened up, taped or glued back to the lath, and skim-coated. The estimate should say which rooms get crack repair and what method is used, because that is where most of the labour goes.",
+    "Trim and doors in a house built before 1978 may carry lead paint under the newer coats. If paid work disturbs more than 6 square feet of painted surface in a single room, Massachusetts lead-safe rules apply to that room: the room sealed off, dust kept contained, and a cleanup verified before anyone moves back in. Sanding window stools and stair rails can pass that limit quickly, so the scope should state how much will be disturbed."
+   ]
+  },
+  {
+   "heading": "Painting around electric heat",
+   "paragraphs": [
+    "Census tables show 766 occupied Milton homes, 8%, heated mainly by electricity, which typically means baseboard heaters along exterior walls. Those units need to be switched off at the breaker before they are masked or painted behind, and painting the heater covers with wall paint can cause peeling and odour once the heat comes back on. Ask whether the covers will be removed, cleaned or refinished with a heat-rated coating.",
+    "In homes with radiators or forced air, the same care applies to radiator covers and supply registers: taped off, removed or painted with a product meant for heat."
+   ]
+  },
+  {
+   "heading": "Working through the cold months",
+   "paragraphs": [
+    "NOAA normals put Milton at about 24 days a year when the temperature never climbs above freezing. During those weeks windows stay closed, so paint smell and drying time matter more. Low-odour, low-VOC products, a fan exhausting through one window, and a sequence that keeps bedrooms usable at night all belong in the plan.",
+    "In an owner-occupied house, ask how furniture will be moved and protected, which rooms are done each day, and where the crew will clean brushes. Interior painting needs no building permit; other town matters are on our [Milton page](/service-areas/milton)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Will the cracks in my plaster come back?",
+   "a": "They will if they are only filled and painted. Taping or bonding the crack before skim-coating is what keeps it closed."
+  },
+  {
+   "q": "Can you paint my baseboard heater covers?",
+   "a": "With a heat-rated coating, after the heater is switched off. Ordinary wall paint on a heater cover tends to peel."
+  },
+  {
+   "q": "Is it a problem to paint in January?",
+   "a": "No, as long as the rooms are heated and ventilated. Choose low-odour products and plan which rooms are out of use each night."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25040); NOAA RCC-ACIS, PRISM 1991-2020; 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,47 @@
+{
+ "service": "home-remodeling",
+ "town": "malden",
+ "meta": "Remodeling in Malden, MA: new layouts in condominium units, balloon-framed older houses, basements, attics and the permits involved. Free estimate.",
+ "answer": "Waterfront Construction reworks floor plans in Malden, a city where 9,657 units sit in buildings of five or more homes. Reworking a condominium unit or an old two-family floor plan touches structure and shared systems that one owner does not control alone. The general process is on our [home remodeling page](/services/home-remodeling), and the city's housing is on the [Malden page](/service-areas/malden).",
+ "sections": [
+  {
+   "heading": "Units in apartment and condo buildings",
+   "paragraphs": [
+    "Malden has 9,657 homes in structures holding five units or more, which outnumbers its detached and attached single-family houses combined. Not all of them are old: 8% of the city's housing was built in the 2010s.",
+    "In a condominium the walls between units, the floor structure, the main pipes and often the windows belong to the association. Before you plan to relocate a kitchen or take down a partition, read the condominium documents and send the trustees a written scope. Many associations ask for the contractor's state registration number, set work hours, and limit noise or elevator use.",
+    "Sound matters in stacked units. Replacing carpet with hardwood or tile can carry footsteps to the unit below, and many associations require an underlayment rated for sound."
+   ]
+  },
+  {
+   "heading": "Walls and framing in older houses",
+   "paragraphs": [
+    "A house built before the 1940s may be balloon framed, with studs running from the sill to the roof and open channels between floors. Opening a wall there means installing fire blocking at each floor before closing it up. Bearing walls may not line up with the walls on the floor below, so removing one needs a look at what carries the load all the way down.",
+    "Expect the building permit to require drawings for any structural change, and expect the electrical and plumbing to change with the layout, each under its own licensed trade and permit."
+   ]
+  },
+  {
+   "heading": "Basements and attics",
+   "paragraphs": [
+    "A finished basement gains living space on the foundation you already have, provided it stays dry: check for water marks, efflorescence on the walls and the grading outside. Any bedroom below grade must have an escape window or door sized for a person to get out, and on a narrow city lot that can mean digging an egress well into a tight side yard.",
+    "Attics in older two-families are sometimes finished as a third living level. Headroom, stair width, insulation and a second way out decide whether it can be counted as a legal room, and the building official should see the plan before work starts."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need an architect for an interior remodel?",
+   "a": "Not always. Simple layout changes can be drawn by the contractor, but a structural change usually needs an engineer's stamp, and larger work may need an architect."
+  },
+  {
+   "q": "Can we live at home during the remodel?",
+   "a": "Often yes, if the work is phased and one bathroom and a way to cook stay available. Dust walls and a clear plan of which rooms are closed on which days make it manageable."
+  },
+  {
+   "q": "What should a remodeling estimate list?",
+   "a": "Demolition, framing, each trade, finishes, permits, allowances for unknowns and how changes are priced. Lumping everything into one number makes comparison impossible."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310.",
+ "derived": {}
+}

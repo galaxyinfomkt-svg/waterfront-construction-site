@@ -1,0 +1,47 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "milton",
+ "meta": "Milton, MA bath renovation: small postwar baths, mortar-bed tile, drains and venting, waterproofing, and the plumbing permits involved.",
+ "answer": "For a Milton bath, Waterfront Construction starts from the house's era: close to a quarter of houses were built in the 1940s and 1950s, the years of compact baths with a tub, a pedestal sink and wall tile floated in heavy mortar. Remodeling one means dealing with those materials and with how water is drained and moist air is removed. Our [bath renovation overview](/services/bathroom-remodeling) walks through the full process.",
+ "sections": [
+  {
+   "heading": "The postwar bath",
+   "paragraphs": [
+    "In the Census, 9% of Milton homes date from the 1940s and 14% from the 1950s, together 23% of the town. The state inventory also records 371 Postwar Traditional houses, 196 Ranches and 168 Capes. A bathroom from that period is often small, sometimes the single bath for the whole family, built around an enameled iron tub and tile floated on mortar far heavier than today's backer board, and a floor framed to carry all that weight.",
+    "Demolition is heavy and dusty, and the estimate should say how the old tub leaves the house and how dust is kept from the rest of the rooms. When the mortar bed comes off, the walls and floor end up thinner than before, so the new surfaces need furring or a new subfloor to meet the door casing and the hall floor at the right height.",
+    "Where no second bath exists, find out how many days the toilet goes missing and whether the crew can put it back at night while demolition is under way."
+   ]
+  },
+  {
+   "heading": "Drains, venting and waterproofing",
+   "paragraphs": [
+    "Keeping the toilet, tub and sink where they are avoids most of the plumbing cost. Relocating any of those drains calls for a licensed plumber who pulls the plumbing permit, and in an older house the run from the new location to the stack may cross joists that cannot be notched. Ask whether the new plan alters drain or vent piping and how the floor framing will be protected.",
+    "Grout lets water through, so a tiled stall depends on what sits under it: a sheet membrane or a brushed-on liquid membrane over the board, lapped down into the base and wrapped around any recessed shelf. The written scope ought to name that product.",
+    "Moist air is the other problem in small rooms. Code wants the ceiling fan ducted to open air, never left blowing into attic space, and GFCI protection on each receptacle in the room. A bath of that age may have neither, and both belong in the estimate. Filing with the town is covered on our [Milton page](/service-areas/milton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in photos",
+  "text": "What we can show is a set of completed baths from different jobs whose locations we have not published: curbless and curbed tiled stalls, a pair of corner neo-angle enclosures, and a tub combination fitted with one swinging glass panel. Nothing in that set documents tearing out a postwar mortar wall."
+ },
+ "faqs": [
+  {
+   "q": "Can the old cast-iron tub stay?",
+   "a": "It can, when its finish has no chips or rust. Reglazing happens in place, and the surrounding walls and faucets are rebuilt around it."
+  },
+  {
+   "q": "Is retiling a bathroom a permit job?",
+   "a": "New tile over the same layout is permit-free. Shift a drain and a plumber must file; shift a wall and the building office gets involved."
+  },
+  {
+   "q": "Where should the bath fan vent?",
+   "a": "Straight to the outside through a wall or roof cap. A fan that dumps into the attic puts moisture on the roof sheathing."
+  }
+ ],
+ "sources": "Census year-built table; MACRIS styles; Massachusetts plumbing code and electrical code.",
+ "derived": {
+  "23": "9+14"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "service": "interior-painting",
+ "town": "phillipston",
+ "meta": "Interior painting in Phillipston, MA: soot film and dry air in wood-heated homes, the lead rule per room in older houses, and painting lived-in rooms.",
+ "answer": "Wood is the main heating fuel in 111 of Phillipston's 682 occupied homes, by the Census count, and in those houses interior painting starts with cleaning: walls and ceilings near a stove carry a soot film that paint will not hide or stick to. Products and steps are on our [interior painting page](/services/interior-painting); the town's figures are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Rooms heated by a stove",
+   "paragraphs": [
+    "Smoke and soot settle as a greasy grey film, heaviest on ceilings above the stove and on walls along the path warm air takes through the house. Latex paint rolled over that film tends to peel, and the stain bleeds through anyway. The walls should be washed with a degreasing cleaner, rinsed and dried, then sealed with a stain-blocking primer before the finish coats.",
+    "Wood heat also dries the air. Drywall tape seams crack and trim joints open up in midwinter, then close again in summer. Caulking trim at the driest point of the season and repairing seams with setting compound rather than premixed mud helps the repair survive the next swing.",
+    "The stovepipe, the stove and the hearth are not part of a wall paint job. Heat-rated coatings for those are a separate product, and any wall within the stove's required clearance should be checked for heat damage before it is painted."
+   ]
+  },
+  {
+   "heading": "Older rooms and lead",
+   "paragraphs": [
+    "The Census places 22% of Phillipston's homes before 1960. In any house built before 1978, paid work that disturbs more than 6 square feet of painted surface in one room falls under the state lead-safe rules. Sanding window stools, scraping door casings and cutting out old trim are the usual ways a job crosses that line.",
+    "Ask whether those surfaces will be tested first, how the room will be sealed off, and how the floor and furniture will be protected and cleaned afterward. Children and pets should stay out of a room under lead-safe work until cleanup is verified."
+   ]
+  },
+  {
+   "heading": "Painting around daily life",
+   "paragraphs": [
+    "Owners live in 92% of Phillipston's homes, so most interior jobs happen with the family at home. Plan the order room by room, agree on which rooms must stay usable each night, and decide who moves the furniture.",
+    "In winter the windows stay shut. Low-odour, low-VOC paints and a fan exhausting to the outside keep the air tolerable, and cooler rooms need more drying time between coats than the can's label assumes."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I paint over smoke stains?",
+   "a": "Not directly. Wash off the soot, let the surface dry and seal it with a stain-blocking primer; otherwise the stain comes back through the new paint."
+  },
+  {
+   "q": "What time of year suits painting a wood-heated house?",
+   "a": "Spring or early fall, when the stove is off but windows can still be opened to dry the paint and air the rooms."
+  },
+  {
+   "q": "Does the lead rule cover a small touch-up?",
+   "a": "Below the 6 square foot threshold per room it does not, but safe work habits still apply in any pre-1978 room."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003, B25040); 454 CMR 22.00.",
+ "derived": {}
+}

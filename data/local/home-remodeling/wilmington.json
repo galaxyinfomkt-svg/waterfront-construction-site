@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "wilmington",
+ "meta": "Home remodeling in Wilmington, MA: taking out bearing walls, beams and posts, a basement bedroom with egress, and work in condos and multi-unit houses.",
+ "answer": "Waterfront Construction handles layout and whole-house remodels in Wilmington, about 29 miles from our Northborough base. Rearranging a house touches walls, structure and often the basement, and each brings its own permit questions. What a remodel covers in general is described on the [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening up a wall",
+   "paragraphs": [
+    "Before a wall comes out, someone has to establish whether it carries load. A wall under the ridge, or one running across the joists near mid-span, usually does. Taking it out calls for a beam engineered for the span, posts carried down to footings in the basement, and a building permit. A flush beam hidden in the ceiling needs temporary shoring on both sides while the old studs come out.",
+    "Then there is what runs inside: heating pipes or ducts, a drain stack from a bathroom above, wiring. Moving a stack is plumbing work under its own permit, and sometimes it decides whether the wall can come out at all."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "A finished basement adds living space without touching the footprint. Before framing, look for water: white mineral deposits on the walls, a damp slab in spring, or a sump pump that cycles often. Against bare concrete, rigid foam insulation tolerates moisture where fiberglass batts do not.",
+    "A basement bedroom needs an emergency escape and rescue opening under IRC R310, a window or door of code size with a well big enough for a person to get out. Unless a suitable opening already exists, that means cutting the foundation wall, which is structural work and part of the permit."
+   ]
+  },
+  {
+   "heading": "Condos and multi-unit buildings",
+   "paragraphs": [
+    "The Census counts 800 Wilmington homes in buildings of five or more units, plus 86 in two-family houses and 114 in buildings of three or four. In a condominium, interior work usually needs the association's approval, and anything touching a common wall, the floor structure or shared plumbing may belong to the association rather than the unit owner. Read the master deed and bylaws before design starts.",
+    "In a house with two to four units, the wall or floor between them is a fire separation, so a remodel beside it has to keep or restore that rating. Permits for all of this go to Wilmington's Building Inspector; see our [Wilmington page](/service-areas/wilmington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "Structural work we have documented",
+  "text": "We have no published whole-house remodel yet. The closest related record is a covered front porch added to a two-story colonial in Needham, about 18 miles south: excavation, a new concrete foundation and framing for posts and roof. It is an addition, not a layout remodel."
+ },
+ "faqs": [
+  {
+   "q": "Who sizes the beam when a wall comes out?",
+   "a": "For a bearing wall, beam and post sizes come from an engineer or from span tables the building inspector accepts. For a partition, confirming that it really carries nothing is the main step."
+  },
+  {
+   "q": "Can a damp basement be finished?",
+   "a": "Only after the water source is handled: grading and gutters outside first, then an interior drain or sump if it is still needed."
+  },
+  {
+   "q": "Will the old wiring have to be updated?",
+   "a": "Wiring in opened walls is inspected under the electrical permit, and ungrounded or damaged circuits found there are normally replaced while they are exposed."
+  }
+ ],
+ "sources": "Building types: Census table B25024 (2020-2024). Egress: IRC R310 in the state code. Permit office checked 2026-12-24."
+}

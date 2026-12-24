@@ -959,5 +959,67 @@
   "wetlandSource": "https://www.hollisnh.org/1623/Zoning-Ordinance-PDF , search-engine copy read 2026-12-24",
   "checked": "2026-12-24",
   "notConfirmed": "which building code edition is in force; permit fees; whether exterior painting or a like-for-like door or window swap needs a building permit in Hollis; Historic District boundaries; whether the HDC reviews paint colour on painted wood; sewer or septic share of homes"
+ },
+ "boston": {
+  "permitOffice": "City of Boston Inspectional Services Department (ISD), 1010 Massachusetts Avenue, 5th Floor, Boston, MA 02118, phone 617-635-5300, open Monday through Friday 8 a.m. to 4 p.m. Some permits can be applied for through the city online portal (onlinepermitsandlicenses.cityofboston.gov/isdpermits); the city says not all permits are available online yet.",
+  "permitSource": "https://www.boston.gov/departments/inspectional-services read directly 2026-12-24",
+  "historicDistrictRule": "The Boston Landmarks Commission and its historic district commissions run design review for the city's 10 historic districts and for individually landmarked buildings, landscapes and objects (for example, the South End Landmark District, designated 1983). Commission phone 617-635-1935, BLC@boston.gov.",
+  "historicSource": "https://www.boston.gov/departments/landmarks-commission read directly 2026-12-24",
+  "demolitionDelay": "Article 85 (demolition delay): before demolishing a building, owners submit an Article 85 application through the Landmarks Commission portal. Covered: all buildings in Downtown or Harborpark, all other buildings at least 50 years old, and all buildings in a Neighborhood Design Overlay District. Staff decide significant or not significant within 10 calendar days of a complete application; if significant, a public hearing is held within 30 days, where the applicant presents alternatives to demolition.",
+  "demolitionSource": "https://www.boston.gov/departments/landmarks-commission/article-85-demolition-delay read directly 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "length of the Article 85 waiting period; whether Article 85 covers partial demolition; which exterior changes each district commission reviews, and whether paint colour is reviewed; whether exterior door replacement needs a permit in Boston; local wetland rules beyond the state rule"
+ },
+ "chelsea": {
+  "permitOffice": "Chelsea Inspectional Services Department (ISD), City Hall, 500 Broadway, Room 201, Chelsea, MA 02150, phone 617-466-4130. The city site lists building and housing permits among its permit applications.",
+  "permitSource": "search-engine copy of https://chelseama.gov/departments/inspectional_services/ and https://chelseama.gov/how_do_i/apply_for/ (direct fetch refused, HTTP 403), read 2026-12-24",
+  "historicCommission": "The Chelsea Historical Commission is established under M.G.L. c.40, s.8D for the preservation, promotion and development of the historical assets of the city; staff contacts sit in the Permitting and Land Use Planning department.",
+  "historicSource": "search-engine copy of https://chelseama.gov/government/boards___commission/historical_commission/ read 2026-12-24",
+  "checked": "2026-12-24",
+  "notConfirmed": "the online permit portal (a third-party guide names PermitEyes, not confirmed on the city site); Friday-only hours detail; the text, trigger and length of any Chelsea demolition delay ordinance (only a 2014 MHC planning map lists one); whether exterior door replacement needs a permit in Chelsea; local wetland or coastal rules beyond the state rule"
+ },
+ "stoneham": {
+  "checked": "2026-12-24",
+  "permitOffice": "Stoneham Building Department, Garden Level, 35 Central Street, Stoneham, MA 02180, phone 781-279-2670. The town building-permits page says applications are now accepted online through the OpenGov portal (stonehamma.portal.opengov.com); paper building permit forms for one- and two-family dwellings are also posted. Inspections are booked by calling the office.",
+  "permitSource": "https://stoneham-ma.gov/542/Building-Permits ; https://stoneham-ma.gov/Directory.aspx?did=21 (town site refused connection on 2026-12-24; read from the search-engine copy; a person should confirm with the department)",
+  "localRuleNote": "No local historic district (MHC lists none). Demolition delay bylaw not confirmed on an official page; none named. Local wetlands bylaw not checked."
+ },
+ "warren": {
+  "permitOffice": "Building Department, Charles E. Shepard Municipal Building, 48 High Street, Warren. The town posts PDF permit application forms (a separate one for one- and two-family dwellings, one for commercial buildings, one for mechanical/sheet metal work, plus a solid-fuel appliance form and a fee schedule); no online filing portal was found. Building inspections are by appointment. Plumbing and gas permits are coordinated through the Board of Health, not the Building Department.",
+  "permitSource": "https://warren-ma.gov/216/Building-Department ; https://warren-ma.gov/231/Building-Permit-Applications-and-Informa ; https://warren-ma.gov/Directory.aspx?DID=17 (town site refused automated reading (connection refused) on 2026-12-24; read through the search-engine copy)",
+  "historicDistrictRule": "The MHC data list no local historic district (M.G.L. c.40C) and no National Register district in Warren, so exterior changes go to no design commission.",
+  "checked": "2026-12-24",
+  "notConfirmed": "Office hours (pages conflict: Mon-Thu vs Mon-Wed, not used), inspector names, whether applications can be emailed or mailed, wetlands/conservation filing details, and any demolition delay bylaw."
+ },
+ "baldwinville": {
+  "parentTown": "Baldwinville is a village and Census designated place in the northern part of the Town of Templeton, with no town government of its own. Building permits, zoning, conservation and health review are Templeton's (see the templeton entry): Templeton Development Services Office, Town Hall, Room 3, 160 Patriots Road, East Templeton, MA (mail: P.O. Box 620, E. Templeton, MA 01438), phone 978-894-2770. One office supports Building & Zoning, Planning, Health, and Conservation & Agriculture, and helps residents and contractors through the building permit process, including electrical, plumbing and building inspections. Permit fee schedules approved by the Select Board took effect January 1, 2023.",
+  "parentSource": "https://en.wikipedia.org/wiki/Baldwinville,_Massachusetts ; https://www.templetonma.gov/node/1992 (Development Services page; search engine copy, the site returned 403 on 2026-12-23)",
+  "otherRule": "Highway permits (driveway, trench, road cut) go to the DPW Highway Department, 381 Baldwinville Road, not Town Hall. Fences over 7 ft on residential property need a building permit.",
+  "otherSource": "https://www.templetonma.gov/node/2261 and https://www.templetonma.gov/node/1992 (search engine copies, 2026-12-23)",
+  "village": "A mill village on the Otter River. The Baldwinville Village Historic District was added to the National Register of Historic Places on February 27, 1986 (21 acres, centred on Maple and Central Streets). It runs roughly in a line along Elm Street north of the river and Baldwinville Road south of it, from near Mason Street to near Mountain View Street, widening at the commercial centre on the north bank along Pleasant, Memorial, Circle and Central Streets. A bridge crossed the Otter River in 1763 beside an early saw and grist mill. The oldest surviving building is the 1797 house of Eden Baldwin; Greek Revival houses date from growth around 1830, and late 19th-century builders added Queen Anne and Stick style houses. Chair making was the main industry; railroads arrived in 1847 and 1872; floods and fire repeatedly hit the mills, and the 1938 hurricane destroyed or damaged most remaining industrial buildings. None of the mill buildings survive. National Register listing alone does not put private work under local review; no local historic district (c.40C) is recorded for Templeton.",
+  "villageSource": "https://en.wikipedia.org/wiki/Baldwinville_Village_Historic_District ; https://npgallery.nps.gov/AssetDetail/NRIS/86000273 (NRIS 86000273) ; local districts: MHC MACRIS via the templeton sheet (search copies, 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "The NRHP nomination form itself was not read (boundary descriptions differ slightly between NPS and Wikipedia); which Baldwinville streets have town sewer; FEMA flood zone along the Otter River; ground snow and wind figures (not in the sheet); whether permits can be filed online (no portal found); fee amounts; local wetlands bylaw text and buffer distances; demolition delay bylaw; zoning setbacks; which streets have town sewer"
+ },
+ "milton": {
+  "permitOffice": "Milton Inspectional Services, Town Hall, 525 Canton Avenue, Milton, MA 02186. Building and electrical permit applications are filed only through the town online permitting portal, where the fee is paid; once it is paid the permit is issued, and the permit card and approved plans are picked up at Town Hall or mailed to the applicant or job site on request. Inspections are requested by email with at least 72 hours notice. A town FAQ says simple projects such as roofing, siding or window replacement can be handled electronically. Work in the public way (curb cuts, sidewalk or road openings, utility connections) is permitted separately by the Engineering Department through PermitEyes.",
+  "permitSource": "https://miltonma.gov/280/Inspectional-Services ; https://miltonma.gov/292/Solar-Checklist ; https://miltonma.gov/324/Permits-Regulations ; https://miltonma.gov/m/faq?cat=19 (miltonma.gov refused the connection on 2026-12-24; read through the search-engine copy)",
+  "checked": "2026-12-24",
+  "notConfirmed": "name of the building permit portal (PermitEyes is named for Engineering and in a health page, not confirmed for building); building commissioner name; demolition delay bylaw; local wetlands bylaw; fees; whether exterior door replacement needs a permit in Milton"
+ },
+ "wilmington": {
+  "checked": "2026-12-24",
+  "permitOffice": "Wilmington Building Inspector, Town Hall, 146 Middlesex Avenue, Room 202, Wilmington, MA 01887, phone (978) 658-4531. The department page carries a banner announcing this new location and lists permitting requirements by project type, including additions and accessory apartments, decks and porches, renovations, detached garages and sheds. The town Help Center still shows the older address, 121 Glen Road Room 5, with the same phone number.",
+  "historicDistrictRule": "The state inventory (MACRIS) lists no local historic district under M.G.L. c.40C in Wilmington; it lists seven National Register districts, among them Wilmington Center Village, Church Street, High Street, Buck's Corner, Gowing-Sheldon and the Middlesex Canal.",
+  "permitSource": "https://www.wilmingtonma.gov/building-inspector/pages/permitting-requirements ; https://www.wilmingtonma.gov/node/4969 ; https://www.wilmingtonma.gov/departments (town site refused the connection on 2026-12-24; read through the search-engine copy)",
+  "notConfirmed": "Whether building permits are filed online or on paper, office hours, a demolition delay bylaw, local wetland bylaw details."
+ },
+ "phillipston": {
+  "permitOffice": "Phillipston Building Department, Town Hall, 50 The Common, Phillipston, MA 01331; email building@phillipston-ma.gov; phone 978-544-6296 (listed as preferred) or 978-249-1736. The town page lists a Building Commissioner and a Plumbing Inspector who is also Alternate Gas Inspector. A town bylaw requires the property owner to be current on municipal taxes and charges before a permit or license is issued.",
+  "permitSource": "https://www.phillipston-ma.gov/node/2251 and https://www.phillipston-ma.gov/departments (search-engine copies; the town site refused connection on 2026-12-24)",
+  "otherRule": "A Zoning Board of Appeals special permit or variance application needs a denial letter from the Inspector of Buildings and a site plan showing existing structures and the well and septic system; after the ZBA decision the owner returns to the Building Department to apply for the building permit.",
+  "otherSource": "https://www.phillipston-ma.gov/sites/g/files/vyhlif3676/f/pages/zba_procedures_and_documents.pdf and zba_hearing_application.pdf (search-engine copies, 2026-12-24)",
+  "checked": "2026-12-24",
+  "notConfirmed": "office hours; whether permits can be filed online (no portal found); fee amounts; whether the inspector is shared with another town; local wetlands bylaw; zoning setbacks; whether any street has town sewer or water"
  }
 }

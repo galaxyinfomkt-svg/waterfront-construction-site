@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "boston",
+ "meta": "Interior painting in Boston, MA: plaster walls, calcimine ceilings, lead thresholds room by room, painting occupied units, winter work with windows shut.",
+ "answer": "With 72% of Boston's homes built before 1980, the first fact to pin down before painting a room is the year its building went up. Waterfront Construction paints walls, ceilings and trim in houses, condos and rental units in the city. Paint types, sheen and the prep sequence in general are on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Lead, one room at a time",
+   "paragraphs": [
+    "If the building predates 1978, Massachusetts lead-safe rules apply to paid work that disturbs more than 6 square feet of painted surface in any one room. That limit is small: scraping a window stool, two door casings and a run of baseboard can pass it. Trim, stair balusters and window parts are where old paint layers tend to be thickest.",
+    "Before a quote, find out whether the home has a lead inspection on file. If it does not, ask the painter to test the surfaces that will be sanded or scraped, and to price lead-safe containment for any room that crosses the threshold. Walls that only need washing and a fresh coat over sound paint generally stay under it."
+   ]
+  },
+  {
+   "heading": "Plaster, ceilings and old coatings",
+   "paragraphs": [
+    "Plaster on wood lath moves with the seasons and cracks along the lath lines and at corners. Fine cracks can be taped and skim-coated; a ceiling that sags or bounces when pressed has lost its grip on the lath and needs re-securing with plaster washers before paint, or it will keep falling in pieces.",
+    "Old ceilings sometimes carry calcimine, a chalky early paint that latex will not stick to. If a damp sponge turns white when wiped across the ceiling, the calcimine must be washed off or sealed with a primer made for it, or the new paint will peel in sheets."
+   ]
+  },
+  {
+   "heading": "Occupied units and winter work",
+   "paragraphs": [
+    "In a condo or a rented apartment, people often keep living there while rooms are painted. Agree in writing on the order of rooms, which ones stay usable each night, and how furniture is moved and covered. A landlord painting between tenants has an easier job; with tenants in place, the schedule is the main item to settle.",
+    "Boston averages 23 days a year when the temperature never rises above freezing, and winter painting means windows stay shut. Choose low-odor paint for occupied rooms, keep the heat steady so the coats dry on schedule, and run fans to move air. Painting radiators calls for a heat-resistant product applied while the heat is off. A full picture of Boston's housing is on our [Boston page](/service-areas/boston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I stay in my apartment while it is painted?",
+   "a": "Usually, if rooms are done in sequence and one bedroom stays usable each night. Lead-safe work, where it applies, may require keeping people out of that room until cleanup."
+  },
+  {
+   "q": "How do I know if my ceiling has calcimine?",
+   "a": "Wipe it with a damp sponge. If chalky white comes off, it needs washing or a special primer before any new paint."
+  },
+  {
+   "q": "Does interior painting need a permit in Boston?",
+   "a": "No. The Massachusetts building code does not require a building permit for painting."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); NOAA RCC-ACIS 1991-2020; 454 CMR 22.00; 780 CMR."
+}

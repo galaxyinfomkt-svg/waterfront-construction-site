@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "baldwinville",
+ "meta": "Kitchen remodeling in Baldwinville, MA: what pre-1960 walls hold, opening a closed kitchen, trades and permits, lead on demolition. Free estimate.",
+ "answer": "Seven in ten Baldwinville homes were built before 1960, so a kitchen remodel there is often as much about what is inside the walls as about cabinets and counters. Opening those walls early, and pricing what they hold, keeps the budget honest. Layouts, cabinet lines and counters are covered on our [kitchen remodeling page](/services/kitchen-remodeling); the [Baldwinville page](/service-areas/baldwinville) has the village profile and Templeton's permit office.",
+ "sections": [
+  {
+   "heading": "Behind a pre-1960 kitchen wall",
+   "paragraphs": [
+    "Census estimates date 70% of the village's homes before 1960. Kitchens of that era were usually small, closed rooms with one window over the sink and a chimney or stove flue somewhere on an outside wall. When the plaster comes off, the usual finds are wiring without a ground conductor, sometimes knob-and-tube still live in a ceiling; galvanized steel supply pipe narrowed by rust; a cast-iron drain with a cracked hub; and walls with no insulation.",
+    "None of that is a reason to stop, but each item has a price. Ask the estimator to look into the basement under the kitchen, open the panel cover, and remove a switch plate or two. The estimate should then show allowances for rewiring and repiping as separate lines, with what triggers each, rather than one lump contingency."
+   ]
+  },
+  {
+   "heading": "Opening the room up",
+   "paragraphs": [
+    "A common wish in these houses is to remove the wall between the kitchen and the dining room. Older framing can make that wall structural even when it does not look it: it may carry ceiling joists that lap over it, a bathroom above, or a chimney load. Taking it out, or moving any wall, needs a building permit, and a bearing wall needs a beam sized for the load and posts that carry it down to the foundation.",
+    "The floor is the other surprise. Old kitchen floors are often out of level by more than a cabinet run can hide, and several layers of sheet flooring may sit on the subfloor. Leveling, or stripping to the boards, belongs on the plan before cabinets are ordered."
+   ]
+  },
+  {
+   "heading": "Trades, permits and lead",
+   "paragraphs": [
+    "New cabinets, counters and finishes do not need a building permit by themselves. Moving the sink or a gas line requires a permit pulled by a Massachusetts-licensed plumber or gas fitter, and new circuits need a licensed electrician's permit, all filed with Templeton for a Baldwinville address. In a house built before 1978, demolishing painted plaster or trim is lead-regulated work, so the written scope should describe containment and cleanup."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen we photographed",
+  "text": "Our Mansfield kitchen, 59 miles southeast, shows the result: white shaker cabinets, a dark veined island with a waterfall end, three glass pendants and a gray tile backsplash. The photos show the finish; they do not show what was behind the walls or whether any were moved."
+ },
+ "faqs": [
+  {
+   "q": "Can the old chimney come out to make room?",
+   "a": "Sometimes, but if it serves a furnace, boiler or stove it has to stay or be replaced by a new flue. Removing an unused one is structural work that needs a permit."
+  },
+  {
+   "q": "Is a gas range possible without a gas main?",
+   "a": "Yes, on bottled propane, with a licensed gas fitter running the line and pulling the permit."
+  },
+  {
+   "q": "Should I rewire the whole house during the kitchen job?",
+   "a": "Not necessarily, but if the panel or the main feed is undersized, upgrading it now avoids opening finished walls later."
+  }
+ ],
+ "sources": "Census ACS 2020-24, Baldwinville CDP (B25034); 454 CMR 22.00."
+}

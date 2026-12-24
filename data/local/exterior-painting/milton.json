@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "milton",
+ "meta": "Exterior painting in Milton, MA: thousands of inventoried early houses, lead-safe prep on old clapboard, 51 inches of rain a year, free colour choice.",
+ "answer": "Waterfront Construction paints the outside of houses in Milton, where the state's historic inventory lists thousands of buildings from before the middle of the last century. On wood that old, the paint job is mostly preparation: scraping, repairing and priming layers that may hold lead. Products, prep steps and colour advice in general are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "Old wood under many coats",
+   "paragraphs": [
+    "MACRIS dates 2,836 recorded Milton properties to the first half of the twentieth century, another 732 to the 1800s and 70 to the years before 1800. A clapboard wall from those periods can carry layer upon layer of paint, and the bottom ones on a house of that age are likely to contain lead.",
+    "That changes the job more than the colour does. On a home built before 1978, scraping or sanding more than 20 square feet of painted exterior puts the work under Massachusetts lead-safe rules: containment on the ground below, chips and dust kept from spreading, and a cleanup checked at the end. The estimate should say how much surface will be disturbed and which method the crew will use.",
+    "Prep on old wood also means looking for rot before primer goes on. Window sills, the bottom ends of corner boards and the lowest courses near grade go soft first. Ask for those repairs to be listed by location, with a unit price for anything found once scraping starts."
+   ]
+  },
+  {
+   "heading": "Colour without a commission",
+   "paragraphs": [
+    "Milton has twelve National Register listings but, according to the state inventory, no local historic district, the kind where a commission reviews exterior changes. Painting needs no building permit under the state code either, so the colour choice is the owner's. A house inside a Register district may still look out of place in a colour far from its neighbours, and a period palette for the house's style is a reasonable place to start. Town contacts are on our [Milton page](/service-areas/milton)."
+   ]
+  },
+  {
+   "heading": "Rain, moisture and timing",
+   "paragraphs": [
+    "Milton's town centre averages about 51 inches of precipitation a year. Wood that has been rained on needs to dry before primer, and paint laid over damp clapboard is what blisters and peels a season later. A moisture meter reading on the siding, taken the morning of the work, is a simple check to ask for.",
+    "Cold nights matter too. Most exterior coatings list a minimum surface temperature on the can, and that limit applies through the night after painting, not only during the day. Late-season work should be scheduled around the forecast, with the product's temperature limit written into the plan."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Does Milton review house paint colours?",
+   "a": "We found no local historic district in Milton, so no town commission reviews colour, and painting needs no building permit."
+  },
+  {
+   "q": "Is it safe to power-wash an old painted house?",
+   "a": "Washing at low pressure is fine for cleaning. Blasting paint off with high pressure spreads chips that may contain lead and forces water into the wood."
+  },
+  {
+   "q": "How do I know the clapboards are dry enough?",
+   "a": "Ask for a moisture meter reading before primer goes on. If the wood reads wet, the work waits."
+  }
+ ],
+ "sources": "MACRIS via MassGIS; NOAA RCC-ACIS, PRISM 1991-2020; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

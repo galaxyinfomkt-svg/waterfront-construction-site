@@ -1,0 +1,45 @@
+{
+ "service": "home-remodeling",
+ "town": "chelsea",
+ "meta": "Home remodeling in Chelsea, MA: reworking layouts in multi-unit buildings, bearing walls, basements near sea level and permits.",
+ "answer": "Waterfront Construction takes on layout changes and whole-unit remodels in Chelsea, roughly 31 miles east of Northborough. Most Chelsea homes are apartments, so a remodel usually means reworking one unit inside a building that keeps working around it. The [home remodeling page](/services/home-remodeling) explains the general process.",
+ "sections": [
+  {
+   "heading": "One unit inside a larger building",
+   "paragraphs": [
+    "The Census places 6,182 Chelsea homes in buildings of five or more units, and thousands more in two- to four-unit buildings. Remodeling one of those units is a different job from remodeling a house. Walls between units, floors between levels and the stair hall are shared, and in a condominium they may belong to the association rather than the unit owner.",
+    "Before planning, find out which walls and systems are yours to change. Then plan for sound: when a floor is opened, the existing deadening may be gone, and the new floor assembly should be built to keep footsteps from reaching the unit below. Ask that sound and fire separation between units be part of the drawn scope, not a field decision."
+   ]
+  },
+  {
+   "heading": "Walls that carry the floor above",
+   "paragraphs": [
+    "In older wood buildings, an interior wall that looks like a partition often carries joists from above, and in a balloon-framed building the studs may run past the floor line. Taking one out needs a beam sized for the load, posts carried down to footing, and a building permit. On an upper floor, that load path runs through the units below, so temporary shoring may need to go up in someone else's apartment.",
+    "New or moved plumbing, gas and wiring each need a permit from the licensed trade doing the work. Ask the estimate to list which trades are included and which permits each will pull."
+   ]
+  },
+  {
+   "heading": "Basements at low elevation",
+   "paragraphs": [
+    "Chelsea's town centre sits about 38 feet above sea level, and much of the city lies close to tidal water. A basement here is a poor place to gamble on staying dry. Before finishing one, check for water staining, efflorescence on the foundation and a working sump, and plan walls with rigid insulation and no organic material against the concrete.",
+    "A new basement bedroom needs an emergency escape opening, either a code-sized window with a well or a door to the outside. On a narrow lot, where that window well goes is the first thing to settle. Our [Chelsea page](/service-areas/chelsea) lists the city permit office."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I combine two units into one?",
+   "a": "It may be possible, but it changes the building's use and usually needs zoning approval as well as a building permit. Check with the city before drawing it."
+  },
+  {
+   "q": "Can I open the kitchen to the living room?",
+   "a": "Often, if the wall's load is carried by a new beam. An engineer or experienced builder should confirm before demolition."
+  },
+  {
+   "q": "Do the neighbors need notice?",
+   "a": "In a condo, the association rules usually require it. In any shared building, telling the other units about noisy days and water shut-offs avoids complaints."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); USGS elevation; state permit table; IRC R310."
+}

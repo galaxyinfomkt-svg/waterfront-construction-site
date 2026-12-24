@@ -1,0 +1,48 @@
+{
+ "service": "decks",
+ "town": "boston",
+ "meta": "Decks in Boston, MA: small rear yards, ledgers against brick, roof decks over old framing, 91 frost nights a year, low ground near the harbor, permits.",
+ "answer": "A Boston deck is often built on a lot measured in feet, behind a row house or a multi-family, and sometimes on the roof because the yard is too small. Waterfront Construction builds attached and freestanding decks in the city. Framing choices, boards and railings in general are on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Footings for a freeze-thaw winter",
+   "paragraphs": [
+    "Thirty years of federal climate averages give Boston 91 nights of frost in a typical year, with a range from 64 to 110, plus 23 days when the thermometer never climbs above freezing. Ground that freezes and thaws that often lifts any pier that does not reach below the frost line, and a deck that heaves unevenly pulls its ledger bolts and loosens its rails.",
+    "In a narrow back yard, footings often land next to an old foundation, a buried oil tank line or a neighbor's fence. Dig test holes where the piers will go before the plan is final. A hole can turn up fill, brick rubble or an old foundation, and a pier poured on loose fill moves just as a shallow one does."
+   ]
+  },
+  {
+   "heading": "Brick walls, old ledgers and roof decks",
+   "paragraphs": [
+    "Against a wood-framed wall, the ledger is bolted through the band joist after a strip of siding comes off, with flashing lapped over the top. Against brick, the ledger needs masonry anchors set into sound brick, and soft or recently repointed mortar may not hold them. Often the simpler answer is a freestanding deck: a beam on its own posts a few inches off the wall, so the building carries no deck load at all.",
+    "Roof decks are a separate job. The existing roof framing was sized for snow and a roofer, not for a group of people and planters, so the estimate should include a structural check of the rafters or joists before anything is promised. Sleepers sit on the roof without punching holes through it wherever possible, the membrane needs protection under every bearing point, and the rail height and the access, by hatch or by a stair enclosure, have to be settled with the building official."
+   ]
+  },
+  {
+   "heading": "Low ground near the water",
+   "paragraphs": [
+    "The city centre sits about 48 feet above sea level, and many streets lie low along the harbor and the rivers. Any deck within 100 feet of a wetland or other protected resource area may need the Conservation Commission's review before the building permit, under the state wetlands rules (310 CMR 10.02). Ask about it at the start, not after the drawings are done. An attached deck always needs a permit; our [Boston page](/service-areas/boston) explains where to file."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck of ours on video",
+  "text": "Our 52-second walk-around video shows a ground-level deck and stairs in Massachusetts: pressure-treated rails and balusters, white lattice skirting, gray boards and treads with white risers. The town is not published. It is a yard deck, so it says nothing about a roof deck or a ledger on brick."
+ },
+ "faqs": [
+  {
+   "q": "Can a deck be attached to a brick row house?",
+   "a": "It can, if the brick and mortar are sound enough for masonry anchors. A freestanding frame set just off the wall avoids the question and keeps water away from the masonry."
+  },
+  {
+   "q": "Do I need an engineer for a roof deck?",
+   "a": "Expect to. Someone has to confirm that the roof structure below can carry people, furniture and snow before a deck goes on top."
+  },
+  {
+   "q": "Composite or pressure-treated boards on a small city deck?",
+   "a": "Composite costs more up front and needs no staining. Treated boards cost less and need sealing every few years. Both sit on a treated frame."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; USGS elevation; 310 CMR 10.02; boston.gov ISD, read 2026-12-24."
+}

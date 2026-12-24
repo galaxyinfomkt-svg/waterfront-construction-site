@@ -1,0 +1,50 @@
+{
+ "service": "window-replacement",
+ "town": "warren",
+ "meta": "Window replacement in Warren, MA: electric heat in 29% of homes, oil in 27%, wood in 13%, sash-weight frames and lead-safe work. Free written estimate.",
+ "answer": "Waterfront Construction replaces windows in Warren, about 29 miles west of our Northborough shop. Heating bills in Warren are paid in an unusual mix of fuels, and that mix is a good guide to which glass is worth paying for. Frame materials and installation methods in general are on our [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Five fuels, one decision about glass",
+   "paragraphs": [
+    "Of Warren's 2,176 occupied homes, the 2020-2024 Census survey finds 638 heated mainly by electricity, 592 by fuel oil and 450 by utility gas. Another 288, or 13%, burn wood, and 157 use bottled propane.",
+    "Those numbers change what a window upgrade is worth. Electric resistance heat and oil are the expensive ways to warm a room, so in a house running on either one, a lower U-factor and a warm-edge spacer pay back faster than they would in a gas-heated house. Ask for the U-factor and solar heat gain coefficient of each unit in writing and compare them on the same label (NFRC). In a room where a wood stove runs hard all winter, the problem is often the opposite: a cold, drafty sash beside an overheated room. Sealing the rough opening around the new frame with low-expansion foam and backer rod matters as much as the glass in that case.",
+    "If the house has a heat pump, the same logic applies as for electric heat, with one more reason to tighten the openings: a smaller heat load lets the equipment run in its efficient range."
+   ]
+  },
+  {
+   "heading": "Insert or full frame on an old opening",
+   "paragraphs": [
+    "An insert unit slides into the existing frame after the sashes, stops and weights come out. It keeps the interior trim and the exterior casing and needs no siding work. It only makes sense if the old jamb and sill are sound and square. On houses from before 1940, the sill is the part to probe first, because it has been taking water for decades. The hollow weight pockets beside the jambs also need to be filled with insulation before the insert goes in, or they stay open chimneys for cold air.",
+    "A full-frame replacement takes everything out to the rough opening. It costs more and disturbs the trim, but it allows new flashing tape, a sloped sill pan and a fresh look at the header. Where rot is found or the opening is out of square, it is usually the only sound choice."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "Under Massachusetts rules, replacing a window in a house built before 1978 counts as lead-safe work every time, no matter how small the job. Expect plastic containment inside and out, HEPA cleanup and a written record. A building permit is also required for replacement windows in Massachusetts; how to file in Warren is on our [Warren page](/service-areas/warren)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our documented work",
+  "text": "Our window photos come from the Lynnfield addition and exterior remodel, about 63 miles east of Warren: black units including three arched tops, with the existing second floor wrapped and refitted with new windows. They show new installations in wrapped walls, not inserts in old weighted frames."
+ },
+ "faqs": [
+  {
+   "q": "Are triple-pane windows worth it here?",
+   "a": "In a house heated by electric baseboard or oil they can be, on the north and west sides especially. Compare the NFRC U-factor of double and triple units side by side before deciding."
+  },
+  {
+   "q": "Can the old wood sashes be kept instead?",
+   "a": "Sometimes. Weatherstripping and a good storm window can bring an old sash close to a basic replacement, but the lead rules still apply to work on the painted parts."
+  },
+  {
+   "q": "Do you fill the old weight pockets?",
+   "a": "The estimate should say how the pockets are handled. Leaving them empty next to a new insert defeats much of the point of the upgrade."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25040, B25034); 454 CMR 22.00.",
+ "derived": {}
+}

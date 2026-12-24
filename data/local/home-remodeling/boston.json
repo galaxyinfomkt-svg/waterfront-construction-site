@@ -1,0 +1,44 @@
+{
+ "service": "home-remodeling",
+ "town": "boston",
+ "meta": "Home remodeling in Boston, MA: condo units in large buildings, bearing walls in old multi-families, basement bedrooms, association approval and permits.",
+ "answer": "In Boston, 143,986 homes sit in buildings of five or more units, so a remodel here is often a change of layout inside one condo, carried out under an association's rules. Waterfront Construction also opens up older two- and three-families and single houses. How a remodel is planned and run from start to finish is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Working inside a larger building",
+   "paragraphs": [
+    "The unit owner controls the inside of the unit, but walls, floors and ceilings can be common property under the master deed, and so are the pipes and the structure. Read the condo documents before designing anything. An association may want plans, a schedule and the contractor's paperwork submitted for approval before the first wall comes down.",
+    "Floors are a frequent sticking point. Replacing carpet with hardwood or tile carries sound into the unit below, and condo rules may require an underlayment that meets a stated sound rating. Work hours, elevator use, parking for a dumpster and how debris leaves the building all belong in the plan as well, because the neighbors will hold the owner to them."
+   ]
+  },
+  {
+   "heading": "Opening walls in an old structure",
+   "paragraphs": [
+    "Taking out or moving a wall needs a building permit in Massachusetts, and the first question is whether the wall carries load. In an older multi-family, a center wall often supports the floors above, and the framing may be balloon-style, with studs running past each floor. Removing such a wall means a beam sized by an engineer, posts that land on something solid, and temporary shoring while the work is done.",
+    "Opened walls also bring the trades in. Any new or moved plumbing, gas or wiring is permitted separately by the licensed plumber, gas fitter or electrician. A remodel is the right time to replace old wiring rather than extending it, and to air-seal and insulate an exterior wall once its plaster is off."
+   ]
+  },
+  {
+   "heading": "Basements and changes of use",
+   "paragraphs": [
+    "A finished basement that will include a bedroom needs an emergency escape opening under the residential code (IRC R310), sized so a person can climb out and a firefighter can climb in. Old city basements can be low and damp, so check headroom and water before planning finished space. Turning a two-family into a single house, or the reverse, can raise zoning questions as well as permit ones, so ask the city before planning around it. Where to file is on our [Boston page](/service-areas/boston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Who approves a layout change in my condo?",
+   "a": "The city through the building permit, and usually the association under its master deed and rules. Get the board's written approval first."
+  },
+  {
+   "q": "Can I remove the wall between my kitchen and living room?",
+   "a": "If it is not bearing, usually yes with a permit. If it carries the floors above, an engineer sizes a beam and the plan is reviewed with the permit."
+  },
+  {
+   "q": "Can my basement become a bedroom?",
+   "a": "Only with an egress window or door that meets IRC R310, enough headroom and a dry space. Check all three before designing it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); IRC R310; Massachusetts building and trade permit rules; boston.gov ISD, read 2026-12-24."
+}

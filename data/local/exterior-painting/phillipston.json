@@ -1,0 +1,47 @@
+{
+ "service": "exterior-painting",
+ "town": "phillipston",
+ "meta": "Exterior painting in Phillipston, MA: prep for Federal and Greek Revival clapboards, lead rules on old trim, and no local colour review.",
+ "answer": "The state's historic inventory records 18 Federal and 7 Greek Revival buildings in Phillipston, and houses of that age carry many coats of old paint on wood that is still worth keeping. Products and steps are covered on our [exterior painting page](/services/exterior-painting); town figures are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Paint on 1800s wood",
+   "paragraphs": [
+    "Of the 63 buildings in the inventory, 34 are dated to the 1800s and 4 to the century before. Their clapboards and trim are usually old-growth wood, dense and stable, which holds paint well as long as the coating underneath still grips. The trouble is thickness. After many repaints, the film cracks across the grain, then lifts in plates down to bare wood.",
+    "Prep decides the result. Loose paint is scraped back to a sound edge, the edges feathered so the next coat does not show a ridge, and bare wood primed the same day with a primer suited to old wood. Where the cracking pattern covers a whole wall, a full strip of that wall may be cheaper over time than repainting over failure every few years. The estimate should say which walls get spot prep and which get more.",
+    "Caulk vertical joints and gaps around trim, never the underside of the clapboard laps. Those small gaps let moisture from inside the wall escape; sealing them traps it and pushes the next coat off."
+   ]
+  },
+  {
+   "heading": "Lead on older surfaces",
+   "paragraphs": [
+    "The Census places 12% of Phillipston's homes before 1940, and paint on any house built before 1978 should be assumed to contain lead until tested. Paid work that disturbs more than 20 square feet outside brings in the state lead-safe rules: ground covering, controlled scraping and a defined cleanup.",
+    "Ask how chips will be collected, how the crew will keep debris out of garden beds and wells, and which removal methods it will not use. Open-flame burning and dry power sanding without dust collection are the methods to rule out. Window sashes and porch railings, which get handled and rubbed, usually carry the worst dust."
+   ]
+  },
+  {
+   "heading": "Colour around the common",
+   "paragraphs": [
+    "The Phillipston Center Historic District is on the National Register, but the town has no local historic district, so no commission reviews paint colour before work starts. The choice stays with the owner.",
+    "The painting season on high ground is short at both ends. Ask the painter for the product's minimum application temperature and how late in the day coats will stop, so dew does not land on wet paint."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Do I need permission to repaint near Phillipston's common?",
+   "a": "No local commission reviews colour in Phillipston. National Register listing alone places no colour rule on a private house."
+  },
+  {
+   "q": "Why is my paint peeling in sheets down to bare wood?",
+   "a": "Usually too many layers have built up, or water is getting into the wall from behind. Both need fixing before a new coat will hold."
+  },
+  {
+   "q": "Should old clapboards be replaced instead of painted?",
+   "a": "Sound old-growth boards are worth keeping. Replace only split or rotted pieces and match the profile."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; Census ACS 2020-24 (B25034); 454 CMR 22.00.",
+ "derived": {}
+}

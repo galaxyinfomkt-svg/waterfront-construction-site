@@ -1,0 +1,51 @@
+{
+ "service": "home-additions",
+ "town": "malden",
+ "meta": "Home additions in Malden, MA: few single-family lots, the accessory unit rule, stretch-code energy targets and 40 psf roof snow. Free written estimate.",
+ "answer": "Waterfront Construction builds additions in Malden, a city where single-family houses make up only 24% of homes, so most lots are small and many are already crowded. Zoning, the state's accessory dwelling unit rule and the energy code shape an addition here before the framing does. The general process is on our [home additions page](/services/home-additions), and the city's housing is on the [Malden page](/service-areas/malden).",
+ "sections": [
+  {
+   "heading": "Room to grow on a city lot",
+   "paragraphs": [
+    "Census tables count 6,622 detached single-family houses in Malden, about 24% of all homes. Those are the lots where an addition is most likely to fit, and even there, side and rear setbacks in the zoning code can leave little ground to build on. Building up, with a second story over an existing one-story wing or a dormer across the rear roof, often gets more space than spreading out.",
+    "Before paying for drawings, get the lot measured against the zoning setbacks, height limit and lot coverage. If the addition does not fit as of right, a zoning variance or special permit hearing comes before the building permit, and that adds time.",
+    "With the Census median home value at $633,500, the cost of an addition should be weighed against what the extra rooms add, and an itemized bid makes that comparison possible."
+   ]
+  },
+  {
+   "heading": "The accessory dwelling unit rule",
+   "paragraphs": [
+    "Since February 2, 2025, Massachusetts allows one accessory dwelling unit by right in single-family zones, up to 900 square feet or half the size of the main house, whichever is smaller. That can be an addition, a converted garage or a basement unit with its own entrance. Parking, design and some details are still set locally, so ask the city how its zoning treats one before you design it.",
+    "An accessory unit is a separate home: it needs its own egress, smoke and carbon monoxide alarms, and a plan for heat and hot water. Ask whether the existing gas service and electrical panel have enough capacity for a second kitchen."
+   ]
+  },
+  {
+   "heading": "Energy code, snow and joining the old house",
+   "paragraphs": [
+    "Malden has followed the state's stretch energy code since January 1, 2017, which sets the insulation, air-tightness testing and window performance the new walls must reach. New construction will usually be tighter than the house it joins, so the plan should say how heat reaches the new rooms and how the old wall where the two meet is sealed.",
+    "The state residential code puts the ground snow load here at 40 psf, with 30 psf on a flat roof. Where a new roof meets an existing taller wall, drifting snow piles up, and rafter sizes and flashing have to allow for it. Matching the old house means aligning floor heights, trim lines and roof pitch, which is easier to plan before framing than to fix after. If the house drains to a septic system rather than a public sewer, an added bedroom also goes to the Board of Health for review."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition on video",
+  "text": "Our framing videos come from an addition in Lynnfield, about 8 miles north of Malden, filmed in winter: new walls sheathed in green ZIP System panels above a gray-sided first floor, with roof framing and red roof sheathing going on. They show structure and sheathing, not finished rooms or an accessory unit."
+ },
+ "faqs": [
+  {
+   "q": "Is a second story or a rear addition cheaper on a small lot?",
+   "a": "It depends on the foundation and the existing roof. A rear addition needs new footings; a second story needs the walls and foundation below to carry it. An engineer's check answers which is simpler for your house."
+  },
+  {
+   "q": "Can I rent out an accessory dwelling unit?",
+   "a": "The state rule allows the unit; rental rules are local. Ask the city what applies before you plan on income from it."
+  },
+  {
+   "q": "Will the addition match the old siding and windows?",
+   "a": "It can, if the materials are chosen together. Sometimes re-siding the whole house at the same time gives a cleaner match than chasing an old profile."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25077); Mass. DOER adoption list; 780 CMR Table 301.2(2); state ADU rule, 2025.",
+ "derived": {}
+}

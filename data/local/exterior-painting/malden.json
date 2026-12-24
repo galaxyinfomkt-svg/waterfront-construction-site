@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "malden",
+ "meta": "Exterior painting in Malden, MA: Queen Anne and Italianate trim, lead-safe scraping, colour choices with no local historic district. Free estimate.",
+ "answer": "Waterfront Construction repaints exteriors in Malden, where the state's historic inventory records 86 Queen Anne buildings, 74 Colonial Revival and 43 Italianate. Trim on houses of those styles takes far more prep than flat clapboard, and much of it carries lead paint. Paint systems and prep in general are on our [exterior painting page](/services/exterior-painting); historic listings are on the [Malden page](/service-areas/malden).",
+ "sections": [
+  {
+   "heading": "The styles on Malden's streets",
+   "paragraphs": [
+    "Of the 544 Malden properties in the Massachusetts Historical Commission inventory, the most recorded styles are Queen Anne (86), Colonial Revival (74), Italianate (43), Classical Revival (33), Victorian Eclectic (29) and Greek Revival (23). Those are inventory entries, not every old house in the city, but they show what the older streets look like.",
+    "Each style brings its own work. Queen Anne houses mix shingle patterns, spindles, turned porch posts and several trim profiles on one wall. Italianate houses carry deep cornices with brackets, where water sits on top and paint fails first. Colonial Revival trim is plainer, but wide corner boards and porch columns still need sanding along every edge.",
+    "On houses like these, the estimate should separate body, trim, porches and sash so you can see where the hours go. Rotted brackets or column bases should be repaired or remade before priming; paint over soft wood will not last a season."
+   ]
+  },
+  {
+   "heading": "Scraping old layers safely",
+   "paragraphs": [
+    "A house built before 1978 almost certainly has lead in its lower layers. Once paid work disturbs more than 20 square feet of painted exterior surface, Massachusetts lead-safe rules apply: ground covers, misting, no open-flame burning or uncontained power sanding, and daily cleanup. Ask how chips will be contained on a lot where the neighbor's driveway is a few feet away.",
+    "After scraping, bare wood should be spot-primed the same day with a primer the topcoat maker approves. Gaps at trim joints get caulk; open checks in clapboard get filled. The weather decides the rest: paint needs surface and air temperatures inside the label range, and dew on a cold morning can ruin a coat that looked dry."
+   ]
+  },
+  {
+   "heading": "Colour, districts and permits",
+   "paragraphs": [
+    "The state inventory shows no local historic district in Malden, so no district commission is recorded to review exterior colour. A condominium association, however, often controls it, and its approval belongs in writing before work starts. Painting does not need a building permit under the Massachusetts building code, although repairing structure, such as a porch, can."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my paint contains lead?",
+   "a": "Age is the first clue: paint applied before 1978 may contain it. A lead inspection or test kits on several layers settle the question, and the prep plan should follow the result."
+  },
+  {
+   "q": "Can the house be painted in two phases?",
+   "a": "Yes. Doing the weather sides first and the protected sides the following year is common, as long as both phases use the same product line and colour formula."
+  },
+  {
+   "q": "Is it worth stripping all the old paint?",
+   "a": "Usually not on the whole house. Full stripping is slow and raises lead exposure. Removing loose paint to a sound edge and priming properly gives a lasting surface for most walls; trim with heavy buildup is the exception."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

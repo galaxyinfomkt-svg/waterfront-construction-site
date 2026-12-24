@@ -1,0 +1,46 @@
+{
+ "service": "interior-painting",
+ "town": "warren",
+ "meta": "Interior painting in Warren, MA: 54% of homes built before 1980, lead rules room by room, plaster repair, and wood-stove soot on ceilings. Free estimate.",
+ "answer": "Inside Warren homes, about 29 miles west of Northborough, Waterfront Construction repaints walls, ceilings and trim. More than half of the town's housing predates 1980, so old paint layers, plaster and lead rules set the scope before any color is chosen. Our interior process in general is on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old paint, room by room",
+   "paragraphs": [
+    "The 2020-2024 Census survey puts 54% of Warren's homes before 1980. For a pre-1978 house, the state lead rules apply indoors as soon as the job disturbs over 6 square feet of paint in any one room. Scraping a peeling window stool, sanding stair treads or cutting into a plaster wall around a door casing can pass that quickly.",
+    "When the threshold is crossed, the room is sealed with plastic, floors are covered, sanding is done wet or with a HEPA-vacuum sander, and cleanup ends with a HEPA vacuum and wet wipe. Painting over sound old paint without disturbing it is not covered by the rule, which is why the estimate should say room by room which surfaces get scraped and which only get cleaned and primed."
+   ]
+  },
+  {
+   "heading": "Plaster, trim and soot",
+   "paragraphs": [
+    "Plaster walls in older houses crack along the lath, bulge where the keys have broken, and show old patches under a thin coat of paint. Plaster that has let go of its lath can be pinned back with screws and plaster buttons plus adhesive, cracks bridged with mesh tape and a hardening compound, and the repair skim-coated before primer. Caulk over a crack that still moves rarely survives a heating season.",
+    "Wood heats 13% of Warren's occupied homes. Burning wood deposits a greasy gray film on the ceiling and the top of the walls, heaviest near the stove or insert. Paint will not stick well to it, and the stain bleeds through latex. Wash those areas with a degreaser, rinse, and seal them with a stain-blocking primer (shellac-based where the staining is heavy) ahead of the topcoat. The same primer helps on old water stains from ice dams.",
+    "Original trim in an older house may have a dozen coats, some of them oil. Latex over oil peels unless the trim is deglossed and given a bonding primer first. Ask how the trim is tested and primed."
+   ]
+  },
+  {
+   "heading": "Occupied homes and rentals",
+   "paragraphs": [
+    "In a lived-in house the painter works around furniture and family, so rooms are done in an order that leaves bedrooms and the kitchen usable. In a rented unit, painting between tenants is the easiest time; the lead rules still apply to the surfaces disturbed. Interior painting needs no building permit. More about Warren is on our [Warren page](/service-areas/warren)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Which sheen works on old plaster?",
+   "a": "A flat or matte wall paint hides ripples and patches; trim and doors take satin or semi-gloss so they can be wiped. Bathrooms and kitchens need a moisture-rated product."
+  },
+  {
+   "q": "How much furniture has to move?",
+   "a": "Pictures, lamps and small things should be packed away. Big pieces can go to the middle of the room under plastic, except where lead-safe work calls for an empty room."
+  },
+  {
+   "q": "What about rooms with old wallpaper?",
+   "a": "Painting over paper that is tight to the wall works with a sealing primer, but seams tend to telegraph. Removing it gives a cleaner result."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 454 CMR 22.00.",
+ "derived": {}
+}

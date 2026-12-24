@@ -1,0 +1,46 @@
+{
+ "service": "exterior-painting",
+ "town": "warren",
+ "meta": "Exterior painting in Warren, MA: 267 inventoried historic buildings, 71 of them Greek Revival, no district color review, and lead-safe prep on old trim.",
+ "answer": "Warren, about 29 miles west of Northborough, is a town where Waterfront Construction's exterior painting work runs mostly into old wood under many coats. Many of its buildings go back to the 1800s, so preparation, not the finish coat, is where a paint job is won or lost. The coatings and steps we use in general are on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "The recorded old houses",
+   "paragraphs": [
+    "Mapped by MassGIS from the Massachusetts Historical Commission files, Warren's inventory holds 267 buildings: 17 dated before 1800, 231 from the nineteenth century, and one dated as far back as 1720. Greek Revival leads the recorded styles with 71 entries. Victorian Eclectic has 39, Italianate 23, Queen Anne 21 and Federal 13.",
+    "Every one of those styles exposes paint differently. Greek Revival fronts carry broad flat boards: corner pilasters, a wide band beneath the roof edge, a triangular gable trimmed like a temple front, and on those wide planes old paint cracks and lifts in sheets. Italianate and late Victorian houses bring brackets, porch spindles and lathe-turned columns, where scraping and spot priming eat the hours. Ask for that ornament to be priced on its own line."
+   ]
+  },
+  {
+   "heading": "Getting the old paint ready",
+   "paragraphs": [
+    "On wood with a century of coatings, the new paint is only as good as the layer it sits on. Loose and flaking paint comes off by hand scraping and, where needed, a low-heat tool or a HEPA-shrouded sander, never by open-flame burning or dry power sanding. Bare wood gets an oil-based or bonding primer; failed glazing on old window sashes gets cut out and redone; and open joints at corner boards and window casings get filled before the finish goes on. Two finish coats of exterior acrylic over that base hold up far longer than a single thick coat.",
+    "Peeling that comes back in the same spot every year is usually a moisture problem from inside the wall or a missing gutter, not a paint problem. Ask for those spots to be identified and for the cause to be named on the estimate.",
+    "Massachusetts lead-safe rules take over on any pre-1978 house once the exterior work disturbs more than 20 square feet of paint. On one of Warren's inventoried houses that happens within the first morning of scraping, so tarps, containment and cleanup belong in the written scope."
+   ]
+  },
+  {
+   "heading": "Choosing colors freely",
+   "paragraphs": [
+    "The state's data list no local or National Register historic district in Warren, so nobody outside the household approves a color scheme, and a paint job needs no building permit under the state code. A period palette or something new are equally open. Town details, including the permit office for other work, are on our [Warren page](/service-areas/warren)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Where can I see whether my house was inventoried?",
+   "a": "Search MACRIS, the Historical Commission's online database, by town and street. A listing there places no limits on paint color."
+  },
+  {
+   "q": "What time of year is right for exterior painting?",
+   "a": "When the air and the wood stay above the paint maker's minimum temperature day and night, and the siding is dry. Spring and fall frosts shorten that window, so jobs get scheduled with the forecast."
+  },
+  {
+   "q": "Is stain an option instead of paint?",
+   "a": "On cedar shingles or rough-sawn boards, a solid or semi-transparent stain often wears more evenly. Over old painted clapboards, paint is the right coating."
+  }
+ ],
+ "sources": "MHC MACRIS inventory via MassGIS; 454 CMR 22.00; 780 CMR.",
+ "derived": {}
+}

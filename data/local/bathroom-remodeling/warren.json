@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "warren",
+ "meta": "Bathroom remodeling in Warren, MA: 36% of homes are rented, small baths fitted into old houses, drain slope, outdoor venting and a tested shower membrane.",
+ "answer": "Bathrooms in Warren, about 29 miles west of Northborough, are rebuilt by Waterfront Construction from the subfloor out: drains, venting and waterproofing first, tile and fixtures last. A good share of Warren's houses went up before bathrooms were standard, and more than a third of its homes are rented; both shape the plan. Fixtures, tile and shower options are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Small rooms added to old houses",
+   "paragraphs": [
+    "A house built in the 1800s rarely had a bathroom. One added later usually took space from a bedroom, a back entry or a closet, often with a toilet drain notched through a floor joist and a tub set on framing never sized for a cast-iron fixture full of water. Before tile is chosen, the joists under the old tub and toilet should be looked at from below or through the opened floor. Sagging, cut or rotted framing gets sistered and the subfloor replaced; tile over a springy floor cracks along the grout lines within a season or two.",
+    "Drain slope is the next check. A shower or tub moved even a few feet needs a drain line falling about a quarter inch per foot back to the stack, and in a tight old floor there may not be the depth for it. That limits where a new walk-in shower can go, and it is worth settling at the first visit rather than after the layout is drawn."
+   ]
+  },
+  {
+   "heading": "Water and air",
+   "paragraphs": [
+    "Behind tile, the wall must be waterproof on its own. A shower should get cement board or foam board with a sheet or liquid membrane adhered over it, sloped to the drain, and the pan flood-tested overnight before the first tile goes down. Ask to see that test or a photo of it.",
+    "Duct the fan through a roof or wall cap to open air; a fan that blows into the attic just moves the moisture to the rafters. Pick its airflow for the room's volume and put it on a delay or humidity control so it keeps running after the shower ends. Outlets in a bathroom all need GFCI protection. Relocating any drain, for the toilet, the shower or the sink, means a licensed plumber files a plumbing permit; reframing walls brings a building permit, and retiling in place brings none. How those permits are routed in Warren is on our [Warren page](/service-areas/warren)."
+   ]
+  },
+  {
+   "heading": "Rented units and shared baths",
+   "paragraphs": [
+    "The Census survey finds 36% of Warren's occupied homes rented. For an owner remodeling a bath in a rental unit, the questions shift: how long the unit is without a working toilet, whether a temporary fixture can stay connected, and how to choose finishes that survive turnover. Solid-surface or tile shower walls, a one-piece toilet and a vanity top without seams hold up better than delicate materials. A shared hall bath in an owner-occupied house raises the same scheduling question for the family."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo record",
+  "text": "Our bathroom record collects finished shots from several of our Massachusetts jobs whose towns are not published. You will see tiled walk-in showers, a pair of neo-angle enclosures, a tub-shower closed by a hinged panel, and glass without frames on all of them. What sits under the tile, framing, drains and membranes, is not shown."
+ },
+ "faqs": [
+  {
+   "q": "Can the tub become a walk-in shower?",
+   "a": "Yes, where the drain can be reached with proper fall and the framing is solid. A shower with no curb needs the floor recessed or the room built up, which is harder in an older house."
+  },
+  {
+   "q": "Is my old iron tub worth keeping?",
+   "a": "A clawfoot or a built-in iron tub can be reglazed and set back, but it is very heavy even empty, so the joists beneath it should be checked first."
+  },
+  {
+   "q": "How do we manage with only one bathroom during the work?",
+   "a": "Ask how long the toilet will be out and whether it can be reset at the end of each day during the early stages. Plan around the tile and grout curing, when the room cannot be used."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034).",
+ "derived": {}
+}

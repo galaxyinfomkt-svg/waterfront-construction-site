@@ -1,0 +1,53 @@
+{
+ "service": "home-remodeling",
+ "town": "phillipston",
+ "meta": "Home remodeling in Phillipston, MA: opening walls in 1980s houses, pre-war framing, basement bedrooms that need an escape opening, permits.",
+ "answer": "Built mostly from 1980 on, Phillipston's housing makes a typical remodel there a question of changing the layout of a house that is decades old rather than centuries old, with trusses, drywall and modern wiring behind the walls. How we plan and stage a remodel is on our [home remodeling page](/services/home-remodeling); housing data and the permit desk are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Opening walls in newer houses",
+   "paragraphs": [
+    "The Census places 60% of the town's homes after 1980. Many houses of that period have roof trusses spanning wall to wall, which can leave interior partitions carrying no roof load. Others have stick-framed roofs with a bearing wall down the middle. The attic tells which: look at whether ceiling joists lap or splice over the wall you want to remove.",
+    "When a wall does bear load, it is replaced by a beam, usually engineered lumber, either dropped below the ceiling or set flush in it. The estimate should say which, who sizes it, and how the load gets down to the foundation through posts and footings. Ducts, drains and wiring in the wall need new routes, and those trades pull their own permits."
+   ]
+  },
+  {
+   "heading": "Older and mid-century frames",
+   "paragraphs": [
+    "Another 12% of Phillipston's homes predate 1940, and 10% come from the 1940s and 1950s. Opening those walls can reveal plaster on wood lath, balloon framing where the studs run from sill to roof with no fire blocking between floors, and old wiring such as knob-and-tube. Each needs a decision: blocking added at every floor line, old circuits replaced rather than extended, and plaster either repaired or taken down to the studs.",
+    "Any house built before 1978 brings in the state lead-safe rules when painted surfaces are demolished, so containment and cleanup belong on the written price."
+   ]
+  },
+  {
+   "heading": "Basements and other units",
+   "paragraphs": [
+    "Finishing a basement starts with moisture. Look for stains, efflorescence and a damp smell after heavy rain, and fix the grading and gutters outside before framing anything inside. A new basement bedroom needs an emergency escape opening under the building code, usually an egress window with a well deep enough to climb out of.",
+    "Phillipston has only 4 two-unit buildings and 4 buildings with five or more units, per the Census. A remodel in one of those also involves fire separation between units and, in larger buildings, the owners or association. Layout and wall changes in any house need a building permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "A larger project we documented",
+  "text": "Our Lynnfield project, about 55 miles east, combined a two-story addition with an exterior remodel of the main house. Its photos show framing, sheathing, windows and siding; they do not show interior layout changes, so they are not a direct example of the wall and basement work described here."
+ },
+ "faqs": [
+  {
+   "q": "How do I know if a wall is load-bearing?",
+   "a": "Check the attic and the basement. Joists that splice over the wall, or a beam or posts directly below it, point to a bearing wall. Confirm before demolition."
+  },
+  {
+   "q": "Can my basement become a bedroom?",
+   "a": "Yes, if it is dry and gets an emergency escape opening that meets code, plus a building permit."
+  },
+  {
+   "q": "What should I do if old knob-and-tube wiring turns up?",
+   "a": "Have an electrician replace those circuits in the remodelled area rather than extend them."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25024); IRC R310; 454 CMR 22.00.",
+ "derived": {
+  "60": "100-40",
+  "10": "6+4"
+ }
+}

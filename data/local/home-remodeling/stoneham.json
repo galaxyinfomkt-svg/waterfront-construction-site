@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "stoneham",
+ "meta": "Home remodeling in Stoneham, MA: condo units, two-families, bearing walls in ranches and split-levels, and basement bedrooms with escape openings.",
+ "answer": "Waterfront Construction remodels homes in Stoneham, where 3,055 units are in buildings of five or more and another 1,198 are in two- to four-unit buildings. Changing a layout in those homes involves more than the owner: associations, neighbors through the wall and shared systems. Our general [home remodeling page](/services/home-remodeling) describes the service.",
+ "sections": [
+  {
+   "heading": "Condominiums and multi-unit buildings",
+   "paragraphs": [
+    "In a condominium, the walls between units, the floor and ceiling structure and often the plumbing risers belong to the association. Before a design is drawn, get the master deed and rules: many require written approval, proof of the contractor's paperwork, set working hours and floor underlayment that limits noise to the unit below. Removing a partition inside the unit is usually allowed; moving a bathroom away from the stack may not be.",
+    "In Stoneham's two-, three- and four-family houses, the owner controls the whole building but shares it with tenants. Shutting off water or power affects everyone, so schedule it and tell them in advance. Fire separation between units and the common stair should stay intact; any opening there needs the building official's approval."
+   ]
+  },
+  {
+   "heading": "Opening up a ranch or a split-level",
+   "paragraphs": [
+    "Homes built in the 1960s and 1970s make up about a quarter of the town. A ranch or split-level from those decades typically has a bearing wall running down the middle under the ridge. Taking out that wall to join kitchen and living room means a beam, either dropped below the ceiling or flush with the joists, and posts that carry the load to footings in the basement. An engineer sizes it, and the building permit is issued on that drawing.",
+    "Older houses have their own issues: balloon framing in prewar houses can let fire and air travel from basement to attic inside the walls, so fire blocking belongs in the scope when walls are opened. Plumbing, gas and wiring that are moved or added need permits from licensed trades."
+   ]
+  },
+  {
+   "heading": "Finishing the basement",
+   "paragraphs": [
+    "A basement becomes living space only after the water question is answered. Check for stains, efflorescence and seasonal dampness, and fix grading, gutters or drainage first. Use moisture-tolerant materials against the foundation.",
+    "A bedroom in the basement must have an emergency escape and rescue opening under IRC R310, usually an egress window with a well, so plan that before the walls are framed. Permit and filing details are on our [Stoneham page](/service-areas/stoneham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can I remove a wall in my condo?",
+   "a": "Only with the association's written approval and a building permit if it is structural. Interior partitions are often allowed; walls between units are not yours to remove."
+  },
+  {
+   "q": "How do I know if a wall is bearing?",
+   "a": "Look at the joists in the basement or attic. If they rest on or splice over the wall, it is likely bearing. An engineer or the contractor should confirm before it comes out."
+  },
+  {
+   "q": "Can we live in the house during a remodel?",
+   "a": "In most cases, if the work is sealed off from the rest of the house and the kitchen or the only bath is planned around."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; 780 CMR.",
+ "derived": {
+  "1198": "785+413",
+  "24": "12+12"
+ }
+}

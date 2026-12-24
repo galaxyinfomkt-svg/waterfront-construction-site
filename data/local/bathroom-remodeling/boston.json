@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "boston",
+ "meta": "Bathroom remodeling in Boston, MA: rented units, baths over a neighbor's ceiling, small pre-war rooms, venting an interior bath and plumbing permits.",
+ "answer": "About 64% of Boston homes are rented, so a bathroom remodel in the city often happens in a unit with a tenant waiting to use it, or one floor above someone else's ceiling. Waterfront Construction remodels baths in rentals, condos and owner-occupied homes. Tile, fixtures and the general sequence are on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A bath that someone needs back",
+   "paragraphs": [
+    "When the only bathroom in a unit is torn out, the people living there need somewhere to go. For a rental, the landlord and tenant should agree before demolition on the dates, the hours of noisy work and whether a temporary toilet stays connected through the rough-in. A schedule written into the contract, with the order of demolition, plumbing, inspection, tile and fixtures, gives everyone a date to hold the job to.",
+    "In a two- or three-family, the bath above sits over the kitchen or bedroom below. Plaster stains on that ceiling can be the first sign of a failed pan or a leaking drain, and they are worth looking at during the estimate. Opening that ceiling from below may be the cleaner way to replace a drain, if the downstairs household agrees."
+   ]
+  },
+  {
+   "heading": "Small rooms and old drains",
+   "paragraphs": [
+    "A pre-war city bath can be compact: a five-foot tub alcove, a pedestal sink and a toilet on one wall. A cast-iron tub is heavy and usually comes out in pieces. Under the floor there may be a mortar bed several inches thick carrying the old tile, which changes the floor height when it comes up and has to be leveled before new tile goes down.",
+    "Moving the toilet, the shower drain or the vanity drain needs a plumbing permit taken out by a Massachusetts-licensed plumber. In a narrow room, moving the toilet even a short distance can run its new line into a joist, so check the framing direction before drawing a new layout."
+   ]
+  },
+  {
+   "heading": "Air and water",
+   "paragraphs": [
+    "The exhaust fan must vent directly outdoors, not into the attic or a chase. Row-house and multi-family baths can sit in the middle of the floor with no outside wall, so the duct runs up to the roof or across a ceiling to the nearest exterior wall; ask how and where it will leave the building. Every receptacle in the room needs GFCI protection.",
+    "Behind tile, a shower wall needs a waterproof membrane or board system, and the floor of a walk-in shower needs a properly sloped pan. In a building with a unit below, that layer protects a neighbor's ceiling as much as the bath itself. Wall moves add a building permit; where to file is on our [Boston page](/service-areas/boston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photos",
+  "text": "Our bathroom gallery collects photos from several remodels in Massachusetts, with the towns not published: tiled walk-in showers, two neo-angle glass showers and a tub-shower with a hinged glass panel. None of them is identified as a Boston rental or a unit above another home."
+ },
+ "faqs": [
+  {
+   "q": "Can the tenant keep using the bathroom during the work?",
+   "a": "Not during demolition and rough-in. Plan where the household will go for those days and write the dates into the contract."
+  },
+  {
+   "q": "Can a tub be swapped for a walk-in shower in an old bath?",
+   "a": "Often, if the drain can be repositioned and sloped correctly. A plumber should confirm the joist direction and the drain path first."
+  },
+  {
+   "q": "Is a permit needed to retile a Boston bathroom?",
+   "a": "Retiling alone needs no building permit. Moving drains needs a plumbing permit, and moving walls needs a building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); Massachusetts plumbing and building permit rules; boston.gov ISD, read 2026-12-24."
+}

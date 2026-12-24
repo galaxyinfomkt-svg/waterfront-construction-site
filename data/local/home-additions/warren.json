@@ -1,0 +1,50 @@
+{
+ "service": "home-additions",
+ "town": "warren",
+ "meta": "Home additions in Warren, MA: 1,321 detached houses, very little building since 2010, setbacks, septic review for a bedroom, and the 900 sq ft ADU rule.",
+ "answer": "Waterfront Construction plans and builds additions in Warren, about 29 miles west of Northborough. Warren has added very few new homes since 2010, so extra space here tends to come from enlarging the houses already standing. How we approach additions in general is on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Growing the house instead of moving",
+   "paragraphs": [
+    "Detached houses account for 1,321 of Warren's 2,329 homes, and single-family homes of all kinds make up 57% of the stock. Only 3% of the town's housing dates from the 2010s, and the survey finds no measurable share built since 2020. With that little new construction, a family room, a first-floor bedroom or an in-law unit usually means building onto the lot you already own.",
+    "The lot sets the first limits. Zoning setbacks from the front, side and rear lines decide where an addition can go and how big its footprint can be, and the plot plan for the building permit has to show them. Get a copy of the deed plan or a survey early; an addition that crosses a setback needs zoning relief before the building permit can move."
+   ]
+  },
+  {
+   "heading": "Septic, bedrooms and the ADU rule",
+   "paragraphs": [
+    "A house on a private septic system is sized for a number of bedrooms under Title 5, the state septic code. An addition that creates a new bedroom, or a room that could be used as one, goes to the Board of Health for review, and a system that is too small or failing may need an upgrade first. That review belongs at the start of the project, before drawings are finished.",
+    "Since February 2, 2025, Massachusetts allows one accessory dwelling unit by right on a single-family lot, up to 900 square feet or half the floor area of the main house, whichever is smaller. That opens a path to an in-law apartment as an addition or over a garage, still subject to the building code and septic capacity."
+   ]
+  },
+  {
+   "heading": "Joining new framing to an old frame",
+   "paragraphs": [
+    "Additions to older Warren houses meet frames that are rarely plumb, floors that are out of level and ceilings at odd heights. The tie-in should be planned so the new floor lines up at the doorway, with a step designed in where it cannot. New foundations go below frost on undisturbed soil, and the old foundation wall at the joint should be checked for cracks and water before it is opened.",
+    "Rooflines need the most care. A new roof that dumps water into a valley against the old wall, or ties into an old roof with different pitch and shingles, is where leaks start. Matching siding profile, trim widths and window proportions keeps the addition from looking stuck on. The permit and the Warren office are covered on our [Warren page](/service-areas/warren)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition filmed while framing",
+  "text": "One of our addition records is a set of winter site videos from Lynnfield, about 63 miles east of Warren. New walls sheathed in green ZIP System panels rise above the gray-sided first floor, and the roof framing and red roof sheathing are going on. It shows framing and sheathing on an existing house, not septic review, zoning or finish work."
+ },
+ "faqs": [
+  {
+   "q": "Is it cheaper to build up or out?",
+   "a": "Going up saves a new foundation and keeps the lot open, but the existing walls and footings must carry the new floor, which an engineer may need to confirm. Going out keeps the old structure untouched."
+  },
+  {
+   "q": "Does a new home office count as a bedroom for septic?",
+   "a": "It can, depending on its size, closet and door. The Board of Health decides, so describe the room honestly when asking."
+  },
+  {
+   "q": "Can an addition be heated by the existing system?",
+   "a": "Sometimes the boiler or furnace has spare capacity; often a ductless heat pump in the new space is simpler. A heat-load calculation settles it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); 310 CMR 15.000; MA ADU law, effective 2025.",
+ "derived": {}
+}

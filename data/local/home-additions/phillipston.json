@@ -1,0 +1,58 @@
+{
+ "service": "home-additions",
+ "town": "phillipston",
+ "meta": "Home additions in Phillipston, MA: zoning relief and the ZBA site plan, septic review for a new bedroom, the 900 sq ft ADU rule, matching the house.",
+ "answer": "Adding floor area in Phillipston begins at the Building Department in Town Hall, 50 The Common, and an addition that needs zoning relief also goes to the Zoning Board of Appeals with a site plan showing the well and the septic system. The design and framing steps are on our [home additions page](/services/home-additions); housing figures are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Zoning before drawings",
+   "paragraphs": [
+    "An addition needs a building permit and has to meet the town's setbacks. When it does not, the path runs through the ZBA. According to the town's procedures, the application for a special permit or variance comes with a denial letter from the Inspector of Buildings and a site plan of the existing structures, the well and the septic system. Once the board decides, the owner returns to the Building Department to apply for the building permit itself.",
+    "A town bylaw also requires the property owner to be current on municipal taxes and charges before any permit is issued. Check both points, and confirm the setback distances for your lot with the department, before paying for detailed drawings."
+   ]
+  },
+  {
+   "heading": "Septic, well and a new bedroom",
+   "paragraphs": [
+    "The ZBA form assumes a well and a septic system on the plan. If your house is on septic, adding a bedroom triggers a Board of Health review under the state's Title 5 rules, because septic capacity is sized by bedrooms, not by square footage. Locate the tank, the distribution box and the leach field before choosing where the addition goes; building over or beside them can rule out the design.",
+    "A room labelled an office or den may still be counted as a bedroom for septic purposes, depending on how the Board of Health reads the plan. Settle the label with the Board of Health early rather than after framing."
+   ]
+  },
+  {
+   "heading": "An accessory unit by right",
+   "paragraphs": [
+    "Since February 2, 2025, Massachusetts lets a single-family lot have one accessory dwelling unit by right, up to 900 square feet or half the size of the main house if that is smaller. For a parent or an adult child, that can be simpler than a variance, though septic, setbacks and the building code still apply."
+   ]
+  },
+  {
+   "heading": "Matching the house you have",
+   "paragraphs": [
+    "The Census dates only 4% of Phillipston's homes to 2010 or later, so an addition usually joins a house from the 1980s to the 2000s. Matching the roof pitch, the eave line, the siding profile and the window head heights makes the new part look original. The floor of the addition should line up with the existing floor, and its foundation must reach below frost like the house.",
+    "Plan the heat early. Extending an oil-fired hot-water zone into the addition is one option; a separate heat pump is another, and the choice affects wiring, wall depth and window placement."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "An addition from the ground up",
+  "text": "Our Needham porch addition, about 49 miles east, was photographed from the excavation and new concrete foundation through the framing of the porch posts and roof. It shows the build sequence; it does not show a septic review or a zoning appeal."
+ },
+ "faqs": [
+  {
+   "q": "Do I need the ZBA for every addition in Phillipston?",
+   "a": "No. Only when the addition does not meet zoning, for example a setback. A conforming addition goes straight to the building permit."
+  },
+  {
+   "q": "Will a new bedroom require a new septic system?",
+   "a": "Not always. The Board of Health reviews whether the existing system's capacity covers the added bedroom under Title 5."
+  },
+  {
+   "q": "Can I build an in-law apartment?",
+   "a": "One accessory unit up to 900 square feet, or half the main house if smaller, is allowed by right on a single-family lot, subject to the other codes."
+  }
+ ],
+ "sources": "Phillipston Building Dept. and ZBA pages, read 2026-12-24; Census ACS 2020-24 (B25034); 310 CMR 15.000; MA ADU law.",
+ "derived": {
+  "4": "2+2"
+ }
+}

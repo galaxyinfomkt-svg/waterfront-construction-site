@@ -272,6 +272,13 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Building Department, Charles E. Shepard Municipal Building, 48 High Street, Warren. The town posts PDF permit application forms (a separate one for one- and two-family dwellings, one for commercial buildings, one for mechanical/sheet metal work, plus a solid-fuel appliance form and a fee schedule); no online filing portal was found. Building inspections are by appointment. Plumbing and gas permits are coordinated through the Board of Health, not the Building Department.",
+  "permitSource": "https://warren-ma.gov/216/Building-Department ; https://warren-ma.gov/231/Building-Permit-Applications-and-Informa ; https://warren-ma.gov/Directory.aspx?DID=17 (town site refused automated reading (connection refused) on 2026-12-24; read through the search-engine copy)",
+  "historicDistrictRule": "The MHC data list no local historic district (M.G.L. c.40C) and no National Register district in Warren, so exterior changes go to no design commission.",
+  "checked": "2026-12-24",
+  "notConfirmed": "Office hours (pages conflict: Mon-Thu vs Mon-Wed, not used), inspector names, whether applications can be emailed or mailed, wetlands/conservation filing details, and any demolition delay bylaw."
+ },
  "_allowedNumbers": [
   "0",
   "2",
@@ -284,6 +291,7 @@
   "9",
   "10",
   "11",
+  "12",
   "13",
   "15",
   "17",
@@ -291,11 +299,13 @@
   "21",
   "22",
   "23",
+  "24",
   "27",
   "29",
   "31",
   "36",
   "39",
+  "40",
   "41",
   "48",
   "49",
@@ -313,6 +323,7 @@
   "162",
   "167",
   "202",
+  "216",
   "231",
   "267",
   "288",
@@ -327,6 +338,7 @@
   "1991",
   "2020",
   "2024",
+  "2026",
   "2176",
   "2329",
   "25003",

@@ -1,0 +1,49 @@
+{
+ "service": "door-installation",
+ "town": "chelsea",
+ "meta": "Door installation in Chelsea, MA: row-house entries on the sidewalk, shared front doors of multi-unit buildings, sills, swing and the permit.",
+ "answer": "Waterfront Construction installs entry, storm and patio doors in Chelsea, a city 31 miles east of our Northborough base. Many Chelsea doors open straight onto a stoop or the sidewalk, or serve a stair hall shared by several apartments, and that shapes the choice more than the style does. The [door installation page](/services/door-installation) explains door types; here is what Chelsea adds.",
+ "sections": [
+  {
+   "heading": "Row houses and doors on the street",
+   "paragraphs": [
+    "The Census counts 626 attached single-family homes in Chelsea, and the state's historic inventory records 69 buildings in the row house style. A row-house entry often sits at the top of a few masonry steps with little or no landing, which limits the swing: an outswing door can push a visitor back off the top step, while an inswing door needs clear floor inside a narrow front hall.",
+    "The threshold height matters too. Raise the sill to keep rain out and the step up from the landing grows; set it low and wind-driven water from the street side finds its way under. Ask for a sill pan under the new threshold, sloped to the outside, and for the stoop's top step to be checked for pitch toward the door, since a step that drains back is a common cause of a rotted sill."
+   ]
+  },
+  {
+   "heading": "The shared front door and the apartment doors",
+   "paragraphs": [
+    "In a two-family or triple-decker, the front door often opens into a common stair used by every unit, and it takes far more cycles than a single-family entry. A heavier hinge, a closer sized for the door and a strike plate fastened into the framing instead of only the jamb, all earn their cost on that door.",
+    "Doors from each apartment into a shared hall are a separate question. In buildings with several units, those doors may have to meet fire-rating and self-closing rules, so a decorative replacement can fail inspection. Ask ISD before ordering.",
+    "Whether replacing an exterior door in the same opening needs a permit is left by the state to the local building official, and we could not confirm Chelsea's answer. The office to ask is listed on our [Chelsea page](/service-areas/chelsea)."
+   ]
+  },
+  {
+   "heading": "Lead and the old frame",
+   "paragraphs": [
+    "Swapping a slab in an old painted frame is usually small enough to stay under the state lead thresholds. Tearing out the whole frame and casing on a pre-1978 building can cross them. The estimate should say which kind of job it is, because the second needs lead-safe setup and cleanup."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Doors in our photo records",
+  "text": "Our only case study tagged for doors is the Lynnfield addition and exterior remodel, about 10 miles north, where the new openings went into wrapped walls next to a new front porch. It is a detached single-family house, so it does not show a row-house stoop or a shared entry."
+ },
+ "faqs": [
+  {
+   "q": "Can I put a storm door on a row-house entry?",
+   "a": "Usually, if the stoop leaves room for it to swing without crowding the step. On a very shallow landing, a storm door can be more hazard than help."
+  },
+  {
+   "q": "What about a back door onto a porch?",
+   "a": "The porch roof shelters it, but the porch floor often pitches toward the house as it settles. Check that before choosing the sill height."
+  },
+  {
+   "q": "Is a fiberglass or steel door better here?",
+   "a": "Both work. Steel dents and can rust at the bottom edge in salty air if the paint is scratched; fiberglass resists that and can be stained. Price both on the same estimate."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); MHC MACRIS via MassGIS; state permit table; 454 CMR 22.00."
+}

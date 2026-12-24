@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "boston",
+ "meta": "Exterior painting in Boston, MA: Italianate brackets, Queen Anne shingles, Second Empire dormers, lead-safe prep and Landmarks Commission color questions.",
+ "answer": "Painting the outside of a Boston house usually means a lot of trim: brackets, cornices, bays, porch columns and patterned shingles on buildings that the state has recorded as historic. Waterfront Construction paints existing wood siding and trim in the city. Paint systems and prep steps in general are explained on our [exterior painting page](/services/exterior-painting).",
+ "sections": [
+  {
+   "heading": "What the city's styles ask of a painter",
+   "paragraphs": [
+    "Of the 16,552 Boston buildings on the Massachusetts Historical Commission inventory, the styles recorded most often are Colonial Revival (2,539), Italianate (2,294), Queen Anne (1,548), Greek Revival (1,436), Classical Revival (1,267) and Second Empire (723). Each one shifts where the hours go.",
+    "Italianate fronts carry deep cornices on scrolled brackets, and every bracket has end grain and joints where paint fails first. Queen Anne houses mix clapboard with fish-scale or diamond shingles and turned porch parts, which means hand work, not rolling. Second Empire buildings have dormers set into a mansard roof; the window trim up there is reached from the roof or from tall staging, and the slate around it must not be walked on carelessly. Greek and Colonial Revival facades are flatter, but their pilasters, corner boards and pediments hide open joints that let water behind the paint.",
+    "A fair estimate lists the trim separately from the wall area and says how many brackets, balusters and dormers are included. Two quotes with the same bottom line can differ by an entire cornice."
+   ]
+  },
+  {
+   "heading": "Scraping old paint safely",
+   "paragraphs": [
+    "On a building painted before 1978, scraping or sanding more than 20 square feet of exterior surface puts the job under Massachusetts lead-safe rules (454 CMR 22.00). On a city lot, the sidewalk, the neighbor's open windows and a shared driveway are all within reach of falling chips. Ground sheeting, misting, daily cleanup and bagged disposal should be written into the scope, along with what happens on windy days.",
+    "Good prep on old wood means sound paint stays and loose paint comes off to a firm edge. Bare wood gets primed the same day, open joints get a flexible sealant, and rotted bracket ends or sill noses are repaired with wood or epoxy before any finish coat."
+   ]
+  },
+  {
+   "heading": "Color inside a landmark district",
+   "paragraphs": [
+    "Painting needs no building permit under the state code. Inside a local historic district, though, exterior changes visible from a public way can need commission approval, and some districts review color while many do not. We have not confirmed which of Boston's 10 districts review paint color, so call the Landmarks Commission at 617-635-1935 with the address before choosing a scheme. More on the city's review process is on our [Boston page](/service-areas/boston)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can staging go on the sidewalk in front of my house?",
+   "a": "Ask the city at the outset whether a lift or staging on a public sidewalk needs its own paperwork, and put that step in the schedule."
+  },
+  {
+   "q": "Should rotted brackets be replaced or repaired?",
+   "a": "If the core is sound, repair with epoxy or a dutchman keeps the original shape. A bracket soft through its center is better copied in new wood."
+  },
+  {
+   "q": "Is repainting the same color reviewed in a district?",
+   "a": "Some commissions treat a repaint in the existing color differently from a new scheme. Confirm with the commission for your address."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; 454 CMR 22.00; 780 CMR; M.G.L. c.40C; boston.gov Landmarks Commission, read 2026-12-24."
+}

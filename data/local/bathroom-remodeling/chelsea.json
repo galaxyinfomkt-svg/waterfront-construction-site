@@ -1,0 +1,49 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "chelsea",
+ "meta": "Bathroom remodeling in Chelsea, MA: small baths stacked over other units, waterproofing, exhaust venting and work in rented apartments.",
+ "answer": "Bathroom projects in Chelsea are work Waterfront Construction takes on, about 31 miles east of our Northborough office. Because most Chelsea homes are apartments in buildings of two or more units, a bathroom here usually sits over someone else's ceiling, which makes waterproofing the most important line on the estimate. Fixtures, tile and layouts are covered on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "A leak lands in the unit below",
+   "paragraphs": [
+    "In a single-family house a slow shower leak rots a subfloor. In a triple-decker it stains a neighbor's ceiling, ruins their plaster and starts a conversation with an insurer. A tiled shower should have a continuous waterproof membrane behind the tile, not only cement board, with the membrane clamped at the drain and carried above the shower head. Ask if the shower floor will be flood-tested for a day before tile goes on, with the result noted.",
+    "Old baths in pre-1940 buildings often have a tub set in a mortar bed, cast-iron piping underneath, and a small window as the only ventilation. Cast iron can crack out of sight, so the moment to renew the trap and the short run to the stack is while the floor is open."
+   ]
+  },
+  {
+   "heading": "Fans, receptacles and permits",
+   "paragraphs": [
+    "Whatever fan goes in has to blow straight to outside air, never into a joist bay or an attic. In a middle-floor unit with no roof above, that usually means a duct to the side wall, and the route has to be planned around the joists. Each outlet in the room must be GFCI-protected.",
+    "Retiling and swapping fixtures in place need no building permit. Relocate a toilet, a shower or the sink drain and a plumber holding a Massachusetts license has to file for it; remove a wall and the building office gets involved. Shutting off the stack to make connections affects the other units, so book that window ahead."
+   ]
+  },
+  {
+   "heading": "Remodeling a rented unit",
+   "paragraphs": [
+    "Renters occupy 74% of Chelsea homes. When an owner remodels a bath in an occupied apartment, the tenant needs a working toilet every night, so the plan should say how long the room will be unusable and whether a temporary toilet is reconnected at the end of each day.",
+    "Small rooms leave little margin. In a narrow bath, a wider shower base or a vanity a few inches deeper can block the door swing, so measure before ordering. In a pre-1978 building, once demolition disturbs over 6 square feet of old paint in that one room, lead-safe practice applies. City permit details are on our [Chelsea page](/service-areas/chelsea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "What our bath photos show",
+  "text": "Our bath photo set pulls together several finished rooms: tile-walled showers you step straight into, a pair of corner units with angled glass, one tub enclosure fitted with a glass door on hinges, all of it without metal frames. Since those photos carry no town names, treat them as a look at the finish level only; they are not from a Chelsea building."
+ },
+ "faqs": [
+  {
+   "q": "Can the tub become a step-in shower?",
+   "a": "Usually, in the same footprint. The drain has to move from the end of the tub to the shower location, which may mean a plumbing permit."
+  },
+  {
+   "q": "What if the floor under the old tub is rotten?",
+   "a": "It gets cut out and replaced with new subfloor before anything else. The estimate should say how that repair is priced."
+  },
+  {
+   "q": "Can I keep the old cast-iron tub?",
+   "a": "If the enamel is sound, yes. It is heavy, so refinishing it in place is often easier than carrying it down from an upper floor."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25024); 454 CMR 22.00; state plumbing code; electrical code."
+}

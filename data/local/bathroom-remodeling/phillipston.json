@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "phillipston",
+ "meta": "Bathroom remodeling in Phillipston, MA: pipes in cold outside walls, fans vented through a cold attic, waterproofing and electric heat in small baths.",
+ "answer": "In an average Phillipston winter the air never climbs above freezing on 45 days, according to NOAA's 1991-2020 normals, and a bathroom with its supply lines in an outside wall is where that cold arrives first. Fixture and tile options are on our [bathroom remodeling page](/services/bathroom-remodeling); the town's housing figures are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Pipes and cold walls",
+   "paragraphs": [
+    "When a bathroom is gutted, it is the moment to move supply lines out of exterior walls and into an interior partition or the floor. If a tub or vanity has to stay on an outside wall, the insulation belongs between the pipe and the outdoors, with the warm side of the wall left open to the room's heat. Insulating between the pipe and the bathroom does the opposite of what is intended.",
+    "PEX tubing tolerates a freeze better than copper, though neither should be left to freeze. Every fixture should have its own accessible shutoff, and a long run to an upstairs bath deserves a main shutoff that can be reached without a ladder. On the roof, a plumbing vent that is too narrow can close with frost in a long cold spell, which slows every drain in the house; ask how the vent will be sized where it passes through the cold attic."
+   ]
+  },
+  {
+   "heading": "Fan, moisture and waterproofing",
+   "paragraphs": [
+    "The exhaust fan must discharge directly outside, never into the attic. Above a cold ceiling, the duct should be insulated and run as short and straight as possible, pitched so condensation drains out rather than back into the fan housing. A humidity-sensing switch keeps the fan running until the room has dried.",
+    "Tile is not waterproof on its own. Behind a shower, ask which membrane goes over the backer board, sheet or liquid, how the corners and the valve opening are sealed, and how the floor of a curbless or tiled shower is sloped to the drain. Every receptacle in the room needs GFCI protection."
+   ]
+  },
+  {
+   "heading": "Heat in a small bath",
+   "paragraphs": [
+    "The Census counts 72 Phillipston homes heated by electricity. In those, the bathroom heater is often a baseboard under the window, and it rarely fits the new vanity layout. An electric floor-heating mat under tile, on its own circuit and thermostat, is one way to free the wall. In an oil-heated house, moving a hot-water baseboard loop is plumbing work and belongs on the estimate.",
+    "Retiling needs no building permit. Moving a toilet, shower or vanity drain needs a plumbing permit pulled by a licensed plumber, and moving a wall needs a building permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo record",
+  "text": "Our bathroom gallery collects tiled walk-in showers, two neo-angle glass showers and a tub-shower with a hinged glass panel from several jobs whose towns are not published. It shows finished tile and glass; it does not show the pipes, membranes or fan ducts behind them."
+ },
+ "faqs": [
+  {
+   "q": "My bathroom pipes froze once. Can a remodel stop that?",
+   "a": "Usually, by moving the lines into an inside wall or the floor, or by insulating them on the outdoor side only."
+  },
+  {
+   "q": "Can the fan vent through the soffit?",
+   "a": "It can if the duct ends in a proper vent cap and the moist air cannot be drawn back into the attic. A roof or wall cap is often more reliable."
+  },
+  {
+   "q": "Is radiant floor heat worth it in a small bathroom?",
+   "a": "It warms tile and frees wall space for the vanity. It needs a dedicated circuit and should be planned before the floor is laid."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM 1991-2020; Census ACS 2020-24 (B25040); MA plumbing and electrical code.",
+ "derived": {}
+}

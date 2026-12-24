@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "milton",
+ "meta": "Entry and patio doors in Milton, MA: shared doors on two-families, rotted sills, threshold height, and whether the town wants a permit.",
+ "answer": "Waterfront Construction installs entry and patio doors in Milton, where over a thousand homes sit in two-unit buildings and a front door is often shared by two households. On any house, the sill and the threshold decide whether a new door stays dry. Door types and hardware are explained on our [door installation page](/services/door-installation).",
+ "sections": [
+  {
+   "heading": "One front door, two households",
+   "paragraphs": [
+    "Census tables put 1,070 Milton homes in two-unit buildings and another 463 in attached single-family houses such as townhouses. On a two-family, the street door frequently opens into a common stair hall, so replacing it touches both units.",
+    "Three points deserve agreement before anything is ordered. Both owners should sign off on the style, colour and swing, since it is one door on one facade. The lockset has to suit two sets of keys, or a keypad that both households can manage. And the work has to be timed so nobody is shut out: a door that comes out in the morning should be hung, weatherstripped and locking by the evening, with that expectation written into the job.",
+    "On attached houses, the jamb may sit tight to a party wall or a neighbour's porch, which limits how wide a new unit can be and where the hinges can go."
+   ]
+  },
+  {
+   "heading": "Sill, threshold and the weather side",
+   "paragraphs": [
+    "The part that fails first on an older entry is the sill. Water runs off the door, sits at the bottom corners, and rots the sill and the framing below it. A new prehung door set on a pan flashing, with the pan's back edge turned up and its sides lapped under the house wrap, sheds that water out instead of into the wall. Ask whether the price includes a sill pan and what happens if the framing under the old sill is soft.",
+    "Threshold height is the second issue. A new unit can sit higher or lower than the old one, and a mismatch with the porch boards or the inside floor becomes a trip edge. The estimate should say how the new threshold meets both surfaces.",
+    "Swapping only the slab keeps the old jamb and casing, which can be right for an original door with sidelights you want to keep. It leaves the old sill in place, so look at it closely first."
+   ]
+  },
+  {
+   "heading": "Permit and paint",
+   "paragraphs": [
+    "Massachusetts leaves it to the local building official whether an exterior door replacement needs a permit, and we could not find Milton's answer in writing. Ask Inspectional Services before work starts; the address is on our [Milton page](/service-areas/milton). On a house built before 1978, door work falls under state lead-safe rules only when the painted area disturbed passes the room or exterior thresholds."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work in our photos",
+  "text": "Doors appear in our Lynnfield exterior remodel, about 20 miles north: a front porch was added during the same project as new siding and windows. The photos show the finished entry, not a door being fitted into an old opening or a shared hall."
+ },
+ "faqs": [
+  {
+   "q": "Do both owners of a two-family need to approve a new front door?",
+   "a": "If the door serves both units, yes. Get the style, colour and lock agreed in writing before the order is placed."
+  },
+  {
+   "q": "Can you replace just the door and keep the frame?",
+   "a": "A slab swap is possible when the jamb is square and the sill is sound. If either is rotted, a full prehung unit is the better repair."
+  },
+  {
+   "q": "Does Milton require a permit for a new entry door?",
+   "a": "We have not found it stated. Check with the town's Inspectional Services at Town Hall before the old door comes out."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024); 780 CMR permit table; 454 CMR 22.00.",
+ "derived": {}
+}

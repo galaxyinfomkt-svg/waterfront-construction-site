@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "milton",
+ "meta": "Kitchen remodeling in Milton, MA: older walls, gas ranges on National Grid service, the trades and permits a new layout brings, and what to ask.",
+ "answer": "Kitchens that Waterfront Construction rebuilds in Milton sit mostly in houses older than 1960 and two out of three are heated with gas. That age and that fuel decide much of the job: what sits inside the walls, and which licensed trades the new layout will call for. Planning and staging in general are explained on the [kitchen page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Behind the cabinets of an older house",
+   "paragraphs": [
+    "Census data shows 69% of Milton homes were built before 1960. In a kitchen of that age, taking down the old cabinets can expose plaster on wood lath, a mix of old and newer wiring, a drain line in galvanized steel or cast iron, and soffits hiding ducts or pipes that nobody has mapped.",
+    "None of that is a reason to avoid the project, but it should show up in the estimate as named allowances rather than silence. Ask what happens if the wall behind the sink is wet, if a circuit has no ground, or if a soffit cannot come down because something runs through it. A clear answer in advance keeps the schedule from stalling halfway through.",
+    "Older kitchens were also built for fewer appliances. A modern layout with a dishwasher, a microwave, an induction or gas range and outlets along every counter usually needs new circuits from the panel, and the panel itself may need a look."
+   ]
+  },
+  {
+   "heading": "Gas lines and the layout",
+   "paragraphs": [
+    "The American Community Survey counts 6,077 occupied Milton homes, 67%, that heat with utility gas, delivered by National Grid. Where a gas range is already in place, keeping it in the same spot is the simplest plan. Moving it to an island or another wall means a new gas line, and in Massachusetts that work needs a permit pulled by a licensed gas fitter.",
+    "The same goes for water. A sink moved across the room is a plumbing permit and a licensed plumber, plus a drain that needs enough slope and a vent. New circuits need an electrician's permit. Cabinets, counters, flooring and tile on their own require no building permit; opening the wall between kitchen and dining room does, and if that wall carries the floor above, the estimate should say how the load will be picked up.",
+    "Permits in Milton are filed online with Inspectional Services, and inspections need advance notice by email. The details are on our [Milton page](/service-areas/milton)."
+   ]
+  },
+  {
+   "heading": "Questions for the estimate",
+   "paragraphs": [
+    "Ask how long the kitchen will be out of service and whether a temporary sink can be set up elsewhere. Ask who orders the cabinets and who checks them for damage on delivery. Ask which inspections fall before the walls close, so you know when the job may pause."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen in photos",
+  "text": "Our kitchen case study is in Mansfield, about 17 miles southwest of Milton: white shaker-style cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. It shows the finished room, not the demolition or what was found behind the walls."
+ },
+ "faqs": [
+  {
+   "q": "Can I move my gas range to an island?",
+   "a": "Yes, with a new gas line installed under a permit by a licensed gas fitter. The estimate should include that trade."
+  },
+  {
+   "q": "Do new cabinets need a permit in Milton?",
+   "a": "Cabinets and counters alone do not. Moving plumbing, gas or wiring, or removing a wall, does."
+  },
+  {
+   "q": "What if the walls are plaster?",
+   "a": "Plaster can be patched or replaced with drywall where cabinets go. The choice affects dust, cost and how the new walls meet the old trim."
+  }
+ ],
+ "sources": "Census year-built and fuel tables; MassGIS gas utility layer; Milton Inspectional Services pages.",
+ "derived": {}
+}

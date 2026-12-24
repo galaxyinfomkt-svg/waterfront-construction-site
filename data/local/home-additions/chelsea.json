@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "chelsea",
+ "meta": "Home additions in Chelsea, MA: tight lots and setbacks, building up instead of out, the ADU rule, and matching an older building.",
+ "answer": "Chelsea, about 31 miles east of our office, is a city where Waterfront Construction takes on additions with very little ground to work with. On Chelsea's small lots there is rarely room to build outward, so the usual result is a dormer, a raised roof or a rear extension squeezed between setback lines. How we plan any addition is laid out on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Few lots with room to grow",
+   "paragraphs": [
+    "Of Chelsea's 14,165 homes, only 1,194 are detached single-family houses. The rest share walls or floors with other households, and an addition to a two-family or triple-decker changes a building that several people live in and may change the number or size of units, which brings zoning questions beyond the setbacks.",
+    "New floor area always takes a building permit, and the drawings are checked against the city's zoning: distance to each lot line, how much of the lot is covered, and height. On a lot where the house already sits a few feet from each side line, the setbacks can rule out any ground-floor addition, and the only direction left is up. Before paying for drawings, ask for a zoning check against the lot plan; if the project needs relief, that adds a hearing to the schedule."
+   ]
+  },
+  {
+   "heading": "Going up on an old frame",
+   "paragraphs": [
+    "A shed dormer or a raised roof puts new weight on walls and footings built for the old roof. A frame from the early 1900s may have undersized rafters, notched joists or a foundation of brick or stone. An engineer should look at the load path all the way to the footings before the plan is drawn, and the estimate should say whether any reinforcement is included.",
+    "While the roof is open, the house below is exposed to the weather. Ask how the opening will be closed at the end of each day and what happens if rain arrives early."
+   ]
+  },
+  {
+   "heading": "Backyard units and blending old with new",
+   "paragraphs": [
+    "State law since February 2, 2025 lets an owner in a single-family zone add one ADU without special zoning relief, capped at 900 square feet or at half the floor area of the house, whichever is less. With so few single-family lots in Chelsea, check whether your parcel is in such a zone before planning one; elsewhere a new unit goes through the city's regular zoning process.",
+    "New work should match the old building's siding exposure, trim widths and window proportions, or the addition reads as an afterthought from the street. The permit office is listed on our [Chelsea page](/service-areas/chelsea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition being framed",
+  "text": "Lynnfield, about 10 miles north of Chelsea, is where we filmed an addition in winter mid-frame: new second-story walls closed in with green ZIP panels above an older gray first story, and rafters going up under red roof decking. That is one detached house on a suburban lot; nothing in those videos shows a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a third floor to my two-family?",
+   "a": "The height cap for your zoning district decides part of it; whether the existing studs, sills and foundation can bear a new story decides the rest. Both have to be checked before drawings."
+  },
+  {
+   "q": "Who draws the plans?",
+   "a": "For a structural addition, stamped drawings are usually needed for the permit. A builder can help scope the work before the architect draws it."
+  },
+  {
+   "q": "Can the tenants stay during the work?",
+   "a": "Often, if the work is above them and the building stays weathertight, but plan for noise and for days when utilities are interrupted."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); state ADU rule (Feb. 2, 2025); state permit table."
+}

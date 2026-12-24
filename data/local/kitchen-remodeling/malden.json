@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "malden",
+ "meta": "Kitchen remodeling in Malden, MA: what a 1950-era wall hides, National Grid gas and power, stacked kitchens in two-families. Free written estimate.",
+ "answer": "Waterfront Construction remodels kitchens in Malden, where the median home was built in 1950 and many kitchens sit directly above or below another unit's. Opening those walls tends to bring the plumbing, wiring and gas into the job. Layouts and finishes are covered on our [kitchen remodeling page](/services/kitchen-remodeling), and the city's housing is on the [Malden page](/service-areas/malden).",
+ "sections": [
+  {
+   "heading": "Behind the walls of an older kitchen",
+   "paragraphs": [
+    "With a median year built of 1950, a Malden kitchen wall may hold plaster on wood or rock lath, cloth-insulated or ungrounded wiring, galvanized steel supply lines and a cast-iron drain. None of that is certain until the wall is open, which is why the estimate should include allowances for what demolition may find and say how a change will be priced.",
+    "Ask before demolition starts whether the old plaster will be removed or kept and patched, and who tests for lead and asbestos in old flooring and mastic. Cabinets that hang on plaster need blocking or furring behind them, which is simpler to add once the wall is down to the studs."
+   ]
+  },
+  {
+   "heading": "Stacked kitchens in multi-family buildings",
+   "paragraphs": [
+    "In two- and three-family houses the kitchens usually line up floor over floor, sharing one drain and vent stack. Moving the sink a few feet is easy; moving it to the other side of the room can mean a new branch drain through joists below, sometimes in the downstairs neighbor's ceiling. Settle that access in writing before the layout is final.",
+    "Water to the whole building may have to be shut off to connect new lines. Tell the other units in advance, and ask the plumber how long each shutoff is expected to last."
+   ]
+  },
+  {
+   "heading": "Gas, power and the trades that pull permits",
+   "paragraphs": [
+    "National Grid is the utility for both electricity and gas in Malden. Switching from an electric range to gas, or the reverse, means a call to the utility about capacity as well as work by a Massachusetts-licensed gas fitter or electrician, each of whom pulls their own permit. A new induction range or a second oven may need a new circuit, and an older panel may not have room for it.",
+    "Replacing cabinets, counters and finishes needs no building permit. Moving or removing a wall does, and so does any structural change such as a wider opening to the dining room. Plan the ventilation too: a range hood should exhaust outdoors, and a powerful one may need make-up air in a tightly sealed unit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen of ours",
+  "text": "Our documented kitchen is in Mansfield, about 28 miles south of Malden: white shaker cabinets, a dark veined island with a waterfall edge, three glass pendants and a gray tile backsplash. The photos show the finished room only; they do not show the walls opened up or work in a multi-family building."
+ },
+ "faqs": [
+  {
+   "q": "Can I keep the kitchen working during the remodel?",
+   "a": "Rarely for long. A temporary sink and counter in another room helps, and the schedule should say which days the kitchen is completely out of service."
+  },
+  {
+   "q": "Do I need my landlord's or association's approval?",
+   "a": "If you rent or own a condominium unit, yes. Plumbing and structural changes affect shared systems, and the association documents usually require written approval."
+  },
+  {
+   "q": "Can a wall between the kitchen and dining room come out?",
+   "a": "Often, but in older houses it may carry floor joists or a bearing wall above. An engineer or the building official decides what beam replaces it, and that wall needs a building permit."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25035); MassGIS utility provider layers.",
+ "derived": {}
+}

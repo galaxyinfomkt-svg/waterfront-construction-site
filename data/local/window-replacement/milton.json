@@ -1,0 +1,51 @@
+{
+ "service": "window-replacement",
+ "town": "milton",
+ "meta": "Milton, MA window projects in houses older than 1940 (46% of homes): weight-pocket jambs, inserts versus tear-outs, glass ratings, lead work.",
+ "answer": "Close to half of all Milton houses predate 1940, so a window job here frequently begins at a double-hung opening whose sash once ran on pulleys and counterweights. The first choice is whether to fit a new unit inside that old frame or remove the frame entirely. Waterfront Construction explains unit types and frame materials on its [window replacement page](/services/window-replacement).",
+ "sections": [
+  {
+   "heading": "Weight pockets and old frames",
+   "paragraphs": [
+    "According to the Census, 46% of Milton homes were built before 1940. A window of that era usually has hollow pockets in the side jambs where cast-iron weights once hung on cords, a wood sill pitched to shed water, and interior casing set against plaster.",
+    "With an insert, the new unit is set within the jambs already there. The plaster and the inside trim stay put, the cost of carpentry is lower, and the glass area shrinks a little because the new frame sits inside the old one. The empty weight pockets are a channel for cold air, so ask how they will be filled or sealed before the insert goes in.",
+    "Tearing out to the studs is the other path. Trim inside and out gets disturbed and the price climbs, but the installer can see the condition of the sill and the header and can wrap the new unit with flashing tape tied into the wall's weather barrier. Where the old sill is soft or the frame is out of square, that is often the sounder route. The estimate should name the method window by window, since a house can need both."
+   ]
+  },
+  {
+   "heading": "Glass and the heating bill",
+   "paragraphs": [
+    "Survey figures show 6,077 Milton homes heated by utility gas and 1,997, or 22%, by fuel oil. The glass works the same in either house, yet the fuel price shapes how quickly better glass pays back. Ask every bidder to list the U-factor and the solar heat gain coefficient for each unit, so quotes can be compared on the same measured numbers instead of brand names.",
+    "Do not budget around the federal 25C credit; it stopped applying to anything put in service once December 31, 2025 had passed."
+   ]
+  },
+  {
+   "heading": "Lead rules and the permit",
+   "paragraphs": [
+    "In a house built before 1978, every replacement window counts as regulated lead work in Massachusetts, however small the opening. That sets how the old sash is removed, how the room is protected and how dust is cleaned up, so the crew's lead-safe method should be part of the written scope.",
+    "Massachusetts treats replacement windows as permit work. Milton's own FAQ names window replacement among the simpler projects that can be filed electronically; where to file is on our [Milton page](/service-areas/milton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows we have photographed",
+  "text": "Lynnfield, about 20 miles to Milton's north, is where our window pictures were taken: dark-framed units, three with curved heads, set into a fresh addition, plus replacements on the original upper floor. Nothing there shows an insert going into a weight-pocket jamb."
+ },
+ "faqs": [
+  {
+   "q": "Should the old storm panels stay?",
+   "a": "They can stay over old sash, but a new double-pane unit usually makes them redundant, and a storm can trap moisture against a new frame."
+  },
+  {
+   "q": "Insert or full-frame on a house from before 1940?",
+   "a": "Insert where the frame and sill are sound and square; full-frame where the sill is soft or the frame has racked. Many older houses end up with a mix."
+  },
+  {
+   "q": "Do replacement windows need a permit in Milton?",
+   "a": "Yes. The state requires it, and Milton takes the filing through its web portal."
+  }
+ ],
+ "sources": "Census heating-fuel and year-built tables; Massachusetts lead regulations; federal tax credit notice; Milton permit FAQ.",
+ "derived": {}
+}

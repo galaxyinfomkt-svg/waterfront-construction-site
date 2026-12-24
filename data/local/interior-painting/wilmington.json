@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "wilmington",
+ "meta": "Interior painting in Wilmington, MA: wall and ceiling prep, the 6 sq ft lead line per room, wood-stove soot, and painting lived-in homes and rentals.",
+ "answer": "Walls, ceilings and trim inside Wilmington homes are painted by Waterfront Construction, which works out of Northborough to the southwest. Most of the finish quality is decided during prep, and in an older house that prep can pull one room under the state's lead rules. Our [interior painting page](/services/interior-painting) walks through the process in general.",
+ "sections": [
+  {
+   "heading": "Prep you can see afterwards",
+   "paragraphs": [
+    "Cracks where wall meets ceiling, popped drywall nails and hairline seams in plaster get opened up, taped or filled, and sanded flat before a brush touches them. Glossy old enamel on trim is scuffed or deglossed and coated with a bonding primer, otherwise the new coat can lift off in sheets. Old water marks and crayon need a sealer first or they reappear through two finish coats.",
+    "Plaster gets a press test with the flat of the hand: plaster that flexes has let go of the lath and is pinned back with screws and plaster washers before skim coating."
+   ]
+  },
+  {
+   "heading": "Lead, counted room by room",
+   "paragraphs": [
+    "Where a house predates 1978, the state's lead-safe rules take over once sanding, scraping or cutting disturbs over 6 square feet of old paint inside one room. Sanding a full set of window and door casings gets past that line quickly. From then on the rules dictate how the room is sealed off, how dust is kept down and how the final cleanup is verified.",
+    "Painting over intact paint without disturbing it does not trigger them, which is one more reason to scrape only what is actually loose."
+   ]
+  },
+  {
+   "heading": "Woodstove film and occupied rooms",
+   "paragraphs": [
+    "Wood is the main heating fuel in 59 Wilmington homes, per the Census. A stove or open fireplace deposits a gray, oily film across ceilings and the top of the walls; latex grips it poorly, and it can ghost through fresh colour. That film is washed off with a degreasing cleaner and sealed with a shellac primer first.",
+    "With 88% of homes owner-occupied and 12% rented, interior painting in town mostly happens around a household still living there, and a rental repaint is fitted between or around tenants. Ask how furniture, floors and air returns will be covered, which rooms go out of use and when, and, for a pre-1978 rental, how the lead rules change the plan. For the town's housing figures, see the [Wilmington overview](/service-areas/wilmington)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Flat or eggshell on the walls?",
+   "a": "Flat hides dents and touches up without showing, but scuffs more easily. Eggshell or satin wipes clean and suits kitchens, baths and hallways. Ceilings normally stay flat."
+  },
+  {
+   "q": "Should the ceilings be redone at the same time?",
+   "a": "A ceiling that has gone yellow from smoke or cooking looks dingier next to freshly painted walls. Sealing it with a stain-blocking primer before the topcoat keeps the discolouration from coming back."
+  },
+  {
+   "q": "Is winter a bad time to paint inside?",
+   "a": "No. The furnace keeps the rooms above the paint's minimum temperature, and low-odor products let windows stay shut; a box fan speeds drying."
+  }
+ ],
+ "sources": "Heating fuel and tenure: ACS 2020-2024 tables B25040 and B25003. Lead: 454 CMR 22.00."
+}

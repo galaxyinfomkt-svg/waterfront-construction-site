@@ -1,0 +1,50 @@
+{
+ "service": "decks",
+ "town": "milton",
+ "meta": "Building a deck in Milton, MA: footings for 110 frost nights a year, ledgers on old foundations, 40 psf ground snow, wetland review and permits.",
+ "answer": "Milton, where Waterfront Construction plans and frames decks, averages about 110 nights below freezing each year. The work that lasts happens below the boards: footings deep enough to ignore frost, and a connection to the house that suits an older foundation. Framing options, decking and railings are on our [deck page](/services/decks).",
+ "sections": [
+  {
+   "heading": "Frost, footings and the ground",
+   "paragraphs": [
+    "NOAA's 1991-2020 normals give Milton an average of 110 frost nights a year, and the yearly count has run anywhere from 83 to 126. Every one of those nights can freeze the top layer of wet soil, and every thaw lets it settle. A shallow pier or a precast block set on the surface rides up and down with that cycle until the deck racks or a stair pulls away.",
+    "The cure is a footing that bears below the frost line, on undisturbed soil, sized for the load each post carries. Ask the estimate to give the footing depth and diameter and how the post is fastened to it. Over ledge or a buried boulder, the plan should say how the footing will be anchored instead."
+   ]
+  },
+  {
+   "heading": "Ledger or freestanding",
+   "paragraphs": [
+    "The ledger, a heavy board through-bolted to the house, holds up the inner end of every joist. It has to fasten into solid framing, the rim joist, and it needs flashing above it so rain does not soak into the wall. On an older house the band at deck height may be stone, brick or a rim that earlier work has patched, and bolting into masonry or a weak rim is how decks pull loose.",
+    "If that wall is suspect, skip it: set a second beam on posts a little way out from the foundation and let the deck stand on its own. It needs extra footings, and the estimate should show where they go.",
+    "Snow is the other load. The code puts Milton's ground snow figure at 40 pounds per square foot, and a deck under a roof edge collects what slides off, which can be far more than the open-yard figure. Joists and beams below an eave or a valley should be sized for where snow actually lands."
+   ]
+  },
+  {
+   "heading": "Water nearby and the permit",
+   "paragraphs": [
+    "Any deck fastened to the house is permit work, applied for online in Milton; the office and process are on our [Milton page](/service-areas/milton). Where a brook, pond or marsh comes within 100 feet of the digging, state rules may bring the Conservation Commission in before construction can begin, and that review can set where the footings go. We did not find whether Milton adds its own wetlands bylaw, so ask the town when the yard is near water."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck on video",
+  "text": "A short video of ours circles a completed deck: treated-wood rails, lattice panels closing in the underside, gray walking surface and stairs painted white at each riser. We have not published its location, and the camera stays on what is visible, so footings and the house connection are not documented."
+ },
+ "faqs": [
+  {
+   "q": "Why do deck stairs pull away from the deck?",
+   "a": "Usually the landing at the bottom sits on soil that heaves with frost while the deck posts do not. The landing needs its own frost-proof support."
+  },
+  {
+   "q": "Can a deck be bolted to a stone foundation?",
+   "a": "Not with confidence. Against stone or brick, carry the house end on its own beam and posts instead."
+  },
+  {
+   "q": "Is wetland review separate from the building permit?",
+   "a": "Yes. Conservation sign-off is a separate approval and may have to be in hand before building starts."
+  }
+ ],
+ "sources": "NOAA climate normals for the town centre; state building code snow table; wetlands protection regulations.",
+ "derived": {}
+}

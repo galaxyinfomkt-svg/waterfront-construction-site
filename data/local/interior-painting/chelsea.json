@@ -1,0 +1,45 @@
+{
+ "service": "interior-painting",
+ "town": "chelsea",
+ "meta": "Interior painting in Chelsea, MA: old plaster walls, lead-safe prep room by room, and painting occupied apartments between tenants.",
+ "answer": "Waterfront Construction paints interiors in Chelsea, about 31 miles east of our Northborough base. Inside an older Chelsea apartment the walls are often plaster on wood lath with many coats of paint, and in a building from before 1978 those coats are the reason prep needs care. Paint types and the general process are on the [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Old plaster and many coats",
+   "paragraphs": [
+    "Census figures show 69% of Chelsea's homes were built before 1980. The Census groups decades, so it does not say how many predate 1978, but for a building that old the safe working assumption is that the lower coats on walls, trim, doors and windows contain lead.",
+    "Plaster walls that age develop hairline cracks, loose patches where the keys behind them have broken, and bulges along the ceiling. A crack can be cut out, taped and skimmed; a bulging area that moves when pressed should be screwed back with plaster washers or cut out and patched before paint. Ask the estimate to say how much plaster repair is included, by room or by hour, since that is where interior bids differ most."
+   ]
+  },
+  {
+   "heading": "The lead line, room by room",
+   "paragraphs": [
+    "State rules count disturbance per room inside: scraping or sanding more than 6 square feet of old paint in a single room on a pre-1978 building brings in lead-safe practice. A full repaint of a room with chipped trim usually crosses that line. The room gets sealed with plastic, floors covered, no dry sanding without dust collection, and a HEPA cleanup before anyone moves back in.",
+    "Painting needs no building permit in Massachusetts, so nothing from the city checks this work; the contract should state the lead-safe steps for each room."
+   ]
+  },
+  {
+   "heading": "Painting between tenants or with people at home",
+   "paragraphs": [
+    "Turnover between tenants is the easiest time to paint an apartment, because the rooms are empty and the work can run without moving furniture. In an occupied unit, painting one or two rooms at a time keeps the household living there; the contract should say which rooms are closed each day and when they are back in use.",
+    "Stair halls are a separate job. They are shared, used daily and often tall, with old wood rails and spindles. Painting them needs the hall kept passable, and wet-paint signs are not enough on a stair. City details for Chelsea are on our [Chelsea page](/service-areas/chelsea)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can you paint over wallpaper?",
+   "a": "It can be done if the paper is tight to the wall, but seams tend to show through. Removing it and skim-coating the plaster usually gives a better result."
+  },
+  {
+   "q": "What finish suits a rental unit?",
+   "a": "An eggshell or satin wall finish cleans better than flat. Trim and doors take a semi-gloss that stands up to washing."
+  },
+  {
+   "q": "Is a lead test needed before painting?",
+   "a": "On a pre-1978 building, either test the surfaces to be disturbed or treat them as containing lead. Skipping the test commits the job to the full lead-safe setup."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; 780 CMR."
+}

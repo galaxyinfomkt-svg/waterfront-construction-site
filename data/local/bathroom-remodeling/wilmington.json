@@ -1,0 +1,52 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "wilmington",
+ "meta": "Bathroom remodeling in Wilmington, MA: 1970s and 1980s baths, shower waterproofing, drains around joists, fans vented outdoors and GFCI outlets.",
+ "answer": "Wilmington bathrooms are among the rooms Waterfront Construction rebuilds, from an office in Northborough about 29 miles to the southwest. It is the wettest room in any house, and what decides how long it lasts hides behind the finish: drain lines, the waterproof layer and the exhaust duct. Fixtures, tile and glass get their own explanation on the [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Baths from the 1970s and 1980s",
+   "paragraphs": [
+    "About 20% of Wilmington's houses date from the 1970s and 1980s, 9% and 11% in the Census tables. Baths of that period were often fitted with a one-piece fiberglass tub surround, a vanity built on particleboard and, in some houses, a fan that dumped humid air into the attic.",
+    "Once that surround is pulled, look at what was behind it: plain drywall that was never meant to get wet, and at times mold along the bottom edge where water wicked past the caulk. Probe the subfloor around the toilet flange as well. A wax ring that seeps for years softens the plywood long before a stain appears downstairs."
+   ]
+  },
+  {
+   "heading": "The layer under the tile",
+   "paragraphs": [
+    "Grout and tile are not waterproof; the membrane beneath them is what keeps the framing dry. Whether it is a sheet product, a brushed-on coating over cement board or a foam-panel kit, it should carry on without a break from the shower base up every wall, with seams and inside corners sealed. The base itself is pitched toward the drain underneath that membrane. Ask for the waterproofing system by name on the written quote; 'backer board and tile' tells you nothing about it.",
+    "Recessed niches and built-in benches are the usual weak spots, since each adds corners and a flat ledge that must slope back into the shower."
+   ]
+  },
+  {
+   "heading": "Pipes, the fan and town permits",
+   "paragraphs": [
+    "Swapping tile alone requires no building permit under Massachusetts rules. Shifting where a toilet, shower or sink drains means a licensed plumber files for a plumbing permit, and relocating a wall adds a building permit. Exhaust must leave the house through a duct to the outdoors, and each outlet in the room has to be GFCI protected.",
+    "Sliding a toilet over even slightly can put a floor joist across the path of its new drain line. Planning the layout around the joists, instead of notching them, keeps the floor stiff. In a pre-1978 house, tearing out more than 6 square feet of painted wall in that room brings in the state's lead-safe rules. Wilmington's permit office is listed on our [Wilmington page](/service-areas/wilmington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Our bathroom photo set",
+  "text": "The bathroom photos on our site gather several projects whose towns we have not named: walk-in showers lined in tile, a pair of corner neo-angle enclosures, a tub with a single swinging glass panel. Every picture is of a finished room, so the membranes are out of sight, and no Wilmington house is among them."
+ },
+ "faqs": [
+  {
+   "q": "Should the tub go in favor of a walk-in shower?",
+   "a": "A curbless or low-curb shower is easier to step into and quicker to clean. If it would leave the house with no tub at all and small children live there, that is worth weighing first."
+  },
+  {
+   "q": "What if the bath has no outside wall for a fan?",
+   "a": "The duct can climb to a roof cap or run between joists to a soffit or sidewall vent. Ending it in the attic is the one option the code does not allow."
+  },
+  {
+   "q": "Is radiant heat under the floor tile possible?",
+   "a": "Yes. An electric heating mat is bedded in the thinset beneath the tile and needs a dedicated GFCI-protected circuit plus a thermostat, so it has to be planned before the electrician's rough wiring."
+  }
+ ],
+ "sources": "Age of housing: ACS 2020-2024 table B25034. Lead: 454 CMR 22.00. Permit office checked 2026-12-24.",
+ "derived": {
+  "20": "9+11"
+ }
+}

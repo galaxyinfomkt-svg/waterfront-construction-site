@@ -1,0 +1,49 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "wilmington",
+ "meta": "Kitchen remodeling in Wilmington, MA: gas, propane or induction cooking, which trade pulls which permit, and what older kitchen walls can hide.",
+ "answer": "Kitchens in Wilmington are among the rooms Waterfront Construction takes apart and rebuilds, working out of Northborough to the southwest. The planning starts with two questions: what fuel the range will use, and what the walls of a house that age will reveal once the old cabinets are off. Layouts, cabinetry and counters in general are covered on the [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Gas line, propane tank or induction",
+   "paragraphs": [
+    "The Census counts 669 Wilmington homes heated by bottled gas and roughly a third on utility gas, while oil heats more than half. A house that burns oil for heat often has no gas service at all, so a gas range there means a propane tank and a new line run by a licensed gas fitter, or a move to electric cooking.",
+    "An induction cooktop avoids the gas question but needs its own heavy-duty circuit sized to the appliance, and the electrical panel needs room for it. Ask the estimate to list each new circuit (range, dishwasher, disposal, microwave, countertop outlets), since an older panel may have to be upgraded before any of them can be added.",
+    "A hood that exhausts outdoors, rather than recirculating, needs a duct path to an outside wall or through the roof. Settle the hood location with that run in mind before cabinets are ordered."
+   ]
+  },
+  {
+   "heading": "What older kitchen walls show",
+   "paragraphs": [
+    "Some 29% of Wilmington's homes went up before 1960. Opening a kitchen wall in a house that old can expose two-wire cable with no ground, galvanized or cast-iron waste pipe, and studs cut deep for an abandoned vent. Finding them does not force a replacement, but a pipe or cable about to disappear behind new boxes is far easier to change while the wall is open.",
+    "Houses built after 1980 usually hold smaller surprises: a soffit hiding a duct, or a floor joist below the sink notched for a drain. Either way, an allowance line on the estimate for what turns up behind the plaster keeps those decisions with you instead of being made on the spot."
+   ]
+  },
+  {
+   "heading": "Who pulls which permit",
+   "paragraphs": [
+    "Under Massachusetts rules, new cabinets, counters and flooring need no building permit, while removing a wall or widening an opening does. A relocated sink is filed by a licensed plumber, a new gas line by a licensed gas fitter, and added circuits by an electrician. Where the house predates 1978, tearing out painted walls is covered by the lead-safe rules. The Building Inspector's office is listed on our [Wilmington page](/service-areas/wilmington)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "One finished kitchen",
+  "text": "The kitchen we have photographed is 36 miles south, in Mansfield: shaker doors in white, an island topped in dark veined stone that drops to the floor at the end, glass pendant lights in a row of three and a gray tiled backsplash. Only the completed room is shown, nothing of the walls while they were open."
+ },
+ "faqs": [
+  {
+   "q": "Can we keep cooking at home during the remodel?",
+   "a": "Not in the room being rebuilt. A temporary counter elsewhere with the refrigerator, a microwave and a hot plate makes the gap easier to live with."
+  },
+  {
+   "q": "Is there room for an island?",
+   "a": "That depends on the walkway left on every side and whether the island holds a sink or cooktop, which brings a drain, a vent and wiring up through the floor. The floor framing beneath it is checked first."
+  },
+  {
+   "q": "Do I need to choose appliances before the design is done?",
+   "a": "Yes, ideally. Cabinet widths, hood size, the gas or electrical rough-in and the counter cutouts all follow the appliance specifications."
+  }
+ ],
+ "sources": "Fuel and age: ACS 2020-2024 tables B25040 and B25034. Lead: 454 CMR 22.00. Permit office checked 2026-12-24."
+}

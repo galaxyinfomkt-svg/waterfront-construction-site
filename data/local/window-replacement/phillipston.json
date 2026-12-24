@@ -1,0 +1,52 @@
+{
+ "service": "window-replacement",
+ "town": "phillipston",
+ "meta": "Window replacement in Phillipston, MA: glass for oil-heated homes, insert or full-frame on 1980s openings, and the lead rule for older windows.",
+ "answer": "Oil heats half of Phillipston's occupied homes, so a replacement window there is judged first by how much heat it keeps inside, and second by how carefully the opening is rebuilt. Frame and glass options are laid out on our [window replacement page](/services/window-replacement); housing figures and the permit desk are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Glass chosen for delivered fuel",
+   "paragraphs": [
+    "The Census counts 344 of Phillipston's 682 occupied homes on heating oil, and electricity heats another 11%. Both are expensive ways to replace heat lost through glass, which makes the numbers on the window label worth reading. Look for the NFRC sticker on every unit: a smaller U-factor loses less heat, and the SHGC figure tells how much sun warmth comes through.",
+    "Low-E coated double glazing with gas fill is the common starting point. Triple glazing earns its extra weight and cost on north and west walls that see little sun. On south-facing glass, a coating that lets more winter sun through can help the heating bill rather than hurt it. Ask for the label figures for each size and orientation on the estimate, not one number for the whole order.",
+    "Since the 25C federal credit stopped at the end of 2025, no tax break changes the math; fuel use and comfort decide it."
+   ]
+  },
+  {
+   "heading": "Keep the old frame or strip to studs",
+   "paragraphs": [
+    "With an insert, the new unit slides into the existing jambs and sill. Casings inside and out stay put, so the job is cleaner, yet you give up some glass and you inherit whatever condition the old frame is in.",
+    "Going full-frame means pulling the old unit out entirely and working from bare studs. Only then can you inspect the framing below the window, to add sill pan flashing and tape the opening into the wall's drainage layer, and to fix a window that has leaked for years. Probe the old sill and lower sash rail with an awl; soft wood there means an insert would sit on decay.",
+    "Wood and clad-wood windows from the 1980s often show fogged glass where the seal between panes has failed, and sashes that no longer lock tight. Those signs justify replacement. A single fogged pane in an otherwise sound window can sometimes be reglazed instead."
+   ]
+  },
+  {
+   "heading": "Lead and the permit",
+   "paragraphs": [
+    "The Census places 40% of Phillipston's homes before 1980. In any house built before 1978, every window replacement falls under the state lead-safe rules, whatever the size of the job, because cutting out old sashes and stops disturbs painted surfaces. Ask who on the crew holds the renovator credential, how the room and the ground below will be covered, and how cleanup will be checked.",
+    "Massachusetts requires a building permit for this work. In a bedroom, a new unit should not make the clear opening smaller than the emergency escape size the code requires."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Windows in our photo record",
+  "text": "Our Lynnfield set, roughly 55 miles east, includes black units with three arched tops going into new and rewrapped walls. Every opening there was prepared from the framing out, so it offers no example of an insert job."
+ },
+ "faqs": [
+  {
+   "q": "Is triple glazing worth it in Phillipston?",
+   "a": "On walls that get little winter sun it can be, especially in a house heated with oil or electric baseboard. Compare the U-factor and the price per unit before deciding."
+  },
+  {
+   "q": "Can I replace only the worst windows now?",
+   "a": "Yes. A phased plan can begin with the windows on the weather side; staying with one manufacturer keeps colour and hardware consistent between phases."
+  },
+  {
+   "q": "Why does the lead rule apply to a single window?",
+   "a": "Pulling a window out of a pre-1978 house always breaks old paint, so the state covers every window replacement there, not only large jobs."
+  }
+ ],
+ "sources": "Fuel and age: ACS 2020-24. Lead: 454 CMR 22.00.",
+ "derived": {}
+}

@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "stoneham",
+ "meta": "Kitchen remodeling in Stoneham, MA: what hides behind pre-1960 kitchen walls, which trade pulls which permit, and moving between gas and electric cooking.",
+ "answer": "Some 46% of Stoneham's housing went up before 1960, and the kitchen of a house that age tends to conceal tired pipes, old wiring and brittle plaster behind the cabinets. Waterfront Construction remodels kitchens in town and prices those unknowns before the room is torn out. The service in general is described on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "Opening a mid-century kitchen",
+   "paragraphs": [
+    "In a kitchen that has never been gutted, these are the items to look for. Galvanized supply piping that rusts shut from the inside, so the faucet slows to a trickle. Cast iron waste lines that look solid in the run but weep at the hubs. Ungrounded two-conductor wiring, sometimes still cloth-jacketed, feeding the counter outlets. Plaster keyed into wood lath that drops in slabs during demolition. Joists above the ceiling notched deep for a drain line abandoned decades ago.",
+    "Very little of that should be a shock on the day the cabinets come off. Before the price is final, the contractor can walk the basement beneath the kitchen, open the electrical panel and trace what serves the room, then carry the probable replacements as allowances. The written estimate should keep those allowances apart from the fixed scope.",
+    "In a home from before 1978, tearing out painted plaster and trim falls under the state's lead-safe requirements, so sealing off the room and cleaning to a standard belong in the plan."
+   ]
+  },
+  {
+   "heading": "Walls, trades and permits",
+   "paragraphs": [
+    "Kitchens from those decades were built small and enclosed, typically a galley or an L between a dining-room doorway and a back hall. If the plan calls for taking one of those walls down, the price turns on whether it holds up the floor or roof above. A load-bearing partition is replaced by a beam with posts carried to footings, drawn and permitted before anything is demolished.",
+    "Swapping cabinets, counters and finishes without moving them requires no building permit. Relocating the sink brings in a licensed plumber under their own permit; a gas range in a new spot needs a licensed gas fitter; added circuits need an electrician's permit. Ask that the estimate name each trade and what it files.",
+    "National Grid supplies gas in Stoneham and Eversource the electricity. Going from an electric range to gas, or adding a big induction cooktop, may need the utility to look at the service first, so raise it early in the design. Duct the hood outside rather than recirculating, above all over a gas burner."
+   ]
+  },
+  {
+   "heading": "Where to file",
+   "paragraphs": [
+    "Building, plumbing, gas and wiring permits are all issued by the town; office and portal details are on our [Stoneham page](/service-areas/stoneham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our documented kitchen",
+  "text": "The finished kitchen we have on record is in Mansfield, about 31 miles to the south. The photos show white shaker-style cabinetry, a dark veined island with a waterfall end, three glass pendant lights and a gray tiled backsplash. They show the completed room only, not the rough plumbing or wiring."
+ },
+ "faqs": [
+  {
+   "q": "How do we cook while the kitchen is torn out?",
+   "a": "Set up a temporary station elsewhere in the house with the refrigerator, a microwave and access to a sink. It makes the weeks of work far easier to live with."
+  },
+  {
+   "q": "Can the existing wiring stay?",
+   "a": "Ungrounded circuits cannot serve new countertop receptacles, which need ground-fault protection, so plan on new circuits for the counters and appliances."
+  },
+  {
+   "q": "Does a kitchen remodel need an architect?",
+   "a": "Not when the layout stays put. Removing a bearing wall needs a beam sized by an engineer or shown on the permit drawings."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); MassGIS utility layers; 454 CMR 22.00; Stoneham Building Dept. (search copy), 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,53 @@
+{
+ "service": "siding",
+ "town": "boston",
+ "meta": "Siding in Boston, MA on two- and three-family buildings: tall walls, tight side yards, old layers to strip, lead rules and the permit.",
+ "answer": "Re-siding in Boston usually means a building with more than one household in it: 35% of the city's homes sit in two- to four-unit buildings. Waterfront Construction handles those three-story walls as well as the smaller number of single houses. Cladding materials and the install sequence are compared on our [siding page](/services/siding).",
+ "sections": [
+  {
+   "heading": "Three stories, a few feet from the neighbor",
+   "paragraphs": [
+    "The Census counts 36,175 Boston homes in two-family buildings and 73,073 in buildings with three or four units, 109,248 in all. Many of those are the familiar stacked-flat houses with a front bay running up all three floors. The wall area is large for the footprint, and the side walls often stand within a few feet of the next building.",
+    "That gap decides the method. Pump jacks or pipe staging need room to stand; where there is none, the estimate should say how the narrow side will be reached, whether by a lift from the street end or by staging set on the abutting lot. Staging on a neighbor's land needs that owner's written permission, and it is better collected before a start date is promised to anyone.",
+    "Bays, bracketed cornices and porch roofs on these fronts take far more cutting and flashing than a flat colonial wall of the same size. Ask for the trim around each bay, the cornice return and the porch tie-ins as separate lines, so that two bids can be compared on the same work."
+   ]
+  },
+  {
+   "heading": "Layers, and what they cover",
+   "paragraphs": [
+    "Older city buildings often carry two or three claddings: original clapboard, then asphalt or cement-fiber shingles from mid-century, then aluminum or vinyl. Each layer can hide rot at the sills and at the bottom of every bay. If any layer might be asbestos-cement shingle, have a sample tested before tear-off begins, because the result changes who may remove it and how.",
+    "Clapboard under the newer layers was almost certainly painted. In a building from before 1978, once tear-off disturbs more than 20 square feet of painted surface outside, Massachusetts lead-safe rules (454 CMR 22.00) govern the containment, cleanup and who may do the work, so confirm the crew's plan for it in writing.",
+    "With the wall open, check the sheathing. Board sheathing with gaps is common; the new weather barrier must lap correctly over it, and fiber cement or engineered wood set on a vented rainscreen gives the wall a way to dry after wind-driven rain off the harbor."
+   ]
+  },
+  {
+   "heading": "Approval before the first nail",
+   "paragraphs": [
+    "Massachusetts treats re-siding as permitted work. On a condo building the association usually has to vote on the material, profile and color before the application goes in. If the address sits in one of the city's landmark districts, exterior material can be reviewed too; the filing steps are on our [Boston page](/service-areas/boston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Siding we have photographed",
+  "text": "Our siding photos come from an exterior remodel in Lynnfield, about 12 miles north of Boston: the second floor of the main house wrapped and then clad in white siding beside new black windows and a front porch. It is a detached house on an open lot, so it does not show staging in a tight city side yard."
+ },
+ "faqs": [
+  {
+   "q": "Can new vinyl go straight over the old siding?",
+   "a": "Only if the old layer is flat, dry and sound. Covering soft sills or a bowed wall hides the problem and lets it spread, so open a few test spots first."
+  },
+  {
+   "q": "Do the tenants have to move out while the building is re-sided?",
+   "a": "No. The work is outside; agree on which doors and porches stay usable each day and when noisy work starts."
+  },
+  {
+   "q": "Is a permit required to re-side in Boston?",
+   "a": "Yes. Massachusetts requires a building permit for re-siding, and in Boston it comes from the city's Inspectional Services Department."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 454 CMR 22.00; Massachusetts building permit table; boston.gov ISD, read 2026-12-24.",
+ "derived": {
+  "109248": "36175+73073"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "chelsea",
+ "meta": "Kitchen remodeling in Chelsea, MA: stacked kitchens in multi-family buildings, what pre-1940 walls hide, and which work needs a permit.",
+ "answer": "Kitchen work in Chelsea, about 31 miles east of Northborough, is part of what Waterfront Construction takes on. In a two-family or triple-decker one unit's kitchen is commonly stacked on top of the next one's, sharing the drain stack, and that fixes much of the layout before design starts. Cabinet, counter and process choices are explained on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What the age of the building hides",
+   "paragraphs": [
+    "By the Census count, 59% of Chelsea's homes went up before 1960. The 1940s and 1950s together add only 9%, so the line between old and newer stock is sharp. Newer kitchens sit in buildings from the 2000s and 2010s, which account for 18% of homes.",
+    "Opening a wall in a building from the early 1900s can show balloon framing with no fire blocking between floors, ungrounded wiring, old cast-iron or galvanized drain lines, and lath-and-plaster that comes down in sheets. You cannot know which of these you have before demolition, so ask for an allowance on the estimate and say how surprises will be priced instead of leaving them out."
+   ]
+  },
+  {
+   "heading": "Stacked kitchens and the drain line",
+   "paragraphs": [
+    "In a multi-unit building the sink drains into a stack that serves the kitchens above and below. Leaving the sink where it is costs least. Putting it in an island means a new drain run under the floor, which may need to cross joists, and a vent that has to reach the stack or the roof. Shutting the stack down to tie in also means a few hours without water in the other units, so the tenants need notice.",
+    "Swapping cabinets, tops and finishes is permit-free. Relocating a wall is not, and a relocated sink or gas pipe is permitted by the plumber or gas fitter who holds the state license; an added circuit, say for induction cooking, is filed by the electrician. Utility gas heats 61% of Chelsea homes, so a gas pipe is often already in the building; capping or rerouting it belongs to the fitter, never the cabinet crew."
+   ]
+  },
+  {
+   "heading": "Lead and the work schedule",
+   "paragraphs": [
+    "Taking out painted cabinets, trim or plaster in a pre-1978 kitchen can exceed the state's small-area limit of 6 square feet per room, so the demolition needs lead-safe setup. Ask how dust will be kept inside the kitchen and out of the stair hall. Permit filing and the city office are on our [Chelsea page](/service-areas/chelsea)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Our kitchen photos",
+  "text": "Mansfield, 27 miles south of Chelsea, is where our documented kitchen is: shaker-style doors in white around an island topped in dark veined stone that wraps down its end, glass pendant lights and gray backsplash tile. Only the completed room was photographed, in a single-family house; it says nothing about stacked units or what was behind the old walls."
+ },
+ "faqs": [
+  {
+   "q": "Can I add an island in a triple-decker kitchen?",
+   "a": "Often, if the room is deep enough. A plain island with no sink is simple; one with a sink needs a drain path, which can be the deciding factor."
+  },
+  {
+   "q": "Can the kitchen open into the dining room?",
+   "a": "Maybe. In older buildings that partition often holds up the joists overhead. A builder or engineer has to check, and removing it needs a building permit."
+  },
+  {
+   "q": "Will my upstairs tenant lose water?",
+   "a": "Only while the stack is tied in, and that should be scheduled in advance. Everything else can happen with water on in the other units."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); 454 CMR 22.00; state permit table.",
+ "derived": {
+  "9": "5+4",
+  "18": "8+10"
+ }
+}

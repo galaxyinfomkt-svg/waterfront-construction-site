@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "wilmington",
+ "meta": "Home additions in Wilmington, MA: lot lines and coverage, septic or sewer, the accessory apartment rule, tying new framing to the old house, and permits.",
+ "answer": "Waterfront Construction plans and builds additions for Wilmington houses, about 29 miles northeast of our Northborough base. Extra floor area brings zoning, wastewater and the seam between old and new framing into the conversation before a wall goes up. The whole sequence of an addition is described on the [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Little new housing, so owners build on",
+   "paragraphs": [
+    "Census data show only about 8% of Wilmington's houses were built after 2010: 7% in the 2010s and 1% since 2020. With so little new stock coming up for sale, enlarging the house already owned is one of the few ways to gain space without leaving town.",
+    "The first check is the lot itself. Zoning fixes how near an addition may sit to each property line and how much of the parcel buildings may cover. A survey or certified plot plan shows where those lines actually run, and an existing shed, deck or driveway close to one can leave less room than it appears. Wilmington's Building Inspector lists additions as a project type with its own permit requirements; the office is on our [Wilmington page](/service-areas/wilmington)."
+   ]
+  },
+  {
+   "heading": "Septic, sewer and the in-law question",
+   "paragraphs": [
+    "Learn early whether the house drains to municipal sewer or to its own septic system. With septic, an extra bedroom sends the plan to the Board of Health under Title 5, where bedroom count is tied to the system's design flow; an undersized system can halt the plan or fold a septic upgrade into it.",
+    "State law has allowed, since February 2, 2025, a single accessory dwelling unit by right in single-family zones, capped at 900 square feet or half the main house, whichever is less. Wilmington's permit page puts accessory apartments under the same heading as additions, so an in-law suite starts at the same counter, and wastewater limits still apply."
+   ]
+  },
+  {
+   "heading": "Joining new framing to old",
+   "paragraphs": [
+    "Roofline, finished floor height and siding courses all have to meet the existing house cleanly. On a 1950s or 1960s house the original rafters and joists can be light by current code, so the connection is engineered instead of matched by eye. New foundation walls go below frost depth and are tied to or isolated from the old ones as the drawings direct.",
+    "Ask whether the estimate covers matching windows, trim and siding on the new walls, and whether the former outside wall, now inside, gets opened to run wiring and heat."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Framing photographed in winter",
+  "text": "Six miles east in Lynnfield, an addition of ours was filmed through a winter while the frame went up: green ZIP System sheathing on the new walls above a gray-sided ground floor, then rafters and red roof panels. A separate Lynnfield case study shows a two-story addition after siding and black windows were on."
+ },
+ "faqs": [
+  {
+   "q": "Should we add a second storey or extend the footprint?",
+   "a": "Building on top saves a new foundation and keeps the yard, but the existing walls and footings must carry the extra weight and the roof has to come off for a stretch. Extending outward needs footings and space on the lot. An engineer's review of the current framing settles which is possible."
+  },
+  {
+   "q": "Can the family stay home while it is built?",
+   "a": "In most cases, since nearly all the work stays outside the old walls until the tie-in. The day the wall between old and new is cut open, expect dust and noise in that part of the house."
+  },
+  {
+   "q": "What will heat the added rooms?",
+   "a": "The existing boiler or furnace can serve them if it has spare capacity; otherwise a ductless heat pump is common. Ask for the heating plan in writing, because a boiler sized for the original house may fall short."
+  }
+ ],
+ "sources": "Age of housing: ACS 2020-2024 table B25034. Septic: 310 CMR 15.000. ADU: state law effective 2025. Permit office checked 2026-12-24."
+}

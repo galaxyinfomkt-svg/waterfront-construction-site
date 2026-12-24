@@ -1,0 +1,48 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "baldwinville",
+ "meta": "Bathroom remodeling in Baldwinville, MA: baths stacked over a neighbor's ceiling, notched joists under tile, membranes, fans and plumbing permits.",
+ "answer": "In Baldwinville a bathroom often sits directly above another one: one home in ten sits in a building with two, three or four units, where the plumbing runs down through every floor. Redoing such a bath means guarding the apartment underneath while improving the one upstairs. Fixture, tile and glass choices are laid out with our [bath remodel service](/services/bathroom-remodeling); the [Baldwinville page](/service-areas/baldwinville) shows the village's housing and permit office.",
+ "sections": [
+  {
+   "heading": "Baths stacked one over another",
+   "paragraphs": [
+    "By Census count, 38 village homes are in two-family houses and 54 more in buildings of three or four units, together 10% of the total. Bathrooms in such houses are typically placed one above the next so they can share a cast-iron or plastic stack, and a pinhole leak upstairs announces itself as a brown ring on the downstairs ceiling.",
+    "That puts the waterproofing first. Behind tile, the shower walls and floor need a continuous membrane, sheet or liquid, carried up the walls and lapped into the drain, and a flood test of the shower pan before tile goes on is a fair thing to ask for. Where the stack is replaced or tied into, the work affects every unit, so the owner or association should agree on shutoff times."
+   ]
+  },
+  {
+   "heading": "Small rooms on old joists",
+   "paragraphs": [
+    "An older bath may be small, fitted into a former bedroom corner or under a roof slope, sometimes with a claw-foot tub. Over decades, plumbers often notched or drilled the floor joists to run drains, and a cut joist under a new tile floor lets it flex until grout and tile crack. Ask for the joists to be checked once the old floor is up, and for sistering or blocking where they are weak, before any backer board goes down.",
+    "Ceramic and stone need a stiff floor, so a heavy cast-iron tub or a large stone slab may call for added framing."
+   ]
+  },
+  {
+   "heading": "Air, power and permits",
+   "paragraphs": [
+    "Duct the fan through a wall or roof cap to open air; ending it in the attic just moves the damp where mold grows. Outlets near water all need ground-fault protection. New tile on its own requires no permit, whereas relocating a fixture drain calls for a licensed plumber's permit, and removing a partition calls for a building permit. For a Baldwinville address, both go through Templeton."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our photo record",
+  "text": "A gallery gathers pictures from several of our bath jobs in Massachusetts, towns unnamed. You can see tiled showers without a curb, a pair of corner units with angled glass, and a tub with a swinging glass screen. Everything shown is finished surface; nothing shows the membrane or the joists."
+ },
+ "faqs": [
+  {
+   "q": "Can the claw-foot tub stay?",
+   "a": "Usually it can. A refinisher can renew the enamel, the floor beneath can be stiffened, and the tub gets new supply lines plus a fresh waste and overflow."
+  },
+  {
+   "q": "Will the tenants below be without water?",
+   "a": "Only while a shared stack or main supply is cut in. That window should be scheduled in advance and noted on the plan."
+  },
+  {
+   "q": "Is a curbless shower possible in an old house?",
+   "a": "Sometimes. The subfloor gets dropped between the joists, which works only if their depth and direction allow it, and that becomes clear after demolition."
+  }
+ ],
+ "sources": "ACS 2020-24, table B25024."
+}

@@ -1,0 +1,51 @@
+{
+ "service": "_hub",
+ "town": "boston",
+ "meta": "Home projects in Boston, MA, 30 miles east of our Northborough base: what the city's housing is like, ISD permits, Landmarks review and Article 85.",
+ "answer": "Waterfront Construction takes residential work in Boston from its office at 44 Bearfoot Road in Northborough, about 30 miles west of the city. The list covers siding, windows, doors, decks and exterior paint as well as kitchens, baths, additions and interior layout changes, and each estimate comes free, in writing and broken into line items.",
+ "sections": [
+  {
+   "heading": "A city of old, shared buildings",
+   "paragraphs": [
+    "Boston lies in Suffolk County, and the Census counts 310,625 homes inside its limits. The typical one was built in 1947, and the median value the Census reports for owned homes is $731,700. Just 36% of households own the place they live in, so a large part of the work here is commissioned by landlords, condo associations or an owner who lives on one floor and rents the others.",
+    "That changes how a project starts. Before a scope is final, settle who has the authority to approve it: the unit owner, the association board, every owner of a shared wall or roof, or the landlord. Get that answer in writing. A kitchen inside one unit may need only one signature, while new siding or a roof deck on a three-family touches property that belongs to everyone in the building.",
+    "Our pages for each service in Boston go into what the city's building types mean for that particular job: siding on two- and three-family buildings, glass and heating fuel for windows, row-house entries, footings and roof decks, trim on Victorian facades, and what sits behind old plaster."
+   ]
+  },
+  {
+   "heading": "Recorded history on almost every street",
+   "paragraphs": [
+    "The Massachusetts Historical Commission has 16,552 Boston buildings in its inventory. Eighty are dated before 1800, 9,876 to the nineteenth century and 4,676 to the first half of the twentieth, and the oldest dated entry goes back to 1661. An inventory listing is a record, not a restriction by itself, but it tells you a building has been looked at and described, which often matters once a project reaches a review board."
+   ]
+  },
+  {
+   "heading": "Permits and review in Boston",
+   "paragraphs": [
+    "Building permits are issued by the City of Boston Inspectional Services Department (ISD), 1010 Massachusetts Avenue, 5th floor, Boston 02118, phone 617-635-5300, open Monday through Friday from 8 a.m. to 4 p.m. Some permit types can be filed through the city's online permits and licenses portal; the city notes that not every permit is available online yet, so check the portal for the one your job needs before planning a trip to the counter.",
+    "The Boston Landmarks Commission and its district commissions run design review in the city's 10 historic districts and on individually designated landmarks. The South End Landmark District, designated in 1983, is one of them. If your address falls inside a district, plan for that review before the building permit, and call the commission at 617-635-1935 with the address when in doubt.",
+    "Demolition has its own track, called Article 85. Before a building is torn down, the owner files an Article 85 application through the commission's portal. It covers every building in Downtown or Harborpark, every building in a Neighborhood Design Overlay District, and every other building at least 50 years old. Staff decide within 10 calendar days of a complete application whether the building is significant; if it is, a public hearing is scheduled, where the owner has to present alternatives to demolition. The city's page does not state how long the waiting period lasts, so ask the commission directly if a project removes a whole structure."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-needham-ma",
+  "heading": "The documented job closest to Boston",
+  "text": "We have not published a Boston project yet. The nearest one with photos is a covered front porch added to a two-story colonial in Needham, about 10 miles southwest: digging along the house, a new concrete foundation, then posts and roof framing against house-wrapped walls. It shows a detached suburban house, not a row house or a multi-unit building."
+ },
+ "faqs": [
+  {
+   "q": "Which places around Boston do you also serve?",
+   "a": "Cambridge, Somerville, Chelsea and Everett, each about 3 miles from the city centre, plus Brookline, Winthrop and Revere at about 4 miles and Malden at about 5."
+  },
+  {
+   "q": "My building is not in a historic district. Can the Landmarks Commission still be involved?",
+   "a": "Yes, if the plan is to demolish it. Article 85 review reaches any Boston building at least 50 years old, district or not. Ordinary design review, by contrast, applies inside the 10 districts and to designated landmarks."
+  },
+  {
+   "q": "Can I look up your state registration?",
+   "a": "Waterfront Construction holds Massachusetts Home Improvement Contractor registration #196540, active through June 8, 2028, in the name of owner Ernando Nunes. It can be checked on the state's public contractor lookup."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25035, B25003); MHC MACRIS via MassGIS; boston.gov ISD, Landmarks Commission and Article 85 pages, read 2026-12-24.",
+ "derived": {}
+}

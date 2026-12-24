@@ -1,0 +1,49 @@
+{
+ "service": "interior-painting",
+ "town": "stoneham",
+ "meta": "Interior painting in Stoneham, MA: repairing plaster and drywall, the per-room lead rule in older homes, and painting around tenants and owners at home.",
+ "answer": "Waterfront Construction paints walls, ceilings and trim inside Stoneham homes, where 29% of occupied units are rented and the work has to fit around whoever lives there. Sequencing rooms, keeping dust down and handling old paint properly count as much as the colour card. The overall service is described on our [interior painting page](/services/interior-painting).",
+ "sections": [
+  {
+   "heading": "Surfaces first, colour second",
+   "paragraphs": [
+    "A prewar room generally has plaster over wood or wire lath; rooms finished after the war are more likely to be gypsum board. Plaster tends to crack in lines that follow the lath strips and in diagonals off door and window corners, and filler alone lets those cracks telegraph back within a season. Loose plaster should be pinned to the lath with plaster buttons or screws, the cracks bridged with mesh tape and skim-coated, and the repair primed before any finish goes on.",
+    "Board walls from the postwar decades bring nail pops and seams whose tape has bubbled. Those fasteners get reset, failed tape is cut out and redone, and the joint compound is spot-primed so it does not show as dull patches under the topcoat. Old oil-based enamel on trim needs scuff-sanding and an adhesion primer; without it latex paint over it can be scratched off with a fingernail.",
+    "Have the quote state the sheen for each surface: flat for ceilings, a scrubbable eggshell or satin on walls, semi-gloss on doors and trim. Bathrooms and kitchens call for a moisture-rated finish."
+   ]
+  },
+  {
+   "heading": "The lead threshold, room by room",
+   "paragraphs": [
+    "For a house built before 1978, the state's lead-safe work rules kick in when preparation disturbs over 6 square feet of painted surface within a single room. Planing a sticking door, sanding a windowsill or scraping a flaking ceiling can cross that line faster than expected. Once it is crossed, the room gets plastic sheeting, dust-controlled sanding and a cleaning check before anyone moves back in. The estimate should list which rooms are treated that way.",
+    "Washing and recoating paint that is still holding firmly does not reach the threshold. It is a per-room judgment, agreed in writing before work begins."
+   ]
+  },
+  {
+   "heading": "Painting while people live there",
+   "paragraphs": [
+    "Owners occupy 71% of Stoneham homes, so about three homes in ten are rented and a paint job may involve both a landlord and a tenant. In a rental, tenants need notice of the rooms and days, and furniture moves need to be agreed. Low-odour, low-VOC paints shorten the time a bedroom has to stay empty, so ask which product is planned for occupied rooms.",
+    "Paint needs no permit, but if the work is part of a larger remodel, the paperwork for the rest is covered on our [Stoneham page](/service-areas/stoneham)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "How do I know if my walls are plaster or drywall?",
+   "a": "Tap the wall: plaster sounds solid and hard, drywall sounds hollow between studs. Pushing a pin in is easy in drywall and almost impossible in plaster."
+  },
+  {
+   "q": "Can you paint one unit of a two-family without disturbing the other?",
+   "a": "Yes. Work, storage and cleanup stay inside the unit being painted, and shared halls are scheduled with both households."
+  },
+  {
+   "q": "Do ceilings need a different paint?",
+   "a": "A flat ceiling paint hides small flaws and roller marks better than wall paint, and in humid rooms a mildew-resistant version is worth asking for."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003); 454 CMR 22.00; 780 CMR.",
+ "derived": {
+  "29": "100-71"
+ }
+}

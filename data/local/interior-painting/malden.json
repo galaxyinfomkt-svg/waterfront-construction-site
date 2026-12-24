@@ -1,0 +1,48 @@
+{
+ "service": "interior-painting",
+ "town": "malden",
+ "meta": "Interior painting in Malden, MA: rentals between tenants, occupied homes, old plaster and the per-room lead threshold. Free written estimate.",
+ "answer": "Waterfront Construction handles interior painting in Malden, where 59% of occupied homes are rented and 71% were built before 1980. That means painting between tenants on a deadline, painting around people who live there, and treating old layers as possible lead. Prep and finishes are covered on our [interior painting page](/services/interior-painting), and the city's housing is on the [Malden page](/service-areas/malden).",
+ "sections": [
+  {
+   "heading": "Painting in a city of rentals",
+   "paragraphs": [
+    "Owners live in 41% of Malden's homes, according to the Census; the other 59% are rented. A lot of the painting in a city like this happens between leases, with the apartment empty for days and a new household already booked to arrive. A schedule built around that date, with the ceilings and trim done first and walls last, keeps the unit ready on time.",
+    "Landlords get more years from washable finishes: a low-luster wall paint that can be scrubbed, a harder enamel on trim and doors, and a shellac or oil primer over water stains and smoke. Writing down the colour code and product for each unit saves a guess at the next turnover.",
+    "When a tenant stays in place, furniture has to be moved and covered, rooms taken one or two at a time, and the household told which rooms are closed on which days."
+   ]
+  },
+  {
+   "heading": "Old plaster and the lead threshold",
+   "paragraphs": [
+    "Census data puts 71% of Malden's housing before 1980, and anything painted before 1978 may have lead in its lower coats. Massachusetts treats paid work that breaks up over 6 square feet of old paint inside one room as lead work: plastic sheeting, no dry sanding or heat guns, and cleaning to a standard before the room is reused. Ask how the crew will handle a window sill, a door edge or a stair rail, which are where old paint is worn and dusty.",
+    "Plaster walls develop cracks along lath lines and at door corners. Those should be opened, bridged with fiberglass tape and setting-type compound before any paint goes on, or they reopen within a season. Loose plaster needs to be reattached with plaster washers or cut out and patched."
+   ]
+  },
+  {
+   "heading": "What to agree on before painting starts",
+   "paragraphs": [
+    "Get the number of coats, the product line and the prep for each room in writing. Ceilings in older apartments often carry many layers of flat paint that can peel when a new coat wets them; a test patch shows whether an adhesion primer has to go on first. Painting needs no building permit."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can a unit be painted in a few days between tenants?",
+   "a": "That depends on its size, the repairs and the lead prep needed. Walk through it with the estimator before the lease ends so the schedule is set against the move-in date."
+  },
+  {
+   "q": "What sheen holds up in a rental?",
+   "a": "A scrubbable low-sheen finish on walls, a glossier enamel on trim, doors and bathrooms. Flat paint hides wall flaws but marks easily, so it is usually kept for ceilings."
+  },
+  {
+   "q": "Do I have to move out for lead-safe painting?",
+   "a": "Usually not. Rooms being worked on are closed and sealed, and the rest of the home stays in use. The plan should say which rooms are closed when."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25003, B25034); 454 CMR 22.00.",
+ "derived": {
+  "59": "100-41"
+ }
+}

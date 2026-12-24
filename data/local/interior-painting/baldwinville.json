@@ -1,0 +1,44 @@
+{
+ "service": "interior-painting",
+ "town": "baldwinville",
+ "meta": "Interior painting in Baldwinville, MA: loose plaster, chalky calcimine ceilings, the six-square-foot lead limit, and apartments painted on turnover.",
+ "answer": "Three of every four Baldwinville houses predate 1980, so interior paint work there usually means plaster, old ceilings and lead-bearing layers underneath. About one home in five is rented, which adds timing between tenants to the plan. Paint lines and sheens are compared under [interior painting](/services/interior-painting), while the village profile lives on the [Baldwinville page](/service-areas/baldwinville).",
+ "sections": [
+  {
+   "heading": "Plaster and what is on it",
+   "paragraphs": [
+    "Census estimates date 76% of the village's homes before 1980. Most walls in houses of that age are plaster on wood or metal lath, not drywall. Plaster splits in lines that follow the lath and sags where its keys have snapped, and a fresh coat of paint does not hold it. Loose areas need to be refastened with plaster washers or cut out and patched before skim coating.",
+    "Old ceilings can hold calcimine or distemper, a chalky water-based finish from before modern latex. New paint over it lifts and peels in sheets. Wipe the ceiling with a damp cloth to find out: white residue on the cloth means the coating must be scrubbed away or locked down under a specialty sealer. The estimate should name the product for ceilings and for patches."
+   ]
+  },
+  {
+   "heading": "The lead limit per room",
+   "paragraphs": [
+    "State lead rules start once paid prep breaks up over 6 square feet of old paint in one room of a pre-1978 house. A handful of scraped stools, a door and some baseboard add up to that sooner than people expect. Past that point the room is sealed in plastic, dust is held down by misting and a HEPA vacuum, no dry sanding or burning used, and the cleanup checked. The written scope should say which rooms fall under it."
+   ]
+  },
+  {
+   "heading": "Tenants, owners and timing",
+   "paragraphs": [
+    "Owners live in 78% of the occupied homes, and the other 22% are rented. In a rental the paint work is usually timed for the gap between tenants. A unit painted while occupied needs furniture moved and covered, rooms done in a sequence that leaves a place to sleep, and lead-safe setups kept up from day to day.",
+    "For owners living in the house, the same sequence applies on a smaller scale: one or two rooms at a time, with doors and windows opened to dry the paint."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can wallpaper be painted over?",
+   "a": "It can if the paper is stuck down firmly everywhere, though the seams tend to telegraph. Removing it, then repairing and priming the plaster, gives a smoother finish."
+  },
+  {
+   "q": "What sheen for an old plaster wall?",
+   "a": "Flat or matte hides the waves of old plaster; eggshell is easier to wash. Trim and doors take a satin or semi-gloss."
+  },
+  {
+   "q": "Do I need a permit to paint inside?",
+   "a": "No permit is involved; the state building code exempts paint. The lead rule is separate and still governs older homes."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25034, B25003); 454 CMR 22.00."
+}

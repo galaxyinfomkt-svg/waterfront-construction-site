@@ -1,0 +1,51 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "phillipston",
+ "meta": "Kitchen remodeling in Phillipston, MA: propane or electric cooking where piped gas is rare, what 1970s walls hide, and which trades file permits.",
+ "answer": "Cooking fuel is the first decision in a Phillipston kitchen plan. The Census finds 76 homes there heating with bottled gas and almost none on a utility line, so a gas range runs from a propane tank, and moving it brings a licensed gas fitter into the job. Layout and cabinet options are on our [kitchen remodeling page](/services/kitchen-remodeling); housing figures are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Propane, electric or induction",
+   "paragraphs": [
+    "A range built for natural gas needs a conversion kit with smaller orifices before it can burn propane; the kit should be listed on the order and installed by the gas fitter, along with the shutoff and a pressure test of the line. Moving the range across the room means a new run from the tank regulator, and that run needs its own permit from a licensed gas fitter.",
+    "In a house with no gas at all, an electric or induction range needs a dedicated heavy-duty circuit of its own. Before choosing induction, ask the electrician to check whether the panel has room and capacity for it, along with the dishwasher, the microwave and any new counter circuits. Each new circuit is filed by a licensed electrician.",
+    "Whatever the fuel, a range hood vented to the outdoors does more than a recirculating one, and in a tight house a large hood may need makeup air so it does not pull smoke from a wood stove down the chimney."
+   ]
+  },
+  {
+   "heading": "Behind 1970s walls",
+   "paragraphs": [
+    "The Census dates 10% of Phillipston's homes to the 1970s. Some houses wired in the late 1960s and early 1970s used aluminum branch circuits, which need special connectors where new outlets and fixtures tie in; an electrician should confirm what is there before the walls are closed again.",
+    "Soffits above old cabinets often hide a duct, a plumbing vent or a beam, so ask what is inside before planning taller cabinets. In houses with roof trusses, interior walls may carry no roof load, which makes a kitchen easier to open up, but that has to be checked in the attic, not assumed.",
+    "Under the sink, look for old drain lines without proper venting and for water damage in the subfloor. Both are cheaper to fix with the cabinets out."
+   ]
+  },
+  {
+   "heading": "Which work needs a permit",
+   "paragraphs": [
+    "New cabinets, counters and finishes need no building permit. Moving or removing a wall does. Plumbing and gas changes are permitted by the licensed trade that does them, and so is new wiring. The estimate should list each trade's work as its own line, so you can see which parts carry permits and inspections."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "A finished kitchen to look at",
+  "text": "Our Mansfield kitchen, about 59 miles southeast, shows white shaker cabinets, a dark veined island with a waterfall edge, glass pendants and a gray tile backsplash. The photos show the finished room only; they do not show the wiring, venting or fuel work behind it."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a gas range if my house has no gas?",
+   "a": "Yes, with a propane tank, a regulator and a new line installed under a gas fitter's permit. Compare that with an electric or induction range before deciding."
+  },
+  {
+   "q": "Is aluminum wiring a problem in a kitchen remodel?",
+   "a": "It can be at connections. An electrician should identify it and use connectors rated for it where new work ties in."
+  },
+  {
+   "q": "Can the wall between kitchen and dining room come out?",
+   "a": "Possibly. Check in the attic whether it carries load, and plan a beam and a building permit if it does."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); MA plumbing, gas and electrical permit rules.",
+ "derived": {}
+}

@@ -304,6 +304,12 @@
    "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
   }
  },
+ "researched": {
+  "permitOffice": "Milton Inspectional Services, Town Hall, 525 Canton Avenue, Milton, MA 02186. Building and electrical permit applications are filed only through the town online permitting portal, where the fee is paid; once it is paid the permit is issued, and the permit card and approved plans are picked up at Town Hall or mailed to the applicant or job site on request. Inspections are requested by email with at least 72 hours notice. A town FAQ says simple projects such as roofing, siding or window replacement can be handled electronically. Work in the public way (curb cuts, sidewalk or road openings, utility connections) is permitted separately by the Engineering Department through PermitEyes.",
+  "permitSource": "https://miltonma.gov/280/Inspectional-Services ; https://miltonma.gov/292/Solar-Checklist ; https://miltonma.gov/324/Permits-Regulations ; https://miltonma.gov/m/faq?cat=19 (miltonma.gov refused the connection on 2026-12-24; read through the search-engine copy)",
+  "checked": "2026-12-24",
+  "notConfirmed": "name of the building permit portal (PermitEyes is named for Engineering and in a health page, not confirmed for building); building commissioner name; demolition delay bylaw; local wetlands bylaw; fees; whether exterior door replacement needs a permit in Milton"
+ },
  "_allowedNumbers": [
   "0",
   "1",
@@ -337,6 +343,7 @@
   "67",
   "69",
   "70",
+  "72",
   "75",
   "81",
   "83",
@@ -348,10 +355,14 @@
   "141",
   "168",
   "196",
+  "280",
+  "292",
   "306",
+  "324",
   "371",
   "430",
   "463",
+  "525",
   "679",
   "732",
   "766",
@@ -373,6 +384,7 @@
   "7042",
   "9094",
   "9335",
+  "02186",
   "25003",
   "25024",
   "25034",

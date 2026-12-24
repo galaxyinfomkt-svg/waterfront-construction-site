@@ -1,0 +1,49 @@
+{
+ "service": "decks",
+ "town": "warren",
+ "meta": "Decks in Warren, MA: about 143 frost nights a year, piers below the frost line, ledgers on old sills, decks for manufactured homes and wetland review.",
+ "answer": "Waterfront Construction designs and builds decks in Warren, about 29 miles west of Northborough. Warren's ground freezes and thaws through a long season, so a deck here is planned from the piers up, and the house it attaches to decides how it is fastened. Lumber, composite and railing choices are compared on our [decks page](/services/decks).",
+ "sections": [
+  {
+   "heading": "What 143 frost nights do to a footing",
+   "paragraphs": [
+    "Using NOAA's 1991-2020 normals for the town center, Warren sees about 143 nights a year at or below freezing, in a range of roughly 123 to 162 depending on the year. Wet soil that freezes swells, and it grips whatever is buried in it. A post set on a precast block or a shallow pad gets lifted a fraction of an inch in each cycle and does not settle back evenly, which is how a deck ends up racked, with a gap opening at the stairs.",
+    "The fix is depth and bearing. Every pier should go below the frost line to undisturbed soil, and sit on a footing sized to the load it carries, with the concrete form flared or a footing pad at the bottom so frost cannot grab the sides and jack it upward. Central Massachusetts soil is often full of stone; if an auger hits ledge or a boulder before depth, the estimate should say whether the pier moves, the beam span changes or the footing is pinned to rock. Ask that question before you sign. The building inspector looks at the open holes before concrete goes in, so leave room in the schedule for that appointment."
+   ]
+  },
+  {
+   "heading": "Attaching to the house, or not",
+   "paragraphs": [
+    "A ledger bolted to the house carries a large share of the deck's weight, so the rim joist behind it has to be solid wood, through-bolted or fastened with rated structural screws, and flashed with a metal or membrane cap lapped under the housewrap. On an old Warren house, the band behind the siding can be an original sill that rot has already reached. The siding should come off at the ledger line so it can be seen before anything is fastened.",
+    "Census data count 167 mobile homes in Warren. A manufactured home's rim is not built to carry a ledger, and the home can shift on its piers, so a deck beside one should stand on its own frame and piers, separated from the home by a small gap. The same freestanding approach works for a house with a fieldstone foundation or a doubtful rim."
+   ]
+  },
+  {
+   "heading": "Wet ground and the permit",
+   "paragraphs": [
+    "A deck attached to a house needs a building permit. If the yard runs toward a brook, a pond edge or swampy ground, digging within 100 feet of that resource area may need the Conservation Commission's review under the state wetlands regulations before any building permit is issued, so check the lot first. The Warren building office and how inspections are booked are listed on our [Warren page](/service-areas/warren)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "exterior-remodel-siding-deck",
+  "heading": "A deck on video",
+  "text": "One of our deck records is a 52-second walk-around video: pressure-treated railings and balusters, white lattice skirting, gray boards and stair treads with white risers, next to a house with gray siding. The town is not published, and the video shows the finished deck, not the footings described on this page."
+ },
+ "faqs": [
+  {
+   "q": "Do I need a permit for a freestanding deck?",
+   "a": "Do not assume it is exempt. Height, size and whether it serves a door all bear on the answer, so ask the Warren building office with a sketch in hand."
+  },
+  {
+   "q": "Pressure-treated or composite boards?",
+   "a": "Treated pine costs less and is fine with regular sealing; composite skips the sealing but runs hotter in sun and needs closer joist spacing. The frame below is treated lumber either way."
+  },
+  {
+   "q": "Can the deck go right down to the ground?",
+   "a": "Low decks are possible, but joists close to the soil stay damp. Use ground-contact rated lumber and leave space for air to move under the frame."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS, PRISM grid, 1991-2020 normals; Census ACS 2020-24 (B25024); 310 CMR 10.02.",
+ "derived": {}
+}

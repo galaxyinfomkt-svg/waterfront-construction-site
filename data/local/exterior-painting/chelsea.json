@@ -1,0 +1,45 @@
+{
+ "service": "exterior-painting",
+ "town": "chelsea",
+ "meta": "Exterior painting in Chelsea, MA: Colonial Revival, Italianate and Second Empire trim, lead-safe prep on old wood, and salt air on the coating.",
+ "answer": "Waterfront Construction takes exterior paint jobs in Chelsea, a 31-mile drive east of our Northborough office. The city's older buildings are heavy with wood detail, brackets, cornices and porch columns, and much of it carries layers of paint old enough to contain lead. Our [exterior painting page](/services/exterior-painting) covers products and process; this one covers Chelsea's houses.",
+ "sections": [
+  {
+   "heading": "The styles on the state's list",
+   "paragraphs": [
+    "State historic records give an architectural style for many Chelsea buildings. Colonial Revival leads with 154, then Italianate with 78, Classical Revival with 67, Second Empire with 34 and Greek Revival with 29.",
+    "Each style fails in its own places. On an Italianate front the wide overhang rests on scrolled brackets, and water sits on the upper face of every bracket and along the cornice, so that is where paint lifts first. Second Empire buildings have a mansard roof with dormers set into it, and the dormer trim sits right where water runs off the slope. Colonial Revival and Classical Revival fronts carry columns and pilasters whose bases rot from the bottom up; a column that sounds hollow at the foot needs carpentry before paint.",
+    "Ask that trim repair be priced separately from painting, with the pieces to be replaced named, so a bid with no carpentry is not mistaken for a cheaper bid."
+   ]
+  },
+  {
+   "heading": "Prep on old painted wood",
+   "paragraphs": [
+    "On a building from before 1978, scraping and sanding more than 20 square feet of painted exterior brings in the state lead-safe rules. In practice that covers almost any full repaint of an old Chelsea house. That means plastic on the ground, paint never burned off with a torch, sanders hooked to a dust collector, and a cleanup every evening, which matters more on a lot where the neighbor's door is a few feet away.",
+    "Salt air and about 49 inches of precipitation a year are hard on paint. Wood left bare should get primer before the crew leaves that day, and wood that has gone gray needs to be sanded back to sound fiber. A coating applied over loose old paint fails with the old paint, so adhesion matters more than the brand of topcoat."
+   ]
+  },
+  {
+   "heading": "Color and approvals",
+   "paragraphs": [
+    "Massachusetts does not require a building permit to paint. Chelsea also has no local historic district on the state's list, which means no district board signs off on colors; a condo association may still set its own. More about the city's historic record is on our [Chelsea page](/service-areas/chelsea)."
+   ]
+  }
+ ],
+ "job": null,
+ "faqs": [
+  {
+   "q": "Can the building be painted with tenants living in it?",
+   "a": "Yes. Windows near the work area stay closed during scraping, and tenants should be told which days their porch and entry will be under work."
+  },
+  {
+   "q": "How do I know if my paint has lead?",
+   "a": "Assume it does on a pre-1978 building. A test can confirm, but the safe setup is the same either way for the surfaces being disturbed."
+  },
+  {
+   "q": "Should vinyl-sided buildings still get trim painted?",
+   "a": "Often yes. A building with vinyl walls can still have original wood trim, corner boards and porch parts that still need scraping and paint."
+  }
+ ],
+ "sources": "MHC MACRIS via MassGIS; NOAA RCC-ACIS normals; 454 CMR 22.00; 780 CMR."
+}

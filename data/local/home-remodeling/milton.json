@@ -1,0 +1,50 @@
+{
+ "service": "home-remodeling",
+ "town": "milton",
+ "meta": "Whole-house remodeling in Milton, MA: removing walls in houses built before 1980, finishing basements with legal egress, and condo buildings.",
+ "answer": "In Milton, Waterfront Construction handles layout work, from joining two small rooms into one to replanning an entire level or turning a basement into living space. With 81% of the town's homes built before 1980, most of those projects start by finding out what the existing structure is doing. See our [remodeling overview](/services/home-remodeling) for the general approach.",
+ "sections": [
+  {
+   "heading": "Walls that may be holding something up",
+   "paragraphs": [
+    "Census data shows 81% of Milton homes predate 1980. In houses that age, what seems a light partition may support joists from the floor above, a chimney flue, or a plumbing stack that has been moved more than once. Before any wall comes down, the floor framing above it should be opened or inspected so the estimate can say whether it is bearing.",
+    "Removing a load-carrying wall calls for a beam, posts bringing that weight to the foundation, and a permit whose drawing sizes the beam. In older framing, the posts may need new footings in the basement, which is extra work worth knowing about before you commit to an open plan.",
+    "Older houses also hide changes from earlier remodels: a header that was never installed, a joist cut for a drain, wiring spliced without a box. A remodel is the chance to correct those, and the estimate should allow for them in plain terms."
+   ]
+  },
+  {
+   "heading": "Basements and bedrooms",
+   "paragraphs": [
+    "Finishing the basement gains rooms without enlarging the footprint. Any sleeping room down there, though, must have an escape and rescue opening under the residential code: a window or door someone can actually get out through. On a fieldstone or block foundation, cutting that opening and adding a window well is real masonry work and should be priced on its own line.",
+    "Basements also need a plan for water before any finish goes in. Ask how the walls and floor will be checked for dampness and what the remedy will be if they are wet."
+   ]
+  },
+  {
+   "heading": "Two-families and condo buildings",
+   "paragraphs": [
+    "About 12% of Milton homes are in two- to four-family buildings, and 679 more sit in structures holding five units or above. In those, a layout change can touch shared structure, plumbing or fire separation. Condominium associations usually require approval before work on anything beyond finishes, so read the master deed and rules before the design is final. Moving walls means a building permit, and each licensed trade files separately for its pipes or wires; filing in Milton is described on our [Milton page](/service-areas/milton)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "Structural framing on video",
+  "text": "We do not have a published interior remodel. The closest structural work on record is an addition in Lynnfield, about 20 miles north, filmed in winter while new walls were sheathed in green ZIP System panels and the roof was framed. It shows new framing, not changes inside an existing house."
+ },
+ "faqs": [
+  {
+   "q": "Is my wall carrying weight?",
+   "a": "Only the framing tells you. Look for joists landing on it, a post above, or another wall stacked over it."
+  },
+  {
+   "q": "Can someone sleep in the basement legally?",
+   "a": "Yes, once an escape opening of code size is cut in and the framing and wiring are permitted."
+  },
+  {
+   "q": "Do I need my condo association's approval?",
+   "a": "For anything structural or touching shared systems, usually yes. Read the rules before paying for drawings."
+  }
+ ],
+ "sources": "Census structure and year-built tables; IRC R310 egress rule; Milton town permit pages.",
+ "derived": {}
+}

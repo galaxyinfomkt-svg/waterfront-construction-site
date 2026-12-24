@@ -1,0 +1,51 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "stoneham",
+ "meta": "Bathroom remodels in Stoneham, MA: mortar-bed tile, cast iron drains, outdoor-vented fans and waterproofing in small pre-1980 baths. Free estimate.",
+ "answer": "Seven in ten Stoneham homes, 70%, predate 1980, and Waterfront Construction rebuilds bathrooms in many houses of that vintage across town. A bathroom that old is usually small, built on a heavy tile bed, and drained through cast iron, and all three shape the job. The service is described in general on our [bathroom remodeling page](/services/bathroom-remodeling).",
+ "sections": [
+  {
+   "heading": "Taking out an older bath",
+   "paragraphs": [
+    "Tile in bathrooms from before the 1970s was often set in a thick bed of mortar over wire lath, on the floor and up the walls. It is durable but heavy, and demolition fills a room with dust; plan for sealed doorways, protected floors and a way to get debris out without crossing finished rooms. Cast iron tubs weigh several hundred pounds and are usually broken up in place.",
+    "Under the floor, the drain from the toilet and tub often runs in cast iron or lead to a cast iron stack. The joints there are where problems show, so open them up while the floor is out. Sistering a joist that was cut too deep for a drain is a small job once the floor is open and a big one later.",
+    "Painted walls and trim in a home from before 1978 put demolition under the state lead-safe rules. Ask that the plan include containment."
+   ]
+  },
+  {
+   "heading": "Water, air and electricity",
+   "paragraphs": [
+    "A new shower needs a continuous waterproofing layer behind the tile: a sheet or liquid-applied membrane over cement board or foam panels, lapped into the pan and the niche, with the floor sloped to the drain. Grout and tile shed water but let it through over time, so the membrane does the real work. Ask which system is planned and that its maker's installation steps are followed.",
+    "Fan exhaust must leave the building through a dampered hood on a wall or roof; dumping it in the attic rots sheathing. Where the duct crosses a cold attic it should be insulated, or moisture condenses inside it and drips back into the fan. Every receptacle in the bathroom must be GFCI protected.",
+    "Relocating any drain, for the toilet, tub or sink, is plumbing-permit work done by a licensed plumber, and shifting a partition takes a building permit. New tile on the same layout takes neither."
+   ]
+  },
+  {
+   "heading": "Small rooms and shared buildings",
+   "paragraphs": [
+    "Mid-century baths are tight, so every inch counts. A wall-hung vanity, a pocket door, a curbless shower or a niche instead of a shelf can make the room work without moving walls. In a two-family house, a bath may sit right above the other unit's kitchen or bedroom, so plan the shutoffs and noise with the neighbors. Permit filing is described on our [Stoneham page](/service-areas/stoneham)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms in our gallery",
+  "text": "The gallery collects tile walk-ins, a pair of neo-angle showers, a tub with a single hinged glass screen and frameless enclosures from several Massachusetts bathrooms. Their towns were never published, so nothing there should be read as a Stoneham house."
+ },
+ "faqs": [
+  {
+   "q": "Can new tile go over the old tile?",
+   "a": "On a sound floor, sometimes, but it raises the height at the door and hides whatever is underneath. In a shower, the old tile should come out so waterproofing can be installed."
+  },
+  {
+   "q": "Is an old cast iron tub worth saving?",
+   "a": "Often, when the porcelain is intact. Refinishing renews the surface, and the new walls and valve are built around it."
+  },
+  {
+   "q": "How long will we be without the bathroom?",
+   "a": "That depends on the scope and inspections. If it is the only bath in the house, plan the schedule around it before work starts."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); 454 CMR 22.00; MA plumbing and electrical codes.",
+ "derived": {}
+}

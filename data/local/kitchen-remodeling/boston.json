@@ -1,0 +1,48 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "boston",
+ "meta": "Kitchen remodeling in Boston, MA: what a pre-1960 building hides behind plaster, shared drain stacks, condo rules, and which trades pull which permits.",
+ "answer": "In Boston, 58% of homes were built before 1960, so a kitchen remodel here often starts by finding out what wiring, piping and framing sit behind old plaster. Waterfront Construction remodels kitchens in houses and in condo units. Layout planning, cabinets and the sequence of trades are covered on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "The building's decade, read behind the walls",
+   "paragraphs": [
+    "The Census age profile for Boston is lopsided: 5% of homes date from the 1940s, 7% from the 1950s and 7% from the 1960s, while the 2010s added 10%. A kitchen in a new building usually has drywall, plastic supply lines and modern circuits behind it. A kitchen in a pre-war building can hold plaster on wood lath, ungrounded or cloth-insulated wiring, galvanized supply pipe and a cast-iron drain.",
+    "Nobody can price those surprises honestly from inside the finished room. Ask for a few small inspection openings before the final number, or for allowances written plainly into the contract for what an open wall might show. Old plaster also tends to crack well beyond the area being demolished; decide in advance whether a damaged wall gets patched or replaced with new board."
+   ]
+  },
+  {
+   "heading": "Shared stacks and where the sink can go",
+   "paragraphs": [
+    "Apartment and condo kitchens drain into a shared vertical stack carrying waste from the floors overhead. A sink moved a few feet along the same wall is usually workable. One moved to an island across the room needs enough slope in its new drain run, plus a vent, and in a unit over someone else's ceiling the floor depth may not allow it.",
+    "Range hoods raise a similar question. A hood that vents outdoors needs a hole through an exterior wall or up to the roof, and in a condo that wall belongs to the association. Get the board's written approval for any new opening before ordering the hood."
+   ]
+  },
+  {
+   "heading": "Who pulls which permit",
+   "paragraphs": [
+    "Swapping boxes, tops and surfaces is outside the state's building permit list; shifting a partition or cutting into structure is inside it. Pipe and gas changes are filed by the Massachusetts-licensed plumber or gasfitter doing them, and added wiring by the electrician, each on separate paperwork. In a condo, add the association's rules on work hours, elevator padding and debris removal. Where to file in the city is on our [Boston page](/service-areas/boston)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Photos from a Mansfield kitchen",
+  "text": "Our photographed kitchen sits 24 miles south of Boston, in Mansfield. Shaker doors painted white surround an island whose dark, veined top drops to the floor at the end; three glass pendants hang over it, and gray tile runs behind the counters. Only the completed room appears, in a house rather than a condo, and nothing of what was inside its walls."
+ },
+ "faqs": [
+  {
+   "q": "Can I move my condo kitchen to the other side of the unit?",
+   "a": "Possibly, but the drain distance to the building stack and the floor depth decide it. Have a plumber look before designing around the new spot."
+  },
+  {
+   "q": "Will new cabinets alone need city approval?",
+   "a": "Not a building permit. Rewiring an outlet run or moving a supply line still pulls in a trade permit."
+  },
+  {
+   "q": "What if the walls hold old wiring?",
+   "a": "Replace it while the wall is open. Have the contract spell out how cloth-covered or ungrounded runs found during demolition get handled and billed."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034); Massachusetts building, plumbing, gas and electrical permit rules; boston.gov ISD, read 2026-12-24."
+}

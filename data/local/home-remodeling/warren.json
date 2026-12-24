@@ -1,0 +1,49 @@
+{
+ "service": "home-remodeling",
+ "town": "warren",
+ "meta": "Home remodeling in Warren, MA: 467 units in buildings of five or more, 15% in two- to four-family houses, bearing walls and basement bedrooms.",
+ "answer": "Layout changes inside Warren homes, about 29 miles west of Northborough, are the core of Waterfront Construction's remodeling work there: opening walls, moving structure, finishing a basement. A large part of the town's housing sits in multi-unit buildings, and those change the rules of a remodel. What a remodel with us covers in general is on our [home remodeling page](/services/home-remodeling).",
+ "sections": [
+  {
+   "heading": "Multi-unit buildings in a small town",
+   "paragraphs": [
+    "Census tables put 467 of Warren's housing units inside apartment buildings with at least five homes each, and another 15% of the stock in houses holding two to four families. Remodeling inside one of those buildings is a different job from opening up a single-family house.",
+    "Walls between units, and between a unit and a common stair, usually have fire-separation and sound requirements, and they often carry the floors above. Pipes, vents and wiring for one apartment can run through another. Before any wall is touched, the owner and the contractor need to know which ones are shared, which are bearing and whose plumbing stack is inside them. A remodel that cuts through a rated wall has to rebuild it to the same rating. The building office will ask about it, and a building with three or more units is outside the town's one- or two-family permit form."
+   ]
+  },
+  {
+   "heading": "Opening up a single-family layout",
+   "paragraphs": [
+    "A frequent request in a detached house is to take down the partition separating kitchen, dining and living space. Start by finding out whether that partition holds anything up. In a colonial or Cape, a wall running down the middle of the house under the ridge or a center beam often is. Removing it calls for a calculated beam, and the posts under each end must bring the weight to a proper footing at the cellar floor; stopping at the subfloor above is a common mistake. Walls and structure require a building permit; new or relocated plumbing, gas and wiring each need a permit from the licensed trade doing that work.",
+    "Houses from the 1990s and 2000s, 11% and 13% of the stock, usually stand on poured concrete foundations, and many of those basements have room to finish. Any bedroom put in the cellar has to have its own way out in an emergency, typically an egress window with a sill low enough and an opening big enough for an adult, plus a window well where it sits below the yard. The basement should also be checked for water in spring before finishing; a dry floor in August says little about March."
+   ]
+  },
+  {
+   "heading": "Sequence and living through it",
+   "paragraphs": [
+    "Structural and rough work comes first, then inspections, insulation, drywall and finishes. In an occupied house or a rented building, phasing the work room by room and keeping one bathroom and the kitchen usable for as long as possible makes the project livable. If the house is older than 1978, any demolition of painted surfaces is lead-safe work. How permits are filed in Warren is on our [Warren page](/service-areas/warren)."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "What our case studies show",
+  "text": "Our published work does not yet include a remodel that rearranged rooms inside a house. The nearest record is the Lynnfield exterior job with its two-story addition, roughly 63 miles east of Warren; it documents new framing, windows and siding, and none of the interior wall removal discussed here."
+ },
+ "faqs": [
+  {
+   "q": "What tells me a wall is structural?",
+   "a": "Check above and below it. Joists that end on it or overlap on top of it, or a girder or column directly under it in the cellar, are signs it bears load. Have a builder or engineer confirm before anything is cut."
+  },
+  {
+   "q": "Can I remodel one apartment while tenants live in the others?",
+   "a": "Yes, with care for shared walls, utilities and noise hours. Shut-offs for water or power that affect other units should be planned and announced in advance."
+  },
+  {
+   "q": "Is a finished basement worth it with oil or propane heat?",
+   "a": "It can be, but heating it adds to the fuel bill. A ductless heat pump in the basement is often an easier way to condition the new space."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024, B25034); IRC R310; Warren Building Department pages, search copy, 2026-12-24.",
+ "derived": {}
+}

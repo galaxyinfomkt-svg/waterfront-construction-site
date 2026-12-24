@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "baldwinville",
+ "meta": "Home additions in Baldwinville, MA: narrow village lots and setbacks, sewer or septic, the accessory unit law, tying new framing into an old house.",
+ "answer": "Two in three Baldwinville homes are single-family, and adding space to one is shaped by three things: how close the lot lines are, what happens to the wastewater, and how well new framing can be married to an older one. Broader planning advice sits with our [additions service](/services/home-additions); the [Baldwinville page](/service-areas/baldwinville) describes the village and who issues permits.",
+ "sections": [
+  {
+   "heading": "Lots, setbacks and value",
+   "paragraphs": [
+    "The Census counts 66% of the village's homes as single-family, 627 of them detached houses. Around the old center the lots are often narrow, and side or rear setbacks set by zoning can limit how far an addition reaches. Before any drawing, ask for the lot to be measured against the setbacks, which are applied by Templeton's Development Services Office, the same office that handles building, planning, health and conservation questions.",
+    "The Census median value of owner-occupied homes is $328,900. Weighing how much to add against that figure helps decide whether to build out, build up over an existing first floor, or finish space already inside the house."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and an accessory unit",
+   "paragraphs": [
+    "We have not confirmed which village streets are on town sewer. Where a septic tank serves the house, an extra bedroom sends the plan to the health board for Title 5 review, which may ask for proof that the system can handle the higher design flow. Find out which applies before sizing the addition.",
+    "State law, in force from February 2, 2025, lets a single-family lot carry one accessory apartment without a special permit, capped at 900 square feet or at half the main house when that is less. Converting the rear ell of a village house into such a unit is a realistic project, subject to the building code and to septic review if the lot is not sewered."
+   ]
+  },
+  {
+   "heading": "Joining new to old",
+   "paragraphs": [
+    "Fitting in beside an old house is a matter of proportions as much as siding: the roof pitch, the eave depth, the clapboard exposure and the height of the first floor above grade. A pre-war house may sit low on a stone foundation, while a new foundation must go below frost, so the step between floors needs to be planned rather than left to chance.",
+    "Where the new frame meets the old, ask how the wall is opened, how the old sill is protected, and how the roofs are tied together and flashed. The estimate should describe that junction, since leaks in additions tend to start there."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition framed in winter",
+  "text": "Videos from Lynnfield, 53 miles east, show an addition being framed in winter: green ZIP System sheathing on the new second-story walls, the old gray siding below, and rafters half covered in red roof panels. They show the framing stage, not the foundation, the finished interior or a village lot."
+ },
+ "faqs": [
+  {
+   "q": "Can I build a second floor over my existing house?",
+   "a": "Only if the foundation and first-floor framing can take the load, which an engineer or the plans examiner will want shown."
+  },
+  {
+   "q": "Will I need a curb cut permit too?",
+   "a": "Only if it changes the curb cut. Driveway and road cut permits come from the DPW Highway Department on Baldwinville Road."
+  },
+  {
+   "q": "Is an accessory unit allowed on my lot?",
+   "a": "The state rule permits one per single-family lot, though Templeton still applies the building code, septic review and dimensional limits."
+  }
+ ],
+ "sources": "ACS 2020-24 (B25024); Title 5, 310 CMR 15.000; state ADU law."
+}

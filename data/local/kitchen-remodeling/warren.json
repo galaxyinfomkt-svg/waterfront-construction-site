@@ -1,0 +1,50 @@
+{
+ "service": "kitchen-remodeling",
+ "town": "warren",
+ "meta": "Kitchen remodeling in Warren, MA: 41% of homes predate 1960, so wiring, pipes and plaster come first; propane and Board of Health plumbing permits.",
+ "answer": "In Warren, about 29 miles west of our Northborough office, Waterfront Construction takes on kitchen remodels where the room is often the most rebuilt part of an old house. Wiring, plumbing and framing there have usually been changed more than once, so the plan begins with what sits inside the walls. Layout, cabinet and counter choices are laid out on our [kitchen remodeling page](/services/kitchen-remodeling).",
+ "sections": [
+  {
+   "heading": "What an older kitchen hides",
+   "paragraphs": [
+    "The Census places 41% of Warren's homes before 1960. An old kitchen may have been redone two or three times already, each time over the last. Opening the walls can turn up a run of ungrounded two-wire cable, a cloth-covered circuit feeding the refrigerator, galvanized supply pipe that has narrowed with scale, or a cast-iron drain stack that has cracked at a joint. Lath-and-plaster walls are heavier and messier to remove than drywall, and ceilings sometimes hide a second ceiling beneath.",
+    "Surprises like these belong in the contract, not on the final invoice. Ask for the estimate to state what happens if old wiring or piping turns up: whether it is replaced back to the panel or the main, and how that is priced. A kitchen built to current code needs several dedicated circuits for the counters and appliances, and an older service panel may not have room for them, which is a question for the electrician at the first visit.",
+    "Floors are another check. A kitchen floor in an older house can be out of level by an inch or more across the room, and new cabinets and a stone counter will show every bit of it. Leveling the subfloor or shimming the base cabinets is cheaper to plan than to fix after the counter template is cut."
+   ]
+  },
+  {
+   "heading": "Gas, propane and the permits",
+   "paragraphs": [
+    "Utility gas heats only 21% of Warren homes, and the survey shows 157 more running on bottled propane. A propane range or a new line from an outdoor tank calls for a licensed gas fitter and a permit, the same as natural gas. In Warren, plumbing and gas permits are coordinated through the Board of Health, not the building office.",
+    "Swapping cabinets, tops and finishes is permit-free; relocating or removing a wall is not, and any added circuit goes under an electrician's permit. Where to file building work in town is on our [Warren page](/service-areas/warren). If the house predates 1978 and demolition will disturb painted surfaces, lead-safe rules apply to that part of the work."
+   ]
+  },
+  {
+   "heading": "Questions to ask at the estimate",
+   "paragraphs": [
+    "Who pulls each permit and who calls for each inspection. Whether the range hood vents to the outside and where the duct will run. How dust will be contained during demolition, especially in a house with children or tenants. And which items are allowances, such as cabinets or tile picked later, so the final number does not drift."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "kitchen-remodel-mansfield-ma",
+  "heading": "Kitchen photos from Mansfield",
+  "text": "The one kitchen in our case studies was photographed after completion in Mansfield, roughly 51 miles to the east. Look there for the cabinet style (white shaker), the island (dark, veined stone running down the sides), the lighting (three glass pendants) and a gray tiled backsplash. Nothing in those pictures covers demolition, old wiring or Warren housing."
+ },
+ "faqs": [
+  {
+   "q": "Does leaving the sink and range in place lower the cost?",
+   "a": "Yes, usually. Fixtures that stay put avoid most new drain, supply and fuel work, and the budget goes to cabinets, counters and surfaces instead."
+  },
+  {
+   "q": "Is it possible to open the kitchen to the next room?",
+   "a": "Often, though in an older Warren house that partition may hold up joists above. If it does, an engineered header or beam replaces it, and the change requires a building permit."
+  },
+  {
+   "q": "Should I switch from a propane range to electric?",
+   "a": "Induction cooking takes the fuel line out of the room, at the cost of a dedicated heavy-gauge circuit. Have the electrician confirm the panel can take it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25040); Warren Building Department pages, search copy, 2026-12-24.",
+ "derived": {}
+}

@@ -1,0 +1,49 @@
+{
+ "service": "home-additions",
+ "town": "boston",
+ "meta": "Home additions in Boston, MA: where a detached house has room to grow, setbacks, the ADU rule, sewer versus septic, Article 85 and matching older framing.",
+ "answer": "Only 12% of Boston's homes are single-family houses, so the lots where an addition can actually go are fewer here than in the suburbs. Waterfront Construction builds additions on those houses and on small multi-family buildings with yard to spare. Foundations, framing and the full process are on our [home additions page](/services/home-additions).",
+ "sections": [
+  {
+   "heading": "Room to build",
+   "paragraphs": [
+    "Of the city's housing, 36,948 homes are detached houses. Those, and some two-families on wider lots, are where a rear addition, a second-floor addition or a dormer becomes possible. Start with a survey of the lot and compare the plan with the city's zoning for that address: front, side and rear setbacks, height, and how much of the lot may be covered. A plan that needs relief from zoning goes before a board, which adds a hearing and time to the job.",
+    "On a tight lot, building upward tends to beat building outward. A full shed dormer or an added story adds floor area without touching setbacks, but it loads the existing walls and foundation, so an engineer has to check both. Older framing may be undersized by current standards, and a new story may mean new posts and footings down through the house."
+   ]
+  },
+  {
+   "heading": "Sewer, septic and the ADU rule",
+   "paragraphs": [
+    "An extra bedroom triggers a health-department look at the septic design under Title 5, but only for a house that has its own septic. Check how the lot is served before counting bedrooms; a building tied into the municipal sewer skips that review, though new fixtures still need a plumber's permit.",
+    "Massachusetts opened a by-right path on February 2, 2025 for one ADU per lot in single-family zoning, capped at 900 square feet, or at half the principal dwelling's floor area when that figure is lower. Few Boston parcels are a simple single-family case, so get the city's reading of your zoning district in writing before an in-law plan is drawn."
+   ]
+  },
+  {
+   "heading": "Demolition review and a good match",
+   "paragraphs": [
+    "Removing part of an old building to make way for an addition can raise a demolition question. Boston's Article 85 covers buildings at least 50 years old; whether it reaches a partial removal, such as a rear ell or porch, is something to ask the Landmarks Commission before the plan is final. Their contact and ISD's are on our [Boston page](/service-areas/boston).",
+    "On the outside, the addition should line up with the old house: same clapboard exposure, trim widths and roof pitch, and a floor that meets the existing one without a step. Old houses are rarely level, so the new floor is set to the existing floor where they join, and any slope is taken up inside the new framing."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-framing-lynnfield-ma",
+  "heading": "An addition of ours during framing",
+  "text": "Filmed during a Lynnfield winter, 12 miles north of Boston, these clips catch an addition mid-frame: the upper walls clad in green ZIP panels over the older gray clapboard story, rafters set and red roof decking partly down. The house stands alone on a roomy suburban lot, so tight urban setbacks are not part of what it shows."
+ },
+ "faqs": [
+  {
+   "q": "Can I add a floor to my Boston house?",
+   "a": "Zoning sets the height limit for your address, and an engineer has to confirm that the walls and foundation can carry the new load. Both answers come before design."
+  },
+  {
+   "q": "Does an addition need a building permit?",
+   "a": "Always. Any new plumbing, wiring or gas line in it also goes through the licensed trade's own permit."
+  },
+  {
+   "q": "Is an accessory apartment an option?",
+   "a": "Possibly. The 2025 state rule covers single-family zoning only, so the answer depends on how the city classifies your parcel."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25024); 310 CMR 15.000; Massachusetts ADU law (2025); boston.gov Article 85 page, read 2026-12-24."
+}

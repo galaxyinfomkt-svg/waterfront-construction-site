@@ -1,0 +1,51 @@
+{
+ "service": "door-installation",
+ "town": "phillipston",
+ "meta": "Door installation in Phillipston, MA: sills and seals for nights below zero, entries on attached homes, and who decides on the door permit.",
+ "answer": "Phillipston averages 11 nights a year at or below zero Fahrenheit, and those are the nights when an entry door's sill, weatherstrip and threshold show whether they were installed well. Door types and hardware are covered on our [door installation page](/services/door-installation); town figures and the permit office are on the [Phillipston page](/service-areas/phillipston).",
+ "sections": [
+  {
+   "heading": "Sill, pan and threshold",
+   "paragraphs": [
+    "Most door leaks start at the bottom. Before the new unit goes in, the rough opening should get a sill pan, either a formed metal or plastic pan or a membrane folded up the sides, with a raised back edge, so water that gets under the threshold drains outward instead of into the subfloor. On an older house, check the floor framing under the old sill; long-term leaks often rot the rim joist there.",
+    "An adjustable threshold lets the installer tighten the seal against the door sweep. In a cold snap, a gap of a few millimetres shows up as frost on the inside of the sill or as ice that glues the sweep shut. Compression weatherstrip on the jambs and an insulated door core make the biggest difference on the coldest nights.",
+    "Concrete steps and stoops move with frost. When a stoop has heaved, it can block an outswing storm door or leave an awkward step-up at the threshold. Measure the step height before the door is ordered, so the threshold can be set to match."
+   ]
+  },
+  {
+   "heading": "Swing and the weather side",
+   "paragraphs": [
+    "On an entry that faces the prevailing wind, drifting snow piles against the door. An inswing door can still be opened after a storm, which is why it is the usual choice for main entries. A storm door adds a buffer but traps heat on a sunny wall; a vented or low-E storm panel avoids cooking the paint on the entry door behind it.",
+    "Sliding patio doors have weep holes in the bottom track. When those fill with ice or debris, water backs up over the track and into the floor. Ask for a model with a raised interior sill and for the track to be set dead level, and keep the weeps clear in winter."
+   ]
+  },
+  {
+   "heading": "Attached homes and the permit",
+   "paragraphs": [
+    "The Census counts 53 attached single-family homes in Phillipston. Where homes share walls, an association or shared deed rules may control the style and colour of entry doors, so check them before choosing a unit.",
+    "State rules leave the permit question for a replacement exterior door to the local building official. Ask before work starts. Widening an opening for a larger door or a slider means a new header in a bearing wall, and that is building work that needs a permit. In homes built before 1978, door work falls under the lead-safe rules only when the painted area disturbed passes the state thresholds."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "home-addition-exterior-lynnfield-ma",
+  "heading": "Door work in our records",
+  "text": "Our Lynnfield exterior remodel, about 55 miles east, included door work along with the addition, windows and front porch. Its photos centre on framing, windows and siding, so they show little of the sill and threshold detail described here."
+ },
+ "faqs": [
+  {
+   "q": "Why does frost form on the inside of my door sill?",
+   "a": "Cold air is getting past the sweep or through an uninsulated sill. An adjustable threshold, new sweep and insulation under the sill usually cure it."
+  },
+  {
+   "q": "Should a patio door be a slider or hinged?",
+   "a": "A slider saves floor space; a hinged door seals more tightly. Where snow drifts against it, consider which one will still open after a storm."
+  },
+  {
+   "q": "Do I need a permit to replace my front door?",
+   "a": "Ask the town's building official first. A same-size swap is a local call; a wider opening always needs one."
+  }
+ ],
+ "sources": "NOAA RCC-ACIS 1991-2020; Census ACS 2020-24 (B25024); 454 CMR 22.00.",
+ "derived": {}
+}

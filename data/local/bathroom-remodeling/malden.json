@@ -1,0 +1,50 @@
+{
+ "service": "bathroom-remodeling",
+ "town": "malden",
+ "meta": "Bathroom remodeling in Malden, MA: small pre-1960 baths, cast-iron stacks, waterproofing a shower and working in rented units. Free written estimate.",
+ "answer": "Waterfront Construction remodels bathrooms in Malden, where 56% of homes were built before 1960. Baths from that era are small, drain into cast iron, and were often tiled straight onto plaster or a mortar bed with nothing to stop water behind it. Fixtures and finishes are compared on our [bathroom remodeling page](/services/bathroom-remodeling), and the city's housing is on the [Malden page](/service-areas/malden).",
+ "sections": [
+  {
+   "heading": "What an older Malden bath is built on",
+   "paragraphs": [
+    "Census figures put 56% of Malden's homes before 1960. A bathroom of that age often has a five-foot tub set against three walls, a floor of small tile on a thick mortar bed, and a cast-iron drain stack running up through the wall behind the toilet.",
+    "Removing that floor exposes the joists, and the ones beside the toilet and tub are where leaks have usually done damage. The estimate should allow for sistering or replacing damaged joists and say how that would be priced. If the cast-iron stack is cracked or heavily scaled, replacing the section inside the bath while the wall is open costs less than coming back later."
+   ]
+  },
+  {
+   "heading": "Keeping water inside the shower",
+   "paragraphs": [
+    "Grout lets water through, so tile alone keeps nothing dry. The shower walls and pan need an unbroken membrane, rolled on or sheet-applied over a cement or foam backer, that turns over the curb and clamps into the drain. Ask which waterproofing product the bid uses and whether the pan sits full of water for a day before any tile is set.",
+    "Steam has to leave the building through a fan whose duct ends at an exterior cap; venting into an attic only moves the mold upstairs. A mid-century bath that relied on its window may never have had a fan, and the duct route through a two-family's floors or roof is worth tracing before demolition. All outlets in the room get ground-fault protection."
+   ]
+  },
+  {
+   "heading": "Rented units and shared plumbing",
+   "paragraphs": [
+    "With owners in only 41% of Malden's homes, a bath remodel often takes place in a rented apartment or under someone else's floor. Expect whole-building water shutoffs on connection days and, if a drain moves, an opened ceiling in the apartment below. Put the notice period and access dates in writing for everyone affected.",
+    "New tile or a same-spot vanity swap is outside the building permit. Relocating a toilet, shower or lavatory drain brings in a plumbing permit taken out by a plumber licensed in Massachusetts, and shifting a partition brings in a building permit."
+   ]
+  }
+ ],
+ "job": {
+  "projectId": "bathroom-remodels",
+  "heading": "Bathrooms we have finished",
+  "text": "Our bathroom record collects several Massachusetts remodels without naming the towns: tiled walk-in showers, two neo-angle glass enclosures, a tub-shower with a hinged glass panel and frameless glass throughout. None of them is identified as a Malden job, and the photos show finished rooms rather than the waterproofing beneath."
+ },
+ "faqs": [
+  {
+   "q": "Should the original cast-iron tub stay?",
+   "a": "If the enamel is intact and the drain shoe does not leak, reglazing can keep it. Removal from an upstairs bath typically means smashing it with a sledge, so settle the question before demolition day."
+  },
+  {
+   "q": "Can a five-foot tub alcove become a walk-in shower?",
+   "a": "Usually, inside the same footprint. Going curbless means recessing the floor between joists, and whether the framing allows that only shows once the mortar bed is out."
+  },
+  {
+   "q": "Why does my bath mirror still fog with the fan on?",
+   "a": "The duct is often too long, crushed, or dumping into the attic, or the fan shuts off with the light. A rigid duct to an exterior cap and a humidity sensor usually cure it."
+  }
+ ],
+ "sources": "Census ACS 2020-24 (B25034, B25003); Mass. plumbing and electrical rules as summarized on our service pages.",
+ "derived": {}
+}
