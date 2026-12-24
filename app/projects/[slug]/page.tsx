@@ -214,7 +214,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   // CTA rows (never right before the form band or the closing navy band): after the story (overview) when the
   // stages sit between it and the form band, after the videos, and after the related links when the page would
   // otherwise have only one.
-  const ctaGlance = p.photos.length > 0;
+  const ctaGlance = false; // Fase 2 (24/12/2026): the hero, form band and closing band already carry the estimate buttons
   const ctaVideos = restVideos.length > 0;
   const ctaRelated = Number(ctaGlance) + Number(ctaVideos) < 2 && others.length > 0;
   const relatedCols = 1 + (town ? 1 : 0) + (guides.length > 0 ? 1 : 0);
@@ -348,7 +348,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <section className={`section-doc ${bg("stages")}`} aria-labelledby="photos-h">
           <div className="container-x">
             <h2 id="photos-h" className="text-h2-doc text-navy">
-              {p.stages.length > 1 ? "The job, stage by stage" : "Photos"}
+              {p.stages.length > 1 ? `${p.shortTitle}, stage by stage` : "Photos"}
             </h2>
             <p className="mt-5 mx-auto text-muted max-w-[38em]">{`${p.photos.length} photo${p.photos.length === 1 ? "" : "s"}${p.stages.length > 1 ? ", in the order the work happened" : ""}.`}</p>
             {p.stages.map((st, i) => {
