@@ -2,7 +2,7 @@
 // the header's menu and the scroll-to-form estimate links (audit 07 T08, 01 M1). Footer year is rendered on the server, so it can never mismatch on hydration.
 import Link from "next/link";
 import Image from "next/image";
-import { site, nav, services, serviceArea } from "@/lib/site";
+import { site, nav, hubServices, serviceArea } from "@/lib/site";
 import { SERVICE_GROUPS } from "@/lib/services";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
 import { displayAddress } from "@/lib/address";
@@ -44,7 +44,7 @@ export function SiteHeader() {
       nav={nav}
       groups={(Object.keys(SERVICE_GROUPS) as (keyof typeof SERVICE_GROUPS)[]).map((g) => ({
         label: SERVICE_GROUPS[g],
-        items: services.filter((s) => s.group === g).map((s) => ({ slug: s.slug, name: s.name })),
+        items: hubServices.filter((s) => s.group === g).map((s) => ({ slug: s.slug, name: s.name })),
       }))}
       phone={site.phone}
       phoneHref={site.phoneHref}
@@ -115,7 +115,7 @@ export function SiteFooter() {
         <nav aria-label="Services">
           <p className="eyebrow mb-4">Services</p>
           <ul className="-mt-1.5">
-            {services.map((s) => (
+            {hubServices.map((s) => (
               <li key={s.slug}><Link prefetch={false} href={`/services/${s.slug}`} className={link}>{s.name}</Link></li>
             ))}
             <li><Link prefetch={false} href="/services" className="link-arrow"><ArrowLabel text="All services" /></Link></li>

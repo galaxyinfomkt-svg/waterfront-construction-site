@@ -17,7 +17,7 @@
 // - Hub titles/H1s are region-level so they never duplicate the Northborough town pages (owner decision).
 // - No "licensed" self-claims anywhere until site.hic is set.
 // - No FAQ question or answer may appear on two hubs (R16): twins are reworded to their own scope, never copied.
-import { services, PHOTO_CAPTIONS, TESTIMONIAL_SERVICES, type Service, type Photo, type Faq, type ServiceSlug } from "./services";
+import { services, PHOTO_CAPTIONS, TESTIMONIAL_SERVICES, type Service, type Photo, type Faq, type HubSlug, type ServiceSlug, hubServices } from "./services";
 import { posts } from "./posts";
 import { projects, type Project } from "./projects";
 import { allCities, citySlug, testimonials, type City } from "./site";
@@ -32,7 +32,7 @@ export type HubFaq = Faq & { more?: { href: string; label: string } };
 export type Benchmark = { project: string; short: string; scope: string; jobCost: number; recouped: number };
 
 export type ServiceContent = {
-  slug: ServiceSlug;
+  slug: HubSlug;
   metaTitle: string; // without the brand (the root layout template appends " | Waterfront Construction")
   metaDescription: string;
   h1: string;
@@ -53,7 +53,9 @@ export type ServiceContent = {
   leadSafe?: { intro: string; full?: boolean };
   process: { steps: { step: string; detail: string }[] };
   faqs: HubFaq[]; // 6–10 service-specific, answer-first; unique across hubs (R16)
-  related: ServiceSlug[]; // 3 service slugs (spec §3)
+  related: HubSlug[]; // 3 or 4 hub slugs (spec §3)
+  work?: { heading: string; note: string }; // specialty hubs: what the "Our work" photos do and do not show
+  towns?: { heading: string; note: string; href: string; label: string }; // specialty hubs: the towns section, whose links are the parent service's town pages
   guides: string[]; // blog slugs; slugs that do not exist (yet) in lib/posts.ts are skipped at render time
   sources: Source[];
   reviewedOn?: string; // OWNER INPUT: ISO date the owner actually reviewed this page → shows "Reviewed by Ernando Nunes" + schema reviewedBy
@@ -235,8 +237,110 @@ const CONTENT: ServiceContent[] = [
       { q: "Will new siding lower my energy bills?", a: "The siding itself insulates very little. What helps is the air sealing and new weather barrier that go on during the job, or insulated siding or rigid foam installed underneath. Ask at the estimate visit whether that extra layer makes sense on your walls." },
       { q: "What time of year can siding be installed in Massachusetts?", a: "Siding goes on in every season. Caulk, sealant and paint labels list a minimum application temperature, and vinyl gets brittle in hard cold, so the coldest days can hold up certain steps. Waiting for material often affects the start date as much as the weather does." },
     ],
-    related: ["window-replacement", "door-installation", "exterior-painting"],
+    related: ["fiber-cement-siding", "window-replacement", "door-installation", "exterior-painting"],
     guides: ["siding-replacement-cost-massachusetts", "vinyl-vs-fiber-cement-siding", "signs-its-time-to-replace-your-siding", "do-you-need-a-permit-to-remodel-massachusetts", "how-to-choose-a-contractor-in-massachusetts"],
+    sources: [SOURCES.cvv, SOURCES.lead, SOURCES.contract],
+  },
+
+  // ===================== FIBER CEMENT SIDING (specialty hub of siding) =====================
+  // Truth: the site says the company installs fiber cement (siding hub, vinyl-vs-fiber-cement guide). No published job names
+  // fiber cement, so `work` and `towns` say so. No brand is named until the owner confirms which lines he installs.
+  {
+    slug: "fiber-cement-siding",
+    metaTitle: "Fiber Cement Siding in Northborough, MA | Waterfront Construction",
+    metaDescription: "Fiber cement siding in Northborough, MA, installed over new house wrap and flashing. Compare it with vinyl on cost and resale. Free itemized estimate.",
+    h1: "Fiber Cement Siding Installation in Northborough, MA",
+    summary: "Fiber cement gives you the look of painted wood in a board that does not burn and resists rot. Waterfront Construction Inc strips the old siding, repairs the sheathing, and hangs the boards over a new weather barrier for homeowners in Northborough and across Central and Eastern Massachusetts.",
+    cardSummary: "Fiber-cement boards and trim over a new weather barrier: how it compares with vinyl on cost, resale and upkeep.",
+    noun: "fiber cement siding project",
+    og: { slug: "service-siding", alt: "White vertical siding and three arched windows on a home addition in Lynnfield, MA" },
+    intro: [
+      "Fiber cement is cement, sand and wood fiber pressed into boards. It comes as horizontal lap, shingle-look panels and vertical sheets with battens, either primed for paint or finished at the factory. People here usually ask about it when their clapboards keep peeling, when vinyl has cracked, or when they want crisp lines on an older house without the upkeep of cedar.",
+    ],
+    sections: [
+      {
+        id: "fiber-cement-vs-vinyl", nav: "Vs. vinyl", h2: "Fiber cement or vinyl: which one fits your house?",
+        table: {
+          caption: "How the two materials behave on a Massachusetts house",
+          head: ["Question", "Fiber cement", "Vinyl"],
+          rows: [
+            ["What does winter do to it?", "It keeps its shape and handles knocks well", "It stiffens in deep cold, and a hard hit can crack it"],
+            ["What about a grill or a close neighbor?", "Noncombustible", "Softens and can melt near high heat"],
+            ["Will I have to paint?", "Yes, in time. Factory finishes go longer between coats", "No, only a wash now and then"],
+            ["What does it weigh?", "Heavy boards, so more labor", "Light panels that go up faster"],
+          ],
+        },
+        outro: ["If the budget is tight and you never want to paint again, vinyl is a sensible choice and we install it too. If you plan to stay, fiber cement is worth pricing."],
+      },
+      {
+        id: "installation", nav: "Installation", h2: "What makes a fiber cement job last",
+        intro: ["Most trouble with this material starts at an edge that stays wet. These are the details to look for on any crew's work:"],
+        bullets: [
+          "Boards held up off roofs, decks, steps and soil by the distance the maker's instructions give, so the bottom edge can dry after snow melts.",
+          "Every cut end sealed or painted as directed before it goes on the wall.",
+          "Nails of the type, length and spacing the maker lists, driven snug and into framing where required.",
+          "Flashing over windows and doors, and a kick-out where a roof edge meets a wall.",
+          "Cutting with shears or a saw with dust collection. The dust contains silica, which OSHA regulates on construction sites.",
+        ],
+      },
+    ],
+    cost: {
+      h2: "What does fiber cement siding cost, and what comes back at resale?",
+      answer: "In the 2025 Cost vs. Value report for New England, re-siding about 1,250 square feet averaged $20,678 in fiber cement and $17,590 in vinyl. At resale, fiber cement recovered 144.9% of its cost and vinyl 92.7%. Those are regional averages. Your price is written after we measure the walls.",
+      benchmark: [CVV.fiberCementSiding, CVV.vinylSiding],
+      note: "Regional averages for one standard job, not our prices. Future repainting is not included in either row.",
+      drivers: [
+        "Wall area, height and how much staging the house needs",
+        "Lap, shingle or vertical boards, primed or factory-finished",
+        "Corners, casings, soffit and fascia replaced along with the siding",
+        "Layers to strip, and any soft sheathing found underneath",
+      ],
+      guides: ["vinyl-vs-fiber-cement-siding"],
+    },
+    where: "Northborough and the rest of our service area: Central and Eastern Massachusetts and southern New Hampshire.",
+    bandHeading: "Get fiber cement priced for your walls",
+    permitShort: "Usually needed for re-siding; confirm with your town's building department.",
+    permits: {
+      intro: "Changing to fiber cement is treated like any other re-siding job in Massachusetts.",
+      table: {
+        caption: "Paperwork for a fiber cement re-side in Massachusetts",
+        head: ["Permit or rule", "When it applies", "Who handles it"],
+        rows: [
+          ["Building permit", "Most towns issue one for re-siding.", weOr("We file it with the town.", "The Construction Supervisor License holder named in the contract.")],
+          ["Historic district approval", "Houses in a local historic district, before any tear-off.", "The homeowner applies; we can supply product details and photos."],
+          ["Lead-safe rules", "Homes built before 1978, when more than 20 sq ft of painted exterior is disturbed.", "A firm with a Massachusetts Lead-Safe Renovation Contractor license."],
+        ],
+      },
+      nh: "The permit comes from the town's building department, and the federal EPA lead rule covers homes built before 1978.",
+    },
+    process: {
+      steps: [
+        { step: "Measure and estimate", detail: "Each wall is measured, trim is counted, and you get a written, itemized price." },
+        { step: "Choose the boards", detail: "Profile, exposure, texture and color are confirmed in writing before the order goes in." },
+        { step: "Strip and repair", detail: "Old siding comes off and soft sheathing is replaced." },
+        { step: "Wrap and flash", detail: "The new weather barrier goes on, lapped so water drains out." },
+        { step: "Hang, seal and clean up", detail: "Boards, corners and trim go up, joints and cut ends are finished, and the debris leaves with us." },
+      ],
+    },
+    faqs: [
+      { q: "How much more does fiber cement siding cost than vinyl?", a: "On the 2025 New England benchmark, $3,088 more for about 1,250 square feet: $20,678 against $17,590. The boards are heavier and take more labor. Your own difference depends on wall area, height and trim.", more: { href: "/blog/siding-replacement-cost-massachusetts", label: "Siding cost guide" } },
+      { q: "Does fiber cement siding add resale value?", a: "It ranked well in the 2025 Cost vs. Value data for New England, where the standard fiber cement job recovered 144.9% of its cost and vinyl recovered 92.7%. It is an average across the region, so treat it as a guide and not a promise for one house." },
+      { q: "How often does fiber cement siding need paint?", a: "It depends on the finish, the sun on that wall and the paint. Primed boards are painted after installation. Factory-finished boards go longer before their first repaint. Follow the schedule in the product's own instructions." },
+      { q: "Can fiber cement go over my old siding?", a: "We recommend taking the old siding off. That is the only way to see soft sheathing, and it lets the new weather barrier and flashing run without gaps." },
+      { q: "Does fiber cement siding hold up in New England winters?", a: "Yes, when it is installed with the right gaps. It does not turn brittle in the cold the way vinyl does. Snow and meltwater sitting against an unsealed bottom edge are what cause damage, so clearances at decks, steps and roofs matter." },
+      { q: "Can you side only one wall or an addition in fiber cement?", a: "Yes, it can be done. The new boards should match the exposure and lines of what is already on the house, and the joint between materials needs its own trim and flashing. We look at both during the estimate visit." },
+    ],
+    related: ["siding", "exterior-painting", "window-replacement"],
+    guides: ["vinyl-vs-fiber-cement-siding", "siding-replacement-cost-massachusetts"],
+    work: {
+      heading: "Siding work we have photographed",
+      note: "These photos come from our Lynnfield siding job. Our case study does not name the siding material, so use them to see the order of work: taped sheathing and house wrap first, windows next, then siding.",
+    },
+    towns: {
+      heading: "Fiber cement siding in Northborough and every town we serve",
+      note: "Each town below has its own siding page, and the material is chosen with you at the estimate. The siding job documented on this site is",
+      href: "/projects/home-addition-exterior-lynnfield-ma", label: "our Lynnfield, MA project",
+    },
     sources: [SOURCES.cvv, SOURCES.lead, SOURCES.contract],
   },
 
@@ -1196,7 +1300,8 @@ const CONTENT: ServiceContent[] = [
 
 // Hero photos (real photos only; exterior painting, whole-home and interior painting have none → gradient hero).
 // Each hero must be in its service's gallery (lib/services.ts); the throw below keeps that true.
-const HERO_SRC: Partial<Record<ServiceSlug, string>> = {
+const HERO_SRC: Partial<Record<HubSlug, string>> = {
+  "fiber-cement-siding": "/images/projects/home-addition-exterior-lynnfield-ma-11.webp",
   siding: "/images/projects/home-addition-exterior-lynnfield-ma-18.webp",
   "window-replacement": "/images/projects/home-addition-exterior-lynnfield-ma-13.webp",
   "door-installation": "/images/projects/home-addition-exterior-lynnfield-ma-14.webp",
@@ -1206,12 +1311,12 @@ const HERO_SRC: Partial<Record<ServiceSlug, string>> = {
   "home-additions": "/images/projects/home-addition-exterior-lynnfield-ma-12.webp",
 };
 
-if (CONTENT.map((c) => c.slug).join() !== services.map((s) => s.slug).join()) {
+if (CONTENT.map((c) => c.slug).join() !== hubServices.map((s) => s.slug).join()) {
   throw new Error("service-content: CONTENT must hold one entry per service, in SERVICE_SLUGS order (D10)");
 }
 
 const BY_SLUG = new Map<string, ServiceContent>(CONTENT.map((c) => {
-  const s = services.find((x) => x.slug === c.slug);
+  const s = hubServices.find((x) => x.slug === c.slug);
   if (!s) throw new Error(`service-content: unknown service ${c.slug}`);
   const heroSrc = HERO_SRC[c.slug];
   const hero = heroSrc ? s.gallery.find((g) => g.src === heroSrc) : undefined;
@@ -1225,8 +1330,8 @@ export function getContent(slug: string): ServiceContent | undefined {
 
 // ---------- derived proof (never hand-typed towns) ----------
 /** Case studies that document this service (lib/projects.ts services[]). */
-export function serviceProjects(slug: ServiceSlug): Project[] {
-  return projects.filter((p) => p.services.includes(slug));
+export function serviceProjects(slug: HubSlug): Project[] {
+  return projects.filter((p) => (p.services as HubSlug[]).includes(slug));
 }
 
 /** Guides that exist in lib/posts.ts, in the order listed. */
@@ -1239,7 +1344,7 @@ export const testimonialServices = (name: string): ServiceSlug[] => TESTIMONIAL_
 
 /** Real testimonials for this service (verbatim from lib/site.ts), derived from TESTIMONIAL_SERVICES. */
 export function serviceTestimonials(c: ServiceContent) {
-  return testimonials.filter((t) => testimonialServices(t.name).includes(c.slug));
+  return testimonials.filter((t) => (testimonialServices(t.name) as HubSlug[]).includes(c.slug));
 }
 
 /** "Lynnfield, MA" → the served City (undefined for "Massachusetts" or unknown labels). */
@@ -1291,5 +1396,5 @@ export function projectCardImage(p: Project, avoid: Set<string> = new Set()): { 
   return { src, alt: PHOTO_CAPTIONS[src]?.alt ?? STILL_ALTS[src] ?? "" };
 }
 
-export const allContent = () => services.map((s) => ({ service: s, content: getContent(s.slug)! }));
+export const allContent = () => hubServices.map((s) => ({ service: s, content: getContent(s.slug)! }));
 export type { Service };

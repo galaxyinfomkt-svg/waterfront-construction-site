@@ -8,7 +8,7 @@ import { PhoneIcon, CheckIcon, ArrowUpRightIcon, ArrowLabel } from "@/components
 import StatsRow from "@/components/StatsRow";
 import WaveDivider from "@/components/WaveDivider";
 import Typeset from "@/components/Typeset";
-import { services, site, stats, serviceArea } from "@/lib/site";
+import { services, hubServices, isSpecialty, site, stats, serviceArea } from "@/lib/site";
 import { PHOTO_CAPTIONS, servicesCountWord } from "@/lib/services";
 import { homeFaqs } from "@/lib/faq";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
@@ -203,15 +203,15 @@ export default function Home() {
             </div>
             <p className="text-balance">{countSentence}</p>
           </div>
-          {/* Ten cards, so every breakpoint fills its rows: 1 column, 2 x 5 from sm, 5 x 2 from lg (outside the house on
-              the first row, inside on the second, D10 order). No timeline row here (it lives on /services and each hub).
+          {/* The ten numbered services plus the specialty hubs (eleven cards, D10 order): 1 column, 2 from sm with the last card
+              centered, 4 + 4 + 3 from lg with the last row centered (8 tracks, 2 per card). No timeline row here (it lives on /services and each hub).
               From sm each card is a row subgrid (media, index, title, body), so titles and bodies line up across a row
               without a fixed title reserve.
               The row gap is a margin on each card (sm:mt-12, cancelled by the list's sm:-mt-12), not the list's row-gap:
               a parent row-gap that differs from the subgrid's 0 gap is spread into the subgrid tracks and opens a hole
               under one-line titles. */}
-          <ul className="grid sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-12 sm:gap-y-0 sm:-mt-12">
-            {services.map((s, i) => (
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-8 gap-x-6 gap-y-12 sm:gap-y-0 sm:-mt-12 lg:[&>li]:col-span-2 lg:[&>li:nth-child(9)]:col-start-2 sm:max-lg:[&>li:last-child]:col-span-2 sm:max-lg:[&>li:last-child]:w-[calc(50%-0.75rem)] sm:max-lg:[&>li:last-child]:justify-self-center">
+            {hubServices.map((s) => (
               <li key={s.slug} className="card-ed group sm:grid sm:grid-rows-subgrid sm:row-span-4 sm:gap-y-0 sm:mt-12">
                 {s.imageIsStock ? (
                   // No real photo for this service yet: a typographic title plate (stone well, inset hairline frame, the
@@ -221,10 +221,10 @@ export default function Home() {
                   </div>
                 ) : (
                   <div className="media">
-                    <Image src={s.image} alt={s.imageAlt} fill quality={60} sizes="(min-width:1024px) 20vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
+                    <Image src={s.image} alt={s.imageAlt} fill quality={60} sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
                   </div>
                 )}
-                <p className="meta"><Index n={i + 1} /></p>
+                <p className="meta">{isSpecialty(s) ? s.kicker : <Index n={services.findIndex((x) => x.slug === s.slug) + 1} />}</p>
                 <h3>
                   <Link prefetch={false} href={`/services/${s.slug}`}>{s.name}</Link>
                 </h3>

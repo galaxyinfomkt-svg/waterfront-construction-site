@@ -1,5 +1,5 @@
 import { SITE_URL } from "@/lib/seo";
-import { site, services, testimonials, serviceArea } from "@/lib/site";
+import { site, services, hubServices, testimonials, serviceArea } from "@/lib/site";
 import { posts, CATEGORIES } from "@/lib/posts";
 import { projects, mediaCount } from "@/lib/projects";
 import { faqGroups } from "@/lib/faq";
@@ -20,7 +20,7 @@ const sources = (list: { label: string; url: string }[]) => (list.length ? [`Sou
  *  its summary, its "At a glance" box and its first FAQs (spec §9.2); every line is still visible on the hub. */
 const HUB_FAQS = 5;
 
-function serviceSection(s: (typeof services)[number]): string[] {
+function serviceSection(s: (typeof hubServices)[number]): string[] {
   const c = getContent(s.slug);
   const path = `/services/${s.slug}`;
   // The hub's "At a glance" box (app/services/[slug]/page.tsx `glance`; keep in step). The cost row names each
@@ -108,7 +108,7 @@ export function GET() {
     "",
     "## Services",
     "",
-    ...services.flatMap(serviceSection),
+    ...hubServices.flatMap(serviceSection),
     "## Questions homeowners ask before hiring",
     `These answers are published on ${abs("/faq")}.`,
     "",

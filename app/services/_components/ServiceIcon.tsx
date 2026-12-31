@@ -3,7 +3,7 @@
 // Private folder (_components): not a route. Other templates (menu, home) may import it too.
 // PATHS is a Record<ServiceSlug, …>, so a missing or stale service slug fails the build (spec §2.6).
 import type { ReactNode } from "react";
-import type { ServiceSlug } from "@/lib/services";
+import type { HubSlug } from "@/lib/services";
 
 type Props = { slug: string; className?: string };
 
@@ -12,13 +12,21 @@ const base = {
   strokeLinecap: "round", strokeLinejoin: "round", viewBox: "0 0 24 24",
 } as const;
 
-const PATHS: Record<ServiceSlug, ReactNode> = {
+const PATHS: Record<HubSlug, ReactNode> = {
   // House with lap-siding lines
   siding: (
     <>
       <path d="M3 11 12 4l9 7" />
       <path d="M5 9.5V20h14V9.5" />
       <path d="M5 13.5h14M5 16.75h14" />
+    </>
+  ),
+  // Lap boards with staggered joints
+  "fiber-cement-siding": (
+    <>
+      <rect x="4" y="4" width="16" height="16" rx="1" />
+      <path d="M4 8h16M4 12h16M4 16h16" />
+      <path d="M14 4v4M9 8v4M15.5 12v4M10.5 16v4" />
     </>
   ),
   // Window with muntins and a sill

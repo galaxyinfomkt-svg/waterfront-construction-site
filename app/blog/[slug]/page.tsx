@@ -6,7 +6,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import "../blog.css";
 import { posts, getPost, type Post } from "@/lib/posts";
-import { site, services } from "@/lib/site";
+import { site, hubServices } from "@/lib/site";
 import { projects } from "@/lib/projects";
 import { credentialLine, hasHic, hasCsl } from "@/lib/credentials";
 import JsonLd from "@/components/JsonLd";
@@ -65,8 +65,8 @@ function postGraph(p: Post) {
   const photo = imageNode(p.image, { caption: p.photo.caption, own: true, ...(p.photo.place ? { place: placeNode(p.photo.place) } : {}) });
   const ogNode = { "@type": "ImageObject", "@id": og.url, url: og.url, contentUrl: og.url, width: og.width, height: og.height };
   const about = p.related.services
-    .map((slug) => services.find((s) => s.slug === slug))
-    .filter((s): s is (typeof services)[number] => Boolean(s))
+    .map((slug) => hubServices.find((s) => s.slug === slug))
+    .filter((s): s is (typeof hubServices)[number] => Boolean(s))
     .map((s) => ({ "@type": "Service", "@id": serviceId(s.slug), name: s.short, url: pageUrl(`/services/${s.slug}`) }));
   const article = {
     "@type": "BlogPosting",
@@ -125,7 +125,7 @@ export default async function PostPage({ params }: Props) {
   if (!p) notFound();
 
   const crumbs = crumbsFor(p);
-  const relServices = p.related.services.map((s) => services.find((x) => x.slug === s)).filter((s): s is (typeof services)[number] => Boolean(s));
+  const relServices = p.related.services.map((s) => hubServices.find((x) => x.slug === s)).filter((s): s is (typeof hubServices)[number] => Boolean(s));
   const relProjects = p.related.projects.map((s) => projects.find((x) => x.slug === s)).filter((x): x is (typeof projects)[number] => Boolean(x));
   const relPosts = p.related.posts.map((s) => getPost(s)).filter((x): x is Post => Boolean(x));
   const updated = !sameDay(p.published, p.modified);

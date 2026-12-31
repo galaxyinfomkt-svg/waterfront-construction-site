@@ -13,7 +13,7 @@ import { LOCAL_PAGES_UPDATED, LOCAL_PAGES_UPDATED_LABEL, type LocalPage } from "
 // scripts/conteudo/semelhanca.py; change both together.
 const block = "mt-12 border-t border-line pt-12";
 
-export default function LocalBody({ page, navs, lead }: { page: LocalPage; navs: React.ReactNode; lead?: React.ReactNode }) {
+export default function LocalBody({ page, navs, lead, updated }: { page: LocalPage; navs: React.ReactNode; lead?: React.ReactNode; updated?: { iso: string; label: string } }) {
   const project = page.job ? getProject(page.job.projectId) : undefined;
   const photo = project ? project.photos.find((x) => x.src === project.cover) : undefined;
   return (
@@ -68,7 +68,7 @@ export default function LocalBody({ page, navs, lead }: { page: LocalPage; navs:
             <div className={block}>{navs}</div>
 
             <p className="mt-12 mx-auto max-w-[40em] text-[13px] text-muted">
-              Sources: {page.sources} Updated <time dateTime={LOCAL_PAGES_UPDATED}>{LOCAL_PAGES_UPDATED_LABEL}</time>.
+              Sources: {page.sources} Updated <time dateTime={updated?.iso ?? LOCAL_PAGES_UPDATED}>{updated?.label ?? LOCAL_PAGES_UPDATED_LABEL}</time>.
             </p>
           </div>
         </div>

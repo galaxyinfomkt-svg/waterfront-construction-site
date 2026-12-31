@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { services, site, serviceArea } from "@/lib/site";
+import { hubServices, isSpecialty, site, serviceArea } from "@/lib/site";
 import { servicesCountWord } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
 import { pageGraph, webPageNode, breadcrumbNode, serviceId, pageUrl, AREA_FACTS, type Crumb } from "@/lib/schema";
@@ -27,7 +27,7 @@ export const metadata = pageMeta({ title: TITLE, description: DESCRIPTION, path:
 
 const crumbs: Crumb[] = [{ name: "Home", path: "/" }, { name: "Services", path: "/services" }];
 
-const cards = services.map((s) => {
+const cards = hubServices.map((s) => {
   const c = getContent(s.slug)!;
   const costGuide = serviceGuides(c.cost.guides)[0];
   const project = serviceProjects(s.slug)[0];
@@ -38,8 +38,8 @@ const ld = pageGraph([
   webPageNode({
     path: "/services", type: "CollectionPage", name: H1, description: DESCRIPTION,
     mainEntity: {
-      "@type": "ItemList", name: "Home improvement and remodeling services", numberOfItems: services.length,
-      itemListElement: services.map((s, i) => ({
+      "@type": "ItemList", name: "Home improvement and remodeling services", numberOfItems: hubServices.length,
+      itemListElement: hubServices.map((s, i) => ({
         "@type": "ListItem", position: i + 1,
         item: { "@type": "Service", "@id": serviceId(s.slug), name: s.short, url: pageUrl(`/services/${s.slug}`) },
       })),
@@ -84,13 +84,13 @@ export default function ServicesPage() {
         <div className="container-x">
           <h2 id="services-h" className="sr-only">{`Our ${servicesCountWord} services`}</h2>
           {/* The 01–10 index is drawn by a CSS counter on an aria-hidden span: decorative, never page text.
-              Two columns from sm (5 full rows of 2 for the ten services; no empty cell at any width).
+              Two columns from sm; the eleventh card (ten services plus one specialty hub) is centered on its own row.
               From sm each card is a row subgrid (media, index, title, body, timeline, then one row per link), so titles,
               bodies, timelines and link hairlines line up across a row.
               The row gap is a margin on each card (sm:mt-12, cancelled by the list's sm:-mt-12), not the list's row-gap:
               a parent row-gap that differs from the subgrid's 0 gap is spread into the subgrid tracks and opens a hole
               under one-line titles. */}
-          <ul role="list" className="grid sm:grid-cols-2 gap-x-8 gap-y-12 sm:gap-y-0 sm:-mt-12 [counter-reset:svc]">
+          <ul role="list" className="grid sm:grid-cols-2 gap-x-8 gap-y-12 sm:gap-y-0 sm:-mt-12 [counter-reset:svc] sm:[&>li:last-child:nth-child(odd)]:col-span-2 sm:[&>li:last-child:nth-child(odd)]:w-[calc(50%-1rem)] sm:[&>li:last-child:nth-child(odd)]:justify-self-center">
             {cards.map(({ s, c, costGuide, project }) => (
               <li key={s.slug} className="card-ed group sm:grid sm:grid-rows-subgrid sm:row-span-8 sm:gap-y-0 sm:mt-12">
                 {s.imageIsStock ? (
@@ -105,7 +105,7 @@ export default function ServicesPage() {
                     <Image src={s.image} alt={s.imageAlt} fill quality={60} sizes="(min-width:1024px) 552px, (min-width:640px) 50vw, 100vw" className="object-cover" />
                   </div>
                 )}
-                <p className="meta" aria-hidden="true"><span className="[counter-increment:svc] before:content-[counter(svc,decimal-leading-zero)]" /></p>
+                {isSpecialty(s) ? <p className="meta">{s.kicker}</p> : <p className="meta" aria-hidden="true"><span className="[counter-increment:svc] before:content-[counter(svc,decimal-leading-zero)]" /></p>}
                 <h2 className="mt-2.5 font-display text-h3 text-navy">
                   <Link prefetch={false} href={`/services/${s.slug}`} className="after:absolute after:inset-0 after:content-[''] underline-offset-[.18em] decoration-1 group-hover:underline focus-visible:underline">{s.short}</Link>
                 </h2>

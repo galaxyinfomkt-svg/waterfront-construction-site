@@ -49,7 +49,7 @@
 import type { City } from "./site";
 import { villageParent, isDevens, isNH } from "./towns";
 import { hasCsl } from "./credentials";
-import type { ServiceSlug } from "./services";
+import type { ServiceSlug, SpecialtySlug } from "./services";
 
 // The slug type and list live in lib/services.ts (spec §2.1); re-exported here to keep this module's API.
 export { SERVICE_SLUGS, isServiceSlug, type ServiceSlug } from "./services";
@@ -104,6 +104,11 @@ export const SERVICE_LOCAL: Record<ServiceSlug, {
     title: "Interior Painting", h1: "Interior Painting", noun: "interior painting", link: "Interior painting", meta: "interior painting", project: "interior painting",
     scope: ["Walls & ceilings", "Trim, doors & cabinets", "Patching, sanding & priming", "Color selection help"],
   },
+};
+
+/** Specialty hub × town pages: the same vocabulary, laid over the parent service's (lib/town-copy.ts specialtyTownCopy). */
+export const SPECIALTY_LOCAL: Record<SpecialtySlug, { title: string; h1: string; link: string }> = {
+  "fiber-cement-siding": { title: "Fiber Cement Siding", h1: "Fiber Cement Siding", link: "Fiber cement siding" },
 };
 
 export type Authority = { kind: "town" | "village" | "devens" | "nh"; text: string };

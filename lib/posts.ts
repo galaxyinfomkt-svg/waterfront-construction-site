@@ -10,7 +10,7 @@
 // - Dates: `published` = first git commit that added the post (GitHub history of lib/posts.ts);
 //   `modified` = last SUBSTANTIVE edit. Never re-date a post to look fresh.
 import { site, type City } from "./site";
-import type { ServiceSlug } from "./services";
+import type { HubSlug } from "./services";
 import { licensingAnswer, hasCsl } from "./credentials";
 
 export type PostCategory = "Cost guides" | "Planning, permits & hiring" | "Exteriors: siding & windows";
@@ -56,7 +56,7 @@ export type Post = {
   modified: string; // ISO 8601 with offset — last substantive edit
   image: string; // real project photo: in-article figure, BlogPosting image, sitemap image
   photo: Omit<Figure, "src">;
-  related: { services: ServiceSlug[]; projects: string[]; posts: string[] };
+  related: { services: HubSlug[]; projects: string[]; posts: string[] };
   sections: Section[];
   faqs: Faq[];
   sources: Source[];
@@ -481,7 +481,7 @@ export const posts: Post[] = [
       place: LYNNFIELD,
     },
     related: {
-      services: ["siding"],
+      services: ["siding", "fiber-cement-siding"],
       projects: ["home-addition-exterior-lynnfield-ma", "exterior-remodel-siding-deck"],
       posts: ["vinyl-vs-fiber-cement-siding", "signs-its-time-to-replace-your-siding", "do-you-need-a-permit-to-remodel-massachusetts", "how-to-choose-a-contractor-in-massachusetts"],
     },
@@ -982,7 +982,7 @@ export const posts: Post[] = [
       place: LYNNFIELD,
     },
     related: {
-      services: ["siding"],
+      services: ["siding", "fiber-cement-siding"],
       projects: ["home-addition-exterior-lynnfield-ma", "exterior-remodel-siding-deck"],
       posts: ["siding-replacement-cost-massachusetts", "signs-its-time-to-replace-your-siding", "5-remodels-that-add-the-most-home-value"],
     },

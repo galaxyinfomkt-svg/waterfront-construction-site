@@ -29,6 +29,7 @@ FACTS = os.path.join(ROOT, "data", "facts")
 
 SERVICE = {  # slug: (breadcrumb name = services[].name, H1 noun = SERVICE_LOCAL.h1, guide noun = SERVICE_LOCAL.noun)
     "siding": ("Siding", "Siding Installation & Replacement", "siding"),
+    "fiber-cement-siding": ("Fiber Cement Siding", "Fiber Cement Siding", "fiber cement siding"),
     "window-replacement": ("Window Replacement", "Window Replacement", "window replacement"),
     "door-installation": ("Door Installation", "Entry & Patio Door Installation", "entry and patio door installation"),
     "decks": ("Decks", "Deck Design & Construction", "deck building"),

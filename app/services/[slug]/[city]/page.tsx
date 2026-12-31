@@ -11,16 +11,16 @@ import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PhoneIcon, PlusIcon, ArrowLabel } from "@/components/chrome-icons";
 import Typeset from "@/components/Typeset";
-import { services, allCities, citySlug, site } from "@/lib/site";
+import { services, allCities, citySlug, site, specialties, hubServices, isSpecialty } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 import { pageGraph, webPageNode, townServiceNode, breadcrumbNode, imageNode, placeNode, pageUrl } from "@/lib/schema";
-import { townCopy } from "@/lib/town-copy";
+import { townCopy, specialtyTownCopy } from "@/lib/town-copy";
 import { townPageIndexed } from "@/lib/index-policy";
 import HeroPhoto from "@/components/HeroPhoto";
 import { serviceTownHero } from "@/lib/hero-photos";
 import LocalBody from "@/components/LocalBody";
 import LocalText from "@/components/LocalText";
-import { localPage, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
+import { localPage, hasSpecialtyPage, specialtyHref, SPECIALTY_PAGES_UPDATED, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
 
 // Service x town pages: 10 services x 201 places (2,010 pages), all prerendered. Every string comes from
 // townCopy() (lib/town-copy.ts), which builds the page only from verifiable data; keep the
@@ -30,20 +30,24 @@ import { localPage, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-p
 export const dynamicParams = false; // closed set: unknown towns 404 instead of rendering on demand
 
 export function generateStaticParams() {
-  return services.flatMap((s) => allCities.map((c) => ({ slug: s.slug, city: citySlug(c) })));
+  return [
+    ...services.flatMap((s) => allCities.map((c) => ({ slug: s.slug as string, city: citySlug(c) }))),
+    // Specialty hubs: only the towns that have authored text; every other town is a 404 (dynamicParams = false).
+    ...specialties.flatMap((s) => allCities.filter((c) => hasSpecialtyPage(s.slug, citySlug(c))).map((c) => ({ slug: s.slug as string, city: citySlug(c) }))),
+  ];
 }
 
 type Props = { params: Promise<{ slug: string; city: string }> };
 
 function resolve(slug: string, city: string) {
-  return { s: services.find((x) => x.slug === slug), c: allCities.find((x) => citySlug(x) === city) };
+  return { s: hubServices.find((x) => x.slug === slug), c: allCities.find((x) => citySlug(x) === city) };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, city } = await params;
   const { s, c } = resolve(slug, city);
-  if (!s || !c) return {};
-  const k = townCopy(s, c);
+  if (!s || !c || (isSpecialty(s) && !hasSpecialtyPage(s.slug, city))) return {};
+  const k = isSpecialty(s) ? specialtyTownCopy(s, c) : townCopy(s, c);
   // Outside the indexing policy (lib/index-policy.ts): noindex,follow, still canonical to itself.
   // Authored text (lib/local-pages.ts) brings its own meta description; title, H1 and URL never change.
   const lp = localPage(s.slug, city);
@@ -55,8 +59,8 @@ const block = "mt-12 border-t border-line pt-12"; // body blocks are separated b
 export default async function ServiceTownPage({ params }: Props) {
   const { slug, city } = await params;
   const { s, c } = resolve(slug, city);
-  if (!s || !c) notFound();
-  const k = townCopy(s, c);
+  if (!s || !c || (isSpecialty(s) && !hasSpecialtyPage(s.slug, city))) notFound();
+  const k = isSpecialty(s) ? specialtyTownCopy(s, c) : townCopy(s, c);
   const url = pageUrl(k.path);
   // Authored page? Then the hero summary, the body and the questions come from data/local/<service>/<town>.json
   // (components/LocalBody.tsx); otherwise the page renders exactly as before.
@@ -69,7 +73,7 @@ export default async function ServiceTownPage({ params }: Props) {
     webPageNode({
       path: k.path, name: k.h1, description: lp?.meta ?? k.description,
       about: { "@id": `${url}#service` }, mainEntity: { "@id": `${url}#service` },
-      primaryImage: k.heroImage?.src, dateModified: lp ? LOCAL_PAGES_UPDATED : k.updated.iso,
+      primaryImage: k.heroImage?.src, dateModified: lp && !isSpecialty(s) ? LOCAL_PAGES_UPDATED : k.updated.iso,
       relatedLink: k.relatedLinks.map(pageUrl),
     }),
     townServiceNode(s, c, { h1: k.h1, summary: k.schemaSummary }),
@@ -101,6 +105,7 @@ export default async function ServiceTownPage({ params }: Props) {
                 {k.otherServices.map((o) => (
                   <li key={o.href}><Link prefetch={false} href={o.href} className="chip">{o.label}</Link>{" "}</li>
                 ))}
+                {specialties.filter((x) => x.slug !== s.slug).map((x) => <li key={x.slug}><Link prefetch={false} href={specialtyHref(x.slug, city)} className="chip">{x.name}</Link>{" "}</li>)}
               </ul>
               {/* The ONE link up to this place's city hub (all ten services there); never in the hero (spec §4.3). */}
               <p className="mt-8"><Link prefetch={false} href={k.cityHub.href} className="link-arrow"><ArrowLabel text={k.cityHub.label} /></Link></p>
@@ -156,7 +161,7 @@ export default async function ServiceTownPage({ params }: Props) {
       </section>
 
       {lp ? (
-        <LocalBody page={lp} navs={navs(false)} />
+        <LocalBody page={lp} navs={navs(false)} updated={isSpecialty(s) ? SPECIALTY_PAGES_UPDATED : undefined} />
       ) : (
         <>
       {/* BODY — one centered column (46rem, every text centered): facts, proof, rules (first half); the mid-page

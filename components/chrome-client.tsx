@@ -132,7 +132,7 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
                   {n.label}<ChevronDownIcon className={`w-3 h-3 text-muted transition-transform duration-150 ${svcDismissed ? "" : "group-hover/svc:rotate-180 group-focus-within/svc:rotate-180"}`} />
                 </Link>
                 <div className={`absolute -left-5 top-full pt-4 opacity-0 invisible transition-[opacity,visibility] duration-150 ${svcDismissed ? "" : "group-hover/svc:opacity-100 group-hover/svc:visible group-focus-within/svc:opacity-100 group-focus-within/svc:visible"}`}>
-                  {/* 2 x 5: one column per group (eyebrow + 5 links). Each column is its own list, so Tab runs down the
+                  {/* One column per group (eyebrow + 6 and 5 links). Each column is its own list, so Tab runs down the
                       outside column, then the inside one. "All services" spans both columns below. */}
                   <div className="w-[36rem] bg-white border border-line rounded-panel shadow-pop p-2">
                     <div className="grid grid-cols-2 gap-x-2">
@@ -187,7 +187,7 @@ export function HeaderClient({ nav, groups, phone, phoneHref, brand }: {
                   <Link prefetch={false} href={n.href} onClick={close} aria-current={isCurrent(pathname, n.href) ? "page" : undefined} className="flex items-center min-h-12 text-[17px] font-medium text-ink aria-[current=page]:text-navy aria-[current=page]:underline aria-[current=page]:decoration-1 aria-[current=page]:underline-offset-[.55em]">Services</Link>
                   {/* One column on phones; from sm two columns filled top to bottom (outside, then inside), so the
                       groups stay together and the Tab order runs column by column. */}
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 sm:grid-rows-5 sm:grid-flow-col sm:gap-x-8 pb-3">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 sm:grid-rows-6 sm:grid-flow-col sm:gap-x-8 pb-3">
                     {services.map((s) => (
                       <li key={s.slug}>
                         <Link prefetch={false} href={`/services/${s.slug}`} onClick={close} aria-current={isCurrent(pathname, `/services/${s.slug}`) ? "page" : undefined}

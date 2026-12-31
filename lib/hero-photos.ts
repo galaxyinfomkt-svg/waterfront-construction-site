@@ -3,7 +3,7 @@
 // what the photo shows and `place` is where it was really taken (omitted when unknown). A page about a town or a
 // service that has no photo of its own borrows a photo from another job, and the visible caption names that job's
 // real place, so no page implies work it does not show.
-import { PHOTO_CAPTIONS, type ServiceSlug } from "./services";
+import { PHOTO_CAPTIONS, type HubSlug, type ServiceSlug } from "./services";
 import { projects } from "./projects";
 import { citySlug, type City } from "./site";
 import { projectTown } from "./towns";
@@ -34,8 +34,9 @@ export function heroImg(src: string, pos?: string): HeroImg {
 /** Service hubs and service×town pages. Never the photo that leads the hub's "Our work" section (getContent().hero),
  *  so a hub never shows the same photo twice. Painting and whole-home have no job photos yet (owner items O3–O5,
  *  O14): they borrow a finished photo from another job, captioned with that job. */
-export const SERVICE_HERO: Record<ServiceSlug, HeroImg> = {
+export const SERVICE_HERO: Record<HubSlug, HeroImg> = {
   siding: heroImg(HA(17), "50% 35%"),
+  "fiber-cement-siding": heroImg(HA(18), "50% 35%"),
   "window-replacement": heroImg(HA(5), "50% 40%"),
   "door-installation": heroImg(HA(19), "50% 55%"),
   decks: heroImg(SAL(5), "50% 60%"),
@@ -51,7 +52,7 @@ export const SERVICE_HERO: Record<ServiceSlug, HeroImg> = {
  *  service's pool (data/facts/_hero_pools.json) by the page slug, so the same service in two towns rarely shows the
  *  same photo and caption. Index 0 is SERVICE_HERO (same photo and focal point as before). Mirrored in
  *  scripts/conteudo/semelhanca.py (hero_caption): change both together. */
-export function serviceTownHero(svc: ServiceSlug, c: City): HeroImg {
+export function serviceTownHero(svc: HubSlug, c: City): HeroImg {
   const pool = (HERO_POOLS as unknown as Record<string, string[]>)[svc];
   if (!pool || pool.length === 0) return SERVICE_HERO[svc];
   const key = `${svc}/${citySlug(c)}`;

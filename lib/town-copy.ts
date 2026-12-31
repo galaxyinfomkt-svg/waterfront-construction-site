@@ -19,9 +19,10 @@ import {
   type ProjectNear, type Job,
 } from "./towns";
 import {
-  SERVICE_LOCAL, SERVICE_SLUGS, permitAuthority, permitRow, isPaintingService, rulesParagraph, contractorRuleRow, isServiceSlug, type ServiceSlug,
+  SERVICE_LOCAL, SPECIALTY_LOCAL, SERVICE_SLUGS, permitAuthority, permitRow, isPaintingService, rulesParagraph, contractorRuleRow, isServiceSlug, type ServiceSlug,
 } from "./local-rules";
-import { TESTIMONIAL_SERVICES, servicesCountWord } from "./services";
+import { TESTIMONIAL_SERVICES, servicesCountWord, services, type Specialty } from "./services";
+import { localPage, hasSpecialtyPage, SPECIALTY_PAGES_UPDATED } from "./local-pages";
 import { OG_IMAGE, ogFor, type OgImage } from "./seo";
 import { getPost } from "./posts";
 import { hasHic, hasCsl } from "./credentials";
@@ -438,6 +439,33 @@ export function townCopy(s: { slug: string; name: string }, c: City): TownCopy {
     updated: { label: "Updated", date: TOWN_PAGES_UPDATED_LABEL, iso: TOWN_PAGES_UPDATED },
     relatedLinks: [...new Set([...cards.map((x) => x.href), ...also.filter((x) => x.href.startsWith("/projects/")).map((x) => x.href), cityHub.href])],
     tier,
+  };
+}
+
+/** A specialty hub (one material inside a service) in one place. The page always has authored text (lib/local-pages.ts), so
+ *  only the names, links, metadata and image come from here, laid over the parent service's page for the same place. */
+export function specialtyTownCopy(s: Specialty, c: City): TownCopy {
+  const parent = services.find((x) => x.slug === s.parent)!;
+  const k = townCopy(parent, c);
+  const L = SPECIALTY_LOCAL[s.slug];
+  const slug = citySlug(c);
+  const TL = placeLabel(c);
+  const lp = localPage(s.slug, slug);
+  if (!lp) throw new Error(`No authored text for /services/${s.slug}/${slug}`);
+  const path = `/services/${s.slug}/${slug}`;
+  const title = `${L.title} in ${TL}`;
+  return {
+    ...k, path, title, titleIsAbsolute: title.length + " | Waterfront Construction".length > 60,
+    crumbs: [{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: s.name, path: `/services/${s.slug}` }, { name: cityLabel(c), path }],
+    description: lp.meta, h1: `${L.h1} in ${TL}`, summary: lp.answer, schemaSummary: lp.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"),
+    quote: undefined, heroNote: undefined, scope: s.features, hubLink: { href: `/services/${s.slug}`, label: s.short },
+    // Nearby places with a page of this specialty; the others keep the parent service's page.
+    nearby: townFacts(c).nearest.map((n) => {
+      const t = citySlug(n.city), own = hasSpecialtyPage(s.slug, t);
+      return { href: own ? `/services/${s.slug}/${t}` : `/services/${s.parent}/${t}`, label: `${own ? L.link : SERVICE_LOCAL[s.parent].link} in ${cityLabel(n.city)}`, meta: `${n.miles} mi ${n.dir}` };
+    }),
+    otherServices: SERVICE_SLUGS.map((x) => ({ href: `/services/${x}/${slug}`, label: SERVICE_LOCAL[x].link })),
+    updated: { label: "Updated", date: SPECIALTY_PAGES_UPDATED.label, iso: SPECIALTY_PAGES_UPDATED.iso },
   };
 }
 

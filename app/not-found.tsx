@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PhoneIcon, ArrowLabel } from "@/components/chrome-icons";
-import { site, services } from "@/lib/site";
+import { site, hubServices } from "@/lib/site";
 import EstimateForm from "@/components/EstimateForm";
 
 // 404. Next.js adds `noindex` itself; no canonical, no JSON-LD (audit 01 M3, 06 ST-L2, 08 §5.14).
@@ -30,7 +30,7 @@ export default function NotFound() {
           </div>
           <nav aria-label="Our services" className="mt-10">
             <ul className="flex flex-wrap justify-center gap-2.5 sm:max-w-2xl sm:mx-auto">
-              {services.map((s) => (
+              {hubServices.map((s) => (
                 <li key={s.slug}>
                   <Link href={`/services/${s.slug}`} className="chip">{s.short}</Link>
                 </li>

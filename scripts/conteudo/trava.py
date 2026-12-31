@@ -23,7 +23,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 LOCAL = os.path.join(ROOT, "data", "local")
 FACTS = os.path.join(ROOT, "data", "facts")
 SERVICES = ["siding", "window-replacement", "door-installation", "decks", "exterior-painting", "kitchen-remodeling",
-            "bathroom-remodeling", "home-additions", "home-remodeling", "interior-painting"]
+            "bathroom-remodeling", "home-additions", "home-remodeling", "interior-painting",
+            "fiber-cement-siding"]  # specialty hub (lib/services.ts SPECIALTY_SLUGS): town pages only where a file exists
 LIMITS = {"service": (380, 700), "hub": (420, 900)}  # Fase 2 (23/12/2026): new pages aim at 450-700 and 600-900
 MAX_META = 155
 
@@ -102,6 +103,7 @@ def check(path):
     if errs: return rel, 0, errs, warns
     if p["service"] != svc or p["town"] != town: errs.append("service/town do not match the file path")
     if kind == "service" and svc not in SERVICES: errs.append("unknown service")
+    if svc == "fiber-cement-siding" and town == "northborough": errs.append("the hub /services/fiber-cement-siding is the Northborough page")
     sheet = SHEETS.get(town)
     if not sheet: return rel, 0, errs + ["no fact sheet for town"], warns
     if not 2 <= len(p["sections"]) <= 4: errs.append("2 to 4 sections required")

@@ -3,10 +3,10 @@
 // 2026-10-01 gen-AI guidance: structured data is fact-checked like copy). Owner-supplied facts render only
 // when set — never a placeholder. Never add Review / AggregateRating / HowTo / SiteNavigationElement.
 import { SITE_URL, SITE_NAME } from "./seo";
-import { site, services, allCities, citySlug, type Service, type City, type Faq } from "./site";
+import { site, services, hubServices, allCities, citySlug, type Service, type City, type Faq } from "./site";
 import { townFacts, VILLAGE_OF, DEVENS, projectTown } from "./towns";
 import { projects, projectImages, type Project, type ProjectVideo } from "./projects";
-import type { ServiceSlug } from "./services";
+import type { HubService, HubSlug, ServiceSlug } from "./services";
 import { VIDEO_FACTS, PROJECT_PUBLISHED } from "./media-facts";
 import MEDIA from "./media-manifest.json";
 
@@ -130,12 +130,12 @@ export function businessFull(o: { contactPoint?: boolean; images?: boolean } = {
     sameAs: compact([site.mapsUrl || site.gbp, site.facebook, site.instagram, ...site.profiles]),
     openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "07:00", closes: "18:00" }], // = GBP hours
     areaServed: AREA_SERVED,
-    knowsAbout: services.map((s) => s.short),
+    knowsAbout: hubServices.map((s) => s.short),
     knowsLanguage: site.languages,
     ...(site.paymentAccepted ? { paymentAccepted: site.paymentAccepted } : {}),
     hasOfferCatalog: {
       "@type": "OfferCatalog", name: "Home improvement and remodeling services",
-      itemListElement: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", "@id": serviceId(s.slug), name: s.short, url: `${SITE_URL}/services/${s.slug}` } })),
+      itemListElement: hubServices.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", "@id": serviceId(s.slug), name: s.short, url: `${SITE_URL}/services/${s.slug}` } })),
     },
     ...(o.contactPoint ? { contactPoint: { "@type": "ContactPoint", contactType: "customer service", telephone: "+1-508-816-2726", email: site.email, areaServed: ["US-MA", "US-NH"], availableLanguage: site.languages, hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "07:00", closes: "18:00" } } } : {}),
   };
@@ -146,7 +146,7 @@ export function ownerNode(): Node {
     "@type": "Person", "@id": OWNER_ID, name: "Ernando Nunes", url: pageUrl(OWNER_PAGE),
     jobTitle: "Owner & Lead Builder", worksFor: ref(BUSINESS_ID),
     description: `Founder and owner of ${site.name} (founded ${site.founded}), with ${site.experience}+ years of hands-on residential construction experience.`,
-    knowsAbout: services.map((s) => s.short),
+    knowsAbout: hubServices.map((s) => s.short),
     ...(site.ownerPhoto ? { image: imageNode(site.ownerPhoto, { caption: "Ernando Nunes, owner of Waterfront Construction Inc" }) } : {}),
     ...(site.ownerProfiles.length ? { sameAs: site.ownerProfiles } : {}),
     ...(compact([csl, hic && site.hicHolder === "owner" ? hic : null]).length ? { hasCredential: compact([csl, hic && site.hicHolder === "owner" ? hic : null]) } : {}),
@@ -200,8 +200,9 @@ export function faqNode(path: string, faqs: Faq[]): Node | null {
   };
 }
 
-const SERVICE_TYPE: Record<ServiceSlug, string> = {
+const SERVICE_TYPE: Record<HubSlug, string> = {
   siding: "Siding installation and replacement",
+  "fiber-cement-siding": "Fiber-cement siding installation",
   "window-replacement": "Window replacement",
   "door-installation": "Exterior door installation and replacement",
   decks: "Deck design and construction",
@@ -215,8 +216,8 @@ const SERVICE_TYPE: Record<ServiceSlug, string> = {
 const caseStudyRef = (p: Project) => ({ "@type": "Article", "@id": `${SITE_URL}/projects/${p.slug}#article`, url: `${SITE_URL}/projects/${p.slug}`, headline: p.title });
 
 /** Hub service (/services/[slug]). description = the visible lead paragraph of the hub. */
-export function hubServiceNode(s: Service, o: { description: string; image?: string }): Node {
-  const proof = projects.filter((p) => p.services.includes(s.slug));
+export function hubServiceNode(s: HubService, o: { description: string; image?: string }): Node {
+  const proof = projects.filter((p) => (p.services as HubSlug[]).includes(s.slug)); // a specialty has no case study of its own
   return {
     "@type": "Service", "@id": serviceId(s.slug), url: `${SITE_URL}/services/${s.slug}`,
     name: s.short, serviceType: SERVICE_TYPE[s.slug], description: o.description,
@@ -227,9 +228,9 @@ export function hubServiceNode(s: Service, o: { description: string; image?: str
 }
 
 /** Town service (/services/[slug]/[town]). name = visible H1; description = the page's unique, visible summary. */
-export function townServiceNode(s: Service, c: City, o: { h1: string; summary: string }): Node {
+export function townServiceNode(s: HubService, c: City, o: { h1: string; summary: string }): Node {
   const u = `${SITE_URL}/services/${s.slug}/${citySlug(c)}`;
-  const sameTown = projects.filter((p) => p.services.includes(s.slug) && projectTown(p) && citySlug(projectTown(p)!) === citySlug(c));
+  const sameTown = projects.filter((p) => (p.services as HubSlug[]).includes(s.slug) && projectTown(p) && citySlug(projectTown(p)!) === citySlug(c));
   return {
     "@type": "Service", "@id": `${u}#service`, url: u,
     name: o.h1, serviceType: SERVICE_TYPE[s.slug], description: o.summary,

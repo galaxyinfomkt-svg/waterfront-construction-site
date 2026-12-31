@@ -32,8 +32,9 @@ function groups(): Group[] {
   return cache;
 }
 
-export default function ServiceTownDirectory({ slug, label, className = "" }: { slug: string; label: string; className?: string }) {
-  const list = groups();
+export default function ServiceTownDirectory({ slug, label, className = "", only }: { slug: string; label: string; className?: string; only?: (town: string) => boolean }) {
+  // `only`: a specialty hub lists just the towns that have a page (lib/local-pages.ts hasSpecialtyPage).
+  const list = only ? groups().map((g) => ({ ...g, towns: g.towns.filter((c) => only(citySlug(c))) })).filter((g) => g.towns.length) : groups();
   // Native <details> per county (UX M7): every link stays in the server HTML for crawlers and AI engines,
   // while the page stays short on phones.
   return (

@@ -10,7 +10,7 @@ import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PhotoGrid from "@/components/PhotoGrid";
 import ServiceTownDirectory from "@/components/ServiceTownDirectory";
-import { services, site, serviceArea, citySlug } from "@/lib/site";
+import { hubServices, isSpecialty, site, serviceArea, citySlug, allCities } from "@/lib/site";
 import { pageMeta, ogFor, OG_IMAGE } from "@/lib/seo";
 import { pageGraph, webPageNode, hubServiceNode, imageNode, faqNode, breadcrumbNode, placeNode, serviceId, AREA_FACTS, OWNER_ID, OWNER_PAGE, type Crumb } from "@/lib/schema";
 import { credentialLine } from "@/lib/credentials";
@@ -24,11 +24,12 @@ import {
 import MEDIA from "@/lib/media-manifest.json";
 import HeroPhoto from "@/components/HeroPhoto";
 import { SERVICE_HERO } from "@/lib/hero-photos";
+import { hasSpecialtyPage } from "@/lib/local-pages";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return services.map((s) => ({ slug: s.slug }));
+  return hubServices.map((s) => ({ slug: s.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
@@ -105,7 +106,7 @@ function Glance({ items }: { items: [string, string][] }) {
 
 export default async function ServiceHub({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const s = services.find((x) => x.slug === slug);
+  const s = hubServices.find((x) => x.slug === slug);
   const c = getContent(slug);
   if (!s || !c) notFound();
 
@@ -131,7 +132,9 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
   // Fase 2 (24/12/2026): client quotes live on /reviews only; the hubs no longer repeat them (repeated block rule).
   const quotes: ReturnType<typeof serviceTestimonials> = [];
   const proof = proofPlaces(c);
-  const related = c.related.map((r) => services.find((x) => x.slug === r)).filter((x): x is (typeof services)[number] => Boolean(x)); // ServiceSlug[] (§3)
+  const related = c.related.map((r) => hubServices.find((x) => x.slug === r)).filter((x): x is (typeof hubServices)[number] => Boolean(x)); // HubSlug[] (§3)
+  // A specialty hub (one material inside a service) has no town pages: its town links are the parent service's.
+  const townSvc = isSpecialty(s) ? hubServices.find((x) => x.slug === s.parent)! : s;
   const updated = fmtDate(s.updated);
   const credentials = credentialLine();
   const lower = s.name.toLowerCase();
@@ -271,7 +274,8 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
         <section id="our-work" aria-labelledby="our-work-h" className={`section-doc ${surface("our-work")}`}>
           <div className="container-x">
             <span className="eyebrow">Real projects</span>
-            <h2 id="our-work-h" className={head}>Our {lower} work: case studies and job photos</h2>
+            <h2 id="our-work-h" className={head}>{c.work?.heading ?? <>Our {lower} work: case studies and job photos</>}</h2>
+            {c.work && <p className={`mt-5 ${prose}`}>{c.work.note}</p>}
             {hero && (
               /* sizes follow the rendered box (12-col grid, 32px gaps, 1136px content from 1200px): landscape spans 8
                  (747px; about 60vw from md), portrait spans 5 (455px; about 37vw from md). */
@@ -537,8 +541,10 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
       <nav id="towns" aria-labelledby="towns-h" className={`section-doc ${surface("towns")}`}>
         <div className="container-x">
           <span className="eyebrow">Service area</span>
-          <h2 id="towns-h" className={head}>Where we&apos;ve done {lower}, and every town we serve</h2>
-          {proof.length > 0 ? (
+          <h2 id="towns-h" className={head}>{c.towns?.heading ?? <>Where we&apos;ve done {lower}, and every town we serve</>}</h2>
+          {c.towns ? (
+            <p className={`mt-5 ${prose}`}>{c.towns.note} <Link href={c.towns.href} className="link">{c.towns.label}</Link>.</p>
+          ) : proof.length > 0 ? (
             <ul role="list" className="mt-10 md:mt-14 rule-list grid md:grid-cols-2 gap-x-12 md:border-t-0 md:[&>li:nth-child(-n+2)]:border-t md:[&>li:nth-child(-n+2)]:border-line md:[&>li:last-child:nth-child(odd)]:col-span-2">
               {proof.map((pl) => (
                 <li key={pl.label} className="py-5 text-[15px] text-ink">
@@ -558,8 +564,14 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
             Based in Northborough (Worcester County), we work across {serviceArea.regions}: {AREA_FACTS.municipalities} cities and towns in {AREA_FACTS.counties} counties.{" "}
             <Link href="/service-areas" className="link">See every town we serve, by county</Link>.
           </p>
-          <h3 className="mt-12 text-h3 text-navy">{s.name} by town</h3>
-          <ServiceTownDirectory slug={s.slug} label={s.name} className="mt-6" />
+          {isSpecialty(s) && allCities.some((x) => hasSpecialtyPage(s.slug, citySlug(x))) && (
+            <>
+              <h3 className="mt-12 text-h3 text-navy">{s.name} by town</h3>
+              <ServiceTownDirectory slug={s.slug} label={s.name} only={(t) => hasSpecialtyPage(s.slug, t)} className="mt-6" />
+            </>
+          )}
+          <h3 className="mt-12 text-h3 text-navy">{townSvc.name} by town</h3>
+          <ServiceTownDirectory slug={townSvc.slug} label={townSvc.name} className="mt-6" />
         </div>
       </nav>
 

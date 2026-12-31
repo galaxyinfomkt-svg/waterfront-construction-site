@@ -35,9 +35,11 @@ const faqSeen = {}; // R16: the same Q&A must not be marked up as FAQPage on mor
 
 const FILES = walk(ROOT);
 for (const f of FILES) BUILT.add("/" + path.relative(ROOT, f).split(path.sep).join("/").replace(/\.html$/, "").replace(/^index$/, ""));
+// Specialty hubs (lib/services.ts SPECIALTY_SLUGS) have town pages only where text was written, so city hubs do not list them.
+const SPECIALTIES = [...((fs.readFileSync(new URL("../lib/services.ts", import.meta.url), "utf8").match(/SPECIALTY_SLUGS = \[([^\]]*)\]/) || [])[1] || "").matchAll(/"([a-z0-9-]+)"/g)].map((m) => m[1]);
 // Services = the built hubs that have a directory of town pages (services/<svc>.html + services/<svc>/).
 const SERVICE_SLUGS = fs.existsSync(path.join(ROOT, "services"))
-  ? fs.readdirSync(path.join(ROOT, "services"), { withFileTypes: true }).filter((d) => d.isDirectory() && /^[a-z0-9-]+$/.test(d.name) && fs.existsSync(path.join(ROOT, "services", `${d.name}.html`))).map((d) => d.name)
+  ? fs.readdirSync(path.join(ROOT, "services"), { withFileTypes: true }).filter((d) => d.isDirectory() && /^[a-z0-9-]+$/.test(d.name) && fs.existsSync(path.join(ROOT, "services", `${d.name}.html`)) && !SPECIALTIES.includes(d.name)).map((d) => d.name)
   : [];
 
 for (const file of FILES) {

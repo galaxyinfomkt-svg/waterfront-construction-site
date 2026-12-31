@@ -77,6 +77,8 @@ function similarity(pages) {
 }
 
 // ---------- the service×town pages (G1) ----------
+// Specialty hubs (lib/services.ts SPECIALTY_SLUGS) have a town page only where text was written: no full set required.
+const SPECIALTIES = [...((fs.readFileSync(new URL("../lib/services.ts", import.meta.url), "utf8").match(/SPECIALTY_SLUGS = \[([^\]]*)\]/) || [])[1] || "").matchAll(/"([a-z0-9-]+)"/g)].map((m) => m[1]);
 const servicesDir = path.join(APP, "services");
 const SVC = fs.readdirSync(servicesDir, { withFileTypes: true })
   .filter((d) => d.isDirectory() && /^[a-z0-9-]+$/.test(d.name) && fs.existsSync(path.join(servicesDir, `${d.name}.html`)))
@@ -91,7 +93,7 @@ const byTown = new Map(); // town slug → Map(svc → page)
 for (const s of SVC) {
   const slugs = htmlFiles(path.join(servicesDir, s)).map((f) => f.replace(/\.html$/, ""));
   const missing = HUB_SLUGS.filter((t) => !slugs.includes(t)), extra = slugs.filter((t) => !HUB_SLUGS.includes(t));
-  if (missing.length) errors.push(`${s}: no town page for ${missing.length} city hub(s), e.g. ${missing.slice(0, 3).join(", ")}`);
+  if (missing.length && !SPECIALTIES.includes(s)) errors.push(`${s}: no town page for ${missing.length} city hub(s), e.g. ${missing.slice(0, 3).join(", ")}`);
   if (extra.length) errors.push(`${s}: ${extra.length} town page(s) without a city hub, e.g. ${extra.slice(0, 3).join(", ")}`);
   const pages = slugs.map((slug) => readPage(path.join(servicesDir, s, `${slug}.html`), `/services/${s}/${slug}`, slug));
   byService.set(s, pages);

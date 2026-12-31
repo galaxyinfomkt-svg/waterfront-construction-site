@@ -37,6 +37,13 @@ export const SERVICE_GROUPS = { outside: "Outside the house", inside: "Inside & 
 export const servicesCountWord = "ten";
 if (SERVICE_SLUGS.length !== 10) throw new Error(`servicesCountWord says "ten" but there are ${SERVICE_SLUGS.length} services`);
 
+// Specialty hubs: one page about a material or option INSIDE one of the ten services (`parent`). They have a hub at
+// /services/{slug} and appear in the menus, the footer and the service lists, but never get service×town pages and are
+// not counted in servicesCountWord. Their town links go to the parent service's town pages.
+export const SPECIALTY_SLUGS = ["fiber-cement-siding"] as const;
+export type SpecialtySlug = (typeof SPECIALTY_SLUGS)[number];
+export type HubSlug = ServiceSlug | SpecialtySlug;
+
 export type Service = {
   slug: ServiceSlug;
   group: keyof typeof SERVICE_GROUPS;
@@ -52,6 +59,9 @@ export type Service = {
   photos?: string[]; // = gallery srcs (kept for backward compatibility)
   updated: string; // ISO 8601 with offset: last substantive edit of this service's hub content (sitemap lastModified, WebPage dateModified)
 };
+
+export type Specialty = Omit<Service, "slug"> & { slug: SpecialtySlug; parent: ServiceSlug; kicker: string }; // kicker: the small label on cards, where a service shows its number
+export type HubService = Service | Specialty;
 
 const PR = "/images/projects";
 const img = (name: string, n: number) => `${PR}/${name}-${String(n).padStart(2, "0")}.webp`;
@@ -251,5 +261,23 @@ const raw: Omit<Service, "photos">[] = [
 if (raw.map((s) => s.slug).join() !== SERVICE_SLUGS.join()) throw new Error("lib/services.ts: services must follow SERVICE_SLUGS order (D10)");
 
 export const services: Service[] = raw.map((s) => ({ ...s, photos: s.gallery.map((g) => g.src) }));
+
+const rawSpecialties: Omit<Specialty, "photos">[] = [
+  {
+    slug: "fiber-cement-siding", parent: "siding", kicker: "Siding material", group: "outside",
+    name: "Fiber Cement Siding", short: "Fiber Cement Siding Installation",
+    image: P.ha11.src, imageAlt: P.ha11.alt,
+    blurb: "Fiber-cement lap, shingle or vertical boards, hung over a new weather barrier with the maker's clearances.",
+    features: ["Tear-off of the old siding and trim", "Sheathing repairs before the wall is closed", "House wrap or taped sheathing", "Flashing at windows, doors and roof edges", "Fiber-cement boards, corners and trim", "Cleanup and haul-away"],
+    timeline: TIMELINE.siding,
+    gallery: [P.ha11, P.ha16, P.ha19],
+    updated: "2026-12-31T10:30:00-05:00",
+  },
+];
+export const specialties: Specialty[] = rawSpecialties.map((s) => ({ ...s, photos: s.gallery.map((g) => g.src) }));
+
+/** Every hub at /services/{slug}: the ten services, each followed by its specialty hubs. */
+export const hubServices: HubService[] = services.flatMap((s) => [s, ...specialties.filter((x) => x.parent === s.slug)]);
+export const isSpecialty = (s: HubService): s is Specialty => "parent" in s;
 
 export const getService = (slug: string) => services.find((s) => s.slug === slug);

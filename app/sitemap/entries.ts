@@ -1,14 +1,15 @@
 import { SITE_URL } from "@/lib/seo";
-import { site, services, allCities, citySlug, type Service } from "@/lib/site";
+import { site, services, hubServices, specialties, allCities, citySlug, type Service } from "@/lib/site";
 import { posts } from "@/lib/posts";
 import { projects, projectImages, type Project } from "@/lib/projects";
 import { PROJECT_PUBLISHED, VIDEO_FACTS } from "@/lib/media-facts";
 import { projectTown, cityHubPath, CITY_HUBS_UPDATED } from "@/lib/towns";
-import { townCopy } from "@/lib/town-copy";
+import { townCopy, specialtyTownCopy } from "@/lib/town-copy";
 import { areaCopy } from "@/lib/area-copy";
 import { getContent, serviceProjects, projectCardImage } from "@/lib/service-content";
+import type { HubService, Specialty } from "@/lib/services";
 import { townPageIndexed } from "@/lib/index-policy";
-import { localPage, hubPage, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
+import { localPage, hubPage, hasSpecialtyPage, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
 
 // Sitemaps (audit 07 T02, 09 AEO-H5, 03 M3, 02 L3, 04 §4.4, 05 PG-L1; study 01 §4).
 //
@@ -88,7 +89,7 @@ const clip = (s: string, max: number) => (s.length <= max ? s : `${s.slice(0, ma
 // ---------- what each template shows (mirrors the page code; keep in sync) ----------
 
 /** Service hub (app/services/[slug]/page.tsx): hero photo → one photo per case-study card → the gallery. */
-function hubImages(s: Service): string[] {
+function hubImages(s: HubService): string[] {
   const shown = new Set<string>();
   const hero = getContent(s.slug)?.hero;
   if (hero) shown.add(hero.src);
@@ -131,11 +132,13 @@ const areaImages = (k: ReturnType<typeof areaCopy>) => ownImages(k.photoCards.ma
 // ---------- the sitemaps ----------
 const TOWNS = "towns-";
 const AREAS = "areas";
+/** Specialty hubs (lib/services.ts): only the towns with authored text; no towns, no child sitemap. */
+const specialtyTowns = (s: Specialty) => allCities.filter((c) => hasSpecialtyPage(s.slug, citySlug(c)));
 /** Child sitemap ids, in index order: /sitemap/{id}.xml */
-export const sitemapIds = () => ["pages", AREAS, ...services.map((s) => `${TOWNS}${s.slug}`)];
+export const sitemapIds = () => ["pages", AREAS, ...services.map((s) => `${TOWNS}${s.slug}`), ...specialties.filter((s) => specialtyTowns(s).length).map((s) => `${TOWNS}${s.slug}`)];
 
 function pageEntries(): Entry[] {
-  const hubs: Entry[] = services.map((s) => ({ url: url(`/services/${s.slug}`), lastmod: lastmod(s.updated), ...withImages(hubImages(s)) }));
+  const hubs: Entry[] = hubServices.map((s) => ({ url: url(`/services/${s.slug}`), lastmod: lastmod(s.updated), ...withImages(hubImages(s)) }));
   const cases: Entry[] = projects.map((p) => {
     const videos = projectVideos(p);
     return { url: url(`/projects/${p.slug}`), lastmod: lastmod(PROJECT_PUBLISHED[p.slug], p.updated), ...withImages(ownImages(projectImages(p))), ...(videos.length ? { videos } : {}) };
@@ -146,7 +149,7 @@ function pageEntries(): Entry[] {
 
   return [
     { url: url("/"), lastmod: lastmod(POSITIONING_PAGES_UPDATED) },
-    { url: url("/services"), lastmod: lastmod(...services.map((s) => s.updated)) },
+    { url: url("/services"), lastmod: lastmod(...hubServices.map((s) => s.updated)) },
     ...hubs,
     { url: url("/service-areas"), lastmod: lastmod(CITY_HUBS_UPDATED) },
     { url: url("/gallery"), lastmod: lastmod(...projects.map((p) => p.updated)) },
@@ -189,7 +192,13 @@ export function sitemapEntries(id: string): Entry[] | undefined {
   if (id === "pages") return pageEntries();
   if (id === AREAS) return areaEntries();
   const s = services.find((x) => `${TOWNS}${x.slug}` === id);
-  return s ? townEntries(s) : undefined;
+  if (s) return townEntries(s);
+  const x = specialties.find((y) => `${TOWNS}${y.slug}` === id);
+  const towns = x ? specialtyTowns(x) : [];
+  return x && towns.length ? towns.map((c) => {
+    const k = specialtyTownCopy(x, c);
+    return { url: url(k.path), lastmod: lastmod(k.updated.iso), ...withImages(townImages(citySlug(c), k)) };
+  }) : undefined;
 }
 
 // ---------- XML ----------

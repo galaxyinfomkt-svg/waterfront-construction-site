@@ -11,7 +11,7 @@ import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PhoneIcon, PlusIcon } from "@/components/chrome-icons";
 import Typeset from "@/components/Typeset";
-import { allCities, citySlug, cityLabel, site } from "@/lib/site";
+import { allCities, citySlug, cityLabel, site, specialties } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 import { pageGraph, webPageNode, breadcrumbNode, imageNode, placeNode, pageUrl } from "@/lib/schema";
 import { areaCopy } from "@/lib/area-copy";
@@ -19,7 +19,7 @@ import HeroPhoto from "@/components/HeroPhoto";
 import { townHero } from "@/lib/hero-photos";
 import LocalBody from "@/components/LocalBody";
 import LocalText from "@/components/LocalText";
-import { hubPage, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
+import { hubPage, hasSpecialtyPage, specialtyHref, SHOW_TESTIMONIALS, LOCAL_PAGES_UPDATED } from "@/lib/local-pages";
 
 // City hubs: one page per served place (201: cities and towns, villages and Devens), all prerendered (spec §5).
 // Every string comes from areaCopy() (lib/area-copy.ts), built only from verifiable data; keep the rendered order in
@@ -94,6 +94,8 @@ export default async function CityHubPage({ params }: Props) {
                     {s.meta && <span>{s.meta}</span>}{" "}
                   </li>
                 ))}
+                {/* Specialty hubs (lib/services.ts): the town's own page where one is written, otherwise the hub. Not in the ItemList (the ten services). */}
+                {specialties.map((s) => <li key={s.slug}><Link prefetch={false} href={specialtyHref(s.slug, town)} className="link-nav">{hasSpecialtyPage(s.slug, town) ? `${s.name} in ${CL}` : s.name}</Link>{" "}</li>)}
               </ul>
             </nav>
     </>

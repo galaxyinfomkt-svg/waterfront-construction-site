@@ -16,6 +16,7 @@ LOCAL = os.path.join(ROOT, "data", "local")
 SERVICES = ["siding", "window-replacement", "door-installation", "decks", "exterior-painting", "kitchen-remodeling",
             "bathroom-remodeling", "home-additions", "home-remodeling", "interior-painting"]
 KINDS = ["_hub"] + SERVICES
+EXTRA = ["fiber-cement-siding"]  # specialty hubs: optional town pages, checked when the file exists
 
 BRIEF = """You write 11 web pages for Waterfront Construction, Inc. (owner-led general contractor, 44 Bearfoot Road,
 Northborough, MA) about {label}: the city hub and one page per service. American English, written as a builder
@@ -90,6 +91,7 @@ def main():
         slug = sys.argv[2]
         pages = [k + "/" + slug for k in KINDS if os.path.exists(os.path.join(LOCAL, k, slug + ".json"))]
         if len(pages) < len(KINDS): print("only %d of 11 pages exist for %s" % (len(pages), slug))
+        pages += [k + "/" + slug for k in EXTRA if os.path.exists(os.path.join(LOCAL, k, slug + ".json"))]
         a = run([os.path.join(ROOT, "scripts", "conteudo", "trava.py")] + pages) if pages else 1
         b = run([os.path.join(ROOT, "scripts", "conteudo", "semelhanca.py"), "--gate", "0.10", "--focus", slug])
         sys.exit(1 if (a or b) else 0)

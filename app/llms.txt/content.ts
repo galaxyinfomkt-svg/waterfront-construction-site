@@ -6,7 +6,7 @@
 // numbers are set in lib/site.ts (never a placeholder, never the word "licensed" before that); no ratings;
 // counts are computed. llms.txt is a convenience for AI tools, not a ranking factor — do not market it as one.
 import { SITE_URL } from "@/lib/seo";
-import { site, services, allCities, citySlug, cityLabel, testimonials, serviceArea, type City } from "@/lib/site";
+import { site, hubServices, allCities, citySlug, cityLabel, testimonials, serviceArea, type City } from "@/lib/site";
 import { servicesCountWord } from "@/lib/services";
 import { hasHic, hasCsl } from "@/lib/credentials";
 import { AREA_FACTS } from "@/lib/schema";
@@ -36,7 +36,7 @@ export const day = (iso: string) => isoDay.format(new Date(iso));
 
 /** Newest content date behind these files, as an ISO calendar date. */
 export function lastUpdated(): string {
-  const dates = [LLMS_FACTS_UPDATED, TOWN_PAGES_UPDATED, CITY_HUBS_UPDATED, ...services.map((s) => s.updated), ...posts.map((p) => p.modified), ...projects.map((p) => p.updated)];
+  const dates = [LLMS_FACTS_UPDATED, TOWN_PAGES_UPDATED, CITY_HUBS_UPDATED, ...hubServices.map((s) => s.updated), ...posts.map((p) => p.modified), ...projects.map((p) => p.updated)];
   return day(dates.reduce((a, b) => (Date.parse(b) > Date.parse(a) ? b : a)));
 }
 

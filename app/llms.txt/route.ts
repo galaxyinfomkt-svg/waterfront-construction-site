@@ -1,5 +1,5 @@
 import { SITE_URL } from "@/lib/seo";
-import { site, services } from "@/lib/site";
+import { site, hubServices } from "@/lib/site";
 import { servicesCountWord } from "@/lib/services";
 import { posts, CATEGORIES } from "@/lib/posts";
 import { projects, mediaCount } from "@/lib/projects";
@@ -29,7 +29,7 @@ export function GET() {
     ...serviceAreaLines(),
     "",
     "## Services",
-    ...services.map((s) => `- ${link(s.short, `/services/${s.slug}`)}: ${s.blurb} ${s.timeline}`),
+    ...hubServices.map((s) => `- ${link(s.short, `/services/${s.slug}`)}: ${s.blurb} ${s.timeline}`),
     `- ${link(`All ${servicesCountWord} services`, "/services")}`,
     "",
     "## Project case studies",

@@ -44,7 +44,7 @@ export const site = {
 };
 
 export { nav } from "./nav";
-export { services, type Faq, type Service } from "./services";
+export { services, specialties, hubServices, isSpecialty, type Faq, type Service } from "./services";
 
 export type City = { n: string; s?: "NH" };
 
