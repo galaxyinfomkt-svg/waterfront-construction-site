@@ -20,6 +20,7 @@
   --color-blue: #1F5C92;         /* links inside running text ONLY: 6.64 paper / 6.14 stone */
   --color-green: #1F7A3A;        /* estimate action ONLY; white on it 5.38 */
   --color-green-hover: #196A31;  /* white on it 6.67 */
+  --color-hero-accent: #8FC6EE;  /* light tint of the brand blue: key words + checks on the phone home hero ONLY (on the photo scrim) */
   --color-scrim: #0C0C0E;        /* photo scrims, hero base, lightbox, video wells */
 
   /* Fonts (variables set on <html> by next/font) */

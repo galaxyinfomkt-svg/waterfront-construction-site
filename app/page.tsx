@@ -96,17 +96,31 @@ export default function Home() {
       <JsonLd data={ld} />
 
       {/* HERO: a full-bleed job photo with the keyword H1 and the page's ONE estimate form (id="estimate") together in the
-          first screen (owner, 30 Dec 2026), closed by the glass wave. Phones: H1, form, then the supporting copy. */}
+          first screen (owner, 30 Dec 2026), closed by the glass wave. Phones: badge, H1, text, call and estimate buttons, checks, then the form. */}
       <section data-cta-zone className="relative isolate overflow-hidden bg-scrim">
         <Image src={HERO} alt={HERO_ALT} fill loading="eager" fetchPriority="high" quality={60} sizes="100vw"
           className="object-cover object-[78%_60%] md:object-[60%_48%] lg:object-[50%_36%]" />
         <div aria-hidden="true" className="absolute inset-0 bg-scrim/65 lg:bg-transparent lg:bg-gradient-to-r lg:from-scrim/80 lg:via-scrim/60 lg:to-scrim/25" />
         <div className="relative container-x grid grid-cols-1 gap-x-12 pt-6 pb-20 md:pt-10 md:pb-28 lg:min-h-[min(calc(100svh-7rem),720px)] lg:grid-cols-[minmax(0,1fr)_27rem] lg:grid-rows-[1fr_auto_auto_1fr] lg:pb-32 text-center lg:text-start text-white on-photo">
-          <h1 className="hero-glow lg:row-start-2 text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[1.06] text-balance text-white max-w-[12em] mx-auto lg:mx-0">
-            General contractor in <span className="whitespace-nowrap">Northborough, MA</span>
+          {/* Below lg (owner, 30 Dec 2026): a centered stack, badge, H1, text, two buttons and checks, then the form. */}
+          <p className="lg:hidden w-fit mx-auto mb-4 rounded-full bg-green px-4 py-1.5 text-sm font-semibold leading-snug">Owner-led since {site.founded}</p>
+          <h1 className="hero-glow lg:row-start-2 text-[2.625rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[1.06] text-balance text-white max-w-[12em] mx-auto lg:mx-0">
+            <span className="max-lg:text-hero-accent">General contractor</span> in <span className="whitespace-nowrap">Northborough, MA</span>
           </h1>
-          <EstimateForm className="mt-5 w-full max-w-[27rem] mx-auto rounded-md bg-white p-2 shadow-panel lg:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-4 lg:self-center" />
-          <div className="hero-glow mt-7 lg:mt-5 lg:row-start-3">
+          <div className="lg:hidden mt-5 w-full max-w-[27rem] mx-auto">
+            <p className="hero-glow text-lg leading-snug text-white text-balance">
+              Kitchens, baths, additions, siding, windows, doors, decks and painting across {serviceArea.short}
+            </p>
+            <a href={site.phoneHref} className="btn btn-primary mt-7 w-full min-h-14 text-lg"><PhoneIcon className="w-5 h-5" /><span className="tel">{site.phone}</span></a>
+            <a href="#estimate" className="btn btn-on-dark mt-3 w-full min-h-14 border-2 border-white text-[1.0625rem]">Get your free estimate</a>
+            <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-base font-medium">
+              {[hasHic ? `MA HIC #${site.hic}` : "", "Insured", "Free estimates"].filter(Boolean).map((c) => (
+                <li key={c} className="inline-flex items-center gap-1.5"><CheckIcon className="w-4 h-4 text-hero-accent" />{c}</li>
+              ))}
+            </ul>
+          </div>
+          <EstimateForm className="max-lg:border-t-[6px] max-lg:border-navy mt-8 w-full max-w-[27rem] mx-auto rounded-md bg-white p-2 shadow-panel lg:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-4 lg:self-center" />
+          <div className="hero-glow max-lg:hidden lg:mt-5 lg:row-start-3">
           <p className="text-lg md:text-[1.375rem] leading-snug text-white max-w-[30em] mx-auto lg:mx-0 text-balance">
             Kitchens, baths, additions, siding, windows, doors, decks and painting, inside and outside the house
           </p>
