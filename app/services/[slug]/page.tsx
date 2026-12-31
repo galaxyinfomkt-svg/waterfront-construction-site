@@ -1,3 +1,4 @@
+import HeroTitle from "@/components/HeroTitle";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -204,7 +205,7 @@ export default async function ServiceHub({ params }: { params: Promise<{ slug: s
         <div className="container-x py-8 md:py-10 grid grid-cols-1 gap-y-8 lg:grid-cols-12 lg:gap-x-12">
           <div className="lg:col-span-7 min-w-0">
             <Breadcrumbs items={crumbs} />
-            <h1 className="mt-5 text-h1-long text-navy"><Typeset text={c.h1} /></h1>
+            <h1 className="mt-5 text-h1-long text-navy"><HeroTitle text={c.h1} /></h1>
             <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{c.summary}</p>
             {/* .dot-list-wrap (globals.css): centered; stacked below sm, one dotted line from sm. A registration line
                 (once lib/site.ts holds the numbers) makes the row too long to share one line (it needs <= ~64 characters

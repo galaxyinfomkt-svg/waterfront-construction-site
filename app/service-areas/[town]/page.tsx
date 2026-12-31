@@ -1,3 +1,4 @@
+import HeroTitle from "@/components/HeroTitle";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -127,7 +128,7 @@ export default async function CityHubPage({ params }: Props) {
             <Breadcrumbs items={k.crumbs} />
             {/* Typeset keeps "Town, ST" on one line; a long hyphenated name (Manchester-by-the-Sea, MA) cannot fit one line
                 at 360px, so it is left to break at its hyphens instead of overflowing. */}
-            <h1 className="mt-5 text-h1-long text-navy">{CL.length <= 20 ? <Typeset text={k.h1} /> : k.h1}</h1>
+            <h1 className="mt-5 text-h1-long text-navy"><HeroTitle text={k.h1} plain={CL.length > 20} /></h1>
             <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{lp ? <LocalText text={lp.answer} /> : k.summary}</p>
             {k.heroNotes.map((n) => (
               <p key={n.text} className="mt-4 text-ink/80 max-w-[34em] mx-auto">

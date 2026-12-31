@@ -20,6 +20,7 @@
   --color-blue: #1F5C92;         /* links inside running text ONLY: 6.64 paper / 6.14 stone */
   --color-green: #1F7A3A;        /* estimate action ONLY; white on it 5.38 */
   --color-green-hover: #196A31;  /* white on it 6.67 */
+  --color-hero-accent: #8FC6EE;  /* light tint of the brand blue: key words + checks on the phone home hero ONLY (on the photo scrim) */
   --color-scrim: #0C0C0E;        /* photo scrims, hero base, lightbox, video wells */
 
   /* Fonts (variables set on <html> by next/font) */
@@ -397,17 +398,24 @@ iframe[id^="inline-"][data-form-id] { min-height: 473px; }
   main :has(> [data-estimate-form]) > :not([data-estimate-form]).items-center { align-items: flex-start; }
 }
 
-/* HERO ON PHONES AND TABLETS (owner, 30 Dec 2026): the H1 and the estimate form share the first screen on every page.
-   The hero's text column dissolves (display: contents) so the form can sit right after the H1; the lead, the call
-   button and the trust line follow it. The DOM order is unchanged. The jump button is dropped: the form is right there. */
+/* HERO ON PHONES AND TABLETS (owner, 30 Dec 2026): H1, call and estimate buttons, checks, then the estimate form, on
+   every page. The hero's text column dissolves (display: contents) so the buttons ([data-hero-actions], rendered by
+   EstimateForm) and the form sit right after the H1; the lead and the trust line follow. The DOM order is unchanged.
+   The column's own button row is dropped: the same two actions are in [data-hero-actions]. */
 @media (max-width: 1023px) {
   main :has(> [data-estimate-form]):has(> div > h1) { display: flex; flex-direction: column; row-gap: 0; }
   main :has(> [data-estimate-form]) > div:has(> h1) { display: contents; }
-  main :has(> [data-estimate-form]) > div:has(> h1) > h1 ~ * { order: 2; }
-  main :has(> div > h1) > [data-estimate-form] { order: 1; align-self: center; width: 100%; max-width: 27rem; margin-top: 1.25rem; }
-  main :has(> [data-estimate-form]):has(> div > h1) > :not([data-estimate-form], div:has(> h1)) { order: 3; margin-top: 2rem; }
-  main :has(> [data-estimate-form]) > div:has(> h1) .btn-primary { display: none; }
+  main :has(> [data-estimate-form]) > div:has(> h1) > h1 ~ * { order: 3; }
+  main :has(> [data-estimate-form]) > div:has(> h1) > h1 + * { margin-top: 2rem; }
+  main :has(> div > h1) > [data-hero-actions] { order: 1; margin-top: 1.75rem; }
+  main :has(> div > h1) > [data-estimate-form] { order: 2; align-self: center; width: 100%; max-width: 27rem; margin-top: 2rem; }
+  main :has(> [data-estimate-form]):has(> div > h1) > :not([data-estimate-form], [data-hero-actions], div:has(> h1)) { order: 4; margin-top: 2rem; }
+  main :has(> [data-estimate-form]) > div:has(> h1) > div:has(> .btn) { display: none; }
+  .page-head--photo [data-estimate-form] { border-top: 6px solid var(--color-navy); }
+  .page-head--photo h1 .hero-key { color: var(--color-hero-accent); }
+  .page-head--photo h1 { font-size: 2.375rem; line-height: 1.08; }
 }
+.page-head:not(.page-head--photo) [data-hero-actions] { display: none; }
 
 /* =====================================================================================
    Photo page headers (components/HeroPhoto.tsx, lib/hero-photos.ts): a real job photo behind every page header, in the
