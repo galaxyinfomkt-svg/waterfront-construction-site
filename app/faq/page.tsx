@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import { Fragment } from "react";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -68,7 +69,7 @@ export default function FaqPage() {
           <div className="lg:col-span-7 min-w-0">
             <Breadcrumbs items={crumbs} />
             <h1 className="mt-5 text-h1 text-navy text-balance">{H1}</h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto"><WithTel text={LEAD} /></p>
+            <HeroLead className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto" text={LEAD} render={(t) => <WithTel text={t} />} />
             <p className="mt-5 text-[13px] text-muted">Updated <time dateTime={UPDATED}>{updatedLabel}</time></p>
             <nav aria-label="FAQ topics" className="mt-8">
               {/* Below sm the chips scroll in one row that fades out at the right edge (pr-12 + mask, as the hub in-page nav),

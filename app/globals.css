@@ -406,7 +406,10 @@ iframe[id^="inline-"][data-form-id] { min-height: 473px; }
   main :has(> [data-estimate-form]):has(> div > h1) { display: flex; flex-direction: column; row-gap: 0; }
   main :has(> [data-estimate-form]) > div:has(> h1) { display: contents; }
   main :has(> [data-estimate-form]) > div:has(> h1) > h1 ~ * { order: 3; }
-  main :has(> [data-estimate-form]) > div:has(> h1) > h1 + * { margin-top: 2rem; }
+  main :has(> [data-estimate-form]) > div:has(> h1) > h1 + :not([data-lead]) { margin-top: 2rem; }
+  main :has(> [data-estimate-form]) > div:has(> h1) > [data-lead] { display: contents; }
+  main :has(> [data-estimate-form]) > div:has(> h1) > [data-lead] > span { order: 3; margin: 2rem auto 0; max-width: 27rem; }
+  main :has(> [data-estimate-form]) > div:has(> h1) > [data-lead] > span:first-child { order: 0; margin-top: 1rem; text-wrap: balance; }
   main :has(> div > h1) > [data-hero-actions] { order: 1; margin-top: 1.75rem; }
   main :has(> div > h1) > [data-estimate-form] { order: 2; align-self: center; width: 100%; max-width: 27rem; margin-top: 2rem; }
   main :has(> [data-estimate-form]):has(> div > h1) > :not([data-estimate-form], [data-hero-actions], div:has(> h1)) { order: 4; margin-top: 2rem; }

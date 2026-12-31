@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import HeroTitle from "@/components/HeroTitle";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -122,7 +123,7 @@ export default async function ServiceTownPage({ params }: Props) {
           <div className="min-w-0 lg:col-span-7 lg:col-start-1 lg:row-start-1">
             <Breadcrumbs items={k.crumbs} />
             <h1 className="mt-5 text-h1-long text-navy"><HeroTitle text={k.h1} /></h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{lp ? <LocalText text={lp.answer} /> : k.summary}</p>
+            <HeroLead className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto" text={lp ? lp.answer : k.summary} render={(t) => <LocalText text={t} />} />
             {k.heroNote && (
               <p className="mt-4 text-ink/80 max-w-[34em] mx-auto">
                 {k.heroNote.text}{" "}

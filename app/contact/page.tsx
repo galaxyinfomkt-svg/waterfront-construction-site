@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import Link from "next/link";
 import { Fragment } from "react";
 import EstimateForm from "@/components/EstimateForm";
@@ -71,7 +72,7 @@ export default function ContactPage() {
           <div className="lg:col-span-7 min-w-0">
             <Breadcrumbs items={crumbs} />
             <h1 className="mt-5 text-h1 text-navy">Contact <span className="md:whitespace-nowrap">{H1_NAME}</span></h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto"><WithTel text={LEAD} /></p>
+            <HeroLead className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto" text={LEAD} render={(t) => <WithTel text={t} />} />
           </div>
           <EstimateForm className="lg:col-span-5 self-start min-w-0" />
         </div>

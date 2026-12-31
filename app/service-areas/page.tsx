@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import Link from "next/link";
 import { Fragment } from "react";
 import JsonLd from "@/components/JsonLd";
@@ -158,7 +159,7 @@ export default function ServiceAreasPage() {
           <div className="lg:col-span-7 min-w-0">
             <Breadcrumbs items={crumbs} />
             <h1 className="mt-5 text-h1 max-[359px]:text-h1-long text-navy"><Typeset text={H1} /></h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{DESCRIPTION}</p>
+            <HeroLead className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto" text={DESCRIPTION} />
             <p className="mt-4 text-[15px] text-muted max-w-[38em] mx-auto">
               {`The ${PLACES} places on this page range from about ${nearest.miles} miles away (${cityLabel(NEAREST)}) to about ${farthest.miles} miles (${cityLabel(FARTHEST)}), in a straight line. We have completed projects in ${site.townsWithProjects}+ of these towns, and each town has its own page with all ${servicesCountWord} of our services.`}
             </p>

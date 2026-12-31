@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import HeroTitle from "@/components/HeroTitle";
 import Image from "next/image";
 import Link from "next/link";
@@ -61,7 +62,7 @@ export default function ServicesPage() {
           <div className="lg:col-span-7 min-w-0">
             <Breadcrumbs items={crumbs} />
             <h1 className="mt-5 text-h1 text-navy"><HeroTitle text={H1} plain /></h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{LEAD}</p>
+            <HeroLead className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto" text={LEAD} />
             {/* .dot-list-wrap (globals.css): centered; stacked below sm, one dotted line from sm. A registration line
                 (once lib/site.ts holds the numbers) makes the row too long to share one line (it needs <= ~64 characters
                 at 640px), so the list then stacks at every width. */}

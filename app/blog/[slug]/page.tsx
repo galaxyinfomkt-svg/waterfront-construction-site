@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import { Fragment } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -149,6 +150,7 @@ export default async function PostPage({ params }: Props) {
               </Link>
             </p>
             <h1 className="mt-4 text-h1 text-navy text-balance"><HeadlineSet text={p.title} /></h1>
+            <HeroLead className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto" text={p.excerpt} />
             <p className="mt-6 text-sm text-muted">
               Published by{" "}
               <Link rel="author" href="/about" className="link">

@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -241,7 +242,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               </ul>
             </div>
             <h1 className="mt-5 text-h1 text-navy text-balance"><Typeset text={p.title} /></h1>
-            <p className="mt-5 mx-auto text-lead text-ink/80 max-w-[34em]">{p.blurb}</p>
+            <HeroLead className="mt-5 mx-auto text-lead text-ink/80 max-w-[34em]" text={p.blurb} />
             <div className="mt-8 flex flex-col sm:flex-row sm:justify-center gap-3">
               <EstimateLink className="btn btn-primary w-full sm:w-auto lg:hidden">Get a free estimate</EstimateLink>
               <a href={site.phoneHref} className="btn btn-secondary w-full sm:w-auto"><PhoneIcon className="w-4 h-4" /> <span className="tel">{site.phone}</span></a>

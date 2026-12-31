@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import Link from "next/link";
 import Image from "next/image";
 import FilterGallery, { type GalleryItem } from "@/components/FilterGallery";
@@ -125,7 +126,7 @@ export default function GalleryPage() {
           <div className="lg:col-span-7 min-w-0">
             <Breadcrumbs items={crumbs} />
             <h1 className="mt-5 text-h1 text-navy text-balance">{H1}</h1>
-            <p className="mt-5 mx-auto text-lead text-ink/80 max-w-[34em]">{INTRO}</p>
+            <HeroLead className="mt-5 mx-auto text-lead text-ink/80 max-w-[34em]" text={INTRO} />
             <p className="mt-4 mx-auto text-muted max-w-[36em]">Open any project for what we did, the photos in the order the work happened, and the services involved.</p>
           </div>
           <EstimateForm className="lg:col-span-5 self-start min-w-0" />

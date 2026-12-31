@@ -1,3 +1,4 @@
+import HeroLead from "@/components/HeroLead";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -108,7 +109,7 @@ export default function ReviewsPage() {
             <Breadcrumbs items={crumbs} />
             <p className="mt-6 eyebrow">Client testimonials</p>
             <h1 className="mt-5 text-h1 text-navy">{H1}</h1>
-            <p className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto">{LEAD}</p>
+            <HeroLead className="mt-5 text-lead text-ink/80 max-w-[34em] mx-auto" text={LEAD} />
             <p className="mt-3 text-[15px] text-muted">{DISCLOSURE}</p>
             <p className="mt-4 text-muted max-w-[36em] mx-auto">{site.hasGoogleReviews ? "To read our public reviews, or to leave one, visit our Google Business Profile." : "Worked with us? You can leave a review on our Google Business Profile."}</p>
             <div className="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-1">

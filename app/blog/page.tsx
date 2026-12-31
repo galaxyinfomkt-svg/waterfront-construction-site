@@ -175,7 +175,7 @@ export default function BlogPage() {
             <Breadcrumbs items={crumbs} />
             <h1 className="mt-5 text-h1 text-navy text-balance"><Typeset text={H1} /></h1>
             {/* Authorship matches the posts, their meta author and the JSON-LD: the company publishes the guides (V3.4). */}
-            <p className="mt-5 mx-auto text-lead text-ink/80 max-w-[34em]">
+            <p data-lead className="mt-5 mx-auto text-lead text-ink/80 max-w-[34em]"><span>
               Cost guides, permit rules and hiring checklists published by{" "}
               <Link href="/about" className="link">
                 {site.name}
@@ -184,8 +184,8 @@ export default function BlogPage() {
               <Link href={OWNER_PAGE} className="link">
                 {site.owner}
               </Link>
-              . Prices cite Remodeling magazine&apos;s Cost vs. Value data for New England, and legal and permit guidance links to state sources.
-            </p>
+              .</span><span>{" "}Prices cite Remodeling magazine&apos;s Cost vs. Value data for New England, and legal and permit guidance links to state sources.
+            </span></p>
             {/* The three topic chips wrap as a centered row at every width (two lines on phones), so all of them stay in
                 view with nothing cut off at the edge. */}
             <nav aria-label="Guide topics" className="mt-8 flex flex-wrap justify-center gap-2.5">
