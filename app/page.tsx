@@ -95,28 +95,25 @@ export default function Home() {
     <>
       <JsonLd data={ld} />
 
-      {/* HERO — KT Waterfront-style (owner brief, Oct 2026): a bright full-bleed job photo, the keyword H1 and the service
-          area centered on it, two actions, and a frosted-glass wave cut from the photo itself closing the band. No form here: the estimate form is
-          the next section, right under the wave. The scrim is darkest only behind the centered copy (.scrim-photo-center),
-          so the photo keeps its colour at the edges. */}
+      {/* HERO: a full-bleed job photo with the keyword H1 and the page's ONE estimate form (id="estimate") together in the
+          first screen (owner, 30 Dec 2026), closed by the glass wave. Phones: H1, form, then the supporting copy. */}
       <section data-cta-zone className="relative isolate overflow-hidden bg-scrim">
         <Image src={HERO} alt={HERO_ALT} fill loading="eager" fetchPriority="high" quality={60} sizes="100vw"
           className="object-cover object-[78%_60%] md:object-[60%_48%] lg:object-[50%_36%]" />
-        <div aria-hidden="true" className="absolute inset-0 scrim-photo-center" />
-        <div className="relative container-x min-h-[min(74svh,600px)] lg:min-h-[min(80svh,720px)] flex flex-col items-center justify-center pt-14 pb-24 md:pt-20 md:pb-36 lg:pb-44 text-white on-photo hero-glow">
-          {/* Phones narrower than 375px step the display size down so the nowrap "Northborough, MA" fits its line
-              (40px would overflow the 280px content box at 320); 375px and up use the --text-display clamp. */}
-          <h1 className="text-display max-[359px]:text-[2.125rem] min-[360px]:max-[374px]:text-[2.375rem] text-balance text-white max-w-[12em] mx-auto">
+        <div aria-hidden="true" className="absolute inset-0 bg-scrim/65 lg:bg-transparent lg:bg-gradient-to-r lg:from-scrim/80 lg:via-scrim/60 lg:to-scrim/25" />
+        <div className="relative container-x grid grid-cols-1 gap-x-12 pt-6 pb-20 md:pt-10 md:pb-28 lg:min-h-[min(calc(100svh-7rem),720px)] lg:grid-cols-[minmax(0,1fr)_27rem] lg:grid-rows-[1fr_auto_auto_1fr] lg:pb-32 text-center lg:text-start text-white on-photo">
+          <h1 className="hero-glow lg:row-start-2 text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[1.06] text-balance text-white max-w-[12em] mx-auto lg:mx-0">
             General contractor in <span className="whitespace-nowrap">Northborough, MA</span>
           </h1>
-          <p className="mt-4 md:mt-5 text-lg md:text-[1.375rem] leading-snug text-white max-w-[30em] mx-auto text-balance">
+          <EstimateForm className="mt-5 w-full max-w-[27rem] mx-auto rounded-md bg-white p-2 shadow-panel lg:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-4 lg:self-center" />
+          <div className="hero-glow mt-7 lg:mt-5 lg:row-start-3">
+          <p className="text-lg md:text-[1.375rem] leading-snug text-white max-w-[30em] mx-auto lg:mx-0 text-balance">
             Kitchens, baths, additions, siding, windows, doors, decks and painting, inside and outside the house
           </p>
-          <p className="mt-3 text-[15px] md:text-base leading-snug text-white/90 max-w-[34em] mx-auto text-balance">
+          <p className="mt-3 text-[15px] md:text-base leading-snug text-white/90 max-w-[34em] mx-auto lg:mx-0 text-balance">
             Owner-led since {site.founded}, across {serviceArea.short}
           </p>
-          <div className="mt-8 md:mt-9 w-full flex flex-col sm:flex-row sm:justify-center gap-3">
-            <a href="#estimate" className="btn btn-primary w-full sm:w-auto">Get a free estimate</a>
+          <div className="mt-8 md:mt-9 w-full flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-3">
             {/* Call, not "Our services": 50 of 55 leads in 90 days were phone calls (conversion audit 10 Dec 2026, C8). */}
             <a href={site.phoneHref} className="btn btn-on-dark w-full sm:w-auto"><PhoneIcon className="w-4 h-4" /><span>Call <span className="tel">{site.phone}</span></span></a>
           </div>
@@ -125,15 +122,15 @@ export default function Home() {
           <p className="mt-5 text-[14px] md:text-[15px] font-medium text-white/90">
             {hasHic ? `MA HIC #${site.hic} · ` : ""}Owner-led since {site.founded}
           </p>
+          </div>
         </div>
         <WaveDivider className="absolute inset-x-0 -bottom-px h-14 md:h-20 lg:h-28" />
       </section>
 
-      {/* ESTIMATE — right under the wave: the answer-first entity paragraph (09 AEO-H1) beside the page's ONE estimate
-          form (bare GHL embed, id="estimate"). Lazy, so its third-party load never competes with the hero photo. */}
+      {/* INTRO: right under the wave, the answer-first entity paragraph (09 AEO-H1). The form is in the hero. */}
       <section className="pt-6 md:pt-8 pb-14 md:pb-20" aria-labelledby="estimate-h">
-        <div className="container-x grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-10 items-center">
-          <div className="lg:col-span-6">
+        <div className="container-x">
+          <div className="text-center">
             {/* .dot-list-wrap (globals.css): centered; stacked below sm, one dotted line from sm. A registration line
                 (once lib/site.ts holds the numbers) is too long to share the line, so the list then stacks everywhere. */}
             <ul className={`dot-list-wrap eyebrow${credentials ? " dot-list-wrap--stack" : ""}`}>
@@ -150,7 +147,6 @@ export default function Home() {
             </ul>
             <a href={site.phoneHref} className="btn btn-secondary mt-8"><PhoneIcon /><span>Call <span className="tel">{site.phone}</span></span></a>
           </div>
-          <EstimateForm lazy className="lg:col-span-6 min-w-0" />
         </div>
       </section>
 
